@@ -1,274 +1,895 @@
 {
-    "name": {
-        "es": "La ciudad y los edificios",
-        "fr": "La ville et les bâtiments",
-        "en": "The city and buildings",
-        "cn": "城市和建筑 (chéng shì hé jiàn zhù)",
-        "de": "Die Stadt und die Gebäude",
-        "jp": "都市と建物 (toshi to tatemono)",
-        "kr": "도시와 건물 (dosiwa geonmul)",
-        "ru": "Город и здания (gorod i zdaniya)"
-    },
-    "langs": ["es", "fr", "en", "cn", "de", "jp", "kr", "ru"],
-    "elements": [{
-            "es": ["Ciudad"],
-            "fr": ["Ville"],
-            "en": ["City", "Town"],
-            "cn": ["城市", "chéng shì"],
-            "de": ["Stadt"],
-            "jp": ["都市", "とし toshi"],
-            "kr": ["도시", "dosi"],
-            "ru": ["Город", "gorod"]
-        },
-        {
-            "es": ["Edificio"],
-            "fr": ["Bâtiment"],
-            "en": ["Building"],
-            "cn": ["建筑", "jiàn zhù"],
-            "de": ["Gebäude"],
-            "jp": ["建物", "たてもの tatemono"],
-            "kr": ["건물", "geonmul"],
-            "ru": ["Здание", "zdaniye"]
-        },
-        {
-            "es": ["Centro"],
-            "fr": ["Centre-ville"],
-            "en": ["Downtown", "City center"],
-            "cn": ["市中心", "shì zhōng xīn"],
-            "de": ["Stadtzentrum"],
-            "jp": ["中心地", "ちゅうしんち chūshinchi"],
-            "kr": ["도심", "dosim"],
-            "ru": ["Центр города", "tsentr goroda"]
-        },
-        {
-            "es": ["Barrio"],
-            "fr": ["Quartier"],
-            "en": ["Neighborhood", "District"],
-            "cn": ["街区", "jiē qū", "社区", "shè qū"],
-            "de": ["Viertel"],
-            "jp": ["地区", "ちく chiku"],
-            "kr": ["동네", "dongne"],
-            "ru": ["Район", "rayon"]
-        },
-        {
-            "es": ["Calle"],
-            "fr": ["Rue"],
-            "en": ["Street", "Road"],
-            "cn": ["街道", "jiē dào"],
-            "de": ["Straße"],
-            "jp": ["通り", "とおり toori"],
-            "kr": ["거리", "geori"],
-            "ru": ["Улица", "ulitsa"]
-        },
-        {
-            "es": ["Avenida"],
-            "fr": ["Avenue"],
-            "en": ["Avenue"],
-            "cn": ["大道", "dà dào"],
-            "de": ["Allee"],
-            "jp": ["大通り", "おおどおり ōdōri"],
-            "kr": ["대로", "daero"],
-            "ru": ["Авеню", "avenyu"]
-        },
-        {
-            "es": ["Plaza"],
-            "fr": ["Place"],
-            "en": ["Square", "Plaza"],
-            "cn": ["广场", "guǎng chǎng"],
-            "de": ["Platz"],
-            "jp": ["広場", "ひろば hiroba"],
-            "kr": ["광장", "gwangjang"],
-            "ru": ["Площадь", "ploshchad'"]
-        },
-        {
-            "es": ["Parque"],
-            "fr": ["Parc"],
-            "en": ["Park"],
-            "cn": ["公园", "gōng yuán"],
-            "de": ["Park"],
-            "jp": ["公園", "こうえん kōen"],
-            "kr": ["공원", "gongwon"],
-            "ru": ["Парк", "park"]
-        },
-        {
-            "es": ["Estación de tren"],
-            "fr": ["Gare"],
-            "en": ["Train station"],
-            "cn": ["火车站", "huǒ chē zhàn"],
-            "de": ["Bahnhof"],
-            "jp": ["駅", "えき eki"],
-            "kr": ["기차역", "gichayeok"],
-            "ru": ["Железнодорожный вокзал", "zheleznodorozhny vokzal"]
-        },
-        {
-            "es": ["Estación de autobuses"],
-            "fr": ["Gare routière"],
-            "en": ["Bus station"],
-            "cn": ["汽车站", "qì chē zhàn"],
-            "de": ["Busbahnhof"],
-            "jp": ["バス停", "バスてい basutei"],
-            "kr": ["버스 정류장", "beoseu jeonglyujang"],
-            "ru": ["Автовокзал", "avtovokzal"]
-        },
-        {
-            "es": ["Metro"],
-            "fr": ["Métro"],
-            "en": ["Subway", "Metro"],
-            "cn": ["地铁", "dì tiě"],
-            "de": ["U-Bahn"],
-            "jp": ["地下鉄", "ちかてつ chikatetsu"],
-            "kr": ["지하철", "jihacheol"],
-            "ru": ["Метро", "metro"]
-        },
-        {
-            "es": ["Aeropuerto"],
-            "fr": ["Aéroport"],
-            "en": ["Airport"],
-            "cn": ["机场", "jī chǎng"],
-            "de": ["Flughafen"],
-            "jp": ["空港", "くうこう kūkō"],
-            "kr": ["공항", "gonghang"],
-            "ru": ["Аэропорт", "aeroport"]
-        },
-        {
-            "es": ["Puente"],
-            "fr": ["Pont"],
-            "en": ["Bridge"],
-            "cn": ["桥", "qiáo"],
-            "de": ["Brücke"],
-            "jp": ["橋", "はし hashi"],
-            "kr": ["다리", "dari"],
-            "ru": ["Мост", "most"]
-        },
-        {
-            "es": ["Hospital"],
-            "fr": ["Hôpital"],
-            "en": ["Hospital"],
-            "cn": ["医院", "yī yuàn"],
-            "de": ["Krankenhaus"],
-            "jp": ["病院", "びょういん byōin"],
-            "kr": ["병원", "byeongwon"],
-            "ru": ["Больница", "bol'nitsa"]
-        },
-        {
-            "es": ["Escuela"],
-            "fr": ["École"],
-            "en": ["School"],
-            "cn": ["学校", "xué xiào"],
-            "de": ["Schule"],
-            "jp": ["学校", "がっこう gakkou"],
-            "kr": ["학교", "hakgyo"],
-            "ru": ["Школа", "shkola"]
-        },
-        {
-            "es": ["Universidad"],
-            "fr": ["Université"],
-            "en": ["University"],
-            "cn": ["大学", "dà xué"],
-            "de": ["Universität"],
-            "jp": ["大学", "だいがく daigaku"],
-            "kr": ["대학교", "daehakgyo"],
-            "ru": ["Университет", "universitet"]
-        },
-        {
-            "es": ["Biblioteca"],
-            "fr": ["Bibliothèque"],
-            "en": ["Library"],
-            "cn": ["图书馆", "tú shū guǎn"],
-            "de": ["Bibliothek"],
-            "jp": ["図書館", "としょかん toshokan"],
-            "kr": ["도서관", "doseogwan"],
-            "ru": ["Библиотека", "biblioteka"]
-        },
-        {
-            "es": ["Museo"],
-            "fr": ["Musée"],
-            "en": ["Museum"],
-            "cn": ["博物馆", "bó wù guǎn"],
-            "de": ["Museum"],
-            "jp": ["博物館", "はくぶつかん hakubutsukan"],
-            "kr": ["박물관", "bangmulgwan"],
-            "ru": ["Музей", "muzey"]
-        },
-        {
-            "es": ["Teatro"],
-            "fr": ["Théâtre"],
-            "en": ["Theater"],
-            "cn": ["剧院", "jù yuàn"],
-            "de": ["Theater"],
-            "jp": ["劇場", "げきじょう gekijou"],
-            "kr": ["극장", "geukjang"],
-            "ru": ["Театр", "teatr"]
-        },
-        {
-            "es": ["Cine"],
-            "fr": ["Cinéma"],
-            "en": ["Cinema", "Movie theater"],
-            "cn": ["电影院", "diàn yǐng yuàn"],
-            "de": ["Kino"],
-            "jp": ["映画館", "えいがかん eigakan"],
-            "kr": ["영화관", "yeonghwagwan"],
-            "ru": ["Кинотеатр", "kinoteatr"]
-        },
-        {
-            "es": ["Restaurante"],
-            "fr": ["Restaurant"],
-            "en": ["Restaurant"],
-            "cn": ["餐馆", "cān guǎn"],
-            "de": ["Restaurant"],
-            "jp": ["レストラン", "レストラン resutoran"],
-            "kr": ["식당", "sikdang"],
-            "ru": ["Ресторан", "restoran"]
-        },
-        {
-            "es": ["Hotel"],
-            "fr": ["Hôtel"],
-            "en": ["Hotel"],
-            "cn": ["酒店", "jiǔ diàn"],
-            "de": ["Hotel"],
-            "jp": ["ホテル", "ホテル hoteru"],
-            "kr": ["호텔", "hotel"],
-            "ru": ["Отель", "otel'"]
-        },
-        {
-            "es": ["Mercado"],
-            "fr": ["Marché"],
-            "en": ["Market"],
-            "cn": ["市场", "shì chǎng"],
-            "de": ["Markt"],
-            "jp": ["市場", "いちば ichiba"],
-            "kr": ["시장", "sijang"],
-            "ru": ["Рынок", "rynok"]
-        },
-        {
-            "es": ["Supermercado"],
-            "fr": ["Supermarché"],
-            "en": ["Supermarket"],
-            "cn": ["超市", "chāo shì"],
-            "de": ["Supermarkt"],
-            "jp": ["スーパーマーケット", "スーパーマーケット sūpāmāketto"],
-            "kr": ["슈퍼마켓", "syupeomaket"],
-            "ru": ["Супермаркет", "supermarket"]
-        },
-        {
-            "es": ["Tienda"],
-            "fr": ["Magasin"],
-            "en": ["Store", "Shop"],
-            "cn": ["商店", "shāng diàn"],
-            "de": ["Geschäft", "Laden"],
-            "jp": ["店", "みせ mise"],
-            "kr": ["가게", "gage"],
-            "ru": ["Магазин", "magazin"]
-        },
-        {
-            "es": ["Banco"],
-            "fr": ["Banque"],
-            "en": ["Bank"],
-            "cn": ["银行", "yín háng"],
-            "de": ["Bank"],
-            "jp": ["銀行", "ぎんこう ginkou"],
-            "kr": ["은행", "eunhaeng"],
-            "ru": ["Банк", "bank"]
-        }
-    ]
+	"schema": 2,
+	"id": "vocabulaire_de_la_ville",
+	"name": {
+		"es": "La ciudad y los edificios",
+		"fr": "La ville et les bâtiments",
+		"en": "The city and buildings",
+		"cn": "城市和建筑 (chéng shì hé jiàn zhù)",
+		"de": "Die Stadt und die Gebäude",
+		"jp": "都市と建物 (toshi to tatemono)",
+		"kr": "도시와 건물 (dosiwa geonmul)",
+		"ru": "Город и здания (gorod i zdaniya)"
+	},
+	"langs": [
+		"es",
+		"fr",
+		"en",
+		"cn",
+		"de",
+		"jp",
+		"kr",
+		"ru"
+	],
+	"elements": {
+		"c7c9dba0aad9401da58c84a1e9edc384": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Ciudad"
+			],
+			"fr": [
+				"Ville"
+			],
+			"en": [
+				"City",
+				"Town"
+			],
+			"cn": [
+				"城市",
+				"chéng shì"
+			],
+			"de": [
+				"Stadt"
+			],
+			"jp": [
+				"都市",
+				"とし toshi"
+			],
+			"kr": [
+				"도시",
+				"dosi"
+			],
+			"ru": [
+				"Город",
+				"gorod"
+			]
+		},
+		"3e0f704229a8471c85d11fff4e058168": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Edificio"
+			],
+			"fr": [
+				"Bâtiment"
+			],
+			"en": [
+				"Building"
+			],
+			"cn": [
+				"建筑",
+				"jiàn zhù"
+			],
+			"de": [
+				"Gebäude"
+			],
+			"jp": [
+				"建物",
+				"たてもの tatemono"
+			],
+			"kr": [
+				"건물",
+				"geonmul"
+			],
+			"ru": [
+				"Здание",
+				"zdaniye"
+			]
+		},
+		"f2d6aa83b4364821b262335cda2eb01d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Centro"
+			],
+			"fr": [
+				"Centre-ville"
+			],
+			"en": [
+				"Downtown",
+				"City center"
+			],
+			"cn": [
+				"市中心",
+				"shì zhōng xīn"
+			],
+			"de": [
+				"Stadtzentrum"
+			],
+			"jp": [
+				"中心地",
+				"ちゅうしんち chūshinchi"
+			],
+			"kr": [
+				"도심",
+				"dosim"
+			],
+			"ru": [
+				"Центр города",
+				"tsentr goroda"
+			]
+		},
+		"0e39cd7fb9714c92a99fc755332be70b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Barrio"
+			],
+			"fr": [
+				"Quartier"
+			],
+			"en": [
+				"Neighborhood",
+				"District"
+			],
+			"cn": [
+				"街区",
+				"jiē qū",
+				"社区",
+				"shè qū"
+			],
+			"de": [
+				"Viertel"
+			],
+			"jp": [
+				"地区",
+				"ちく chiku"
+			],
+			"kr": [
+				"동네",
+				"dongne"
+			],
+			"ru": [
+				"Район",
+				"rayon"
+			]
+		},
+		"33d2aa11c7b348388804d68402371700": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Calle"
+			],
+			"fr": [
+				"Rue"
+			],
+			"en": [
+				"Street",
+				"Road"
+			],
+			"cn": [
+				"街道",
+				"jiē dào"
+			],
+			"de": [
+				"Straße"
+			],
+			"jp": [
+				"通り",
+				"とおり toori"
+			],
+			"kr": [
+				"거리",
+				"geori"
+			],
+			"ru": [
+				"Улица",
+				"ulitsa"
+			]
+		},
+		"e4a7b42294e344f6a97553b96775f32d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Avenida"
+			],
+			"fr": [
+				"Avenue"
+			],
+			"en": [
+				"Avenue"
+			],
+			"cn": [
+				"大道",
+				"dà dào"
+			],
+			"de": [
+				"Allee"
+			],
+			"jp": [
+				"大通り",
+				"おおどおり ōdōri"
+			],
+			"kr": [
+				"대로",
+				"daero"
+			],
+			"ru": [
+				"Авеню",
+				"avenyu"
+			]
+		},
+		"46f62381e5c44b85b0b2ce9a278baa33": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Plaza"
+			],
+			"fr": [
+				"Place"
+			],
+			"en": [
+				"Square",
+				"Plaza"
+			],
+			"cn": [
+				"广场",
+				"guǎng chǎng"
+			],
+			"de": [
+				"Platz"
+			],
+			"jp": [
+				"広場",
+				"ひろば hiroba"
+			],
+			"kr": [
+				"광장",
+				"gwangjang"
+			],
+			"ru": [
+				"Площадь",
+				"ploshchad'"
+			]
+		},
+		"db8058be11d24518aaaf593866fdf118": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Parque"
+			],
+			"fr": [
+				"Parc"
+			],
+			"en": [
+				"Park"
+			],
+			"cn": [
+				"公园",
+				"gōng yuán"
+			],
+			"de": [
+				"Park"
+			],
+			"jp": [
+				"公園",
+				"こうえん kōen"
+			],
+			"kr": [
+				"공원",
+				"gongwon"
+			],
+			"ru": [
+				"Парк",
+				"park"
+			]
+		},
+		"fc0394dd2c8b4c348ada011553a3cd3c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Estación de tren"
+			],
+			"fr": [
+				"Gare"
+			],
+			"en": [
+				"Train station"
+			],
+			"cn": [
+				"火车站",
+				"huǒ chē zhàn"
+			],
+			"de": [
+				"Bahnhof"
+			],
+			"jp": [
+				"駅",
+				"えき eki"
+			],
+			"kr": [
+				"기차역",
+				"gichayeok"
+			],
+			"ru": [
+				"Железнодорожный вокзал",
+				"zheleznodorozhny vokzal"
+			]
+		},
+		"9fb401097a004147838b7f1b96e734fe": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Estación de autobuses"
+			],
+			"fr": [
+				"Gare routière"
+			],
+			"en": [
+				"Bus station"
+			],
+			"cn": [
+				"汽车站",
+				"qì chē zhàn"
+			],
+			"de": [
+				"Busbahnhof"
+			],
+			"jp": [
+				"バス停",
+				"バスてい basutei"
+			],
+			"kr": [
+				"버스 정류장",
+				"beoseu jeonglyujang"
+			],
+			"ru": [
+				"Автовокзал",
+				"avtovokzal"
+			]
+		},
+		"a0206f435cac472085bc387fbd64a0ef": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Metro"
+			],
+			"fr": [
+				"Métro"
+			],
+			"en": [
+				"Subway",
+				"Metro"
+			],
+			"cn": [
+				"地铁",
+				"dì tiě"
+			],
+			"de": [
+				"U-Bahn"
+			],
+			"jp": [
+				"地下鉄",
+				"ちかてつ chikatetsu"
+			],
+			"kr": [
+				"지하철",
+				"jihacheol"
+			],
+			"ru": [
+				"Метро",
+				"metro"
+			]
+		},
+		"8de73b31063e47f9a1ca62cc06afa22d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Aeropuerto"
+			],
+			"fr": [
+				"Aéroport"
+			],
+			"en": [
+				"Airport"
+			],
+			"cn": [
+				"机场",
+				"jī chǎng"
+			],
+			"de": [
+				"Flughafen"
+			],
+			"jp": [
+				"空港",
+				"くうこう kūkō"
+			],
+			"kr": [
+				"공항",
+				"gonghang"
+			],
+			"ru": [
+				"Аэропорт",
+				"aeroport"
+			]
+		},
+		"1b58f259888941a39857c4581044808f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Puente"
+			],
+			"fr": [
+				"Pont"
+			],
+			"en": [
+				"Bridge"
+			],
+			"cn": [
+				"桥",
+				"qiáo"
+			],
+			"de": [
+				"Brücke"
+			],
+			"jp": [
+				"橋",
+				"はし hashi"
+			],
+			"kr": [
+				"다리",
+				"dari"
+			],
+			"ru": [
+				"Мост",
+				"most"
+			]
+		},
+		"6455a2152ff1445e98c3fd83ea63a637": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Hospital"
+			],
+			"fr": [
+				"Hôpital"
+			],
+			"en": [
+				"Hospital"
+			],
+			"cn": [
+				"医院",
+				"yī yuàn"
+			],
+			"de": [
+				"Krankenhaus"
+			],
+			"jp": [
+				"病院",
+				"びょういん byōin"
+			],
+			"kr": [
+				"병원",
+				"byeongwon"
+			],
+			"ru": [
+				"Больница",
+				"bol'nitsa"
+			]
+		},
+		"cce4902558e246c98743370a130ad37a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Escuela"
+			],
+			"fr": [
+				"École"
+			],
+			"en": [
+				"School"
+			],
+			"cn": [
+				"学校",
+				"xué xiào"
+			],
+			"de": [
+				"Schule"
+			],
+			"jp": [
+				"学校",
+				"がっこう gakkou"
+			],
+			"kr": [
+				"학교",
+				"hakgyo"
+			],
+			"ru": [
+				"Школа",
+				"shkola"
+			]
+		},
+		"4098579dd70646dab7e41e657f7750b5": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Universidad"
+			],
+			"fr": [
+				"Université"
+			],
+			"en": [
+				"University"
+			],
+			"cn": [
+				"大学",
+				"dà xué"
+			],
+			"de": [
+				"Universität"
+			],
+			"jp": [
+				"大学",
+				"だいがく daigaku"
+			],
+			"kr": [
+				"대학교",
+				"daehakgyo"
+			],
+			"ru": [
+				"Университет",
+				"universitet"
+			]
+		},
+		"47af1d58c891491094c397803330ab6b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Biblioteca"
+			],
+			"fr": [
+				"Bibliothèque"
+			],
+			"en": [
+				"Library"
+			],
+			"cn": [
+				"图书馆",
+				"tú shū guǎn"
+			],
+			"de": [
+				"Bibliothek"
+			],
+			"jp": [
+				"図書館",
+				"としょかん toshokan"
+			],
+			"kr": [
+				"도서관",
+				"doseogwan"
+			],
+			"ru": [
+				"Библиотека",
+				"biblioteka"
+			]
+		},
+		"5aa08b2894ed4428825edf8afc0f74ec": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Museo"
+			],
+			"fr": [
+				"Musée"
+			],
+			"en": [
+				"Museum"
+			],
+			"cn": [
+				"博物馆",
+				"bó wù guǎn"
+			],
+			"de": [
+				"Museum"
+			],
+			"jp": [
+				"博物館",
+				"はくぶつかん hakubutsukan"
+			],
+			"kr": [
+				"박물관",
+				"bangmulgwan"
+			],
+			"ru": [
+				"Музей",
+				"muzey"
+			]
+		},
+		"fdd89aabb7744e51966dd956884afa4e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Teatro"
+			],
+			"fr": [
+				"Théâtre"
+			],
+			"en": [
+				"Theater"
+			],
+			"cn": [
+				"剧院",
+				"jù yuàn"
+			],
+			"de": [
+				"Theater"
+			],
+			"jp": [
+				"劇場",
+				"げきじょう gekijou"
+			],
+			"kr": [
+				"극장",
+				"geukjang"
+			],
+			"ru": [
+				"Театр",
+				"teatr"
+			]
+		},
+		"c24326dc5d9b44059f4284baf5b4f7f4": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Cine"
+			],
+			"fr": [
+				"Cinéma"
+			],
+			"en": [
+				"Cinema",
+				"Movie theater"
+			],
+			"cn": [
+				"电影院",
+				"diàn yǐng yuàn"
+			],
+			"de": [
+				"Kino"
+			],
+			"jp": [
+				"映画館",
+				"えいがかん eigakan"
+			],
+			"kr": [
+				"영화관",
+				"yeonghwagwan"
+			],
+			"ru": [
+				"Кинотеатр",
+				"kinoteatr"
+			]
+		},
+		"fabd206cab7543efaf6ff3dc7eab8082": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Restaurante"
+			],
+			"fr": [
+				"Restaurant"
+			],
+			"en": [
+				"Restaurant"
+			],
+			"cn": [
+				"餐馆",
+				"cān guǎn"
+			],
+			"de": [
+				"Restaurant"
+			],
+			"jp": [
+				"レストラン",
+				"レストラン resutoran"
+			],
+			"kr": [
+				"식당",
+				"sikdang"
+			],
+			"ru": [
+				"Ресторан",
+				"restoran"
+			]
+		},
+		"6fc264b8918241809f792887018c4fe8": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Hotel"
+			],
+			"fr": [
+				"Hôtel"
+			],
+			"en": [
+				"Hotel"
+			],
+			"cn": [
+				"酒店",
+				"jiǔ diàn"
+			],
+			"de": [
+				"Hotel"
+			],
+			"jp": [
+				"ホテル",
+				"ホテル hoteru"
+			],
+			"kr": [
+				"호텔",
+				"hotel"
+			],
+			"ru": [
+				"Отель",
+				"otel'"
+			]
+		},
+		"47decffd68cf41d5bb5e4930921efa2f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Mercado"
+			],
+			"fr": [
+				"Marché"
+			],
+			"en": [
+				"Market"
+			],
+			"cn": [
+				"市场",
+				"shì chǎng"
+			],
+			"de": [
+				"Markt"
+			],
+			"jp": [
+				"市場",
+				"いちば ichiba"
+			],
+			"kr": [
+				"시장",
+				"sijang"
+			],
+			"ru": [
+				"Рынок",
+				"rynok"
+			]
+		},
+		"10e45ae989034d00a139889168382375": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Supermercado"
+			],
+			"fr": [
+				"Supermarché"
+			],
+			"en": [
+				"Supermarket"
+			],
+			"cn": [
+				"超市",
+				"chāo shì"
+			],
+			"de": [
+				"Supermarkt"
+			],
+			"jp": [
+				"スーパーマーケット",
+				"スーパーマーケット sūpāmāketto"
+			],
+			"kr": [
+				"슈퍼마켓",
+				"syupeomaket"
+			],
+			"ru": [
+				"Супермаркет",
+				"supermarket"
+			]
+		},
+		"690c7d74615a417593977774f17c789e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Tienda"
+			],
+			"fr": [
+				"Magasin"
+			],
+			"en": [
+				"Store",
+				"Shop"
+			],
+			"cn": [
+				"商店",
+				"shāng diàn"
+			],
+			"de": [
+				"Geschäft",
+				"Laden"
+			],
+			"jp": [
+				"店",
+				"みせ mise"
+			],
+			"kr": [
+				"가게",
+				"gage"
+			],
+			"ru": [
+				"Магазин",
+				"magazin"
+			]
+		},
+		"663be3f959134e3e9383b5b818e71628": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Banco"
+			],
+			"fr": [
+				"Banque"
+			],
+			"en": [
+				"Bank"
+			],
+			"cn": [
+				"银行",
+				"yín háng"
+			],
+			"de": [
+				"Bank"
+			],
+			"jp": [
+				"銀行",
+				"ぎんこう ginkou"
+			],
+			"kr": [
+				"은행",
+				"eunhaeng"
+			],
+			"ru": [
+				"Банк",
+				"bank"
+			]
+		}
+	}
 }

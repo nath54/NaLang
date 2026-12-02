@@ -1,324 +1,1054 @@
 {
-    "name": {
-        "es": "Comida",
-        "fr": "Nourriture",
-        "en": "Food",
-        "cn": "食物 (shi wu)",
-        "de": "Essen",
-        "jp": "食べ物 (tabemono)",
-        "kr": "음식 (eumsik)",
-        "ru": "Еда (eda)"
-    },
-    "langs": ["es", "fr", "en", "cn", "de", "jp", "kr", "ru"],
-    "elements": [{
-            "es": ["Pan"],
-            "fr": ["Pain"],
-            "en": ["Bread"],
-            "cn": ["面包", "mian bao"],
-            "de": ["Brot"],
-            "jp": ["パン", "pan"],
-            "kr": ["빵", "ppang"],
-            "ru": ["Хлеб", "khleb"]
-        },
-        {
-            "es": ["Agua"],
-            "fr": ["Eau"],
-            "en": ["Water"],
-            "cn": ["水", "shui"],
-            "de": ["Wasser"],
-            "jp": ["水", "mizu"],
-            "kr": ["물", "mul"],
-            "ru": ["Вода", "voda"]
-        },
-        {
-            "es": ["Leche"],
-            "fr": ["Lait"],
-            "en": ["Milk"],
-            "cn": ["牛奶", "niu nai"],
-            "de": ["Milch"],
-            "jp": ["牛乳", "gyuunyuu"],
-            "kr": ["우유", "uyu"],
-            "ru": ["Молоко", "moloko"]
-        },
-        {
-            "es": ["Carne"],
-            "fr": ["Viande"],
-            "en": ["Meat"],
-            "cn": ["肉", "rou"],
-            "de": ["Fleisch"],
-            "jp": ["肉", "niku"],
-            "kr": ["고기", "gogi"],
-            "ru": ["Мясо", "myaso"]
-        },
-        {
-            "es": ["Pescado"],
-            "fr": ["Poisson"],
-            "en": ["Fish"],
-            "cn": ["鱼", "yu"],
-            "de": ["Fisch"],
-            "jp": ["魚", "sakana"],
-            "kr": ["생선", "saengseon"],
-            "ru": ["Рыба", "ryba"]
-        },
-        {
-            "es": ["Frutas"],
-            "fr": ["Fruits"],
-            "en": ["Fruits"],
-            "cn": ["水果", "shui guo"],
-            "de": ["Früchte"],
-            "jp": ["果物", "kudamono"],
-            "kr": ["과일", "gwail"],
-            "ru": ["Фрукты", "frukty"]
-        },
-        {
-            "es": ["Verduras", "Vegetales"],
-            "fr": ["Légumes"],
-            "en": ["Vegetables"],
-            "cn": ["蔬菜", "shu cai"],
-            "de": ["Gemüse"],
-            "jp": ["野菜", "yasai"],
-            "kr": ["채소", "chaeso"],
-            "ru": ["Овощи", "ovoshchi"]
-        },
-        {
-            "es": ["Manzana"],
-            "fr": ["Pomme"],
-            "en": ["Apple"],
-            "cn": ["苹果", "ping guo"],
-            "de": ["Apfel"],
-            "jp": ["りんご", "ringo"],
-            "kr": ["사과", "sagwa"],
-            "ru": ["Яблоко", "yabloko"]
-        },
-        {
-            "es": ["Plátano", "Banana"],
-            "fr": ["Banane"],
-            "en": ["Banana"],
-            "cn": ["香蕉", "xiang jiao"],
-            "de": ["Banane"],
-            "jp": ["バナナ", "banana"],
-            "kr": ["바나나", "banana"],
-            "ru": ["Банан", "banan"]
-        },
-        {
-            "es": ["Naranja"],
-            "fr": ["Orange"],
-            "en": ["Orange"],
-            "cn": ["橙子", "cheng zi"],
-            "de": ["Orange"],
-            "jp": ["オレンジ", "orenji"],
-            "kr": ["오렌지", "orenji"],
-            "ru": ["Апельсин", "apel'sin"]
-        },
-        {
-            "es": ["Arroz"],
-            "fr": ["Riz"],
-            "en": ["Rice"],
-            "cn": ["米饭", "mi fan"],
-            "de": ["Reis"],
-            "jp": ["ご飯", "gohan"],
-            "kr": ["밥", "bap"],
-            "ru": ["Рис", "ris"]
-        },
-        {
-            "es": ["Huevos"],
-            "fr": ["Œufs"],
-            "en": ["Eggs"],
-            "cn": ["鸡蛋", "ji dan"],
-            "de": ["Eier"],
-            "jp": ["卵", "tamago"],
-            "kr": ["계란", "gyeran"],
-            "ru": ["Яйца", "yaytsa"]
-        },
-        {
-            "es": ["Queso"],
-            "fr": ["Fromage"],
-            "en": ["Cheese"],
-            "cn": ["奶酪", "nai lao"],
-            "de": ["Käse"],
-            "jp": ["チーズ", "chiizu"],
-            "kr": ["치즈", "chijeu"],
-            "ru": ["Сыр", "syr"]
-        },
-        {
-            "es": ["Helado"],
-            "fr": ["Glace"],
-            "en": ["Ice cream"],
-            "cn": ["冰淇淋", "bing qi lin"],
-            "de": ["Eiscreme"],
-            "jp": ["アイスクリーム", "aisukurīmu"],
-            "kr": ["아이스크림", "aiseukeurim"],
-            "ru": ["Мороженое", "morozhenoe"]
-        },
-        {
-            "es": ["Café"],
-            "fr": ["Café"],
-            "en": ["Coffee"],
-            "cn": ["咖啡", "ka fei"],
-            "de": ["Kaffee"],
-            "jp": ["コーヒー", "koohii"],
-            "kr": ["커피", "keopi"],
-            "ru": ["Кофе", "kofe"]
-        },
-        {
-            "es": ["Té"],
-            "fr": ["Thé"],
-            "en": ["Tea"],
-            "cn": ["茶", "cha"],
-            "de": ["Tee"],
-            "jp": ["お茶", "ocha"],
-            "kr": ["차", "cha"],
-            "ru": ["Чай", "chai"]
-        },
-        {
-            "es": ["Pollo"],
-            "fr": ["Poulet"],
-            "en": ["Chicken"],
-            "cn": ["鸡肉", "ji rou"],
-            "de": ["Huhn"],
-            "jp": ["鶏肉", "toriniku"],
-            "kr": ["닭고기", "dalgogi"],
-            "ru": ["Курица", "kuritsa"]
-        },
-        {
-            "es": ["Pasta"],
-            "fr": ["Pâtes"],
-            "en": ["Pasta"],
-            "cn": ["意大利面", "yi da li mian"],
-            "de": ["Nudeln"],
-            "jp": ["パスタ", "pasuta"],
-            "kr": ["파스타", "pasuta"],
-            "ru": ["Макароны", "makarony"]
-        },
-        {
-            "es": ["Sopa"],
-            "fr": ["Soupe"],
-            "en": ["Soup"],
-            "cn": ["汤", "tang"],
-            "de": ["Suppe"],
-            "jp": ["スープ", "suupu"],
-            "kr": ["수프", "supeu"],
-            "ru": ["Суп", "sup"]
-        },
-        {
-            "es": ["Sal"],
-            "fr": ["Sel"],
-            "en": ["Salt"],
-            "cn": ["盐", "yan"],
-            "de": ["Salz"],
-            "jp": ["塩", "shio"],
-            "kr": ["소금", "sogeum"],
-            "ru": ["Соль", "sol'"]
-        },
-        {
-            "es": ["Azúcar"],
-            "fr": ["Sucre"],
-            "en": ["Sugar"],
-            "cn": ["糖", "tang"],
-            "de": ["Zucker"],
-            "jp": ["砂糖", "satou"],
-            "kr": ["설탕", "seoltang"],
-            "ru": ["Сахар", "sakhar"]
-        },
-        {
-            "es": ["Miel"],
-            "fr": ["Miel"],
-            "en": ["Honey"],
-            "cn": ["蜂蜜", "feng mi"],
-            "de": ["Honig"],
-            "jp": ["蜂蜜", "hachi mitsu"],
-            "kr": ["꿀", "kkul"],
-            "ru": ["Мёд", "myod"]
-        },
-        {
-            "es": ["Pimienta"],
-            "fr": ["Poivre"],
-            "en": ["Pepper"],
-            "cn": ["胡椒", "hu jiao"],
-            "de": ["Pfeffer"],
-            "jp": ["胡椒", "koshou"],
-            "kr": ["후추", "huchu"],
-            "ru": ["Перец", "perets"]
-        },
-        {
-            "es": ["Aceite"],
-            "fr": ["Huile"],
-            "en": ["Oil"],
-            "cn": ["油", "you"],
-            "de": ["Öl"],
-            "jp": ["油", "abura"],
-            "kr": ["기름", "gireum"],
-            "ru": ["Масло", "maslo"]
-        },
-        {
-            "es": ["Caramelo"],
-            "fr": ["Bonbon"],
-            "en": ["Candy"],
-            "cn": ["糖果", "tang guo"],
-            "de": ["Süßigkeit"],
-            "jp": ["飴", "ame"],
-            "kr": ["사탕", "satang"],
-            "ru": ["Конфета", "konfeta"]
-        },
-        {
-            "es": ["Bollo", "Pastel"],
-            "fr": ["Gâteau"],
-            "en": ["Cake"],
-            "cn": ["蛋糕", "dan gao"],
-            "de": ["Kuchen"],
-            "jp": ["ケーキ", "keeki"],
-            "kr": ["케이크", "keikeu"],
-            "ru": ["Торт", "tort"]
-        },
-        {
-            "es": ["Jugo", "Zumo"],
-            "fr": ["Jus"],
-            "en": ["Juice"],
-            "cn": ["果汁", "guo zhi"],
-            "de": ["Saft"],
-            "jp": ["ジュース", "juusu"],
-            "kr": ["주스", "juseu"],
-            "ru": ["Сок", "sok"]
-        },
-        {
-            "es": ["Ensalada"],
-            "fr": ["Salade"],
-            "en": ["Salad"],
-            "cn": ["沙拉", "sha la"],
-            "de": ["Salat"],
-            "jp": ["サラダ", "sarada"],
-            "kr": ["샐러드", "saelleodeu"],
-            "ru": ["Салат", "salat"]
-        },
-        {
-            "es": ["Yogur"],
-            "fr": ["Yaourt"],
-            "en": ["Yogurt"],
-            "cn": ["酸奶", "suan nai"],
-            "de": ["Joghurt"],
-            "jp": ["ヨーグルト", "yooguruto"],
-            "kr": ["요거트", "yogeoteu"],
-            "ru": ["Йогурт", "yogurt"]
-        },
-        {
-            "es": ["Patatas fritas"],
-            "fr": ["Frites"],
-            "en": ["French fries", "Chips"],
-            "cn": ["薯条", "shu tiao"],
-            "de": ["Pommes frites"],
-            "jp": ["フライドポテト", "furaido poteto"],
-            "kr": ["감자튀김", "gamja twigim"],
-            "ru": ["Картофель фри", "kartofel' fri"]
-        },
-        {
-            "es": ["Mantequilla"],
-            "fr": ["Beurre"],
-            "en": ["Butter"],
-            "cn": ["黄油", "huang you"],
-            "de": ["Butter"],
-            "jp": ["バター", "bataa"],
-            "kr": ["버터", "beoteo"],
-            "ru": ["Масло", "maslo"]
-        }
-    ]
+	"schema": 2,
+	"id": "vocabulaire_de_la_nourriture",
+	"name": {
+		"es": "Comida",
+		"fr": "Nourriture",
+		"en": "Food",
+		"cn": "食物 (shi wu)",
+		"de": "Essen",
+		"jp": "食べ物 (tabemono)",
+		"kr": "음식 (eumsik)",
+		"ru": "Еда (eda)"
+	},
+	"langs": [
+		"es",
+		"fr",
+		"en",
+		"cn",
+		"de",
+		"jp",
+		"kr",
+		"ru"
+	],
+	"elements": {
+		"dbbd23ef615f466db3f46f7123beac5f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Pan"
+			],
+			"fr": [
+				"Pain"
+			],
+			"en": [
+				"Bread"
+			],
+			"cn": [
+				"面包",
+				"mian bao"
+			],
+			"de": [
+				"Brot"
+			],
+			"jp": [
+				"パン",
+				"pan"
+			],
+			"kr": [
+				"빵",
+				"ppang"
+			],
+			"ru": [
+				"Хлеб",
+				"khleb"
+			]
+		},
+		"c5d537b961cc4fdaa099dddf1ee2b671": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Agua"
+			],
+			"fr": [
+				"Eau"
+			],
+			"en": [
+				"Water"
+			],
+			"cn": [
+				"水",
+				"shui"
+			],
+			"de": [
+				"Wasser"
+			],
+			"jp": [
+				"水",
+				"mizu"
+			],
+			"kr": [
+				"물",
+				"mul"
+			],
+			"ru": [
+				"Вода",
+				"voda"
+			]
+		},
+		"7fd49e55eb8d44b4991e0df90fdccc23": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Leche"
+			],
+			"fr": [
+				"Lait"
+			],
+			"en": [
+				"Milk"
+			],
+			"cn": [
+				"牛奶",
+				"niu nai"
+			],
+			"de": [
+				"Milch"
+			],
+			"jp": [
+				"牛乳",
+				"gyuunyuu"
+			],
+			"kr": [
+				"우유",
+				"uyu"
+			],
+			"ru": [
+				"Молоко",
+				"moloko"
+			]
+		},
+		"e933fac4dd664ff8a0a3c64e794f1885": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Carne"
+			],
+			"fr": [
+				"Viande"
+			],
+			"en": [
+				"Meat"
+			],
+			"cn": [
+				"肉",
+				"rou"
+			],
+			"de": [
+				"Fleisch"
+			],
+			"jp": [
+				"肉",
+				"niku"
+			],
+			"kr": [
+				"고기",
+				"gogi"
+			],
+			"ru": [
+				"Мясо",
+				"myaso"
+			]
+		},
+		"9581c7bd25db4979a3f247c33d34708c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Pescado"
+			],
+			"fr": [
+				"Poisson"
+			],
+			"en": [
+				"Fish"
+			],
+			"cn": [
+				"鱼",
+				"yu"
+			],
+			"de": [
+				"Fisch"
+			],
+			"jp": [
+				"魚",
+				"sakana"
+			],
+			"kr": [
+				"생선",
+				"saengseon"
+			],
+			"ru": [
+				"Рыба",
+				"ryba"
+			]
+		},
+		"a979f1f9cfa5423191dc9a9ca96dee67": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Frutas"
+			],
+			"fr": [
+				"Fruits"
+			],
+			"en": [
+				"Fruits"
+			],
+			"cn": [
+				"水果",
+				"shui guo"
+			],
+			"de": [
+				"Früchte"
+			],
+			"jp": [
+				"果物",
+				"kudamono"
+			],
+			"kr": [
+				"과일",
+				"gwail"
+			],
+			"ru": [
+				"Фрукты",
+				"frukty"
+			]
+		},
+		"043ff5156c4d4c0baf4bd6b04895699a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Verduras",
+				"Vegetales"
+			],
+			"fr": [
+				"Légumes"
+			],
+			"en": [
+				"Vegetables"
+			],
+			"cn": [
+				"蔬菜",
+				"shu cai"
+			],
+			"de": [
+				"Gemüse"
+			],
+			"jp": [
+				"野菜",
+				"yasai"
+			],
+			"kr": [
+				"채소",
+				"chaeso"
+			],
+			"ru": [
+				"Овощи",
+				"ovoshchi"
+			]
+		},
+		"d922985c379c44f58d1c8d2c5fa4704b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Manzana"
+			],
+			"fr": [
+				"Pomme"
+			],
+			"en": [
+				"Apple"
+			],
+			"cn": [
+				"苹果",
+				"ping guo"
+			],
+			"de": [
+				"Apfel"
+			],
+			"jp": [
+				"りんご",
+				"ringo"
+			],
+			"kr": [
+				"사과",
+				"sagwa"
+			],
+			"ru": [
+				"Яблоко",
+				"yabloko"
+			]
+		},
+		"5f3a389188b24c66b375a898cc680395": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Plátano",
+				"Banana"
+			],
+			"fr": [
+				"Banane"
+			],
+			"en": [
+				"Banana"
+			],
+			"cn": [
+				"香蕉",
+				"xiang jiao"
+			],
+			"de": [
+				"Banane"
+			],
+			"jp": [
+				"バナナ",
+				"banana"
+			],
+			"kr": [
+				"바나나",
+				"banana"
+			],
+			"ru": [
+				"Банан",
+				"banan"
+			]
+		},
+		"3ac4813d03fb47cc90ed247ee61264c4": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Naranja"
+			],
+			"fr": [
+				"Orange"
+			],
+			"en": [
+				"Orange"
+			],
+			"cn": [
+				"橙子",
+				"cheng zi"
+			],
+			"de": [
+				"Orange"
+			],
+			"jp": [
+				"オレンジ",
+				"orenji"
+			],
+			"kr": [
+				"오렌지",
+				"orenji"
+			],
+			"ru": [
+				"Апельсин",
+				"apel'sin"
+			]
+		},
+		"29c22d37158248b282bf48ddf7f80641": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Arroz"
+			],
+			"fr": [
+				"Riz"
+			],
+			"en": [
+				"Rice"
+			],
+			"cn": [
+				"米饭",
+				"mi fan"
+			],
+			"de": [
+				"Reis"
+			],
+			"jp": [
+				"ご飯",
+				"gohan"
+			],
+			"kr": [
+				"밥",
+				"bap"
+			],
+			"ru": [
+				"Рис",
+				"ris"
+			]
+		},
+		"b885d005a7244c77be20de4bc2e11f73": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Huevos"
+			],
+			"fr": [
+				"Œufs"
+			],
+			"en": [
+				"Eggs"
+			],
+			"cn": [
+				"鸡蛋",
+				"ji dan"
+			],
+			"de": [
+				"Eier"
+			],
+			"jp": [
+				"卵",
+				"tamago"
+			],
+			"kr": [
+				"계란",
+				"gyeran"
+			],
+			"ru": [
+				"Яйца",
+				"yaytsa"
+			]
+		},
+		"e4599a734e184176937b56cbad66e265": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Queso"
+			],
+			"fr": [
+				"Fromage"
+			],
+			"en": [
+				"Cheese"
+			],
+			"cn": [
+				"奶酪",
+				"nai lao"
+			],
+			"de": [
+				"Käse"
+			],
+			"jp": [
+				"チーズ",
+				"chiizu"
+			],
+			"kr": [
+				"치즈",
+				"chijeu"
+			],
+			"ru": [
+				"Сыр",
+				"syr"
+			]
+		},
+		"1025b8fc2cb145cf984d83421ecbef4f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Helado"
+			],
+			"fr": [
+				"Glace"
+			],
+			"en": [
+				"Ice cream"
+			],
+			"cn": [
+				"冰淇淋",
+				"bing qi lin"
+			],
+			"de": [
+				"Eiscreme"
+			],
+			"jp": [
+				"アイスクリーム",
+				"aisukurīmu"
+			],
+			"kr": [
+				"아이스크림",
+				"aiseukeurim"
+			],
+			"ru": [
+				"Мороженое",
+				"morozhenoe"
+			]
+		},
+		"1c39ec19e23f42b3a8e36c6c31bc075c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Café"
+			],
+			"fr": [
+				"Café"
+			],
+			"en": [
+				"Coffee"
+			],
+			"cn": [
+				"咖啡",
+				"ka fei"
+			],
+			"de": [
+				"Kaffee"
+			],
+			"jp": [
+				"コーヒー",
+				"koohii"
+			],
+			"kr": [
+				"커피",
+				"keopi"
+			],
+			"ru": [
+				"Кофе",
+				"kofe"
+			]
+		},
+		"162df8adfd9543f4a7b6ccbf8021c117": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Té"
+			],
+			"fr": [
+				"Thé"
+			],
+			"en": [
+				"Tea"
+			],
+			"cn": [
+				"茶",
+				"cha"
+			],
+			"de": [
+				"Tee"
+			],
+			"jp": [
+				"お茶",
+				"ocha"
+			],
+			"kr": [
+				"차",
+				"cha"
+			],
+			"ru": [
+				"Чай",
+				"chai"
+			]
+		},
+		"f8d48c6e0e404d66a9808a7e81d7f929": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Pollo"
+			],
+			"fr": [
+				"Poulet"
+			],
+			"en": [
+				"Chicken"
+			],
+			"cn": [
+				"鸡肉",
+				"ji rou"
+			],
+			"de": [
+				"Huhn"
+			],
+			"jp": [
+				"鶏肉",
+				"toriniku"
+			],
+			"kr": [
+				"닭고기",
+				"dalgogi"
+			],
+			"ru": [
+				"Курица",
+				"kuritsa"
+			]
+		},
+		"8cf41aa1932d4a3584f1c3ff331ab5cd": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Pasta"
+			],
+			"fr": [
+				"Pâtes"
+			],
+			"en": [
+				"Pasta"
+			],
+			"cn": [
+				"意大利面",
+				"yi da li mian"
+			],
+			"de": [
+				"Nudeln"
+			],
+			"jp": [
+				"パスタ",
+				"pasuta"
+			],
+			"kr": [
+				"파스타",
+				"pasuta"
+			],
+			"ru": [
+				"Макароны",
+				"makarony"
+			]
+		},
+		"b8cdc2e39c8a4495a229cbed2e0d9078": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Sopa"
+			],
+			"fr": [
+				"Soupe"
+			],
+			"en": [
+				"Soup"
+			],
+			"cn": [
+				"汤",
+				"tang"
+			],
+			"de": [
+				"Suppe"
+			],
+			"jp": [
+				"スープ",
+				"suupu"
+			],
+			"kr": [
+				"수프",
+				"supeu"
+			],
+			"ru": [
+				"Суп",
+				"sup"
+			]
+		},
+		"5ae7835d27ed400499bbc4d047fc1323": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Sal"
+			],
+			"fr": [
+				"Sel"
+			],
+			"en": [
+				"Salt"
+			],
+			"cn": [
+				"盐",
+				"yan"
+			],
+			"de": [
+				"Salz"
+			],
+			"jp": [
+				"塩",
+				"shio"
+			],
+			"kr": [
+				"소금",
+				"sogeum"
+			],
+			"ru": [
+				"Соль",
+				"sol'"
+			]
+		},
+		"0087f54c7128405ab861cf4aa1b09d26": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Azúcar"
+			],
+			"fr": [
+				"Sucre"
+			],
+			"en": [
+				"Sugar"
+			],
+			"cn": [
+				"糖",
+				"tang"
+			],
+			"de": [
+				"Zucker"
+			],
+			"jp": [
+				"砂糖",
+				"satou"
+			],
+			"kr": [
+				"설탕",
+				"seoltang"
+			],
+			"ru": [
+				"Сахар",
+				"sakhar"
+			]
+		},
+		"8dc16437cacc49f8a8903198ddad7525": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Miel"
+			],
+			"fr": [
+				"Miel"
+			],
+			"en": [
+				"Honey"
+			],
+			"cn": [
+				"蜂蜜",
+				"feng mi"
+			],
+			"de": [
+				"Honig"
+			],
+			"jp": [
+				"蜂蜜",
+				"hachi mitsu"
+			],
+			"kr": [
+				"꿀",
+				"kkul"
+			],
+			"ru": [
+				"Мёд",
+				"myod"
+			]
+		},
+		"19333fc2b00b41cd8cd369f2656d19a3": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Pimienta"
+			],
+			"fr": [
+				"Poivre"
+			],
+			"en": [
+				"Pepper"
+			],
+			"cn": [
+				"胡椒",
+				"hu jiao"
+			],
+			"de": [
+				"Pfeffer"
+			],
+			"jp": [
+				"胡椒",
+				"koshou"
+			],
+			"kr": [
+				"후추",
+				"huchu"
+			],
+			"ru": [
+				"Перец",
+				"perets"
+			]
+		},
+		"61541a63f92f4a4896953478b5eb3240": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Aceite"
+			],
+			"fr": [
+				"Huile"
+			],
+			"en": [
+				"Oil"
+			],
+			"cn": [
+				"油",
+				"you"
+			],
+			"de": [
+				"Öl"
+			],
+			"jp": [
+				"油",
+				"abura"
+			],
+			"kr": [
+				"기름",
+				"gireum"
+			],
+			"ru": [
+				"Масло",
+				"maslo"
+			]
+		},
+		"a1e1f5e90c0a4e7080ce8cca9e9a2b0d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Caramelo"
+			],
+			"fr": [
+				"Bonbon"
+			],
+			"en": [
+				"Candy"
+			],
+			"cn": [
+				"糖果",
+				"tang guo"
+			],
+			"de": [
+				"Süßigkeit"
+			],
+			"jp": [
+				"飴",
+				"ame"
+			],
+			"kr": [
+				"사탕",
+				"satang"
+			],
+			"ru": [
+				"Конфета",
+				"konfeta"
+			]
+		},
+		"07a95dd295a0469ba37f032593e0077f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Bollo",
+				"Pastel"
+			],
+			"fr": [
+				"Gâteau"
+			],
+			"en": [
+				"Cake"
+			],
+			"cn": [
+				"蛋糕",
+				"dan gao"
+			],
+			"de": [
+				"Kuchen"
+			],
+			"jp": [
+				"ケーキ",
+				"keeki"
+			],
+			"kr": [
+				"케이크",
+				"keikeu"
+			],
+			"ru": [
+				"Торт",
+				"tort"
+			]
+		},
+		"836a6a974ef8431eb4c16dcf83c2e87d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Jugo",
+				"Zumo"
+			],
+			"fr": [
+				"Jus"
+			],
+			"en": [
+				"Juice"
+			],
+			"cn": [
+				"果汁",
+				"guo zhi"
+			],
+			"de": [
+				"Saft"
+			],
+			"jp": [
+				"ジュース",
+				"juusu"
+			],
+			"kr": [
+				"주스",
+				"juseu"
+			],
+			"ru": [
+				"Сок",
+				"sok"
+			]
+		},
+		"b583cfed01d64f369740e370873b24af": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Ensalada"
+			],
+			"fr": [
+				"Salade"
+			],
+			"en": [
+				"Salad"
+			],
+			"cn": [
+				"沙拉",
+				"sha la"
+			],
+			"de": [
+				"Salat"
+			],
+			"jp": [
+				"サラダ",
+				"sarada"
+			],
+			"kr": [
+				"샐러드",
+				"saelleodeu"
+			],
+			"ru": [
+				"Салат",
+				"salat"
+			]
+		},
+		"d0c002a92a364636a0c8ed1678110d2a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Yogur"
+			],
+			"fr": [
+				"Yaourt"
+			],
+			"en": [
+				"Yogurt"
+			],
+			"cn": [
+				"酸奶",
+				"suan nai"
+			],
+			"de": [
+				"Joghurt"
+			],
+			"jp": [
+				"ヨーグルト",
+				"yooguruto"
+			],
+			"kr": [
+				"요거트",
+				"yogeoteu"
+			],
+			"ru": [
+				"Йогурт",
+				"yogurt"
+			]
+		},
+		"4d258c6150bb4f5d8e908c127bc9deba": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Patatas fritas"
+			],
+			"fr": [
+				"Frites"
+			],
+			"en": [
+				"French fries",
+				"Chips"
+			],
+			"cn": [
+				"薯条",
+				"shu tiao"
+			],
+			"de": [
+				"Pommes frites"
+			],
+			"jp": [
+				"フライドポテト",
+				"furaido poteto"
+			],
+			"kr": [
+				"감자튀김",
+				"gamja twigim"
+			],
+			"ru": [
+				"Картофель фри",
+				"kartofel' fri"
+			]
+		},
+		"15509fe62d2d4bbab3c5963d9bf7dad3": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Mantequilla"
+			],
+			"fr": [
+				"Beurre"
+			],
+			"en": [
+				"Butter"
+			],
+			"cn": [
+				"黄油",
+				"huang you"
+			],
+			"de": [
+				"Butter"
+			],
+			"jp": [
+				"バター",
+				"bataa"
+			],
+			"kr": [
+				"버터",
+				"beoteo"
+			],
+			"ru": [
+				"Масло",
+				"maslo"
+			]
+		}
+	}
 }

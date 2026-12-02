@@ -31,7 +31,7 @@ func init_quiz_turn() -> bool:
 	#
 	Global.current_quiz_element = Lib.select_quiz_next_question();
 	#
-	if Global.current_quiz_element == -1:
+	if Global.current_quiz_element == "":
 		get_tree().change_scene_to_file("res://pages/menu_principal/Quiz/Quiz_result.tscn");
 		return false;
 	#
@@ -65,7 +65,7 @@ func next_stage_quiz() -> void:
 			%Label_Reponse.text = "La traduction de %s (%s) en (%s) est : %s" % [txt_src, Global.current_lang_src, Global.current_lang_dst, txt_dst];
 		else:
 			# Calcul du score
-			for sol in Global.quiz_all_elements[Global.current_quiz_element][Global.current_lang_dst]:
+			for sol in Global.quiz_all_elements[Global.current_quiz_element][Global.current_lang_src]:
 				var sol_score: float = 1.0 - Lib.normalized_levenshtein_distance(user_input_traited, Lib.traite_txt(sol));
 				if sol_score > score:
 					score = sol_score;

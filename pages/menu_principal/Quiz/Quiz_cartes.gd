@@ -32,7 +32,7 @@ func init_quiz_turn() -> bool:
 	#
 	Global.current_quiz_element = Lib.select_quiz_next_question();
 	#
-	if Global.current_quiz_element == -1:
+	if Global.current_quiz_element == "":
 		get_tree().change_scene_to_file("res://pages/menu_principal/Quiz/Quiz_result.tscn");
 		return false;
 	#

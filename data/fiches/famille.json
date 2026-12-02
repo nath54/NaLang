@@ -1,4 +1,6 @@
 {
+	"schema": 2,
+	"id": "famille",
 	"name": {
 		"es": "La familia",
 		"fr": "La famille",
@@ -9,536 +11,1802 @@
 		"kr": "가족 (gajok)",
 		"ru": "Семья (sem'ya)"
 	},
-	"langs": ["es", "fr", "en", "cn", "de", "jp", "kr", "ru"],
-	"elements": [{
-			"es": ["La familia"],
-			"fr": ["La famille"],
-			"en": ["Family"],
-			"cn": ["家庭", "jiā tíng"],
-			"de": ["Familie"],
-			"jp": ["家族", "kazoku"],
-			"kr": ["가족", "gajok"],
-			"ru": ["Семья", "sem'ya"]
+	"langs": [
+		"es",
+		"fr",
+		"en",
+		"cn",
+		"de",
+		"jp",
+		"kr",
+		"ru"
+	],
+	"elements": {
+		"166491dc665e47ca85e474857bd7be58": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"La familia"
+			],
+			"fr": [
+				"La famille"
+			],
+			"en": [
+				"Family"
+			],
+			"cn": [
+				"家庭",
+				"jiā tíng"
+			],
+			"de": [
+				"Familie"
+			],
+			"jp": [
+				"家族",
+				"kazoku"
+			],
+			"kr": [
+				"가족",
+				"gajok"
+			],
+			"ru": [
+				"Семья",
+				"sem'ya"
+			]
 		},
-		{
-			"es": ["Familiares y parientes"],
-			"fr": ["Parents proches et éloignés"],
-			"en": ["Relatives"],
-			"cn": ["亲戚", "qīn qi"],
-			"de": ["Verwandte"],
-			"jp": ["親戚", "shinseki"],
-			"kr": ["친척", "chincheok"],
-			"ru": ["Родственники", "rodstvenniki"]
+		"ae62462e47e84490ab092feee90e476c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Familiares y parientes"
+			],
+			"fr": [
+				"Parents proches et éloignés"
+			],
+			"en": [
+				"Relatives"
+			],
+			"cn": [
+				"亲戚",
+				"qīn qi"
+			],
+			"de": [
+				"Verwandte"
+			],
+			"jp": [
+				"親戚",
+				"shinseki"
+			],
+			"kr": [
+				"친척",
+				"chincheok"
+			],
+			"ru": [
+				"Родственники",
+				"rodstvenniki"
+			]
 		},
-		{
-			"es": ["La genealogía"],
-			"fr": ["La généalogie"],
-			"en": ["Genealogy"],
-			"cn": ["家谱", "jiā pǔ"],
-			"de": ["Genealogie"],
-			"jp": ["系譜", "keifu"],
-			"kr": ["족보", "jokbo"],
-			"ru": ["Генеалогия", "genealogiia"]
+		"90fddcd277bc46c0bac200194bbe3a8d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"La genealogía"
+			],
+			"fr": [
+				"La généalogie"
+			],
+			"en": [
+				"Genealogy"
+			],
+			"cn": [
+				"家谱",
+				"jiā pǔ"
+			],
+			"de": [
+				"Genealogie"
+			],
+			"jp": [
+				"系譜",
+				"keifu"
+			],
+			"kr": [
+				"족보",
+				"jokbo"
+			],
+			"ru": [
+				"Генеалогия",
+				"genealogiia"
+			]
 		},
-		{
-			"es": ["Los parientes"],
-			"fr": ["Les membres de la famille"],
-			"en": ["Family members"],
-			"cn": ["家人", "jiā rén"],
-			"de": ["Familienmitglieder"],
-			"jp": ["家族のメンバー", "kazoku no menbaa"],
-			"kr": ["가족 구성원", "gajok guseongwon"],
-			"ru": ["Члены семьи", "chleny sem'i"]
+		"b8a1e080a0f94d4dbd2205d8c43062a7": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Los parientes"
+			],
+			"fr": [
+				"Les membres de la famille"
+			],
+			"en": [
+				"Family members"
+			],
+			"cn": [
+				"家人",
+				"jiā rén"
+			],
+			"de": [
+				"Familienmitglieder"
+			],
+			"jp": [
+				"家族のメンバー",
+				"kazoku no menbaa"
+			],
+			"kr": [
+				"가족 구성원",
+				"gajok guseongwon"
+			],
+			"ru": [
+				"Члены семьи",
+				"chleny sem'i"
+			]
 		},
-		{
-			"es": ["El parentesco"],
-			"fr": ["Le lien de parenté"],
-			"en": ["Kinship"],
-			"cn": ["亲属关系", "qīn shǔ guān xì"],
-			"de": ["Verwandtschaftsverhältnis"],
-			"jp": ["親族関係", "shinzoku kankei"],
-			"kr": ["친족 관계", "chincheok gwangye"],
-			"ru": ["Родство", "rodstvo"]
+		"0d85649e32934bb9b43974abbbf00e66": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El parentesco"
+			],
+			"fr": [
+				"Le lien de parenté"
+			],
+			"en": [
+				"Kinship"
+			],
+			"cn": [
+				"亲属关系",
+				"qīn shǔ guān xì"
+			],
+			"de": [
+				"Verwandtschaftsverhältnis"
+			],
+			"jp": [
+				"親族関係",
+				"shinzoku kankei"
+			],
+			"kr": [
+				"친족 관계",
+				"chincheok gwangye"
+			],
+			"ru": [
+				"Родство",
+				"rodstvo"
+			]
 		},
-		{
-			"es": ["Un matrimonio"],
-			"fr": ["Un couple marié"],
-			"en": ["Married couple"],
-			"cn": ["已婚夫妇", "yǐ hūn fū fù"],
-			"de": ["Ehepaar"],
-			"jp": ["結婚したカップル", "kekkon shita kappuru"],
-			"kr": ["기혼 부부", "gihon bubu"],
-			"ru": ["Супружеская пара", "supruzheskaia para"]
+		"52b0a87ab87b49a99230a3ea9e25019a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Un matrimonio"
+			],
+			"fr": [
+				"Un couple marié"
+			],
+			"en": [
+				"Married couple"
+			],
+			"cn": [
+				"已婚夫妇",
+				"yǐ hūn fū fù"
+			],
+			"de": [
+				"Ehepaar"
+			],
+			"jp": [
+				"結婚したカップル",
+				"kekkon shita kappuru"
+			],
+			"kr": [
+				"기혼 부부",
+				"gihon bubu"
+			],
+			"ru": [
+				"Супружеская пара",
+				"supruzheskaia para"
+			]
 		},
-		{
-			"es": ["Una pareja"],
-			"fr": ["Un couple"],
-			"en": ["A couple"],
-			"cn": ["一对", "yī duì"],
-			"de": ["Ein Paar"],
-			"jp": ["カップル", "kappuru"],
-			"kr": ["커플", "keopeul"],
-			"ru": ["Пара", "para"]
+		"7889f0e2b5b748d9a1990e8e0e29396e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Una pareja"
+			],
+			"fr": [
+				"Un couple"
+			],
+			"en": [
+				"A couple"
+			],
+			"cn": [
+				"一对",
+				"yī duì"
+			],
+			"de": [
+				"Ein Paar"
+			],
+			"jp": [
+				"カップル",
+				"kappuru"
+			],
+			"kr": [
+				"커플",
+				"keopeul"
+			],
+			"ru": [
+				"Пара",
+				"para"
+			]
 		},
-		{
-			"es": ["Fundar una familia"],
-			"fr": ["Fonder une famille"],
-			"en": ["To start a family"],
-			"cn": ["建立一个家庭", "jiàn lì yī gè jiā tíng"],
-			"de": ["Eine Familie gründen"],
-			"jp": ["家庭を築く", "katei o kizuku"],
-			"kr": ["가정을 꾸리다", "gajeong-eul kkulida"],
-			"ru": ["Создать семью", "sozdat' sem'yu"]
+		"afcc4cf098b743efa21024f6c3c5ebb7": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Fundar una familia"
+			],
+			"fr": [
+				"Fonder une famille"
+			],
+			"en": [
+				"To start a family"
+			],
+			"cn": [
+				"建立一个家庭",
+				"jiàn lì yī gè jiā tíng"
+			],
+			"de": [
+				"Eine Familie gründen"
+			],
+			"jp": [
+				"家庭を築く",
+				"katei o kizuku"
+			],
+			"kr": [
+				"가정을 꾸리다",
+				"gajeong-eul kkulida"
+			],
+			"ru": [
+				"Создать семью",
+				"sozdat' sem'yu"
+			]
 		},
-		{
-			"es": ["Los padres"],
-			"fr": ["Les parents"],
-			"en": ["Parents"],
-			"cn": ["父母", "fù mǔ"],
-			"de": ["Eltern"],
-			"jp": ["両親", "ryōshin"],
-			"kr": ["부모", "bumo"],
-			"ru": ["Родители", "roditeli"]
+		"0f182b45f3884298bd7ccdd42510aed9": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Los padres"
+			],
+			"fr": [
+				"Les parents"
+			],
+			"en": [
+				"Parents"
+			],
+			"cn": [
+				"父母",
+				"fù mǔ"
+			],
+			"de": [
+				"Eltern"
+			],
+			"jp": [
+				"両親",
+				"ryōshin"
+			],
+			"kr": [
+				"부모",
+				"bumo"
+			],
+			"ru": [
+				"Родители",
+				"roditeli"
+			]
 		},
-		{
-			"es": ["El padre"],
-			"fr": ["Le père"],
-			"en": ["Father"],
-			"cn": ["父亲", "fù qīn"],
-			"de": ["Vater"],
-			"jp": ["父", "chichi"],
-			"kr": ["아버지", "abeoji"],
-			"ru": ["Отец", "otets"]
+		"61e199963e5c4915831f30357b040a4b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El padre"
+			],
+			"fr": [
+				"Le père"
+			],
+			"en": [
+				"Father"
+			],
+			"cn": [
+				"父亲",
+				"fù qīn"
+			],
+			"de": [
+				"Vater"
+			],
+			"jp": [
+				"父",
+				"chichi"
+			],
+			"kr": [
+				"아버지",
+				"abeoji"
+			],
+			"ru": [
+				"Отец",
+				"otets"
+			]
 		},
-		{
-			"es": ["La madre"],
-			"fr": ["La mère"],
-			"en": ["Mother"],
-			"cn": ["母亲", "mǔ qīn"],
-			"de": ["Mutter"],
-			"jp": ["母", "haha"],
-			"kr": ["어머니", "eomeoni"],
-			"ru": ["Мать", "mat'"]
+		"45cbf822e04d4d97b012545fc3593d0c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"La madre"
+			],
+			"fr": [
+				"La mère"
+			],
+			"en": [
+				"Mother"
+			],
+			"cn": [
+				"母亲",
+				"mǔ qīn"
+			],
+			"de": [
+				"Mutter"
+			],
+			"jp": [
+				"母",
+				"haha"
+			],
+			"kr": [
+				"어머니",
+				"eomeoni"
+			],
+			"ru": [
+				"Мать",
+				"mat'"
+			]
 		},
-		{
-			"es": ["Los papás"],
-			"fr": ["Le papa et la maman"],
-			"en": ["Mom and Dad"],
-			"cn": ["父母", "fù mǔ"],
-			"de": ["Mama und Papa"],
-			"jp": ["お父さんとお母さん", "otōsan to okāsan"],
-			"kr": ["엄마와 아빠", "eomma wa appa"],
-			"ru": ["Мама и папа", "mama i papa"]
+		"5c1e5861593f4027ad51481e11ef4982": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Los papás"
+			],
+			"fr": [
+				"Le papa et la maman"
+			],
+			"en": [
+				"Mom and Dad"
+			],
+			"cn": [
+				"父母",
+				"fù mǔ"
+			],
+			"de": [
+				"Mama und Papa"
+			],
+			"jp": [
+				"お父さんとお母さん",
+				"otōsan to okāsan"
+			],
+			"kr": [
+				"엄마와 아빠",
+				"eomma wa appa"
+			],
+			"ru": [
+				"Мама и папа",
+				"mama i papa"
+			]
 		},
-		{
-			"es": ["El papá"],
-			"fr": ["Le papa"],
-			"en": ["Dad"],
-			"cn": ["爸爸", "bà bà"],
-			"de": ["Papa"],
-			"jp": ["お父さん", "otōsan"],
-			"kr": ["아빠", "appa"],
-			"ru": ["Папа", "papa"]
+		"741ff4a621c8478fab03e97ebc59202f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El papá"
+			],
+			"fr": [
+				"Le papa"
+			],
+			"en": [
+				"Dad"
+			],
+			"cn": [
+				"爸爸",
+				"bà bà"
+			],
+			"de": [
+				"Papa"
+			],
+			"jp": [
+				"お父さん",
+				"otōsan"
+			],
+			"kr": [
+				"아빠",
+				"appa"
+			],
+			"ru": [
+				"Папа",
+				"papa"
+			]
 		},
-		{
-			"es": ["La mamá"],
-			"fr": ["La maman"],
-			"en": ["Mom"],
-			"cn": ["妈妈", "mā mā"],
-			"de": ["Mama"],
-			"jp": ["お母さん", "okāsan"],
-			"kr": ["엄마", "eomma"],
-			"ru": ["Мама", "mama"]
+		"a46b98d9181a4611b662a168d7ff5734": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"La mamá"
+			],
+			"fr": [
+				"La maman"
+			],
+			"en": [
+				"Mom"
+			],
+			"cn": [
+				"妈妈",
+				"mā mā"
+			],
+			"de": [
+				"Mama"
+			],
+			"jp": [
+				"お母さん",
+				"okāsan"
+			],
+			"kr": [
+				"엄마",
+				"eomma"
+			],
+			"ru": [
+				"Мама",
+				"mama"
+			]
 		},
-		{
-			"es": ["Los hijos"],
-			"fr": ["Les enfants"],
-			"en": ["Children"],
-			"cn": ["孩子", "hái zi"],
-			"de": ["Kinder"],
-			"jp": ["子供", "kodomo"],
-			"kr": ["자녀", "janyeo"],
-			"ru": ["Дети", "deti"]
+		"facdb62a9cf24411baf3ca34c194e0a2": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Los hijos"
+			],
+			"fr": [
+				"Les enfants"
+			],
+			"en": [
+				"Children"
+			],
+			"cn": [
+				"孩子",
+				"hái zi"
+			],
+			"de": [
+				"Kinder"
+			],
+			"jp": [
+				"子供",
+				"kodomo"
+			],
+			"kr": [
+				"자녀",
+				"janyeo"
+			],
+			"ru": [
+				"Дети",
+				"deti"
+			]
 		},
-		{
-			"es": ["El hijo"],
-			"fr": ["Le fils"],
-			"en": ["Son"],
-			"cn": ["儿子", "ér zi"],
-			"de": ["Sohn"],
-			"jp": ["息子", "musuko"],
-			"kr": ["아들", "adeul"],
-			"ru": ["Сын", "syn"]
+		"e2c2a664b3e846a1a274ebd42d2fea70": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El hijo"
+			],
+			"fr": [
+				"Le fils"
+			],
+			"en": [
+				"Son"
+			],
+			"cn": [
+				"儿子",
+				"ér zi"
+			],
+			"de": [
+				"Sohn"
+			],
+			"jp": [
+				"息子",
+				"musuko"
+			],
+			"kr": [
+				"아들",
+				"adeul"
+			],
+			"ru": [
+				"Сын",
+				"syn"
+			]
 		},
-		{
-			"es": ["La hija"],
-			"fr": ["La fille"],
-			"en": ["Daughter"],
-			"cn": ["女儿", "nǚ ér"],
-			"de": ["Tochter"],
-			"jp": ["娘", "musume"],
-			"kr": ["딸", "ttal"],
-			"ru": ["Дочь", "doch'"]
+		"3b08c9d1b9e94309a094582439b8c374": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"La hija"
+			],
+			"fr": [
+				"La fille"
+			],
+			"en": [
+				"Daughter"
+			],
+			"cn": [
+				"女儿",
+				"nǚ ér"
+			],
+			"de": [
+				"Tochter"
+			],
+			"jp": [
+				"娘",
+				"musume"
+			],
+			"kr": [
+				"딸",
+				"ttal"
+			],
+			"ru": [
+				"Дочь",
+				"doch'"
+			]
 		},
-		{
-			"es": ["El hermano"],
-			"fr": ["Le frère"],
-			"en": ["Brother"],
-			"cn": ["兄弟", "xiōng dì"],
-			"de": ["Bruder"],
-			"jp": ["兄弟", "kyōdai"],
-			"kr": ["형제", "hyeongje"],
-			"ru": ["Брат", "brat"]
+		"4a09c6b93bc54ce2b9a6249a3621c60f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El hermano"
+			],
+			"fr": [
+				"Le frère"
+			],
+			"en": [
+				"Brother"
+			],
+			"cn": [
+				"兄弟",
+				"xiōng dì"
+			],
+			"de": [
+				"Bruder"
+			],
+			"jp": [
+				"兄弟",
+				"kyōdai"
+			],
+			"kr": [
+				"형제",
+				"hyeongje"
+			],
+			"ru": [
+				"Брат",
+				"brat"
+			]
 		},
-		{
-			"es": ["La hermana"],
-			"fr": ["La soeur"],
-			"en": ["Sister"],
-			"cn": ["姐妹", "jiě mèi"],
-			"de": ["Schwester"],
-			"jp": ["姉妹", "shimai"],
-			"kr": ["자매", "jamae"],
-			"ru": ["Сестра", "sestra"]
+		"5ddc0d59c6244e11831ff0845dbc1560": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"La hermana"
+			],
+			"fr": [
+				"La soeur"
+			],
+			"en": [
+				"Sister"
+			],
+			"cn": [
+				"姐妹",
+				"jiě mèi"
+			],
+			"de": [
+				"Schwester"
+			],
+			"jp": [
+				"姉妹",
+				"shimai"
+			],
+			"kr": [
+				"자매",
+				"jamae"
+			],
+			"ru": [
+				"Сестра",
+				"sestra"
+			]
 		},
-		{
-			"es": ["Los hermanos"],
-			"fr": ["Les frères et soeurs"],
-			"en": ["Siblings"],
-			"cn": ["兄弟姐妹", "xiōng dì jiě mèi"],
-			"de": ["Geschwister"],
-			"jp": ["兄弟姉妹", "kyōdai shimai"],
-			"kr": ["형제와 자매", "hyeongje wa jamae"],
-			"ru": ["Братья и сестры", "brat'ya i sestry"]
+		"c853fc3df1104e47b5b27c67381fba27": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Los hermanos"
+			],
+			"fr": [
+				"Les frères et soeurs"
+			],
+			"en": [
+				"Siblings"
+			],
+			"cn": [
+				"兄弟姐妹",
+				"xiōng dì jiě mèi"
+			],
+			"de": [
+				"Geschwister"
+			],
+			"jp": [
+				"兄弟姉妹",
+				"kyōdai shimai"
+			],
+			"kr": [
+				"형제와 자매",
+				"hyeongje wa jamae"
+			],
+			"ru": [
+				"Братья и сестры",
+				"brat'ya i sestry"
+			]
 		},
-		{
-			"es": ["El primogénito"],
-			"fr": ["L’aîné"],
-			"en": ["Firstborn"],
-			"cn": ["长子", "zhǎng zǐ"],
-			"de": ["Erstgeborene"],
-			"jp": ["長子", "chōshi"],
-			"kr": ["맏아들", "madadeul"],
-			"ru": ["Первенец", "pervenets"]
+		"e87b6776b91c4a42a85ad15082ac7789": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El primogénito"
+			],
+			"fr": [
+				"L’aîné"
+			],
+			"en": [
+				"Firstborn"
+			],
+			"cn": [
+				"长子",
+				"zhǎng zǐ"
+			],
+			"de": [
+				"Erstgeborene"
+			],
+			"jp": [
+				"長子",
+				"chōshi"
+			],
+			"kr": [
+				"맏아들",
+				"madadeul"
+			],
+			"ru": [
+				"Первенец",
+				"pervenets"
+			]
 		},
-		{
-			"es": ["Los gemelos"],
-			"fr": ["Les jumeaux"],
-			"en": ["Twins"],
-			"cn": ["双胞胎", "shuāng bāo tāi"],
-			"de": ["Zwillinge"],
-			"jp": ["双子", "futago"],
-			"kr": ["쌍둥이", "ssangdungi"],
-			"ru": ["Близнецы", "bliznetsy"]
+		"53b643cabeca4d6099caff2f7888eaf1": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Los gemelos"
+			],
+			"fr": [
+				"Les jumeaux"
+			],
+			"en": [
+				"Twins"
+			],
+			"cn": [
+				"双胞胎",
+				"shuāng bāo tāi"
+			],
+			"de": [
+				"Zwillinge"
+			],
+			"jp": [
+				"双子",
+				"futago"
+			],
+			"kr": [
+				"쌍둥이",
+				"ssangdungi"
+			],
+			"ru": [
+				"Близнецы",
+				"bliznetsy"
+			]
 		},
-		{
-			"es": ["Las gemelas"],
-			"fr": ["Les jumelles"],
-			"en": ["Twin sisters"],
-			"cn": ["双胞胎姐妹", "shuāng bāo tāi jiě mèi"],
-			"de": ["Zwillingsschwestern"],
-			"jp": ["双子の姉妹", "futago no shimai"],
-			"kr": ["쌍둥이 자매", "ssangdungi jamae"],
-			"ru": ["Сестры-близнецы", "sestry-bliznetsy"]
+		"798393b9708d4f1781cf26d06d0b1a04": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Las gemelas"
+			],
+			"fr": [
+				"Les jumelles"
+			],
+			"en": [
+				"Twin sisters"
+			],
+			"cn": [
+				"双胞胎姐妹",
+				"shuāng bāo tāi jiě mèi"
+			],
+			"de": [
+				"Zwillingsschwestern"
+			],
+			"jp": [
+				"双子の姉妹",
+				"futago no shimai"
+			],
+			"kr": [
+				"쌍둥이 자매",
+				"ssangdungi jamae"
+			],
+			"ru": [
+				"Сестры-близнецы",
+				"sestry-bliznetsy"
+			]
 		},
-		{
-			"es": ["Los mellizos"],
-			"fr": ["Les faux jumeaux"],
-			"en": ["Fraternal twins"],
-			"cn": ["异卵双胞胎", "yì luǎn shuāng bāo tāi"],
-			"de": ["Zweieiige Zwillinge"],
-			"jp": ["二卵性双生児", "niransei sōseiji"],
-			"kr": ["이란성 쌍둥이", "iransung ssangdungi"],
-			"ru": ["Двуяйцевые близнецы", "dvuyaytsevye bliznetsy"]
+		"d43b6ccf099647469c6b882745e7c59b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Los mellizos"
+			],
+			"fr": [
+				"Les faux jumeaux"
+			],
+			"en": [
+				"Fraternal twins"
+			],
+			"cn": [
+				"异卵双胞胎",
+				"yì luǎn shuāng bāo tāi"
+			],
+			"de": [
+				"Zweieiige Zwillinge"
+			],
+			"jp": [
+				"二卵性双生児",
+				"niransei sōseiji"
+			],
+			"kr": [
+				"이란성 쌍둥이",
+				"iransung ssangdungi"
+			],
+			"ru": [
+				"Двуяйцевые близнецы",
+				"dvuyaytsevye bliznetsy"
+			]
 		},
-		{
-			"es": ["El abuelo"],
-			"fr": ["Le grand-père"],
-			"en": ["Grandfather"],
-			"cn": ["爷爷", "yé yé"],
-			"de": ["Großvater"],
-			"jp": ["おじいさん", "ojiisan"],
-			"kr": ["할아버지", "harabeoji"],
-			"ru": ["Дедушка", "dedushka"]
+		"08596c3468094aceb7567dec72e9d75a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El abuelo"
+			],
+			"fr": [
+				"Le grand-père"
+			],
+			"en": [
+				"Grandfather"
+			],
+			"cn": [
+				"爷爷",
+				"yé yé"
+			],
+			"de": [
+				"Großvater"
+			],
+			"jp": [
+				"おじいさん",
+				"ojiisan"
+			],
+			"kr": [
+				"할아버지",
+				"harabeoji"
+			],
+			"ru": [
+				"Дедушка",
+				"dedushka"
+			]
 		},
-		{
-			"es": ["La abuela"],
-			"fr": ["La grand-mère"],
-			"en": ["Grandmother"],
-			"cn": ["奶奶", "nǎi nǎi"],
-			"de": ["Großmutter"],
-			"jp": ["おばあさん", "obāsan"],
-			"kr": ["할머니", "halmeoni"],
-			"ru": ["Бабушка", "babushka"]
+		"1c0c48c1852941a296e6172464e889c2": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"La abuela"
+			],
+			"fr": [
+				"La grand-mère"
+			],
+			"en": [
+				"Grandmother"
+			],
+			"cn": [
+				"奶奶",
+				"nǎi nǎi"
+			],
+			"de": [
+				"Großmutter"
+			],
+			"jp": [
+				"おばあさん",
+				"obāsan"
+			],
+			"kr": [
+				"할머니",
+				"halmeoni"
+			],
+			"ru": [
+				"Бабушка",
+				"babushka"
+			]
 		},
-		{
-			"es": ["Los abuelos"],
-			"fr": ["Les grands-parents"],
-			"en": ["Grandparents"],
-			"cn": ["祖父母", "zǔ fù mǔ"],
-			"de": ["Großeltern"],
-			"jp": ["祖父母", "sofubo"],
-			"kr": ["조부모님", "jobumonim"],
-			"ru": ["Бабушка и дедушка", "babushka i dedushka"]
+		"29e9d5c9b5ea4c089acbb255e6cb33d1": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Los abuelos"
+			],
+			"fr": [
+				"Les grands-parents"
+			],
+			"en": [
+				"Grandparents"
+			],
+			"cn": [
+				"祖父母",
+				"zǔ fù mǔ"
+			],
+			"de": [
+				"Großeltern"
+			],
+			"jp": [
+				"祖父母",
+				"sofubo"
+			],
+			"kr": [
+				"조부모님",
+				"jobumonim"
+			],
+			"ru": [
+				"Бабушка и дедушка",
+				"babushka i dedushka"
+			]
 		},
-		{
-			"es": ["El nieto"],
-			"fr": ["Le petit-fils"],
-			"en": ["Grandson"],
-			"cn": ["孙子", "sūn zǐ"],
-			"de": ["Enkel"],
-			"jp": ["孫息子", "mago musuko"],
-			"kr": ["손자", "sonja"],
-			"ru": ["Внук", "vnuk"]
+		"f5d9512c3534400384e85f9eb2dd4b84": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El nieto"
+			],
+			"fr": [
+				"Le petit-fils"
+			],
+			"en": [
+				"Grandson"
+			],
+			"cn": [
+				"孙子",
+				"sūn zǐ"
+			],
+			"de": [
+				"Enkel"
+			],
+			"jp": [
+				"孫息子",
+				"mago musuko"
+			],
+			"kr": [
+				"손자",
+				"sonja"
+			],
+			"ru": [
+				"Внук",
+				"vnuk"
+			]
 		},
-		{
-			"es": ["La nieta"],
-			"fr": ["La petite-fille"],
-			"en": ["Granddaughter"],
-			"cn": ["孙女", "sūn nǚ"],
-			"de": ["Enkelin"],
-			"jp": ["孫娘", "mago musume"],
-			"kr": ["손녀", "sonnyeo"],
-			"ru": ["Внучка", "vnuchka"]
+		"177efed449884df3a9d9d26c82dfd866": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"La nieta"
+			],
+			"fr": [
+				"La petite-fille"
+			],
+			"en": [
+				"Granddaughter"
+			],
+			"cn": [
+				"孙女",
+				"sūn nǚ"
+			],
+			"de": [
+				"Enkelin"
+			],
+			"jp": [
+				"孫娘",
+				"mago musume"
+			],
+			"kr": [
+				"손녀",
+				"sonnyeo"
+			],
+			"ru": [
+				"Внучка",
+				"vnuchka"
+			]
 		},
-		{
-			"es": ["Los nietos"],
-			"fr": ["Les petits-enfants"],
-			"en": ["Grandchildren"],
-			"cn": ["孙子孙女", "sūn zi sūn nǚ"],
-			"de": ["Enkelkinder"],
-			"jp": ["孫たち", "mago tachi"],
-			"kr": ["손자손녀", "sonjasonnyeo"],
-			"ru": ["Внуки", "vnuki"]
+		"4df787701ad64bbba6e2f074a9e8f07c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Los nietos"
+			],
+			"fr": [
+				"Les petits-enfants"
+			],
+			"en": [
+				"Grandchildren"
+			],
+			"cn": [
+				"孙子孙女",
+				"sūn zi sūn nǚ"
+			],
+			"de": [
+				"Enkelkinder"
+			],
+			"jp": [
+				"孫たち",
+				"mago tachi"
+			],
+			"kr": [
+				"손자손녀",
+				"sonjasonnyeo"
+			],
+			"ru": [
+				"Внуки",
+				"vnuki"
+			]
 		},
-		{
-			"es": ["El tío"],
-			"fr": ["L’oncle"],
-			"en": ["Uncle"],
-			"cn": ["叔叔", "shū shū"],
-			"de": ["Onkel"],
-			"jp": ["おじさん", "ojisan"],
-			"kr": ["삼촌", "samchon"],
-			"ru": ["Дядя", "dyadya"]
+		"36f045c06cd44eb69391c36f8010767b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El tío"
+			],
+			"fr": [
+				"L’oncle"
+			],
+			"en": [
+				"Uncle"
+			],
+			"cn": [
+				"叔叔",
+				"shū shū"
+			],
+			"de": [
+				"Onkel"
+			],
+			"jp": [
+				"おじさん",
+				"ojisan"
+			],
+			"kr": [
+				"삼촌",
+				"samchon"
+			],
+			"ru": [
+				"Дядя",
+				"dyadya"
+			]
 		},
-		{
-			"es": ["La tía"],
-			"fr": ["La tante"],
-			"en": ["Aunt"],
-			"cn": ["阿姨", "ā yí"],
-			"de": ["Tante"],
-			"jp": ["おばさん", "obasan"],
-			"kr": ["이모", "imo"],
-			"ru": ["Тетя", "tetya"]
+		"d748f5e9ee0649caa1c0226bb25950cd": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"La tía"
+			],
+			"fr": [
+				"La tante"
+			],
+			"en": [
+				"Aunt"
+			],
+			"cn": [
+				"阿姨",
+				"ā yí"
+			],
+			"de": [
+				"Tante"
+			],
+			"jp": [
+				"おばさん",
+				"obasan"
+			],
+			"kr": [
+				"이모",
+				"imo"
+			],
+			"ru": [
+				"Тетя",
+				"tetya"
+			]
 		},
-		{
-			"es": ["Los tíos", "Las tías"],
-			"fr": ["Les oncles et tantes"],
-			"en": ["Uncles and aunts"],
-			"cn": ["叔叔和阿姨", "shū shū hé ā yí"],
-			"de": ["Onkel und Tanten"],
-			"jp": ["おじさんとおばさん", "ojisan to obasan"],
-			"kr": ["삼촌과 이모", "samchon gwa imo"],
-			"ru": ["Тети и дяди", "teti i dyadi"]
+		"3653f8cb5b274aca9e0634418d54469c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Los tíos",
+				"Las tías"
+			],
+			"fr": [
+				"Les oncles et tantes"
+			],
+			"en": [
+				"Uncles and aunts"
+			],
+			"cn": [
+				"叔叔和阿姨",
+				"shū shū hé ā yí"
+			],
+			"de": [
+				"Onkel und Tanten"
+			],
+			"jp": [
+				"おじさんとおばさん",
+				"ojisan to obasan"
+			],
+			"kr": [
+				"삼촌과 이모",
+				"samchon gwa imo"
+			],
+			"ru": [
+				"Тети и дяди",
+				"teti i dyadi"
+			]
 		},
-		{
-			"es": ["El sobrino"],
-			"fr": ["Le neveu"],
-			"en": ["Nephew"],
-			"cn": ["侄子", "zhí zi"],
-			"de": ["Neffe"],
-			"jp": ["甥", "oi"],
-			"kr": ["조카", "joka"],
-			"ru": ["Племянник", "plemyannik"]
+		"35eb84c9b7c640468f528aba03aca1bf": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El sobrino"
+			],
+			"fr": [
+				"Le neveu"
+			],
+			"en": [
+				"Nephew"
+			],
+			"cn": [
+				"侄子",
+				"zhí zi"
+			],
+			"de": [
+				"Neffe"
+			],
+			"jp": [
+				"甥",
+				"oi"
+			],
+			"kr": [
+				"조카",
+				"joka"
+			],
+			"ru": [
+				"Племянник",
+				"plemyannik"
+			]
 		},
-		{
-			"es": ["La sobrina"],
-			"fr": ["La nièce"],
-			"en": ["Niece"],
-			"cn": ["侄女", "zhí nǚ"],
-			"de": ["Nichte"],
-			"jp": ["姪", "mei"],
-			"kr": ["조카", "joka"],
-			"ru": ["Племянница", "plemyannitsa"]
+		"80238d5af6ad448c93cc31e41897c567": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"La sobrina"
+			],
+			"fr": [
+				"La nièce"
+			],
+			"en": [
+				"Niece"
+			],
+			"cn": [
+				"侄女",
+				"zhí nǚ"
+			],
+			"de": [
+				"Nichte"
+			],
+			"jp": [
+				"姪",
+				"mei"
+			],
+			"kr": [
+				"조카",
+				"joka"
+			],
+			"ru": [
+				"Племянница",
+				"plemyannitsa"
+			]
 		},
-		{
-			"es": ["Los sobrinos", "Las sobrinas"],
-			"fr": ["Les neveux et nièces"],
-			"en": ["Nephews and nieces"],
-			"cn": ["侄子和侄女", "zhí zi hé zhí nǚ"],
-			"de": ["Neffen und Nichten"],
-			"jp": ["甥と姪", "oi to mei"],
-			"kr": ["조카들", "jokadeul"],
-			"ru": ["Племянники и племянницы", "plemyanniki i plemyannitsy"]
+		"6531a594e7ff42958d0460cbc8de77cc": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Los sobrinos",
+				"Las sobrinas"
+			],
+			"fr": [
+				"Les neveux et nièces"
+			],
+			"en": [
+				"Nephews and nieces"
+			],
+			"cn": [
+				"侄子和侄女",
+				"zhí zi hé zhí nǚ"
+			],
+			"de": [
+				"Neffen und Nichten"
+			],
+			"jp": [
+				"甥と姪",
+				"oi to mei"
+			],
+			"kr": [
+				"조카들",
+				"jokadeul"
+			],
+			"ru": [
+				"Племянники и племянницы",
+				"plemyanniki i plemyannitsy"
+			]
 		},
-		{
-			"es": ["El primo"],
-			"fr": ["Le cousin"],
-			"en": ["Cousin (male)"],
-			"cn": ["表兄弟", "biǎo xiōng dì"],
-			"de": ["Cousin"],
-			"jp": ["いとこ（男性）", "itoko (dansei)"],
-			"kr": ["사촌 (남)", "sachon (nam)"],
-			"ru": ["Двоюродный брат", "dvoyurodny brat"]
+		"801dd4a1797d42b8985a6f6b0a59822d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El primo"
+			],
+			"fr": [
+				"Le cousin"
+			],
+			"en": [
+				"Cousin (male)"
+			],
+			"cn": [
+				"表兄弟",
+				"biǎo xiōng dì"
+			],
+			"de": [
+				"Cousin"
+			],
+			"jp": [
+				"いとこ（男性）",
+				"itoko (dansei)"
+			],
+			"kr": [
+				"사촌 (남)",
+				"sachon (nam)"
+			],
+			"ru": [
+				"Двоюродный брат",
+				"dvoyurodny brat"
+			]
 		},
-		{
-			"es": ["La prima"],
-			"fr": ["La cousine"],
-			"en": ["Cousin (female)"],
-			"cn": ["表姐妹", "biǎo jiě mèi"],
-			"de": ["Cousine"],
-			"jp": ["いとこ（女性）", "itoko (josei)"],
-			"kr": ["사촌 (여)", "sachon (yeo)"],
-			"ru": ["Двоюродная сестра", "dvoyurodnaya sestra"]
+		"4ba9200d54e041e1b5b1f18f3120ad19": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"La prima"
+			],
+			"fr": [
+				"La cousine"
+			],
+			"en": [
+				"Cousin (female)"
+			],
+			"cn": [
+				"表姐妹",
+				"biǎo jiě mèi"
+			],
+			"de": [
+				"Cousine"
+			],
+			"jp": [
+				"いとこ（女性）",
+				"itoko (josei)"
+			],
+			"kr": [
+				"사촌 (여)",
+				"sachon (yeo)"
+			],
+			"ru": [
+				"Двоюродная сестра",
+				"dvoyurodnaya sestra"
+			]
 		},
-		{
-			"es": ["Los primos", "Las primas"],
-			"fr": ["Les cousins et cousines"],
-			"en": ["Cousins"],
-			"cn": ["表兄弟姐妹", "biǎo xiōng dì jiě mèi"],
-			"de": ["Cousins und Cousinen"],
-			"jp": ["従兄弟たち", "itoko tachi"],
-			"kr": ["사촌들", "sachondeul"],
-			"ru": ["Кузены и кузины", "kuzeny i kuziny"]
+		"132e49c8545d438fb1b40b58e9873c28": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Los primos",
+				"Las primas"
+			],
+			"fr": [
+				"Les cousins et cousines"
+			],
+			"en": [
+				"Cousins"
+			],
+			"cn": [
+				"表兄弟姐妹",
+				"biǎo xiōng dì jiě mèi"
+			],
+			"de": [
+				"Cousins und Cousinen"
+			],
+			"jp": [
+				"従兄弟たち",
+				"itoko tachi"
+			],
+			"kr": [
+				"사촌들",
+				"sachondeul"
+			],
+			"ru": [
+				"Кузены и кузины",
+				"kuzeny i kuziny"
+			]
 		},
-		{
-			"es": ["El primo hermano"],
-			"fr": ["Le cousin germain"],
-			"en": ["First cousin"],
-			"cn": ["堂兄", "táng xiōng"],
-			"de": ["Erstgeborener Cousin"],
-			"jp": ["従兄", "itoko"],
-			"kr": ["사촌 형제", "sachon hyeongje"],
-			"ru": ["Двоюродный брат (первый)", "dvoyurodny brat (pervyy)"]
+		"d3226b472bf7454998b17221e2b18037": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El primo hermano"
+			],
+			"fr": [
+				"Le cousin germain"
+			],
+			"en": [
+				"First cousin"
+			],
+			"cn": [
+				"堂兄",
+				"táng xiōng"
+			],
+			"de": [
+				"Erstgeborener Cousin"
+			],
+			"jp": [
+				"従兄",
+				"itoko"
+			],
+			"kr": [
+				"사촌 형제",
+				"sachon hyeongje"
+			],
+			"ru": [
+				"Двоюродный брат (первый)",
+				"dvoyurodny brat (pervyy)"
+			]
 		},
-		{
-			"es": ["La familia política", "Los suegros"],
-			"fr": ["La belle famille"],
-			"en": ["In-laws"],
-			"cn": ["所有姻亲", "suǒ yǒu yīn qīn"],
-			"de": ["Schwiegerfamilie"],
-			"jp": ["義理の家族", "giri no kazoku"],
-			"kr": ["사돈", "sadon"],
-			"ru": ["Родня по браку", "rodnya po braku"]
+		"6d1ccc817dc34f3d8053feb945d3c0ac": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"La familia política",
+				"Los suegros"
+			],
+			"fr": [
+				"La belle famille"
+			],
+			"en": [
+				"In-laws"
+			],
+			"cn": [
+				"所有姻亲",
+				"suǒ yǒu yīn qīn"
+			],
+			"de": [
+				"Schwiegerfamilie"
+			],
+			"jp": [
+				"義理の家族",
+				"giri no kazoku"
+			],
+			"kr": [
+				"사돈",
+				"sadon"
+			],
+			"ru": [
+				"Родня по браку",
+				"rodnya po braku"
+			]
 		},
-		{
-			"es": ["El padrastro", "El suegro"],
-			"fr": ["Le beau-père"],
-			"en": ["Stepfather", "Father-in-law"],
-			"cn": ["继父", "jì fù", "岳父", "yuè fù"],
-			"de": ["Stiefvater", "Schwiegervater"],
-			"jp": ["継父", "mamachichi", "義父", "gifu"],
-			"kr": ["계부", "gyebu", "장인", "jangin"],
-			"ru": ["Отчим", "otchim", "тесть", "test"]
+		"935c09dc098a4a71b31c85b7411f6c09": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El padrastro",
+				"El suegro"
+			],
+			"fr": [
+				"Le beau-père"
+			],
+			"en": [
+				"Stepfather",
+				"Father-in-law"
+			],
+			"cn": [
+				"继父",
+				"jì fù",
+				"岳父",
+				"yuè fù"
+			],
+			"de": [
+				"Stiefvater",
+				"Schwiegervater"
+			],
+			"jp": [
+				"継父",
+				"mamachichi",
+				"義父",
+				"gifu"
+			],
+			"kr": [
+				"계부",
+				"gyebu",
+				"장인",
+				"jangin"
+			],
+			"ru": [
+				"Отчим",
+				"otchim",
+				"тесть",
+				"test"
+			]
 		},
-		{
-			"es": ["La madrastra", "La suegra"],
-			"fr": ["La belle-mère"],
-			"en": ["Stepmother", "Mother-in-law"],
-			"cn": ["继母", "jì mǔ", "岳母", "yuè mǔ"],
-			"de": ["Stiefmutter", "Schwiegermutter"],
-			"jp": ["継母", "mamahaha", "義母", "gibo"],
-			"kr": ["계모", "gyemo", "장모", "jangmo"],
-			"ru": ["Мачеха", "machekha", "тёща", "tёshcha"]
+		"6c86ed3052f74f4189a83b24e0d2b8aa": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"La madrastra",
+				"La suegra"
+			],
+			"fr": [
+				"La belle-mère"
+			],
+			"en": [
+				"Stepmother",
+				"Mother-in-law"
+			],
+			"cn": [
+				"继母",
+				"jì mǔ",
+				"岳母",
+				"yuè mǔ"
+			],
+			"de": [
+				"Stiefmutter",
+				"Schwiegermutter"
+			],
+			"jp": [
+				"継母",
+				"mamahaha",
+				"義母",
+				"gibo"
+			],
+			"kr": [
+				"계모",
+				"gyemo",
+				"장모",
+				"jangmo"
+			],
+			"ru": [
+				"Мачеха",
+				"machekha",
+				"тёща",
+				"tёshcha"
+			]
 		},
-		{
-			"es": ["El hijastro"],
-			"fr": ["Le beau-fils"],
-			"en": ["Stepson"],
-			"cn": ["继子", "jì zǐ"],
-			"de": ["Stiefsohn"],
-			"jp": ["継子", "keishi"],
-			"kr": ["의붓아들", "uibut adeul"],
-			"ru": ["Пасынок", "pasynok"]
+		"437fcf77af754973bdef4443172888f7": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El hijastro"
+			],
+			"fr": [
+				"Le beau-fils"
+			],
+			"en": [
+				"Stepson"
+			],
+			"cn": [
+				"继子",
+				"jì zǐ"
+			],
+			"de": [
+				"Stiefsohn"
+			],
+			"jp": [
+				"継子",
+				"keishi"
+			],
+			"kr": [
+				"의붓아들",
+				"uibut adeul"
+			],
+			"ru": [
+				"Пасынок",
+				"pasynok"
+			]
 		},
-		{
-			"es": ["La hijastra", "La nuera"],
-			"fr": ["La belle-fille"],
-			"en": ["Stepdaughter", "Daughter-in-law"],
-			"cn": ["继女", "jì nǚ", "儿媳", "ér xí"],
-			"de": ["Stieftochter", "Schwiegertochter"],
-			"jp": ["継娘", "ken'yo", "義理の娘", "giri no musume"],
-			"kr": ["의붓딸", "uibut ddal", "며느리", "myeoneuri"],
-			"ru": ["Падчерица", "padcheritsa", "невестка", "nevesta"]
+		"ac4c4eb42b7a49508ae994139214a4c1": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"La hijastra",
+				"La nuera"
+			],
+			"fr": [
+				"La belle-fille"
+			],
+			"en": [
+				"Stepdaughter",
+				"Daughter-in-law"
+			],
+			"cn": [
+				"继女",
+				"jì nǚ",
+				"儿媳",
+				"ér xí"
+			],
+			"de": [
+				"Stieftochter",
+				"Schwiegertochter"
+			],
+			"jp": [
+				"継娘",
+				"ken'yo",
+				"義理の娘",
+				"giri no musume"
+			],
+			"kr": [
+				"의붓딸",
+				"uibut ddal",
+				"며느리",
+				"myeoneuri"
+			],
+			"ru": [
+				"Падчерица",
+				"padcheritsa",
+				"невестка",
+				"nevesta"
+			]
 		},
-		{
-			"es": ["El hermanastro"],
-			"fr": ["Le demi-frère"],
-			"en": ["Stepbrother"],
-			"cn": ["继兄", "jì xiōng"],
-			"de": ["Stiefbruder"],
-			"jp": ["義理の兄", "giri no ani"],
-			"kr": ["이복형제", "ibok hyeongje"],
-			"ru": ["Сводный брат", "svodny brat"]
+		"ea3244238b1d443eac79d69f9817abaa": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El hermanastro"
+			],
+			"fr": [
+				"Le demi-frère"
+			],
+			"en": [
+				"Stepbrother"
+			],
+			"cn": [
+				"继兄",
+				"jì xiōng"
+			],
+			"de": [
+				"Stiefbruder"
+			],
+			"jp": [
+				"義理の兄",
+				"giri no ani"
+			],
+			"kr": [
+				"이복형제",
+				"ibok hyeongje"
+			],
+			"ru": [
+				"Сводный брат",
+				"svodny brat"
+			]
 		},
-		{
-			"es": ["La hermanastra"],
-			"fr": ["La demi-soeur"],
-			"en": ["Stepsister"],
-			"cn": ["继姐", "jì jiě"],
-			"de": ["Stiefschwester"],
-			"jp": ["義理の姉", "giri no ane"],
-			"kr": ["이복자매", "ibok jamae"],
-			"ru": ["Сводная сестра", "svodnaya sestra"]
+		"772bbaca9d234818ba21f5d0b6b08164": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"La hermanastra"
+			],
+			"fr": [
+				"La demi-soeur"
+			],
+			"en": [
+				"Stepsister"
+			],
+			"cn": [
+				"继姐",
+				"jì jiě"
+			],
+			"de": [
+				"Stiefschwester"
+			],
+			"jp": [
+				"義理の姉",
+				"giri no ane"
+			],
+			"kr": [
+				"이복자매",
+				"ibok jamae"
+			],
+			"ru": [
+				"Сводная сестра",
+				"svodnaya sestra"
+			]
 		},
-		{
-			"es": ["La adopción"],
-			"fr": ["L’adoption"],
-			"en": ["Adoption"],
-			"cn": ["收养", "shōu yǎng"],
-			"de": ["Adoption"],
-			"jp": ["養子縁組", "yōshi engumi"],
-			"kr": ["입양", "ibyang"],
-			"ru": ["Усыновление", "usynovlenie"]
+		"dfad8047de48469ba763e35698e5ecde": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"La adopción"
+			],
+			"fr": [
+				"L’adoption"
+			],
+			"en": [
+				"Adoption"
+			],
+			"cn": [
+				"收养",
+				"shōu yǎng"
+			],
+			"de": [
+				"Adoption"
+			],
+			"jp": [
+				"養子縁組",
+				"yōshi engumi"
+			],
+			"kr": [
+				"입양",
+				"ibyang"
+			],
+			"ru": [
+				"Усыновление",
+				"usynovlenie"
+			]
 		},
-		{
-			"es": ["Los hijos adoptivos"],
-			"fr": ["Les enfants adoptifs"],
-			"en": ["Adoptive children"],
-			"cn": ["收养的孩子", "shōu yǎng de hái zi"],
-			"de": ["Adoptivkinder"],
-			"jp": ["養子", "yōshi"],
-			"kr": ["입양아", "ibyang-a"],
-			"ru": ["Приемные дети", "priyomnye deti"]
+		"2899a15767a44ad0aeb9ac4378401265": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Los hijos adoptivos"
+			],
+			"fr": [
+				"Les enfants adoptifs"
+			],
+			"en": [
+				"Adoptive children"
+			],
+			"cn": [
+				"收养的孩子",
+				"shōu yǎng de hái zi"
+			],
+			"de": [
+				"Adoptivkinder"
+			],
+			"jp": [
+				"養子",
+				"yōshi"
+			],
+			"kr": [
+				"입양아",
+				"ibyang-a"
+			],
+			"ru": [
+				"Приемные дети",
+				"priyomnye deti"
+			]
 		},
-		{
-			"es": ["Los suegros"],
-			"fr": ["Les beaux-parents"],
-			"en": ["In-laws"],
-			"cn": ["岳父母", "yuè fù mǔ"],
-			"de": ["Schwiegereltern"],
-			"jp": ["義理の父母", "giri no fubo"],
-			"kr": ["사돈", "sadon"],
-			"ru": ["Тёща и тесть", "tёshcha i test"]
+		"25b573ff7b8a42c180dc431f4a6658e7": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Los suegros"
+			],
+			"fr": [
+				"Les beaux-parents"
+			],
+			"en": [
+				"In-laws"
+			],
+			"cn": [
+				"岳父母",
+				"yuè fù mǔ"
+			],
+			"de": [
+				"Schwiegereltern"
+			],
+			"jp": [
+				"義理の父母",
+				"giri no fubo"
+			],
+			"kr": [
+				"사돈",
+				"sadon"
+			],
+			"ru": [
+				"Тёща и тесть",
+				"tёshcha i test"
+			]
 		},
-		{
-			"es": ["El yerno"],
-			"fr": ["Le gendre"],
-			"en": ["Son-in-law"],
-			"cn": ["女婿", "nǚ xù"],
-			"de": ["Schwiegersohn"],
-			"jp": ["義理の息子", "giri no musuko"],
-			"kr": ["사위", "sawi"],
-			"ru": ["Зять", "zyat'"]
+		"cacaeb1f76ed472392e03f327738676e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El yerno"
+			],
+			"fr": [
+				"Le gendre"
+			],
+			"en": [
+				"Son-in-law"
+			],
+			"cn": [
+				"女婿",
+				"nǚ xù"
+			],
+			"de": [
+				"Schwiegersohn"
+			],
+			"jp": [
+				"義理の息子",
+				"giri no musuko"
+			],
+			"kr": [
+				"사위",
+				"sawi"
+			],
+			"ru": [
+				"Зять",
+				"zyat'"
+			]
 		},
-		{
-			"es": ["El cuñado"],
-			"fr": ["Le beau-frère"],
-			"en": ["Brother-in-law"],
-			"cn": ["姐夫", "jiě fū"],
-			"de": ["Schwager"],
-			"jp": ["義理の弟", "giri no otōto"],
-			"kr": ["처남", "cheonam"],
-			"ru": ["Шурин", "shurin"]
+		"3de66167550e41a2b0f8d82c089a8b83": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El cuñado"
+			],
+			"fr": [
+				"Le beau-frère"
+			],
+			"en": [
+				"Brother-in-law"
+			],
+			"cn": [
+				"姐夫",
+				"jiě fū"
+			],
+			"de": [
+				"Schwager"
+			],
+			"jp": [
+				"義理の弟",
+				"giri no otōto"
+			],
+			"kr": [
+				"처남",
+				"cheonam"
+			],
+			"ru": [
+				"Шурин",
+				"shurin"
+			]
 		},
-		{
-			"es": ["La cuñada"],
-			"fr": ["La belle-soeur"],
-			"en": ["Sister-in-law"],
-			"cn": ["嫂子", "sǎo zi"],
-			"de": ["Schwägerin"],
-			"jp": ["義理の妹", "giri no imōto"],
-			"kr": ["처형", "cheonhyeong"],
-			"ru": ["Золовка", "zolovka"]
+		"004919d421a04e5f8d8fe78c74a5e423": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"La cuñada"
+			],
+			"fr": [
+				"La belle-soeur"
+			],
+			"en": [
+				"Sister-in-law"
+			],
+			"cn": [
+				"嫂子",
+				"sǎo zi"
+			],
+			"de": [
+				"Schwägerin"
+			],
+			"jp": [
+				"義理の妹",
+				"giri no imōto"
+			],
+			"kr": [
+				"처형",
+				"cheonhyeong"
+			],
+			"ru": [
+				"Золовка",
+				"zolovka"
+			]
 		}
-	]
+	}
 }

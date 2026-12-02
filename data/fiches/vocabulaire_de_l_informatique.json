@@ -1,602 +1,2085 @@
 {
-    "name": {
-        "es": "Informática",
-        "fr": "Informatique",
-        "en": "Computer Science",
-        "cn": "计算机科学 (ji suan ji ke xue)",
-        "de": "Informatik",
-        "jp": "コンピュータサイエンス (konpyūta saiensu)",
-        "kr": "컴퓨터과학 (keompyuteo gwahak)",
-        "ru": "Информатика (Informatika)"
-    },
-    "langs": ["es", "fr", "en", "cn", "de", "jp", "kr", "ru"],
-    "elements": [{
-            "es": ["Ordenador", "Computadora"],
-            "fr": ["Ordinateur"],
-            "en": ["Computer"],
-            "cn": ["电脑", "dian nao"],
-            "de": ["Computer", "Rechner"],
-            "jp": ["コンピュータ", "konpyūta"],
-            "kr": ["컴퓨터", "keompyuteo"],
-            "ru": ["Компьютер", "Kompyuter"]
-        },
-        {
-            "es": ["Pantalla"],
-            "fr": ["Écran"],
-            "en": ["Screen", "Monitor"],
-            "cn": ["屏幕", "ping mu"],
-            "de": ["Bildschirm", "Monitor"],
-            "jp": ["スクリーン", "モニター sukuriin", "monitā"],
-            "kr": ["스크린", "모니터 seukeurin", "moniteo"],
-            "ru": ["Экран", "Монитор Ekran", "Monitor"]
-        },
-        {
-            "es": ["Teclado"],
-            "fr": ["Clavier"],
-            "en": ["Keyboard"],
-            "cn": ["键盘", "jian pan"],
-            "de": ["Tastatur"],
-            "jp": ["キーボード", "kiibōdo"],
-            "kr": ["키보드", "kibodeu"],
-            "ru": ["Клавиатура", "Klaviatura"]
-        },
-        {
-            "es": ["Ratón"],
-            "fr": ["Souris"],
-            "en": ["Mouse"],
-            "cn": ["鼠标", "shu biao"],
-            "de": ["Maus"],
-            "jp": ["マウス", "mausu"],
-            "kr": ["마우스", "mauseu"],
-            "ru": ["Мышь", "Mysh'"]
-        },
-        {
-            "es": ["Impresora"],
-            "fr": ["Imprimante"],
-            "en": ["Printer"],
-            "cn": ["打印机", "da yin ji"],
-            "de": ["Drucker"],
-            "jp": ["プリンター", "purintā"],
-            "kr": ["프린터", "peurinteo"],
-            "ru": ["Принтер", "Printer"]
-        },
-        {
-            "es": ["Disco duro"],
-            "fr": ["Disque dur"],
-            "en": ["Hard drive", "Disk"],
-            "cn": ["硬盘", "ying pan"],
-            "de": ["Festplatte"],
-            "jp": ["ハードディスク", "haado disuku"],
-            "kr": ["하드 디스크", "hadeu diseukeu"],
-            "ru": ["Жесткий диск", "Zhestkiy disk"]
-        },
-        {
-            "es": ["Memoria RAM"],
-            "fr": ["Mémoire RAM"],
-            "en": ["RAM"],
-            "cn": ["内存", "nei cun"],
-            "de": ["RAM", "Arbeitsspeicher"],
-            "jp": ["メモリ", "memori"],
-            "kr": ["램", "램메모리 raem", "raemmemori"],
-            "ru": ["ОЗУ", "Оперативная память OZU", "Operativnaya pamyat'"]
-        },
-        {
-            "es": ["CPU"],
-            "fr": ["Unité centrale", "CPU"],
-            "en": ["CPU", "Central Processing Unit"],
-            "cn": ["中央处理器", "zhong yang chu li qi"],
-            "de": ["CPU", "Zentraleinheit"],
-            "jp": ["CPU", "c.p.u."],
-            "kr": ["중앙 처리 장치", "중앙 프로세서 jungang cheri jangchi", "jungang peurosesa"],
-            "ru": ["ЦПУ", "Центральный процессор TSPU", "Tsentral'nyy protsessor"]
-        },
-        {
-            "es": ["Tarjeta gráfica"],
-            "fr": ["Carte graphique"],
-            "en": ["Graphics card"],
-            "cn": ["显卡", "xian ka"],
-            "de": ["Grafikkarte"],
-            "jp": ["グラフィックカード", "gurafikku kaado"],
-            "kr": ["그래픽카드", "geuraepikkadeu"],
-            "ru": ["Графическая карта", "Graficheskaya karta"]
-        },
-        {
-            "es": ["Placa base"],
-            "fr": ["Carte mère"],
-            "en": ["Motherboard"],
-            "cn": ["主板", "zhu ban"],
-            "de": ["Hauptplatine"],
-            "jp": ["マザーボード", "mazābōdo"],
-            "kr": ["메인보드", "meinbodeu"],
-            "ru": ["Материнская плата", "Materinskaya plata"]
-        },
-        {
-            "es": ["Fuente de alimentación"],
-            "fr": ["Alimentation"],
-            "en": ["Power supply"],
-            "cn": ["电源", "dian yuan"],
-            "de": ["Netzteil"],
-            "jp": ["電源", "den gen"],
-            "kr": ["전원 공급장치", "jeon-won gong-geubjanchi"],
-            "ru": ["Блок питания", "Blok pitaniya"]
-        },
-        {
-            "es": ["Unidad de CD", "Unidad óptica"],
-            "fr": ["Lecteur de CD", "Lecteur optique"],
-            "en": ["CD drive", "Optical drive"],
-            "cn": ["光驱", "guang qu"],
-            "de": ["CD-Laufwerk", "Optisches Laufwerk"],
-            "jp": ["CDドライブ", "光学ドライブ shiidii doraibu", "kōgaku doraibu"],
-            "kr": ["CD 드라이브", "광학 드라이브 CD deuraibeu", "gwanghak deuraibeu"],
-            "ru": ["CD-привод", "Оптический привод CD-privod", "Opticheskiy privod"]
-        },
-        {
-            "es": ["Software"],
-            "fr": ["Logiciel"],
-            "en": ["Software"],
-            "cn": ["软件", "ruan jian"],
-            "de": ["Software"],
-            "jp": ["ソフトウェア", "sofutowea"],
-            "kr": ["소프트웨어", "sopeuteuweeo"],
-            "ru": ["Программное обеспечение", "Programmnoe obespechenie"]
-        },
-        {
-            "es": ["Hardware"],
-            "fr": ["Matériel"],
-            "en": ["Hardware"],
-            "cn": ["硬件", "ying jian"],
-            "de": ["Hardware"],
-            "jp": ["ハードウェア", "hādowea"],
-            "kr": ["하드웨어", "hadeuweeo"],
-            "ru": ["Аппаратное обеспечение", "Apparatnoe obespechenie"]
-        },
-        {
-            "es": ["Sistema operativo"],
-            "fr": ["Système d'exploitation"],
-            "en": ["Operating system"],
-            "cn": ["操作系统", "cao zuo xi tong"],
-            "de": ["Betriebssystem"],
-            "jp": ["オペレーティングシステム", "opereetingu shisutemu"],
-            "kr": ["운영체제", "un-yeong cheje"],
-            "ru": ["Операционная система", "Operatsionnaya sistema"]
-        },
-        {
-            "es": ["Navegador", "Explorador web"],
-            "fr": ["Navigateur"],
-            "en": ["Browser", "Web browser"],
-            "cn": ["浏览器", "liu lan qi"],
-            "de": ["Browser", "Webbrowser"],
-            "jp": ["ブラウザ", "ネットブラウザ burauza", "netto burauza"],
-            "kr": ["브라우저", "웹 브라우저 beura-uja", "web beura-uja"],
-            "ru": ["Браузер", "Веб-браузер Brauzer", "Veb-brauzer"]
-        },
-        {
-            "es": ["Internet"],
-            "fr": ["Internet"],
-            "en": ["Internet"],
-            "cn": ["互联网", "hu lian wang"],
-            "de": ["Internet"],
-            "jp": ["インターネット", "intaanetto"],
-            "kr": ["인터넷", "inteonet"],
-            "ru": ["Интернет", "Internet"]
-        },
-        {
-            "es": ["Red"],
-            "fr": ["Réseau"],
-            "en": ["Network"],
-            "cn": ["网络", "wang luo"],
-            "de": ["Netzwerk"],
-            "jp": ["ネットワーク", "nettowāku"],
-            "kr": ["네트워크", "neteuwokeu"],
-            "ru": ["Сеть", "Set'"]
-        },
-        {
-            "es": ["Servidor"],
-            "fr": ["Serveur"],
-            "en": ["Server"],
-            "cn": ["服务器", "fu wu qi"],
-            "de": ["Server"],
-            "jp": ["サーバー", "sābā"],
-            "kr": ["서버", "seobeo"],
-            "ru": ["Сервер", "Server"]
-        },
-        {
-            "es": ["Cliente"],
-            "fr": ["Client"],
-            "en": ["Client"],
-            "cn": ["客户端", "ke hu duan"],
-            "de": ["Client"],
-            "jp": ["クライアント", "kuraianto"],
-            "kr": ["클라이언트", "keullaieonteu"],
-            "ru": ["Клиент", "Client"]
-        },
-        {
-            "es": ["Conectarse"],
-            "fr": ["Se connecter"],
-            "en": ["Connect"],
-            "cn": ["连接", "lian jie"],
-            "de": ["Verbindung herstellen", "verbinden"],
-            "jp": ["接続する", "setsuzoku suru"],
-            "kr": ["연결하다", "yeongyeolhada"],
-            "ru": ["Подключиться", "Podklyuchit'sya"]
-        },
-        {
-            "es": ["Desconectarse"],
-            "fr": ["Se déconnecter"],
-            "en": ["Disconnect"],
-            "cn": ["断开", "duan kai"],
-            "de": ["Verbindung trennen", "deaktivieren"],
-            "jp": ["切断する", "ketsudan suru"],
-            "kr": ["연결 끊기", "yeongyeol kkeunki"],
-            "ru": ["Отключиться", "Otklyuchit'sya"]
-        },
-        {
-            "es": ["Contraseña"],
-            "fr": ["Mot de passe"],
-            "en": ["Password"],
-            "cn": ["密码", "mi ma"],
-            "de": ["Passwort", "Kennwort"],
-            "jp": ["パスワード", "pasuwādo"],
-            "kr": ["비밀번호", "bimilbeonho"],
-            "ru": ["Пароль", "Parol'"]
-        },
-        {
-            "es": ["Archivo"],
-            "fr": ["Fichier"],
-            "en": ["File"],
-            "cn": ["文件", "wen jian"],
-            "de": ["Datei"],
-            "jp": ["ファイル", "fairu"],
-            "kr": ["파일", "pail"],
-            "ru": ["Файл", "Fayl"]
-        },
-        {
-            "es": ["Carpeta"],
-            "fr": ["Dossier"],
-            "en": ["Folder", "Directory"],
-            "cn": ["文件夹", "wen jian jia"],
-            "de": ["Ordner"],
-            "jp": ["フォルダー", "forudā"],
-            "kr": ["폴더", "poldeo"],
-            "ru": ["Папка", "Papka"]
-        },
-        {
-            "es": ["Descargar"],
-            "fr": ["Télécharger"],
-            "en": ["Download"],
-            "cn": ["下载", "xia zai"],
-            "de": ["Herunterladen", "Download"],
-            "jp": ["ダウンロードする", "daunrōdo suru"],
-            "kr": ["다운로드", "daunrodeu"],
-            "ru": ["Скачать", "Skachat'"]
-        },
-        {
-            "es": ["Subir"],
-            "fr": ["Téléverser"],
-            "en": ["Upload"],
-            "cn": ["上传", "shang chuan"],
-            "de": ["Hochladen", "Upload"],
-            "jp": ["アップロードする", "appurōdo suru"],
-            "kr": ["업로드", "eobrodeu"],
-            "ru": ["Загрузить", "Zagruzit'"]
-        },
-        {
-            "es": ["Correo electrónico"],
-            "fr": ["Courriel", "Email"],
-            "en": ["Email"],
-            "cn": ["电子邮件", "dian zi you jian"],
-            "de": ["E-Mail"],
-            "jp": ["メール", "meeru"],
-            "kr": ["이메일", "imeil"],
-            "ru": ["Электронная почта", "Elektronnaya pochta"]
-        },
-        {
-            "es": ["Sitio web", "Página web"],
-            "fr": ["Site web"],
-            "en": ["Website"],
-            "cn": ["网站", "wang zhan"],
-            "de": ["Webseite"],
-            "jp": ["ウェブサイト", "uebusaito"],
-            "kr": ["웹사이트", "wepsaiteu"],
-            "ru": ["Веб-сайт", "Veb-sayt"]
-        },
-        {
-            "es": ["Enlace", "Hipervínculo"],
-            "fr": ["Lien", "Hyperlien"],
-            "en": ["Link", "Hyperlink"],
-            "cn": ["链接", "lian jie"],
-            "de": ["Link", "Hyperlink"],
-            "jp": ["リンク", "rinku"],
-            "kr": ["링크", "lingkeu"],
-            "ru": ["Ссылка", "Ssylka"]
-        },
-        {
-            "es": ["Base de datos"],
-            "fr": ["Base de données"],
-            "en": ["Database"],
-            "cn": ["数据库", "shu ju ku"],
-            "de": ["Datenbank"],
-            "jp": ["データベース", "dētabēsu"],
-            "kr": ["데이터베이스", "deiteobeiseu"],
-            "ru": ["База данных", "Baza dannykh"]
-        },
-        {
-            "es": ["Propiedad"],
-            "fr": ["Propriété"],
-            "en": ["Property"],
-            "cn": ["属性", "shu xing"],
-            "de": ["Eigenschaft"],
-            "jp": ["プロパティ", "puropati"],
-            "kr": ["속성", "sokseong"],
-            "ru": ["Свойство", "Svoystvo"]
-        },
-        {
-            "es": ["Parámetro"],
-            "fr": ["Paramètre"],
-            "en": ["Parameter"],
-            "cn": ["参数", "can shu"],
-            "de": ["Parameter"],
-            "jp": ["パラメーター", "paramētā"],
-            "kr": ["매개변수", "maegaebyeonsu"],
-            "ru": ["Параметр", "Parametr"]
-        },
-        {
-            "es": ["Red social"],
-            "fr": ["Réseau social"],
-            "en": ["Social network"],
-            "cn": ["社交网络", "she jiao wang luo"],
-            "de": ["Soziales Netzwerk"],
-            "jp": ["ソーシャルネットワーク", "sōsharu nettowāku"],
-            "kr": ["소셜 네트워크", "sosyeol neteuwokeu"],
-            "ru": ["Социальная сеть", "Sotsial'naya set'"]
-        },
-        {
-            "es": ["Seguridad"],
-            "fr": ["Sécurité"],
-            "en": ["Security"],
-            "cn": ["安全", "an quan"],
-            "de": ["Sicherheit"],
-            "jp": ["セキュリティ", "sekyuriti"],
-            "kr": ["보안", "boan"],
-            "ru": ["Безопасность", "Bezopasnost'"]
-        },
-        {
-            "es": ["Privacidad"],
-            "fr": ["Vie privée"],
-            "en": ["Privacy"],
-            "cn": ["隐私", "yin si"],
-            "de": ["Privatsphäre"],
-            "jp": ["プライバシー", "puraibashi"],
-            "kr": ["개인 정보", "gaein jeongbo"],
-            "ru": ["Конфиденциальность", "Konfidentsial'nost'"]
-        },
-        {
-            "es": ["Usuario"],
-            "fr": ["Utilisateur"],
-            "en": ["User"],
-            "cn": ["用户", "yong hu"],
-            "de": ["Benutzer"],
-            "jp": ["ユーザー", "yūzā"],
-            "kr": ["사용자", "sayongja"],
-            "ru": ["Пользователь", "Pol'zovatel'"]
-        },
-        {
-            "es": ["Interfaz"],
-            "fr": ["Interface"],
-            "en": ["Interface"],
-            "cn": ["界面", "jie mian"],
-            "de": ["Schnittstelle", "Interface"],
-            "jp": ["インターフェース", "intāfēsu"],
-            "kr": ["인터페이스", "inteopeiseu"],
-            "ru": ["Интерфейс", "Interfeys"]
-        },
-        {
-            "es": ["Configuración"],
-            "fr": ["Configuration"],
-            "en": ["Configuration"],
-            "cn": ["配置", "pei zhi"],
-            "de": ["Einstellung", "Konfiguration"],
-            "jp": ["設定", "せってい se tei"],
-            "kr": ["설정", "seoljeong"],
-            "ru": ["Конфигурация", "Konfiguratsiya"]
-        }, {
-            "es": ["Actualizar"],
-            "fr": ["Mettre à jour"],
-            "en": ["Update"],
-            "cn": ["更新", "geng xin"],
-            "de": ["Aktualisieren"],
-            "jp": ["更新する", "kōshin suru"],
-            "kr": ["업데이트하다", "eobeiteuhada"],
-            "ru": ["Обновить", "Obnovit'"]
-        }, {
-            "es": ["Borrar"],
-            "fr": ["Supprimer"],
-            "en": ["Delete", "Remove"],
-            "cn": ["删除", "shan chu"],
-            "de": ["Löschen"],
-            "jp": ["削除する", "sakujo suru"],
-            "kr": ["삭제하다", "sakjehada"],
-            "ru": ["Удалить", "Udalit'"]
-        }, {
-            "es": ["Guardar"],
-            "fr": ["Enregistrer", "Sauvegarder"],
-            "en": ["Save"],
-            "cn": ["保存", "bao cun"],
-            "de": ["Speichern"],
-            "jp": ["保存する", "hozon suru"],
-            "kr": ["저장하다", "jeojanghada"],
-            "ru": ["Сохранить", "Sokhranit'"]
-        }, {
-            "es": ["Imprimir"],
-            "fr": ["Imprimer"],
-            "en": ["Print"],
-            "cn": ["打印", "da yin"],
-            "de": ["Drucken"],
-            "jp": ["印刷する", "insatsu suru"],
-            "kr": ["인쇄하다", "inswaehada"],
-            "ru": ["Печатать", "Pechatat'"]
-        }, {
-            "es": ["Buscar"],
-            "fr": ["Rechercher"],
-            "en": ["Search"],
-            "cn": ["搜索", "sou suo"],
-            "de": ["Suchen"],
-            "jp": ["検索する", "kensaku suru"],
-            "kr": ["검색하다", "geomsaekhada"],
-            "ru": ["Искать", "Iskat'"]
-        }, {
-            "es": ["Copiar"],
-            "fr": ["Copier"],
-            "en": ["Copy"],
-            "cn": ["复制", "fu zhi"],
-            "de": ["Kopieren"],
-            "jp": ["コピーする", "kopī suru"],
-            "kr": ["복사하다", "boksahada"],
-            "ru": ["Копировать", "Kopirovat'"]
-        }, {
-            "es": ["Pegar"],
-            "fr": ["Coller"],
-            "en": ["Paste"],
-            "cn": ["粘贴", "nian tie"],
-            "de": ["Einfügen"],
-            "jp": ["貼り付ける", "haritsukeru"],
-            "kr": ["붙여넣다", "butyeoneotda"],
-            "ru": ["Вставить", "Vstavit'"]
-        }, {
-            "es": ["Cortar"],
-            "fr": ["Couper"],
-            "en": ["Cut"],
-            "cn": ["剪切", "jian qie"],
-            "de": ["Ausschneiden"],
-            "jp": ["切り取る", "kiritoru"],
-            "kr": ["자르다", "jareuda"],
-            "ru": ["Вырезать", "Vyrezat'"]
-        }, {
-            "es": ["Programar"],
-            "fr": ["Programmer"],
-            "en": ["Program"],
-            "cn": ["编程", "bian cheng"],
-            "de": ["Programmieren"],
-            "jp": ["プログラムする", "puroguramu suru"],
-            "kr": ["프로그래밍하다", "peurogeraminghada"],
-            "ru": ["Программировать", "Programmirovat'"]
-        }, {
-            "es": ["Código"],
-            "fr": ["Code"],
-            "en": ["Code"],
-            "cn": ["代码", "dai ma"],
-            "de": ["Code"],
-            "jp": ["コード", "kōdo"],
-            "kr": ["코드", "kodeu"],
-            "ru": ["Код", "Kod"]
-        }, {
-            "es": ["Depurar"],
-            "fr": ["Déboguer"],
-            "en": ["Debug"],
-            "cn": ["调试", "tiao shi"],
-            "de": ["Debuggen"],
-            "jp": ["デバッグする", "debaggusu ru"],
-            "kr": ["디버그하다", "dibeogeuhada"],
-            "ru": ["Отлаживать", "Otlazhivat'"]
-        }, {
-            "es": ["Compilar"],
-            "fr": ["Compiler"],
-            "en": ["Compile"],
-            "cn": ["编译", "bian yi"],
-            "de": ["Kompilieren"],
-            "jp": ["コンパイルする", "konpairu suru"],
-            "kr": ["컴파일하다", "keompailhada"],
-            "ru": ["Компилировать", "Kompilirovat'"]
-        }, {
-            "es": ["Ejecutar"],
-            "fr": ["Exécuter"],
-            "en": ["Run", "Execute"],
-            "cn": ["运行", "yun xing"],
-            "de": ["Ausführen"],
-            "jp": ["実行する", "jikkou suru"],
-            "kr": ["실행하다", "silhaenghada"],
-            "ru": ["Запустить", "Zapustit'"]
-        }, {
-            "es": ["Inteligencia artificial"],
-            "fr": ["Intelligence artificielle"],
-            "en": ["Artificial intelligence"],
-            "cn": ["人工智能", "ren gong zhi neng"],
-            "de": ["Künstliche Intelligenz"],
-            "jp": ["人工知能", "jinkou chinou"],
-            "kr": ["인공지능", "ingongjineung"],
-            "ru": ["Искусственный интеллект", "Iskusstvennyy intellekt"]
-        }, {
-            "es": ["Algoritmo"],
-            "fr": ["Algorithme"],
-            "en": ["Algorithm"],
-            "cn": ["算法", "suan fa"],
-            "de": ["Algorithmus"],
-            "jp": ["アルゴリズム", "arugorizumu"],
-            "kr": ["알고리즘", "algo-lijeum"],
-            "ru": ["Алгоритм", "Algoritm"]
-        }, {
-            "es": ["Diagrama de flujo"],
-            "fr": ["Organigramme"],
-            "en": ["Flowchart"],
-            "cn": ["流程图", "liu cheng tu"],
-            "de": ["Flussdiagramm"],
-            "jp": ["フローチャート", "furōchāto"],
-            "kr": ["순서도", "sunseodo"],
-            "ru": ["Блок-схема", "Blok-skhema"]
-        }, {
-            "es": ["Base de datos"],
-            "fr": ["Base de données"],
-            "en": ["Database"],
-            "cn": ["数据库", "shu ju ku"],
-            "de": ["Datenbank"],
-            "jp": ["データベース", "dētabēsu"],
-            "kr": ["데이터베이스", "deiteobeiseu"],
-            "ru": ["База данных", "Baza dannykh"]
-        }, {
-            "es": ["Servidores en la nube"],
-            "fr": ["Serveurs cloud"],
-            "en": ["Cloud servers"],
-            "cn": ["云服务器", "yun fu wu qi"],
-            "de": ["Cloud-Server"],
-            "jp": ["クラウドサーバー", "kuraudo sābā"],
-            "kr": ["클라우드 서버", "keullaudeu seobeo"],
-            "ru": ["Облачные серверы", "Oblachnye servery"]
-        }, {
-            "es": ["Protocolo"],
-            "fr": ["Protocole"],
-            "en": ["Protocol"],
-            "cn": ["协议", "xie yi"],
-            "de": ["Protokoll"],
-            "jp": ["プロトコル", "purotokoru"],
-            "kr": ["프로토콜", "peulotokol"],
-            "ru": ["Протокол", "Protokol"]
-        }, {
-            "es": ["Red neuronal"],
-            "fr": ["Réseau neuronal"],
-            "en": ["Neural network"],
-            "cn": ["神经网络", "shen jing wang luo"],
-            "de": ["Neuronales Netzwerk"],
-            "jp": ["ニューラルネットワーク", "nyūraru nettowāku"],
-            "kr": ["신경망", "singeongmang"],
-            "ru": ["Нейронная сеть", "Neyronnaya set'"]
-        }, {
-            "es": ["Programación orientada a objetos"],
-            "fr": ["Programmation orientée objet"],
-            "en": ["Object-oriented programming"],
-            "cn": ["面向对象编程", "mian xiang dui xiang bian cheng"],
-            "de": ["Objektorientierte Programmierung"],
-            "jp": ["オブジェクト指向プログラミング", "obujekuto shikou puroguramingu"],
-            "kr": ["객체 지향 프로그래밍", "gaekche ji-hyang peurogeuraeming"],
-            "ru": ["Объектно-ориентированное программирование", "Ob'yektno-orientirovannoye programmirovaniye"]
-        }, {
-            "es": ["Cifrado"],
-            "fr": ["Chiffrement"],
-            "en": ["Encryption"],
-            "cn": ["加密", "jia mi"],
-            "de": ["Verschlüsselung"],
-            "jp": ["暗号化", "angouka"],
-            "kr": ["암호화", "amhohwa"],
-            "ru": ["Шифрование", "Shifrovaniye"]
-        }
-    ]
+	"schema": 2,
+	"id": "vocabulaire_de_l_informatique",
+	"name": {
+		"es": "Informática",
+		"fr": "Informatique",
+		"en": "Computer Science",
+		"cn": "计算机科学 (ji suan ji ke xue)",
+		"de": "Informatik",
+		"jp": "コンピュータサイエンス (konpyūta saiensu)",
+		"kr": "컴퓨터과학 (keompyuteo gwahak)",
+		"ru": "Информатика (Informatika)"
+	},
+	"langs": [
+		"es",
+		"fr",
+		"en",
+		"cn",
+		"de",
+		"jp",
+		"kr",
+		"ru"
+	],
+	"elements": {
+		"fa1f165a84f44945aeac5bd8fc129b71": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Ordenador",
+				"Computadora"
+			],
+			"fr": [
+				"Ordinateur"
+			],
+			"en": [
+				"Computer"
+			],
+			"cn": [
+				"电脑",
+				"dian nao"
+			],
+			"de": [
+				"Computer",
+				"Rechner"
+			],
+			"jp": [
+				"コンピュータ",
+				"konpyūta"
+			],
+			"kr": [
+				"컴퓨터",
+				"keompyuteo"
+			],
+			"ru": [
+				"Компьютер",
+				"Kompyuter"
+			]
+		},
+		"0cd28e18996d4b7aab08f5f5afab5724": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Pantalla"
+			],
+			"fr": [
+				"Écran"
+			],
+			"en": [
+				"Screen",
+				"Monitor"
+			],
+			"cn": [
+				"屏幕",
+				"ping mu"
+			],
+			"de": [
+				"Bildschirm",
+				"Monitor"
+			],
+			"jp": [
+				"スクリーン",
+				"モニター sukuriin",
+				"monitā"
+			],
+			"kr": [
+				"스크린",
+				"모니터 seukeurin",
+				"moniteo"
+			],
+			"ru": [
+				"Экран",
+				"Монитор Ekran",
+				"Monitor"
+			]
+		},
+		"53778283c2454047b119a56e6fd26001": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Teclado"
+			],
+			"fr": [
+				"Clavier"
+			],
+			"en": [
+				"Keyboard"
+			],
+			"cn": [
+				"键盘",
+				"jian pan"
+			],
+			"de": [
+				"Tastatur"
+			],
+			"jp": [
+				"キーボード",
+				"kiibōdo"
+			],
+			"kr": [
+				"키보드",
+				"kibodeu"
+			],
+			"ru": [
+				"Клавиатура",
+				"Klaviatura"
+			]
+		},
+		"5f589c558fb944e08f0e6e9512faeb31": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Ratón"
+			],
+			"fr": [
+				"Souris"
+			],
+			"en": [
+				"Mouse"
+			],
+			"cn": [
+				"鼠标",
+				"shu biao"
+			],
+			"de": [
+				"Maus"
+			],
+			"jp": [
+				"マウス",
+				"mausu"
+			],
+			"kr": [
+				"마우스",
+				"mauseu"
+			],
+			"ru": [
+				"Мышь",
+				"Mysh'"
+			]
+		},
+		"af8596d0db2b42ee921fa3e7308114ee": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Impresora"
+			],
+			"fr": [
+				"Imprimante"
+			],
+			"en": [
+				"Printer"
+			],
+			"cn": [
+				"打印机",
+				"da yin ji"
+			],
+			"de": [
+				"Drucker"
+			],
+			"jp": [
+				"プリンター",
+				"purintā"
+			],
+			"kr": [
+				"프린터",
+				"peurinteo"
+			],
+			"ru": [
+				"Принтер",
+				"Printer"
+			]
+		},
+		"d3751f4d19e440d381126002d2ee7686": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Disco duro"
+			],
+			"fr": [
+				"Disque dur"
+			],
+			"en": [
+				"Hard drive",
+				"Disk"
+			],
+			"cn": [
+				"硬盘",
+				"ying pan"
+			],
+			"de": [
+				"Festplatte"
+			],
+			"jp": [
+				"ハードディスク",
+				"haado disuku"
+			],
+			"kr": [
+				"하드 디스크",
+				"hadeu diseukeu"
+			],
+			"ru": [
+				"Жесткий диск",
+				"Zhestkiy disk"
+			]
+		},
+		"37572e926879435daf4493cce46e052e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Memoria RAM"
+			],
+			"fr": [
+				"Mémoire RAM"
+			],
+			"en": [
+				"RAM"
+			],
+			"cn": [
+				"内存",
+				"nei cun"
+			],
+			"de": [
+				"RAM",
+				"Arbeitsspeicher"
+			],
+			"jp": [
+				"メモリ",
+				"memori"
+			],
+			"kr": [
+				"램",
+				"램메모리 raem",
+				"raemmemori"
+			],
+			"ru": [
+				"ОЗУ",
+				"Оперативная память OZU",
+				"Operativnaya pamyat'"
+			]
+		},
+		"53bd6a8e44da4dd5ab3d1b19e32937c6": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"CPU"
+			],
+			"fr": [
+				"Unité centrale",
+				"CPU"
+			],
+			"en": [
+				"CPU",
+				"Central Processing Unit"
+			],
+			"cn": [
+				"中央处理器",
+				"zhong yang chu li qi"
+			],
+			"de": [
+				"CPU",
+				"Zentraleinheit"
+			],
+			"jp": [
+				"CPU",
+				"c.p.u."
+			],
+			"kr": [
+				"중앙 처리 장치",
+				"중앙 프로세서 jungang cheri jangchi",
+				"jungang peurosesa"
+			],
+			"ru": [
+				"ЦПУ",
+				"Центральный процессор TSPU",
+				"Tsentral'nyy protsessor"
+			]
+		},
+		"c8497a0b6ba444079f0d39a51242bef5": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Tarjeta gráfica"
+			],
+			"fr": [
+				"Carte graphique"
+			],
+			"en": [
+				"Graphics card"
+			],
+			"cn": [
+				"显卡",
+				"xian ka"
+			],
+			"de": [
+				"Grafikkarte"
+			],
+			"jp": [
+				"グラフィックカード",
+				"gurafikku kaado"
+			],
+			"kr": [
+				"그래픽카드",
+				"geuraepikkadeu"
+			],
+			"ru": [
+				"Графическая карта",
+				"Graficheskaya karta"
+			]
+		},
+		"3cb29c6d22d94c0da435e26d9ca5d539": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Placa base"
+			],
+			"fr": [
+				"Carte mère"
+			],
+			"en": [
+				"Motherboard"
+			],
+			"cn": [
+				"主板",
+				"zhu ban"
+			],
+			"de": [
+				"Hauptplatine"
+			],
+			"jp": [
+				"マザーボード",
+				"mazābōdo"
+			],
+			"kr": [
+				"메인보드",
+				"meinbodeu"
+			],
+			"ru": [
+				"Материнская плата",
+				"Materinskaya plata"
+			]
+		},
+		"7c838bed06e0475c83fc4fa3d278b40c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Fuente de alimentación"
+			],
+			"fr": [
+				"Alimentation"
+			],
+			"en": [
+				"Power supply"
+			],
+			"cn": [
+				"电源",
+				"dian yuan"
+			],
+			"de": [
+				"Netzteil"
+			],
+			"jp": [
+				"電源",
+				"den gen"
+			],
+			"kr": [
+				"전원 공급장치",
+				"jeon-won gong-geubjanchi"
+			],
+			"ru": [
+				"Блок питания",
+				"Blok pitaniya"
+			]
+		},
+		"5e8b6fd9e2e64a3baca5aaf51e8e3140": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Unidad de CD",
+				"Unidad óptica"
+			],
+			"fr": [
+				"Lecteur de CD",
+				"Lecteur optique"
+			],
+			"en": [
+				"CD drive",
+				"Optical drive"
+			],
+			"cn": [
+				"光驱",
+				"guang qu"
+			],
+			"de": [
+				"CD-Laufwerk",
+				"Optisches Laufwerk"
+			],
+			"jp": [
+				"CDドライブ",
+				"光学ドライブ shiidii doraibu",
+				"kōgaku doraibu"
+			],
+			"kr": [
+				"CD 드라이브",
+				"광학 드라이브 CD deuraibeu",
+				"gwanghak deuraibeu"
+			],
+			"ru": [
+				"CD-привод",
+				"Оптический привод CD-privod",
+				"Opticheskiy privod"
+			]
+		},
+		"dd185ec21d8f4ac989074536fd37e64a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Software"
+			],
+			"fr": [
+				"Logiciel"
+			],
+			"en": [
+				"Software"
+			],
+			"cn": [
+				"软件",
+				"ruan jian"
+			],
+			"de": [
+				"Software"
+			],
+			"jp": [
+				"ソフトウェア",
+				"sofutowea"
+			],
+			"kr": [
+				"소프트웨어",
+				"sopeuteuweeo"
+			],
+			"ru": [
+				"Программное обеспечение",
+				"Programmnoe obespechenie"
+			]
+		},
+		"060e9fc033ad4a7b809265a3af04a00e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Hardware"
+			],
+			"fr": [
+				"Matériel"
+			],
+			"en": [
+				"Hardware"
+			],
+			"cn": [
+				"硬件",
+				"ying jian"
+			],
+			"de": [
+				"Hardware"
+			],
+			"jp": [
+				"ハードウェア",
+				"hādowea"
+			],
+			"kr": [
+				"하드웨어",
+				"hadeuweeo"
+			],
+			"ru": [
+				"Аппаратное обеспечение",
+				"Apparatnoe obespechenie"
+			]
+		},
+		"476abcb453a4494097f805e2046889e1": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Sistema operativo"
+			],
+			"fr": [
+				"Système d'exploitation"
+			],
+			"en": [
+				"Operating system"
+			],
+			"cn": [
+				"操作系统",
+				"cao zuo xi tong"
+			],
+			"de": [
+				"Betriebssystem"
+			],
+			"jp": [
+				"オペレーティングシステム",
+				"opereetingu shisutemu"
+			],
+			"kr": [
+				"운영체제",
+				"un-yeong cheje"
+			],
+			"ru": [
+				"Операционная система",
+				"Operatsionnaya sistema"
+			]
+		},
+		"31ed960d10fe4510beda6dfc42075191": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Navegador",
+				"Explorador web"
+			],
+			"fr": [
+				"Navigateur"
+			],
+			"en": [
+				"Browser",
+				"Web browser"
+			],
+			"cn": [
+				"浏览器",
+				"liu lan qi"
+			],
+			"de": [
+				"Browser",
+				"Webbrowser"
+			],
+			"jp": [
+				"ブラウザ",
+				"ネットブラウザ burauza",
+				"netto burauza"
+			],
+			"kr": [
+				"브라우저",
+				"웹 브라우저 beura-uja",
+				"web beura-uja"
+			],
+			"ru": [
+				"Браузер",
+				"Веб-браузер Brauzer",
+				"Veb-brauzer"
+			]
+		},
+		"e7cadcc11e3e44938801adc92c647560": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Internet"
+			],
+			"fr": [
+				"Internet"
+			],
+			"en": [
+				"Internet"
+			],
+			"cn": [
+				"互联网",
+				"hu lian wang"
+			],
+			"de": [
+				"Internet"
+			],
+			"jp": [
+				"インターネット",
+				"intaanetto"
+			],
+			"kr": [
+				"인터넷",
+				"inteonet"
+			],
+			"ru": [
+				"Интернет",
+				"Internet"
+			]
+		},
+		"883f4119a24244ddab2affc6df89c36f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Red"
+			],
+			"fr": [
+				"Réseau"
+			],
+			"en": [
+				"Network"
+			],
+			"cn": [
+				"网络",
+				"wang luo"
+			],
+			"de": [
+				"Netzwerk"
+			],
+			"jp": [
+				"ネットワーク",
+				"nettowāku"
+			],
+			"kr": [
+				"네트워크",
+				"neteuwokeu"
+			],
+			"ru": [
+				"Сеть",
+				"Set'"
+			]
+		},
+		"940a14af4c73495291e09c283e31dc35": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Servidor"
+			],
+			"fr": [
+				"Serveur"
+			],
+			"en": [
+				"Server"
+			],
+			"cn": [
+				"服务器",
+				"fu wu qi"
+			],
+			"de": [
+				"Server"
+			],
+			"jp": [
+				"サーバー",
+				"sābā"
+			],
+			"kr": [
+				"서버",
+				"seobeo"
+			],
+			"ru": [
+				"Сервер",
+				"Server"
+			]
+		},
+		"a7afadcf2dda4a2cb932d607acba905b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Cliente"
+			],
+			"fr": [
+				"Client"
+			],
+			"en": [
+				"Client"
+			],
+			"cn": [
+				"客户端",
+				"ke hu duan"
+			],
+			"de": [
+				"Client"
+			],
+			"jp": [
+				"クライアント",
+				"kuraianto"
+			],
+			"kr": [
+				"클라이언트",
+				"keullaieonteu"
+			],
+			"ru": [
+				"Клиент",
+				"Client"
+			]
+		},
+		"526aee9c776c4869be4fe2bc85e0f517": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Conectarse"
+			],
+			"fr": [
+				"Se connecter"
+			],
+			"en": [
+				"Connect"
+			],
+			"cn": [
+				"连接",
+				"lian jie"
+			],
+			"de": [
+				"Verbindung herstellen",
+				"verbinden"
+			],
+			"jp": [
+				"接続する",
+				"setsuzoku suru"
+			],
+			"kr": [
+				"연결하다",
+				"yeongyeolhada"
+			],
+			"ru": [
+				"Подключиться",
+				"Podklyuchit'sya"
+			]
+		},
+		"7236f7d89c5e44fabf790b506d077f87": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Desconectarse"
+			],
+			"fr": [
+				"Se déconnecter"
+			],
+			"en": [
+				"Disconnect"
+			],
+			"cn": [
+				"断开",
+				"duan kai"
+			],
+			"de": [
+				"Verbindung trennen",
+				"deaktivieren"
+			],
+			"jp": [
+				"切断する",
+				"ketsudan suru"
+			],
+			"kr": [
+				"연결 끊기",
+				"yeongyeol kkeunki"
+			],
+			"ru": [
+				"Отключиться",
+				"Otklyuchit'sya"
+			]
+		},
+		"9bb28ff2ae5d44ee8d4f893325fecfb9": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Contraseña"
+			],
+			"fr": [
+				"Mot de passe"
+			],
+			"en": [
+				"Password"
+			],
+			"cn": [
+				"密码",
+				"mi ma"
+			],
+			"de": [
+				"Passwort",
+				"Kennwort"
+			],
+			"jp": [
+				"パスワード",
+				"pasuwādo"
+			],
+			"kr": [
+				"비밀번호",
+				"bimilbeonho"
+			],
+			"ru": [
+				"Пароль",
+				"Parol'"
+			]
+		},
+		"0b4ce85809e74edcb44e0cdfc91398ba": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Archivo"
+			],
+			"fr": [
+				"Fichier"
+			],
+			"en": [
+				"File"
+			],
+			"cn": [
+				"文件",
+				"wen jian"
+			],
+			"de": [
+				"Datei"
+			],
+			"jp": [
+				"ファイル",
+				"fairu"
+			],
+			"kr": [
+				"파일",
+				"pail"
+			],
+			"ru": [
+				"Файл",
+				"Fayl"
+			]
+		},
+		"f5f95220ad6b41d685cd25987a729116": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Carpeta"
+			],
+			"fr": [
+				"Dossier"
+			],
+			"en": [
+				"Folder",
+				"Directory"
+			],
+			"cn": [
+				"文件夹",
+				"wen jian jia"
+			],
+			"de": [
+				"Ordner"
+			],
+			"jp": [
+				"フォルダー",
+				"forudā"
+			],
+			"kr": [
+				"폴더",
+				"poldeo"
+			],
+			"ru": [
+				"Папка",
+				"Papka"
+			]
+		},
+		"5e06feb8d08143d280b481419174a04a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Descargar"
+			],
+			"fr": [
+				"Télécharger"
+			],
+			"en": [
+				"Download"
+			],
+			"cn": [
+				"下载",
+				"xia zai"
+			],
+			"de": [
+				"Herunterladen",
+				"Download"
+			],
+			"jp": [
+				"ダウンロードする",
+				"daunrōdo suru"
+			],
+			"kr": [
+				"다운로드",
+				"daunrodeu"
+			],
+			"ru": [
+				"Скачать",
+				"Skachat'"
+			]
+		},
+		"cddf1dab8ddc4685bc4be0280f1d578b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Subir"
+			],
+			"fr": [
+				"Téléverser"
+			],
+			"en": [
+				"Upload"
+			],
+			"cn": [
+				"上传",
+				"shang chuan"
+			],
+			"de": [
+				"Hochladen",
+				"Upload"
+			],
+			"jp": [
+				"アップロードする",
+				"appurōdo suru"
+			],
+			"kr": [
+				"업로드",
+				"eobrodeu"
+			],
+			"ru": [
+				"Загрузить",
+				"Zagruzit'"
+			]
+		},
+		"be4f31ce8dfe4b74b1e5c0b10cd9ad21": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Correo electrónico"
+			],
+			"fr": [
+				"Courriel",
+				"Email"
+			],
+			"en": [
+				"Email"
+			],
+			"cn": [
+				"电子邮件",
+				"dian zi you jian"
+			],
+			"de": [
+				"E-Mail"
+			],
+			"jp": [
+				"メール",
+				"meeru"
+			],
+			"kr": [
+				"이메일",
+				"imeil"
+			],
+			"ru": [
+				"Электронная почта",
+				"Elektronnaya pochta"
+			]
+		},
+		"aeb185ae8179459f87f94d225ea5cb22": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Sitio web",
+				"Página web"
+			],
+			"fr": [
+				"Site web"
+			],
+			"en": [
+				"Website"
+			],
+			"cn": [
+				"网站",
+				"wang zhan"
+			],
+			"de": [
+				"Webseite"
+			],
+			"jp": [
+				"ウェブサイト",
+				"uebusaito"
+			],
+			"kr": [
+				"웹사이트",
+				"wepsaiteu"
+			],
+			"ru": [
+				"Веб-сайт",
+				"Veb-sayt"
+			]
+		},
+		"be0ebad75a5d43fdbfbeecb36363a310": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Enlace",
+				"Hipervínculo"
+			],
+			"fr": [
+				"Lien",
+				"Hyperlien"
+			],
+			"en": [
+				"Link",
+				"Hyperlink"
+			],
+			"cn": [
+				"链接",
+				"lian jie"
+			],
+			"de": [
+				"Link",
+				"Hyperlink"
+			],
+			"jp": [
+				"リンク",
+				"rinku"
+			],
+			"kr": [
+				"링크",
+				"lingkeu"
+			],
+			"ru": [
+				"Ссылка",
+				"Ssylka"
+			]
+		},
+		"bc3335955e204e3091e3cbdd8bd1b944": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Base de datos"
+			],
+			"fr": [
+				"Base de données"
+			],
+			"en": [
+				"Database"
+			],
+			"cn": [
+				"数据库",
+				"shu ju ku"
+			],
+			"de": [
+				"Datenbank"
+			],
+			"jp": [
+				"データベース",
+				"dētabēsu"
+			],
+			"kr": [
+				"데이터베이스",
+				"deiteobeiseu"
+			],
+			"ru": [
+				"База данных",
+				"Baza dannykh"
+			]
+		},
+		"6dd893f72aed499991c8d65f7a7aba00": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Propiedad"
+			],
+			"fr": [
+				"Propriété"
+			],
+			"en": [
+				"Property"
+			],
+			"cn": [
+				"属性",
+				"shu xing"
+			],
+			"de": [
+				"Eigenschaft"
+			],
+			"jp": [
+				"プロパティ",
+				"puropati"
+			],
+			"kr": [
+				"속성",
+				"sokseong"
+			],
+			"ru": [
+				"Свойство",
+				"Svoystvo"
+			]
+		},
+		"b0f44946b08f4aa1a40d27e9c10961da": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Parámetro"
+			],
+			"fr": [
+				"Paramètre"
+			],
+			"en": [
+				"Parameter"
+			],
+			"cn": [
+				"参数",
+				"can shu"
+			],
+			"de": [
+				"Parameter"
+			],
+			"jp": [
+				"パラメーター",
+				"paramētā"
+			],
+			"kr": [
+				"매개변수",
+				"maegaebyeonsu"
+			],
+			"ru": [
+				"Параметр",
+				"Parametr"
+			]
+		},
+		"9089d5127f6446c1a4e24aa7de35c615": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Red social"
+			],
+			"fr": [
+				"Réseau social"
+			],
+			"en": [
+				"Social network"
+			],
+			"cn": [
+				"社交网络",
+				"she jiao wang luo"
+			],
+			"de": [
+				"Soziales Netzwerk"
+			],
+			"jp": [
+				"ソーシャルネットワーク",
+				"sōsharu nettowāku"
+			],
+			"kr": [
+				"소셜 네트워크",
+				"sosyeol neteuwokeu"
+			],
+			"ru": [
+				"Социальная сеть",
+				"Sotsial'naya set'"
+			]
+		},
+		"c62b8301a0fe46cf80a2cfd8d0a2abc2": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Seguridad"
+			],
+			"fr": [
+				"Sécurité"
+			],
+			"en": [
+				"Security"
+			],
+			"cn": [
+				"安全",
+				"an quan"
+			],
+			"de": [
+				"Sicherheit"
+			],
+			"jp": [
+				"セキュリティ",
+				"sekyuriti"
+			],
+			"kr": [
+				"보안",
+				"boan"
+			],
+			"ru": [
+				"Безопасность",
+				"Bezopasnost'"
+			]
+		},
+		"7274310e14654b938a6537effdbe5854": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Privacidad"
+			],
+			"fr": [
+				"Vie privée"
+			],
+			"en": [
+				"Privacy"
+			],
+			"cn": [
+				"隐私",
+				"yin si"
+			],
+			"de": [
+				"Privatsphäre"
+			],
+			"jp": [
+				"プライバシー",
+				"puraibashi"
+			],
+			"kr": [
+				"개인 정보",
+				"gaein jeongbo"
+			],
+			"ru": [
+				"Конфиденциальность",
+				"Konfidentsial'nost'"
+			]
+		},
+		"032ff87c22e44005aa3ca7051281b2c6": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Usuario"
+			],
+			"fr": [
+				"Utilisateur"
+			],
+			"en": [
+				"User"
+			],
+			"cn": [
+				"用户",
+				"yong hu"
+			],
+			"de": [
+				"Benutzer"
+			],
+			"jp": [
+				"ユーザー",
+				"yūzā"
+			],
+			"kr": [
+				"사용자",
+				"sayongja"
+			],
+			"ru": [
+				"Пользователь",
+				"Pol'zovatel'"
+			]
+		},
+		"276c3edb9e74477ba61ed66dcee16efe": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Interfaz"
+			],
+			"fr": [
+				"Interface"
+			],
+			"en": [
+				"Interface"
+			],
+			"cn": [
+				"界面",
+				"jie mian"
+			],
+			"de": [
+				"Schnittstelle",
+				"Interface"
+			],
+			"jp": [
+				"インターフェース",
+				"intāfēsu"
+			],
+			"kr": [
+				"인터페이스",
+				"inteopeiseu"
+			],
+			"ru": [
+				"Интерфейс",
+				"Interfeys"
+			]
+		},
+		"9f56856273df424ea39a2482df8596ce": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Configuración"
+			],
+			"fr": [
+				"Configuration"
+			],
+			"en": [
+				"Configuration"
+			],
+			"cn": [
+				"配置",
+				"pei zhi"
+			],
+			"de": [
+				"Einstellung",
+				"Konfiguration"
+			],
+			"jp": [
+				"設定",
+				"せってい se tei"
+			],
+			"kr": [
+				"설정",
+				"seoljeong"
+			],
+			"ru": [
+				"Конфигурация",
+				"Konfiguratsiya"
+			]
+		},
+		"bf4ab201e4df452a8700e262519eef6f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Actualizar"
+			],
+			"fr": [
+				"Mettre à jour"
+			],
+			"en": [
+				"Update"
+			],
+			"cn": [
+				"更新",
+				"geng xin"
+			],
+			"de": [
+				"Aktualisieren"
+			],
+			"jp": [
+				"更新する",
+				"kōshin suru"
+			],
+			"kr": [
+				"업데이트하다",
+				"eobeiteuhada"
+			],
+			"ru": [
+				"Обновить",
+				"Obnovit'"
+			]
+		},
+		"26e034eb3414406590b37f2270f973a4": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Borrar"
+			],
+			"fr": [
+				"Supprimer"
+			],
+			"en": [
+				"Delete",
+				"Remove"
+			],
+			"cn": [
+				"删除",
+				"shan chu"
+			],
+			"de": [
+				"Löschen"
+			],
+			"jp": [
+				"削除する",
+				"sakujo suru"
+			],
+			"kr": [
+				"삭제하다",
+				"sakjehada"
+			],
+			"ru": [
+				"Удалить",
+				"Udalit'"
+			]
+		},
+		"b3337994dc0a4dc5b9cb96a69d51cbca": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Guardar"
+			],
+			"fr": [
+				"Enregistrer",
+				"Sauvegarder"
+			],
+			"en": [
+				"Save"
+			],
+			"cn": [
+				"保存",
+				"bao cun"
+			],
+			"de": [
+				"Speichern"
+			],
+			"jp": [
+				"保存する",
+				"hozon suru"
+			],
+			"kr": [
+				"저장하다",
+				"jeojanghada"
+			],
+			"ru": [
+				"Сохранить",
+				"Sokhranit'"
+			]
+		},
+		"bae4cdab770a4db8af1c3c5ad2602fe2": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Imprimir"
+			],
+			"fr": [
+				"Imprimer"
+			],
+			"en": [
+				"Print"
+			],
+			"cn": [
+				"打印",
+				"da yin"
+			],
+			"de": [
+				"Drucken"
+			],
+			"jp": [
+				"印刷する",
+				"insatsu suru"
+			],
+			"kr": [
+				"인쇄하다",
+				"inswaehada"
+			],
+			"ru": [
+				"Печатать",
+				"Pechatat'"
+			]
+		},
+		"ba3a1962a7b8409588c3c6b23f3d9e96": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Buscar"
+			],
+			"fr": [
+				"Rechercher"
+			],
+			"en": [
+				"Search"
+			],
+			"cn": [
+				"搜索",
+				"sou suo"
+			],
+			"de": [
+				"Suchen"
+			],
+			"jp": [
+				"検索する",
+				"kensaku suru"
+			],
+			"kr": [
+				"검색하다",
+				"geomsaekhada"
+			],
+			"ru": [
+				"Искать",
+				"Iskat'"
+			]
+		},
+		"0d1fc7d48a9b473e8730061bd795f568": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Copiar"
+			],
+			"fr": [
+				"Copier"
+			],
+			"en": [
+				"Copy"
+			],
+			"cn": [
+				"复制",
+				"fu zhi"
+			],
+			"de": [
+				"Kopieren"
+			],
+			"jp": [
+				"コピーする",
+				"kopī suru"
+			],
+			"kr": [
+				"복사하다",
+				"boksahada"
+			],
+			"ru": [
+				"Копировать",
+				"Kopirovat'"
+			]
+		},
+		"6d248729a5ed4db6814516c5a018d64e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Pegar"
+			],
+			"fr": [
+				"Coller"
+			],
+			"en": [
+				"Paste"
+			],
+			"cn": [
+				"粘贴",
+				"nian tie"
+			],
+			"de": [
+				"Einfügen"
+			],
+			"jp": [
+				"貼り付ける",
+				"haritsukeru"
+			],
+			"kr": [
+				"붙여넣다",
+				"butyeoneotda"
+			],
+			"ru": [
+				"Вставить",
+				"Vstavit'"
+			]
+		},
+		"68ab0c971147441cae19f56ae8356f2b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Cortar"
+			],
+			"fr": [
+				"Couper"
+			],
+			"en": [
+				"Cut"
+			],
+			"cn": [
+				"剪切",
+				"jian qie"
+			],
+			"de": [
+				"Ausschneiden"
+			],
+			"jp": [
+				"切り取る",
+				"kiritoru"
+			],
+			"kr": [
+				"자르다",
+				"jareuda"
+			],
+			"ru": [
+				"Вырезать",
+				"Vyrezat'"
+			]
+		},
+		"3eb15e8292d240beaae1b2d6f8c0dad3": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Programar"
+			],
+			"fr": [
+				"Programmer"
+			],
+			"en": [
+				"Program"
+			],
+			"cn": [
+				"编程",
+				"bian cheng"
+			],
+			"de": [
+				"Programmieren"
+			],
+			"jp": [
+				"プログラムする",
+				"puroguramu suru"
+			],
+			"kr": [
+				"프로그래밍하다",
+				"peurogeraminghada"
+			],
+			"ru": [
+				"Программировать",
+				"Programmirovat'"
+			]
+		},
+		"ccc9a8c04d2b45a68688783e58613a73": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Código"
+			],
+			"fr": [
+				"Code"
+			],
+			"en": [
+				"Code"
+			],
+			"cn": [
+				"代码",
+				"dai ma"
+			],
+			"de": [
+				"Code"
+			],
+			"jp": [
+				"コード",
+				"kōdo"
+			],
+			"kr": [
+				"코드",
+				"kodeu"
+			],
+			"ru": [
+				"Код",
+				"Kod"
+			]
+		},
+		"a1c8680c6c334f92a44ecfc12143d966": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Depurar"
+			],
+			"fr": [
+				"Déboguer"
+			],
+			"en": [
+				"Debug"
+			],
+			"cn": [
+				"调试",
+				"tiao shi"
+			],
+			"de": [
+				"Debuggen"
+			],
+			"jp": [
+				"デバッグする",
+				"debaggusu ru"
+			],
+			"kr": [
+				"디버그하다",
+				"dibeogeuhada"
+			],
+			"ru": [
+				"Отлаживать",
+				"Otlazhivat'"
+			]
+		},
+		"8884b1ee90ae4498a9405f92ce082edb": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Compilar"
+			],
+			"fr": [
+				"Compiler"
+			],
+			"en": [
+				"Compile"
+			],
+			"cn": [
+				"编译",
+				"bian yi"
+			],
+			"de": [
+				"Kompilieren"
+			],
+			"jp": [
+				"コンパイルする",
+				"konpairu suru"
+			],
+			"kr": [
+				"컴파일하다",
+				"keompailhada"
+			],
+			"ru": [
+				"Компилировать",
+				"Kompilirovat'"
+			]
+		},
+		"b4b5eda4ca48461c83dbfceca8e50adc": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Ejecutar"
+			],
+			"fr": [
+				"Exécuter"
+			],
+			"en": [
+				"Run",
+				"Execute"
+			],
+			"cn": [
+				"运行",
+				"yun xing"
+			],
+			"de": [
+				"Ausführen"
+			],
+			"jp": [
+				"実行する",
+				"jikkou suru"
+			],
+			"kr": [
+				"실행하다",
+				"silhaenghada"
+			],
+			"ru": [
+				"Запустить",
+				"Zapustit'"
+			]
+		},
+		"7541554b15f4431596e781ac43937ea8": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Inteligencia artificial"
+			],
+			"fr": [
+				"Intelligence artificielle"
+			],
+			"en": [
+				"Artificial intelligence"
+			],
+			"cn": [
+				"人工智能",
+				"ren gong zhi neng"
+			],
+			"de": [
+				"Künstliche Intelligenz"
+			],
+			"jp": [
+				"人工知能",
+				"jinkou chinou"
+			],
+			"kr": [
+				"인공지능",
+				"ingongjineung"
+			],
+			"ru": [
+				"Искусственный интеллект",
+				"Iskusstvennyy intellekt"
+			]
+		},
+		"4a828a8ed40f45fc80cc22b65d9e6846": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Algoritmo"
+			],
+			"fr": [
+				"Algorithme"
+			],
+			"en": [
+				"Algorithm"
+			],
+			"cn": [
+				"算法",
+				"suan fa"
+			],
+			"de": [
+				"Algorithmus"
+			],
+			"jp": [
+				"アルゴリズム",
+				"arugorizumu"
+			],
+			"kr": [
+				"알고리즘",
+				"algo-lijeum"
+			],
+			"ru": [
+				"Алгоритм",
+				"Algoritm"
+			]
+		},
+		"b1e6bac6fd614d6a8f2f077e025b5d7e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Diagrama de flujo"
+			],
+			"fr": [
+				"Organigramme"
+			],
+			"en": [
+				"Flowchart"
+			],
+			"cn": [
+				"流程图",
+				"liu cheng tu"
+			],
+			"de": [
+				"Flussdiagramm"
+			],
+			"jp": [
+				"フローチャート",
+				"furōchāto"
+			],
+			"kr": [
+				"순서도",
+				"sunseodo"
+			],
+			"ru": [
+				"Блок-схема",
+				"Blok-skhema"
+			]
+		},
+		"7c7bf3dbb0ca469882835f4aab1abb30": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Base de datos"
+			],
+			"fr": [
+				"Base de données"
+			],
+			"en": [
+				"Database"
+			],
+			"cn": [
+				"数据库",
+				"shu ju ku"
+			],
+			"de": [
+				"Datenbank"
+			],
+			"jp": [
+				"データベース",
+				"dētabēsu"
+			],
+			"kr": [
+				"데이터베이스",
+				"deiteobeiseu"
+			],
+			"ru": [
+				"База данных",
+				"Baza dannykh"
+			]
+		},
+		"b622c7596d3a43388f8b7e57509206fe": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Servidores en la nube"
+			],
+			"fr": [
+				"Serveurs cloud"
+			],
+			"en": [
+				"Cloud servers"
+			],
+			"cn": [
+				"云服务器",
+				"yun fu wu qi"
+			],
+			"de": [
+				"Cloud-Server"
+			],
+			"jp": [
+				"クラウドサーバー",
+				"kuraudo sābā"
+			],
+			"kr": [
+				"클라우드 서버",
+				"keullaudeu seobeo"
+			],
+			"ru": [
+				"Облачные серверы",
+				"Oblachnye servery"
+			]
+		},
+		"84074ac8985041da9cdf1a5cfa522e81": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Protocolo"
+			],
+			"fr": [
+				"Protocole"
+			],
+			"en": [
+				"Protocol"
+			],
+			"cn": [
+				"协议",
+				"xie yi"
+			],
+			"de": [
+				"Protokoll"
+			],
+			"jp": [
+				"プロトコル",
+				"purotokoru"
+			],
+			"kr": [
+				"프로토콜",
+				"peulotokol"
+			],
+			"ru": [
+				"Протокол",
+				"Protokol"
+			]
+		},
+		"b8fcfe49482441b4abde4ae2694e3ea5": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Red neuronal"
+			],
+			"fr": [
+				"Réseau neuronal"
+			],
+			"en": [
+				"Neural network"
+			],
+			"cn": [
+				"神经网络",
+				"shen jing wang luo"
+			],
+			"de": [
+				"Neuronales Netzwerk"
+			],
+			"jp": [
+				"ニューラルネットワーク",
+				"nyūraru nettowāku"
+			],
+			"kr": [
+				"신경망",
+				"singeongmang"
+			],
+			"ru": [
+				"Нейронная сеть",
+				"Neyronnaya set'"
+			]
+		},
+		"a973be11a55a4ad081d8db44d0aae5de": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Programación orientada a objetos"
+			],
+			"fr": [
+				"Programmation orientée objet"
+			],
+			"en": [
+				"Object-oriented programming"
+			],
+			"cn": [
+				"面向对象编程",
+				"mian xiang dui xiang bian cheng"
+			],
+			"de": [
+				"Objektorientierte Programmierung"
+			],
+			"jp": [
+				"オブジェクト指向プログラミング",
+				"obujekuto shikou puroguramingu"
+			],
+			"kr": [
+				"객체 지향 프로그래밍",
+				"gaekche ji-hyang peurogeuraeming"
+			],
+			"ru": [
+				"Объектно-ориентированное программирование",
+				"Ob'yektno-orientirovannoye programmirovaniye"
+			]
+		},
+		"eef17784cb3f4e2c8c76a84ad4c4396d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Cifrado"
+			],
+			"fr": [
+				"Chiffrement"
+			],
+			"en": [
+				"Encryption"
+			],
+			"cn": [
+				"加密",
+				"jia mi"
+			],
+			"de": [
+				"Verschlüsselung"
+			],
+			"jp": [
+				"暗号化",
+				"angouka"
+			],
+			"kr": [
+				"암호화",
+				"amhohwa"
+			],
+			"ru": [
+				"Шифрование",
+				"Shifrovaniye"
+			]
+		}
+	}
 }

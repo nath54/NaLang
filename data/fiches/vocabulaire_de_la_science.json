@@ -1,534 +1,1693 @@
 {
-    "name": {
-        "es": "Ciencia",
-        "fr": "Science",
-        "en": "Science",
-        "cn": "科学 (ke xue)",
-        "de": "Wissenschaft",
-        "jp": "科学 (kagaku)",
-        "kr": "과학 (gwahak)",
-        "ru": "Наука (Nauka)"
-    },
-    "langs": ["es", "fr", "en", "cn", "de", "jp", "kr", "ru"],
-    "elements": [{
-            "es": ["Científico", "Científica"],
-            "fr": ["Scientifique"],
-            "en": ["Scientist"],
-            "cn": ["科学家", "ke xue jia"],
-            "de": ["Wissenschaftler", "Wissenschaftlerin"],
-            "jp": ["科学者", "kagaku sha"],
-            "kr": ["과학자", "gwahakja"],
-            "ru": ["Ученый"]
-        },
-        {
-            "es": ["Experimento"],
-            "fr": ["Expérience", "Expérimentation"],
-            "en": ["Experiment"],
-            "cn": ["实验", "shi yan"],
-            "de": ["Experiment"],
-            "jp": ["実験", "jikken"],
-            "kr": ["실험", "silheom"],
-            "ru": ["Эксперимент"]
-        },
-        {
-            "es": ["Teoría"],
-            "fr": ["Théorie"],
-            "en": ["Theory"],
-            "cn": ["理论", "li lun"],
-            "de": ["Theorie"],
-            "jp": ["理論", "riron"],
-            "kr": ["이론", "iron"],
-            "ru": ["Теория"]
-        },
-        {
-            "es": ["Hipótesis"],
-            "fr": ["Hypothèse"],
-            "en": ["Hypothesis"],
-            "cn": ["假说", "jia shuo"],
-            "de": ["Hypothese"],
-            "jp": ["仮説", "kasetsu"],
-            "kr": ["가설", "gasol"],
-            "ru": ["Гипотеза"]
-        },
-        {
-            "es": ["Investigación"],
-            "fr": ["Recherche"],
-            "en": ["Research"],
-            "cn": ["研究", "yan jiu"],
-            "de": ["Forschung"],
-            "jp": ["研究", "kenkyū"],
-            "kr": ["연구", "yeon'gu"],
-            "ru": ["Исследование"]
-        },
-        {
-            "es": ["Resultado"],
-            "fr": ["Résultat"],
-            "en": ["Result"],
-            "cn": ["结果", "jie guo"],
-            "de": ["Ergebnis"],
-            "jp": ["結果", "kekka"],
-            "kr": ["결과", "gyeolgwa"],
-            "ru": ["Результат"]
-        },
-        {
-            "es": ["Datos"],
-            "fr": ["Données"],
-            "en": ["Data"],
-            "cn": ["数据", "shu ju"],
-            "de": ["Daten"],
-            "jp": ["データ", "dēta"],
-            "kr": ["데이터", "deiteo"],
-            "ru": ["Данные"]
-        },
-        {
-            "es": ["Observación"],
-            "fr": ["Observation"],
-            "en": ["Observation"],
-            "cn": ["观察", "guan cha"],
-            "de": ["Beobachtung"],
-            "jp": ["観察", "kansatsu"],
-            "kr": ["관찰", "gwanchal"],
-            "ru": ["Наблюдение"]
-        },
-        {
-            "es": ["Muestra"],
-            "fr": ["Échantillon"],
-            "en": ["Sample"],
-            "cn": ["样本", "yang ben"],
-            "de": ["Stichprobe"],
-            "jp": ["サンプル", "sanpuru"],
-            "kr": ["샘플", "saempeul"],
-            "ru": ["Образец"]
-        },
-        {
-            "es": ["Variable"],
-            "fr": ["Variable"],
-            "en": ["Variable"],
-            "cn": ["变量", "bian liang"],
-            "de": ["Variable"],
-            "jp": ["変数", "hensū"],
-            "kr": ["변수", "byeonsu"],
-            "ru": ["Переменная"]
-        },
-        {
-            "es": ["Constante"],
-            "fr": ["Constante"],
-            "en": ["Constant"],
-            "cn": ["常数", "chang shu"],
-            "de": ["Konstante"],
-            "jp": ["定数", "teisū"],
-            "kr": ["상수", "sangsu"],
-            "ru": ["Константа"]
-        },
-        {
-            "es": ["Fenómeno"],
-            "fr": ["Phénomène"],
-            "en": ["Phenomenon"],
-            "cn": ["现象", "xian xiang"],
-            "de": ["Phänomen"],
-            "jp": ["現象", "genshō"],
-            "kr": ["현상", "hyeonsang"],
-            "ru": ["Явление"]
-        },
-        {
-            "es": ["Medida"],
-            "fr": ["Mesure"],
-            "en": ["Measurement"],
-            "cn": ["测量", "ce liang"],
-            "de": ["Messung"],
-            "jp": ["測定", "sokutei"],
-            "kr": ["측정", "cheugjeong"],
-            "ru": ["Измерение"]
-        },
-        {
-            "es": ["Materia"],
-            "fr": ["Matière"],
-            "en": ["Matter"],
-            "cn": ["物质", "wu zhi"],
-            "de": ["Materie"],
-            "jp": ["物質", "busshitsu"],
-            "kr": ["물질", "muljil"],
-            "ru": ["Материя"]
-        },
-        {
-            "es": ["Energía"],
-            "fr": ["Énergie"],
-            "en": ["Energy"],
-            "cn": ["能量", "neng liang"],
-            "de": ["Energie"],
-            "jp": ["エネルギー", "enerugī"],
-            "kr": ["에너지", "eneoji"],
-            "ru": ["Энергия"]
-        },
-        {
-            "es": ["Fuerza"],
-            "fr": ["Force"],
-            "en": ["Force"],
-            "cn": ["力", "li"],
-            "de": ["Kraft"],
-            "jp": ["力", "chikara"],
-            "kr": ["힘", "him"],
-            "ru": ["Сила"]
-        },
-        {
-            "es": ["Movimiento"],
-            "fr": ["Mouvement"],
-            "en": ["Motion"],
-            "cn": ["运动", "yun dong"],
-            "de": ["Bewegung"],
-            "jp": ["運動", "undō"],
-            "kr": ["운동", "undong"],
-            "ru": ["Движение"]
-        },
-        {
-            "es": ["Velocidad"],
-            "fr": ["Vitesse"],
-            "en": ["Speed"],
-            "cn": ["速度", "su du"],
-            "de": ["Geschwindigkeit"],
-            "jp": ["速度", "sokudo"],
-            "kr": ["속도", "sokdo"],
-            "ru": ["Скорость"]
-        },
-        {
-            "es": ["Aceleración"],
-            "fr": ["Accélération"],
-            "en": ["Acceleration"],
-            "cn": ["加速度", "jia su du"],
-            "de": ["Beschleunigung"],
-            "jp": ["加速", "kasoku"],
-            "kr": ["가속", "gasok"],
-            "ru": ["Ускорение"]
-        },
-        {
-            "es": ["Gravedad"],
-            "fr": ["Gravité"],
-            "en": ["Gravity"],
-            "cn": ["重力", "zhong li"],
-            "de": ["Schwerkraft"],
-            "jp": ["重力", "jūryoku"],
-            "kr": ["중력", "jungnyeok"],
-            "ru": ["Гравитация"]
-        },
-        {
-            "es": ["Fricción"],
-            "fr": ["Friction"],
-            "en": ["Friction"],
-            "cn": ["摩擦", "mo ca"],
-            "de": ["Reibung"],
-            "jp": ["摩擦", "masa tsu"],
-            "kr": ["마찰", "machal"],
-            "ru": ["Трение"]
-        },
-        {
-            "es": ["Presión"],
-            "fr": ["Pression"],
-            "en": ["Pressure"],
-            "cn": ["压力", "ya li"],
-            "de": ["Druck"],
-            "jp": ["圧力", "atsuryoku"],
-            "kr": ["압력", "amryeok"],
-            "ru": ["Давление"]
-        },
-        {
-            "es": ["Temperatura"],
-            "fr": ["Température"],
-            "en": ["Temperature"],
-            "cn": ["温度", "wen du"],
-            "de": ["Temperatur"],
-            "jp": ["温度", "ondo"],
-            "kr": ["온도", "ondo"],
-            "ru": ["Температура"]
-        },
-        {
-            "es": ["Calor"],
-            "fr": ["Chaleur"],
-            "en": ["Heat"],
-            "cn": ["热量", "re liang"],
-            "de": ["Wärme"],
-            "jp": ["熱", "netsu"],
-            "kr": ["열", "yeol"],
-            "ru": ["Жар"]
-        },
-        {
-            "es": ["Reacción"],
-            "fr": ["Réaction"],
-            "en": ["Reaction"],
-            "cn": ["反应", "fan ying"],
-            "de": ["Reaktion"],
-            "jp": ["反応", "hannō"],
-            "kr": ["반응", "baneung"],
-            "ru": ["Реакция"]
-        },
-        {
-            "es": ["Átomo"],
-            "fr": ["Atome"],
-            "en": ["Atom"],
-            "cn": ["原子", "yuan zi"],
-            "de": ["Atom"],
-            "jp": ["原子", "genshi"],
-            "kr": ["원자", "wonja"],
-            "ru": ["Атом"]
-        },
-        {
-            "es": ["Molécula"],
-            "fr": ["Molécule"],
-            "en": ["Molecule"],
-            "cn": ["分子", "fen zi"],
-            "de": ["Molekül"],
-            "jp": ["分子", "bunshi"],
-            "kr": ["분자", "bunja"],
-            "ru": ["Молекула"]
-        },
-        {
-            "es": ["Elemento"],
-            "fr": ["Élément"],
-            "en": ["Element"],
-            "cn": ["元素", "yuan su"],
-            "de": ["Element"],
-            "jp": ["元素", "genso"],
-            "kr": ["원소", "wonso"],
-            "ru": ["Элемент"]
-        },
-        {
-            "es": ["Compuesto"],
-            "fr": ["Composé"],
-            "en": ["Compound"],
-            "cn": ["化合物", "hua he wu"],
-            "de": ["Verbindung"],
-            "jp": ["化合物", "kagōbutsu"],
-            "kr": ["화합물", "hwahammul"],
-            "ru": ["Соединение"]
-        },
-        {
-            "es": ["Solución"],
-            "fr": ["Solution"],
-            "en": ["Solution"],
-            "cn": ["溶液", "rong ye"],
-            "de": ["Lösung"],
-            "jp": ["溶液", "yōeki"],
-            "kr": ["용액", "yongaek"],
-            "ru": ["Раствор"]
-        },
-        {
-            "es": ["Ácido"],
-            "fr": ["Acide"],
-            "en": ["Acid"],
-            "cn": ["酸", "suan"],
-            "de": ["Säure"],
-            "jp": ["酸", "san"],
-            "kr": ["산", "san"],
-            "ru": ["Кислота"]
-        },
-        {
-            "es": ["Base"],
-            "fr": ["Base"],
-            "en": ["Base"],
-            "cn": ["碱", "jian"],
-            "de": ["Base"],
-            "jp": ["塩基", "enki"],
-            "kr": ["염기", "yeomgi"],
-            "ru": ["Основа"]
-        },
-        {
-            "es": ["Neutro"],
-            "fr": ["Neutre"],
-            "en": ["Neutral"],
-            "cn": ["中性", "zhong xing"],
-            "de": ["Neutral"],
-            "jp": ["中性", "chūsei"],
-            "kr": ["중립", "jungnip"],
-            "ru": ["Нейтральный"]
-        },
-        {
-            "es": ["Electrón"],
-            "fr": ["Électron"],
-            "en": ["Electron"],
-            "cn": ["电子", "dian zi"],
-            "de": ["Elektron"],
-            "jp": ["電子", "denshi"],
-            "kr": ["전자", "jeonja"],
-            "ru": ["Электрон"]
-        },
-        {
-            "es": ["Protón"],
-            "fr": ["Proton"],
-            "en": ["Proton"],
-            "cn": ["质子", "zhi zi"],
-            "de": ["Proton"],
-            "jp": ["陽子", "yōshi"],
-            "kr": ["양성자", "yangseongja"],
-            "ru": ["Протон"]
-        },
-        {
-            "es": ["Neutrón"],
-            "fr": ["Neutron"],
-            "en": ["Neutron"],
-            "cn": ["中子", "zhong zi"],
-            "de": ["Neutron"],
-            "jp": ["中性子", "chūseishi"],
-            "kr": ["중성자", "jungseongja"],
-            "ru": ["Нейтрон"]
-        },
-        {
-            "es": ["Célula"],
-            "fr": ["Cellule"],
-            "en": ["Cell"],
-            "cn": ["细胞", "xi bao"],
-            "de": ["Zelle"],
-            "jp": ["細胞", "saibō"],
-            "kr": ["세포", "sepo"],
-            "ru": ["Клетка"]
-        },
-        {
-            "es": ["ADN"],
-            "fr": ["ADN"],
-            "en": ["DNA"],
-            "cn": ["DNA", "脱氧核糖核酸 tuo yang he tang he suan"],
-            "de": ["DNA"],
-            "jp": ["DNA", "デオキシリボ核酸 deokishiribokakusan"],
-            "kr": ["DNA", "디옥시리보 핵산 dieoksiribo haeksan"],
-            "ru": ["ДНК"]
-        },
-        {
-            "es": ["Gen"],
-            "fr": ["Gène"],
-            "en": ["Gene"],
-            "cn": ["基因", "ji yin"],
-            "de": ["Gen"],
-            "jp": ["遺伝子", "idenshi"],
-            "kr": ["유전자", "yujeonja"],
-            "ru": ["Ген"]
-        },
-        {
-            "es": ["Mutación"],
-            "fr": ["Mutation"],
-            "en": ["Mutation"],
-            "cn": ["突变", "tu bian"],
-            "de": ["Mutation"],
-            "jp": ["突然変異", "totsuzen hen'i"],
-            "kr": ["돌연변이", "doryeonbyeoni"],
-            "ru": ["Мутация"]
-        },
-        {
-            "es": ["Enzima"],
-            "fr": ["Enzyme"],
-            "en": ["Enzyme"],
-            "cn": ["酶", "mei"],
-            "de": ["Enzym"],
-            "jp": ["酵素", "kōso"],
-            "kr": ["효소", "hyoso"],
-            "ru": ["Фермент"]
-        },
-        {
-            "es": ["Proteína"],
-            "fr": ["Protéine"],
-            "en": ["Protein"],
-            "cn": ["蛋白质", "dan bai zhi"],
-            "de": ["Protein"],
-            "jp": ["タンパク質", "tanpakushitsu"],
-            "kr": ["단백질", "danbaekjil"],
-            "ru": ["Белок"]
-        },
-        {
-            "es": ["Fotosíntesis"],
-            "fr": ["Photosynthèse"],
-            "en": ["Photosynthesis"],
-            "cn": ["光合作用", "guang he zuo yong"],
-            "de": ["Photosynthese"],
-            "jp": ["光合成", "kōgōsei"],
-            "kr": ["광합성", "gwanghapsaeng"],
-            "ru": ["Фотосинтез"]
-        },
-        {
-            "es": ["Síntesis"],
-            "fr": ["Synthèse"],
-            "en": ["Synthesis"],
-            "cn": ["合成", "he cheng"],
-            "de": ["Synthese"],
-            "jp": ["合成", "gōsei"],
-            "kr": ["합성", "hapsaeng"],
-            "ru": ["Синтез"]
-        },
-        {
-            "es": ["Cromosoma"],
-            "fr": ["Chromosome"],
-            "en": ["Chromosome"],
-            "cn": ["染色体", "ran se ti"],
-            "de": ["Chromosom"],
-            "jp": ["染色体", "senshokutai"],
-            "kr": ["염색체", "yeomsaekche"],
-            "ru": ["Хромосома"]
-        },
-        {
-            "es": ["Mitocondria"],
-            "fr": ["Mitochondrie"],
-            "en": ["Mitochondrion"],
-            "cn": ["线粒体", "xian li ti"],
-            "de": ["Mitochondrium"],
-            "jp": ["ミトコンドリア", "mitokondoria"],
-            "kr": ["미토콘드리아", "mitokondria"],
-            "ru": ["Митохондрия"]
-        },
-        {
-            "es": ["Evolución"],
-            "fr": ["Évolution"],
-            "en": ["Evolution"],
-            "cn": ["进化", "jin hua"],
-            "de": ["Evolution"],
-            "jp": ["進化", "shinka"],
-            "kr": ["진화", "jinhwa"],
-            "ru": ["Эволюция"]
-        },
-        {
-            "es": ["Herencia"],
-            "fr": ["Hérédité"],
-            "en": ["Heredity"],
-            "cn": ["遗传", "yi chuan"],
-            "de": ["Vererbung"],
-            "jp": ["遺伝", "iden"],
-            "kr": ["유전", "yujeon"],
-            "ru": ["Наследственность"]
-        },
-        {
-            "es": ["Microbio"],
-            "fr": ["Microbe"],
-            "en": ["Microbe"],
-            "cn": ["微生物", "wei sheng wu"],
-            "de": ["Mikrobe"],
-            "jp": ["微生物", "biseibutsu"],
-            "kr": ["미생물", "misaengmul"],
-            "ru": ["Микроб"]
-        },
-        {
-            "es": ["Virus"],
-            "fr": ["Virus"],
-            "en": ["Virus"],
-            "cn": ["病毒", "bing du"],
-            "de": ["Virus"],
-            "jp": ["ウイルス", "uirusu"],
-            "kr": ["바이러스", "baileoseu"],
-            "ru": ["Вирус"]
-        },
-        {
-            "es": ["Bacteria"],
-            "fr": ["Bactérie"],
-            "en": ["Bacterium"],
-            "cn": ["细菌", "xi jun"],
-            "de": ["Bakterium"],
-            "jp": ["バクテリア", "bakuteria"],
-            "kr": ["박테리아", "bagteria"],
-            "ru": ["Бактерия"]
-        },
-        {
-            "es": ["Antibiótico"],
-            "fr": ["Antibiotique"],
-            "en": ["Antibiotic"],
-            "cn": ["抗生素", "kang sheng su"],
-            "de": ["Antibiotikum"],
-            "jp": ["抗生物質", "kōseibusshitsu"],
-            "kr": ["항생제", "hangsaengje"],
-            "ru": ["Антибиотик"]
-        }
-    ]
+	"schema": 2,
+	"id": "vocabulaire_de_la_science",
+	"name": {
+		"es": "Ciencia",
+		"fr": "Science",
+		"en": "Science",
+		"cn": "科学 (ke xue)",
+		"de": "Wissenschaft",
+		"jp": "科学 (kagaku)",
+		"kr": "과학 (gwahak)",
+		"ru": "Наука (Nauka)"
+	},
+	"langs": [
+		"es",
+		"fr",
+		"en",
+		"cn",
+		"de",
+		"jp",
+		"kr",
+		"ru"
+	],
+	"elements": {
+		"3789ca47fe3e499a833870caf5d81d7e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Científico",
+				"Científica"
+			],
+			"fr": [
+				"Scientifique"
+			],
+			"en": [
+				"Scientist"
+			],
+			"cn": [
+				"科学家",
+				"ke xue jia"
+			],
+			"de": [
+				"Wissenschaftler",
+				"Wissenschaftlerin"
+			],
+			"jp": [
+				"科学者",
+				"kagaku sha"
+			],
+			"kr": [
+				"과학자",
+				"gwahakja"
+			],
+			"ru": [
+				"Ученый"
+			]
+		},
+		"14d8c196a4024d0ba43129352e83c6db": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Experimento"
+			],
+			"fr": [
+				"Expérience",
+				"Expérimentation"
+			],
+			"en": [
+				"Experiment"
+			],
+			"cn": [
+				"实验",
+				"shi yan"
+			],
+			"de": [
+				"Experiment"
+			],
+			"jp": [
+				"実験",
+				"jikken"
+			],
+			"kr": [
+				"실험",
+				"silheom"
+			],
+			"ru": [
+				"Эксперимент"
+			]
+		},
+		"9b4ca4133ee145e0951984ce2dd3180c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Teoría"
+			],
+			"fr": [
+				"Théorie"
+			],
+			"en": [
+				"Theory"
+			],
+			"cn": [
+				"理论",
+				"li lun"
+			],
+			"de": [
+				"Theorie"
+			],
+			"jp": [
+				"理論",
+				"riron"
+			],
+			"kr": [
+				"이론",
+				"iron"
+			],
+			"ru": [
+				"Теория"
+			]
+		},
+		"15971d8b30e347f9afa79918d9ef3e88": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Hipótesis"
+			],
+			"fr": [
+				"Hypothèse"
+			],
+			"en": [
+				"Hypothesis"
+			],
+			"cn": [
+				"假说",
+				"jia shuo"
+			],
+			"de": [
+				"Hypothese"
+			],
+			"jp": [
+				"仮説",
+				"kasetsu"
+			],
+			"kr": [
+				"가설",
+				"gasol"
+			],
+			"ru": [
+				"Гипотеза"
+			]
+		},
+		"02b63e1ff67f470aa4595aaa803985fe": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Investigación"
+			],
+			"fr": [
+				"Recherche"
+			],
+			"en": [
+				"Research"
+			],
+			"cn": [
+				"研究",
+				"yan jiu"
+			],
+			"de": [
+				"Forschung"
+			],
+			"jp": [
+				"研究",
+				"kenkyū"
+			],
+			"kr": [
+				"연구",
+				"yeon'gu"
+			],
+			"ru": [
+				"Исследование"
+			]
+		},
+		"c874d0f616f449b78390ad40523ff06f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Resultado"
+			],
+			"fr": [
+				"Résultat"
+			],
+			"en": [
+				"Result"
+			],
+			"cn": [
+				"结果",
+				"jie guo"
+			],
+			"de": [
+				"Ergebnis"
+			],
+			"jp": [
+				"結果",
+				"kekka"
+			],
+			"kr": [
+				"결과",
+				"gyeolgwa"
+			],
+			"ru": [
+				"Результат"
+			]
+		},
+		"7074b0bfd9a64300a9243626c6c58e92": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Datos"
+			],
+			"fr": [
+				"Données"
+			],
+			"en": [
+				"Data"
+			],
+			"cn": [
+				"数据",
+				"shu ju"
+			],
+			"de": [
+				"Daten"
+			],
+			"jp": [
+				"データ",
+				"dēta"
+			],
+			"kr": [
+				"데이터",
+				"deiteo"
+			],
+			"ru": [
+				"Данные"
+			]
+		},
+		"55fb1647f6c9444194c59e00fa97b85d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Observación"
+			],
+			"fr": [
+				"Observation"
+			],
+			"en": [
+				"Observation"
+			],
+			"cn": [
+				"观察",
+				"guan cha"
+			],
+			"de": [
+				"Beobachtung"
+			],
+			"jp": [
+				"観察",
+				"kansatsu"
+			],
+			"kr": [
+				"관찰",
+				"gwanchal"
+			],
+			"ru": [
+				"Наблюдение"
+			]
+		},
+		"12d4dd4535e644c79d0adfecc59215e5": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Muestra"
+			],
+			"fr": [
+				"Échantillon"
+			],
+			"en": [
+				"Sample"
+			],
+			"cn": [
+				"样本",
+				"yang ben"
+			],
+			"de": [
+				"Stichprobe"
+			],
+			"jp": [
+				"サンプル",
+				"sanpuru"
+			],
+			"kr": [
+				"샘플",
+				"saempeul"
+			],
+			"ru": [
+				"Образец"
+			]
+		},
+		"4ec73cabb7324a8182d722a00abbbc8c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Variable"
+			],
+			"fr": [
+				"Variable"
+			],
+			"en": [
+				"Variable"
+			],
+			"cn": [
+				"变量",
+				"bian liang"
+			],
+			"de": [
+				"Variable"
+			],
+			"jp": [
+				"変数",
+				"hensū"
+			],
+			"kr": [
+				"변수",
+				"byeonsu"
+			],
+			"ru": [
+				"Переменная"
+			]
+		},
+		"5c1106e120124cc5939112f932aea66e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Constante"
+			],
+			"fr": [
+				"Constante"
+			],
+			"en": [
+				"Constant"
+			],
+			"cn": [
+				"常数",
+				"chang shu"
+			],
+			"de": [
+				"Konstante"
+			],
+			"jp": [
+				"定数",
+				"teisū"
+			],
+			"kr": [
+				"상수",
+				"sangsu"
+			],
+			"ru": [
+				"Константа"
+			]
+		},
+		"11a6c6c1a96b4e43a4fda1fc6e262a5a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Fenómeno"
+			],
+			"fr": [
+				"Phénomène"
+			],
+			"en": [
+				"Phenomenon"
+			],
+			"cn": [
+				"现象",
+				"xian xiang"
+			],
+			"de": [
+				"Phänomen"
+			],
+			"jp": [
+				"現象",
+				"genshō"
+			],
+			"kr": [
+				"현상",
+				"hyeonsang"
+			],
+			"ru": [
+				"Явление"
+			]
+		},
+		"97ddbb134d624a41aee8f0349ee891bd": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Medida"
+			],
+			"fr": [
+				"Mesure"
+			],
+			"en": [
+				"Measurement"
+			],
+			"cn": [
+				"测量",
+				"ce liang"
+			],
+			"de": [
+				"Messung"
+			],
+			"jp": [
+				"測定",
+				"sokutei"
+			],
+			"kr": [
+				"측정",
+				"cheugjeong"
+			],
+			"ru": [
+				"Измерение"
+			]
+		},
+		"299b35fee0844fddab996ab7c46fd2b3": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Materia"
+			],
+			"fr": [
+				"Matière"
+			],
+			"en": [
+				"Matter"
+			],
+			"cn": [
+				"物质",
+				"wu zhi"
+			],
+			"de": [
+				"Materie"
+			],
+			"jp": [
+				"物質",
+				"busshitsu"
+			],
+			"kr": [
+				"물질",
+				"muljil"
+			],
+			"ru": [
+				"Материя"
+			]
+		},
+		"0310cc81975741b9bfb28c0608358d17": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Energía"
+			],
+			"fr": [
+				"Énergie"
+			],
+			"en": [
+				"Energy"
+			],
+			"cn": [
+				"能量",
+				"neng liang"
+			],
+			"de": [
+				"Energie"
+			],
+			"jp": [
+				"エネルギー",
+				"enerugī"
+			],
+			"kr": [
+				"에너지",
+				"eneoji"
+			],
+			"ru": [
+				"Энергия"
+			]
+		},
+		"b6da9b2f89c94c28aaee11a7ff80de82": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Fuerza"
+			],
+			"fr": [
+				"Force"
+			],
+			"en": [
+				"Force"
+			],
+			"cn": [
+				"力",
+				"li"
+			],
+			"de": [
+				"Kraft"
+			],
+			"jp": [
+				"力",
+				"chikara"
+			],
+			"kr": [
+				"힘",
+				"him"
+			],
+			"ru": [
+				"Сила"
+			]
+		},
+		"8d71b1ea41d341408ba31fac451c828b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Movimiento"
+			],
+			"fr": [
+				"Mouvement"
+			],
+			"en": [
+				"Motion"
+			],
+			"cn": [
+				"运动",
+				"yun dong"
+			],
+			"de": [
+				"Bewegung"
+			],
+			"jp": [
+				"運動",
+				"undō"
+			],
+			"kr": [
+				"운동",
+				"undong"
+			],
+			"ru": [
+				"Движение"
+			]
+		},
+		"f285f919762a4d5bb14647bf64cb878f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Velocidad"
+			],
+			"fr": [
+				"Vitesse"
+			],
+			"en": [
+				"Speed"
+			],
+			"cn": [
+				"速度",
+				"su du"
+			],
+			"de": [
+				"Geschwindigkeit"
+			],
+			"jp": [
+				"速度",
+				"sokudo"
+			],
+			"kr": [
+				"속도",
+				"sokdo"
+			],
+			"ru": [
+				"Скорость"
+			]
+		},
+		"78e13ee2f8694740a8629cacdafd17d6": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Aceleración"
+			],
+			"fr": [
+				"Accélération"
+			],
+			"en": [
+				"Acceleration"
+			],
+			"cn": [
+				"加速度",
+				"jia su du"
+			],
+			"de": [
+				"Beschleunigung"
+			],
+			"jp": [
+				"加速",
+				"kasoku"
+			],
+			"kr": [
+				"가속",
+				"gasok"
+			],
+			"ru": [
+				"Ускорение"
+			]
+		},
+		"5cd32e8a60bf41bfb9ecd1b184b3480b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Gravedad"
+			],
+			"fr": [
+				"Gravité"
+			],
+			"en": [
+				"Gravity"
+			],
+			"cn": [
+				"重力",
+				"zhong li"
+			],
+			"de": [
+				"Schwerkraft"
+			],
+			"jp": [
+				"重力",
+				"jūryoku"
+			],
+			"kr": [
+				"중력",
+				"jungnyeok"
+			],
+			"ru": [
+				"Гравитация"
+			]
+		},
+		"d0b90ea04c864c39b5765ccd19605c17": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Fricción"
+			],
+			"fr": [
+				"Friction"
+			],
+			"en": [
+				"Friction"
+			],
+			"cn": [
+				"摩擦",
+				"mo ca"
+			],
+			"de": [
+				"Reibung"
+			],
+			"jp": [
+				"摩擦",
+				"masa tsu"
+			],
+			"kr": [
+				"마찰",
+				"machal"
+			],
+			"ru": [
+				"Трение"
+			]
+		},
+		"bc73ac0fa884445b84bf3b7312ff687d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Presión"
+			],
+			"fr": [
+				"Pression"
+			],
+			"en": [
+				"Pressure"
+			],
+			"cn": [
+				"压力",
+				"ya li"
+			],
+			"de": [
+				"Druck"
+			],
+			"jp": [
+				"圧力",
+				"atsuryoku"
+			],
+			"kr": [
+				"압력",
+				"amryeok"
+			],
+			"ru": [
+				"Давление"
+			]
+		},
+		"b17849bbdbe9436bae8ba82b5a01d97f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Temperatura"
+			],
+			"fr": [
+				"Température"
+			],
+			"en": [
+				"Temperature"
+			],
+			"cn": [
+				"温度",
+				"wen du"
+			],
+			"de": [
+				"Temperatur"
+			],
+			"jp": [
+				"温度",
+				"ondo"
+			],
+			"kr": [
+				"온도",
+				"ondo"
+			],
+			"ru": [
+				"Температура"
+			]
+		},
+		"0938d02fad80430ebb62666475896087": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Calor"
+			],
+			"fr": [
+				"Chaleur"
+			],
+			"en": [
+				"Heat"
+			],
+			"cn": [
+				"热量",
+				"re liang"
+			],
+			"de": [
+				"Wärme"
+			],
+			"jp": [
+				"熱",
+				"netsu"
+			],
+			"kr": [
+				"열",
+				"yeol"
+			],
+			"ru": [
+				"Жар"
+			]
+		},
+		"5e2b7db52e1843429819555a21690ea4": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Reacción"
+			],
+			"fr": [
+				"Réaction"
+			],
+			"en": [
+				"Reaction"
+			],
+			"cn": [
+				"反应",
+				"fan ying"
+			],
+			"de": [
+				"Reaktion"
+			],
+			"jp": [
+				"反応",
+				"hannō"
+			],
+			"kr": [
+				"반응",
+				"baneung"
+			],
+			"ru": [
+				"Реакция"
+			]
+		},
+		"3b8c50e00827498a9c381c45b943fc65": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Átomo"
+			],
+			"fr": [
+				"Atome"
+			],
+			"en": [
+				"Atom"
+			],
+			"cn": [
+				"原子",
+				"yuan zi"
+			],
+			"de": [
+				"Atom"
+			],
+			"jp": [
+				"原子",
+				"genshi"
+			],
+			"kr": [
+				"원자",
+				"wonja"
+			],
+			"ru": [
+				"Атом"
+			]
+		},
+		"123e0ccc8f8e48e6bae470f81ed86b1d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Molécula"
+			],
+			"fr": [
+				"Molécule"
+			],
+			"en": [
+				"Molecule"
+			],
+			"cn": [
+				"分子",
+				"fen zi"
+			],
+			"de": [
+				"Molekül"
+			],
+			"jp": [
+				"分子",
+				"bunshi"
+			],
+			"kr": [
+				"분자",
+				"bunja"
+			],
+			"ru": [
+				"Молекула"
+			]
+		},
+		"9741a58a1d52468594fdb9ba3a44ff2f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Elemento"
+			],
+			"fr": [
+				"Élément"
+			],
+			"en": [
+				"Element"
+			],
+			"cn": [
+				"元素",
+				"yuan su"
+			],
+			"de": [
+				"Element"
+			],
+			"jp": [
+				"元素",
+				"genso"
+			],
+			"kr": [
+				"원소",
+				"wonso"
+			],
+			"ru": [
+				"Элемент"
+			]
+		},
+		"475d86c40d6145f9bd778569d5072c90": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Compuesto"
+			],
+			"fr": [
+				"Composé"
+			],
+			"en": [
+				"Compound"
+			],
+			"cn": [
+				"化合物",
+				"hua he wu"
+			],
+			"de": [
+				"Verbindung"
+			],
+			"jp": [
+				"化合物",
+				"kagōbutsu"
+			],
+			"kr": [
+				"화합물",
+				"hwahammul"
+			],
+			"ru": [
+				"Соединение"
+			]
+		},
+		"ffd225836a554403a7bf2bf4ffd07cd2": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Solución"
+			],
+			"fr": [
+				"Solution"
+			],
+			"en": [
+				"Solution"
+			],
+			"cn": [
+				"溶液",
+				"rong ye"
+			],
+			"de": [
+				"Lösung"
+			],
+			"jp": [
+				"溶液",
+				"yōeki"
+			],
+			"kr": [
+				"용액",
+				"yongaek"
+			],
+			"ru": [
+				"Раствор"
+			]
+		},
+		"817a5857a6eb424dbbaecf0eb3f69009": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Ácido"
+			],
+			"fr": [
+				"Acide"
+			],
+			"en": [
+				"Acid"
+			],
+			"cn": [
+				"酸",
+				"suan"
+			],
+			"de": [
+				"Säure"
+			],
+			"jp": [
+				"酸",
+				"san"
+			],
+			"kr": [
+				"산",
+				"san"
+			],
+			"ru": [
+				"Кислота"
+			]
+		},
+		"85c8a4800e7f4863aa9947e94f3a3dc5": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Base"
+			],
+			"fr": [
+				"Base"
+			],
+			"en": [
+				"Base"
+			],
+			"cn": [
+				"碱",
+				"jian"
+			],
+			"de": [
+				"Base"
+			],
+			"jp": [
+				"塩基",
+				"enki"
+			],
+			"kr": [
+				"염기",
+				"yeomgi"
+			],
+			"ru": [
+				"Основа"
+			]
+		},
+		"9b0e10f01c4a404a83f7d119c58190d4": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Neutro"
+			],
+			"fr": [
+				"Neutre"
+			],
+			"en": [
+				"Neutral"
+			],
+			"cn": [
+				"中性",
+				"zhong xing"
+			],
+			"de": [
+				"Neutral"
+			],
+			"jp": [
+				"中性",
+				"chūsei"
+			],
+			"kr": [
+				"중립",
+				"jungnip"
+			],
+			"ru": [
+				"Нейтральный"
+			]
+		},
+		"f13074c8e6864d9fa6674c2418558aa4": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Electrón"
+			],
+			"fr": [
+				"Électron"
+			],
+			"en": [
+				"Electron"
+			],
+			"cn": [
+				"电子",
+				"dian zi"
+			],
+			"de": [
+				"Elektron"
+			],
+			"jp": [
+				"電子",
+				"denshi"
+			],
+			"kr": [
+				"전자",
+				"jeonja"
+			],
+			"ru": [
+				"Электрон"
+			]
+		},
+		"f6ab2b5d13e240afb62a249971811b3a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Protón"
+			],
+			"fr": [
+				"Proton"
+			],
+			"en": [
+				"Proton"
+			],
+			"cn": [
+				"质子",
+				"zhi zi"
+			],
+			"de": [
+				"Proton"
+			],
+			"jp": [
+				"陽子",
+				"yōshi"
+			],
+			"kr": [
+				"양성자",
+				"yangseongja"
+			],
+			"ru": [
+				"Протон"
+			]
+		},
+		"033f69d106b442d096fe3815335cd1db": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Neutrón"
+			],
+			"fr": [
+				"Neutron"
+			],
+			"en": [
+				"Neutron"
+			],
+			"cn": [
+				"中子",
+				"zhong zi"
+			],
+			"de": [
+				"Neutron"
+			],
+			"jp": [
+				"中性子",
+				"chūseishi"
+			],
+			"kr": [
+				"중성자",
+				"jungseongja"
+			],
+			"ru": [
+				"Нейтрон"
+			]
+		},
+		"692f799aaf0744ed84ee9c4106d9bebd": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Célula"
+			],
+			"fr": [
+				"Cellule"
+			],
+			"en": [
+				"Cell"
+			],
+			"cn": [
+				"细胞",
+				"xi bao"
+			],
+			"de": [
+				"Zelle"
+			],
+			"jp": [
+				"細胞",
+				"saibō"
+			],
+			"kr": [
+				"세포",
+				"sepo"
+			],
+			"ru": [
+				"Клетка"
+			]
+		},
+		"650ba5cd0e434f1cadc2e25198c0743d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"ADN"
+			],
+			"fr": [
+				"ADN"
+			],
+			"en": [
+				"DNA"
+			],
+			"cn": [
+				"DNA",
+				"脱氧核糖核酸 tuo yang he tang he suan"
+			],
+			"de": [
+				"DNA"
+			],
+			"jp": [
+				"DNA",
+				"デオキシリボ核酸 deokishiribokakusan"
+			],
+			"kr": [
+				"DNA",
+				"디옥시리보 핵산 dieoksiribo haeksan"
+			],
+			"ru": [
+				"ДНК"
+			]
+		},
+		"258eda90cd5e4cae9645fc27dcb7fc2b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Gen"
+			],
+			"fr": [
+				"Gène"
+			],
+			"en": [
+				"Gene"
+			],
+			"cn": [
+				"基因",
+				"ji yin"
+			],
+			"de": [
+				"Gen"
+			],
+			"jp": [
+				"遺伝子",
+				"idenshi"
+			],
+			"kr": [
+				"유전자",
+				"yujeonja"
+			],
+			"ru": [
+				"Ген"
+			]
+		},
+		"0136763939e54cc7acbe18f6c5f135e9": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Mutación"
+			],
+			"fr": [
+				"Mutation"
+			],
+			"en": [
+				"Mutation"
+			],
+			"cn": [
+				"突变",
+				"tu bian"
+			],
+			"de": [
+				"Mutation"
+			],
+			"jp": [
+				"突然変異",
+				"totsuzen hen'i"
+			],
+			"kr": [
+				"돌연변이",
+				"doryeonbyeoni"
+			],
+			"ru": [
+				"Мутация"
+			]
+		},
+		"a7f2b6296ba0410bb72cfcc75490f966": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Enzima"
+			],
+			"fr": [
+				"Enzyme"
+			],
+			"en": [
+				"Enzyme"
+			],
+			"cn": [
+				"酶",
+				"mei"
+			],
+			"de": [
+				"Enzym"
+			],
+			"jp": [
+				"酵素",
+				"kōso"
+			],
+			"kr": [
+				"효소",
+				"hyoso"
+			],
+			"ru": [
+				"Фермент"
+			]
+		},
+		"24943f7e42654f0c875cfea15ddab6a4": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Proteína"
+			],
+			"fr": [
+				"Protéine"
+			],
+			"en": [
+				"Protein"
+			],
+			"cn": [
+				"蛋白质",
+				"dan bai zhi"
+			],
+			"de": [
+				"Protein"
+			],
+			"jp": [
+				"タンパク質",
+				"tanpakushitsu"
+			],
+			"kr": [
+				"단백질",
+				"danbaekjil"
+			],
+			"ru": [
+				"Белок"
+			]
+		},
+		"35782d0a9d844271a91cb868ad95653a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Fotosíntesis"
+			],
+			"fr": [
+				"Photosynthèse"
+			],
+			"en": [
+				"Photosynthesis"
+			],
+			"cn": [
+				"光合作用",
+				"guang he zuo yong"
+			],
+			"de": [
+				"Photosynthese"
+			],
+			"jp": [
+				"光合成",
+				"kōgōsei"
+			],
+			"kr": [
+				"광합성",
+				"gwanghapsaeng"
+			],
+			"ru": [
+				"Фотосинтез"
+			]
+		},
+		"6cef081e964e4383aa8ed6233dcebbfe": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Síntesis"
+			],
+			"fr": [
+				"Synthèse"
+			],
+			"en": [
+				"Synthesis"
+			],
+			"cn": [
+				"合成",
+				"he cheng"
+			],
+			"de": [
+				"Synthese"
+			],
+			"jp": [
+				"合成",
+				"gōsei"
+			],
+			"kr": [
+				"합성",
+				"hapsaeng"
+			],
+			"ru": [
+				"Синтез"
+			]
+		},
+		"0e580ce79c96424bab005fec4badabf6": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Cromosoma"
+			],
+			"fr": [
+				"Chromosome"
+			],
+			"en": [
+				"Chromosome"
+			],
+			"cn": [
+				"染色体",
+				"ran se ti"
+			],
+			"de": [
+				"Chromosom"
+			],
+			"jp": [
+				"染色体",
+				"senshokutai"
+			],
+			"kr": [
+				"염색체",
+				"yeomsaekche"
+			],
+			"ru": [
+				"Хромосома"
+			]
+		},
+		"aa57273f5fbb4c888dcd07078272022e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Mitocondria"
+			],
+			"fr": [
+				"Mitochondrie"
+			],
+			"en": [
+				"Mitochondrion"
+			],
+			"cn": [
+				"线粒体",
+				"xian li ti"
+			],
+			"de": [
+				"Mitochondrium"
+			],
+			"jp": [
+				"ミトコンドリア",
+				"mitokondoria"
+			],
+			"kr": [
+				"미토콘드리아",
+				"mitokondria"
+			],
+			"ru": [
+				"Митохондрия"
+			]
+		},
+		"3a7b6e6d8f5746e6aae457f8e19e43fc": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Evolución"
+			],
+			"fr": [
+				"Évolution"
+			],
+			"en": [
+				"Evolution"
+			],
+			"cn": [
+				"进化",
+				"jin hua"
+			],
+			"de": [
+				"Evolution"
+			],
+			"jp": [
+				"進化",
+				"shinka"
+			],
+			"kr": [
+				"진화",
+				"jinhwa"
+			],
+			"ru": [
+				"Эволюция"
+			]
+		},
+		"aaaf6a8422f64f6c8c49cf6cc130dc7d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Herencia"
+			],
+			"fr": [
+				"Hérédité"
+			],
+			"en": [
+				"Heredity"
+			],
+			"cn": [
+				"遗传",
+				"yi chuan"
+			],
+			"de": [
+				"Vererbung"
+			],
+			"jp": [
+				"遺伝",
+				"iden"
+			],
+			"kr": [
+				"유전",
+				"yujeon"
+			],
+			"ru": [
+				"Наследственность"
+			]
+		},
+		"21c8c70c0c5d46c58b4d6a85f4660452": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Microbio"
+			],
+			"fr": [
+				"Microbe"
+			],
+			"en": [
+				"Microbe"
+			],
+			"cn": [
+				"微生物",
+				"wei sheng wu"
+			],
+			"de": [
+				"Mikrobe"
+			],
+			"jp": [
+				"微生物",
+				"biseibutsu"
+			],
+			"kr": [
+				"미생물",
+				"misaengmul"
+			],
+			"ru": [
+				"Микроб"
+			]
+		},
+		"50752998f5c84b2e839a06f62b45e2ca": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Virus"
+			],
+			"fr": [
+				"Virus"
+			],
+			"en": [
+				"Virus"
+			],
+			"cn": [
+				"病毒",
+				"bing du"
+			],
+			"de": [
+				"Virus"
+			],
+			"jp": [
+				"ウイルス",
+				"uirusu"
+			],
+			"kr": [
+				"바이러스",
+				"baileoseu"
+			],
+			"ru": [
+				"Вирус"
+			]
+		},
+		"75f3fe65919442b1bdf82b2b664e680a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Bacteria"
+			],
+			"fr": [
+				"Bactérie"
+			],
+			"en": [
+				"Bacterium"
+			],
+			"cn": [
+				"细菌",
+				"xi jun"
+			],
+			"de": [
+				"Bakterium"
+			],
+			"jp": [
+				"バクテリア",
+				"bakuteria"
+			],
+			"kr": [
+				"박테리아",
+				"bagteria"
+			],
+			"ru": [
+				"Бактерия"
+			]
+		},
+		"284d8e89188e4d659bc0690b331ff5a4": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Antibiótico"
+			],
+			"fr": [
+				"Antibiotique"
+			],
+			"en": [
+				"Antibiotic"
+			],
+			"cn": [
+				"抗生素",
+				"kang sheng su"
+			],
+			"de": [
+				"Antibiotikum"
+			],
+			"jp": [
+				"抗生物質",
+				"kōseibusshitsu"
+			],
+			"kr": [
+				"항생제",
+				"hangsaengje"
+			],
+			"ru": [
+				"Антибиотик"
+			]
+		}
+	}
 }

@@ -1,4 +1,6 @@
 {
+	"schema": 2,
+	"id": "couleurs",
 	"name": {
 		"es": "Los colores",
 		"fr": "Les couleurs",
@@ -9,236 +11,752 @@
 		"kr": "색깔 (saekkkal)",
 		"ru": "Цвета (Tsveta)"
 	},
-	"langs": ["es", "fr", "en", "cn", "de", "jp", "kr", "ru"],
-	"elements": [{
-			"es": ["El color"],
-			"fr": ["La couleur"],
-			"en": ["Color"],
-			"cn": ["颜色", "yan se"],
-			"de": ["Farbe"],
-			"jp": ["色", "iro"],
-			"kr": ["색", "saek"],
-			"ru": ["Цвет"]
+	"langs": [
+		"es",
+		"fr",
+		"en",
+		"cn",
+		"de",
+		"jp",
+		"kr",
+		"ru"
+	],
+	"elements": {
+		"47eb993b7def41819e039fc472cbebe8": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"El color"
+			],
+			"fr": [
+				"La couleur"
+			],
+			"en": [
+				"Color"
+			],
+			"cn": [
+				"颜色",
+				"yan se"
+			],
+			"de": [
+				"Farbe"
+			],
+			"jp": [
+				"色",
+				"iro"
+			],
+			"kr": [
+				"색",
+				"saek"
+			],
+			"ru": [
+				"Цвет"
+			]
 		},
-		{
-			"es": ["Azul"],
-			"fr": ["Bleu"],
-			"en": ["Blue"],
-			"cn": ["蓝色", "lan se"],
-			"de": ["Blau"],
-			"jp": ["青", "ao"],
-			"kr": ["파랑", "parang"],
-			"ru": ["Синий"]
+		"49dedac7a7ec4eb69a3be701a909ec27": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Azul"
+			],
+			"fr": [
+				"Bleu"
+			],
+			"en": [
+				"Blue"
+			],
+			"cn": [
+				"蓝色",
+				"lan se"
+			],
+			"de": [
+				"Blau"
+			],
+			"jp": [
+				"青",
+				"ao"
+			],
+			"kr": [
+				"파랑",
+				"parang"
+			],
+			"ru": [
+				"Синий"
+			]
 		},
-		{
-			"es": ["Azul marino"],
-			"fr": ["Bleu marine"],
-			"en": ["Navy blue"],
-			"cn": ["海军蓝", "hai jun lan"],
-			"de": ["Marineblau"],
-			"jp": ["ネイビーブルー", "nei bi bu ru"],
-			"kr": ["네이비 블루", "neibi beullu"],
-			"ru": ["Тёмно-синий"]
+		"1efd4bec1d054d879a1c176401e279d0": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Azul marino"
+			],
+			"fr": [
+				"Bleu marine"
+			],
+			"en": [
+				"Navy blue"
+			],
+			"cn": [
+				"海军蓝",
+				"hai jun lan"
+			],
+			"de": [
+				"Marineblau"
+			],
+			"jp": [
+				"ネイビーブルー",
+				"nei bi bu ru"
+			],
+			"kr": [
+				"네이비 블루",
+				"neibi beullu"
+			],
+			"ru": [
+				"Тёмно-синий"
+			]
 		},
-		{
-			"es": ["Celeste"],
-			"fr": ["Bleu ciel"],
-			"en": ["Sky blue"],
-			"cn": ["天蓝色", "tian lan se"],
-			"de": ["Himmelblau"],
-			"jp": ["空色", "sora iro"],
-			"kr": ["하늘색", "haneulsaek"],
-			"ru": ["Небесно-голубой"]
+		"b4f3bf74923d4cb2a06f89e73e004b28": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Celeste"
+			],
+			"fr": [
+				"Bleu ciel"
+			],
+			"en": [
+				"Sky blue"
+			],
+			"cn": [
+				"天蓝色",
+				"tian lan se"
+			],
+			"de": [
+				"Himmelblau"
+			],
+			"jp": [
+				"空色",
+				"sora iro"
+			],
+			"kr": [
+				"하늘색",
+				"haneulsaek"
+			],
+			"ru": [
+				"Небесно-голубой"
+			]
 		},
-		{
-			"es": ["Añil"],
-			"fr": ["Indigo"],
-			"en": ["Indigo"],
-			"cn": ["靛蓝", "dian lan"],
-			"de": ["Indigo"],
-			"jp": ["藍色", "ai iro"],
-			"kr": ["인디고", "indigo"],
-			"ru": ["Индиго"]
+		"454e258980644cd9aca8da2418e95c67": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Añil"
+			],
+			"fr": [
+				"Indigo"
+			],
+			"en": [
+				"Indigo"
+			],
+			"cn": [
+				"靛蓝",
+				"dian lan"
+			],
+			"de": [
+				"Indigo"
+			],
+			"jp": [
+				"藍色",
+				"ai iro"
+			],
+			"kr": [
+				"인디고",
+				"indigo"
+			],
+			"ru": [
+				"Индиго"
+			]
 		},
-		{
-			"es": ["Turquesa"],
-			"fr": ["Turquoise"],
-			"en": ["Turquoise"],
-			"cn": ["绿松石", "lü song shi"],
-			"de": ["Türkis"],
-			"jp": ["ターコイズ", "taakoizu"],
-			"kr": ["터키석 색", "teokiseok saek"],
-			"ru": ["Бирюзовый"]
+		"dfb4ac161acd490a83008677e9dc39eb": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Turquesa"
+			],
+			"fr": [
+				"Turquoise"
+			],
+			"en": [
+				"Turquoise"
+			],
+			"cn": [
+				"绿松石",
+				"lü song shi"
+			],
+			"de": [
+				"Türkis"
+			],
+			"jp": [
+				"ターコイズ",
+				"taakoizu"
+			],
+			"kr": [
+				"터키석 색",
+				"teokiseok saek"
+			],
+			"ru": [
+				"Бирюзовый"
+			]
 		},
-		{
-			"es": ["Verde"],
-			"fr": ["Vert"],
-			"en": ["Green"],
-			"cn": ["绿色", "lü se"],
-			"de": ["Grün"],
-			"jp": ["緑", "midori"],
-			"kr": ["초록", "chorok"],
-			"ru": ["Зеленый"]
+		"56d661c0f23742c8a4e8674304bea724": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Verde"
+			],
+			"fr": [
+				"Vert"
+			],
+			"en": [
+				"Green"
+			],
+			"cn": [
+				"绿色",
+				"lü se"
+			],
+			"de": [
+				"Grün"
+			],
+			"jp": [
+				"緑",
+				"midori"
+			],
+			"kr": [
+				"초록",
+				"chorok"
+			],
+			"ru": [
+				"Зеленый"
+			]
 		},
-		{
-			"es": ["Amarillo"],
-			"fr": ["Jaune"],
-			"en": ["Yellow"],
-			"cn": ["黄色", "huang se"],
-			"de": ["Gelb"],
-			"jp": ["黄色", "ki iro"],
-			"kr": ["노랑", "norang"],
-			"ru": ["Жёлтый"]
+		"0845c5875330485dad0807322e8a8b1d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Amarillo"
+			],
+			"fr": [
+				"Jaune"
+			],
+			"en": [
+				"Yellow"
+			],
+			"cn": [
+				"黄色",
+				"huang se"
+			],
+			"de": [
+				"Gelb"
+			],
+			"jp": [
+				"黄色",
+				"ki iro"
+			],
+			"kr": [
+				"노랑",
+				"norang"
+			],
+			"ru": [
+				"Жёлтый"
+			]
 		},
-		{
-			"es": ["Rosa"],
-			"fr": ["Rose"],
-			"en": ["Pink"],
-			"cn": ["粉色", "fen se"],
-			"de": ["Rosa"],
-			"jp": ["ピンク", "pingu"],
-			"kr": ["분홍색", "bunhong saek"],
-			"ru": ["Розовый"]
+		"fd2e3ad549454769980a8e24128fd62e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Rosa"
+			],
+			"fr": [
+				"Rose"
+			],
+			"en": [
+				"Pink"
+			],
+			"cn": [
+				"粉色",
+				"fen se"
+			],
+			"de": [
+				"Rosa"
+			],
+			"jp": [
+				"ピンク",
+				"pingu"
+			],
+			"kr": [
+				"분홍색",
+				"bunhong saek"
+			],
+			"ru": [
+				"Розовый"
+			]
 		},
-		{
-			"es": ["Naranja"],
-			"fr": ["Orange"],
-			"en": ["Orange"],
-			"cn": ["橙色", "cheng se"],
-			"de": ["Orange"],
-			"jp": ["オレンジ", "orenji"],
-			"kr": ["주황색", "juhwang saek"],
-			"ru": ["Оранжевый"]
+		"fadc38ca49c442868eb454143619d751": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Naranja"
+			],
+			"fr": [
+				"Orange"
+			],
+			"en": [
+				"Orange"
+			],
+			"cn": [
+				"橙色",
+				"cheng se"
+			],
+			"de": [
+				"Orange"
+			],
+			"jp": [
+				"オレンジ",
+				"orenji"
+			],
+			"kr": [
+				"주황색",
+				"juhwang saek"
+			],
+			"ru": [
+				"Оранжевый"
+			]
 		},
-		{
-			"es": ["Rojo"],
-			"fr": ["Rouge"],
-			"en": ["Red"],
-			"cn": ["红色", "hong se"],
-			"de": ["Rot"],
-			"jp": ["赤", "aka"],
-			"kr": ["빨강", "ppalgang"],
-			"ru": ["Красный"]
+		"20f1c56cd82a44cead421b0cd064635c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Rojo"
+			],
+			"fr": [
+				"Rouge"
+			],
+			"en": [
+				"Red"
+			],
+			"cn": [
+				"红色",
+				"hong se"
+			],
+			"de": [
+				"Rot"
+			],
+			"jp": [
+				"赤",
+				"aka"
+			],
+			"kr": [
+				"빨강",
+				"ppalgang"
+			],
+			"ru": [
+				"Красный"
+			]
 		},
-		{
-			"es": ["Burdeos"],
-			"fr": ["Bordeaux"],
-			"en": ["Bordeaux"],
-			"cn": ["波尔多色", "bo er duo se"],
-			"de": ["Bordeaux"],
-			"jp": ["ボルドー", "borudoo"],
-			"kr": ["보르도", "boreudo"],
-			"ru": ["Бордовый"]
+		"82e6b37f4cc445569599f9aa18fd3af9": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Burdeos"
+			],
+			"fr": [
+				"Bordeaux"
+			],
+			"en": [
+				"Bordeaux"
+			],
+			"cn": [
+				"波尔多色",
+				"bo er duo se"
+			],
+			"de": [
+				"Bordeaux"
+			],
+			"jp": [
+				"ボルドー",
+				"borudoo"
+			],
+			"kr": [
+				"보르도",
+				"boreudo"
+			],
+			"ru": [
+				"Бордовый"
+			]
 		},
-		{
-			"es": ["Púrpura"],
-			"fr": ["Pourpre"],
-			"en": ["Purple"],
-			"cn": ["紫色", "zi se"],
-			"de": ["Purpur"],
-			"jp": ["紫", "murasaki"],
-			"kr": ["자주", "jaju"],
-			"ru": ["Пурпурный"]
+		"cb2f44d4c9a047f9850eaf9f21f981e9": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Púrpura"
+			],
+			"fr": [
+				"Pourpre"
+			],
+			"en": [
+				"Purple"
+			],
+			"cn": [
+				"紫色",
+				"zi se"
+			],
+			"de": [
+				"Purpur"
+			],
+			"jp": [
+				"紫",
+				"murasaki"
+			],
+			"kr": [
+				"자주",
+				"jaju"
+			],
+			"ru": [
+				"Пурпурный"
+			]
 		},
-		{
-			"es": ["Violeta"],
-			"fr": ["Violet clair"],
-			"en": ["Light violet"],
-			"cn": ["浅紫色", "qian zi se"],
-			"de": ["Hellviolett"],
-			"jp": ["淡い紫色", "awai murasaki iro"],
-			"kr": ["연보라색", "yeonborasaek"],
-			"ru": ["Светло-фиолетовый"]
+		"695c80e45ea043209251e23dd2137923": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Violeta"
+			],
+			"fr": [
+				"Violet clair"
+			],
+			"en": [
+				"Light violet"
+			],
+			"cn": [
+				"浅紫色",
+				"qian zi se"
+			],
+			"de": [
+				"Hellviolett"
+			],
+			"jp": [
+				"淡い紫色",
+				"awai murasaki iro"
+			],
+			"kr": [
+				"연보라색",
+				"yeonborasaek"
+			],
+			"ru": [
+				"Светло-фиолетовый"
+			]
 		},
-		{
-			"es": ["Morado"],
-			"fr": ["Violet"],
-			"en": ["Violet"],
-			"cn": ["紫色", "zi se"],
-			"de": ["Violett"],
-			"jp": ["バイオレット", "baioretto"],
-			"kr": ["보라", "bora"],
-			"ru": ["Фиолетовый"]
+		"44cf606869b34e34a7a54cc7c8eaac5c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Morado"
+			],
+			"fr": [
+				"Violet"
+			],
+			"en": [
+				"Violet"
+			],
+			"cn": [
+				"紫色",
+				"zi se"
+			],
+			"de": [
+				"Violett"
+			],
+			"jp": [
+				"バイオレット",
+				"baioretto"
+			],
+			"kr": [
+				"보라",
+				"bora"
+			],
+			"ru": [
+				"Фиолетовый"
+			]
 		},
-		{
-			"es": ["Beige"],
-			"fr": ["Beige"],
-			"en": ["Beige"],
-			"cn": ["米色", "mi se"],
-			"de": ["Beige"],
-			"jp": ["ベージュ", "beiju"],
-			"kr": ["베이지", "beiji"],
-			"ru": ["Бежевый"]
+		"7038ae035516495599b2262a4f894035": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Beige"
+			],
+			"fr": [
+				"Beige"
+			],
+			"en": [
+				"Beige"
+			],
+			"cn": [
+				"米色",
+				"mi se"
+			],
+			"de": [
+				"Beige"
+			],
+			"jp": [
+				"ベージュ",
+				"beiju"
+			],
+			"kr": [
+				"베이지",
+				"beiji"
+			],
+			"ru": [
+				"Бежевый"
+			]
 		},
-		{
-			"es": ["Marrón"],
-			"fr": ["Marron"],
-			"en": ["Brown"],
-			"cn": ["棕色", "zong se"],
-			"de": ["Braun"],
-			"jp": ["茶色", "cha iro"],
-			"kr": ["갈색", "galsaek"],
-			"ru": ["Коричневый"]
+		"d87e7428e58346a69817c204a2275fd1": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Marrón"
+			],
+			"fr": [
+				"Marron"
+			],
+			"en": [
+				"Brown"
+			],
+			"cn": [
+				"棕色",
+				"zong se"
+			],
+			"de": [
+				"Braun"
+			],
+			"jp": [
+				"茶色",
+				"cha iro"
+			],
+			"kr": [
+				"갈색",
+				"galsaek"
+			],
+			"ru": [
+				"Коричневый"
+			]
 		},
-		{
-			"es": ["Negro"],
-			"fr": ["Noir"],
-			"en": ["Black"],
-			"cn": ["黑色", "hei se"],
-			"de": ["Schwarz"],
-			"jp": ["黒", "kuro"],
-			"kr": ["검정", "geomjeong"],
-			"ru": ["Чёрный"]
+		"eba2617edeb24b3198db569392351ad0": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Negro"
+			],
+			"fr": [
+				"Noir"
+			],
+			"en": [
+				"Black"
+			],
+			"cn": [
+				"黑色",
+				"hei se"
+			],
+			"de": [
+				"Schwarz"
+			],
+			"jp": [
+				"黒",
+				"kuro"
+			],
+			"kr": [
+				"검정",
+				"geomjeong"
+			],
+			"ru": [
+				"Чёрный"
+			]
 		},
-		{
-			"es": ["Blanco"],
-			"fr": ["Blanc"],
-			"en": ["White"],
-			"cn": ["白色", "bai se"],
-			"de": ["Weiß"],
-			"jp": ["白", "shiro"],
-			"kr": ["흰색", "huinsaek"],
-			"ru": ["Белый"]
+		"13405e2351bc4a74aac4306f43396ecf": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Blanco"
+			],
+			"fr": [
+				"Blanc"
+			],
+			"en": [
+				"White"
+			],
+			"cn": [
+				"白色",
+				"bai se"
+			],
+			"de": [
+				"Weiß"
+			],
+			"jp": [
+				"白",
+				"shiro"
+			],
+			"kr": [
+				"흰색",
+				"huinsaek"
+			],
+			"ru": [
+				"Белый"
+			]
 		},
-		{
-			"es": ["Gris"],
-			"fr": ["Gris"],
-			"en": ["Gray"],
-			"cn": ["灰色", "hui se"],
-			"de": ["Grau"],
-			"jp": ["灰色", "hai iro"],
-			"kr": ["회색", "hoesaek"],
-			"ru": ["Серый"]
+		"73400f510a554385a0522005c924269e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Gris"
+			],
+			"fr": [
+				"Gris"
+			],
+			"en": [
+				"Gray"
+			],
+			"cn": [
+				"灰色",
+				"hui se"
+			],
+			"de": [
+				"Grau"
+			],
+			"jp": [
+				"灰色",
+				"hai iro"
+			],
+			"kr": [
+				"회색",
+				"hoesaek"
+			],
+			"ru": [
+				"Серый"
+			]
 		},
-		{
-			"es": ["Plateado"],
-			"fr": ["Argenté"],
-			"en": ["Silver"],
-			"cn": ["银色", "yin se"],
-			"de": ["Silber"],
-			"jp": ["銀色", "gin iro"],
-			"kr": ["은색", "eunsaek"],
-			"ru": ["Серебристый"]
+		"787cdf33c295444ab16c163acdfd55a6": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Plateado"
+			],
+			"fr": [
+				"Argenté"
+			],
+			"en": [
+				"Silver"
+			],
+			"cn": [
+				"银色",
+				"yin se"
+			],
+			"de": [
+				"Silber"
+			],
+			"jp": [
+				"銀色",
+				"gin iro"
+			],
+			"kr": [
+				"은색",
+				"eunsaek"
+			],
+			"ru": [
+				"Серебристый"
+			]
 		},
-		{
-			"es": ["Dorado"],
-			"fr": ["Doré"],
-			"en": ["Gold"],
-			"cn": ["金色", "jin se"],
-			"de": ["Gold"],
-			"jp": ["金色", "kin iro"],
-			"kr": ["금색", "geumsaek"],
-			"ru": ["Золотой"]
+		"11ee12a78feb4c8186d3a232b0d3a0a1": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Dorado"
+			],
+			"fr": [
+				"Doré"
+			],
+			"en": [
+				"Gold"
+			],
+			"cn": [
+				"金色",
+				"jin se"
+			],
+			"de": [
+				"Gold"
+			],
+			"jp": [
+				"金色",
+				"kin iro"
+			],
+			"kr": [
+				"금색",
+				"geumsaek"
+			],
+			"ru": [
+				"Золотой"
+			]
 		},
-		{
-			"es": ["Cobrizo"],
-			"fr": ["Cuivré"],
-			"en": ["Copper"],
-			"cn": ["铜色", "tong se"],
-			"de": ["Kupfer"],
-			"jp": ["銅色", "do iro"],
-			"kr": ["구릿빛", "guritbit"],
-			"ru": ["Медный"]
+		"e0c45fb3116a4b26a81898a356edd9f7": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Cobrizo"
+			],
+			"fr": [
+				"Cuivré"
+			],
+			"en": [
+				"Copper"
+			],
+			"cn": [
+				"铜色",
+				"tong se"
+			],
+			"de": [
+				"Kupfer"
+			],
+			"jp": [
+				"銅色",
+				"do iro"
+			],
+			"kr": [
+				"구릿빛",
+				"guritbit"
+			],
+			"ru": [
+				"Медный"
+			]
 		}
-	]
+	}
 }

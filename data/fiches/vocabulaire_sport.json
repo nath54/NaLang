@@ -1,496 +1,1656 @@
 {
-    "name": {
-        "es": "Deportes",
-        "fr": "Sports",
-        "en": "Sports",
-        "cn": "运动 (yun dong)",
-        "de": "Sportarten",
-        "jp": "スポーツ (supōtsu)",
-        "kr": "스포츠 (seupocheu)",
-        "ru": "Спорт (sport)"
-    },
-    "langs": ["es", "fr", "en", "cn", "de", "jp", "kr", "ru"],
-    "elements": [{
-            "es": ["Fútbol"],
-            "fr": ["Football"],
-            "en": ["Soccer", "Football"],
-            "cn": ["足球", "zu qiu"],
-            "de": ["Fußball"],
-            "jp": ["サッカー", "sakkā"],
-            "kr": ["축구", "chukgu"],
-            "ru": ["Футбол", "futbol"]
-        },
-        {
-            "es": ["Baloncesto"],
-            "fr": ["Basketball"],
-            "en": ["Basketball"],
-            "cn": ["篮球", "lan qiu"],
-            "de": ["Basketball"],
-            "jp": ["バスケットボール", "basukettobōru"],
-            "kr": ["농구", "nonggu"],
-            "ru": ["Баскетбол", "basketbol"]
-        },
-        {
-            "es": ["Tenis"],
-            "fr": ["Tennis"],
-            "en": ["Tennis"],
-            "cn": ["网球", "wang qiu"],
-            "de": ["Tennis"],
-            "jp": ["テニス", "tenisu"],
-            "kr": ["테니스", "teniseu"],
-            "ru": ["Теннис", "tennis"]
-        },
-        {
-            "es": ["Natación"],
-            "fr": ["Natation"],
-            "en": ["Swimming"],
-            "cn": ["游泳", "you yong"],
-            "de": ["Schwimmen"],
-            "jp": ["水泳", "suiei"],
-            "kr": ["수영", "suyeong"],
-            "ru": ["Плавание", "plavanie"]
-        },
-        {
-            "es": ["Voleibol", "Vóleibol"],
-            "fr": ["Volleyball"],
-            "en": ["Volleyball"],
-            "cn": ["排球", "pai qiu"],
-            "de": ["Volleyball"],
-            "jp": ["バレーボール", "barēbōru"],
-            "kr": ["배구", "baegu"],
-            "ru": ["Волейбол", "voleybol"]
-        },
-        {
-            "es": ["Ciclismo"],
-            "fr": ["Cyclisme"],
-            "en": ["Cycling"],
-            "cn": ["骑行", "qi xing"],
-            "de": ["Radfahren"],
-            "jp": ["サイクリング", "saikuringu"],
-            "kr": ["자전거 타기", "jajeongeo tagi"],
-            "ru": ["Велоспорт", "velosport"]
-        },
-        {
-            "es": ["Atletismo"],
-            "fr": ["Athlétisme"],
-            "en": ["Athletics", "Track and field"],
-            "cn": ["田径", "tian jing"],
-            "de": ["Leichtathletik"],
-            "jp": ["陸上競技", "rikujou kyogi"],
-            "kr": ["육상 경기", "yuksang gyeonggi"],
-            "ru": ["Лёгкая атлетика", "lyogkaya atletika"]
-        },
-        {
-            "es": ["Golf"],
-            "fr": ["Golf"],
-            "en": ["Golf"],
-            "cn": ["高尔夫", "gao er fu"],
-            "de": ["Golf"],
-            "jp": ["ゴルフ", "gorufu"],
-            "kr": ["골프", "golpeu"],
-            "ru": ["Гольф", "golf"]
-        },
-        {
-            "es": ["Béisbol"],
-            "fr": ["Baseball"],
-            "en": ["Baseball"],
-            "cn": ["棒球", "bang qiu"],
-            "de": ["Baseball"],
-            "jp": ["野球", "yakyuu"],
-            "kr": ["야구", "yagu"],
-            "ru": ["Бейсбол", "beysboll"]
-        },
-        {
-            "es": ["Rugby"],
-            "fr": ["Rugby"],
-            "en": ["Rugby"],
-            "cn": ["橄榄球", "gan lan qiu"],
-            "de": ["Rugby"],
-            "jp": ["ラグビー", "ragubī"],
-            "kr": ["럭비", "reokbi"],
-            "ru": ["Регби", "regbi"]
-        },
-        {
-            "es": ["Hockey"],
-            "fr": ["Hockey"],
-            "en": ["Hockey"],
-            "cn": ["曲棍球", "qu gun qiu"],
-            "de": ["Hockey"],
-            "jp": ["ホッケー", "hokkē"],
-            "kr": ["하키", "haki"],
-            "ru": ["Хоккей", "khokkey"]
-        },
-        {
-            "es": ["Boxeo"],
-            "fr": ["Boxe"],
-            "en": ["Boxing"],
-            "cn": ["拳击", "quan ji"],
-            "de": ["Boxen"],
-            "jp": ["ボクシング", "bokushingu"],
-            "kr": ["복싱", "boksing"],
-            "ru": ["Бокс", "boks"]
-        },
-        {
-            "es": ["Artes marciales"],
-            "fr": ["Arts martiaux"],
-            "en": ["Martial arts"],
-            "cn": ["武术", "wu shu"],
-            "de": ["Kampfkünste"],
-            "jp": ["武道", "budō"],
-            "kr": ["무술", "musul"],
-            "ru": ["Боевые искусства", "boyevye iskusstva"]
-        },
-        {
-            "es": ["Gimnasia"],
-            "fr": ["Gymnastique"],
-            "en": ["Gymnastics"],
-            "cn": ["体操", "ti cao"],
-            "de": ["Gymnastik"],
-            "jp": ["体操", "taisou"],
-            "kr": ["체조", "chejo"],
-            "ru": ["Гимнастика", "gimnastika"]
-        },
-        {
-            "es": ["Piragüismo"],
-            "fr": ["Canoë-kayak"],
-            "en": ["Canoeing", "Kayaking"],
-            "cn": ["划船", "hua chuan"],
-            "de": ["Kanufahren"],
-            "jp": ["カヌー", "kanū"],
-            "kr": ["카누", "kanu"],
-            "ru": ["Каноэ", "kanoe"]
-        },
-        {
-            "es": ["Remo"],
-            "fr": ["Aviron"],
-            "en": ["Rowing"],
-            "cn": ["划船", "hua chuan"],
-            "de": ["Rudern"],
-            "jp": ["ボート", "bōto"],
-            "kr": ["노젓기", "nojeotgi"],
-            "ru": ["Гребля", "greblya"]
-        },
-        {
-            "es": ["Esquí"],
-            "fr": ["Ski"],
-            "en": ["Skiing"],
-            "cn": ["滑雪", "hua xue"],
-            "de": ["Skifahren"],
-            "jp": ["スキー", "sukī"],
-            "kr": ["스키", "seuki"],
-            "ru": ["Лыжи", "lyzhi"]
-        },
-        {
-            "es": ["Snowboarding"],
-            "fr": ["Snowboard"],
-            "en": ["Snowboarding"],
-            "cn": ["单板滑雪", "dan ban hua xue"],
-            "de": ["Snowboarden"],
-            "jp": ["スノーボード", "sunōbōdo"],
-            "kr": ["스노보드", "seunobodeu"],
-            "ru": ["Сноубординг", "snoubording"]
-        },
-        {
-            "es": ["Escalada"],
-            "fr": ["Escalade"],
-            "en": ["Climbing"],
-            "cn": ["攀岩", "pan yan"],
-            "de": ["Klettern"],
-            "jp": ["クライミング", "kuraimingu"],
-            "kr": ["등산", "deungsan"],
-            "ru": ["Скалолазание", "skalolazanie"]
-        },
-        {
-            "es": ["Surfing"],
-            "fr": ["Surf"],
-            "en": ["Surfing"],
-            "cn": ["冲浪", "chong lang"],
-            "de": ["Surfen"],
-            "jp": ["サーフィン", "sāfin"],
-            "kr": ["서핑", "seoping"],
-            "ru": ["Серфинг", "serfing"]
-        },
-        {
-            "es": ["Skateboarding"],
-            "fr": ["Skateboard"],
-            "en": ["Skateboarding"],
-            "cn": ["滑板", "hua ban"],
-            "de": ["Skateboarden"],
-            "jp": ["スケートボード", "sukētobōdo"],
-            "kr": ["스케이트보드", "seukeiteubodeu"],
-            "ru": ["Скейбординг", "skeytbording"]
-        },
-        {
-            "es": ["Paracaidismo"],
-            "fr": ["Parachutisme"],
-            "en": ["Skydiving"],
-            "cn": ["跳伞", "tiao san"],
-            "de": ["Fallschirmspringen"],
-            "jp": ["スカイダイビング", "sukaidai bingu"],
-            "kr": ["스카이다이빙", "seukaidaibing"],
-            "ru": ["Парашютный спорт", "parashyutny sport"]
-        },
-        {
-            "es": ["Esgrima"],
-            "fr": ["Escrime"],
-            "en": ["Fencing"],
-            "cn": ["击剑", "ji jian"],
-            "de": ["Fechten"],
-            "jp": ["フェンシング", "fenshingu"],
-            "kr": ["펜싱", "penshing"],
-            "ru": ["Фехтование", "fekhtovanie"]
-        },
-        {
-            "es": ["Lucha"],
-            "fr": ["Lutte"],
-            "en": ["Wrestling"],
-            "cn": ["摔跤", "shuai jiao"],
-            "de": ["Ringen"],
-            "jp": ["レスリング", "resuringu"],
-            "kr": ["레슬링", "reseulling"],
-            "ru": ["Борьба", "borba"]
-        },
-        {
-            "es": ["Badminton"],
-            "fr": ["Badminton"],
-            "en": ["Badminton"],
-            "cn": ["羽毛球", "yu mao qiu"],
-            "de": ["Badminton"],
-            "jp": ["バドミントン", "badominton"],
-            "kr": ["배드민턴", "baedeuminteon"],
-            "ru": ["Бадминтон", "badminton"]
-        },
-        {
-            "es": ["Pesca"],
-            "fr": ["Pêche"],
-            "en": ["Fishing"],
-            "cn": ["钓鱼", "diao yu"],
-            "de": ["Angeln"],
-            "jp": ["釣り", "tsuri"],
-            "kr": ["낚시", "naksi"],
-            "ru": ["Рыбалка", "rybalka"]
-        },
-        {
-            "es": ["Caza"],
-            "fr": ["Chasse"],
-            "en": ["Hunting"],
-            "cn": ["打猎", "da lie"],
-            "de": ["Jagd"],
-            "jp": ["狩猟", "shuryou"],
-            "kr": ["사냥", "sanyang"],
-            "ru": ["Охота", "okhota"]
-        },
-        {
-            "es": ["Equitación"],
-            "fr": ["Equitation"],
-            "en": ["Horse riding"],
-            "cn": ["骑马", "qi ma"],
-            "de": ["Reiten"],
-            "jp": ["乗馬", "jouba"],
-            "kr": ["승마", "seungma"],
-            "ru": ["Верховая езда", "verkhovaya ezda"]
-        },
-        {
-            "es": ["Críquet"],
-            "fr": ["Cricket"],
-            "en": ["Cricket"],
-            "cn": ["板球", "ban qiu"],
-            "de": ["Cricket"],
-            "jp": ["クリケット", "kuriketto"],
-            "kr": ["크리켓", "keuriket"],
-            "ru": ["Крикет", "kriket"]
-        },
-        {
-            "es": ["Tiro con arco"],
-            "fr": ["Tir à l'arc"],
-            "en": ["Archery"],
-            "cn": ["射箭", "she jian"],
-            "de": ["Bogenschießen"],
-            "jp": ["アーチェリー", "ācherī"],
-            "kr": ["양궁", "yanggung"],
-            "ru": ["Стрельба из лука", "strelba iz luka"]
-        },
-        {
-            "es": ["Triatlón"],
-            "fr": ["Triathlon"],
-            "en": ["Triathlon"],
-            "cn": ["铁人三项", "tie ren san xiang"],
-            "de": ["Triathlon"],
-            "jp": ["トライアスロン", "torai asuron"],
-            "kr": ["철인 3종 경기", "cheorin samjong gyeonggi"],
-            "ru": ["Триатлон", "triatlon"]
-        },
-        {
-            "es": ["Maratón"],
-            "fr": ["Marathon"],
-            "en": ["Marathon"],
-            "cn": ["马拉松", "ma la song"],
-            "de": ["Marathonlauf"],
-            "jp": ["マラソン", "marason"],
-            "kr": ["마라톤", "maraton"],
-            "ru": ["Марафон", "marafon"]
-        },
-        {
-            "es": ["Lanzamiento de jabalina"],
-            "fr": ["Lancer du javelot"],
-            "en": ["Javelin throw"],
-            "cn": ["标枪", "biao qiang"],
-            "de": ["Speerwurf"],
-            "jp": ["槍投げ", "yari nage"],
-            "kr": ["창던지기", "changdeonjigi"],
-            "ru": ["Метание копья", "metanie kop'ya"]
-        },
-        {
-            "es": ["Lanzamiento de disco"],
-            "fr": ["Lancer du disque"],
-            "en": ["Discus throw"],
-            "cn": ["铁饼", "tie bing"],
-            "de": ["Diskuswurf"],
-            "jp": ["ディスカス投げ", "disukasu nage"],
-            "kr": ["원반 던지기", "wonban deonjigi"],
-            "ru": ["Метание диска", "metanie diska"]
-        },
-        {
-            "es": ["Salto de altura"],
-            "fr": ["Saut en hauteur"],
-            "en": ["High jump"],
-            "cn": ["跳高", "tiao gao"],
-            "de": ["Hochsprung"],
-            "jp": ["ハイジャンプ", "haijampu"],
-            "kr": ["높이뛰기", "nopideugi"],
-            "ru": ["Прыжок в высоту", "pryzhok v vysotu"]
-        },
-        {
-            "es": ["Salto de longitud"],
-            "fr": ["Saut en longueur"],
-            "en": ["Long jump"],
-            "cn": ["跳远", "tiao yuan"],
-            "de": ["Weitsprung"],
-            "jp": ["ロングジャンプ", "rongujampu"],
-            "kr": ["멀리뛰기", "meollideugi"],
-            "ru": ["Прыжок в длину", "pryzhok v dlinu"]
-        },
-        {
-            "es": ["Gimnasio"],
-            "fr": ["Gymnase"],
-            "en": ["Gym"],
-            "cn": ["健身房", "jian shen fang"],
-            "de": ["Fitnessstudio"],
-            "jp": ["ジム", "jimu"],
-            "kr": ["체육관", "cheyuggwan"],
-            "ru": ["Тренажерный зал", "trenazherny zal"]
-        },
-        {
-            "es": ["Entrenador"],
-            "fr": ["Entraîneur"],
-            "en": ["Coach", "Trainer"],
-            "cn": ["教练", "jiao lian"],
-            "de": ["Trainer"],
-            "jp": ["コーチ", "kōchi"],
-            "kr": ["코치", "kochi"],
-            "ru": ["Тренер", "trener"]
-        },
-        {
-            "es": ["Árbitro"],
-            "fr": ["Arbitre"],
-            "en": ["Referee", "Umpire"],
-            "cn": ["裁判", "cai pan"],
-            "de": ["Schiedsrichter"],
-            "jp": ["審判", "shinpan"],
-            "kr": ["심판", "simpan"],
-            "ru": ["Судья", "sudya"]
-        },
-        {
-            "es": ["Equipo"],
-            "fr": ["Équipe"],
-            "en": ["Team"],
-            "cn": ["队", "dui"],
-            "de": ["Mannschaft"],
-            "jp": ["チーム", "chīmu"],
-            "kr": ["팀", "tim"],
-            "ru": ["Команда", "komanda"]
-        },
-        {
-            "es": ["Jugadores"],
-            "fr": ["Joueurs"],
-            "en": ["Players"],
-            "cn": ["球员", "qiu yuan"],
-            "de": ["Spieler"],
-            "jp": ["選手", "senshu"],
-            "kr": ["선수", "seonsu"],
-            "ru": ["Игроки", "igroki"]
-        }, {
-            "es": ["Partido", "Juego"],
-            "fr": ["Partie", "Match"],
-            "en": ["Game", "Match"],
-            "cn": ["比赛", "bi sai"],
-            "de": ["Spiel", "Match"],
-            "jp": ["試合", "shiai"],
-            "kr": ["경기", "gyeonggi"],
-            "ru": ["Матч", "match"]
-        }, {
-            "es": ["Competencia"],
-            "fr": ["Compétition"],
-            "en": ["Competition"],
-            "cn": ["竞争", "jing zheng"],
-            "de": ["Wettbewerb"],
-            "jp": ["競技", "kyōgi"],
-            "kr": ["경쟁", "gyeongjaeng"],
-            "ru": ["Соревнование", "sorevnovanie"]
-        }, {
-            "es": ["Victoria"],
-            "fr": ["Victoire"],
-            "en": ["Victory", "Win"],
-            "cn": ["胜利", "sheng li"],
-            "de": ["Sieg"],
-            "jp": ["勝利", "shōri"],
-            "kr": ["승리", "seungri"],
-            "ru": ["Победа", "pobeda"]
-        }, {
-            "es": ["Derrota"],
-            "fr": ["Défaite"],
-            "en": ["Defeat", "Loss"],
-            "cn": ["失败", "shi bai"],
-            "de": ["Niederlage"],
-            "jp": ["敗北", "haiboku"],
-            "kr": ["패배", "paebae"],
-            "ru": ["Поражение", "porazhenie"]
-        }, {
-            "es": ["Empate"],
-            "fr": ["Match nul"],
-            "en": ["Draw", "Tie"],
-            "cn": ["平局", "ping ju"],
-            "de": ["Unentschieden"],
-            "jp": ["引き分け", "hiki wake"],
-            "kr": ["무승부", "museungbu"],
-            "ru": ["Ничья", "nichya"]
-        }, {
-            "es": ["Entrenamiento"],
-            "fr": ["Entraînement"],
-            "en": ["Training"],
-            "cn": ["训练", "xun lian"],
-            "de": ["Training"],
-            "jp": ["訓練", "kunren"],
-            "kr": ["훈련", "hullyeon"],
-            "ru": ["Тренировка", "trenirovka"]
-        }, {
-            "es": ["Medalla"],
-            "fr": ["Médaille"],
-            "en": ["Medal"],
-            "cn": ["奖牌", "jiang pai"],
-            "de": ["Medaille"],
-            "jp": ["メダル", "medaru"],
-            "kr": ["메달", "medal"],
-            "ru": ["Медаль", "medal"]
-        }, {
-            "es": ["Trofeo"],
-            "fr": ["Trophée"],
-            "en": ["Trophy"],
-            "cn": ["奖杯", "jiang bei"],
-            "de": ["Trophäe"],
-            "jp": ["トロフィー", "torofī"],
-            "kr": ["트로피", "teuropi"],
-            "ru": ["Трофей", "trofey"]
-        }
-    ]
+	"schema": 2,
+	"id": "vocabulaire_sport",
+	"name": {
+		"es": "Deportes",
+		"fr": "Sports",
+		"en": "Sports",
+		"cn": "运动 (yun dong)",
+		"de": "Sportarten",
+		"jp": "スポーツ (supōtsu)",
+		"kr": "스포츠 (seupocheu)",
+		"ru": "Спорт (sport)"
+	},
+	"langs": [
+		"es",
+		"fr",
+		"en",
+		"cn",
+		"de",
+		"jp",
+		"kr",
+		"ru"
+	],
+	"elements": {
+		"1b1a78b9a65f4755970dff271a0a7173": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Fútbol"
+			],
+			"fr": [
+				"Football"
+			],
+			"en": [
+				"Soccer",
+				"Football"
+			],
+			"cn": [
+				"足球",
+				"zu qiu"
+			],
+			"de": [
+				"Fußball"
+			],
+			"jp": [
+				"サッカー",
+				"sakkā"
+			],
+			"kr": [
+				"축구",
+				"chukgu"
+			],
+			"ru": [
+				"Футбол",
+				"futbol"
+			]
+		},
+		"d102737888b34a2a9bc724b004583e44": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Baloncesto"
+			],
+			"fr": [
+				"Basketball"
+			],
+			"en": [
+				"Basketball"
+			],
+			"cn": [
+				"篮球",
+				"lan qiu"
+			],
+			"de": [
+				"Basketball"
+			],
+			"jp": [
+				"バスケットボール",
+				"basukettobōru"
+			],
+			"kr": [
+				"농구",
+				"nonggu"
+			],
+			"ru": [
+				"Баскетбол",
+				"basketbol"
+			]
+		},
+		"2be9ad06433d4435a4e8fdeb304232f8": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Tenis"
+			],
+			"fr": [
+				"Tennis"
+			],
+			"en": [
+				"Tennis"
+			],
+			"cn": [
+				"网球",
+				"wang qiu"
+			],
+			"de": [
+				"Tennis"
+			],
+			"jp": [
+				"テニス",
+				"tenisu"
+			],
+			"kr": [
+				"테니스",
+				"teniseu"
+			],
+			"ru": [
+				"Теннис",
+				"tennis"
+			]
+		},
+		"aaf4cb8d94054033815c90b47ce418b0": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Natación"
+			],
+			"fr": [
+				"Natation"
+			],
+			"en": [
+				"Swimming"
+			],
+			"cn": [
+				"游泳",
+				"you yong"
+			],
+			"de": [
+				"Schwimmen"
+			],
+			"jp": [
+				"水泳",
+				"suiei"
+			],
+			"kr": [
+				"수영",
+				"suyeong"
+			],
+			"ru": [
+				"Плавание",
+				"plavanie"
+			]
+		},
+		"24893746ad3040df926c4d3e0e357b45": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Voleibol",
+				"Vóleibol"
+			],
+			"fr": [
+				"Volleyball"
+			],
+			"en": [
+				"Volleyball"
+			],
+			"cn": [
+				"排球",
+				"pai qiu"
+			],
+			"de": [
+				"Volleyball"
+			],
+			"jp": [
+				"バレーボール",
+				"barēbōru"
+			],
+			"kr": [
+				"배구",
+				"baegu"
+			],
+			"ru": [
+				"Волейбол",
+				"voleybol"
+			]
+		},
+		"72051fb5222248c3834ec218c5eff696": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Ciclismo"
+			],
+			"fr": [
+				"Cyclisme"
+			],
+			"en": [
+				"Cycling"
+			],
+			"cn": [
+				"骑行",
+				"qi xing"
+			],
+			"de": [
+				"Radfahren"
+			],
+			"jp": [
+				"サイクリング",
+				"saikuringu"
+			],
+			"kr": [
+				"자전거 타기",
+				"jajeongeo tagi"
+			],
+			"ru": [
+				"Велоспорт",
+				"velosport"
+			]
+		},
+		"29f71bc2033c44e6b4a4df026b03bf38": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Atletismo"
+			],
+			"fr": [
+				"Athlétisme"
+			],
+			"en": [
+				"Athletics",
+				"Track and field"
+			],
+			"cn": [
+				"田径",
+				"tian jing"
+			],
+			"de": [
+				"Leichtathletik"
+			],
+			"jp": [
+				"陸上競技",
+				"rikujou kyogi"
+			],
+			"kr": [
+				"육상 경기",
+				"yuksang gyeonggi"
+			],
+			"ru": [
+				"Лёгкая атлетика",
+				"lyogkaya atletika"
+			]
+		},
+		"e03790ffc5c54f98be6f988924962ee0": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Golf"
+			],
+			"fr": [
+				"Golf"
+			],
+			"en": [
+				"Golf"
+			],
+			"cn": [
+				"高尔夫",
+				"gao er fu"
+			],
+			"de": [
+				"Golf"
+			],
+			"jp": [
+				"ゴルフ",
+				"gorufu"
+			],
+			"kr": [
+				"골프",
+				"golpeu"
+			],
+			"ru": [
+				"Гольф",
+				"golf"
+			]
+		},
+		"afc59374e896485c83216352fc4ce9ae": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Béisbol"
+			],
+			"fr": [
+				"Baseball"
+			],
+			"en": [
+				"Baseball"
+			],
+			"cn": [
+				"棒球",
+				"bang qiu"
+			],
+			"de": [
+				"Baseball"
+			],
+			"jp": [
+				"野球",
+				"yakyuu"
+			],
+			"kr": [
+				"야구",
+				"yagu"
+			],
+			"ru": [
+				"Бейсбол",
+				"beysboll"
+			]
+		},
+		"9ac10a53aa154e369210c8ea6bca11c2": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Rugby"
+			],
+			"fr": [
+				"Rugby"
+			],
+			"en": [
+				"Rugby"
+			],
+			"cn": [
+				"橄榄球",
+				"gan lan qiu"
+			],
+			"de": [
+				"Rugby"
+			],
+			"jp": [
+				"ラグビー",
+				"ragubī"
+			],
+			"kr": [
+				"럭비",
+				"reokbi"
+			],
+			"ru": [
+				"Регби",
+				"regbi"
+			]
+		},
+		"8a6a9f61868a4dfa842ed62e4c69552c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Hockey"
+			],
+			"fr": [
+				"Hockey"
+			],
+			"en": [
+				"Hockey"
+			],
+			"cn": [
+				"曲棍球",
+				"qu gun qiu"
+			],
+			"de": [
+				"Hockey"
+			],
+			"jp": [
+				"ホッケー",
+				"hokkē"
+			],
+			"kr": [
+				"하키",
+				"haki"
+			],
+			"ru": [
+				"Хоккей",
+				"khokkey"
+			]
+		},
+		"9c8a4f16b0fb4a3388f3ba63b2879cd9": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Boxeo"
+			],
+			"fr": [
+				"Boxe"
+			],
+			"en": [
+				"Boxing"
+			],
+			"cn": [
+				"拳击",
+				"quan ji"
+			],
+			"de": [
+				"Boxen"
+			],
+			"jp": [
+				"ボクシング",
+				"bokushingu"
+			],
+			"kr": [
+				"복싱",
+				"boksing"
+			],
+			"ru": [
+				"Бокс",
+				"boks"
+			]
+		},
+		"9aec779c96ac47e18dd6274fcfbc76bf": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Artes marciales"
+			],
+			"fr": [
+				"Arts martiaux"
+			],
+			"en": [
+				"Martial arts"
+			],
+			"cn": [
+				"武术",
+				"wu shu"
+			],
+			"de": [
+				"Kampfkünste"
+			],
+			"jp": [
+				"武道",
+				"budō"
+			],
+			"kr": [
+				"무술",
+				"musul"
+			],
+			"ru": [
+				"Боевые искусства",
+				"boyevye iskusstva"
+			]
+		},
+		"6783f95cd8af4baca3fbbf002f031f4c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Gimnasia"
+			],
+			"fr": [
+				"Gymnastique"
+			],
+			"en": [
+				"Gymnastics"
+			],
+			"cn": [
+				"体操",
+				"ti cao"
+			],
+			"de": [
+				"Gymnastik"
+			],
+			"jp": [
+				"体操",
+				"taisou"
+			],
+			"kr": [
+				"체조",
+				"chejo"
+			],
+			"ru": [
+				"Гимнастика",
+				"gimnastika"
+			]
+		},
+		"e156d34ddbf647f09a9c4f1e8d6e1062": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Piragüismo"
+			],
+			"fr": [
+				"Canoë-kayak"
+			],
+			"en": [
+				"Canoeing",
+				"Kayaking"
+			],
+			"cn": [
+				"划船",
+				"hua chuan"
+			],
+			"de": [
+				"Kanufahren"
+			],
+			"jp": [
+				"カヌー",
+				"kanū"
+			],
+			"kr": [
+				"카누",
+				"kanu"
+			],
+			"ru": [
+				"Каноэ",
+				"kanoe"
+			]
+		},
+		"fe5369e8b176438498b67daabb3b8cb1": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Remo"
+			],
+			"fr": [
+				"Aviron"
+			],
+			"en": [
+				"Rowing"
+			],
+			"cn": [
+				"划船",
+				"hua chuan"
+			],
+			"de": [
+				"Rudern"
+			],
+			"jp": [
+				"ボート",
+				"bōto"
+			],
+			"kr": [
+				"노젓기",
+				"nojeotgi"
+			],
+			"ru": [
+				"Гребля",
+				"greblya"
+			]
+		},
+		"602693169fd74a5d93c20e2a35b1a4be": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Esquí"
+			],
+			"fr": [
+				"Ski"
+			],
+			"en": [
+				"Skiing"
+			],
+			"cn": [
+				"滑雪",
+				"hua xue"
+			],
+			"de": [
+				"Skifahren"
+			],
+			"jp": [
+				"スキー",
+				"sukī"
+			],
+			"kr": [
+				"스키",
+				"seuki"
+			],
+			"ru": [
+				"Лыжи",
+				"lyzhi"
+			]
+		},
+		"63586ae7ae7142a18f2d82b0796e9cf2": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Snowboarding"
+			],
+			"fr": [
+				"Snowboard"
+			],
+			"en": [
+				"Snowboarding"
+			],
+			"cn": [
+				"单板滑雪",
+				"dan ban hua xue"
+			],
+			"de": [
+				"Snowboarden"
+			],
+			"jp": [
+				"スノーボード",
+				"sunōbōdo"
+			],
+			"kr": [
+				"스노보드",
+				"seunobodeu"
+			],
+			"ru": [
+				"Сноубординг",
+				"snoubording"
+			]
+		},
+		"221a6991ed6b4d2ca74a99490229863b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Escalada"
+			],
+			"fr": [
+				"Escalade"
+			],
+			"en": [
+				"Climbing"
+			],
+			"cn": [
+				"攀岩",
+				"pan yan"
+			],
+			"de": [
+				"Klettern"
+			],
+			"jp": [
+				"クライミング",
+				"kuraimingu"
+			],
+			"kr": [
+				"등산",
+				"deungsan"
+			],
+			"ru": [
+				"Скалолазание",
+				"skalolazanie"
+			]
+		},
+		"cbdbc399923d45a49fc177b82b1c285f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Surfing"
+			],
+			"fr": [
+				"Surf"
+			],
+			"en": [
+				"Surfing"
+			],
+			"cn": [
+				"冲浪",
+				"chong lang"
+			],
+			"de": [
+				"Surfen"
+			],
+			"jp": [
+				"サーフィン",
+				"sāfin"
+			],
+			"kr": [
+				"서핑",
+				"seoping"
+			],
+			"ru": [
+				"Серфинг",
+				"serfing"
+			]
+		},
+		"749f08d160dc4db1b25c6066a86c5d8d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Skateboarding"
+			],
+			"fr": [
+				"Skateboard"
+			],
+			"en": [
+				"Skateboarding"
+			],
+			"cn": [
+				"滑板",
+				"hua ban"
+			],
+			"de": [
+				"Skateboarden"
+			],
+			"jp": [
+				"スケートボード",
+				"sukētobōdo"
+			],
+			"kr": [
+				"스케이트보드",
+				"seukeiteubodeu"
+			],
+			"ru": [
+				"Скейбординг",
+				"skeytbording"
+			]
+		},
+		"4279e7b7855243c38cf2299c7b831f5a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Paracaidismo"
+			],
+			"fr": [
+				"Parachutisme"
+			],
+			"en": [
+				"Skydiving"
+			],
+			"cn": [
+				"跳伞",
+				"tiao san"
+			],
+			"de": [
+				"Fallschirmspringen"
+			],
+			"jp": [
+				"スカイダイビング",
+				"sukaidai bingu"
+			],
+			"kr": [
+				"스카이다이빙",
+				"seukaidaibing"
+			],
+			"ru": [
+				"Парашютный спорт",
+				"parashyutny sport"
+			]
+		},
+		"4486820f2b7a44b88c011011464899dc": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Esgrima"
+			],
+			"fr": [
+				"Escrime"
+			],
+			"en": [
+				"Fencing"
+			],
+			"cn": [
+				"击剑",
+				"ji jian"
+			],
+			"de": [
+				"Fechten"
+			],
+			"jp": [
+				"フェンシング",
+				"fenshingu"
+			],
+			"kr": [
+				"펜싱",
+				"penshing"
+			],
+			"ru": [
+				"Фехтование",
+				"fekhtovanie"
+			]
+		},
+		"36a974a9d1f048b4953e8cd061fc1b45": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Lucha"
+			],
+			"fr": [
+				"Lutte"
+			],
+			"en": [
+				"Wrestling"
+			],
+			"cn": [
+				"摔跤",
+				"shuai jiao"
+			],
+			"de": [
+				"Ringen"
+			],
+			"jp": [
+				"レスリング",
+				"resuringu"
+			],
+			"kr": [
+				"레슬링",
+				"reseulling"
+			],
+			"ru": [
+				"Борьба",
+				"borba"
+			]
+		},
+		"63901e3c98bd4ff0be6adb3e7779f996": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Badminton"
+			],
+			"fr": [
+				"Badminton"
+			],
+			"en": [
+				"Badminton"
+			],
+			"cn": [
+				"羽毛球",
+				"yu mao qiu"
+			],
+			"de": [
+				"Badminton"
+			],
+			"jp": [
+				"バドミントン",
+				"badominton"
+			],
+			"kr": [
+				"배드민턴",
+				"baedeuminteon"
+			],
+			"ru": [
+				"Бадминтон",
+				"badminton"
+			]
+		},
+		"d6559fb134204c539fda9e0c87b790cc": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Pesca"
+			],
+			"fr": [
+				"Pêche"
+			],
+			"en": [
+				"Fishing"
+			],
+			"cn": [
+				"钓鱼",
+				"diao yu"
+			],
+			"de": [
+				"Angeln"
+			],
+			"jp": [
+				"釣り",
+				"tsuri"
+			],
+			"kr": [
+				"낚시",
+				"naksi"
+			],
+			"ru": [
+				"Рыбалка",
+				"rybalka"
+			]
+		},
+		"6b96a7b6a7d84b56a584c46240f1abd3": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Caza"
+			],
+			"fr": [
+				"Chasse"
+			],
+			"en": [
+				"Hunting"
+			],
+			"cn": [
+				"打猎",
+				"da lie"
+			],
+			"de": [
+				"Jagd"
+			],
+			"jp": [
+				"狩猟",
+				"shuryou"
+			],
+			"kr": [
+				"사냥",
+				"sanyang"
+			],
+			"ru": [
+				"Охота",
+				"okhota"
+			]
+		},
+		"d11f6ddb6900434882c7dcdc166c236b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Equitación"
+			],
+			"fr": [
+				"Equitation"
+			],
+			"en": [
+				"Horse riding"
+			],
+			"cn": [
+				"骑马",
+				"qi ma"
+			],
+			"de": [
+				"Reiten"
+			],
+			"jp": [
+				"乗馬",
+				"jouba"
+			],
+			"kr": [
+				"승마",
+				"seungma"
+			],
+			"ru": [
+				"Верховая езда",
+				"verkhovaya ezda"
+			]
+		},
+		"5a0e47a2e9fd4a519a72fc56998a3e2a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Críquet"
+			],
+			"fr": [
+				"Cricket"
+			],
+			"en": [
+				"Cricket"
+			],
+			"cn": [
+				"板球",
+				"ban qiu"
+			],
+			"de": [
+				"Cricket"
+			],
+			"jp": [
+				"クリケット",
+				"kuriketto"
+			],
+			"kr": [
+				"크리켓",
+				"keuriket"
+			],
+			"ru": [
+				"Крикет",
+				"kriket"
+			]
+		},
+		"3886ac4c95a841a2946b4bb76b72fe05": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Tiro con arco"
+			],
+			"fr": [
+				"Tir à l'arc"
+			],
+			"en": [
+				"Archery"
+			],
+			"cn": [
+				"射箭",
+				"she jian"
+			],
+			"de": [
+				"Bogenschießen"
+			],
+			"jp": [
+				"アーチェリー",
+				"ācherī"
+			],
+			"kr": [
+				"양궁",
+				"yanggung"
+			],
+			"ru": [
+				"Стрельба из лука",
+				"strelba iz luka"
+			]
+		},
+		"18c7acb494c4451f99e3d6639d6d6ccc": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Triatlón"
+			],
+			"fr": [
+				"Triathlon"
+			],
+			"en": [
+				"Triathlon"
+			],
+			"cn": [
+				"铁人三项",
+				"tie ren san xiang"
+			],
+			"de": [
+				"Triathlon"
+			],
+			"jp": [
+				"トライアスロン",
+				"torai asuron"
+			],
+			"kr": [
+				"철인 3종 경기",
+				"cheorin samjong gyeonggi"
+			],
+			"ru": [
+				"Триатлон",
+				"triatlon"
+			]
+		},
+		"13a9617732954a5790d5ffcd485a9901": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Maratón"
+			],
+			"fr": [
+				"Marathon"
+			],
+			"en": [
+				"Marathon"
+			],
+			"cn": [
+				"马拉松",
+				"ma la song"
+			],
+			"de": [
+				"Marathonlauf"
+			],
+			"jp": [
+				"マラソン",
+				"marason"
+			],
+			"kr": [
+				"마라톤",
+				"maraton"
+			],
+			"ru": [
+				"Марафон",
+				"marafon"
+			]
+		},
+		"09c2f5a655d4463e8f87a628ba3b4340": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Lanzamiento de jabalina"
+			],
+			"fr": [
+				"Lancer du javelot"
+			],
+			"en": [
+				"Javelin throw"
+			],
+			"cn": [
+				"标枪",
+				"biao qiang"
+			],
+			"de": [
+				"Speerwurf"
+			],
+			"jp": [
+				"槍投げ",
+				"yari nage"
+			],
+			"kr": [
+				"창던지기",
+				"changdeonjigi"
+			],
+			"ru": [
+				"Метание копья",
+				"metanie kop'ya"
+			]
+		},
+		"a74b003afcea46a0832285128cddb5cc": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Lanzamiento de disco"
+			],
+			"fr": [
+				"Lancer du disque"
+			],
+			"en": [
+				"Discus throw"
+			],
+			"cn": [
+				"铁饼",
+				"tie bing"
+			],
+			"de": [
+				"Diskuswurf"
+			],
+			"jp": [
+				"ディスカス投げ",
+				"disukasu nage"
+			],
+			"kr": [
+				"원반 던지기",
+				"wonban deonjigi"
+			],
+			"ru": [
+				"Метание диска",
+				"metanie diska"
+			]
+		},
+		"ab1dd11f9501472f92a8be6d2d72d728": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Salto de altura"
+			],
+			"fr": [
+				"Saut en hauteur"
+			],
+			"en": [
+				"High jump"
+			],
+			"cn": [
+				"跳高",
+				"tiao gao"
+			],
+			"de": [
+				"Hochsprung"
+			],
+			"jp": [
+				"ハイジャンプ",
+				"haijampu"
+			],
+			"kr": [
+				"높이뛰기",
+				"nopideugi"
+			],
+			"ru": [
+				"Прыжок в высоту",
+				"pryzhok v vysotu"
+			]
+		},
+		"e270aba9ec5f44f5bf26068dabe26dcd": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Salto de longitud"
+			],
+			"fr": [
+				"Saut en longueur"
+			],
+			"en": [
+				"Long jump"
+			],
+			"cn": [
+				"跳远",
+				"tiao yuan"
+			],
+			"de": [
+				"Weitsprung"
+			],
+			"jp": [
+				"ロングジャンプ",
+				"rongujampu"
+			],
+			"kr": [
+				"멀리뛰기",
+				"meollideugi"
+			],
+			"ru": [
+				"Прыжок в длину",
+				"pryzhok v dlinu"
+			]
+		},
+		"04689a2024fc45e0b56e1d242d318af1": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Gimnasio"
+			],
+			"fr": [
+				"Gymnase"
+			],
+			"en": [
+				"Gym"
+			],
+			"cn": [
+				"健身房",
+				"jian shen fang"
+			],
+			"de": [
+				"Fitnessstudio"
+			],
+			"jp": [
+				"ジム",
+				"jimu"
+			],
+			"kr": [
+				"체육관",
+				"cheyuggwan"
+			],
+			"ru": [
+				"Тренажерный зал",
+				"trenazherny zal"
+			]
+		},
+		"be5ceecb36d54ee898702bb691b9a833": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Entrenador"
+			],
+			"fr": [
+				"Entraîneur"
+			],
+			"en": [
+				"Coach",
+				"Trainer"
+			],
+			"cn": [
+				"教练",
+				"jiao lian"
+			],
+			"de": [
+				"Trainer"
+			],
+			"jp": [
+				"コーチ",
+				"kōchi"
+			],
+			"kr": [
+				"코치",
+				"kochi"
+			],
+			"ru": [
+				"Тренер",
+				"trener"
+			]
+		},
+		"0d7f194294804bb885407be37ca94f19": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Árbitro"
+			],
+			"fr": [
+				"Arbitre"
+			],
+			"en": [
+				"Referee",
+				"Umpire"
+			],
+			"cn": [
+				"裁判",
+				"cai pan"
+			],
+			"de": [
+				"Schiedsrichter"
+			],
+			"jp": [
+				"審判",
+				"shinpan"
+			],
+			"kr": [
+				"심판",
+				"simpan"
+			],
+			"ru": [
+				"Судья",
+				"sudya"
+			]
+		},
+		"05979d5b048f4fab8a2337ca5e4cf2c1": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Equipo"
+			],
+			"fr": [
+				"Équipe"
+			],
+			"en": [
+				"Team"
+			],
+			"cn": [
+				"队",
+				"dui"
+			],
+			"de": [
+				"Mannschaft"
+			],
+			"jp": [
+				"チーム",
+				"chīmu"
+			],
+			"kr": [
+				"팀",
+				"tim"
+			],
+			"ru": [
+				"Команда",
+				"komanda"
+			]
+		},
+		"8671f4ebd66c478db4dee09fd0aaa50b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Jugadores"
+			],
+			"fr": [
+				"Joueurs"
+			],
+			"en": [
+				"Players"
+			],
+			"cn": [
+				"球员",
+				"qiu yuan"
+			],
+			"de": [
+				"Spieler"
+			],
+			"jp": [
+				"選手",
+				"senshu"
+			],
+			"kr": [
+				"선수",
+				"seonsu"
+			],
+			"ru": [
+				"Игроки",
+				"igroki"
+			]
+		},
+		"4aecb8204aae4d95a40fa8cdbc4db4d5": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Partido",
+				"Juego"
+			],
+			"fr": [
+				"Partie",
+				"Match"
+			],
+			"en": [
+				"Game",
+				"Match"
+			],
+			"cn": [
+				"比赛",
+				"bi sai"
+			],
+			"de": [
+				"Spiel",
+				"Match"
+			],
+			"jp": [
+				"試合",
+				"shiai"
+			],
+			"kr": [
+				"경기",
+				"gyeonggi"
+			],
+			"ru": [
+				"Матч",
+				"match"
+			]
+		},
+		"f150e884c9254031bff9c12086ee2d03": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Competencia"
+			],
+			"fr": [
+				"Compétition"
+			],
+			"en": [
+				"Competition"
+			],
+			"cn": [
+				"竞争",
+				"jing zheng"
+			],
+			"de": [
+				"Wettbewerb"
+			],
+			"jp": [
+				"競技",
+				"kyōgi"
+			],
+			"kr": [
+				"경쟁",
+				"gyeongjaeng"
+			],
+			"ru": [
+				"Соревнование",
+				"sorevnovanie"
+			]
+		},
+		"f2398759c7f84700b746afae1551156e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Victoria"
+			],
+			"fr": [
+				"Victoire"
+			],
+			"en": [
+				"Victory",
+				"Win"
+			],
+			"cn": [
+				"胜利",
+				"sheng li"
+			],
+			"de": [
+				"Sieg"
+			],
+			"jp": [
+				"勝利",
+				"shōri"
+			],
+			"kr": [
+				"승리",
+				"seungri"
+			],
+			"ru": [
+				"Победа",
+				"pobeda"
+			]
+		},
+		"45013f4a74354c4082ee4d41eba6c3fa": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Derrota"
+			],
+			"fr": [
+				"Défaite"
+			],
+			"en": [
+				"Defeat",
+				"Loss"
+			],
+			"cn": [
+				"失败",
+				"shi bai"
+			],
+			"de": [
+				"Niederlage"
+			],
+			"jp": [
+				"敗北",
+				"haiboku"
+			],
+			"kr": [
+				"패배",
+				"paebae"
+			],
+			"ru": [
+				"Поражение",
+				"porazhenie"
+			]
+		},
+		"fd15154221e44953b8f804d2db86cf21": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Empate"
+			],
+			"fr": [
+				"Match nul"
+			],
+			"en": [
+				"Draw",
+				"Tie"
+			],
+			"cn": [
+				"平局",
+				"ping ju"
+			],
+			"de": [
+				"Unentschieden"
+			],
+			"jp": [
+				"引き分け",
+				"hiki wake"
+			],
+			"kr": [
+				"무승부",
+				"museungbu"
+			],
+			"ru": [
+				"Ничья",
+				"nichya"
+			]
+		},
+		"32cd7593c3cb494b8ecbf462fb3e2de8": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Entrenamiento"
+			],
+			"fr": [
+				"Entraînement"
+			],
+			"en": [
+				"Training"
+			],
+			"cn": [
+				"训练",
+				"xun lian"
+			],
+			"de": [
+				"Training"
+			],
+			"jp": [
+				"訓練",
+				"kunren"
+			],
+			"kr": [
+				"훈련",
+				"hullyeon"
+			],
+			"ru": [
+				"Тренировка",
+				"trenirovka"
+			]
+		},
+		"73beed255cfd46d9aed90f6261ff90f5": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Medalla"
+			],
+			"fr": [
+				"Médaille"
+			],
+			"en": [
+				"Medal"
+			],
+			"cn": [
+				"奖牌",
+				"jiang pai"
+			],
+			"de": [
+				"Medaille"
+			],
+			"jp": [
+				"メダル",
+				"medaru"
+			],
+			"kr": [
+				"메달",
+				"medal"
+			],
+			"ru": [
+				"Медаль",
+				"medal"
+			]
+		},
+		"ba7a4b1f94ae4529901349aa328a9ff6": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Trofeo"
+			],
+			"fr": [
+				"Trophée"
+			],
+			"en": [
+				"Trophy"
+			],
+			"cn": [
+				"奖杯",
+				"jiang bei"
+			],
+			"de": [
+				"Trophäe"
+			],
+			"jp": [
+				"トロフィー",
+				"torofī"
+			],
+			"kr": [
+				"트로피",
+				"teuropi"
+			],
+			"ru": [
+				"Трофей",
+				"trofey"
+			]
+		}
+	}
 }

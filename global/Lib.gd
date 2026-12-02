@@ -41,9 +41,27 @@ func charge_fiche(path: String) -> bool:
 	#
 	var fiche: Dictionary = load_file(path);
 	#
+	_normalize_fiche(fiche);
+	#
 	Global.loaded_fiches[path] = fiche;
 	#
 	return true;
+
+# Convertit une ancienne fiche (elements = Array) vers le schéma v2 (elements = Dictionary)
+func _normalize_fiche(fiche: Dictionary) -> void:
+	if not fiche.has("elements"):
+		return;
+	#
+	if typeof(fiche["elements"]) != TYPE_ARRAY:
+		return;
+	#
+	var elements: Dictionary = {};
+	var i: int = 0;
+	for elt in fiche["elements"]:
+		elements["legacy_%d" % i] = elt;
+		i += 1;
+	#
+	fiche["elements"] = elements;
 
 # Réupère la liste des chemins des fiches
 func get_fiches() -> Array[String]:
@@ -83,11 +101,46 @@ func get_fiche_langs(fiche_path: String) -> Array[String]:
 	return langs;
 
 # Récupère les éléments d'une fiche avec son path
-func get_fiche_elements(fiche_path: String) -> Array:
+# (Dictionary : "<element_id>" -> element dict)
+func get_fiche_elements(fiche_path: String) -> Dictionary:
 	# On s'assure que la fiche soit bien chargée
 	charge_fiche(fiche_path);
 	# On renvoie son data
 	return Global.loaded_fiches[fiche_path]["elements"];
+
+# Récupère l'identifiant stable d'une fiche (champ "id", sinon son chemin)
+func get_fiche_id(fiche_path: String) -> String:
+	charge_fiche(fiche_path);
+	var fiche: Dictionary = Global.loaded_fiches[fiche_path];
+	if fiche.has("id"):
+		return str(fiche["id"]);
+	return fiche_path;
+
+# Clé globale d'un élément : "<id de fiche>:<id d'élément>"
+func get_element_key(fiche_id: String, element_id: String) -> String:
+	return "%s:%s" % [fiche_id, element_id];
+
+# Importance d'un élément pour une langue donnée.
+# "importance" peut être :
+#   - absent          -> Global.DEFAULT_IMPORTANCE
+#   - un nombre       -> utilisé pour toutes les langues
+#   - un dictionnaire -> { "default": 0.5, "es": 0.9, ... }
+func get_element_importance(element: Dictionary, lang: String) -> float:
+	if not element.has("importance"):
+		return Global.DEFAULT_IMPORTANCE;
+	#
+	var importance: Variant = element["importance"];
+	#
+	if typeof(importance) == TYPE_DICTIONARY:
+		if importance.has(lang):
+			return float(importance[lang]);
+		if importance.has("default"):
+			return float(importance["default"]);
+		return Global.DEFAULT_IMPORTANCE;
+	elif typeof(importance) == TYPE_INT or typeof(importance) == TYPE_FLOAT:
+		return float(importance);
+	#
+	return Global.DEFAULT_IMPORTANCE;
 
 # Retourne true si la discussion a bien été chargée
 func charge_discussion(path: String) -> bool:
@@ -427,30 +480,37 @@ func traite_txt(str: String) -> String:
 	#
 	return str;
 
-# Pas d'éléments suivant si retourne -1
-func select_quiz_next_question() -> int:
+# Pas d'élément suivant si retourne ""
+func select_quiz_next_question() -> String:
 	if Global.current_quiz_allow_repetitions:
-		return Global.rng.randi_range(0, len(Global.current_quiz_done_elements)-1);
+		var keys: Array = Global.quiz_all_elements.keys();
+		if keys.is_empty():
+			return "";
+		return keys[Global.rng.randi_range(0, keys.size() - 1)];
 	else:
-		if len(Global.current_quiz_availables_elements) == 0:
-			return -1;
+		if Global.current_quiz_availables_elements.is_empty():
+			return "";
 		#
-		var idx: int = Global.rng.randi_range(0, len(Global.current_quiz_availables_elements)-1);
+		var idx: int = Global.rng.randi_range(0, Global.current_quiz_availables_elements.size() - 1);
+		var element_key: String = Global.current_quiz_availables_elements.pop_at(idx);
 		#
-		return Global.current_quiz_availables_elements.pop_at(idx);;
+		return element_key;
 
 #
 func init_quiz_variables() -> void:
 	# On va charger tous les éléments de toutes les fiches sélectionnées
-	Global.quiz_all_elements = [];
+	Global.quiz_all_elements = {};
 	for fp in Global.quiz_selected_fiches:
-		Global.quiz_all_elements.append_array(Lib.get_fiche_elements(fp));
+		var fiche_id: String = get_fiche_id(fp);
+		var elements: Dictionary = get_fiche_elements(fp);
+		for element_id in elements.keys():
+			Global.quiz_all_elements[get_element_key(fiche_id, element_id)] = elements[element_id];
 	#
 	if not Global.current_quiz_allow_repetitions:
 		Global.current_quiz_availables_elements = [];
-		Global.current_quiz_availables_elements.append_array(range(len(Global.quiz_all_elements)));
+		Global.current_quiz_availables_elements.assign(Global.quiz_all_elements.keys());
 	#
-	Global.current_quiz_element = -1;
+	Global.current_quiz_element = "";
 	Global.quiz_nb_current_questions = 0;
 	Global.quiz_score = 0;
 	Global.current_quiz_done_elements = {};

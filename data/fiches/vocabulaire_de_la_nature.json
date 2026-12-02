@@ -1,324 +1,1051 @@
 {
-    "name": {
-        "es": "Naturaleza",
-        "fr": "Nature",
-        "en": "Nature",
-        "cn": "自然 (ziran)",
-        "de": "Natur",
-        "jp": "自然 (shizen)",
-        "kr": "자연 (jayeon)",
-        "ru": "Природа (priroda)"
-    },
-    "langs": ["es", "fr", "en", "cn", "de", "jp", "kr", "ru"],
-    "elements": [{
-            "es": ["Árbol"],
-            "fr": ["Arbre"],
-            "en": ["Tree"],
-            "cn": ["树", "shu"],
-            "de": ["Baum"],
-            "jp": ["木", "ki"],
-            "kr": ["나무", "namu"],
-            "ru": ["Дерево", "derevo"]
-        },
-        {
-            "es": ["Bosque"],
-            "fr": ["Forêt"],
-            "en": ["Forest"],
-            "cn": ["森林", "sen lin"],
-            "de": ["Wald"],
-            "jp": ["森", "mori"],
-            "kr": ["숲", "sup"],
-            "ru": ["Лес", "les"]
-        },
-        {
-            "es": ["Hoja"],
-            "fr": ["Feuille"],
-            "en": ["Leaf"],
-            "cn": ["叶子", "ye zi"],
-            "de": ["Blatt"],
-            "jp": ["葉", "ha"],
-            "kr": ["잎", "ip"],
-            "ru": ["Лист", "list"]
-        },
-        {
-            "es": ["Flor"],
-            "fr": ["Fleur"],
-            "en": ["Flower"],
-            "cn": ["花", "hua"],
-            "de": ["Blume"],
-            "jp": ["花", "hana"],
-            "kr": ["꽃", "kkot"],
-            "ru": ["Цветок", "tsvetok"]
-        },
-        {
-            "es": ["Río"],
-            "fr": ["Rivière"],
-            "en": ["River"],
-            "cn": ["河", "he"],
-            "de": ["Fluss"],
-            "jp": ["川", "kawa"],
-            "kr": ["강", "gang"],
-            "ru": ["Река", "reka"]
-        },
-        {
-            "es": ["Montaña"],
-            "fr": ["Montagne"],
-            "en": ["Mountain"],
-            "cn": ["山", "shan"],
-            "de": ["Berg"],
-            "jp": ["山", "yama"],
-            "kr": ["산", "san"],
-            "ru": ["Гора", "gora"]
-        },
-        {
-            "es": ["Lago"],
-            "fr": ["Lac"],
-            "en": ["Lake"],
-            "cn": ["湖", "hu"],
-            "de": ["See"],
-            "jp": ["湖", "mizuumi"],
-            "kr": ["호수", "hosu"],
-            "ru": ["Озеро", "ozero"]
-        },
-        {
-            "es": ["Playa"],
-            "fr": ["Plage"],
-            "en": ["Beach"],
-            "cn": ["海滩", "hai tan"],
-            "de": ["Strand"],
-            "jp": ["ビーチ bii chi", "浜 hama"],
-            "kr": ["해변", "haebyeon"],
-            "ru": ["Пляж", "plyazh"]
-        },
-        {
-            "es": ["Mar"],
-            "fr": ["Mer"],
-            "en": ["Sea"],
-            "cn": ["海", "hai"],
-            "de": ["Meer"],
-            "jp": ["海", "umi"],
-            "kr": ["바다", "bada"],
-            "ru": ["Море", "more"]
-        },
-        {
-            "es": ["Océano"],
-            "fr": ["Océan"],
-            "en": ["Ocean"],
-            "cn": ["大海", "da hai"],
-            "de": ["Ozean"],
-            "jp": ["海洋 kaiyou"],
-            "kr": ["대양 daeyang"],
-            "ru": ["Океан okean"]
-        },
-        {
-            "es": ["Desierto"],
-            "fr": ["Désert"],
-            "en": ["Desert"],
-            "cn": ["沙漠", "sha mo"],
-            "de": ["Wüste"],
-            "jp": ["砂漠", "sabaku"],
-            "kr": ["사막", "samak"],
-            "ru": ["Пустыня", "pustynya"]
-        },
-        {
-            "es": ["Prado"],
-            "fr": ["Prè"],
-            "en": ["Meadow"],
-            "cn": ["草地", "cao di"],
-            "de": ["Wiese"],
-            "jp": ["草地", "kusachi"],
-            "kr": ["초원", "chowon"],
-            "ru": ["луг", "lug"]
-        },
-        {
-            "es": ["Campo"],
-            "fr": ["Champs"],
-            "en": ["Field"],
-            "cn": ["田野", "tian ye"],
-            "de": ["Feld"],
-            "jp": ["野原", "nohara"],
-            "kr": ["들판", "deulpan"],
-            "ru": ["Поле", "pole"]
-        },
-        {
-            "es": ["Isla"],
-            "fr": ["Île"],
-            "en": ["Island"],
-            "cn": ["岛", "dao"],
-            "de": ["Insel"],
-            "jp": ["島", "shima"],
-            "kr": ["섬", "seom"],
-            "ru": ["Остров", "ostrov"]
-        },
-        {
-            "es": ["Cascada"],
-            "fr": ["Cascade"],
-            "en": ["Waterfall"],
-            "cn": ["瀑布", "pu bu"],
-            "de": ["Wasserfall"],
-            "jp": ["滝", "taki"],
-            "kr": ["폭포", "pokpo"],
-            "ru": ["Водопад", "vodopad"]
-        },
-        {
-            "es": ["Nube"],
-            "fr": ["Nuage"],
-            "en": ["Cloud"],
-            "cn": ["云", "yun"],
-            "de": ["Wolke"],
-            "jp": ["雲", "kumo"],
-            "kr": ["구름", "gureum"],
-            "ru": ["Облако", "oblako"]
-        },
-        {
-            "es": ["Cielo"],
-            "fr": ["Ciel"],
-            "en": ["Sky"],
-            "cn": ["天空", "tian kong"],
-            "de": ["Himmel"],
-            "jp": ["空", "sora"],
-            "kr": ["하늘", "haneul"],
-            "ru": ["Небо", "nebo"]
-        },
-        {
-            "es": ["Sol"],
-            "fr": ["Soleil"],
-            "en": ["Sun"],
-            "cn": ["太阳", "tai yang"],
-            "de": ["Sonne"],
-            "jp": ["太陽", "taiyou"],
-            "kr": ["태양", "taeyang"],
-            "ru": ["Солнце", "solntse"]
-        },
-        {
-            "es": ["Luna"],
-            "fr": ["Lune"],
-            "en": ["Moon"],
-            "cn": ["月亮", "yue liang"],
-            "de": ["Mond"],
-            "jp": ["月", "tsuki"],
-            "kr": ["달", "dal"],
-            "ru": ["Луна", "luna"]
-        },
-        {
-            "es": ["Estrella"],
-            "fr": ["Étoile"],
-            "en": ["Star"],
-            "cn": ["星星", "xing xing"],
-            "de": ["Stern"],
-            "jp": ["星", "hoshi"],
-            "kr": ["별", "byeol"],
-            "ru": ["Звезда", "zvezda"]
-        },
-        {
-            "es": ["Roca"],
-            "fr": ["Roche", "Rocher"],
-            "en": ["Rock"],
-            "cn": ["岩石", "yan shi"],
-            "de": ["Felsen"],
-            "jp": ["岩", "iwa"],
-            "kr": ["바위", "bawi"],
-            "ru": ["Скала", "skala"]
-        },
-        {
-            "es": ["Piedra"],
-            "fr": ["Pierre"],
-            "en": ["Stone"],
-            "cn": ["石头", "shi tou"],
-            "de": ["Stein"],
-            "jp": ["石", "ishi"],
-            "kr": ["돌", "dol"],
-            "ru": ["Камень", "kamen"]
-        },
-        {
-            "es": ["Arena"],
-            "fr": ["Sable"],
-            "en": ["Sand"],
-            "cn": ["沙子", "sha zi"],
-            "de": ["Sand"],
-            "jp": ["砂", "suna"],
-            "kr": ["모래", "morae"],
-            "ru": ["Песок", "pesok"]
-        },
-        {
-            "es": ["Tierra"],
-            "fr": ["Terre"],
-            "en": ["Earth", "Soil", "Ground"],
-            "cn": ["土地", "tu di"],
-            "de": ["Erde"],
-            "jp": ["地球", "土", "chikyuu", "tsuchi"],
-            "kr": ["땅", "ttang"],
-            "ru": ["Земля", "zemlya"]
-        },
-        {
-            "es": ["Hierba"],
-            "fr": ["Herbe"],
-            "en": ["Grass"],
-            "cn": ["草", "cao"],
-            "de": ["Gras"],
-            "jp": ["草", "kusa"],
-            "kr": ["잔디", "jandi"],
-            "ru": ["Трава", "trava"]
-        },
-        {
-            "es": ["Animales"],
-            "fr": ["Animaux"],
-            "en": ["Animals"],
-            "cn": ["动物", "dong wu"],
-            "de": ["Tiere"],
-            "jp": ["動物", "doubutsu"],
-            "kr": ["동물", "dongmul"],
-            "ru": ["Животные", "zhivotnye"]
-        },
-        {
-            "es": ["Insectos"],
-            "fr": ["Insectes"],
-            "en": ["Insects"],
-            "cn": ["昆虫", "kun chong"],
-            "de": ["Insekten"],
-            "jp": ["昆虫", "konchuu"],
-            "kr": ["곤충", "gonchung"],
-            "ru": ["Насекомые", "nasekomye"]
-        },
-        {
-            "es": ["Aire"],
-            "fr": ["Air"],
-            "en": ["Air"],
-            "cn": ["空气", "kong qi"],
-            "de": ["Luft"],
-            "jp": ["空気", "kuuki"],
-            "kr": ["공기", "gonggi"],
-            "ru": ["Воздух", "vozdukh"]
-        },
-        {
-            "es": ["Fuego"],
-            "fr": ["Feu"],
-            "en": ["Fire"],
-            "cn": ["火", "huo"],
-            "de": ["Feuer"],
-            "jp": ["火", "hi"],
-            "kr": ["불", "bul"],
-            "ru": ["Огонь", "ogon"]
-        },
-        {
-            "es": ["Agua"],
-            "fr": ["Eau"],
-            "en": ["Water"],
-            "cn": ["水", "shui"],
-            "de": ["Wasser"],
-            "jp": ["水", "mizu"],
-            "kr": ["물", "mul"],
-            "ru": ["Вода", "voda"]
-        },
-        {
-            "es": ["Naturaleza"],
-            "fr": ["Nature"],
-            "en": ["Nature"],
-            "cn": ["自然", "ziran"],
-            "de": ["Natur"],
-            "jp": ["自然", "shizen"],
-            "kr": ["자연", "jayeon"],
-            "ru": ["Природа", "priroda"]
-        }
-    ]
+	"schema": 2,
+	"id": "vocabulaire_de_la_nature",
+	"name": {
+		"es": "Naturaleza",
+		"fr": "Nature",
+		"en": "Nature",
+		"cn": "自然 (ziran)",
+		"de": "Natur",
+		"jp": "自然 (shizen)",
+		"kr": "자연 (jayeon)",
+		"ru": "Природа (priroda)"
+	},
+	"langs": [
+		"es",
+		"fr",
+		"en",
+		"cn",
+		"de",
+		"jp",
+		"kr",
+		"ru"
+	],
+	"elements": {
+		"5b01c62c95ee43c7a329fcdd3f081be6": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Árbol"
+			],
+			"fr": [
+				"Arbre"
+			],
+			"en": [
+				"Tree"
+			],
+			"cn": [
+				"树",
+				"shu"
+			],
+			"de": [
+				"Baum"
+			],
+			"jp": [
+				"木",
+				"ki"
+			],
+			"kr": [
+				"나무",
+				"namu"
+			],
+			"ru": [
+				"Дерево",
+				"derevo"
+			]
+		},
+		"27e8c10def9149d38923b976dcad9a83": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Bosque"
+			],
+			"fr": [
+				"Forêt"
+			],
+			"en": [
+				"Forest"
+			],
+			"cn": [
+				"森林",
+				"sen lin"
+			],
+			"de": [
+				"Wald"
+			],
+			"jp": [
+				"森",
+				"mori"
+			],
+			"kr": [
+				"숲",
+				"sup"
+			],
+			"ru": [
+				"Лес",
+				"les"
+			]
+		},
+		"56d7e31de28944309d1e3baa7d8e1b99": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Hoja"
+			],
+			"fr": [
+				"Feuille"
+			],
+			"en": [
+				"Leaf"
+			],
+			"cn": [
+				"叶子",
+				"ye zi"
+			],
+			"de": [
+				"Blatt"
+			],
+			"jp": [
+				"葉",
+				"ha"
+			],
+			"kr": [
+				"잎",
+				"ip"
+			],
+			"ru": [
+				"Лист",
+				"list"
+			]
+		},
+		"6e75922f4ee446c2abca6e7de7b6d579": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Flor"
+			],
+			"fr": [
+				"Fleur"
+			],
+			"en": [
+				"Flower"
+			],
+			"cn": [
+				"花",
+				"hua"
+			],
+			"de": [
+				"Blume"
+			],
+			"jp": [
+				"花",
+				"hana"
+			],
+			"kr": [
+				"꽃",
+				"kkot"
+			],
+			"ru": [
+				"Цветок",
+				"tsvetok"
+			]
+		},
+		"ebec4a9cd631450e8fc23c475edf7e54": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Río"
+			],
+			"fr": [
+				"Rivière"
+			],
+			"en": [
+				"River"
+			],
+			"cn": [
+				"河",
+				"he"
+			],
+			"de": [
+				"Fluss"
+			],
+			"jp": [
+				"川",
+				"kawa"
+			],
+			"kr": [
+				"강",
+				"gang"
+			],
+			"ru": [
+				"Река",
+				"reka"
+			]
+		},
+		"e7452c15b33841128353cec735e61e00": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Montaña"
+			],
+			"fr": [
+				"Montagne"
+			],
+			"en": [
+				"Mountain"
+			],
+			"cn": [
+				"山",
+				"shan"
+			],
+			"de": [
+				"Berg"
+			],
+			"jp": [
+				"山",
+				"yama"
+			],
+			"kr": [
+				"산",
+				"san"
+			],
+			"ru": [
+				"Гора",
+				"gora"
+			]
+		},
+		"bb275733c0114f1cbbe16a7f6905c9fc": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Lago"
+			],
+			"fr": [
+				"Lac"
+			],
+			"en": [
+				"Lake"
+			],
+			"cn": [
+				"湖",
+				"hu"
+			],
+			"de": [
+				"See"
+			],
+			"jp": [
+				"湖",
+				"mizuumi"
+			],
+			"kr": [
+				"호수",
+				"hosu"
+			],
+			"ru": [
+				"Озеро",
+				"ozero"
+			]
+		},
+		"f01ef857ad82482ba05b6fd76ed3c31f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Playa"
+			],
+			"fr": [
+				"Plage"
+			],
+			"en": [
+				"Beach"
+			],
+			"cn": [
+				"海滩",
+				"hai tan"
+			],
+			"de": [
+				"Strand"
+			],
+			"jp": [
+				"ビーチ bii chi",
+				"浜 hama"
+			],
+			"kr": [
+				"해변",
+				"haebyeon"
+			],
+			"ru": [
+				"Пляж",
+				"plyazh"
+			]
+		},
+		"31dfb3653c31481487bb9fb20d64cd32": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Mar"
+			],
+			"fr": [
+				"Mer"
+			],
+			"en": [
+				"Sea"
+			],
+			"cn": [
+				"海",
+				"hai"
+			],
+			"de": [
+				"Meer"
+			],
+			"jp": [
+				"海",
+				"umi"
+			],
+			"kr": [
+				"바다",
+				"bada"
+			],
+			"ru": [
+				"Море",
+				"more"
+			]
+		},
+		"0c1e5962a13948149aae8609fc60ec70": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Océano"
+			],
+			"fr": [
+				"Océan"
+			],
+			"en": [
+				"Ocean"
+			],
+			"cn": [
+				"大海",
+				"da hai"
+			],
+			"de": [
+				"Ozean"
+			],
+			"jp": [
+				"海洋 kaiyou"
+			],
+			"kr": [
+				"대양 daeyang"
+			],
+			"ru": [
+				"Океан okean"
+			]
+		},
+		"dc85e0a230d846fcad96aea0d736680e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Desierto"
+			],
+			"fr": [
+				"Désert"
+			],
+			"en": [
+				"Desert"
+			],
+			"cn": [
+				"沙漠",
+				"sha mo"
+			],
+			"de": [
+				"Wüste"
+			],
+			"jp": [
+				"砂漠",
+				"sabaku"
+			],
+			"kr": [
+				"사막",
+				"samak"
+			],
+			"ru": [
+				"Пустыня",
+				"pustynya"
+			]
+		},
+		"37a52e651bf54adaa47c92593e8072c8": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Prado"
+			],
+			"fr": [
+				"Prè"
+			],
+			"en": [
+				"Meadow"
+			],
+			"cn": [
+				"草地",
+				"cao di"
+			],
+			"de": [
+				"Wiese"
+			],
+			"jp": [
+				"草地",
+				"kusachi"
+			],
+			"kr": [
+				"초원",
+				"chowon"
+			],
+			"ru": [
+				"луг",
+				"lug"
+			]
+		},
+		"ceee4e01a04440fc9e4eb2206250d375": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Campo"
+			],
+			"fr": [
+				"Champs"
+			],
+			"en": [
+				"Field"
+			],
+			"cn": [
+				"田野",
+				"tian ye"
+			],
+			"de": [
+				"Feld"
+			],
+			"jp": [
+				"野原",
+				"nohara"
+			],
+			"kr": [
+				"들판",
+				"deulpan"
+			],
+			"ru": [
+				"Поле",
+				"pole"
+			]
+		},
+		"8d9ad0e46ebe486499df38ecdfd457f9": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Isla"
+			],
+			"fr": [
+				"Île"
+			],
+			"en": [
+				"Island"
+			],
+			"cn": [
+				"岛",
+				"dao"
+			],
+			"de": [
+				"Insel"
+			],
+			"jp": [
+				"島",
+				"shima"
+			],
+			"kr": [
+				"섬",
+				"seom"
+			],
+			"ru": [
+				"Остров",
+				"ostrov"
+			]
+		},
+		"a39c00a4cf1c4e39bfcc2fe58fc1622b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Cascada"
+			],
+			"fr": [
+				"Cascade"
+			],
+			"en": [
+				"Waterfall"
+			],
+			"cn": [
+				"瀑布",
+				"pu bu"
+			],
+			"de": [
+				"Wasserfall"
+			],
+			"jp": [
+				"滝",
+				"taki"
+			],
+			"kr": [
+				"폭포",
+				"pokpo"
+			],
+			"ru": [
+				"Водопад",
+				"vodopad"
+			]
+		},
+		"f0ffc5f2650c4fe98d75e07cac0d7eee": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Nube"
+			],
+			"fr": [
+				"Nuage"
+			],
+			"en": [
+				"Cloud"
+			],
+			"cn": [
+				"云",
+				"yun"
+			],
+			"de": [
+				"Wolke"
+			],
+			"jp": [
+				"雲",
+				"kumo"
+			],
+			"kr": [
+				"구름",
+				"gureum"
+			],
+			"ru": [
+				"Облако",
+				"oblako"
+			]
+		},
+		"5e8b81f944194abdb5a89e3be87e8f30": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Cielo"
+			],
+			"fr": [
+				"Ciel"
+			],
+			"en": [
+				"Sky"
+			],
+			"cn": [
+				"天空",
+				"tian kong"
+			],
+			"de": [
+				"Himmel"
+			],
+			"jp": [
+				"空",
+				"sora"
+			],
+			"kr": [
+				"하늘",
+				"haneul"
+			],
+			"ru": [
+				"Небо",
+				"nebo"
+			]
+		},
+		"bde8638c543f4db1ac4abad937153fd7": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Sol"
+			],
+			"fr": [
+				"Soleil"
+			],
+			"en": [
+				"Sun"
+			],
+			"cn": [
+				"太阳",
+				"tai yang"
+			],
+			"de": [
+				"Sonne"
+			],
+			"jp": [
+				"太陽",
+				"taiyou"
+			],
+			"kr": [
+				"태양",
+				"taeyang"
+			],
+			"ru": [
+				"Солнце",
+				"solntse"
+			]
+		},
+		"6cd1405aaec84d4099c2d4b9dfecfd1b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Luna"
+			],
+			"fr": [
+				"Lune"
+			],
+			"en": [
+				"Moon"
+			],
+			"cn": [
+				"月亮",
+				"yue liang"
+			],
+			"de": [
+				"Mond"
+			],
+			"jp": [
+				"月",
+				"tsuki"
+			],
+			"kr": [
+				"달",
+				"dal"
+			],
+			"ru": [
+				"Луна",
+				"luna"
+			]
+		},
+		"5600c092faa349a7a0779d2412e3b4c0": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Estrella"
+			],
+			"fr": [
+				"Étoile"
+			],
+			"en": [
+				"Star"
+			],
+			"cn": [
+				"星星",
+				"xing xing"
+			],
+			"de": [
+				"Stern"
+			],
+			"jp": [
+				"星",
+				"hoshi"
+			],
+			"kr": [
+				"별",
+				"byeol"
+			],
+			"ru": [
+				"Звезда",
+				"zvezda"
+			]
+		},
+		"66786cc5287f4091ad798a127898cb6e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Roca"
+			],
+			"fr": [
+				"Roche",
+				"Rocher"
+			],
+			"en": [
+				"Rock"
+			],
+			"cn": [
+				"岩石",
+				"yan shi"
+			],
+			"de": [
+				"Felsen"
+			],
+			"jp": [
+				"岩",
+				"iwa"
+			],
+			"kr": [
+				"바위",
+				"bawi"
+			],
+			"ru": [
+				"Скала",
+				"skala"
+			]
+		},
+		"9ea6e458b1a0497ca9809942af022630": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Piedra"
+			],
+			"fr": [
+				"Pierre"
+			],
+			"en": [
+				"Stone"
+			],
+			"cn": [
+				"石头",
+				"shi tou"
+			],
+			"de": [
+				"Stein"
+			],
+			"jp": [
+				"石",
+				"ishi"
+			],
+			"kr": [
+				"돌",
+				"dol"
+			],
+			"ru": [
+				"Камень",
+				"kamen"
+			]
+		},
+		"d9a0403a2a3743d3aebba29017c64e47": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Arena"
+			],
+			"fr": [
+				"Sable"
+			],
+			"en": [
+				"Sand"
+			],
+			"cn": [
+				"沙子",
+				"sha zi"
+			],
+			"de": [
+				"Sand"
+			],
+			"jp": [
+				"砂",
+				"suna"
+			],
+			"kr": [
+				"모래",
+				"morae"
+			],
+			"ru": [
+				"Песок",
+				"pesok"
+			]
+		},
+		"33fd7432ea6d44b99de13a7a54eb0c1c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Tierra"
+			],
+			"fr": [
+				"Terre"
+			],
+			"en": [
+				"Earth",
+				"Soil",
+				"Ground"
+			],
+			"cn": [
+				"土地",
+				"tu di"
+			],
+			"de": [
+				"Erde"
+			],
+			"jp": [
+				"地球",
+				"土",
+				"chikyuu",
+				"tsuchi"
+			],
+			"kr": [
+				"땅",
+				"ttang"
+			],
+			"ru": [
+				"Земля",
+				"zemlya"
+			]
+		},
+		"0fd01a5bdc8f4dd5bbed90ac8db21efb": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Hierba"
+			],
+			"fr": [
+				"Herbe"
+			],
+			"en": [
+				"Grass"
+			],
+			"cn": [
+				"草",
+				"cao"
+			],
+			"de": [
+				"Gras"
+			],
+			"jp": [
+				"草",
+				"kusa"
+			],
+			"kr": [
+				"잔디",
+				"jandi"
+			],
+			"ru": [
+				"Трава",
+				"trava"
+			]
+		},
+		"fd045266abfd438eba8bed075ff98fa6": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Animales"
+			],
+			"fr": [
+				"Animaux"
+			],
+			"en": [
+				"Animals"
+			],
+			"cn": [
+				"动物",
+				"dong wu"
+			],
+			"de": [
+				"Tiere"
+			],
+			"jp": [
+				"動物",
+				"doubutsu"
+			],
+			"kr": [
+				"동물",
+				"dongmul"
+			],
+			"ru": [
+				"Животные",
+				"zhivotnye"
+			]
+		},
+		"a382ca31bc8442cb9144245058c14569": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Insectos"
+			],
+			"fr": [
+				"Insectes"
+			],
+			"en": [
+				"Insects"
+			],
+			"cn": [
+				"昆虫",
+				"kun chong"
+			],
+			"de": [
+				"Insekten"
+			],
+			"jp": [
+				"昆虫",
+				"konchuu"
+			],
+			"kr": [
+				"곤충",
+				"gonchung"
+			],
+			"ru": [
+				"Насекомые",
+				"nasekomye"
+			]
+		},
+		"08cf36d5ba87471184f15c4202c15bec": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Aire"
+			],
+			"fr": [
+				"Air"
+			],
+			"en": [
+				"Air"
+			],
+			"cn": [
+				"空气",
+				"kong qi"
+			],
+			"de": [
+				"Luft"
+			],
+			"jp": [
+				"空気",
+				"kuuki"
+			],
+			"kr": [
+				"공기",
+				"gonggi"
+			],
+			"ru": [
+				"Воздух",
+				"vozdukh"
+			]
+		},
+		"62d353f9cf5341e299d995940cb8fb88": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Fuego"
+			],
+			"fr": [
+				"Feu"
+			],
+			"en": [
+				"Fire"
+			],
+			"cn": [
+				"火",
+				"huo"
+			],
+			"de": [
+				"Feuer"
+			],
+			"jp": [
+				"火",
+				"hi"
+			],
+			"kr": [
+				"불",
+				"bul"
+			],
+			"ru": [
+				"Огонь",
+				"ogon"
+			]
+		},
+		"5f647aad7baf40fab2d712a5fff7de90": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Agua"
+			],
+			"fr": [
+				"Eau"
+			],
+			"en": [
+				"Water"
+			],
+			"cn": [
+				"水",
+				"shui"
+			],
+			"de": [
+				"Wasser"
+			],
+			"jp": [
+				"水",
+				"mizu"
+			],
+			"kr": [
+				"물",
+				"mul"
+			],
+			"ru": [
+				"Вода",
+				"voda"
+			]
+		},
+		"ad4bae77f69a4ff8bede3ac0a675d54c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Naturaleza"
+			],
+			"fr": [
+				"Nature"
+			],
+			"en": [
+				"Nature"
+			],
+			"cn": [
+				"自然",
+				"ziran"
+			],
+			"de": [
+				"Natur"
+			],
+			"jp": [
+				"自然",
+				"shizen"
+			],
+			"kr": [
+				"자연",
+				"jayeon"
+			],
+			"ru": [
+				"Природа",
+				"priroda"
+			]
+		}
+	}
 }

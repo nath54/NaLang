@@ -16,6 +16,9 @@ const QUIZ_SENS_BOTH: int = 2;
 const QUIZ_TYPE_CARTES: int = 0;
 const QUIZ_TYPE_INPUT: int = 1;
 
+# Importance neutre d'un élément quand aucune valeur n'est fournie
+const DEFAULT_IMPORTANCE: float = 0.5;
+
 #
 var ouverture_fiche: String = "";
 var ouverture_fiche_readonly: bool = true;
@@ -30,12 +33,12 @@ var quiz_type: int = QUIZ_TYPE_INPUT;
 var quiz_tot_questions: int = 10;
 var quiz_score: float = 0;
 var quiz_nb_current_questions: int = 0;
-var quiz_all_elements: Array[Dictionary] = [];
-var current_quiz_element: int = 0;
+var quiz_all_elements: Dictionary = {}; # "<sheet_id>:<element_id>" -> element dict
+var current_quiz_element: String = "";
 var current_quiz_question_sens: int = QUIZ_SENS_SRC_DST;
 var current_quiz_allow_repetitions: bool = false;
-var current_quiz_done_elements: Dictionary = {};
-var current_quiz_availables_elements: Array[int] = [];
+var current_quiz_done_elements: Dictionary = {}; # element key -> score
+var current_quiz_availables_elements: Array[String] = [];
 
 # Charger ici les fiches
 const MAX_LOADED_FICHES: int = 100;

@@ -8,12 +8,17 @@ var elt_node := preload("res://pages/menu_principal/FichesCustom/EltFiche.tscn")
 func _ready() -> void:
 	if Global.ouverture_fiche != "":
 		readonly = Global.ouverture_fiche_readonly;
-		var data: Dictionary = Lib.load_file(Global.ouverture_fiche);
+		var fiche_path_: String = Global.ouverture_fiche;
 		Global.ouverture_fiche = "";
+		#
+		Lib.charge_fiche(fiche_path_);
+		var data: Dictionary = Global.loaded_fiches[fiche_path_];
 		#
 		%Titre.text = "Fiche : "+data["name"][Global.current_lang_src];
 		#
-		for elt in data["elements"]:
+		var elements: Dictionary = data["elements"];
+		for element_id in elements.keys():
+			var elt: Dictionary = elements[element_id];
 			var wds1: Array = elt[Global.current_lang_src];
 			var wds2: Array = elt[Global.current_lang_dst];
 			#

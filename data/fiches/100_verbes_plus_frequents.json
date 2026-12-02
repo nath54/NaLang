@@ -1,1012 +1,3378 @@
 {
-    "name": {
-        "es": "100 verbos más usados",
-        "fr": "100 verbes les plus utilisés",
-        "en": "100 most used verbs",
-        "cn": "最常用的100个动词 (zui chang yong de 100 ge dong ci)",
-        "de": "100 meistbenutzte Verben",
-        "jp": "最も使われる100の動詞 (mottomo tsukawareru 100 no doushi)",
-        "kr": "가장 많이 사용되는 100개의 동사 (gajang mani sayongdoeneun 100gaeui dongsa)",
-        "ru": "100 самых используемых глаголов (100 samykh ispol'zuemykh glagolov)"
-    },
-    "langs": ["es", "fr", "en", "cn", "de", "jp", "kr", "ru"],
-    "elements": [{
-            "es": ["Ser", "Estar"],
-            "fr": ["Être"],
-            "en": ["To be"],
-            "cn": ["是", "shi"],
-            "de": ["Sein"],
-            "jp": ["いる", "iru", "ある", "aru"],
-            "kr": ["이다", "ida", "있다", "itda"],
-            "ru": ["Быть", "Byt'"]
-        },
-        {
-            "es": ["Tener", "Haber"],
-            "fr": ["Avoir"],
-            "en": ["To have"],
-            "cn": ["有", "you"],
-            "de": ["Haben"],
-            "jp": ["持っている", "motte iru"],
-            "kr": ["가지고 있다", "gajigo itda"],
-            "ru": ["Иметь", "Imeet'"]
-        },
-        {
-            "es": ["Hacer"],
-            "fr": ["Faire"],
-            "en": ["To do", "To make"],
-            "cn": ["做", "zuo"],
-            "de": ["Machen"],
-            "jp": ["する", "suru"],
-            "kr": ["하다", "hada"],
-            "ru": ["Делать", "Delat'"]
-        },
-        {
-            "es": ["Decir"],
-            "fr": ["Dire"],
-            "en": ["To say", "To tell"],
-            "cn": ["说", "shuo"],
-            "de": ["Sagen"],
-            "jp": ["言う", "iu"],
-            "kr": ["말하다", "malhada"],
-            "ru": ["Сказать", "Skazat'"]
-        },
-        {
-            "es": ["Ir"],
-            "fr": ["Aller"],
-            "en": ["To go"],
-            "cn": ["去", "qu"],
-            "de": ["Gehen"],
-            "jp": ["行く", "iku"],
-            "kr": ["가다", "gada"],
-            "ru": ["Идти", "Idti"]
-        },
-        {
-            "es": ["Poder"],
-            "fr": ["Pouvoir"],
-            "en": ["To be able", "Can"],
-            "cn": ["能", "neng"],
-            "de": ["Können"],
-            "jp": ["できる", "dekiru"],
-            "kr": ["할 수 있다", "hal su itda"],
-            "ru": ["Мочь", "Moch'"]
-        },
-        {
-            "es": ["Ver"],
-            "fr": ["Voir"],
-            "en": ["To see"],
-            "cn": ["看", "kan"],
-            "de": ["Sehen"],
-            "jp": ["見る", "miru"],
-            "kr": ["보다", "boda"],
-            "ru": ["Видеть", "Videt'"]
-        },
-        {
-            "es": ["Querer"],
-            "fr": ["Vouloir"],
-            "en": ["To want"],
-            "cn": ["想", "xiang"],
-            "de": ["Wollen"],
-            "jp": ["欲しい", "hoshii"],
-            "kr": ["원하다", "wonhada"],
-            "ru": ["Хотеть", "Khotet'"]
-        },
-        {
-            "es": ["Saber"],
-            "fr": ["Savoir"],
-            "en": ["To know"],
-            "cn": ["知道", "zhi dao"],
-            "de": ["Wissen"],
-            "jp": ["知っている", "shitte iru"],
-            "kr": ["알다", "alda"],
-            "ru": ["Знать", "Znat'"]
-        },
-        {
-            "es": ["Llegar"],
-            "fr": ["Arriver"],
-            "en": ["To arrive"],
-            "cn": ["到达", "dao da"],
-            "de": ["Ankommen"],
-            "jp": ["到着する", "touchaku suru"],
-            "kr": ["도착하다", "dochakhada"],
-            "ru": ["Прибыть", "Pribyit'"]
-        },
-        {
-            "es": ["Pasar"],
-            "fr": ["Passer"],
-            "en": ["To pass", "To happen"],
-            "cn": ["通过", "tong guo"],
-            "de": ["Passieren", "Vorbeigehen"],
-            "jp": ["通る", "tooru"],
-            "kr": ["지나가다", "jinagada"],
-            "ru": ["Проходить", "Prokhodit'"]
-        },
-        {
-            "es": ["Deber"],
-            "fr": ["Devoir"],
-            "en": ["To must", "To owe"],
-            "cn": ["应该", "ying gai"],
-            "de": ["Müssen", "Schulden"],
-            "jp": ["しなければならない", "shinakereba naranai"],
-            "kr": ["해야 한다", "haeya handa"],
-            "ru": ["Должен", "Dolzhen"]
-        },
-        {
-            "es": ["Poner"],
-            "fr": ["Mettre"],
-            "en": ["To put"],
-            "cn": ["放", "fang"],
-            "de": ["Setzen", "Stellen", "Legen"],
-            "jp": ["置く", "oku"],
-            "kr": ["놓다", "notda"],
-            "ru": ["Положить", "Polozhit'"]
-        },
-        {
-            "es": ["Parecer"],
-            "fr": ["Paraître"],
-            "en": ["To seem"],
-            "cn": ["似乎", "si hu"],
-            "de": ["Scheinen"],
-            "jp": ["見える", "mieru"],
-            "kr": ["보이다", "boida"],
-            "ru": ["Казаться", "Kazat'sya"]
-        },
-        {
-            "es": ["Quedar"],
-            "fr": ["Rester"],
-            "en": ["To stay", "To remain"],
-            "cn": ["保持", "bao chi"],
-            "de": ["Bleiben"],
-            "jp": ["残る", "nokoru"],
-            "kr": ["남다", "namda"],
-            "ru": ["Остаться", "Ostatsya"]
-        },
-        {
-            "es": ["Creer"],
-            "fr": ["Croire"],
-            "en": ["To believe"],
-            "cn": ["相信", "xiang xin"],
-            "de": ["Glauben"],
-            "jp": ["信じる", "shinjiru"],
-            "kr": ["믿다", "mitda"],
-            "ru": ["Верить", "Verit'"]
-        },
-        {
-            "es": ["Hablar"],
-            "fr": ["Parler"],
-            "en": ["To speak"],
-            "cn": ["说话", "shuo hua"],
-            "de": ["Sprechen"],
-            "jp": ["話す", "hanasu"],
-            "kr": ["말하다", "malhada"],
-            "ru": ["Говорить", "Govorit'"]
-        },
-        {
-            "es": ["Llevar"],
-            "fr": ["Porter"],
-            "en": ["To carry", "To wear"],
-            "cn": ["拿", "na"],
-            "de": ["Tragen"],
-            "jp": ["持つ", "motsu", "着る", "kiru"],
-            "kr": ["들다", "deulda", "입다", "ipda"],
-            "ru": ["Носить", "Nosit'", "Доставить", "Dostavit'"]
-        },
-        {
-            "es": ["Dejar"],
-            "fr": ["Laisser"],
-            "en": ["To leave", "To let"],
-            "cn": ["离开", "li kai"],
-            "de": ["Lassen"],
-            "jp": ["置いておく", "oite oku", "許す", "yurusu"],
-            "kr": ["놓다", "notda", "허락하다", "heorakada"],
-            "ru": ["Оставлять", "Ostavljat'", "Покидать", "Pokidat'"]
-        },
-        {
-            "es": ["Seguir"],
-            "fr": ["Suivre"],
-            "en": ["To follow", "To continue"],
-            "cn": ["跟随", "gen sui"],
-            "de": ["Folgen"],
-            "jp": ["続く", "tsuzuku"],
-            "kr": ["따르다", "ttareuda"],
-            "ru": ["Следовать", "Sledovat'"]
-        },
-        {
-            "es": ["Encontrar"],
-            "fr": ["Trouver"],
-            "en": ["To find"],
-            "cn": ["找到", "zhao dao"],
-            "de": ["Finden"],
-            "jp": ["見つける", "mitsukeru"],
-            "kr": ["찾다", "chajda"],
-            "ru": ["Найти", "Najti"]
-        },
-        {
-            "es": ["Llamar"],
-            "fr": ["Appeler"],
-            "en": ["To call"],
-            "cn": ["叫", "jiao"],
-            "de": ["Rufen"],
-            "jp": ["呼ぶ", "yobu"],
-            "kr": ["부르다", "bureuda"],
-            "ru": ["Звонить", "Zvonit'", "Называть", "Nazyvat'"]
-        },
-        {
-            "es": ["Venir"],
-            "fr": ["Venir"],
-            "en": ["To come"],
-            "cn": ["来", "lai"],
-            "de": ["Kommen"],
-            "jp": ["来る", "kuru"],
-            "kr": ["오다", "oda"],
-            "ru": ["Прийти", "Pritij"]
-        },
-        {
-            "es": ["Pensar"],
-            "fr": ["Penser"],
-            "en": ["To think"],
-            "cn": ["想", "xiang"],
-            "de": ["Denken"],
-            "jp": ["考える", "kangaeru"],
-            "kr": ["생각하다", "saenggakada"],
-            "ru": ["Думать", "Dumat'"]
-        },
-        {
-            "es": ["Salir"],
-            "fr": ["Sortir"],
-            "en": ["To leave", "To go out"],
-            "cn": ["出去", "chu qu"],
-            "de": ["Gehen", "Hinausgehen"],
-            "jp": ["出る", "deru"],
-            "kr": ["나가다", "nada"],
-            "ru": ["Выйти", "Vyti"]
-        },
-        {
-            "es": ["Volver"],
-            "fr": ["Revenir"],
-            "en": ["To return"],
-            "cn": ["回", "hui"],
-            "de": ["Zurückkommen"],
-            "jp": ["戻る", "modoru"],
-            "kr": ["돌아가다", "doragada"],
-            "ru": ["Возвращаться", "Vozvrashchatsya"]
-        },
-        {
-            "es": ["Tomar"],
-            "fr": ["Prendre"],
-            "en": ["To take"],
-            "cn": ["拿", "na"],
-            "de": ["Nehmen"],
-            "jp": ["取る", "toru"],
-            "kr": ["잡다", "jabda"],
-            "ru": ["Брать", "Brat'"]
-        },
-        {
-            "es": ["Conocer"],
-            "fr": ["Connaître"],
-            "en": ["To meet", "To know"],
-            "cn": ["认识", "ren shi"],
-            "de": ["Kennen"],
-            "jp": ["知る", "shiru"],
-            "kr": ["알다", "alda"],
-            "ru": ["Знать", "Znat'"]
-        },
-        {
-            "es": ["Vivir"],
-            "fr": ["Vivre"],
-            "en": ["To live"],
-            "cn": ["住", "zhu"],
-            "de": ["Leben"],
-            "jp": ["生きる", "ikiru"],
-            "kr": ["살다", "salda"],
-            "ru": ["Жить", "Zhit'"]
-        },
-        {
-            "es": ["Sentir"],
-            "fr": ["Sentir"],
-            "en": ["To feel"],
-            "cn": ["感觉", "gan jue"],
-            "de": ["Fühlen"],
-            "jp": ["感じる", "kanjiru"],
-            "kr": ["느끼다", "neukkida"],
-            "ru": ["Чувствовать", "Chuvstvovat'"]
-        },
-        {
-            "es": ["Tratar"],
-            "fr": ["Traiter"],
-            "en": ["To treat", "To handle"],
-            "cn": ["处理", "chu li"],
-            "de": ["Behandeln"],
-            "jp": ["扱う", "atsukau"],
-            "kr": ["다루다", "daruda"],
-            "ru": ["Обработать", "Obrabotat'"]
-        },
-        {
-            "es": ["Mirar"],
-            "fr": ["Regarder"],
-            "en": ["To watch", "To look"],
-            "cn": ["看", "kan"],
-            "de": ["Schauen"],
-            "jp": ["見る", "miru"],
-            "kr": ["보다", "boda"],
-            "ru": ["Смотреть", "Smotret'"]
-        },
-        {
-            "es": ["Contar"],
-            "fr": ["Raconter"],
-            "en": ["To count", "To tell"],
-            "cn": ["数", "shu", "告诉", "gao su"],
-            "de": ["Zählen"],
-            "jp": ["数える", "kazoeru"],
-            "kr": ["세다", "seda"],
-            "ru": ["Считать", "Schitat'"]
-        },
-        {
-            "es": ["Empezar"],
-            "fr": ["Commencer"],
-            "en": ["To start", "To begin"],
-            "cn": ["开始", "kai shi"],
-            "de": ["Anfangen"],
-            "jp": ["始める", "hajimeru"],
-            "kr": ["시작하다", "sijakada"],
-            "ru": ["Начать", "Nachat'"]
-        },
-        {
-            "es": ["Esperar"],
-            "fr": ["Attendre"],
-            "en": ["To wait", "To hope"],
-            "cn": ["等待", "deng dai"],
-            "de": ["Warten"],
-            "jp": ["待つ", "matsu"],
-            "kr": ["기다리다", "gidalida"],
-            "ru": ["Ждать", "Zhdat'"]
-        },
-        {
-            "es": ["Buscar"],
-            "fr": ["Chercher"],
-            "en": ["To look for", "To search"],
-            "cn": ["寻找", "xun zhao"],
-            "de": ["Suchen"],
-            "jp": ["探す", "sagasu"],
-            "kr": ["찾다", "chajda"],
-            "ru": ["Искать", "Iskat'"]
-        },
-        {
-            "es": ["Existir"],
-            "fr": ["Exister"],
-            "en": ["To exist"],
-            "cn": ["存在", "cun zai"],
-            "de": ["Existieren"],
-            "jp": ["存在する", "sonzai suru"],
-            "kr": ["존재하다", "jonjaehada"],
-            "ru": ["Существовать", "Sushchestvovat'"]
-        },
-        {
-            "es": ["Entrar"],
-            "fr": ["Entrer"],
-            "en": ["To enter"],
-            "cn": ["进", "jin"],
-            "de": ["Eintreten"],
-            "jp": ["入る", "hairu"],
-            "kr": ["들어가다", "deureogada"],
-            "ru": ["Войти", "Vojti"]
-        },
-        {
-            "es": ["Trabajar"],
-            "fr": ["Travailler"],
-            "en": ["To work"],
-            "cn": ["工作", "gong zuo"],
-            "de": ["Arbeiten"],
-            "jp": ["働く", "hataraku"],
-            "kr": ["일하다", "ilhada"],
-            "ru": ["Работать", "Rabotate"]
-        },
-        {
-            "es": ["Escribir"],
-            "fr": ["Écrire"],
-            "en": ["To write"],
-            "cn": ["写", "xie"],
-            "de": ["Schreiben"],
-            "jp": ["書く", "kaku"],
-            "kr": ["쓰다", "sseudda"],
-            "ru": ["Писать", "Pisat'"]
-        },
-        {
-            "es": ["Perder"],
-            "fr": ["Perdre"],
-            "en": ["To lose"],
-            "cn": ["丢", "diu"],
-            "de": ["Verlieren"],
-            "jp": ["失う", "ushinau"],
-            "kr": ["잃다", "ilhta"],
-            "ru": ["Потерять", "Poteryat'"]
-        },
-        {
-            "es": ["Producir"],
-            "fr": ["Produire"],
-            "en": ["To produce"],
-            "cn": ["生产", "sheng chan"],
-            "de": ["Produzieren"],
-            "jp": ["生産する", "seisan suru"],
-            "kr": ["생산하다", "saengsanhada"],
-            "ru": ["Производить", "Proizvodit'"]
-        }, {
-            "es": ["Ocurrir"],
-            "fr": ["Se produire"],
-            "en": ["To happen", "To occur"],
-            "cn": ["发生", "fa sheng"],
-            "de": ["Passieren"],
-            "jp": ["起こる", "okoru"],
-            "kr": ["발생하다", "balsaenghada"],
-            "ru": ["Происходить", "Proiskhodit'"]
-        },
-        {
-            "es": ["Entender"],
-            "fr": ["Comprendre"],
-            "en": ["To understand"],
-            "cn": ["理解", "li jie"],
-            "de": ["Verstehen"],
-            "jp": ["理解する", "rikai suru"],
-            "kr": ["이해하다", "ihaehada"],
-            "ru": ["Понимать", "Ponimat'"]
-        },
-        {
-            "es": ["Pedir"],
-            "fr": ["Demander"],
-            "en": ["To ask for"],
-            "cn": ["请求", "qing qiu"],
-            "de": ["Bitten"],
-            "jp": ["頼む", "tanomu"],
-            "kr": ["요청하다", "yocheonghada"],
-            "ru": ["Просить", "Prosit'"]
-        },
-        {
-            "es": ["Recibir"],
-            "fr": ["Recevoir"],
-            "en": ["To receive"],
-            "cn": ["收到", "shou dao"],
-            "de": ["Erhalten"],
-            "jp": ["受け取る", "uketoru"],
-            "kr": ["받다", "batda"],
-            "ru": ["Получать", "Poluchat'"]
-        },
-        {
-            "es": ["Recordar"],
-            "fr": ["Se rappeler"],
-            "en": ["To remember"],
-            "cn": ["记得", "ji de"],
-            "de": ["Erinnern"],
-            "jp": ["覚えている", "oboete iru"],
-            "kr": ["기억하다", "gieokada"],
-            "ru": ["Помнить", "Pomnit'"]
-        },
-        {
-            "es": ["Terminar"],
-            "fr": ["Terminer"],
-            "en": ["To finish"],
-            "cn": ["结束", "jie shu"],
-            "de": ["Beenden"],
-            "jp": ["終わる", "owaru"],
-            "kr": ["끝내다", "kkeutnaeda"],
-            "ru": ["Закончить", "Zakonschit'"]
-        },
-        {
-            "es": ["Permitir"],
-            "fr": ["Permettre"],
-            "en": ["To allow", "To permit"],
-            "cn": ["允许", "yun xu"],
-            "de": ["Erlauben"],
-            "jp": ["許す", "yurusu"],
-            "kr": ["허락하다", "heorakada"],
-            "ru": ["Разрешать", "Razreshat'"]
-        },
-        {
-            "es": ["Aparecer"],
-            "fr": ["Apparaître"],
-            "en": ["To appear"],
-            "cn": ["出现", "chu xian"],
-            "de": ["Erscheinen"],
-            "jp": ["現れる", "arawareru"],
-            "kr": ["나타나다", "natanada"],
-            "ru": ["Появляться", "Poyavlyat'sya"]
-        },
-        {
-            "es": ["Conseguir"],
-            "fr": ["Obtenir"],
-            "en": ["To get", "To obtain"],
-            "cn": ["得到", "de dao"],
-            "de": ["Erhalten"],
-            "jp": ["手に入れる", "te ni ireru"],
-            "kr": ["얻다", "eodda"],
-            "ru": ["Получить", "Poluchit'"]
-        },
-        {
-            "es": ["Comenzar"],
-            "fr": ["Commencer"],
-            "en": ["To begin"],
-            "cn": ["开始", "kai shi"],
-            "de": ["Beginnen"],
-            "jp": ["始める", "hajimeru"],
-            "kr": ["시작하다", "sijakada"],
-            "ru": ["Начать", "Nachat'"]
-        },
-        {
-            "es": ["Servir"],
-            "fr": ["Servir"],
-            "en": ["To serve"],
-            "cn": ["服务", "fu wu"],
-            "de": ["Dienen"],
-            "jp": ["仕える", "tsukaeru"],
-            "kr": ["봉사하다", "bongsahada"],
-            "ru": ["Служить", "Sluzhit'"]
-        },
-        {
-            "es": ["Sacar"],
-            "fr": ["Sortir"],
-            "en": ["To take out"],
-            "cn": ["拿出", "na chu"],
-            "de": ["Rausnehmen"],
-            "jp": ["取り出す", "tori dasu"],
-            "kr": ["꺼내다", "kkeonaeda"],
-            "ru": ["Вытащить", "Vytashchit'"]
-        },
-        {
-            "es": ["Necesitar"],
-            "fr": ["Avoir besoin"],
-            "en": ["To need"],
-            "cn": ["需要", "xu yao"],
-            "de": ["Brauchen"],
-            "jp": ["必要がある", "hitsuyou ga aru"],
-            "kr": ["필요하다", "piryohada"],
-            "ru": ["Нуждаться", "Nuzhdatsya"]
-        },
-        {
-            "es": ["Mantener"],
-            "fr": ["Maintenir"],
-            "en": ["To maintain"],
-            "cn": ["维持", "wei chi"],
-            "de": ["Beibehalten"],
-            "jp": ["維持する", "iji suru"],
-            "kr": ["유지하다", "yujihada"],
-            "ru": ["Поддерживать", "Podderzhivat'"]
-        },
-        {
-            "es": ["Resultar"],
-            "fr": ["Résulter"],
-            "en": ["To turn out"],
-            "cn": ["结果", "jie guo"],
-            "de": ["Sich herausstellen"],
-            "jp": ["結果としてなる", "kekka toshite naru"],
-            "kr": ["결과로 나타나다", "gyeolgwa ro natanada"],
-            "ru": ["Показаться", "Pokazat'sya"]
-        },
-        {
-            "es": ["Leer"],
-            "fr": ["Lire"],
-            "en": ["To read"],
-            "cn": ["读", "du"],
-            "de": ["Lesen"],
-            "jp": ["読む", "yomu"],
-            "kr": ["읽다", "ilkda"],
-            "ru": ["Читать", "Chitat'"]
-        },
-        {
-            "es": ["Caer"],
-            "fr": ["Tomber"],
-            "en": ["To fall"],
-            "cn": ["落下", "luo xia"],
-            "de": ["Fallen"],
-            "jp": ["落ちる", "ochiru"],
-            "kr": ["떨어지다", "tteoreojida"],
-            "ru": ["Падать", "Padat'"]
-        },
-        {
-            "es": ["Cambiar"],
-            "fr": ["Changer"],
-            "en": ["To change"],
-            "cn": ["改变", "gai bian"],
-            "de": ["Ändern"],
-            "jp": ["変える", "kaeru"],
-            "kr": ["변하다", "byeonhada"],
-            "ru": ["Менять", "Menjat'"]
-        },
-        {
-            "es": ["Presentar"],
-            "fr": ["Présenter"],
-            "en": ["To present"],
-            "cn": ["介绍", "jie shao"],
-            "de": ["Vorstellen"],
-            "jp": ["紹介する", "shoukai suru"],
-            "kr": ["소개하다", "sogae hada"],
-            "ru": ["Представлять", "Predstavlyat'"]
-        },
-        {
-            "es": ["Crear"],
-            "fr": ["Créer"],
-            "en": ["To create"],
-            "cn": ["创建", "chuang jian"],
-            "de": ["Erstellen"],
-            "jp": ["創造する", "souzou suru"],
-            "kr": ["창조하다", "changjohada"],
-            "ru": ["Создавать", "Sozdavat'"]
-        },
-        {
-            "es": ["Abrir"],
-            "fr": ["Ouvrir"],
-            "en": ["To open"],
-            "cn": ["打开", "da kai"],
-            "de": ["Öffnen"],
-            "jp": ["開ける", "akeru"],
-            "kr": ["열다", "yeolda"],
-            "ru": ["Открывать", "Otkryvat'"]
-        },
-        {
-            "es": ["Considerar"],
-            "fr": ["Considérer"],
-            "en": ["To consider"],
-            "cn": ["考虑", "kao lü"],
-            "de": ["Betrachten"],
-            "jp": ["考慮する", "kouryo suru"],
-            "kr": ["고려하다", "goryeo hada"],
-            "ru": ["Рассматривать", "Rassmatrivat'"]
-        },
-        {
-            "es": ["Oír"],
-            "fr": ["Entendre"],
-            "en": ["To hear"],
-            "cn": ["听", "ting"],
-            "de": ["Hören"],
-            "jp": ["聞く", "kiku"],
-            "kr": ["듣다", "deutda"],
-            "ru": ["Слышать", "Slyshat'"]
-        },
-        {
-            "es": ["Acabar"],
-            "fr": ["Terminer"],
-            "en": ["To finish"],
-            "cn": ["结束", "jie shu"],
-            "de": ["Beenden"],
-            "jp": ["終わる", "owaru"],
-            "kr": ["끝내다", "kkeutnaeda"],
-            "ru": ["Закончить", "Zakonschit'"]
-        },
-        {
-            "es": ["Convertir"],
-            "fr": ["Convertir"],
-            "en": ["To convert"],
-            "cn": ["转换", "zhuan huan"],
-            "de": ["Konvertieren"],
-            "jp": ["変える", "kaeru"],
-            "kr": ["변환하다", "byeonhwanhada"],
-            "ru": ["Конвертировать", "Konvertirovat'"]
-        },
-        {
-            "es": ["Ganar"],
-            "fr": ["Gagner"],
-            "en": ["To win"],
-            "cn": ["赢", "ying"],
-            "de": ["Gewinnen"],
-            "jp": ["勝つ", "katsu"],
-            "kr": ["이기다", "igida"],
-            "ru": ["Побеждать", "Pobezhdat'"]
-        },
-        {
-            "es": ["Formar"],
-            "fr": ["Former"],
-            "en": ["To form"],
-            "cn": ["形成", "xing cheng"],
-            "de": ["Bildung"],
-            "jp": ["形成する", "keisei suru"],
-            "kr": ["형성하다", "hyeongseonghada"],
-            "ru": ["Формировать", "Formirovat'"]
-        },
-        {
-            "es": ["Traer"],
-            "fr": ["Apporter"],
-            "en": ["To bring"],
-            "cn": ["带", "dai"],
-            "de": ["Bringen"],
-            "jp": ["持ってくる", "motte kuru"],
-            "kr": ["가져오다", "gajyeooda"],
-            "ru": ["Приносить", "Prinosit'"]
-        },
-        {
-            "es": ["Partir"],
-            "fr": ["Partir"],
-            "en": ["To leave"],
-            "cn": ["离开", "li kai"],
-            "de": ["Verlassen"],
-            "jp": ["去る", "saru"],
-            "kr": ["떠나다", "ddeonada"],
-            "ru": ["Отправляться", "Otpravlyat'sya"]
-        },
-        {
-            "es": ["Morir"],
-            "fr": ["Mourir"],
-            "en": ["To die"],
-            "cn": ["死", "si"],
-            "de": ["Sterben"],
-            "jp": ["死ぬ", "shinu"],
-            "kr": ["죽다", "jukda"],
-            "ru": ["Умирать", "Umirat'"]
-        },
-        {
-            "es": ["Aceptar"],
-            "fr": ["Accepter"],
-            "en": ["To accept"],
-            "cn": ["接受", "jie shou"],
-            "de": ["Akzeptieren"],
-            "jp": ["受け入れる", "ukeireru"],
-            "kr": ["받아들이다", "badadeurida"],
-            "ru": ["Принимать", "Prinimat'"]
-        },
-        {
-            "es": ["Realizar"],
-            "fr": ["Réaliser"],
-            "en": ["To realize", "To carry out"],
-            "cn": ["实现", "shi xian"],
-            "de": ["Realisieren"],
-            "jp": ["実現する", "jitsugen suru"],
-            "kr": ["실현하다", "silhyeonhada"],
-            "ru": ["Реализовывать", "Realizovyvat'"]
-        },
-        {
-            "es": ["Suponer"],
-            "fr": ["Supposer"],
-            "en": ["To suppose"],
-            "cn": ["假设", "jia she"],
-            "de": ["Annehmen"],
-            "jp": ["仮定する", "katei suru"],
-            "kr": ["가정하다", "gajeonghada"],
-            "ru": ["Предполагать", "Predpolagat'"]
-        },
-        {
-            "es": ["Comprender"],
-            "fr": ["Comprendre"],
-            "en": ["To understand"],
-            "cn": ["理解", "li jie"],
-            "de": ["Verstehen"],
-            "jp": ["理解する", "rikai suru"],
-            "kr": ["이해하다", "ihaehada"],
-            "ru": ["Понимать", "Ponimat'"]
-        },
-        {
-            "es": ["Lograr"],
-            "fr": ["Réussir"],
-            "en": ["To achieve", "To succeed"],
-            "cn": ["达到", "da dao"],
-            "de": ["Erreichen"],
-            "jp": ["達成する", "tassei suru"],
-            "kr": ["성취하다", "seongchwihada"],
-            "ru": ["Добиваться", "Dobivatsya"]
-        },
-        {
-            "es": ["Explicar"],
-            "fr": ["Expliquer"],
-            "en": ["To explain"],
-            "cn": ["解释", "jie shi"],
-            "de": ["Erklären"],
-            "jp": ["説明する", "setsumei suru"],
-            "kr": ["설명하다", "seolmyeonghada"],
-            "ru": ["Объяснять", "Obyasnyat'"]
-        },
-        {
-            "es": ["Preguntar"],
-            "fr": ["Demander"],
-            "en": ["To ask"],
-            "cn": ["问", "wen"],
-            "de": ["Fragen"],
-            "jp": ["質問する", "shitsumon suru"],
-            "kr": ["질문하다", "jilmunhada"],
-            "ru": ["Спрашивать", "Sprashivat'"]
-        },
-        {
-            "es": ["Tocar"],
-            "fr": ["Toucher"],
-            "en": ["To touch", "To play (an instrument)"],
-            "cn": ["触摸", "chu mo"],
-            "de": ["Berühren"],
-            "jp": ["触る", "sawaru"],
-            "kr": ["만지다", "manjida"],
-            "ru": ["Трогать", "Trogat'"]
-        },
-        {
-            "es": ["Reconocer"],
-            "fr": ["Reconnaître"],
-            "en": ["To recognize"],
-            "cn": ["认认", "ren ren"],
-            "de": ["Erkennen"],
-            "jp": ["認める", "mitomeru"],
-            "kr": ["알아보다", "araboada"],
-            "ru": ["Признавать", "Priznavat'"]
-        },
-        {
-            "es": ["Estudiar"],
-            "fr": ["Étudier"],
-            "en": ["To study"],
-            "cn": ["学习", "xue xi"],
-            "de": ["Studieren"],
-            "jp": ["勉強する", "benkyou suru"],
-            "kr": ["공부하다", "gongbuhada"],
-            "ru": ["Изучать", "Izuchat'"]
-        },
-        {
-            "es": ["Alcanzar"],
-            "fr": ["Atteindre"],
-            "en": ["To reach"],
-            "cn": ["达到", "da dao"],
-            "de": ["Erreichen"],
-            "jp": ["達する", "tassuru"],
-            "kr": ["도달하다", "dodalhada"],
-            "ru": ["Достигать", "Dostigat'"]
-        },
-        {
-            "es": ["Nacer"],
-            "fr": ["Naître"],
-            "en": ["To be born"],
-            "cn": ["出生", "chu sheng"],
-            "de": ["Geboren werden"],
-            "jp": ["生まれる", "umareru"],
-            "kr": ["태어나다", "taeonada"],
-            "ru": ["Родиться", "Rodit'sya"]
-        },
-        {
-            "es": ["Dirigir"],
-            "fr": ["Diriger"],
-            "en": ["To direct"],
-            "cn": ["领导", "ling dao"],
-            "de": ["Leiten"],
-            "jp": ["指導する", "shidou suru"],
-            "kr": ["지도하다", "jidohada"],
-            "ru": ["Руководить", "Rukovodit'"]
-        },
-        {
-            "es": ["Correr"],
-            "fr": ["Courir"],
-            "en": ["To run"],
-            "cn": ["跑", "pao"],
-            "de": ["Laufen"],
-            "jp": ["走る", "hashiru"],
-            "kr": ["달리다", "dallida"],
-            "ru": ["Бежать", "Bezhat'"]
-        }, {
-            "es": ["Utilizar"],
-            "fr": ["Utiliser"],
-            "en": ["To use"],
-            "cn": ["使用", "shi yong"],
-            "de": ["Benutzen"],
-            "jp": ["使う", "tsukau"],
-            "kr": ["사용하다", "sayonghada"],
-            "ru": ["Использовать", "Ispol'zovat'"]
-        },
-        {
-            "es": ["Pagar"],
-            "fr": ["Payer"],
-            "en": ["To pay"],
-            "cn": ["支付", "zhi fu"],
-            "de": ["Bezahlen"],
-            "jp": ["支払う", "shiharau"],
-            "kr": ["지불하다", "jibulhada"],
-            "ru": ["Платить", "Platit'"]
-        },
-        {
-            "es": ["Ayudar"],
-            "fr": ["Aider"],
-            "en": ["To help"],
-            "cn": ["帮助", "bang zhu"],
-            "de": ["Helfen"],
-            "jp": ["助ける", "tasukeru"],
-            "kr": ["도와주다", "dowajuda"],
-            "ru": ["Помогать", "Pomogat'"]
-        },
-        {
-            "es": ["Gustar"],
-            "fr": ["Aimer"],
-            "en": ["To like"],
-            "cn": ["喜欢", "xi huan"],
-            "de": ["Mögen"],
-            "jp": ["好き", "suki"],
-            "kr": ["좋아하다", "joahada"],
-            "ru": ["Нравиться", "Nravitsya"]
-        },
-        {
-            "es": ["Jugar"],
-            "fr": ["Jouer"],
-            "en": ["To play"],
-            "cn": ["玩", "wan"],
-            "de": ["Spielen"],
-            "jp": ["遊ぶ", "asobu"],
-            "kr": ["놀다", "nolda"],
-            "ru": ["Играть", "Igrat'"]
-        },
-        {
-            "es": ["Escuchar"],
-            "fr": ["Écouter"],
-            "en": ["To listen"],
-            "cn": ["听", "ting"],
-            "de": ["Zuhören"],
-            "jp": ["聞く", "kiku"],
-            "kr": ["듣다", "deutda"],
-            "ru": ["Слушать", "Slushat'"]
-        },
-        {
-            "es": ["Cumplir"],
-            "fr": ["Accomplir"],
-            "en": ["To fulfill", "To accomplish"],
-            "cn": ["完成", "wan cheng"],
-            "de": ["Erfüllen"],
-            "jp": ["果たす", "hatasu"],
-            "kr": ["완수하다", "wansuhada"],
-            "ru": ["Выполнить", "Vypolnit'"]
-        },
-        {
-            "es": ["Ofrecer"],
-            "fr": ["Offrir"],
-            "en": ["To offer"],
-            "cn": ["提供", "ti gong"],
-            "de": ["Anbieten"],
-            "jp": ["提供する", "teikyou suru"],
-            "kr": ["제공하다", "jeonghada"],
-            "ru": ["Предлагать", "Predlagat'"]
-        },
-        {
-            "es": ["Descubrir"],
-            "fr": ["Découvrir"],
-            "en": ["To discover"],
-            "cn": ["发现", "fa xian"],
-            "de": ["Entdecken"],
-            "jp": ["発見する", "hakken suru"],
-            "kr": ["발견하다", "balgyeonhada"],
-            "ru": ["Обнаружить", "Obnaruzhit'"]
-        },
-        {
-            "es": ["Levantar"],
-            "fr": ["Lever"],
-            "en": ["To lift", "To raise"],
-            "cn": ["举起", "ju qi"],
-            "de": ["Anheben"],
-            "jp": ["持ち上げる", "mochiageru"],
-            "kr": ["들다", "deulda"],
-            "ru": ["Поднимать", "Podnimat'"]
-        },
-        {
-            "es": ["Intentar"],
-            "fr": ["Essayer"],
-            "en": ["To try"],
-            "cn": ["尝试", "chang shi"],
-            "de": ["Versuchen"],
-            "jp": ["試みる", "kokoromiru"],
-            "kr": ["시도하다", "sidohada"],
-            "ru": ["Пробовать", "Probovat'"]
-        },
-        {
-            "es": ["Usar"],
-            "fr": ["Utiliser"],
-            "en": ["To use"],
-            "cn": ["使用", "shi yong"],
-            "de": ["Benutzen"],
-            "jp": ["使う", "tsukau"],
-            "kr": ["사용하다", "sayonghada"],
-            "ru": ["Использовать", "Ispol'zovat'"]
-        },
-        {
-            "es": ["Olvidar"],
-            "fr": ["Oublier"],
-            "en": ["To forget"],
-            "cn": ["忘记", "wang ji"],
-            "de": ["Vergessen"],
-            "jp": ["忘れる", "wasureru"],
-            "kr": ["잊다", "ijda"],
-            "ru": ["Забывать", "Zabyvat'"]
-        },
-        {
-            "es": ["Enseñar"],
-            "fr": ["Enseigner"],
-            "en": ["To teach"],
-            "cn": ["教", "jiao"],
-            "de": ["Lehren"],
-            "jp": ["教える", "oshieru"],
-            "kr": ["가르치다", "gareuchida"],
-            "ru": ["Учить", "Uchit'"]
-        }
-    ]
+	"schema": 2,
+	"id": "100_verbes_plus_frequents",
+	"name": {
+		"es": "100 verbos más usados",
+		"fr": "100 verbes les plus utilisés",
+		"en": "100 most used verbs",
+		"cn": "最常用的100个动词 (zui chang yong de 100 ge dong ci)",
+		"de": "100 meistbenutzte Verben",
+		"jp": "最も使われる100の動詞 (mottomo tsukawareru 100 no doushi)",
+		"kr": "가장 많이 사용되는 100개의 동사 (gajang mani sayongdoeneun 100gaeui dongsa)",
+		"ru": "100 самых используемых глаголов (100 samykh ispol'zuemykh glagolov)"
+	},
+	"langs": [
+		"es",
+		"fr",
+		"en",
+		"cn",
+		"de",
+		"jp",
+		"kr",
+		"ru"
+	],
+	"elements": {
+		"6debdedb5ff04e6ab22bf5831682f9e0": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Ser",
+				"Estar"
+			],
+			"fr": [
+				"Être"
+			],
+			"en": [
+				"To be"
+			],
+			"cn": [
+				"是",
+				"shi"
+			],
+			"de": [
+				"Sein"
+			],
+			"jp": [
+				"いる",
+				"iru",
+				"ある",
+				"aru"
+			],
+			"kr": [
+				"이다",
+				"ida",
+				"있다",
+				"itda"
+			],
+			"ru": [
+				"Быть",
+				"Byt'"
+			]
+		},
+		"ad00541c21bf43ccade76898df82e110": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Tener",
+				"Haber"
+			],
+			"fr": [
+				"Avoir"
+			],
+			"en": [
+				"To have"
+			],
+			"cn": [
+				"有",
+				"you"
+			],
+			"de": [
+				"Haben"
+			],
+			"jp": [
+				"持っている",
+				"motte iru"
+			],
+			"kr": [
+				"가지고 있다",
+				"gajigo itda"
+			],
+			"ru": [
+				"Иметь",
+				"Imeet'"
+			]
+		},
+		"027df0021c234ba8bbe4cd1094158da2": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Hacer"
+			],
+			"fr": [
+				"Faire"
+			],
+			"en": [
+				"To do",
+				"To make"
+			],
+			"cn": [
+				"做",
+				"zuo"
+			],
+			"de": [
+				"Machen"
+			],
+			"jp": [
+				"する",
+				"suru"
+			],
+			"kr": [
+				"하다",
+				"hada"
+			],
+			"ru": [
+				"Делать",
+				"Delat'"
+			]
+		},
+		"6dfd1bacb8d14708af1df34db2282c70": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Decir"
+			],
+			"fr": [
+				"Dire"
+			],
+			"en": [
+				"To say",
+				"To tell"
+			],
+			"cn": [
+				"说",
+				"shuo"
+			],
+			"de": [
+				"Sagen"
+			],
+			"jp": [
+				"言う",
+				"iu"
+			],
+			"kr": [
+				"말하다",
+				"malhada"
+			],
+			"ru": [
+				"Сказать",
+				"Skazat'"
+			]
+		},
+		"2ee3f8d8c76f41fda9635c40e58d274c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Ir"
+			],
+			"fr": [
+				"Aller"
+			],
+			"en": [
+				"To go"
+			],
+			"cn": [
+				"去",
+				"qu"
+			],
+			"de": [
+				"Gehen"
+			],
+			"jp": [
+				"行く",
+				"iku"
+			],
+			"kr": [
+				"가다",
+				"gada"
+			],
+			"ru": [
+				"Идти",
+				"Idti"
+			]
+		},
+		"cd0f2a7a0ea14b3686797fea6fd097c6": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Poder"
+			],
+			"fr": [
+				"Pouvoir"
+			],
+			"en": [
+				"To be able",
+				"Can"
+			],
+			"cn": [
+				"能",
+				"neng"
+			],
+			"de": [
+				"Können"
+			],
+			"jp": [
+				"できる",
+				"dekiru"
+			],
+			"kr": [
+				"할 수 있다",
+				"hal su itda"
+			],
+			"ru": [
+				"Мочь",
+				"Moch'"
+			]
+		},
+		"4a5636c8a4824961b0cd3d3c5f07909c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Ver"
+			],
+			"fr": [
+				"Voir"
+			],
+			"en": [
+				"To see"
+			],
+			"cn": [
+				"看",
+				"kan"
+			],
+			"de": [
+				"Sehen"
+			],
+			"jp": [
+				"見る",
+				"miru"
+			],
+			"kr": [
+				"보다",
+				"boda"
+			],
+			"ru": [
+				"Видеть",
+				"Videt'"
+			]
+		},
+		"4e4bff27fd25405b995d314da8f74c2d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Querer"
+			],
+			"fr": [
+				"Vouloir"
+			],
+			"en": [
+				"To want"
+			],
+			"cn": [
+				"想",
+				"xiang"
+			],
+			"de": [
+				"Wollen"
+			],
+			"jp": [
+				"欲しい",
+				"hoshii"
+			],
+			"kr": [
+				"원하다",
+				"wonhada"
+			],
+			"ru": [
+				"Хотеть",
+				"Khotet'"
+			]
+		},
+		"61566ce5238141879e64c1b213b7ac6d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Saber"
+			],
+			"fr": [
+				"Savoir"
+			],
+			"en": [
+				"To know"
+			],
+			"cn": [
+				"知道",
+				"zhi dao"
+			],
+			"de": [
+				"Wissen"
+			],
+			"jp": [
+				"知っている",
+				"shitte iru"
+			],
+			"kr": [
+				"알다",
+				"alda"
+			],
+			"ru": [
+				"Знать",
+				"Znat'"
+			]
+		},
+		"cebb9b53976549a39aca041dff9d3f46": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Llegar"
+			],
+			"fr": [
+				"Arriver"
+			],
+			"en": [
+				"To arrive"
+			],
+			"cn": [
+				"到达",
+				"dao da"
+			],
+			"de": [
+				"Ankommen"
+			],
+			"jp": [
+				"到着する",
+				"touchaku suru"
+			],
+			"kr": [
+				"도착하다",
+				"dochakhada"
+			],
+			"ru": [
+				"Прибыть",
+				"Pribyit'"
+			]
+		},
+		"93749e79d4ca4f8582dd0d727d948dd8": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Pasar"
+			],
+			"fr": [
+				"Passer"
+			],
+			"en": [
+				"To pass",
+				"To happen"
+			],
+			"cn": [
+				"通过",
+				"tong guo"
+			],
+			"de": [
+				"Passieren",
+				"Vorbeigehen"
+			],
+			"jp": [
+				"通る",
+				"tooru"
+			],
+			"kr": [
+				"지나가다",
+				"jinagada"
+			],
+			"ru": [
+				"Проходить",
+				"Prokhodit'"
+			]
+		},
+		"70d3131848f248f091bbc9ad03242f2d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Deber"
+			],
+			"fr": [
+				"Devoir"
+			],
+			"en": [
+				"To must",
+				"To owe"
+			],
+			"cn": [
+				"应该",
+				"ying gai"
+			],
+			"de": [
+				"Müssen",
+				"Schulden"
+			],
+			"jp": [
+				"しなければならない",
+				"shinakereba naranai"
+			],
+			"kr": [
+				"해야 한다",
+				"haeya handa"
+			],
+			"ru": [
+				"Должен",
+				"Dolzhen"
+			]
+		},
+		"3142e89f6a74453091fdb5e515ebc947": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Poner"
+			],
+			"fr": [
+				"Mettre"
+			],
+			"en": [
+				"To put"
+			],
+			"cn": [
+				"放",
+				"fang"
+			],
+			"de": [
+				"Setzen",
+				"Stellen",
+				"Legen"
+			],
+			"jp": [
+				"置く",
+				"oku"
+			],
+			"kr": [
+				"놓다",
+				"notda"
+			],
+			"ru": [
+				"Положить",
+				"Polozhit'"
+			]
+		},
+		"400152890cc44fe996ba51aec5f87551": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Parecer"
+			],
+			"fr": [
+				"Paraître"
+			],
+			"en": [
+				"To seem"
+			],
+			"cn": [
+				"似乎",
+				"si hu"
+			],
+			"de": [
+				"Scheinen"
+			],
+			"jp": [
+				"見える",
+				"mieru"
+			],
+			"kr": [
+				"보이다",
+				"boida"
+			],
+			"ru": [
+				"Казаться",
+				"Kazat'sya"
+			]
+		},
+		"02be087dc32a4c4e84cd6397e0774a08": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Quedar"
+			],
+			"fr": [
+				"Rester"
+			],
+			"en": [
+				"To stay",
+				"To remain"
+			],
+			"cn": [
+				"保持",
+				"bao chi"
+			],
+			"de": [
+				"Bleiben"
+			],
+			"jp": [
+				"残る",
+				"nokoru"
+			],
+			"kr": [
+				"남다",
+				"namda"
+			],
+			"ru": [
+				"Остаться",
+				"Ostatsya"
+			]
+		},
+		"887f8f3ae42e47c99e5b4326418e3301": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Creer"
+			],
+			"fr": [
+				"Croire"
+			],
+			"en": [
+				"To believe"
+			],
+			"cn": [
+				"相信",
+				"xiang xin"
+			],
+			"de": [
+				"Glauben"
+			],
+			"jp": [
+				"信じる",
+				"shinjiru"
+			],
+			"kr": [
+				"믿다",
+				"mitda"
+			],
+			"ru": [
+				"Верить",
+				"Verit'"
+			]
+		},
+		"3b996fce42c04bb6918c647ded366719": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Hablar"
+			],
+			"fr": [
+				"Parler"
+			],
+			"en": [
+				"To speak"
+			],
+			"cn": [
+				"说话",
+				"shuo hua"
+			],
+			"de": [
+				"Sprechen"
+			],
+			"jp": [
+				"話す",
+				"hanasu"
+			],
+			"kr": [
+				"말하다",
+				"malhada"
+			],
+			"ru": [
+				"Говорить",
+				"Govorit'"
+			]
+		},
+		"d4d2f2df18ba493f90a2a92348e5cff4": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Llevar"
+			],
+			"fr": [
+				"Porter"
+			],
+			"en": [
+				"To carry",
+				"To wear"
+			],
+			"cn": [
+				"拿",
+				"na"
+			],
+			"de": [
+				"Tragen"
+			],
+			"jp": [
+				"持つ",
+				"motsu",
+				"着る",
+				"kiru"
+			],
+			"kr": [
+				"들다",
+				"deulda",
+				"입다",
+				"ipda"
+			],
+			"ru": [
+				"Носить",
+				"Nosit'",
+				"Доставить",
+				"Dostavit'"
+			]
+		},
+		"3c1b9739e16d49378576cd52d0728709": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Dejar"
+			],
+			"fr": [
+				"Laisser"
+			],
+			"en": [
+				"To leave",
+				"To let"
+			],
+			"cn": [
+				"离开",
+				"li kai"
+			],
+			"de": [
+				"Lassen"
+			],
+			"jp": [
+				"置いておく",
+				"oite oku",
+				"許す",
+				"yurusu"
+			],
+			"kr": [
+				"놓다",
+				"notda",
+				"허락하다",
+				"heorakada"
+			],
+			"ru": [
+				"Оставлять",
+				"Ostavljat'",
+				"Покидать",
+				"Pokidat'"
+			]
+		},
+		"50bfda8c5f8f493698f4977191d1578b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Seguir"
+			],
+			"fr": [
+				"Suivre"
+			],
+			"en": [
+				"To follow",
+				"To continue"
+			],
+			"cn": [
+				"跟随",
+				"gen sui"
+			],
+			"de": [
+				"Folgen"
+			],
+			"jp": [
+				"続く",
+				"tsuzuku"
+			],
+			"kr": [
+				"따르다",
+				"ttareuda"
+			],
+			"ru": [
+				"Следовать",
+				"Sledovat'"
+			]
+		},
+		"9d08b75a1a4c44bda18b8ec92f489230": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Encontrar"
+			],
+			"fr": [
+				"Trouver"
+			],
+			"en": [
+				"To find"
+			],
+			"cn": [
+				"找到",
+				"zhao dao"
+			],
+			"de": [
+				"Finden"
+			],
+			"jp": [
+				"見つける",
+				"mitsukeru"
+			],
+			"kr": [
+				"찾다",
+				"chajda"
+			],
+			"ru": [
+				"Найти",
+				"Najti"
+			]
+		},
+		"1bf0266bc6424e32810f796de3f68f76": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Llamar"
+			],
+			"fr": [
+				"Appeler"
+			],
+			"en": [
+				"To call"
+			],
+			"cn": [
+				"叫",
+				"jiao"
+			],
+			"de": [
+				"Rufen"
+			],
+			"jp": [
+				"呼ぶ",
+				"yobu"
+			],
+			"kr": [
+				"부르다",
+				"bureuda"
+			],
+			"ru": [
+				"Звонить",
+				"Zvonit'",
+				"Называть",
+				"Nazyvat'"
+			]
+		},
+		"5d69d03918a14aaca738a2846666134a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Venir"
+			],
+			"fr": [
+				"Venir"
+			],
+			"en": [
+				"To come"
+			],
+			"cn": [
+				"来",
+				"lai"
+			],
+			"de": [
+				"Kommen"
+			],
+			"jp": [
+				"来る",
+				"kuru"
+			],
+			"kr": [
+				"오다",
+				"oda"
+			],
+			"ru": [
+				"Прийти",
+				"Pritij"
+			]
+		},
+		"7ec7535ce7834271aec3f84db355ad13": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Pensar"
+			],
+			"fr": [
+				"Penser"
+			],
+			"en": [
+				"To think"
+			],
+			"cn": [
+				"想",
+				"xiang"
+			],
+			"de": [
+				"Denken"
+			],
+			"jp": [
+				"考える",
+				"kangaeru"
+			],
+			"kr": [
+				"생각하다",
+				"saenggakada"
+			],
+			"ru": [
+				"Думать",
+				"Dumat'"
+			]
+		},
+		"a48c3733892d402584fb619a5bcfba0f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Salir"
+			],
+			"fr": [
+				"Sortir"
+			],
+			"en": [
+				"To leave",
+				"To go out"
+			],
+			"cn": [
+				"出去",
+				"chu qu"
+			],
+			"de": [
+				"Gehen",
+				"Hinausgehen"
+			],
+			"jp": [
+				"出る",
+				"deru"
+			],
+			"kr": [
+				"나가다",
+				"nada"
+			],
+			"ru": [
+				"Выйти",
+				"Vyti"
+			]
+		},
+		"7735a8d881624664a0bf198f9a4c744a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Volver"
+			],
+			"fr": [
+				"Revenir"
+			],
+			"en": [
+				"To return"
+			],
+			"cn": [
+				"回",
+				"hui"
+			],
+			"de": [
+				"Zurückkommen"
+			],
+			"jp": [
+				"戻る",
+				"modoru"
+			],
+			"kr": [
+				"돌아가다",
+				"doragada"
+			],
+			"ru": [
+				"Возвращаться",
+				"Vozvrashchatsya"
+			]
+		},
+		"7396970365284ad5ab76400143c9b065": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Tomar"
+			],
+			"fr": [
+				"Prendre"
+			],
+			"en": [
+				"To take"
+			],
+			"cn": [
+				"拿",
+				"na"
+			],
+			"de": [
+				"Nehmen"
+			],
+			"jp": [
+				"取る",
+				"toru"
+			],
+			"kr": [
+				"잡다",
+				"jabda"
+			],
+			"ru": [
+				"Брать",
+				"Brat'"
+			]
+		},
+		"7ea72d3609a24878947f7b6f16667bd0": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Conocer"
+			],
+			"fr": [
+				"Connaître"
+			],
+			"en": [
+				"To meet",
+				"To know"
+			],
+			"cn": [
+				"认识",
+				"ren shi"
+			],
+			"de": [
+				"Kennen"
+			],
+			"jp": [
+				"知る",
+				"shiru"
+			],
+			"kr": [
+				"알다",
+				"alda"
+			],
+			"ru": [
+				"Знать",
+				"Znat'"
+			]
+		},
+		"53456e11fdca4a958094f0a9cc07ddad": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Vivir"
+			],
+			"fr": [
+				"Vivre"
+			],
+			"en": [
+				"To live"
+			],
+			"cn": [
+				"住",
+				"zhu"
+			],
+			"de": [
+				"Leben"
+			],
+			"jp": [
+				"生きる",
+				"ikiru"
+			],
+			"kr": [
+				"살다",
+				"salda"
+			],
+			"ru": [
+				"Жить",
+				"Zhit'"
+			]
+		},
+		"f2d9c88d3e91496b9b8383dd489bd7b0": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Sentir"
+			],
+			"fr": [
+				"Sentir"
+			],
+			"en": [
+				"To feel"
+			],
+			"cn": [
+				"感觉",
+				"gan jue"
+			],
+			"de": [
+				"Fühlen"
+			],
+			"jp": [
+				"感じる",
+				"kanjiru"
+			],
+			"kr": [
+				"느끼다",
+				"neukkida"
+			],
+			"ru": [
+				"Чувствовать",
+				"Chuvstvovat'"
+			]
+		},
+		"74ffc7c047c54e4c9aba75b9a7aa7939": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Tratar"
+			],
+			"fr": [
+				"Traiter"
+			],
+			"en": [
+				"To treat",
+				"To handle"
+			],
+			"cn": [
+				"处理",
+				"chu li"
+			],
+			"de": [
+				"Behandeln"
+			],
+			"jp": [
+				"扱う",
+				"atsukau"
+			],
+			"kr": [
+				"다루다",
+				"daruda"
+			],
+			"ru": [
+				"Обработать",
+				"Obrabotat'"
+			]
+		},
+		"dbdf816305d54f12a3851b8d919e3355": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Mirar"
+			],
+			"fr": [
+				"Regarder"
+			],
+			"en": [
+				"To watch",
+				"To look"
+			],
+			"cn": [
+				"看",
+				"kan"
+			],
+			"de": [
+				"Schauen"
+			],
+			"jp": [
+				"見る",
+				"miru"
+			],
+			"kr": [
+				"보다",
+				"boda"
+			],
+			"ru": [
+				"Смотреть",
+				"Smotret'"
+			]
+		},
+		"f2c560a9ce31462f9f70701ced0951f8": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Contar"
+			],
+			"fr": [
+				"Raconter"
+			],
+			"en": [
+				"To count",
+				"To tell"
+			],
+			"cn": [
+				"数",
+				"shu",
+				"告诉",
+				"gao su"
+			],
+			"de": [
+				"Zählen"
+			],
+			"jp": [
+				"数える",
+				"kazoeru"
+			],
+			"kr": [
+				"세다",
+				"seda"
+			],
+			"ru": [
+				"Считать",
+				"Schitat'"
+			]
+		},
+		"42cb8ed3db7d4082b3962cbd8d16fe4b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Empezar"
+			],
+			"fr": [
+				"Commencer"
+			],
+			"en": [
+				"To start",
+				"To begin"
+			],
+			"cn": [
+				"开始",
+				"kai shi"
+			],
+			"de": [
+				"Anfangen"
+			],
+			"jp": [
+				"始める",
+				"hajimeru"
+			],
+			"kr": [
+				"시작하다",
+				"sijakada"
+			],
+			"ru": [
+				"Начать",
+				"Nachat'"
+			]
+		},
+		"cc2d5d8e6c3f4639bf899cdfde6571c3": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Esperar"
+			],
+			"fr": [
+				"Attendre"
+			],
+			"en": [
+				"To wait",
+				"To hope"
+			],
+			"cn": [
+				"等待",
+				"deng dai"
+			],
+			"de": [
+				"Warten"
+			],
+			"jp": [
+				"待つ",
+				"matsu"
+			],
+			"kr": [
+				"기다리다",
+				"gidalida"
+			],
+			"ru": [
+				"Ждать",
+				"Zhdat'"
+			]
+		},
+		"d1302931c2f245fc9c7934b9b75c428e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Buscar"
+			],
+			"fr": [
+				"Chercher"
+			],
+			"en": [
+				"To look for",
+				"To search"
+			],
+			"cn": [
+				"寻找",
+				"xun zhao"
+			],
+			"de": [
+				"Suchen"
+			],
+			"jp": [
+				"探す",
+				"sagasu"
+			],
+			"kr": [
+				"찾다",
+				"chajda"
+			],
+			"ru": [
+				"Искать",
+				"Iskat'"
+			]
+		},
+		"84f66f2a0ced44b58ef72f22b33a4e4f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Existir"
+			],
+			"fr": [
+				"Exister"
+			],
+			"en": [
+				"To exist"
+			],
+			"cn": [
+				"存在",
+				"cun zai"
+			],
+			"de": [
+				"Existieren"
+			],
+			"jp": [
+				"存在する",
+				"sonzai suru"
+			],
+			"kr": [
+				"존재하다",
+				"jonjaehada"
+			],
+			"ru": [
+				"Существовать",
+				"Sushchestvovat'"
+			]
+		},
+		"98c2e526b53644e5899d8e6709b33307": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Entrar"
+			],
+			"fr": [
+				"Entrer"
+			],
+			"en": [
+				"To enter"
+			],
+			"cn": [
+				"进",
+				"jin"
+			],
+			"de": [
+				"Eintreten"
+			],
+			"jp": [
+				"入る",
+				"hairu"
+			],
+			"kr": [
+				"들어가다",
+				"deureogada"
+			],
+			"ru": [
+				"Войти",
+				"Vojti"
+			]
+		},
+		"29b2bb57fcdd4f1695173e552d65d1ab": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Trabajar"
+			],
+			"fr": [
+				"Travailler"
+			],
+			"en": [
+				"To work"
+			],
+			"cn": [
+				"工作",
+				"gong zuo"
+			],
+			"de": [
+				"Arbeiten"
+			],
+			"jp": [
+				"働く",
+				"hataraku"
+			],
+			"kr": [
+				"일하다",
+				"ilhada"
+			],
+			"ru": [
+				"Работать",
+				"Rabotate"
+			]
+		},
+		"5e875d3224c44140b735d9c2ad57ecca": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Escribir"
+			],
+			"fr": [
+				"Écrire"
+			],
+			"en": [
+				"To write"
+			],
+			"cn": [
+				"写",
+				"xie"
+			],
+			"de": [
+				"Schreiben"
+			],
+			"jp": [
+				"書く",
+				"kaku"
+			],
+			"kr": [
+				"쓰다",
+				"sseudda"
+			],
+			"ru": [
+				"Писать",
+				"Pisat'"
+			]
+		},
+		"df307f98e7064519b623729ed631fdae": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Perder"
+			],
+			"fr": [
+				"Perdre"
+			],
+			"en": [
+				"To lose"
+			],
+			"cn": [
+				"丢",
+				"diu"
+			],
+			"de": [
+				"Verlieren"
+			],
+			"jp": [
+				"失う",
+				"ushinau"
+			],
+			"kr": [
+				"잃다",
+				"ilhta"
+			],
+			"ru": [
+				"Потерять",
+				"Poteryat'"
+			]
+		},
+		"e11157c74cdc4efc8dd34d1e81791175": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Producir"
+			],
+			"fr": [
+				"Produire"
+			],
+			"en": [
+				"To produce"
+			],
+			"cn": [
+				"生产",
+				"sheng chan"
+			],
+			"de": [
+				"Produzieren"
+			],
+			"jp": [
+				"生産する",
+				"seisan suru"
+			],
+			"kr": [
+				"생산하다",
+				"saengsanhada"
+			],
+			"ru": [
+				"Производить",
+				"Proizvodit'"
+			]
+		},
+		"f5e73cc568ea4cd2b4faadd5d8637fb1": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Ocurrir"
+			],
+			"fr": [
+				"Se produire"
+			],
+			"en": [
+				"To happen",
+				"To occur"
+			],
+			"cn": [
+				"发生",
+				"fa sheng"
+			],
+			"de": [
+				"Passieren"
+			],
+			"jp": [
+				"起こる",
+				"okoru"
+			],
+			"kr": [
+				"발생하다",
+				"balsaenghada"
+			],
+			"ru": [
+				"Происходить",
+				"Proiskhodit'"
+			]
+		},
+		"61e22ae4455d4ddd9b973a0cfa3f7298": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Entender"
+			],
+			"fr": [
+				"Comprendre"
+			],
+			"en": [
+				"To understand"
+			],
+			"cn": [
+				"理解",
+				"li jie"
+			],
+			"de": [
+				"Verstehen"
+			],
+			"jp": [
+				"理解する",
+				"rikai suru"
+			],
+			"kr": [
+				"이해하다",
+				"ihaehada"
+			],
+			"ru": [
+				"Понимать",
+				"Ponimat'"
+			]
+		},
+		"f964b1638ff34db9811a801a87947ffe": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Pedir"
+			],
+			"fr": [
+				"Demander"
+			],
+			"en": [
+				"To ask for"
+			],
+			"cn": [
+				"请求",
+				"qing qiu"
+			],
+			"de": [
+				"Bitten"
+			],
+			"jp": [
+				"頼む",
+				"tanomu"
+			],
+			"kr": [
+				"요청하다",
+				"yocheonghada"
+			],
+			"ru": [
+				"Просить",
+				"Prosit'"
+			]
+		},
+		"9b0713ca9e5743a09d28801628cca00a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Recibir"
+			],
+			"fr": [
+				"Recevoir"
+			],
+			"en": [
+				"To receive"
+			],
+			"cn": [
+				"收到",
+				"shou dao"
+			],
+			"de": [
+				"Erhalten"
+			],
+			"jp": [
+				"受け取る",
+				"uketoru"
+			],
+			"kr": [
+				"받다",
+				"batda"
+			],
+			"ru": [
+				"Получать",
+				"Poluchat'"
+			]
+		},
+		"069774afad214d03a5204d9a062f9a92": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Recordar"
+			],
+			"fr": [
+				"Se rappeler"
+			],
+			"en": [
+				"To remember"
+			],
+			"cn": [
+				"记得",
+				"ji de"
+			],
+			"de": [
+				"Erinnern"
+			],
+			"jp": [
+				"覚えている",
+				"oboete iru"
+			],
+			"kr": [
+				"기억하다",
+				"gieokada"
+			],
+			"ru": [
+				"Помнить",
+				"Pomnit'"
+			]
+		},
+		"38d0f9558f1d4039ba7af3e84383f5d0": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Terminar"
+			],
+			"fr": [
+				"Terminer"
+			],
+			"en": [
+				"To finish"
+			],
+			"cn": [
+				"结束",
+				"jie shu"
+			],
+			"de": [
+				"Beenden"
+			],
+			"jp": [
+				"終わる",
+				"owaru"
+			],
+			"kr": [
+				"끝내다",
+				"kkeutnaeda"
+			],
+			"ru": [
+				"Закончить",
+				"Zakonschit'"
+			]
+		},
+		"b4edb21b99524d509e2fe6e394288183": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Permitir"
+			],
+			"fr": [
+				"Permettre"
+			],
+			"en": [
+				"To allow",
+				"To permit"
+			],
+			"cn": [
+				"允许",
+				"yun xu"
+			],
+			"de": [
+				"Erlauben"
+			],
+			"jp": [
+				"許す",
+				"yurusu"
+			],
+			"kr": [
+				"허락하다",
+				"heorakada"
+			],
+			"ru": [
+				"Разрешать",
+				"Razreshat'"
+			]
+		},
+		"afde7d8ac9a74ef9a312abba02169ba2": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Aparecer"
+			],
+			"fr": [
+				"Apparaître"
+			],
+			"en": [
+				"To appear"
+			],
+			"cn": [
+				"出现",
+				"chu xian"
+			],
+			"de": [
+				"Erscheinen"
+			],
+			"jp": [
+				"現れる",
+				"arawareru"
+			],
+			"kr": [
+				"나타나다",
+				"natanada"
+			],
+			"ru": [
+				"Появляться",
+				"Poyavlyat'sya"
+			]
+		},
+		"6113dde1bd7547b4afd8535a390b4400": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Conseguir"
+			],
+			"fr": [
+				"Obtenir"
+			],
+			"en": [
+				"To get",
+				"To obtain"
+			],
+			"cn": [
+				"得到",
+				"de dao"
+			],
+			"de": [
+				"Erhalten"
+			],
+			"jp": [
+				"手に入れる",
+				"te ni ireru"
+			],
+			"kr": [
+				"얻다",
+				"eodda"
+			],
+			"ru": [
+				"Получить",
+				"Poluchit'"
+			]
+		},
+		"c71da9ad08f846dc9520ac0c4606b389": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Comenzar"
+			],
+			"fr": [
+				"Commencer"
+			],
+			"en": [
+				"To begin"
+			],
+			"cn": [
+				"开始",
+				"kai shi"
+			],
+			"de": [
+				"Beginnen"
+			],
+			"jp": [
+				"始める",
+				"hajimeru"
+			],
+			"kr": [
+				"시작하다",
+				"sijakada"
+			],
+			"ru": [
+				"Начать",
+				"Nachat'"
+			]
+		},
+		"2c3934c155a740bb9544338afcb1c6db": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Servir"
+			],
+			"fr": [
+				"Servir"
+			],
+			"en": [
+				"To serve"
+			],
+			"cn": [
+				"服务",
+				"fu wu"
+			],
+			"de": [
+				"Dienen"
+			],
+			"jp": [
+				"仕える",
+				"tsukaeru"
+			],
+			"kr": [
+				"봉사하다",
+				"bongsahada"
+			],
+			"ru": [
+				"Служить",
+				"Sluzhit'"
+			]
+		},
+		"d62bfb00836340508a3f9843fa3b1b90": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Sacar"
+			],
+			"fr": [
+				"Sortir"
+			],
+			"en": [
+				"To take out"
+			],
+			"cn": [
+				"拿出",
+				"na chu"
+			],
+			"de": [
+				"Rausnehmen"
+			],
+			"jp": [
+				"取り出す",
+				"tori dasu"
+			],
+			"kr": [
+				"꺼내다",
+				"kkeonaeda"
+			],
+			"ru": [
+				"Вытащить",
+				"Vytashchit'"
+			]
+		},
+		"a723af5080704647afd2ce6eea43dc55": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Necesitar"
+			],
+			"fr": [
+				"Avoir besoin"
+			],
+			"en": [
+				"To need"
+			],
+			"cn": [
+				"需要",
+				"xu yao"
+			],
+			"de": [
+				"Brauchen"
+			],
+			"jp": [
+				"必要がある",
+				"hitsuyou ga aru"
+			],
+			"kr": [
+				"필요하다",
+				"piryohada"
+			],
+			"ru": [
+				"Нуждаться",
+				"Nuzhdatsya"
+			]
+		},
+		"13f1e02205ce498096370c6679526482": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Mantener"
+			],
+			"fr": [
+				"Maintenir"
+			],
+			"en": [
+				"To maintain"
+			],
+			"cn": [
+				"维持",
+				"wei chi"
+			],
+			"de": [
+				"Beibehalten"
+			],
+			"jp": [
+				"維持する",
+				"iji suru"
+			],
+			"kr": [
+				"유지하다",
+				"yujihada"
+			],
+			"ru": [
+				"Поддерживать",
+				"Podderzhivat'"
+			]
+		},
+		"e040bcabb9814bc3951410fe5c92d526": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Resultar"
+			],
+			"fr": [
+				"Résulter"
+			],
+			"en": [
+				"To turn out"
+			],
+			"cn": [
+				"结果",
+				"jie guo"
+			],
+			"de": [
+				"Sich herausstellen"
+			],
+			"jp": [
+				"結果としてなる",
+				"kekka toshite naru"
+			],
+			"kr": [
+				"결과로 나타나다",
+				"gyeolgwa ro natanada"
+			],
+			"ru": [
+				"Показаться",
+				"Pokazat'sya"
+			]
+		},
+		"e5ae9666924b40409dac15729d3bee56": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Leer"
+			],
+			"fr": [
+				"Lire"
+			],
+			"en": [
+				"To read"
+			],
+			"cn": [
+				"读",
+				"du"
+			],
+			"de": [
+				"Lesen"
+			],
+			"jp": [
+				"読む",
+				"yomu"
+			],
+			"kr": [
+				"읽다",
+				"ilkda"
+			],
+			"ru": [
+				"Читать",
+				"Chitat'"
+			]
+		},
+		"3f7eeea2f1da4107a7d2951d16c5b2bb": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Caer"
+			],
+			"fr": [
+				"Tomber"
+			],
+			"en": [
+				"To fall"
+			],
+			"cn": [
+				"落下",
+				"luo xia"
+			],
+			"de": [
+				"Fallen"
+			],
+			"jp": [
+				"落ちる",
+				"ochiru"
+			],
+			"kr": [
+				"떨어지다",
+				"tteoreojida"
+			],
+			"ru": [
+				"Падать",
+				"Padat'"
+			]
+		},
+		"3b5f58494bf3454da83b06b10c952b47": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Cambiar"
+			],
+			"fr": [
+				"Changer"
+			],
+			"en": [
+				"To change"
+			],
+			"cn": [
+				"改变",
+				"gai bian"
+			],
+			"de": [
+				"Ändern"
+			],
+			"jp": [
+				"変える",
+				"kaeru"
+			],
+			"kr": [
+				"변하다",
+				"byeonhada"
+			],
+			"ru": [
+				"Менять",
+				"Menjat'"
+			]
+		},
+		"519c47efc24b4748b79131bd9988496e": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Presentar"
+			],
+			"fr": [
+				"Présenter"
+			],
+			"en": [
+				"To present"
+			],
+			"cn": [
+				"介绍",
+				"jie shao"
+			],
+			"de": [
+				"Vorstellen"
+			],
+			"jp": [
+				"紹介する",
+				"shoukai suru"
+			],
+			"kr": [
+				"소개하다",
+				"sogae hada"
+			],
+			"ru": [
+				"Представлять",
+				"Predstavlyat'"
+			]
+		},
+		"f9dea29eda6e47468286b4a3eb56b5aa": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Crear"
+			],
+			"fr": [
+				"Créer"
+			],
+			"en": [
+				"To create"
+			],
+			"cn": [
+				"创建",
+				"chuang jian"
+			],
+			"de": [
+				"Erstellen"
+			],
+			"jp": [
+				"創造する",
+				"souzou suru"
+			],
+			"kr": [
+				"창조하다",
+				"changjohada"
+			],
+			"ru": [
+				"Создавать",
+				"Sozdavat'"
+			]
+		},
+		"ab321a8ed2964e618274574b38b38e71": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Abrir"
+			],
+			"fr": [
+				"Ouvrir"
+			],
+			"en": [
+				"To open"
+			],
+			"cn": [
+				"打开",
+				"da kai"
+			],
+			"de": [
+				"Öffnen"
+			],
+			"jp": [
+				"開ける",
+				"akeru"
+			],
+			"kr": [
+				"열다",
+				"yeolda"
+			],
+			"ru": [
+				"Открывать",
+				"Otkryvat'"
+			]
+		},
+		"f74f871870d443d498885fb1f08667fe": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Considerar"
+			],
+			"fr": [
+				"Considérer"
+			],
+			"en": [
+				"To consider"
+			],
+			"cn": [
+				"考虑",
+				"kao lü"
+			],
+			"de": [
+				"Betrachten"
+			],
+			"jp": [
+				"考慮する",
+				"kouryo suru"
+			],
+			"kr": [
+				"고려하다",
+				"goryeo hada"
+			],
+			"ru": [
+				"Рассматривать",
+				"Rassmatrivat'"
+			]
+		},
+		"e20ee5bfbdb44725aedfb7221c0237fc": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Oír"
+			],
+			"fr": [
+				"Entendre"
+			],
+			"en": [
+				"To hear"
+			],
+			"cn": [
+				"听",
+				"ting"
+			],
+			"de": [
+				"Hören"
+			],
+			"jp": [
+				"聞く",
+				"kiku"
+			],
+			"kr": [
+				"듣다",
+				"deutda"
+			],
+			"ru": [
+				"Слышать",
+				"Slyshat'"
+			]
+		},
+		"5b7e9c0575744e29b6a284c755020586": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Acabar"
+			],
+			"fr": [
+				"Terminer"
+			],
+			"en": [
+				"To finish"
+			],
+			"cn": [
+				"结束",
+				"jie shu"
+			],
+			"de": [
+				"Beenden"
+			],
+			"jp": [
+				"終わる",
+				"owaru"
+			],
+			"kr": [
+				"끝내다",
+				"kkeutnaeda"
+			],
+			"ru": [
+				"Закончить",
+				"Zakonschit'"
+			]
+		},
+		"d4328be547a74c4c963fcf09ea1beb74": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Convertir"
+			],
+			"fr": [
+				"Convertir"
+			],
+			"en": [
+				"To convert"
+			],
+			"cn": [
+				"转换",
+				"zhuan huan"
+			],
+			"de": [
+				"Konvertieren"
+			],
+			"jp": [
+				"変える",
+				"kaeru"
+			],
+			"kr": [
+				"변환하다",
+				"byeonhwanhada"
+			],
+			"ru": [
+				"Конвертировать",
+				"Konvertirovat'"
+			]
+		},
+		"73a020208e5f443ab47a0c8f48626be1": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Ganar"
+			],
+			"fr": [
+				"Gagner"
+			],
+			"en": [
+				"To win"
+			],
+			"cn": [
+				"赢",
+				"ying"
+			],
+			"de": [
+				"Gewinnen"
+			],
+			"jp": [
+				"勝つ",
+				"katsu"
+			],
+			"kr": [
+				"이기다",
+				"igida"
+			],
+			"ru": [
+				"Побеждать",
+				"Pobezhdat'"
+			]
+		},
+		"775bb773c20c4d8b8bcf33d6ffa028d9": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Formar"
+			],
+			"fr": [
+				"Former"
+			],
+			"en": [
+				"To form"
+			],
+			"cn": [
+				"形成",
+				"xing cheng"
+			],
+			"de": [
+				"Bildung"
+			],
+			"jp": [
+				"形成する",
+				"keisei suru"
+			],
+			"kr": [
+				"형성하다",
+				"hyeongseonghada"
+			],
+			"ru": [
+				"Формировать",
+				"Formirovat'"
+			]
+		},
+		"3744e60f19b64cb4a3467fe4c854fe6a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Traer"
+			],
+			"fr": [
+				"Apporter"
+			],
+			"en": [
+				"To bring"
+			],
+			"cn": [
+				"带",
+				"dai"
+			],
+			"de": [
+				"Bringen"
+			],
+			"jp": [
+				"持ってくる",
+				"motte kuru"
+			],
+			"kr": [
+				"가져오다",
+				"gajyeooda"
+			],
+			"ru": [
+				"Приносить",
+				"Prinosit'"
+			]
+		},
+		"cf01f9863cf44d9a9bce0da4058bcf28": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Partir"
+			],
+			"fr": [
+				"Partir"
+			],
+			"en": [
+				"To leave"
+			],
+			"cn": [
+				"离开",
+				"li kai"
+			],
+			"de": [
+				"Verlassen"
+			],
+			"jp": [
+				"去る",
+				"saru"
+			],
+			"kr": [
+				"떠나다",
+				"ddeonada"
+			],
+			"ru": [
+				"Отправляться",
+				"Otpravlyat'sya"
+			]
+		},
+		"b37c27438252450c84e2cf1c357f84e2": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Morir"
+			],
+			"fr": [
+				"Mourir"
+			],
+			"en": [
+				"To die"
+			],
+			"cn": [
+				"死",
+				"si"
+			],
+			"de": [
+				"Sterben"
+			],
+			"jp": [
+				"死ぬ",
+				"shinu"
+			],
+			"kr": [
+				"죽다",
+				"jukda"
+			],
+			"ru": [
+				"Умирать",
+				"Umirat'"
+			]
+		},
+		"eb3305615afb4593a5fd25b31d27cf9c": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Aceptar"
+			],
+			"fr": [
+				"Accepter"
+			],
+			"en": [
+				"To accept"
+			],
+			"cn": [
+				"接受",
+				"jie shou"
+			],
+			"de": [
+				"Akzeptieren"
+			],
+			"jp": [
+				"受け入れる",
+				"ukeireru"
+			],
+			"kr": [
+				"받아들이다",
+				"badadeurida"
+			],
+			"ru": [
+				"Принимать",
+				"Prinimat'"
+			]
+		},
+		"a51b46cc73564886ae17b6513242329a": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Realizar"
+			],
+			"fr": [
+				"Réaliser"
+			],
+			"en": [
+				"To realize",
+				"To carry out"
+			],
+			"cn": [
+				"实现",
+				"shi xian"
+			],
+			"de": [
+				"Realisieren"
+			],
+			"jp": [
+				"実現する",
+				"jitsugen suru"
+			],
+			"kr": [
+				"실현하다",
+				"silhyeonhada"
+			],
+			"ru": [
+				"Реализовывать",
+				"Realizovyvat'"
+			]
+		},
+		"1772df9bb5b24aaba1046bbdb9cd06af": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Suponer"
+			],
+			"fr": [
+				"Supposer"
+			],
+			"en": [
+				"To suppose"
+			],
+			"cn": [
+				"假设",
+				"jia she"
+			],
+			"de": [
+				"Annehmen"
+			],
+			"jp": [
+				"仮定する",
+				"katei suru"
+			],
+			"kr": [
+				"가정하다",
+				"gajeonghada"
+			],
+			"ru": [
+				"Предполагать",
+				"Predpolagat'"
+			]
+		},
+		"434a7633b0a84f5584232a301fc09b63": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Comprender"
+			],
+			"fr": [
+				"Comprendre"
+			],
+			"en": [
+				"To understand"
+			],
+			"cn": [
+				"理解",
+				"li jie"
+			],
+			"de": [
+				"Verstehen"
+			],
+			"jp": [
+				"理解する",
+				"rikai suru"
+			],
+			"kr": [
+				"이해하다",
+				"ihaehada"
+			],
+			"ru": [
+				"Понимать",
+				"Ponimat'"
+			]
+		},
+		"42d3b11f17694b1ab46f1745d5adb398": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Lograr"
+			],
+			"fr": [
+				"Réussir"
+			],
+			"en": [
+				"To achieve",
+				"To succeed"
+			],
+			"cn": [
+				"达到",
+				"da dao"
+			],
+			"de": [
+				"Erreichen"
+			],
+			"jp": [
+				"達成する",
+				"tassei suru"
+			],
+			"kr": [
+				"성취하다",
+				"seongchwihada"
+			],
+			"ru": [
+				"Добиваться",
+				"Dobivatsya"
+			]
+		},
+		"d849bdb37f294ce6ac625759b719029f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Explicar"
+			],
+			"fr": [
+				"Expliquer"
+			],
+			"en": [
+				"To explain"
+			],
+			"cn": [
+				"解释",
+				"jie shi"
+			],
+			"de": [
+				"Erklären"
+			],
+			"jp": [
+				"説明する",
+				"setsumei suru"
+			],
+			"kr": [
+				"설명하다",
+				"seolmyeonghada"
+			],
+			"ru": [
+				"Объяснять",
+				"Obyasnyat'"
+			]
+		},
+		"8b471f4300bb4d8eb24702fae8409290": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Preguntar"
+			],
+			"fr": [
+				"Demander"
+			],
+			"en": [
+				"To ask"
+			],
+			"cn": [
+				"问",
+				"wen"
+			],
+			"de": [
+				"Fragen"
+			],
+			"jp": [
+				"質問する",
+				"shitsumon suru"
+			],
+			"kr": [
+				"질문하다",
+				"jilmunhada"
+			],
+			"ru": [
+				"Спрашивать",
+				"Sprashivat'"
+			]
+		},
+		"5b9e31e890ee419f9f3ce9bef817adb8": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Tocar"
+			],
+			"fr": [
+				"Toucher"
+			],
+			"en": [
+				"To touch",
+				"To play (an instrument)"
+			],
+			"cn": [
+				"触摸",
+				"chu mo"
+			],
+			"de": [
+				"Berühren"
+			],
+			"jp": [
+				"触る",
+				"sawaru"
+			],
+			"kr": [
+				"만지다",
+				"manjida"
+			],
+			"ru": [
+				"Трогать",
+				"Trogat'"
+			]
+		},
+		"be1069f5bbff4e22a0cc4d80c7f5df71": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Reconocer"
+			],
+			"fr": [
+				"Reconnaître"
+			],
+			"en": [
+				"To recognize"
+			],
+			"cn": [
+				"认认",
+				"ren ren"
+			],
+			"de": [
+				"Erkennen"
+			],
+			"jp": [
+				"認める",
+				"mitomeru"
+			],
+			"kr": [
+				"알아보다",
+				"araboada"
+			],
+			"ru": [
+				"Признавать",
+				"Priznavat'"
+			]
+		},
+		"849dc75b77c6448d8928d85a2d8bc9f4": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Estudiar"
+			],
+			"fr": [
+				"Étudier"
+			],
+			"en": [
+				"To study"
+			],
+			"cn": [
+				"学习",
+				"xue xi"
+			],
+			"de": [
+				"Studieren"
+			],
+			"jp": [
+				"勉強する",
+				"benkyou suru"
+			],
+			"kr": [
+				"공부하다",
+				"gongbuhada"
+			],
+			"ru": [
+				"Изучать",
+				"Izuchat'"
+			]
+		},
+		"2c449c84546847c5bc02dd2ec23dfe4d": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Alcanzar"
+			],
+			"fr": [
+				"Atteindre"
+			],
+			"en": [
+				"To reach"
+			],
+			"cn": [
+				"达到",
+				"da dao"
+			],
+			"de": [
+				"Erreichen"
+			],
+			"jp": [
+				"達する",
+				"tassuru"
+			],
+			"kr": [
+				"도달하다",
+				"dodalhada"
+			],
+			"ru": [
+				"Достигать",
+				"Dostigat'"
+			]
+		},
+		"92fbb8f461f4481d8c1b31740b8cfe48": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Nacer"
+			],
+			"fr": [
+				"Naître"
+			],
+			"en": [
+				"To be born"
+			],
+			"cn": [
+				"出生",
+				"chu sheng"
+			],
+			"de": [
+				"Geboren werden"
+			],
+			"jp": [
+				"生まれる",
+				"umareru"
+			],
+			"kr": [
+				"태어나다",
+				"taeonada"
+			],
+			"ru": [
+				"Родиться",
+				"Rodit'sya"
+			]
+		},
+		"5de00aaf762e4a93aa0049b4107b1b28": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Dirigir"
+			],
+			"fr": [
+				"Diriger"
+			],
+			"en": [
+				"To direct"
+			],
+			"cn": [
+				"领导",
+				"ling dao"
+			],
+			"de": [
+				"Leiten"
+			],
+			"jp": [
+				"指導する",
+				"shidou suru"
+			],
+			"kr": [
+				"지도하다",
+				"jidohada"
+			],
+			"ru": [
+				"Руководить",
+				"Rukovodit'"
+			]
+		},
+		"e0f68383a8c34b048b56519ad3437e42": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Correr"
+			],
+			"fr": [
+				"Courir"
+			],
+			"en": [
+				"To run"
+			],
+			"cn": [
+				"跑",
+				"pao"
+			],
+			"de": [
+				"Laufen"
+			],
+			"jp": [
+				"走る",
+				"hashiru"
+			],
+			"kr": [
+				"달리다",
+				"dallida"
+			],
+			"ru": [
+				"Бежать",
+				"Bezhat'"
+			]
+		},
+		"61193577b7d24e9587d20ddd08368145": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Utilizar"
+			],
+			"fr": [
+				"Utiliser"
+			],
+			"en": [
+				"To use"
+			],
+			"cn": [
+				"使用",
+				"shi yong"
+			],
+			"de": [
+				"Benutzen"
+			],
+			"jp": [
+				"使う",
+				"tsukau"
+			],
+			"kr": [
+				"사용하다",
+				"sayonghada"
+			],
+			"ru": [
+				"Использовать",
+				"Ispol'zovat'"
+			]
+		},
+		"20e9d01d4b70441384cadfaaa7a684ee": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Pagar"
+			],
+			"fr": [
+				"Payer"
+			],
+			"en": [
+				"To pay"
+			],
+			"cn": [
+				"支付",
+				"zhi fu"
+			],
+			"de": [
+				"Bezahlen"
+			],
+			"jp": [
+				"支払う",
+				"shiharau"
+			],
+			"kr": [
+				"지불하다",
+				"jibulhada"
+			],
+			"ru": [
+				"Платить",
+				"Platit'"
+			]
+		},
+		"a99acaf7c472423986df7283dfbded98": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Ayudar"
+			],
+			"fr": [
+				"Aider"
+			],
+			"en": [
+				"To help"
+			],
+			"cn": [
+				"帮助",
+				"bang zhu"
+			],
+			"de": [
+				"Helfen"
+			],
+			"jp": [
+				"助ける",
+				"tasukeru"
+			],
+			"kr": [
+				"도와주다",
+				"dowajuda"
+			],
+			"ru": [
+				"Помогать",
+				"Pomogat'"
+			]
+		},
+		"f503ec7362f643299c61ea5b21766070": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Gustar"
+			],
+			"fr": [
+				"Aimer"
+			],
+			"en": [
+				"To like"
+			],
+			"cn": [
+				"喜欢",
+				"xi huan"
+			],
+			"de": [
+				"Mögen"
+			],
+			"jp": [
+				"好き",
+				"suki"
+			],
+			"kr": [
+				"좋아하다",
+				"joahada"
+			],
+			"ru": [
+				"Нравиться",
+				"Nravitsya"
+			]
+		},
+		"ad49dd6b902d408ebb46ab58b8d93191": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Jugar"
+			],
+			"fr": [
+				"Jouer"
+			],
+			"en": [
+				"To play"
+			],
+			"cn": [
+				"玩",
+				"wan"
+			],
+			"de": [
+				"Spielen"
+			],
+			"jp": [
+				"遊ぶ",
+				"asobu"
+			],
+			"kr": [
+				"놀다",
+				"nolda"
+			],
+			"ru": [
+				"Играть",
+				"Igrat'"
+			]
+		},
+		"827787d2faba4edfbad18ba136eb07ea": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Escuchar"
+			],
+			"fr": [
+				"Écouter"
+			],
+			"en": [
+				"To listen"
+			],
+			"cn": [
+				"听",
+				"ting"
+			],
+			"de": [
+				"Zuhören"
+			],
+			"jp": [
+				"聞く",
+				"kiku"
+			],
+			"kr": [
+				"듣다",
+				"deutda"
+			],
+			"ru": [
+				"Слушать",
+				"Slushat'"
+			]
+		},
+		"63809ee779a74686adcba7d4750e422b": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Cumplir"
+			],
+			"fr": [
+				"Accomplir"
+			],
+			"en": [
+				"To fulfill",
+				"To accomplish"
+			],
+			"cn": [
+				"完成",
+				"wan cheng"
+			],
+			"de": [
+				"Erfüllen"
+			],
+			"jp": [
+				"果たす",
+				"hatasu"
+			],
+			"kr": [
+				"완수하다",
+				"wansuhada"
+			],
+			"ru": [
+				"Выполнить",
+				"Vypolnit'"
+			]
+		},
+		"8ade3796c7bd4bac9f466fac5a328d44": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Ofrecer"
+			],
+			"fr": [
+				"Offrir"
+			],
+			"en": [
+				"To offer"
+			],
+			"cn": [
+				"提供",
+				"ti gong"
+			],
+			"de": [
+				"Anbieten"
+			],
+			"jp": [
+				"提供する",
+				"teikyou suru"
+			],
+			"kr": [
+				"제공하다",
+				"jeonghada"
+			],
+			"ru": [
+				"Предлагать",
+				"Predlagat'"
+			]
+		},
+		"80966fecd0604af1be92af2cd26ec3db": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Descubrir"
+			],
+			"fr": [
+				"Découvrir"
+			],
+			"en": [
+				"To discover"
+			],
+			"cn": [
+				"发现",
+				"fa xian"
+			],
+			"de": [
+				"Entdecken"
+			],
+			"jp": [
+				"発見する",
+				"hakken suru"
+			],
+			"kr": [
+				"발견하다",
+				"balgyeonhada"
+			],
+			"ru": [
+				"Обнаружить",
+				"Obnaruzhit'"
+			]
+		},
+		"be7c34db0db0447fb3f63d15a0b1525f": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Levantar"
+			],
+			"fr": [
+				"Lever"
+			],
+			"en": [
+				"To lift",
+				"To raise"
+			],
+			"cn": [
+				"举起",
+				"ju qi"
+			],
+			"de": [
+				"Anheben"
+			],
+			"jp": [
+				"持ち上げる",
+				"mochiageru"
+			],
+			"kr": [
+				"들다",
+				"deulda"
+			],
+			"ru": [
+				"Поднимать",
+				"Podnimat'"
+			]
+		},
+		"3fb3482f0b9f4db2aa6ec5a3ad37c3a7": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Intentar"
+			],
+			"fr": [
+				"Essayer"
+			],
+			"en": [
+				"To try"
+			],
+			"cn": [
+				"尝试",
+				"chang shi"
+			],
+			"de": [
+				"Versuchen"
+			],
+			"jp": [
+				"試みる",
+				"kokoromiru"
+			],
+			"kr": [
+				"시도하다",
+				"sidohada"
+			],
+			"ru": [
+				"Пробовать",
+				"Probovat'"
+			]
+		},
+		"ab6cf43564554b79bcdbec2242b916a8": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Usar"
+			],
+			"fr": [
+				"Utiliser"
+			],
+			"en": [
+				"To use"
+			],
+			"cn": [
+				"使用",
+				"shi yong"
+			],
+			"de": [
+				"Benutzen"
+			],
+			"jp": [
+				"使う",
+				"tsukau"
+			],
+			"kr": [
+				"사용하다",
+				"sayonghada"
+			],
+			"ru": [
+				"Использовать",
+				"Ispol'zovat'"
+			]
+		},
+		"c25f135f2e7f42d3a24b5db9c5c70205": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Olvidar"
+			],
+			"fr": [
+				"Oublier"
+			],
+			"en": [
+				"To forget"
+			],
+			"cn": [
+				"忘记",
+				"wang ji"
+			],
+			"de": [
+				"Vergessen"
+			],
+			"jp": [
+				"忘れる",
+				"wasureru"
+			],
+			"kr": [
+				"잊다",
+				"ijda"
+			],
+			"ru": [
+				"Забывать",
+				"Zabyvat'"
+			]
+		},
+		"2c08bb6c12b3420383bd1e8dc565fbb8": {
+			"importance": {
+				"default": 0.5
+			},
+			"es": [
+				"Enseñar"
+			],
+			"fr": [
+				"Enseigner"
+			],
+			"en": [
+				"To teach"
+			],
+			"cn": [
+				"教",
+				"jiao"
+			],
+			"de": [
+				"Lehren"
+			],
+			"jp": [
+				"教える",
+				"oshieru"
+			],
+			"kr": [
+				"가르치다",
+				"gareuchida"
+			],
+			"ru": [
+				"Учить",
+				"Uchit'"
+			]
+		}
+	}
 }
