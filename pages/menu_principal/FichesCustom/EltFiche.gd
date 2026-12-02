@@ -29,10 +29,8 @@ func _on_col_2_ready() -> void:
 
 
 func _on_bt_edit_ready() -> void:
-	if readonly:
-		$Elt/Bts/Bt_edit.visible = false;
+	$Elt/Bts/Bt_edit.visible = false;
 
 
 func _on_bt_supr_ready() -> void:
-	if readonly:
-		$Elt/Bts/Bt_supr.visible = false;
+	$Elt/Bts/Bt_supr.visible = false;

@@ -57,6 +57,8 @@ func next_stage_quiz() -> void:
 #
 func init_quiz_display() -> void:
 	#
+	Global.current_quiz_question_start_ms = Time.get_ticks_msec();
+	#
 	var txt_src: String = "; ".join(PackedStringArray(Global.quiz_all_elements[Global.current_quiz_element][Global.current_lang_src]));
 	var txt_dst: String = "; ".join(PackedStringArray(Global.quiz_all_elements[Global.current_quiz_element][Global.current_lang_dst]));
 	#
@@ -90,18 +92,21 @@ func _on_bt_stop_quiz_pressed() -> void:
 
 #
 func _on_bt_0_pressed() -> void:
+	Lib.record_current_quiz_answer(0.0, "cards");
 	Global.current_quiz_done_elements[Global.current_quiz_element] = 0;
 	Global.quiz_score += 0.0;
 	next_stage_quiz();
 
 #
 func _on_bt_5_pressed() -> void:
+	Lib.record_current_quiz_answer(0.5, "cards");
 	Global.current_quiz_done_elements[Global.current_quiz_element] = 0.5;
 	Global.quiz_score += 0.5;
 	next_stage_quiz();
 
 #
 func _on_bt_10_pressed() -> void:
+	Lib.record_current_quiz_answer(1.0, "cards");
 	Global.current_quiz_done_elements[Global.current_quiz_element] = 1.0;
 	Global.quiz_score += 1.0;
 	next_stage_quiz();
@@ -115,3 +120,7 @@ func _on_bt_start_quiz_pressed():
 	#
 	%Card1.pressed.connect(next_stage_quiz);
 	%Card2.pressed.connect(next_stage_quiz);
+
+
+func _exit_tree() -> void:
+	Tracking.flush();

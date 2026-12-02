@@ -11,16 +11,19 @@ func _ready() -> void:
 		var fiche_path_: String = Global.ouverture_fiche;
 		Global.ouverture_fiche = "";
 		#
+		fiche_path = fiche_path_;
 		Lib.charge_fiche(fiche_path_);
 		var data: Dictionary = Global.loaded_fiches[fiche_path_];
 		#
-		%Titre.text = "Fiche : "+data["name"][Global.current_lang_src];
+		%Titre.text = "Fiche : " + Lib.get_fiche_nom(fiche_path_);
 		#
 		var elements: Dictionary = data["elements"];
 		for element_id in elements.keys():
 			var elt: Dictionary = elements[element_id];
-			var wds1: Array = elt[Global.current_lang_src];
-			var wds2: Array = elt[Global.current_lang_dst];
+			var wds1: Array = elt.get(Global.current_lang_src, []);
+			var wds2: Array = elt.get(Global.current_lang_dst, []);
+			if wds1.is_empty() and wds2.is_empty():
+				continue;
 			#
 			var eltfiche: EltFiche = elt_node.instantiate();
 			eltfiche.words_1 = wds1;
@@ -30,6 +33,14 @@ func _ready() -> void:
 		#
 		if readonly:
 			%Bt_modif.visible = false;
+		else:
+			%Bt_modif.pressed.connect(_on_bt_modif_pressed);
+
+
+func _on_bt_modif_pressed() -> void:
+	Global.ouverture_fiche = fiche_path;
+	Global.ouverture_fiche_readonly = false;
+	get_tree().change_scene_to_file("res://pages/menu_principal/FichesCustom/EditFiche.tscn");
 
 
 func _on_bt_retour_pressed() -> void:

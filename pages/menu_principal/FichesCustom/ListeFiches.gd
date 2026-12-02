@@ -26,12 +26,22 @@ func click_fiche_bt(fp: String, readonly: bool) -> void:
 
 func _ready() -> void:
 	#
-	for fp in Lib.list_files_in_directory(DATA_PATH):
-		if fp.ends_with(".json"):
+	for fp in Lib.get_fiches():
+		if not fp.ends_with(".json"):
+			continue;
+		#
+		var langs: Array[String] = Lib.get_fiche_langs(fp);
+		#
+		if (Global.current_lang_src in langs) and (Global.current_lang_dst in langs):
 			#
-			var langs: Array[String] = Lib.get_fiche_langs(fp);
-			#
-			if (Global.current_lang_src in langs) and (Global.current_lang_dst in langs):
-				#
-				add_fiche_button(Lib.get_fiche_nom(fp), fp, true);
+			var readonly: bool = not Lib.is_custom_fiche(fp);
+			var label: String = Lib.get_fiche_nom(fp);
+			if not readonly:
+				label += " (perso)";
+			add_fiche_button(label, fp, readonly);
+
+func _on_bt_nouvelle_fiche_pressed() -> void:
+	Global.ouverture_fiche = "";
+	Global.ouverture_fiche_readonly = false;
+	get_tree().change_scene_to_file("res://pages/menu_principal/FichesCustom/EditFiche.tscn");
 

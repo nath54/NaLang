@@ -9,6 +9,7 @@ func _ready():
 
 
 func _on_bt_quitter_pressed() -> void:
+	Tracking.flush();
 	get_tree().quit();
 
 

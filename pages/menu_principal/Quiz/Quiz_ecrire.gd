@@ -74,6 +74,8 @@ func next_stage_quiz() -> void:
 		# Affichage du score
 		%Label_Score.text = "Score : %.1f" % [score];
 		Global.quiz_score += score;
+		Global.current_quiz_done_elements[Global.current_quiz_element] = score;
+		Lib.record_current_quiz_answer(score, "input");
 	#
 	elif current_quiz_state == 2:
 		if init_quiz_turn():
@@ -83,6 +85,8 @@ func next_stage_quiz() -> void:
 
 #
 func init_quiz_display() -> void:
+	#
+	Global.current_quiz_question_start_ms = Time.get_ticks_msec();
 	#
 	var txt_src: String = "; ".join(PackedStringArray(Global.quiz_all_elements[Global.current_quiz_element][Global.current_lang_src]));
 	var txt_dst: String = "; ".join(PackedStringArray(Global.quiz_all_elements[Global.current_quiz_element][Global.current_lang_dst]));
@@ -132,5 +136,9 @@ func _on_bt_next_question_pressed():
 func _input(event):
 	if Input.is_action_just_pressed("Quiz_Input_Validate") and current_quiz_state in [1, 2]:
 		next_stage_quiz();
+
+
+func _exit_tree() -> void:
+	Tracking.flush();
 
 

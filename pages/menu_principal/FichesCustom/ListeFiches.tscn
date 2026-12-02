@@ -81,7 +81,6 @@ theme_override_constants/separation = 15
 [node name="Button" type="Button" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer/Fiche+"]
 custom_minimum_size = Vector2(45, 45)
 layout_mode = 2
-disabled = true
 text = "+"
 
 [node name="Label" type="Label" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer/Fiche+"]
@@ -127,3 +126,4 @@ size_flags_vertical = 3
 theme_override_constants/separation = 25
 
 [connection signal="pressed" from="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour" to="." method="_on_bt_retour_pressed"]
+[connection signal="pressed" from="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer/Fiche+/Button" to="." method="_on_bt_nouvelle_fiche_pressed"]

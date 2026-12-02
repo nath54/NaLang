@@ -1,0 +1,263 @@
+[gd_scene load_steps=3 format=3 uid="uid://7edrq3ox7gqt"]
+
+[ext_resource type="Script" path="res://pages/menu_principal/FichesCustom/EditFiche.gd" id="1_edit"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_popup"]
+bg_color = Color(0.701961, 0.705882, 0.909804, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[node name="EditFiche" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_edit")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Container" type="VBoxContainer" parent="CenterContainer"]
+custom_minimum_size = Vector2(600, 900)
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="HSeparator" type="HSeparator" parent="CenterContainer/Container"]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+
+[node name="Header" type="HBoxContainer" parent="CenterContainer/Container"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Bt_Retour" type="Button" parent="CenterContainer/Container/Header"]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+text = "Retour"
+
+[node name="Bt_Delete" type="Button" parent="CenterContainer/Container/Header"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+text = "Supprimer"
+
+[node name="Vide" type="Control" parent="CenterContainer/Container/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Bt_Save" type="Button" parent="CenterContainer/Container/Header"]
+custom_minimum_size = Vector2(130, 40)
+layout_mode = 2
+text = "Enregistrer"
+
+[node name="Titre" type="Label" parent="CenterContainer/Container"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "Nouvelle fiche"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="CenterContainer/Container"]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+
+[node name="Form" type="VBoxContainer" parent="CenterContainer/Container"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="NameRow" type="HBoxContainer" parent="CenterContainer/Container/Form"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="CenterContainer/Container/Form/NameRow"]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+text = "Nom"
+
+[node name="Nom" type="LineEdit" parent="CenterContainer/Container/Form/NameRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Nom de la fiche"
+
+[node name="Cols" type="HBoxContainer" parent="CenterContainer/Container/Form"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ColSrc" type="VBoxContainer" parent="CenterContainer/Container/Form/Cols"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 5
+
+[node name="Bt_LangSrc" type="TextureButton" parent="CenterContainer/Container/Form/Cols/ColSrc"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+tooltip_text = "Changer la langue"
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="LangSrcLabel" type="Label" parent="CenterContainer/Container/Form/Cols/ColSrc"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Langue 1"
+horizontal_alignment = 1
+
+[node name="ColDst" type="VBoxContainer" parent="CenterContainer/Container/Form/Cols"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 5
+
+[node name="Bt_LangDst" type="TextureButton" parent="CenterContainer/Container/Form/Cols/ColDst"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+tooltip_text = "Changer la langue"
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="LangDstLabel" type="Label" parent="CenterContainer/Container/Form/Cols/ColDst"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Langue 2"
+horizontal_alignment = 1
+
+[node name="Vide" type="Control" parent="CenterContainer/Container/Form/Cols"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+
+[node name="SyntaxHint" type="Label" parent="CenterContainer/Container/Form"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.25, 0.25, 0.25, 1)
+theme_override_font_sizes/font_size = 14
+text = "Plusieurs mots / expressions : séparez-les par « ; » (exemple : bonjour ; salut)."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CenterContainer/Container/Form"]
+layout_mode = 2
+size_flags_vertical = 3
+follow_focus = true
+
+[node name="Rows" type="VBoxContainer" parent="CenterContainer/Container/Form/ScrollContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Bt_AddRow" type="Button" parent="CenterContainer/Container/Form"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Ajouter un mot"
+
+[node name="Error" type="Label" parent="CenterContainer/Container"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.25, 0.25, 1)
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PopUp_Select_Language" type="CenterContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Control" type="Control" parent="PopUp_Select_Language"]
+custom_minimum_size = Vector2(550, 700)
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="PopUp_Select_Language/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_popup")
+
+[node name="MarginContainer" type="MarginContainer" parent="PopUp_Select_Language/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PopUp_Select_Language/Control/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 25
+
+[node name="Label" type="Label" parent="PopUp_Select_Language/Control/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Sélectionner une langue :"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="PopUp_Select_Language/Control/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="PopUp_Select_Language/Control/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Lang_Selection_Items" type="VBoxContainer" parent="PopUp_Select_Language/Control/MarginContainer/VBoxContainer/ScrollContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 15
+
+[node name="Bt_CancelLang" type="Button" parent="PopUp_Select_Language/Control/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Annuler"
+
+[node name="ConfirmDelete" type="ConfirmationDialog" parent="."]
+unique_name_in_owner = true
+title = "Supprimer la fiche"
+ok_button_text = "Supprimer"
+dialog_text = "Supprimer définitivement cette fiche et son historique ?"
+
+[connection signal="pressed" from="CenterContainer/Container/Header/Bt_Retour" to="." method="_on_bt_retour_pressed"]
+[connection signal="pressed" from="CenterContainer/Container/Header/Bt_Delete" to="." method="_on_bt_delete_pressed"]
+[connection signal="pressed" from="CenterContainer/Container/Header/Bt_Save" to="." method="_on_bt_save_pressed"]
+[connection signal="pressed" from="CenterContainer/Container/Form/Cols/ColSrc/Bt_LangSrc" to="." method="_on_bt_lang_src_pressed"]
+[connection signal="pressed" from="CenterContainer/Container/Form/Cols/ColDst/Bt_LangDst" to="." method="_on_bt_lang_dst_pressed"]
+[connection signal="pressed" from="CenterContainer/Container/Form/Bt_AddRow" to="." method="_on_bt_add_row_pressed"]
+[connection signal="pressed" from="PopUp_Select_Language/Control/MarginContainer/VBoxContainer/Bt_CancelLang" to="." method="_on_bt_cancel_lang_pressed"]
+[connection signal="confirmed" from="ConfirmDelete" to="." method="_on_delete_confirmed"]

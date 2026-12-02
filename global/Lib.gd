@@ -1,5 +1,8 @@
 extends Node
 
+# Poids minimal pour éviter les divisions par zéro dans la sélection
+const QUIZ_WEIGHT_EPSILON: float = 0.0001;
+
 # Liste les fichiers et dossiers qui sont dans au path demandé
 func list_files_in_directory(path: String) -> Array[String]:
 	var dir_elts: Array[String] = [];
@@ -63,9 +66,13 @@ func _normalize_fiche(fiche: Dictionary) -> void:
 	#
 	fiche["elements"] = elements;
 
-# Réupère la liste des chemins des fiches
+# Récupère la liste des chemins des fiches (officielles + utilisateur)
 func get_fiches() -> Array[String]:
-	return list_files_in_directory(Global.dir_fiches)+list_files_in_directory(Global.dir_custom_fiches);
+	var result: Array[String] = [];
+	for path in list_files_in_directory(Global.dir_fiches) + list_files_in_directory(Global.dir_custom_fiches):
+		if path.ends_with(".json"):
+			result.append(path);
+	return result;
 
 # Réupère la liste des chemins des fiches disponibles pour le couple de langue sélectionné
 func get_fiches_availables_for_theses_langs() -> Array[String]:
@@ -116,6 +123,63 @@ func get_fiche_id(fiche_path: String) -> String:
 		return str(fiche["id"]);
 	return fiche_path;
 
+# Vrai si la fiche est une fiche utilisateur (dans user://custom_fiches/)
+func is_custom_fiche(path: String) -> bool:
+	return path.begins_with(Global.dir_custom_fiches);
+
+# Oublie une fiche du cache (après modification/suppression)
+func forget_fiche(path: String) -> void:
+	Global.loaded_fiches.erase(path);
+
+# Génère un UUID (32 caractères hexadécimaux)
+func generate_uuid() -> String:
+	var crypto := Crypto.new();
+	var bytes: PackedByteArray = crypto.generate_random_bytes(16);
+	var hex := "";
+	for b in bytes:
+		hex += "%02x" % b;
+	return hex;
+
+# Génère un identifiant de fiche lisible et unique
+func make_sheet_id(title: String) -> String:
+	var slug := "";
+	for c in title.to_lower():
+		var code: int = c.unicode_at(0);
+		if (code >= 97 and code <= 122) or (code >= 48 and code <= 57):
+			slug += c;
+		elif code == 32 or code == 45 or code == 95:
+			if not slug.ends_with("_"):
+				slug += "_";
+	while slug.ends_with("_"):
+		slug = slug.substr(0, slug.length() - 1);
+	if slug.is_empty():
+		slug = "fiche";
+	var id := "%s_%s" % [slug, generate_uuid().substr(0, 6)];
+	while FileAccess.file_exists(Global.dir_custom_fiches + id + ".json"):
+		id = "%s_%s" % [slug, generate_uuid().substr(0, 6)];
+	return id;
+
+# Écrit un dictionnaire au format JSON
+func save_json_file(path: String, data: Dictionary) -> int:
+	var dir_path := path.get_base_dir();
+	if not DirAccess.dir_exists_absolute(dir_path):
+		var err := DirAccess.make_dir_recursive_absolute(dir_path);
+		if err != OK:
+			return err;
+	var f := FileAccess.open(path, FileAccess.WRITE);
+	if f == null:
+		return FileAccess.get_open_error();
+	f.store_string(JSON.stringify(data, "\t", false, true));
+	f.close();
+	return OK;
+
+# Supprime une fiche utilisateur
+func delete_custom_fiche(path: String) -> bool:
+	if not is_custom_fiche(path):
+		return false;
+	forget_fiche(path);
+	return DirAccess.remove_absolute(path) == OK;
+
 # Clé globale d'un élément : "<id de fiche>:<id d'élément>"
 func get_element_key(fiche_id: String, element_id: String) -> String:
 	return "%s:%s" % [fiche_id, element_id];
@@ -141,6 +205,75 @@ func get_element_importance(element: Dictionary, lang: String) -> float:
 		return float(importance);
 	#
 	return Global.DEFAULT_IMPORTANCE;
+
+# Renvoie [src, dst] selon le sens de la question courante
+func get_current_quiz_pair() -> Array[String]:
+	var pair: Array[String] = [];
+	if Global.current_quiz_question_sens == Global.QUIZ_SENS_DST_SRC:
+		pair.append(Global.current_lang_dst);
+		pair.append(Global.current_lang_src);
+	else:
+		pair.append(Global.current_lang_src);
+		pair.append(Global.current_lang_dst);
+	return pair;
+
+# Enregistre la réponse courante dans l'historique et l'état
+func record_current_quiz_answer(score_value: float, quiz_type: String) -> void:
+	var ref: Dictionary = Global.quiz_all_element_refs.get(Global.current_quiz_element, {});
+	if ref.is_empty():
+		return;
+	var pair: Array[String] = get_current_quiz_pair();
+	var elapsed_ms: int = 0;
+	if Global.current_quiz_question_start_ms > 0:
+		elapsed_ms = Time.get_ticks_msec() - Global.current_quiz_question_start_ms;
+	Tracking.record_answer(
+		ref["sheet"],
+		ref["element"],
+		pair[0],
+		pair[1],
+		quiz_type,
+		clampf(score_value, 0.0, 1.0),
+		elapsed_ms
+	);
+
+# Poids d'un élément pour la sélection de la prochaine question.
+# Plus l'importance est haute et plus la connaissance est basse, plus le poids est grand.
+func get_quiz_weight(element_key: String) -> float:
+	var ref: Dictionary = Global.quiz_all_element_refs.get(element_key, {});
+	if ref.is_empty() or not Global.quiz_all_elements.has(element_key):
+		return 1.0;
+	var pair: Array[String] = get_current_quiz_pair();
+	var element: Dictionary = Global.quiz_all_elements[element_key];
+	var importance: float = get_element_importance(element, pair[1]);
+	var knowledge: float = Tracking.get_score(ref["sheet"], ref["element"], pair[0], pair[1]);
+	var selection: Dictionary = Tracking.get_config()["selection"];
+	var alpha: float = float(selection.get("alpha", 1.0));
+	var beta: float = float(selection.get("beta", 1.0));
+	var explore: float = float(selection.get("explore", 0.1));
+	var weight: float = pow(maxf(importance, QUIZ_WEIGHT_EPSILON), alpha);
+	weight *= pow(maxf(1.0 - knowledge, QUIZ_WEIGHT_EPSILON), beta);
+	weight *= 1.0 + explore * Global.rng.randf();
+	return maxf(weight, QUIZ_WEIGHT_EPSILON);
+
+# Tirage pondéré sans remise
+func _weighted_pick(keys: Array) -> String:
+	if keys.is_empty():
+		return "";
+	var total: float = 0.0;
+	var weights: Array[float] = [];
+	for key in keys:
+		var weight: float = get_quiz_weight(str(key));
+		weights.append(weight);
+		total += weight;
+	if total <= 0.0:
+		return str(keys[Global.rng.randi_range(0, keys.size() - 1)]);
+	var r: float = Global.rng.randf() * total;
+	var acc: float = 0.0;
+	for i in range(keys.size()):
+		acc += weights[i];
+		if r <= acc:
+			return str(keys[i]);
+	return str(keys[keys.size() - 1]);
 
 # Retourne true si la discussion a bien été chargée
 func charge_discussion(path: String) -> bool:
@@ -483,16 +616,13 @@ func traite_txt(str: String) -> String:
 # Pas d'élément suivant si retourne ""
 func select_quiz_next_question() -> String:
 	if Global.current_quiz_allow_repetitions:
-		var keys: Array = Global.quiz_all_elements.keys();
-		if keys.is_empty():
-			return "";
-		return keys[Global.rng.randi_range(0, keys.size() - 1)];
+		return _weighted_pick(Global.quiz_all_elements.keys());
 	else:
 		if Global.current_quiz_availables_elements.is_empty():
 			return "";
 		#
-		var idx: int = Global.rng.randi_range(0, Global.current_quiz_availables_elements.size() - 1);
-		var element_key: String = Global.current_quiz_availables_elements.pop_at(idx);
+		var element_key: String = _weighted_pick(Global.current_quiz_availables_elements);
+		Global.current_quiz_availables_elements.erase(element_key);
 		#
 		return element_key;
 
@@ -500,11 +630,25 @@ func select_quiz_next_question() -> String:
 func init_quiz_variables() -> void:
 	# On va charger tous les éléments de toutes les fiches sélectionnées
 	Global.quiz_all_elements = {};
+	Global.quiz_all_element_refs = {};
 	for fp in Global.quiz_selected_fiches:
 		var fiche_id: String = get_fiche_id(fp);
 		var elements: Dictionary = get_fiche_elements(fp);
 		for element_id in elements.keys():
-			Global.quiz_all_elements[get_element_key(fiche_id, element_id)] = elements[element_id];
+			var element: Dictionary = elements[element_id];
+			# On ignore les éléments qui n'ont pas les deux langues du quiz.
+			if not element.has(Global.current_lang_src) or not element.has(Global.current_lang_dst):
+				continue;
+			var src_words: Array = element[Global.current_lang_src];
+			var dst_words: Array = element[Global.current_lang_dst];
+			if src_words.is_empty() or dst_words.is_empty():
+				continue;
+			var element_key: String = get_element_key(fiche_id, element_id);
+			Global.quiz_all_elements[element_key] = element;
+			Global.quiz_all_element_refs[element_key] = {
+				"sheet": fiche_id,
+				"element": element_id,
+			};
 	#
 	if not Global.current_quiz_allow_repetitions:
 		Global.current_quiz_availables_elements = [];

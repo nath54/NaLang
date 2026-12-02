@@ -3,9 +3,12 @@ extends Control
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
+	Tracking.flush();
 	%Label_Score.text = "Score : %1.1f / %d" % [Global.quiz_score, Global.quiz_nb_current_questions];
 	#
-	var ratio: float = Global.quiz_score / float(Global.quiz_nb_current_questions);
+	var ratio: float = 0.0;
+	if Global.quiz_nb_current_questions > 0:
+		ratio = Global.quiz_score / float(Global.quiz_nb_current_questions);
 	#
 	if ratio >= 1.0:
 		%Label_Commentaire.text = "Score parfait, Bravo !";

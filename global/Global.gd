@@ -39,6 +39,8 @@ var current_quiz_question_sens: int = QUIZ_SENS_SRC_DST;
 var current_quiz_allow_repetitions: bool = false;
 var current_quiz_done_elements: Dictionary = {}; # element key -> score
 var current_quiz_availables_elements: Array[String] = [];
+var quiz_all_element_refs: Dictionary = {}; # element key -> {"sheet": ..., "element": ...}
+var current_quiz_question_start_ms: int = 0;
 
 # Charger ici les fiches
 const MAX_LOADED_FICHES: int = 100;
@@ -69,3 +71,8 @@ const LANGUAGES_NAMES: Dictionary = {
 	# "ru": "Russe",
 	"kr": "Coréen"
 };
+
+# Crée le dossier des fiches utilisateur au démarrage
+func _ready() -> void:
+	if not DirAccess.dir_exists_absolute(dir_custom_fiches):
+		DirAccess.make_dir_recursive_absolute(dir_custom_fiches);
