@@ -9,6 +9,7 @@ var editing_path: String = "";
 var editing_sheet_id: String = "";
 var original_langs: Array[String] = [];
 var original_names: Dictionary = {};
+var title_lang: String = "";
 
 var col_lang_src: String = "";
 var col_lang_dst: String = "";
@@ -107,21 +108,35 @@ func _on_lang_selected(lang: String) -> void:
 # ---------------------------------------------------------------------------
 
 func _load_existing(path: String) -> void:
-	Lib.charge_fiche(path);
+	if not Lib.charge_fiche(path):
+		_update_error("Impossible de charger la fiche.");
+		_add_row(Lib.generate_uuid(), {});
+		return;
+	#
 	var data: Dictionary = Global.loaded_fiches[path];
 	editing_sheet_id = str(data.get("id", ""));
-
+	#
 	original_langs = [];
-	original_langs.assign(data.get("langs", []));
-	original_names = data.get("name", {}).duplicate(true);
+	var raw_langs: Variant = data.get("langs", []);
+	if typeof(raw_langs) == TYPE_ARRAY:
+		for lang in raw_langs:
+			original_langs.append(str(lang));
+	#
+	original_names = {};
+	var raw_names: Variant = data.get("name", {});
+	if typeof(raw_names) == TYPE_DICTIONARY:
+		original_names = raw_names.duplicate(true);
 
 	var title: String = "";
 	if original_names.has(col_lang_src):
 		title = str(original_names[col_lang_src]);
+		title_lang = col_lang_src;
 	elif original_names.has(col_lang_dst):
 		title = str(original_names[col_lang_dst]);
+		title_lang = col_lang_dst;
 	elif not original_names.is_empty():
 		title = str(original_names.values()[0]);
+		title_lang = str(original_names.keys()[0]);
 	%Nom.text = title;
 
 	var elements: Dictionary = data.get("elements", {});
@@ -289,8 +304,21 @@ func _build_sheet_data() -> Dictionary:
 		langs.append(col_lang_dst);
 
 	var names: Dictionary = {};
-	for lang in langs:
-		names[lang] = title;
+	if editing_path.is_empty():
+		# Nouvelle fiche : le titre saisi s'applique à toutes les langues.
+		for lang in langs:
+			names[lang] = title;
+	else:
+		# Fiche existante : on conserve les noms déjà définis par langue
+		# et on ne met à jour que la langue dont le titre est affiché.
+		names = original_names.duplicate(true);
+		var name_lang: String = title_lang;
+		if name_lang.is_empty() or not name_lang in langs:
+			name_lang = col_lang_src;
+		names[name_lang] = title;
+		for lang in langs:
+			if not names.has(lang):
+				names[lang] = title;
 
 	var sheet_id: String = editing_sheet_id;
 	var path: String = editing_path;
