@@ -60,6 +60,12 @@ var current_quiz_availables_elements: Array[String] = [];
 var quiz_all_element_refs: Dictionary = {}; # element key -> {"sheet": ..., "element": ...}
 var current_quiz_question_start_ms: int = 0;
 
+# Exercice de cours en cours (écran ExerciceSession)
+var exercise_lesson_id: String = "";
+var exercise_course_path: String = "";
+var exercise_title: String = "";
+var course_return_path: String = "";
+
 # Charger ici les fiches
 const MAX_LOADED_FICHES: int = 100;
 var loaded_fiches: Dictionary = {}; # "path" -> fiche dict

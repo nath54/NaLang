@@ -8,10 +8,15 @@ var current_file: String = "";
 
 #
 func _ready():
+	if not Global.course_return_path.is_empty():
+		current_file = Global.course_return_path;
+		Global.course_return_path = "";
+	#
 	%Bt_Explorer.text = tr("Explorer");
 	%Bt_Roadmap.text = tr("Roadmap");
 	%Bt_Explorer.pressed.connect(_show_explorer);
 	%Bt_Roadmap.pressed.connect(_show_roadmap);
+	%Bt_Entrainer.pressed.connect(_on_bt_entrainer_pressed);
 	update_display();
 	_build_roadmap();
 
@@ -155,7 +160,9 @@ func update_display() -> void:
 		%TextContent.text = Lib.load_text_file(current_file);
 		%TextContent.visible = true;
 		%TextContent.scroll_to_line(0);
+		_update_train_button(current_file);
 	else:
+		_update_train_button("");
 		# On construit le dossier des cours pour la paire de langues courante.
 		var dir_path: String = "res://data/cours/".path_join(Global.current_lang_src + "_" + Global.current_lang_dst);
 		for part in current_path:
@@ -203,6 +210,47 @@ func update_display() -> void:
 				%Directories_Files_Listing.add_child(bt);
 		%Directories_Files_Listing.visible = true;
 
+
+func _update_train_button(course_path: String) -> void:
+	%Bt_Entrainer.visible = false;
+	Global.exercise_lesson_id = "";
+	Global.exercise_course_path = "";
+	Global.exercise_title = "";
+	#
+	if course_path.is_empty():
+		return;
+	#
+	var curriculum: Dictionary = Lib.load_curriculum(Global.current_lang_src, Global.current_lang_dst);
+	if curriculum.is_empty():
+		return;
+	#
+	var lesson: Dictionary = Lib.find_lesson_by_course(
+		curriculum,
+		course_path,
+		Global.current_lang_src,
+		Global.current_lang_dst
+	);
+	if lesson.is_empty():
+		return;
+	#
+	var exercise_data: Dictionary = Lib.load_exercise_data(
+		lesson,
+		Global.current_lang_src,
+		Global.current_lang_dst
+	);
+	if exercise_data.is_empty():
+		return;
+	#
+	%Bt_Entrainer.visible = true;
+	Global.exercise_lesson_id = str(lesson.get("id", ""));
+	Global.exercise_course_path = course_path;
+	Global.exercise_title = str(lesson.get("title", ""));
+	%Bt_Entrainer.text = tr("Practice");
+
+func _on_bt_entrainer_pressed() -> void:
+	if Global.exercise_lesson_id.is_empty():
+		return;
+	get_tree().change_scene_to_file("res://pages/menu_principal/Exercices/ExerciceSession.tscn");
 
 #
 func _on_bt_retour_pressed() -> void:
