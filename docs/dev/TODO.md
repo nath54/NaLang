@@ -97,9 +97,10 @@
 - [x] Nettoyer `project.godot` : suppression de `run/image="res://bh.png"` (fichier inexistant),
       de `run/description` et `run/name` (« Aprender Español »), correction des fautes dans
       `config/description`.
-- [x] Réécrire `README.md` : fonctionnalités, langues réellement proposées, prérequis,
+- [x] Réécrire `README.md` en anglais : fonctionnalités, langues proposées, prérequis,
       commandes de lancement, structure, format des fiches v2, suivi de progression, outils,
-      crédits.
+      localisation, contribution et crédits.
+- [x] Ajouter un fichier `LICENSE` avec la licence MIT (Copyright 2026 Nathan Cerisara).
 
 ### 1.10 Vérification statique
 
@@ -109,6 +110,24 @@
 
 > **Non validé** : l'exécution réelle dans Godot n'a pas pu être faite (aucun binaire Godot
 > disponible dans l'environnement de travail). C'est l'objet de la section 2.1.
+
+### 1.11 Localisation et support des langues sources
+
+- [x] Créer `res/i18n/ui.csv` (colonnes `keys`, `fr`, `en`) avec les chaînes d'interface
+      françaises comme clés et leur traduction anglaise.
+- [x] Charger les traductions au runtime dans `Global._load_translations()` via
+      `FileAccess.get_csv_line()`, sans dépendre de l'import Godot.
+- [x] Ajouter `Global.ui_locale` et `Global.set_ui_locale()`, appliquer la locale via
+      `TranslationServer.set_locale()` au démarrage.
+- [x] Persister la langue de l'interface dans `user://settings.json`.
+- [x] Ajouter un sélecteur « Langue de l'interface » (Français / English) dans
+      `Change_Languages_To_Learn.tscn`.
+- [x] Envelopper les chaînes dynamiques des quiz, des fiches et de l'éditeur dans `tr()`.
+- [x] Traduire les noms de langues affichés (`tr(Global.LANGUAGES_NAMES[...])`).
+- [x] Traduire les libellés des `OptionButton` du quiz dans `PrepareQuiz.gd`.
+- [x] Activer la sélection de la langue source (`Bt_Lang1` n'est plus `disabled`).
+- [ ] Vérifier le chargement du CSV et le rendu dans Godot (éditeur + headless).
+- [ ] Auditer les chaînes restantes codées en dur et les placeholders de scènes.
 
 ---
 
@@ -208,34 +227,39 @@ du quiz et la reconstruction du tracking.
 Objectif : l'interface est actuellement entièrement en français, alors que l'application sert
 à apprendre plusieurs langues.
 
-- [ ] Créer `res/i18n/` avec des fichiers CSV de traduction :
-      - [ ] `ui_fr.csv` (référence) ;
-      - [ ] `ui_en.csv` au minimum ;
-      - [ ] éventuellement `ui_es.csv`, `ui_de.csv`.
-- [ ] Déclarer les traductions dans `project.godot` :
-      ```ini
-      [internationalization]
-      locale/translations=PackedStringArray("res://res/i18n/ui_fr.csv", "res://res/i18n/ui_en.csv")
+- [x] Créer `res/i18n/` avec des fichiers CSV de traduction :
+      - [x] `ui.csv` avec les colonnes `fr` et `en` ;
+      - [ ] `ui_es.csv` / `ui_de.csv` (colonnes supplémentaires dans `ui.csv`).
+- [x] Charger les traductions au runtime dans `Global._load_translations()` :
+      ```gdscript
+      var f := FileAccess.open("res://res/i18n/ui.csv", FileAccess.READ);
+      var header := f.get_csv_line(); # ["keys", "fr", "en"]
       ```
-- [ ] Recenser les chaînes en dur :
+      Chaque colonne de locale devient une ressource `Translation` ajoutée via
+      `TranslationServer.add_translation()`. Cela évite de dépendre de l'import CSV de
+      l'éditeur et fonctionne aussi en headless/export.
+- [ ] Vérifier que `res/i18n/ui.csv` est bien inclus dans les exports (mode « toutes les
+      ressources »).
+- [ ] Recenser les chaînes en dur restantes :
       ```bash
       rg -n 'text = "|\.text = "|%Label.*\.text = "' pages global
       ```
-- [ ] Remplacer les chaînes par des clés `tr("...")` dans les scripts et les `.tscn`
-      (les `.tscn` acceptent aussi `text = "KEY"` avec `auto_translate_mode`).
-- [ ] Prioriser les écrans :
+- [x] Remplacer les chaînes dynamiques par des clés `tr("...")` dans les scripts.
+- [ ] Vérifier écran par écran que les textes statiques des `.tscn` sont bien traduits
+      automatiquement par Godot (ou les passer explicitement par `tr()`).
+- [ ] Prioriser les écrans restants :
       - [ ] `MainMenu.tscn` ;
       - [ ] `PrepareQuiz.tscn` / `Quiz_*.tscn` / `Quiz_result.tscn` ;
       - [ ] `FichesCustom/*.tscn` ;
       - [ ] `Parametres/*.tscn` ;
       - [ ] `NotionsImportantes/Cours.tscn` ;
       - [ ] `Discussions/*.tscn`.
-- [ ] Ajouter un sélecteur de langue d'interface (distinct de la paire de langues apprises)
+- [x] Ajouter un sélecteur de langue d'interface (distinct de la paire de langues apprises)
       dans les paramètres.
-- [ ] Persister la locale d'interface dans `user://settings.json`
-      (`"ui_locale": "fr"`).
+- [x] Persister la locale d'interface dans `user://settings.json` (`"ui_locale": "fr"`).
 - [ ] Tester le changement de locale à chaud et vérifier que les textes longs ne débordent pas
       (les libellés allemands/anglais sont souvent plus longs).
+- [ ] Localiser le contenu des cours (les `.txt` sont actuellement en français).
 
 **Critère d'acceptation** : l'application démarre en français par défaut, peut basculer en
 anglais, et aucune chaîne visible ne reste codée en dur dans les écrans prioritaires.
@@ -340,7 +364,7 @@ les anciens sont migrés au fur et à mesure sans casser les scènes.
 
 ### 2.8 P2 — Packaging, licence et crédits
 
-- [ ] Choisir une licence pour le code et ajouter un fichier `LICENSE`.
+- [x] Choisir une licence pour le code et ajouter un fichier `LICENSE` (MIT, 2026).
 - [ ] Vérifier et créditer les licences des ressources :
       - [ ] police Merriweather (OFL déjà présent) ;
       - [ ] drapeaux de `res/Flags/` ;
@@ -355,6 +379,30 @@ les anciens sont migrés au fur et à mesure sans casser les scènes.
 
 **Critère d'acceptation** : un export de test se lance, lit les fiches embarquées et écrit
 les fiches utilisateur dans `user://`.
+
+### 2.9 P1 — Ouvrir l'application à d'autres langues sources
+
+Objectif : permettre à un apprenant non francophone d'utiliser l'application avec sa propre
+langue comme langue source (par exemple `en → es`).
+
+- [x] Activer la sélection de la langue source dans `Change_Languages_To_Learn.tscn`.
+- [ ] Ajouter du contenu de cours pour chaque nouvelle paire source/cible :
+      - [ ] créer `data/cours/<src>_<dst>/` avec la même arborescence que `fr_es` ;
+      - [ ] adapter `data/prompt_cours.txt` pour générer les cours dans la langue source ;
+      - [ ] vérifier les tags BBCode avec `verify_errors.py`.
+- [ ] Vérifier que les fiches existantes contiennent bien la langue source et la langue cible ;
+      sinon, créer des fiches dédiées ou compléter les éléments manquants.
+- [ ] Ajouter les traductions d'interface pour la nouvelle langue source si elle diffère de
+      `fr`/`en` (colonne supplémentaire dans `ui.csv`).
+- [ ] Tester les parcours complets :
+      - [ ] `en → es` (cours + fiches + quiz) ;
+      - [ ] `en → de` ;
+      - [ ] une paire sans contenu de cours (doit afficher une liste vide sans crash).
+- [ ] Documenter dans le README les paires réellement disponibles.
+- [ ] Décider du sort du russe (`ru`) : l'exposer dans le sélecteur ou retirer les données.
+
+**Critère d'acceptation** : une paire non-française peut être sélectionnée, les fiches et quiz
+fonctionnent, et le navigateur de cours affiche le contenu `data/cours/<src>_<dst>/` s'il existe.
 
 ---
 
@@ -405,4 +453,5 @@ cd data && python verify_errors.py
   être répercutée dans les prompts ou dans `data/verify_errors.py`.
 - **Chemins accentués** : risque principal pour les exports Android/Windows ; à traiter avant
   la première release publique.
-- **Pas de licence** : à régler avant toute distribution.
+- **Pas de licence** : la licence MIT est ajoutée (`LICENSE`) ; vérifier et créditer les
+  licences des ressources tierces (drapeaux, icônes) avant distribution.

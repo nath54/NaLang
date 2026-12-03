@@ -1,112 +1,194 @@
 # NaLang
 
-NaLang est une petite application (Godot 4) pour apprendre plusieurs langues de façon ludique :
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Godot Engine](https://img.shields.io/badge/Godot-4.2-478cbf?logo=godotengine&logoColor=white)](https://godotengine.org)
 
-- des **fiches de cours** hiérarchisées (grammaire, conjugaison, lexique, culture, écriture…) ;
-- des **fiches de vocabulaire personnalisées**, créées et modifiées directement dans l'application ;
-- des **quiz** (cartes à retourner ou saisie de la traduction) qui s'adaptent à votre niveau ;
-- des **exemples de discussions** bilingues pour voir la langue en contexte.
+NaLang is a cross-platform language-learning application built with Godot 4. It combines
+hierarchical grammar and vocabulary courses with customizable flashcards and adaptive quizzes,
+and tracks per-word knowledge so practice focuses where it matters.
 
-## Langues
+## Features
 
-Interface et cours en français. Langues proposées dans l'interface pour l'apprentissage :
-espagnol, anglais, allemand, chinois/mandarin, japonais et coréen (les cours sont rangés dans
-`data/cours/fr_<langue>/`). Des données russes existent (`fr_ru`) mais ne sont pas encore
-proposées dans le sélecteur de langues.
+- **Structured courses** — browse grammar, conjugation, vocabulary, culture, and writing
+  lessons organized as a tree of BBCode documents.
+- **Custom vocabulary sheets** — create, edit, and delete personal sheets with any number of
+  languages per element.
+- **Two quiz modes** — flip cards (self-assessment) or type the translation (fuzzy matching
+  with partial credit).
+- **Adaptive selection** — questions are weighted by each element's importance and the
+  learner's estimated knowledge, with a configurable exploration factor.
+- **Progress tracking** — every answer is appended to a JSONL history; derived state can be
+  rebuilt from it, and scores use a configurable moving average.
+- **Bilingual conversations** — side-by-side dialogue examples with alternating alignment.
+- **Localized UI** — French and English out of the box, with a CSV-based translation system
+  designed for adding more locales.
+- **Persistent preferences** — learning language pair, UI locale, and quiz settings are stored
+  in `user://settings.json`.
 
-## Lancer le projet
+## Languages
 
-Prérequis : **Godot 4.2** (le projet utilise le renderer *GL Compatibility*).
+**UI locales:** French (`fr`) and English (`en`). Translations live in `res/i18n/ui.csv`.
+
+**Learning languages:** Spanish, English, German, Chinese/Mandarin, Japanese, and Korean.
+Russian course data exists (`data/cours/fr_ru/`, `ru` fields in sheets) but is not exposed in
+the language selector yet.
+
+**Source language:** the app is built around a source/target pair
+(`current_lang_src` → `current_lang_dst`). The source selector is enabled, but shipped course
+content currently targets French speakers (`data/cours/fr_<target>/`). Sheets already support
+arbitrary language pairs, so quizzes work for other source languages as soon as matching sheets
+exist. Adding a new source language requires:
+
+1. course content under `data/cours/<src>_<dst>/`;
+2. sheets containing both `<src>` and `<dst>`;
+3. optionally, UI translations for that source language in `res/i18n/ui.csv`.
+
+See `docs/dev/TODO.md` for the localization roadmap.
+
+## Requirements
+
+- **Godot 4.2** (GL Compatibility renderer).
+- Python 3.9+ for the data-maintenance scripts (optional).
+
+## Running
 
 ```bash
-# avec l'éditeur Godot
+# From the project root, with the Godot 4.2 binary on your PATH:
 godot --path .
 
-# ou en headless pour vérifier que le projet se charge
+# Headless smoke test:
 godot --headless --path . --quit
 ```
 
-La scène principale est `res://pages/menu_principal/MainMenu.tscn`.
+Or import the project in the Godot editor and press **Play**. The main scene is
+`res://pages/menu_principal/MainMenu.tscn`.
 
-## Structure
+## Project structure
 
 ```
-global/         Autoloads : Global (état + préférences), Lib (helpers), Tracking (progression)
-pages/          Scènes et scripts de l'interface
+global/                 Autoloads
+  Global.gd             Shared state, language pair, user settings
+  Lib.gd                File loading, sheet/discussion helpers, quiz math
+  Tracking.gd           Answer history, derived state, scoring config
+pages/                  UI scenes and scripts
   menu_principal/
-    FichesCustom/     Création / édition / affichage des fiches
-    Quiz/             Préparation, quiz cartes, quiz saisie, résultats
-    Discussions/      Exemples de dialogues bilingues
-    NotionsImportantes/ Navigation dans les cours
-    Parametres/       Choix de la paire de langues
+    FichesCustom/       Sheet list, viewer, editor
+    Quiz/               Quiz setup, cards, typed answers, results
+    Discussions/        Bilingual dialogue viewer
+    NotionsImportantes/ Course browser
+    Parametres/         Language pair and UI locale selection
 data/
-  fiches/       Fiches de vocabulaire (JSON, schéma v2)
-  cours/        Cours au format BBCode (un dossier par paire de langues)
-  discussions/  Dialogues bilingues (JSON)
-  prompt_cours.txt, prompt_discussion.txt   Prompts utilisés pour générer les cours
-  language-codes.json                       Codes ISO des langues (vérification BBCode)
-  verify_errors.py                          Vérificateur de balises BBCode
-res/            Thèmes, polices, drapeaux, icônes
-tools/          Scripts Python de maintenance des données
+  fiches/               Vocabulary sheets (JSON, schema v2)
+  cours/                BBCode courses, one directory per language pair
+  discussions/          Bilingual dialogues (JSON)
+  prompt_cours.txt      Prompt used to generate course content
+  prompt_discussion.txt Prompt used to generate dialogues
+  language-codes.json   ISO language codes for BBCode validation
+  verify_errors.py      BBCode tag validator
+res/
+  i18n/ui.csv           UI translations (French source strings → English)
+  Flags/, icons/        Language flags and icons
+  Merriweather/         UI font (SIL OFL)
+tools/                  Python maintenance scripts
+docs/dev/TODO.md        Technical roadmap
 ```
 
-## Format des fiches (schéma v2)
+## Data formats
+
+### Vocabulary sheets (schema v2)
 
 ```json
 {
   "schema": 2,
   "id": "animaux",
-  "name": { "fr": "Les animaux", "es": "Los animales" },
-  "langs": ["fr", "es"],
+  "name": { "fr": "Les animaux", "en": "Animals", "es": "Los animales" },
+  "langs": ["fr", "en", "es"],
   "elements": {
     "<uuid>": {
       "importance": { "default": 0.5, "es": 0.8 },
+      "frequency": { "es": 5.1 },
       "fr": ["mammifère"],
+      "en": ["mammal"],
       "es": ["mamífero"]
     }
   }
 }
 ```
 
-- `id` : identifiant stable de la fiche (utilisé par le suivi de progression) ;
-- `elements` : dictionnaire `id d'élément -> { importance, <langue>: [mots…] }` ;
-- `importance` : nombre ou dictionnaire par langue, entre 0 et 1.
+- `id` is stable and used by progress tracking.
+- `elements` maps stable element IDs to per-language word arrays.
+- `importance` and `frequency` can be numbers or per-language dictionaries.
+- Legacy sheets (`elements` as an array) are normalized at load time.
 
-Les fiches utilisateur sont enregistrées dans `user://custom_fiches/`. Les anciennes fiches
-(`elements` sous forme de tableau) sont converties à la volée par `Lib._normalize_fiche`.
+### Conversations
 
-## Suivi de progression
+```json
+{
+  "name": { "fr": "Se présenter", "en": "Introducing yourself" },
+  "langs": ["fr", "en"],
+  "discussion": {
+    "fr": ["Bonjour !", "Je m'appelle..."],
+    "en": ["Hello!", "My name is..."]
+  }
+}
+```
 
-`global/Tracking.gd` enregistre chaque réponse dans `user://tracking/` :
+## Progress tracking
 
-- `history/<fiche>.jsonl` : historique append-only des réponses ;
-- `state/<fiche>/<src>_<dst>.json` : état dérivé (score, nombre d'essais, dernières réponses) ;
-- `config.json` : poids du score et paramètres de sélection des questions.
+`global/Tracking.gd` stores data under `user://tracking/`:
 
-L'état peut être reconstruit à partir de l'historique (`rebuild_state`). La sélection des
-questions est pondérée par l'importance de l'élément et par la connaissance estimée
-(`alpha`, `beta`, `explore` dans `config.json`).
+- `history/<sheet_id>.jsonl` — append-only answer log;
+- `state/<sheet_id>/<src>_<dst>.json` — derived scores, attempt counts, and recent answers;
+- `config.json` — scoring and question-selection parameters.
 
-## Outils de données
+Scores use a moving average (`old_weight`, `new_weight`) over the last `last_n` answers.
+Question selection combines element importance and `1 - knowledge`, controlled by `alpha`,
+`beta`, and `explore`.
+
+## Maintenance tools
 
 ```bash
-# Migrer les fiches vers le schéma v2
+# Migrate legacy sheets to schema v2
 python tools/migrate_fiches.py
 
-# Calculer l'importance des mots à partir de leur fréquence (wordfreq)
+# Recompute importance from word frequency (requires wordfreq)
 pip install wordfreq
 python tools/compute_importance.py --dry-run
 
-# Vérifier les balises BBCode des cours générés
+# Validate BBCode tags in generated courses
 cd data && python verify_errors.py
 ```
 
-## Crédits
+## Localization
 
-- Police **Merriweather** : licence SIL Open Font License (voir `res/Merriweather/OFL.txt`).
-- Les drapeaux de `res/Flags/` et les icônes de `res/icons/` proviennent de jeux d'icônes
-  externes ; pensez à vérifier et créditer leurs licences avant toute redistribution.
+- UI strings are keyed by their French source text in `res/i18n/ui.csv`; the English column
+  provides the translation.
+- The CSV is read at runtime by `Global._load_translations()` using
+  `FileAccess.get_csv_line()`, so no editor import step is required.
+- `TranslationServer.set_locale()` is driven by `Global.ui_locale`, persisted in
+  `user://settings.json`.
+- To add a locale, add a column to `ui.csv`, add the locale code to
+  `Global.SUPPORTED_UI_LOCALES`, and add it to the selector in the language settings screen.
+- Make sure `res/i18n/ui.csv` is included in export presets (the default "Export all
+  resources" mode includes it).
+- Dynamic strings in scripts are wrapped with `tr()`; static scene text is auto-translated by
+  Godot's `Control` nodes.
 
-## Licence
+## Contributing
 
-Licence du code à définir par l'auteur du projet.
+- Keep GDScript identifiers in English, and make user-facing strings translatable via `tr()`.
+- Run `godot --headless --path . --quit` before opening a PR.
+- Update `res/i18n/ui.csv` for any new UI string.
+- Add course content under `data/cours/<src>_<dst>/` using the existing BBCode conventions.
+- See `docs/dev/TODO.md` for known gaps and planned work.
+
+## License
+
+Released under the **MIT License** — see [LICENSE](LICENSE).
+
+## Credits
+
+- Font: **Merriweather**, SIL Open Font License (`res/Merriweather/OFL.txt`).
+- Language flags: see `res/Flags/` (verify and credit the original icon set before
+  redistribution).
+- Built with [Godot Engine](https://godotengine.org).
