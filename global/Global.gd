@@ -24,6 +24,11 @@ const SETTINGS_PATH: String = "user://settings.json";
 
 # Fichier CSV des traductions de l'interface
 const TRANSLATIONS_PATH: String = "res://res/i18n/ui.csv";
+# Ressources Translation importées depuis le CSV (incluses dans les exports)
+const TRANSLATION_RESOURCES: Array[String] = [
+	"res://res/i18n/ui.fr.translation",
+	"res://res/i18n/ui.en.translation",
+];
 
 # Nombre de questions proposés dans le quiz
 const VALID_QUIZ_TOT_QUESTIONS = [5, 10, 20];
@@ -98,8 +103,19 @@ func _ready() -> void:
 	_load_translations();
 	TranslationServer.set_locale(ui_locale);
 
-# Charge les traductions depuis le CSV (sans dépendre de l'import Godot)
+# Charge les traductions depuis les ressources importées, avec repli sur le CSV brut.
 func _load_translations() -> void:
+	var loaded_translation: bool = false;
+	for path in TRANSLATION_RESOURCES:
+		if ResourceLoader.exists(path):
+			var resource: Resource = load(path);
+			if resource is Translation:
+				TranslationServer.add_translation(resource);
+				loaded_translation = true;
+	if loaded_translation:
+		return;
+	#
+	# Repli : lecture directe du CSV (éditeur, builds incluant le fichier brut).
 	var f: FileAccess = FileAccess.open(TRANSLATIONS_PATH, FileAccess.READ);
 	if f == null:
 		push_error("Global: impossible de lire " + TRANSLATIONS_PATH);
