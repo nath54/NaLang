@@ -6,7 +6,7 @@
 		{
 			"id": "u1_bases",
 			"title": "Les bases",
-			"description": "Genres, articles et construction de la phrase.",
+			"description": "Genres, cas, articles définis et indéfinis.",
 			"lessons": [
 				{
 					"id": "l_genres",
@@ -16,81 +16,318 @@
 					"prerequisites": []
 				},
 				{
+					"id": "l_cas",
+					"title": "Cas grammaticaux",
+					"course": "Grammaire/Bases/Cas_grammaticaux.txt",
+					"exercises": "Grammaire/Bases/Cas_grammaticaux.json",
+					"prerequisites": [
+						"l_genres"
+					]
+				},
+				{
 					"id": "l_articles_definis",
 					"title": "Articles définis",
 					"course": "Grammaire/Articles/Articles_Définis.txt",
 					"exercises": "Grammaire/Articles/Articles_Définis.json",
-					"prerequisites": ["l_genres"]
+					"prerequisites": [
+						"l_cas"
+					]
 				},
 				{
 					"id": "l_articles_indefinis",
 					"title": "Articles indéfinis",
 					"course": "Grammaire/Articles/Articles_Indéfinis.txt",
 					"exercises": "Grammaire/Articles/Articles_Indéfinis.json",
-					"prerequisites": ["l_articles_definis"]
-				},
-				{
-					"id": "l_construction_phrase",
-					"title": "Construction de la phrase",
-					"course": "Grammaire/Bases/Construction_de_la_phrase.txt",
-					"exercises": "Grammaire/Bases/Construction_de_la_phrase.json",
-					"prerequisites": ["l_articles_indefinis"]
+					"prerequisites": [
+						"l_articles_definis"
+					]
 				}
 			]
 		},
 		{
-			"id": "u2_noms",
-			"title": "Les noms",
-			"description": "Déclinaisons, pluriel et noms composés.",
+			"id": "u2_noms_adjectifs",
+			"title": "Noms et adjectifs",
+			"description": "Déclinaisons, pluriel, noms composés et adjectifs.",
 			"lessons": [
 				{
 					"id": "l_declinaisons_noms",
 					"title": "Déclinaisons des noms",
 					"course": "Grammaire/Noms/Déclinaisons.txt",
 					"exercises": "Grammaire/Noms/Déclinaisons.json",
-					"prerequisites": ["l_construction_phrase"]
+					"prerequisites": [
+						"l_articles_indefinis"
+					]
 				},
 				{
 					"id": "l_pluriel",
 					"title": "Pluriel",
 					"course": "Grammaire/Noms/Pluriel.txt",
 					"exercises": "Grammaire/Noms/Pluriel.json",
-					"prerequisites": ["l_declinaisons_noms"]
+					"prerequisites": [
+						"l_declinaisons_noms"
+					]
 				},
 				{
 					"id": "l_noms_composes",
 					"title": "Noms composés",
 					"course": "Grammaire/Noms/Noms_Composés.txt",
 					"exercises": "Grammaire/Noms/Noms_Composés.json",
-					"prerequisites": ["l_pluriel"]
+					"prerequisites": [
+						"l_pluriel"
+					]
+				},
+				{
+					"id": "l_adjectifs_declinaisons",
+					"title": "Déclinaisons des adjectifs",
+					"course": "Grammaire/Adjectifs/Déclinaisons.txt",
+					"exercises": "Grammaire/Adjectifs/Déclinaisons.json",
+					"prerequisites": [
+						"l_noms_composes"
+					]
+				},
+				{
+					"id": "l_adjectifs_comparatifs",
+					"title": "Comparatifs",
+					"course": "Grammaire/Adjectifs/Comparatifs.txt",
+					"exercises": "Grammaire/Adjectifs/Comparatifs.json",
+					"prerequisites": [
+						"l_adjectifs_declinaisons"
+					]
+				},
+				{
+					"id": "l_adjectifs_superlatifs",
+					"title": "Superlatifs",
+					"course": "Grammaire/Adjectifs/Superlatifs.txt",
+					"exercises": "Grammaire/Adjectifs/Superlatifs.json",
+					"prerequisites": [
+						"l_adjectifs_comparatifs"
+					]
 				}
 			]
 		},
 		{
-			"id": "u3_verbes",
+			"id": "u3_pronoms",
+			"title": "Les pronoms",
+			"description": "Pronoms personnels, possessifs, réfléchis et relatifs.",
+			"lessons": [
+				{
+					"id": "l_pronoms_personnels",
+					"title": "Pronoms personnels",
+					"course": "Grammaire/Pronoms/Personnels.txt",
+					"exercises": "Grammaire/Pronoms/Personnels.json",
+					"prerequisites": [
+						"l_adjectifs_superlatifs"
+					]
+				},
+				{
+					"id": "l_pronoms_possessifs",
+					"title": "Pronoms possessifs",
+					"course": "Grammaire/Pronoms/Possessifs.txt",
+					"exercises": "Grammaire/Pronoms/Possessifs.json",
+					"prerequisites": [
+						"l_pronoms_personnels"
+					]
+				},
+				{
+					"id": "l_pronoms_reflechis",
+					"title": "Pronoms réfléchis",
+					"course": "Grammaire/Pronoms/Réfléchis.txt",
+					"exercises": "Grammaire/Pronoms/Réfléchis.json",
+					"prerequisites": [
+						"l_pronoms_possessifs"
+					]
+				},
+				{
+					"id": "l_pronoms_relatifs",
+					"title": "Pronoms relatifs",
+					"course": "Grammaire/Pronoms/Relatifs.txt",
+					"exercises": "Grammaire/Pronoms/Relatifs.json",
+					"prerequisites": [
+						"l_pronoms_reflechis"
+					]
+				}
+			]
+		},
+		{
+			"id": "u4_prepositions_conjonctions",
+			"title": "Prépositions et conjonctions",
+			"description": "Prépositions à cas fixe, prépositions mixtes et conjonctions.",
+			"lessons": [
+				{
+					"id": "l_prepositions_accusatif",
+					"title": "Prépositions avec accusatif",
+					"course": "Grammaire/Prépositions/Avec_Accusatif.txt",
+					"exercises": "Grammaire/Prépositions/Avec_Accusatif.json",
+					"prerequisites": [
+						"l_pronoms_relatifs"
+					]
+				},
+				{
+					"id": "l_prepositions_datif",
+					"title": "Prépositions avec datif",
+					"course": "Grammaire/Prépositions/Avec_Datif.txt",
+					"exercises": "Grammaire/Prépositions/Avec_Datif.json",
+					"prerequisites": [
+						"l_prepositions_accusatif"
+					]
+				},
+				{
+					"id": "l_prepositions_mixtes",
+					"title": "Prépositions mixtes",
+					"course": "Grammaire/Prépositions/Mixtes.txt",
+					"exercises": "Grammaire/Prépositions/Mixtes.json",
+					"prerequisites": [
+						"l_prepositions_datif"
+					]
+				},
+				{
+					"id": "l_conjonctions_coordonnantes",
+					"title": "Conjonctions coordonnantes",
+					"course": "Grammaire/Conjonctions/Coordonnantes.txt",
+					"exercises": "Grammaire/Conjonctions/Coordonnantes.json",
+					"prerequisites": [
+						"l_prepositions_mixtes"
+					]
+				},
+				{
+					"id": "l_conjonctions_subordonnantes",
+					"title": "Conjonctions subordonnantes",
+					"course": "Grammaire/Conjonctions/Subordonnantes.txt",
+					"exercises": "Grammaire/Conjonctions/Subordonnantes.json",
+					"prerequisites": [
+						"l_conjonctions_coordonnantes"
+					]
+				}
+			]
+		},
+		{
+			"id": "u5_verbes",
 			"title": "Les verbes",
-			"description": "Présent, prétérit et parfait.",
+			"description": "Temps, modes, verbes modaux, particules et verbes réfléchis.",
 			"lessons": [
 				{
 					"id": "l_present",
 					"title": "Présent",
 					"course": "Conjugaison/Indicatif/Présent.txt",
 					"exercises": "Conjugaison/Indicatif/Présent.json",
-					"prerequisites": ["l_noms_composes"]
+					"prerequisites": [
+						"l_conjonctions_subordonnantes"
+					]
 				},
 				{
 					"id": "l_preterit",
 					"title": "Prétérit",
 					"course": "Conjugaison/Indicatif/Prétérit.txt",
 					"exercises": "Conjugaison/Indicatif/Prétérit.json",
-					"prerequisites": ["l_present"]
+					"prerequisites": [
+						"l_present"
+					]
 				},
 				{
 					"id": "l_parfait",
 					"title": "Parfait",
 					"course": "Conjugaison/Indicatif/Parfait.txt",
 					"exercises": "Conjugaison/Indicatif/Parfait.json",
-					"prerequisites": ["l_preterit"]
+					"prerequisites": [
+						"l_preterit"
+					]
+				},
+				{
+					"id": "l_futur_simple",
+					"title": "Futur simple",
+					"course": "Conjugaison/Indicatif/Futur_Simple.txt",
+					"exercises": "Conjugaison/Indicatif/Futur_Simple.json",
+					"prerequisites": [
+						"l_parfait"
+					]
+				},
+				{
+					"id": "l_imperatif",
+					"title": "Impératif",
+					"course": "Conjugaison/Impératif/Impératif.txt",
+					"exercises": "Conjugaison/Impératif/Impératif.json",
+					"prerequisites": [
+						"l_futur_simple"
+					]
+				},
+				{
+					"id": "l_verbes_modalite",
+					"title": "Verbes de modalité",
+					"course": "Conjugaison/Types_de_Verbes/Verbes_de_Modalité.txt",
+					"exercises": "Conjugaison/Types_de_Verbes/Verbes_de_Modalité.json",
+					"prerequisites": [
+						"l_imperatif"
+					]
+				},
+				{
+					"id": "l_verbes_particules_separables",
+					"title": "Verbes à particules séparables",
+					"course": "Conjugaison/Types_de_Verbes/Verbes_à_Particules_Séparables.txt",
+					"exercises": "Conjugaison/Types_de_Verbes/Verbes_à_Particules_Séparables.json",
+					"prerequisites": [
+						"l_verbes_modalite"
+					]
+				},
+				{
+					"id": "l_verbes_reflechis",
+					"title": "Verbes réfléchis",
+					"course": "Conjugaison/Types_de_Verbes/Verbes_Réfléchis.txt",
+					"exercises": "Conjugaison/Types_de_Verbes/Verbes_Réfléchis.json",
+					"prerequisites": [
+						"l_verbes_particules_separables"
+					]
+				}
+			]
+		},
+		{
+			"id": "u6_nombres_expressions",
+			"title": "Nombres et expressions",
+			"description": "Nombres, salutations, politesse et expressions courantes.",
+			"lessons": [
+				{
+					"id": "l_nombres_cardinaux",
+					"title": "Nombres cardinaux",
+					"course": "Nombres/Cardinaux.txt",
+					"exercises": "Nombres/Cardinaux.json",
+					"prerequisites": [
+						"l_verbes_reflechis"
+					]
+				},
+				{
+					"id": "l_nombres_ordinaux",
+					"title": "Nombres ordinaux",
+					"course": "Nombres/Ordinaux.txt",
+					"exercises": "Nombres/Ordinaux.json",
+					"prerequisites": [
+						"l_nombres_cardinaux"
+					]
+				},
+				{
+					"id": "l_salutations",
+					"title": "Salutations",
+					"course": "Expressions_Idiomatiques/Salutations.txt",
+					"exercises": "Expressions_Idiomatiques/Salutations.json",
+					"prerequisites": [
+						"l_nombres_ordinaux"
+					]
+				},
+				{
+					"id": "l_politesse",
+					"title": "Politesse",
+					"course": "Expressions_Idiomatiques/Politesse.txt",
+					"exercises": "Expressions_Idiomatiques/Politesse.json",
+					"prerequisites": [
+						"l_salutations"
+					]
+				},
+				{
+					"id": "l_expressions_courantes",
+					"title": "Expressions courantes",
+					"course": "Expressions_Idiomatiques/Expressions_Courantes.txt",
+					"exercises": "Expressions_Idiomatiques/Expressions_Courantes.json",
+					"prerequisites": [
+						"l_politesse"
+					]
 				}
 			]
 		}

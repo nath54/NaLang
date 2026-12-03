@@ -1,0 +1,97 @@
+{
+	"schema": 1,
+	"lesson": "l_salutations",
+	"title": "Salutations",
+	"subtopics": [
+		{
+			"id": "moments",
+			"title": "Moments de la journée",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Bonjour (matin) = ___",
+					"choices": [
+						"Guten Morgen",
+						"Guten Abend",
+						"Gute Nacht"
+					],
+					"answer": 0,
+					"explanation": "Le matin → Guten Morgen.",
+					"id": "l_salutations_moments_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Bonsoir = ___",
+					"choices": [
+						"Guten Morgen",
+						"Guten Abend",
+						"Gute Nacht"
+					],
+					"answer": 1,
+					"explanation": "Le soir → Guten Abend.",
+					"id": "l_salutations_moments_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Bonne nuit = ___",
+					"answer": [
+						"Gute Nacht"
+					],
+					"explanation": "Pour dormir → Gute Nacht.",
+					"id": "l_salutations_moments_3"
+				}
+			]
+		},
+		{
+			"id": "formules",
+			"title": "Formules",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "Au revoir = ___",
+					"answer": [
+						"Auf Wiedersehen"
+					],
+					"explanation": "Formule de départ → Auf Wiedersehen.",
+					"id": "l_salutations_formules_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Salut !",
+					"answer": [
+						"Hallo!"
+					],
+					"explanation": "Salutation informelle → Hallo!",
+					"id": "l_salutations_formules_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Comment vas-tu ?",
+					"answer": [
+						"Wie geht es dir?"
+					],
+					"explanation": "Question informelle → Wie geht es dir?",
+					"id": "l_salutations_formules_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : À bientôt !",
+					"answer": [
+						"Bis bald!"
+					],
+					"explanation": "Départ → Bis bald!",
+					"id": "l_salutations_formules_4"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Merci",
+					"answer": [
+						"Danke"
+					],
+					"explanation": "Remerciement → Danke.",
+					"id": "l_salutations_formules_5"
+				}
+			]
+		}
+	]
+}

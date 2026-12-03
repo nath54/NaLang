@@ -1,0 +1,124 @@
+{
+	"schema": 1,
+	"lesson": "l_articles_indefinis",
+	"title": "Articles indéfinis",
+	"subtopics": [
+		{
+			"id": "nominatif",
+			"title": "Nominatif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Das ist ___ Mann.",
+					"choices": [
+						"ein",
+						"eine",
+						"einen"
+					],
+					"answer": 0,
+					"explanation": "Nominatif masculin → ein.",
+					"id": "l_articles_indefinis_nominatif_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Das ist ___ Frau.",
+					"choices": [
+						"ein",
+						"eine",
+						"einen"
+					],
+					"answer": 1,
+					"explanation": "Nominatif féminin → eine.",
+					"id": "l_articles_indefinis_nominatif_2"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Das ist ___ Kind.",
+					"choices": [
+						"ein",
+						"eine",
+						"einen"
+					],
+					"answer": 0,
+					"explanation": "Nominatif neutre → ein.",
+					"id": "l_articles_indefinis_nominatif_3"
+				}
+			]
+		},
+		{
+			"id": "accusatif",
+			"title": "Accusatif",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "Ich sehe ___ Mann.",
+					"answer": [
+						"einen"
+					],
+					"explanation": "Accusatif masculin → einen.",
+					"id": "l_articles_indefinis_accusatif_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich sehe ___ Frau.",
+					"answer": [
+						"eine"
+					],
+					"explanation": "Accusatif féminin → eine.",
+					"id": "l_articles_indefinis_accusatif_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich sehe ___ Kind.",
+					"answer": [
+						"ein"
+					],
+					"explanation": "Accusatif neutre → ein.",
+					"id": "l_articles_indefinis_accusatif_3"
+				}
+			]
+		},
+		{
+			"id": "datif",
+			"title": "Datif",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "Ich gebe ___ Mann ein Buch.",
+					"answer": [
+						"einem"
+					],
+					"explanation": "Datif masculin → einem.",
+					"id": "l_articles_indefinis_datif_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich gebe ___ Frau ein Buch.",
+					"answer": [
+						"einer"
+					],
+					"explanation": "Datif féminin → einer.",
+					"id": "l_articles_indefinis_datif_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich gebe ___ Kind ein Buch.",
+					"answer": [
+						"einem"
+					],
+					"explanation": "Datif neutre → einem.",
+					"id": "l_articles_indefinis_datif_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : un homme",
+					"answer": [
+						"ein Mann"
+					],
+					"explanation": "Nominatif masculin → ein Mann.",
+					"id": "l_articles_indefinis_datif_4"
+				}
+			]
+		}
+	]
+}

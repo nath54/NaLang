@@ -1,0 +1,112 @@
+{
+	"schema": 1,
+	"lesson": "l_pronoms_relatifs",
+	"title": "Pronoms relatifs",
+	"subtopics": [
+		{
+			"id": "nominatif",
+			"title": "Nominatif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Der Mann, ___ dort steht, ist mein Vater.",
+					"choices": [
+						"der",
+						"den",
+						"dem"
+					],
+					"answer": 0,
+					"explanation": "Sujet de la relative → der.",
+					"id": "l_pronoms_relatifs_nominatif_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Die Frau, ___ dort steht, ist meine Mutter.",
+					"answer": [
+						"die"
+					],
+					"explanation": "Sujet féminin → die.",
+					"id": "l_pronoms_relatifs_nominatif_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Das Kind, ___ spielt, ist mein Sohn.",
+					"answer": [
+						"das"
+					],
+					"explanation": "Sujet neutre → das.",
+					"id": "l_pronoms_relatifs_nominatif_3"
+				}
+			]
+		},
+		{
+			"id": "accusatif",
+			"title": "Accusatif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Der Mann, ___ ich sehe, ist mein Vater.",
+					"choices": [
+						"der",
+						"den",
+						"dem"
+					],
+					"answer": 1,
+					"explanation": "Objet direct masculin → den.",
+					"id": "l_pronoms_relatifs_accusatif_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Die Bücher, ___ ich lese, sind interessant.",
+					"answer": [
+						"die"
+					],
+					"explanation": "Objet direct pluriel → die.",
+					"id": "l_pronoms_relatifs_accusatif_2"
+				}
+			]
+		},
+		{
+			"id": "datif",
+			"title": "Datif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Der Mann, ___ ich helfe, ist mein Vater.",
+					"choices": [
+						"der",
+						"den",
+						"dem"
+					],
+					"answer": 2,
+					"explanation": "Avec helfen, datif → dem.",
+					"id": "l_pronoms_relatifs_datif_1"
+				}
+			]
+		},
+		{
+			"id": "traduction",
+			"title": "Traduction",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : l'homme qui travaille",
+					"answer": [
+						"der Mann, der arbeitet"
+					],
+					"explanation": "Relative au nominatif → der.",
+					"id": "l_pronoms_relatifs_traduction_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la femme que je vois",
+					"answer": [
+						"die Frau, die ich sehe"
+					],
+					"explanation": "Relative à l'accusatif féminin → die.",
+					"id": "l_pronoms_relatifs_traduction_2"
+				}
+			]
+		}
+	]
+}

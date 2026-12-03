@@ -1,0 +1,100 @@
+{
+	"schema": 1,
+	"lesson": "l_adjectifs_superlatifs",
+	"title": "Superlatifs",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "groß → ___",
+					"choices": [
+						"am größten",
+						"am größer",
+						"am groß"
+					],
+					"answer": 0,
+					"explanation": "Superlatif de groß → am größten.",
+					"id": "l_adjectifs_superlatifs_formation_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "gut → ___",
+					"choices": [
+						"am besten",
+						"am gutsten",
+						"am besser"
+					],
+					"answer": 0,
+					"explanation": "Superlatif irrégulier de gut → am besten.",
+					"id": "l_adjectifs_superlatifs_formation_2"
+				},
+				{
+					"type": "mcq",
+					"prompt": "viel → ___",
+					"choices": [
+						"am meisten",
+						"am vielsten",
+						"am mehr"
+					],
+					"answer": 0,
+					"explanation": "Superlatif irrégulier de viel → am meisten.",
+					"id": "l_adjectifs_superlatifs_formation_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "klein → ___",
+					"answer": [
+						"am kleinsten"
+					],
+					"explanation": "Superlatif régulier → am kleinsten.",
+					"id": "l_adjectifs_superlatifs_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "schnell → ___",
+					"answer": [
+						"am schnellsten"
+					],
+					"explanation": "Superlatif régulier → am schnellsten.",
+					"id": "l_adjectifs_superlatifs_formation_5"
+				},
+				{
+					"type": "cloze",
+					"prompt": "alt → ___",
+					"answer": [
+						"am ältesten"
+					],
+					"explanation": "Superlatif avec umlaut → am ältesten.",
+					"id": "l_adjectifs_superlatifs_formation_6"
+				}
+			]
+		},
+		{
+			"id": "traduction",
+			"title": "Traduction",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : le plus grand",
+					"answer": [
+						"der größte"
+					],
+					"explanation": "Superlatif avec article défini → der größte.",
+					"id": "l_adjectifs_superlatifs_traduction_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la plus belle",
+					"answer": [
+						"die schönste"
+					],
+					"explanation": "Superlatif avec article défini → die schönste.",
+					"id": "l_adjectifs_superlatifs_traduction_2"
+				}
+			]
+		}
+	]
+}

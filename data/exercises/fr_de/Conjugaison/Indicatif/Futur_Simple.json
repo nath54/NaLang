@@ -1,0 +1,97 @@
+{
+	"schema": 1,
+	"lesson": "l_futur_simple",
+	"title": "Futur simple",
+	"subtopics": [
+		{
+			"id": "werden",
+			"title": "werden",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Ich ___ morgen kommen.",
+					"choices": [
+						"werde",
+						"wirst",
+						"wird"
+					],
+					"answer": 0,
+					"explanation": "werden → ich werde.",
+					"id": "l_futur_simple_werden_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Er ___ morgen kommen.",
+					"choices": [
+						"werde",
+						"wirst",
+						"wird"
+					],
+					"answer": 2,
+					"explanation": "werden → er wird.",
+					"id": "l_futur_simple_werden_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Wir ___ morgen kommen.",
+					"answer": [
+						"werden"
+					],
+					"explanation": "werden → wir werden.",
+					"id": "l_futur_simple_werden_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Du ___ morgen kommen.",
+					"answer": [
+						"wirst"
+					],
+					"explanation": "werden → du wirst.",
+					"id": "l_futur_simple_werden_4"
+				}
+			]
+		},
+		{
+			"id": "traduction",
+			"title": "Traduction",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je viendrai demain.",
+					"answer": [
+						"Ich werde morgen kommen."
+					],
+					"explanation": "werden + infinitif → werde kommen.",
+					"id": "l_futur_simple_traduction_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Il apprendra l'allemand.",
+					"answer": [
+						"Er wird Deutsch lernen."
+					],
+					"explanation": "werden + infinitif → wird lernen.",
+					"id": "l_futur_simple_traduction_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Nous partirons.",
+					"answer": [
+						"Wir werden gehen."
+					],
+					"explanation": "werden + infinitif → werden gehen.",
+					"id": "l_futur_simple_traduction_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Elle sera là.",
+					"answer": [
+						"Sie wird da sein."
+					],
+					"explanation": "werden + infinitif → wird sein.",
+					"id": "l_futur_simple_traduction_4"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,148 @@
+{
+	"schema": 1,
+	"lesson": "l_present",
+	"title": "Présent",
+	"subtopics": [
+		{
+			"id": "verbes_reguliers",
+			"title": "Verbes réguliers",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Ich ___ Deutsch.",
+					"choices": [
+						"lerne",
+						"lernst",
+						"lernt"
+					],
+					"answer": 0,
+					"explanation": "1re personne → lerne.",
+					"id": "l_present_verbes_reguliers_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Du ___ Deutsch.",
+					"choices": [
+						"lerne",
+						"lernst",
+						"lernt"
+					],
+					"answer": 1,
+					"explanation": "2e personne → lernst.",
+					"id": "l_present_verbes_reguliers_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Er ___ Deutsch.",
+					"answer": [
+						"lernt"
+					],
+					"explanation": "3e personne → lernt.",
+					"id": "l_present_verbes_reguliers_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Wir ___ Deutsch.",
+					"answer": [
+						"lernen"
+					],
+					"explanation": "1re personne du pluriel → lernen.",
+					"id": "l_present_verbes_reguliers_4"
+				}
+			]
+		},
+		{
+			"id": "sein_haben",
+			"title": "sein / haben",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Ich ___ 20 Jahre alt.",
+					"choices": [
+						"bin",
+						"bist",
+						"ist"
+					],
+					"answer": 0,
+					"explanation": "sein → ich bin.",
+					"id": "l_present_sein_haben_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Du ___ Schüler.",
+					"choices": [
+						"bin",
+						"bist",
+						"ist"
+					],
+					"answer": 1,
+					"explanation": "sein → du bist.",
+					"id": "l_present_sein_haben_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Er ___ Schüler.",
+					"answer": [
+						"ist"
+					],
+					"explanation": "sein → er ist.",
+					"id": "l_present_sein_haben_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Wir ___ Schüler.",
+					"answer": [
+						"sind"
+					],
+					"explanation": "sein → wir sind.",
+					"id": "l_present_sein_haben_4"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Ich ___ ein Buch.",
+					"choices": [
+						"habe",
+						"hast",
+						"hat"
+					],
+					"answer": 0,
+					"explanation": "haben → ich habe.",
+					"id": "l_present_sein_haben_5"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Du ___ ein Buch.",
+					"answer": [
+						"hast"
+					],
+					"explanation": "haben → du hast.",
+					"id": "l_present_sein_haben_6"
+				}
+			]
+		},
+		{
+			"id": "traduction",
+			"title": "Traduction",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : je vais",
+					"answer": [
+						"ich gehe"
+					],
+					"explanation": "gehen → ich gehe.",
+					"id": "l_present_traduction_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : il fait",
+					"answer": [
+						"er macht"
+					],
+					"explanation": "machen → er macht.",
+					"id": "l_present_traduction_2"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,103 @@
+{
+	"schema": 1,
+	"lesson": "l_conjonctions_subordonnantes",
+	"title": "Conjonctions subordonnantes",
+	"subtopics": [
+		{
+			"id": "weil_dass",
+			"title": "weil / dass",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Ich bleibe zu Hause, ___ ich krank bin.",
+					"choices": [
+						"weil",
+						"dass",
+						"wenn"
+					],
+					"answer": 0,
+					"explanation": "Cause → weil.",
+					"id": "l_conjonctions_subordonnantes_weil_dass_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Ich weiß, ___ er kommt.",
+					"choices": [
+						"weil",
+						"dass",
+						"wenn"
+					],
+					"answer": 1,
+					"explanation": "Proposition complétive → dass.",
+					"id": "l_conjonctions_subordonnantes_weil_dass_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Er kommt nicht, ___ er krank ist.",
+					"answer": [
+						"weil"
+					],
+					"explanation": "Cause → weil.",
+					"id": "l_conjonctions_subordonnantes_weil_dass_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich weiß, ___ du recht hast.",
+					"answer": [
+						"dass"
+					],
+					"explanation": "Complétive → dass.",
+					"id": "l_conjonctions_subordonnantes_weil_dass_4"
+				}
+			]
+		},
+		{
+			"id": "wenn",
+			"title": "wenn",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "___ ich Zeit habe, lese ich.",
+					"answer": [
+						"Wenn"
+					],
+					"explanation": "Condition → wenn.",
+					"id": "l_conjonctions_subordonnantes_wenn_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : quand",
+					"answer": [
+						"wenn"
+					],
+					"explanation": "Temps/condition → wenn.",
+					"id": "l_conjonctions_subordonnantes_wenn_2"
+				}
+			]
+		},
+		{
+			"id": "traduction",
+			"title": "Traduction",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : parce que",
+					"answer": [
+						"weil"
+					],
+					"explanation": "Cause → weil.",
+					"id": "l_conjonctions_subordonnantes_traduction_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : que",
+					"answer": [
+						"dass"
+					],
+					"explanation": "Complétive → dass.",
+					"id": "l_conjonctions_subordonnantes_traduction_2"
+				}
+			]
+		}
+	]
+}

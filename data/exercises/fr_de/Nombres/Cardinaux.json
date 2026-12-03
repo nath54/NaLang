@@ -1,0 +1,121 @@
+{
+	"schema": 1,
+	"lesson": "l_nombres_cardinaux",
+	"title": "Nombres cardinaux",
+	"subtopics": [
+		{
+			"id": "petits_nombres",
+			"title": "Petits nombres",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "eins, zwei, ___",
+					"choices": [
+						"drei",
+						"vier",
+						"fünf"
+					],
+					"answer": 0,
+					"explanation": "Suite numérique → drei.",
+					"id": "l_nombres_cardinaux_petits_nombres_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "zehn, ___, zwölf",
+					"choices": [
+						"elf",
+						"zwölf",
+						"zehn"
+					],
+					"answer": 0,
+					"explanation": "Entre zehn et zwölf → elf.",
+					"id": "l_nombres_cardinaux_petits_nombres_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : sept",
+					"answer": [
+						"sieben"
+					],
+					"explanation": "7 → sieben.",
+					"id": "l_nombres_cardinaux_petits_nombres_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : douze",
+					"answer": [
+						"zwölf"
+					],
+					"explanation": "12 → zwölf.",
+					"id": "l_nombres_cardinaux_petits_nombres_4"
+				}
+			]
+		},
+		{
+			"id": "dizaines",
+			"title": "Dizaines",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "20 = ___",
+					"answer": [
+						"zwanzig"
+					],
+					"explanation": "20 → zwanzig.",
+					"id": "l_nombres_cardinaux_dizaines_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "30 = ___",
+					"answer": [
+						"dreißig"
+					],
+					"explanation": "30 → dreißig.",
+					"id": "l_nombres_cardinaux_dizaines_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "21 = ___",
+					"answer": [
+						"einundzwanzig"
+					],
+					"explanation": "21 → einundzwanzig.",
+					"id": "l_nombres_cardinaux_dizaines_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : cinquante",
+					"answer": [
+						"fünfzig"
+					],
+					"explanation": "50 → fünfzig.",
+					"id": "l_nombres_cardinaux_dizaines_4"
+				}
+			]
+		},
+		{
+			"id": "grands_nombres",
+			"title": "Grands nombres",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "100 = ___",
+					"answer": [
+						"hundert"
+					],
+					"explanation": "100 → hundert.",
+					"id": "l_nombres_cardinaux_grands_nombres_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : mille",
+					"answer": [
+						"tausend"
+					],
+					"explanation": "1000 → tausend.",
+					"id": "l_nombres_cardinaux_grands_nombres_2"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,121 @@
+{
+	"schema": 1,
+	"lesson": "l_pronoms_personnels",
+	"title": "Pronoms personnels",
+	"subtopics": [
+		{
+			"id": "nominatif",
+			"title": "Nominatif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "___ bin Schüler.",
+					"choices": [
+						"Ich",
+						"Du",
+						"Er"
+					],
+					"answer": 0,
+					"explanation": "Première personne du singulier → ich.",
+					"id": "l_pronoms_personnels_nominatif_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "___ bist Lehrerin.",
+					"choices": [
+						"Ich",
+						"Du",
+						"Sie"
+					],
+					"answer": 1,
+					"explanation": "Deuxième personne du singulier → du.",
+					"id": "l_pronoms_personnels_nominatif_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : je",
+					"answer": [
+						"ich"
+					],
+					"explanation": "Pronom sujet → ich.",
+					"id": "l_pronoms_personnels_nominatif_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : nous",
+					"answer": [
+						"wir"
+					],
+					"explanation": "Pronom sujet → wir.",
+					"id": "l_pronoms_personnels_nominatif_4"
+				}
+			]
+		},
+		{
+			"id": "accusatif",
+			"title": "Accusatif",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "Ich sehe ___. (lui)",
+					"answer": [
+						"ihn"
+					],
+					"explanation": "Accusatif masculin → ihn.",
+					"id": "l_pronoms_personnels_accusatif_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich sehe ___. (elle)",
+					"answer": [
+						"sie"
+					],
+					"explanation": "Accusatif féminin → sie.",
+					"id": "l_pronoms_personnels_accusatif_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : tu",
+					"answer": [
+						"du"
+					],
+					"explanation": "Pronom sujet → du.",
+					"id": "l_pronoms_personnels_accusatif_3"
+				}
+			]
+		},
+		{
+			"id": "datif",
+			"title": "Datif",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "Ich helfe ___. (lui)",
+					"answer": [
+						"ihm"
+					],
+					"explanation": "Datif masculin → ihm.",
+					"id": "l_pronoms_personnels_datif_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich helfe ___. (elle)",
+					"answer": [
+						"ihr"
+					],
+					"explanation": "Datif féminin → ihr.",
+					"id": "l_pronoms_personnels_datif_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ils",
+					"answer": [
+						"sie"
+					],
+					"explanation": "Pronom sujet → sie.",
+					"id": "l_pronoms_personnels_datif_3"
+				}
+			]
+		}
+	]
+}

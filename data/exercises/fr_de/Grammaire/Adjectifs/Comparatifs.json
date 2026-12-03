@@ -1,0 +1,100 @@
+{
+	"schema": 1,
+	"lesson": "l_adjectifs_comparatifs",
+	"title": "Comparatifs",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "groß → ___",
+					"choices": [
+						"größer",
+						"grösster",
+						"groß"
+					],
+					"answer": 0,
+					"explanation": "Comparatif de groß → größer.",
+					"id": "l_adjectifs_comparatifs_formation_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "alt → ___",
+					"choices": [
+						"älter",
+						"alter",
+						"ältester"
+					],
+					"answer": 0,
+					"explanation": "Comparatif de alt → älter.",
+					"id": "l_adjectifs_comparatifs_formation_2"
+				},
+				{
+					"type": "mcq",
+					"prompt": "gut → ___",
+					"choices": [
+						"besser",
+						"guter",
+						"gutster"
+					],
+					"answer": 0,
+					"explanation": "Comparatif irrégulier de gut → besser.",
+					"id": "l_adjectifs_comparatifs_formation_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "klein → ___",
+					"answer": [
+						"kleiner"
+					],
+					"explanation": "Comparatif régulier → kleiner.",
+					"id": "l_adjectifs_comparatifs_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "schnell → ___",
+					"answer": [
+						"schneller"
+					],
+					"explanation": "Comparatif régulier → schneller.",
+					"id": "l_adjectifs_comparatifs_formation_5"
+				},
+				{
+					"type": "cloze",
+					"prompt": "viel → ___",
+					"answer": [
+						"mehr"
+					],
+					"explanation": "Comparatif irrégulier de viel → mehr.",
+					"id": "l_adjectifs_comparatifs_formation_6"
+				}
+			]
+		},
+		{
+			"id": "comparaison",
+			"title": "Comparaison",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : plus grand que moi",
+					"answer": [
+						"größer als ich"
+					],
+					"explanation": "Comparatif + als → größer als ich.",
+					"id": "l_adjectifs_comparatifs_comparaison_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : plus intelligent que lui",
+					"answer": [
+						"intelligenter als er"
+					],
+					"explanation": "Comparatif + als → intelligenter als er.",
+					"id": "l_adjectifs_comparatifs_comparaison_2"
+				}
+			]
+		}
+	]
+}

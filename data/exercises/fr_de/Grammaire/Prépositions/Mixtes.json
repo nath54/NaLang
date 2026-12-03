@@ -1,0 +1,121 @@
+{
+	"schema": 1,
+	"lesson": "l_prepositions_mixtes",
+	"title": "Prépositions mixtes",
+	"subtopics": [
+		{
+			"id": "mouvement",
+			"title": "Mouvement (accusatif)",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Ich gehe ___ die Schule.",
+					"choices": [
+						"in",
+						"in der",
+						"im"
+					],
+					"answer": 0,
+					"explanation": "Mouvement → in + accusatif → in die Schule.",
+					"id": "l_prepositions_mixtes_mouvement_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich lege das Buch ___ den Tisch.",
+					"answer": [
+						"auf"
+					],
+					"explanation": "Mouvement → auf + accusatif → auf den Tisch.",
+					"id": "l_prepositions_mixtes_mouvement_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich gehe ___ den Park.",
+					"answer": [
+						"in"
+					],
+					"explanation": "Mouvement → in + accusatif → in den Park.",
+					"id": "l_prepositions_mixtes_mouvement_3"
+				}
+			]
+		},
+		{
+			"id": "position",
+			"title": "Position (datif)",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Ich bin ___ Schule.",
+					"choices": [
+						"in die",
+						"in der",
+						"ins"
+					],
+					"answer": 1,
+					"explanation": "Position → in + datif → in der Schule.",
+					"id": "l_prepositions_mixtes_position_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Das Buch liegt ___ dem Tisch.",
+					"answer": [
+						"auf"
+					],
+					"explanation": "Position → auf + datif → auf dem Tisch.",
+					"id": "l_prepositions_mixtes_position_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Die Katze ist ___ dem Sofa.",
+					"answer": [
+						"unter"
+					],
+					"explanation": "Position → unter + datif → unter dem Sofa.",
+					"id": "l_prepositions_mixtes_position_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Das Bild hängt ___ der Wand.",
+					"answer": [
+						"an"
+					],
+					"explanation": "Position → an + datif → an der Wand.",
+					"id": "l_prepositions_mixtes_position_4"
+				}
+			]
+		},
+		{
+			"id": "traduction",
+			"title": "Traduction",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : dans la maison",
+					"answer": [
+						"im Haus"
+					],
+					"explanation": "in + dem → im Haus.",
+					"id": "l_prepositions_mixtes_traduction_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : sur la table",
+					"answer": [
+						"auf dem Tisch"
+					],
+					"explanation": "Position → auf dem Tisch.",
+					"id": "l_prepositions_mixtes_traduction_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : sous le lit",
+					"answer": [
+						"unter dem Bett"
+					],
+					"explanation": "Position → unter dem Bett.",
+					"id": "l_prepositions_mixtes_traduction_3"
+				}
+			]
+		}
+	]
+}

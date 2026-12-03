@@ -1,0 +1,124 @@
+{
+	"schema": 1,
+	"lesson": "l_adjectifs_declinaisons",
+	"title": "Déclinaisons des adjectifs",
+	"subtopics": [
+		{
+			"id": "article_defini",
+			"title": "Après article défini",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Der ___ Mann kommt.",
+					"choices": [
+						"alte",
+						"alter",
+						"alten"
+					],
+					"answer": 0,
+					"explanation": "Nominatif masculin avec article défini → -e : der alte Mann.",
+					"id": "l_adjectifs_declinaisons_article_defini_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Ich sehe den ___ Mann.",
+					"choices": [
+						"alten",
+						"alter",
+						"alte"
+					],
+					"answer": 0,
+					"explanation": "Accusatif masculin avec article défini → -en : den alten Mann.",
+					"id": "l_adjectifs_declinaisons_article_defini_2"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Ich helfe dem ___ Mann.",
+					"choices": [
+						"alten",
+						"alte",
+						"alter"
+					],
+					"answer": 0,
+					"explanation": "Datif masculin avec article défini → -en : dem alten Mann.",
+					"id": "l_adjectifs_declinaisons_article_defini_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Die ___ Frau ist nett.",
+					"answer": [
+						"nette"
+					],
+					"explanation": "Nominatif féminin avec article défini → -e : die nette Frau.",
+					"id": "l_adjectifs_declinaisons_article_defini_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Das ___ Kind spielt.",
+					"answer": [
+						"kleine"
+					],
+					"explanation": "Nominatif neutre avec article défini → -e : das kleine Kind.",
+					"id": "l_adjectifs_declinaisons_article_defini_5"
+				}
+			]
+		},
+		{
+			"id": "article_indefini",
+			"title": "Après article indéfini",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "Ein ___ Mann kommt.",
+					"answer": [
+						"alter"
+					],
+					"explanation": "Nominatif masculin avec article indéfini → -er : ein alter Mann.",
+					"id": "l_adjectifs_declinaisons_article_indefini_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich sehe einen ___ Mann.",
+					"answer": [
+						"alten"
+					],
+					"explanation": "Accusatif masculin avec article indéfini → -en : einen alten Mann.",
+					"id": "l_adjectifs_declinaisons_article_indefini_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich helfe einem ___ Mann.",
+					"answer": [
+						"alten"
+					],
+					"explanation": "Datif masculin avec article indéfini → -en : einem alten Mann.",
+					"id": "l_adjectifs_declinaisons_article_indefini_3"
+				}
+			]
+		},
+		{
+			"id": "traduction",
+			"title": "Traduction",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : le vieil homme",
+					"answer": [
+						"der alte Mann"
+					],
+					"explanation": "Article défini + adjectif → der alte Mann.",
+					"id": "l_adjectifs_declinaisons_traduction_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : une vieille femme",
+					"answer": [
+						"eine alte Frau"
+					],
+					"explanation": "Article indéfini + adjectif → eine alte Frau.",
+					"id": "l_adjectifs_declinaisons_traduction_2"
+				}
+			]
+		}
+	]
+}

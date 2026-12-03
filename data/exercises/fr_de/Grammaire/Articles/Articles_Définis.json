@@ -1,0 +1,130 @@
+{
+	"schema": 1,
+	"lesson": "l_articles_definis",
+	"title": "Articles définis",
+	"subtopics": [
+		{
+			"id": "nominatif",
+			"title": "Nominatif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "___ Mann ist Lehrer.",
+					"choices": [
+						"Der",
+						"Die",
+						"Das"
+					],
+					"answer": 0,
+					"explanation": "Nominatif masculin → der.",
+					"id": "l_articles_definis_nominatif_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "___ Frau ist Ärztin.",
+					"choices": [
+						"Der",
+						"Die",
+						"Das"
+					],
+					"answer": 1,
+					"explanation": "Nominatif féminin → die.",
+					"id": "l_articles_definis_nominatif_2"
+				},
+				{
+					"type": "mcq",
+					"prompt": "___ Kind spielt.",
+					"choices": [
+						"Der",
+						"Die",
+						"Das"
+					],
+					"answer": 2,
+					"explanation": "Nominatif neutre → das.",
+					"id": "l_articles_definis_nominatif_3"
+				}
+			]
+		},
+		{
+			"id": "accusatif",
+			"title": "Accusatif",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "Ich sehe ___ Mann.",
+					"answer": [
+						"den"
+					],
+					"explanation": "Accusatif masculin → den.",
+					"id": "l_articles_definis_accusatif_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich sehe ___ Frau.",
+					"answer": [
+						"die"
+					],
+					"explanation": "Accusatif féminin → die.",
+					"id": "l_articles_definis_accusatif_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich sehe ___ Kind.",
+					"answer": [
+						"das"
+					],
+					"explanation": "Accusatif neutre → das.",
+					"id": "l_articles_definis_accusatif_3"
+				}
+			]
+		},
+		{
+			"id": "datif",
+			"title": "Datif",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "Ich gebe ___ Mann das Buch.",
+					"answer": [
+						"dem"
+					],
+					"explanation": "Datif masculin → dem.",
+					"id": "l_articles_definis_datif_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich gebe ___ Frau das Buch.",
+					"answer": [
+						"der"
+					],
+					"explanation": "Datif féminin → der.",
+					"id": "l_articles_definis_datif_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich gebe ___ Kind das Buch.",
+					"answer": [
+						"dem"
+					],
+					"explanation": "Datif neutre → dem.",
+					"id": "l_articles_definis_datif_3"
+				}
+			]
+		},
+		{
+			"id": "genitif",
+			"title": "Génitif",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : le livre de l'homme",
+					"answer": [
+						"das Buch des Mannes"
+					],
+					"explanation": "Génitif masculin → des Mannes.",
+					"id": "l_articles_definis_genitif_1"
+				}
+			]
+		}
+	]
+}

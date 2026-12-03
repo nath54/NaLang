@@ -1,0 +1,121 @@
+{
+	"schema": 1,
+	"lesson": "l_verbes_modalite",
+	"title": "Verbes de modalité",
+	"subtopics": [
+		{
+			"id": "kann_muss",
+			"title": "können / müssen",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Ich ___ schwimmen.",
+					"choices": [
+						"kann",
+						"muss",
+						"darf"
+					],
+					"answer": 0,
+					"explanation": "Capacité → kann.",
+					"id": "l_verbes_modalite_kann_muss_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Du ___ nach Hause gehen.",
+					"choices": [
+						"kannst",
+						"musst",
+						"darfst"
+					],
+					"answer": 1,
+					"explanation": "Obligation → musst.",
+					"id": "l_verbes_modalite_kann_muss_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Er ___ Deutsch sprechen.",
+					"answer": [
+						"kann"
+					],
+					"explanation": "Capacité → kann.",
+					"id": "l_verbes_modalite_kann_muss_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Wir ___ heute arbeiten.",
+					"answer": [
+						"müssen"
+					],
+					"explanation": "Obligation → müssen.",
+					"id": "l_verbes_modalite_kann_muss_4"
+				}
+			]
+		},
+		{
+			"id": "darf_will",
+			"title": "dürfen / wollen",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "Ihr ___ hier nicht rauchen.",
+					"answer": [
+						"dürft"
+					],
+					"explanation": "Interdiction → dürft.",
+					"id": "l_verbes_modalite_darf_will_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Anna ___ Lehrerin werden.",
+					"answer": [
+						"will"
+					],
+					"explanation": "Volonté → will.",
+					"id": "l_verbes_modalite_darf_will_2"
+				}
+			]
+		},
+		{
+			"id": "traduction",
+			"title": "Traduction",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : je peux",
+					"answer": [
+						"ich kann"
+					],
+					"explanation": "können → ich kann.",
+					"id": "l_verbes_modalite_traduction_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : tu dois",
+					"answer": [
+						"du musst"
+					],
+					"explanation": "müssen → du musst.",
+					"id": "l_verbes_modalite_traduction_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : il veut",
+					"answer": [
+						"er will"
+					],
+					"explanation": "wollen → er will.",
+					"id": "l_verbes_modalite_traduction_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : nous pouvons",
+					"answer": [
+						"wir können"
+					],
+					"explanation": "können → wir können.",
+					"id": "l_verbes_modalite_traduction_4"
+				}
+			]
+		}
+	]
+}

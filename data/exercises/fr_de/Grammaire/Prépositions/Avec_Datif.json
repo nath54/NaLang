@@ -1,0 +1,97 @@
+{
+	"schema": 1,
+	"lesson": "l_prepositions_datif",
+	"title": "Prépositions avec datif",
+	"subtopics": [
+		{
+			"id": "aus_bei_mit",
+			"title": "aus / bei / mit",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Ich komme ___ Deutschland.",
+					"choices": [
+						"aus",
+						"von",
+						"bei"
+					],
+					"answer": 0,
+					"explanation": "aus + datif → aus Deutschland.",
+					"id": "l_prepositions_datif_aus_bei_mit_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Ich wohne ___ meiner Mutter.",
+					"choices": [
+						"aus",
+						"bei",
+						"mit"
+					],
+					"answer": 1,
+					"explanation": "bei + datif → bei meiner Mutter.",
+					"id": "l_prepositions_datif_aus_bei_mit_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich fahre ___ dem Bus.",
+					"answer": [
+						"mit"
+					],
+					"explanation": "mit + datif → mit dem Bus.",
+					"id": "l_prepositions_datif_aus_bei_mit_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : avec mes amis",
+					"answer": [
+						"mit meinen Freunden"
+					],
+					"explanation": "mit + datif pluriel → mit meinen Freunden.",
+					"id": "l_prepositions_datif_aus_bei_mit_4"
+				}
+			]
+		},
+		{
+			"id": "nach_seit_von_zu",
+			"title": "nach / seit / von / zu",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "Ich gehe ___ der Schule.",
+					"answer": [
+						"nach"
+					],
+					"explanation": "nach + datif → nach der Schule.",
+					"id": "l_prepositions_datif_nach_seit_von_zu_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich bin ___ zwei Jahren hier.",
+					"answer": [
+						"seit"
+					],
+					"explanation": "seit + datif → seit zwei Jahren.",
+					"id": "l_prepositions_datif_nach_seit_von_zu_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich komme ___ der Arbeit.",
+					"answer": [
+						"von"
+					],
+					"explanation": "von + datif → von der Arbeit.",
+					"id": "l_prepositions_datif_nach_seit_von_zu_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : chez le médecin",
+					"answer": [
+						"beim Arzt"
+					],
+					"explanation": "bei + dem → beim Arzt.",
+					"id": "l_prepositions_datif_nach_seit_von_zu_4"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,97 @@
+{
+	"schema": 1,
+	"lesson": "l_pronoms_reflechis",
+	"title": "Pronoms réfléchis",
+	"subtopics": [
+		{
+			"id": "formes",
+			"title": "Formes",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Ich freue ___.",
+					"choices": [
+						"mich",
+						"mir",
+						"dich"
+					],
+					"answer": 0,
+					"explanation": "Verbe réfléchi à la 1re personne → mich.",
+					"id": "l_pronoms_reflechis_formes_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Du freust ___.",
+					"choices": [
+						"mich",
+						"dich",
+						"sich"
+					],
+					"answer": 1,
+					"explanation": "2e personne → dich.",
+					"id": "l_pronoms_reflechis_formes_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Er wäscht ___.",
+					"answer": [
+						"sich"
+					],
+					"explanation": "3e personne → sich.",
+					"id": "l_pronoms_reflechis_formes_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Wir interessieren ___ für Musik.",
+					"answer": [
+						"uns"
+					],
+					"explanation": "1re personne du pluriel → uns.",
+					"id": "l_pronoms_reflechis_formes_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ihr freut ___.",
+					"answer": [
+						"euch"
+					],
+					"explanation": "2e personne du pluriel → euch.",
+					"id": "l_pronoms_reflechis_formes_5"
+				}
+			]
+		},
+		{
+			"id": "traduction",
+			"title": "Traduction",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : je me lave",
+					"answer": [
+						"ich wasche mich"
+					],
+					"explanation": "sich waschen → ich wasche mich.",
+					"id": "l_pronoms_reflechis_traduction_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : il s'intéresse à la musique",
+					"answer": [
+						"er interessiert sich für Musik"
+					],
+					"explanation": "sich interessieren → er interessiert sich.",
+					"id": "l_pronoms_reflechis_traduction_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : nous nous amusons",
+					"answer": [
+						"wir amüsieren uns"
+					],
+					"explanation": "sich amüsieren → wir amüsieren uns.",
+					"id": "l_pronoms_reflechis_traduction_3"
+				}
+			]
+		}
+	]
+}

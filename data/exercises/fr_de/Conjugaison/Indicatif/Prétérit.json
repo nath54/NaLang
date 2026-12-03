@@ -1,0 +1,121 @@
+{
+	"schema": 1,
+	"lesson": "l_preterit",
+	"title": "Prétérit",
+	"subtopics": [
+		{
+			"id": "verbes_forts",
+			"title": "Verbes forts",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Ich ___ gestern.",
+					"choices": [
+						"ging",
+						"gehte",
+						"gegangen"
+					],
+					"answer": 0,
+					"explanation": "Prétérit de gehen → ging.",
+					"id": "l_preterit_verbes_forts_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Er ___ das Buch.",
+					"choices": [
+						"las",
+						"leste",
+						"gelesen"
+					],
+					"answer": 0,
+					"explanation": "Prétérit de lesen → las.",
+					"id": "l_preterit_verbes_forts_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Wir ___ gestern.",
+					"answer": [
+						"kamen"
+					],
+					"explanation": "Prétérit de kommen → kamen.",
+					"id": "l_preterit_verbes_forts_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Sie ___ das Buch.",
+					"answer": [
+						"las"
+					],
+					"explanation": "Prétérit de lesen → las.",
+					"id": "l_preterit_verbes_forts_4"
+				}
+			]
+		},
+		{
+			"id": "sein_haben",
+			"title": "sein / haben",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "Ich ___ ein Buch.",
+					"answer": [
+						"hatte"
+					],
+					"explanation": "Prétérit de haben → hatte.",
+					"id": "l_preterit_sein_haben_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Er ___ müde.",
+					"answer": [
+						"war"
+					],
+					"explanation": "Prétérit de sein → war.",
+					"id": "l_preterit_sein_haben_2"
+				}
+			]
+		},
+		{
+			"id": "traduction",
+			"title": "Traduction",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : je suis allé",
+					"answer": [
+						"ich ging"
+					],
+					"explanation": "gehen → ich ging.",
+					"id": "l_preterit_traduction_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : il a lu",
+					"answer": [
+						"er las"
+					],
+					"explanation": "lesen → er las.",
+					"id": "l_preterit_traduction_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : nous sommes venus",
+					"answer": [
+						"wir kamen"
+					],
+					"explanation": "kommen → wir kamen.",
+					"id": "l_preterit_traduction_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : elle était",
+					"answer": [
+						"sie war"
+					],
+					"explanation": "sein → sie war.",
+					"id": "l_preterit_traduction_4"
+				}
+			]
+		}
+	]
+}

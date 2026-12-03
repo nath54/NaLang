@@ -1,0 +1,121 @@
+{
+	"schema": 1,
+	"lesson": "l_pronoms_possessifs",
+	"title": "Pronoms possessifs",
+	"subtopics": [
+		{
+			"id": "mon",
+			"title": "Mon / ma / mes",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Das ist ___ Bruder.",
+					"choices": [
+						"mein",
+						"meine",
+						"meinen"
+					],
+					"answer": 0,
+					"explanation": "Masculin nominatif → mein Bruder.",
+					"id": "l_pronoms_possessifs_mon_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Das ist ___ Schwester.",
+					"choices": [
+						"mein",
+						"meine",
+						"meinen"
+					],
+					"answer": 1,
+					"explanation": "Féminin nominatif → meine Schwester.",
+					"id": "l_pronoms_possessifs_mon_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich sehe ___ Bruder.",
+					"answer": [
+						"meinen"
+					],
+					"explanation": "Accusatif masculin → meinen Bruder.",
+					"id": "l_pronoms_possessifs_mon_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich helfe ___ Schwester.",
+					"answer": [
+						"meiner"
+					],
+					"explanation": "Datif féminin → meiner Schwester.",
+					"id": "l_pronoms_possessifs_mon_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Das ist ___ Kind.",
+					"answer": [
+						"mein"
+					],
+					"explanation": "Neutre nominatif → mein Kind.",
+					"id": "l_pronoms_possessifs_mon_5"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : mes parents",
+					"answer": [
+						"meine Eltern"
+					],
+					"explanation": "Pluriel → meine Eltern.",
+					"id": "l_pronoms_possessifs_mon_6"
+				}
+			]
+		},
+		{
+			"id": "ton",
+			"title": "Ton / ta / tes",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "Das ist ___ Vater.",
+					"answer": [
+						"dein"
+					],
+					"explanation": "Masculin nominatif → dein Vater.",
+					"id": "l_pronoms_possessifs_ton_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ton frère",
+					"answer": [
+						"dein Bruder"
+					],
+					"explanation": "Masculin nominatif → dein Bruder.",
+					"id": "l_pronoms_possessifs_ton_2"
+				}
+			]
+		},
+		{
+			"id": "traduction",
+			"title": "Traduction",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : mon père",
+					"answer": [
+						"mein Vater"
+					],
+					"explanation": "Masculin nominatif → mein Vater.",
+					"id": "l_pronoms_possessifs_traduction_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ma mère",
+					"answer": [
+						"meine Mutter"
+					],
+					"explanation": "Féminin nominatif → meine Mutter.",
+					"id": "l_pronoms_possessifs_traduction_2"
+				}
+			]
+		}
+	]
+}

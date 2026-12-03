@@ -1,0 +1,109 @@
+{
+	"schema": 1,
+	"lesson": "l_verbes_particules_separables",
+	"title": "Verbes à particules séparables",
+	"subtopics": [
+		{
+			"id": "separation",
+			"title": "Séparation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase est correcte ?",
+					"choices": [
+						"Ich stehe um 7 Uhr auf.",
+						"Ich aufstehe um 7 Uhr.",
+						"Ich stehe auf um 7 Uhr."
+					],
+					"answer": 0,
+					"explanation": "La particule auf se place en fin de proposition → Ich stehe um 7 Uhr auf.",
+					"id": "l_verbes_particules_separables_separation_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase est correcte ?",
+					"choices": [
+						"Ich rufe dich an.",
+						"Ich anrufe dich.",
+						"Ich rufe an dich."
+					],
+					"answer": 0,
+					"explanation": "La particule an se place en fin → Ich rufe dich an.",
+					"id": "l_verbes_particules_separables_separation_2"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Er ___ heute ___. (einkaufen)",
+					"choices": [
+						"kauft ... ein",
+						"einkauft ...",
+						"kauft ein ..."
+					],
+					"answer": 0,
+					"explanation": "einkaufen → er kauft ... ein.",
+					"id": "l_verbes_particules_separables_separation_3"
+				}
+			]
+		},
+		{
+			"id": "traduction",
+			"title": "Traduction",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je t'appelle demain.",
+					"answer": [
+						"Ich rufe dich morgen an."
+					],
+					"explanation": "anrufen → rufe ... an.",
+					"id": "l_verbes_particules_separables_traduction_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je me lève à 7 heures.",
+					"answer": [
+						"Ich stehe um 7 Uhr auf."
+					],
+					"explanation": "aufstehen → stehe ... auf.",
+					"id": "l_verbes_particules_separables_traduction_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je fais les courses.",
+					"answer": [
+						"Ich kaufe ein."
+					],
+					"explanation": "einkaufen → kaufe ein.",
+					"id": "l_verbes_particules_separables_traduction_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Il regarde la télévision.",
+					"answer": [
+						"Er sieht fern."
+					],
+					"explanation": "fernsehen → sieht fern.",
+					"id": "l_verbes_particules_separables_traduction_4"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Nous faisons les courses aujourd'hui.",
+					"answer": [
+						"Wir kaufen heute ein."
+					],
+					"explanation": "einkaufen → kaufen ... ein.",
+					"id": "l_verbes_particules_separables_traduction_5"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Elle se lève tôt.",
+					"answer": [
+						"Sie steht früh auf."
+					],
+					"explanation": "aufstehen → steht ... auf.",
+					"id": "l_verbes_particules_separables_traduction_6"
+				}
+			]
+		}
+	]
+}

@@ -8,26 +8,46 @@
 			"title": "Masculin",
 			"exercises": [
 				{
-					"id": "genre_m_1",
 					"type": "mcq",
 					"prompt": "___ Mann ist Lehrer.",
-					"choices": ["Der", "Die", "Das"],
+					"choices": [
+						"Der",
+						"Die",
+						"Das"
+					],
 					"answer": 0,
-					"explanation": "Mann est masculin → der."
+					"explanation": "Mann est masculin → der.",
+					"id": "l_genres_masculin_1"
 				},
 				{
-					"id": "genre_m_2",
-					"type": "cloze",
+					"type": "mcq",
 					"prompt": "___ Tisch ist groß.",
-					"answer": ["Der"],
-					"explanation": "Tisch est masculin → der."
+					"choices": [
+						"Der",
+						"Die",
+						"Das"
+					],
+					"answer": 0,
+					"explanation": "Tisch est masculin → der.",
+					"id": "l_genres_masculin_2"
 				},
 				{
-					"id": "genre_m_3",
+					"type": "cloze",
+					"prompt": "Ich sehe ___ Hund.",
+					"answer": [
+						"den"
+					],
+					"explanation": "Hund est masculin, à l'accusatif → den.",
+					"id": "l_genres_masculin_3"
+				},
+				{
 					"type": "typing",
 					"prompt": "Traduire : le père",
-					"answer": ["der Vater"],
-					"explanation": "Vater est masculin → der Vater."
+					"answer": [
+						"der Vater"
+					],
+					"explanation": "Vater est masculin → der Vater.",
+					"id": "l_genres_masculin_4"
 				}
 			]
 		},
@@ -36,19 +56,46 @@
 			"title": "Féminin",
 			"exercises": [
 				{
-					"id": "genre_f_1",
 					"type": "mcq",
 					"prompt": "___ Frau ist Lehrerin.",
-					"choices": ["Der", "Die", "Das"],
+					"choices": [
+						"Der",
+						"Die",
+						"Das"
+					],
 					"answer": 1,
-					"explanation": "Frau est féminin → die."
+					"explanation": "Frau est féminin → die.",
+					"id": "l_genres_feminin_1"
 				},
 				{
-					"id": "genre_f_2",
 					"type": "cloze",
 					"prompt": "___ Lampe ist neu.",
-					"answer": ["Die"],
-					"explanation": "Lampe est féminin → die."
+					"answer": [
+						"Die"
+					],
+					"explanation": "Lampe est féminin → die.",
+					"id": "l_genres_feminin_2"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Ich sehe ___ Katze.",
+					"choices": [
+						"den",
+						"die",
+						"das"
+					],
+					"answer": 1,
+					"explanation": "Katze est féminin, à l'accusatif → die.",
+					"id": "l_genres_feminin_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la mère",
+					"answer": [
+						"die Mutter"
+					],
+					"explanation": "Mutter est féminin → die Mutter.",
+					"id": "l_genres_feminin_4"
 				}
 			]
 		},
@@ -57,19 +104,46 @@
 			"title": "Neutre",
 			"exercises": [
 				{
-					"id": "genre_n_1",
 					"type": "mcq",
 					"prompt": "___ Kind spielt.",
-					"choices": ["Der", "Die", "Das"],
+					"choices": [
+						"Der",
+						"Die",
+						"Das"
+					],
 					"answer": 2,
-					"explanation": "Kind est neutre → das."
+					"explanation": "Kind est neutre → das.",
+					"id": "l_genres_neutre_1"
 				},
 				{
-					"id": "genre_n_2",
 					"type": "cloze",
 					"prompt": "___ Buch ist interessant.",
-					"answer": ["Das"],
-					"explanation": "Buch est neutre → das."
+					"answer": [
+						"Das"
+					],
+					"explanation": "Buch est neutre → das.",
+					"id": "l_genres_neutre_2"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Ich sehe ___ Auto.",
+					"choices": [
+						"den",
+						"die",
+						"das"
+					],
+					"answer": 2,
+					"explanation": "Auto est neutre, à l'accusatif → das.",
+					"id": "l_genres_neutre_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : l'enfant",
+					"answer": [
+						"das Kind"
+					],
+					"explanation": "Kind est neutre → das Kind.",
+					"id": "l_genres_neutre_4"
 				}
 			]
 		}

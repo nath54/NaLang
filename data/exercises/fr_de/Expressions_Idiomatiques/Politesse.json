@@ -1,0 +1,97 @@
+{
+	"schema": 1,
+	"lesson": "l_politesse",
+	"title": "Politesse",
+	"subtopics": [
+		{
+			"id": "formules",
+			"title": "Formules de base",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "S'il vous plaît = ___",
+					"choices": [
+						"Bitte",
+						"Danke",
+						"Entschuldigung"
+					],
+					"answer": 0,
+					"explanation": "Politesse → Bitte.",
+					"id": "l_politesse_formules_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Merci = ___",
+					"choices": [
+						"Bitte",
+						"Danke",
+						"Entschuldigung"
+					],
+					"answer": 1,
+					"explanation": "Remerciement → Danke.",
+					"id": "l_politesse_formules_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Excusez-moi = ___",
+					"answer": [
+						"Entschuldigung"
+					],
+					"explanation": "Excuse → Entschuldigung.",
+					"id": "l_politesse_formules_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "De rien = ___",
+					"answer": [
+						"Bitte schön"
+					],
+					"explanation": "Réponse à merci → Bitte schön.",
+					"id": "l_politesse_formules_4"
+				}
+			]
+		},
+		{
+			"id": "traduction",
+			"title": "Traduction",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : Pardon",
+					"answer": [
+						"Entschuldigung"
+					],
+					"explanation": "Excuse → Entschuldigung.",
+					"id": "l_politesse_traduction_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : S'il te plaît",
+					"answer": [
+						"Bitte"
+					],
+					"explanation": "Politesse → Bitte.",
+					"id": "l_politesse_traduction_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Merci beaucoup",
+					"answer": [
+						"Vielen Dank"
+					],
+					"explanation": "Remerciement fort → Vielen Dank.",
+					"id": "l_politesse_traduction_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je suis désolé",
+					"answer": [
+						"Es tut mir leid"
+					],
+					"explanation": "Excuse → Es tut mir leid.",
+					"id": "l_politesse_traduction_4"
+				}
+			]
+		}
+	]
+}

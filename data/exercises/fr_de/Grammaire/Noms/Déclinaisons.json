@@ -1,0 +1,124 @@
+{
+	"schema": 1,
+	"lesson": "l_declinaisons_noms",
+	"title": "Déclinaisons des noms",
+	"subtopics": [
+		{
+			"id": "articles",
+			"title": "Articles et cas",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "___ Mann kommt.",
+					"choices": [
+						"Der",
+						"Den",
+						"Dem"
+					],
+					"answer": 0,
+					"explanation": "Nominatif → der Mann.",
+					"id": "l_declinaisons_noms_articles_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Ich sehe ___ Mann.",
+					"choices": [
+						"den",
+						"der",
+						"dem"
+					],
+					"answer": 0,
+					"explanation": "Accusatif → den Mann.",
+					"id": "l_declinaisons_noms_articles_2"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Ich helfe ___ Mann.",
+					"choices": [
+						"dem",
+						"den",
+						"der"
+					],
+					"answer": 0,
+					"explanation": "Datif → dem Mann.",
+					"id": "l_declinaisons_noms_articles_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Das Buch ___ Mannes ist neu.",
+					"answer": [
+						"des"
+					],
+					"explanation": "Génitif masculin → des Mannes.",
+					"id": "l_declinaisons_noms_articles_4"
+				}
+			]
+		},
+		{
+			"id": "feminin",
+			"title": "Féminin et neutre",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "Die Tasche ___ Frau ist rot.",
+					"answer": [
+						"der"
+					],
+					"explanation": "Génitif féminin → der Frau.",
+					"id": "l_declinaisons_noms_feminin_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich gebe ___ Kind einen Apfel.",
+					"answer": [
+						"dem"
+					],
+					"explanation": "Datif neutre → dem Kind.",
+					"id": "l_declinaisons_noms_feminin_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Das Ende ___ Jahres ist nah.",
+					"answer": [
+						"des"
+					],
+					"explanation": "Génitif neutre → des Jahres.",
+					"id": "l_declinaisons_noms_feminin_3"
+				}
+			]
+		},
+		{
+			"id": "noms_faibles",
+			"title": "Noms faibles",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "Ich sehe ___ Studenten.",
+					"answer": [
+						"den"
+					],
+					"explanation": "Nom faible à l'accusatif → den Studenten.",
+					"id": "l_declinaisons_noms_noms_faibles_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : l'homme (nominatif)",
+					"answer": [
+						"der Mann"
+					],
+					"explanation": "Nominatif masculin → der Mann.",
+					"id": "l_declinaisons_noms_noms_faibles_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : de l'homme (génitif)",
+					"answer": [
+						"des Mannes"
+					],
+					"explanation": "Génitif masculin → des Mannes.",
+					"id": "l_declinaisons_noms_noms_faibles_3"
+				}
+			]
+		}
+	]
+}

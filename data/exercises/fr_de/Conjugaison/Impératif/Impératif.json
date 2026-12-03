@@ -1,0 +1,103 @@
+{
+	"schema": 1,
+	"lesson": "l_imperatif",
+	"title": "Impératif",
+	"subtopics": [
+		{
+			"id": "du_ihr",
+			"title": "du / ihr",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "___ bitte! (kommen, du)",
+					"choices": [
+						"Komm",
+						"Kommst",
+						"Kommt"
+					],
+					"answer": 0,
+					"explanation": "Impératif du → Komm.",
+					"id": "l_imperatif_du_ihr_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "___ bitte! (kommen, ihr)",
+					"choices": [
+						"Komm",
+						"Kommst",
+						"Kommt"
+					],
+					"answer": 2,
+					"explanation": "Impératif ihr → Kommt.",
+					"id": "l_imperatif_du_ihr_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ das Buch! (lesen, du)",
+					"answer": [
+						"Lies"
+					],
+					"explanation": "Impératif de lesen (du) → Lies.",
+					"id": "l_imperatif_du_ihr_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ das Buch! (lesen, ihr)",
+					"answer": [
+						"Lest"
+					],
+					"explanation": "Impératif de lesen (ihr) → Lest.",
+					"id": "l_imperatif_du_ihr_4"
+				}
+			]
+		},
+		{
+			"id": "sie",
+			"title": "Sie",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "___ bitte! (kommen, Sie)",
+					"answer": [
+						"Kommen Sie"
+					],
+					"explanation": "Impératif de politesse → Kommen Sie.",
+					"id": "l_imperatif_sie_1"
+				}
+			]
+		},
+		{
+			"id": "traduction",
+			"title": "Traduction",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : Viens ici !",
+					"answer": [
+						"Komm her!"
+					],
+					"explanation": "Impératif du → Komm her!",
+					"id": "l_imperatif_traduction_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Lisez le livre !",
+					"answer": [
+						"Lest das Buch!"
+					],
+					"explanation": "Impératif ihr → Lest.",
+					"id": "l_imperatif_traduction_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Soyez gentil !",
+					"answer": [
+						"Seien Sie nett!"
+					],
+					"explanation": "Impératif de politesse de sein → Seien Sie.",
+					"id": "l_imperatif_traduction_3"
+				}
+			]
+		}
+	]
+}

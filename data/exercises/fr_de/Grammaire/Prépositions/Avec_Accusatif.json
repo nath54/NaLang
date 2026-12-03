@@ -1,0 +1,97 @@
+{
+	"schema": 1,
+	"lesson": "l_prepositions_accusatif",
+	"title": "Prépositions avec accusatif",
+	"subtopics": [
+		{
+			"id": "durch_fur",
+			"title": "durch / für",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Ich gehe ___ den Park.",
+					"choices": [
+						"durch",
+						"für",
+						"ohne"
+					],
+					"answer": 0,
+					"explanation": "durch + accusatif → durch den Park.",
+					"id": "l_prepositions_accusatif_durch_fur_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Das Geschenk ist ___ dich.",
+					"choices": [
+						"durch",
+						"für",
+						"gegen"
+					],
+					"answer": 1,
+					"explanation": "für + accusatif → für dich.",
+					"id": "l_prepositions_accusatif_durch_fur_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : pour mon frère",
+					"answer": [
+						"für meinen Bruder"
+					],
+					"explanation": "für + accusatif masculin → für meinen Bruder.",
+					"id": "l_prepositions_accusatif_durch_fur_3"
+				}
+			]
+		},
+		{
+			"id": "gegen_ohne_um",
+			"title": "gegen / ohne / um",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "Wir spielen ___ die Mannschaft.",
+					"answer": [
+						"gegen"
+					],
+					"explanation": "gegen + accusatif → gegen die Mannschaft.",
+					"id": "l_prepositions_accusatif_gegen_ohne_um_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich komme ___ dich.",
+					"answer": [
+						"ohne"
+					],
+					"explanation": "ohne + accusatif → ohne dich.",
+					"id": "l_prepositions_accusatif_gegen_ohne_um_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Wir gehen ___ den See.",
+					"answer": [
+						"um"
+					],
+					"explanation": "um + accusatif → um den See.",
+					"id": "l_prepositions_accusatif_gegen_ohne_um_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : à travers la ville",
+					"answer": [
+						"durch die Stadt"
+					],
+					"explanation": "durch + accusatif féminin → durch die Stadt.",
+					"id": "l_prepositions_accusatif_gegen_ohne_um_4"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : sans argent",
+					"answer": [
+						"ohne Geld"
+					],
+					"explanation": "ohne + accusatif → ohne Geld.",
+					"id": "l_prepositions_accusatif_gegen_ohne_um_5"
+				}
+			]
+		}
+	]
+}

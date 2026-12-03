@@ -1,0 +1,121 @@
+{
+	"schema": 1,
+	"lesson": "l_parfait",
+	"title": "Parfait",
+	"subtopics": [
+		{
+			"id": "haben",
+			"title": "Avec haben",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Ich ___ ein Buch ___.",
+					"choices": [
+						"habe ... gelesen",
+						"bin ... gelesen",
+						"hat ... gelesen"
+					],
+					"answer": 0,
+					"explanation": "lesen → habe gelesen.",
+					"id": "l_parfait_haben_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Wir ___ Deutsch.",
+					"answer": [
+						"haben gelernt"
+					],
+					"explanation": "lernen → haben gelernt.",
+					"id": "l_parfait_haben_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Anna ___ ein Buch.",
+					"answer": [
+						"hat gelesen"
+					],
+					"explanation": "lesen → hat gelesen.",
+					"id": "l_parfait_haben_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Er ___ das Buch.",
+					"answer": [
+						"hat gekauft"
+					],
+					"explanation": "kaufen → hat gekauft.",
+					"id": "l_parfait_haben_4"
+				}
+			]
+		},
+		{
+			"id": "sein",
+			"title": "Avec sein",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Er ___ nach Hause ___.",
+					"choices": [
+						"ist ... gegangen",
+						"hat ... gegangen",
+						"bin ... gegangen"
+					],
+					"answer": 0,
+					"explanation": "gehen → ist gegangen.",
+					"id": "l_parfait_sein_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich ___ nach Hause.",
+					"answer": [
+						"bin gegangen"
+					],
+					"explanation": "gehen → bin gegangen.",
+					"id": "l_parfait_sein_2"
+				}
+			]
+		},
+		{
+			"id": "traduction",
+			"title": "Traduction",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : J'ai appris l'allemand.",
+					"answer": [
+						"Ich habe Deutsch gelernt."
+					],
+					"explanation": "lernen → habe gelernt.",
+					"id": "l_parfait_traduction_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Il est allé à la maison.",
+					"answer": [
+						"Er ist nach Hause gegangen."
+					],
+					"explanation": "gehen → ist gegangen.",
+					"id": "l_parfait_traduction_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Nous avons lu un livre.",
+					"answer": [
+						"Wir haben ein Buch gelesen."
+					],
+					"explanation": "lesen → haben gelesen.",
+					"id": "l_parfait_traduction_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Elle est venue.",
+					"answer": [
+						"Sie ist gekommen."
+					],
+					"explanation": "kommen → ist gekommen.",
+					"id": "l_parfait_traduction_4"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,103 @@
+{
+	"schema": 1,
+	"lesson": "l_conjonctions_coordonnantes",
+	"title": "Conjonctions coordonnantes",
+	"subtopics": [
+		{
+			"id": "und_oder",
+			"title": "und / oder",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Ich möchte Tee ___ Kaffee.",
+					"choices": [
+						"und",
+						"aber",
+						"oder"
+					],
+					"answer": 2,
+					"explanation": "Choix → oder.",
+					"id": "l_conjonctions_coordonnantes_und_oder_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich mag Äpfel ___ Birnen.",
+					"answer": [
+						"und"
+					],
+					"explanation": "Addition → und.",
+					"id": "l_conjonctions_coordonnantes_und_oder_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ou",
+					"answer": [
+						"oder"
+					],
+					"explanation": "Conjonction de choix → oder.",
+					"id": "l_conjonctions_coordonnantes_und_oder_3"
+				}
+			]
+		},
+		{
+			"id": "aber_sondern",
+			"title": "aber / sondern",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Ich bin müde, ___ ich arbeite weiter.",
+					"choices": [
+						"aber",
+						"und",
+						"oder"
+					],
+					"answer": 0,
+					"explanation": "Opposition → aber.",
+					"id": "l_conjonctions_coordonnantes_aber_sondern_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Er ist nicht mein Bruder, ___ mein Freund.",
+					"answer": [
+						"sondern"
+					],
+					"explanation": "Correction après négation → sondern.",
+					"id": "l_conjonctions_coordonnantes_aber_sondern_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : mais",
+					"answer": [
+						"aber"
+					],
+					"explanation": "Opposition → aber.",
+					"id": "l_conjonctions_coordonnantes_aber_sondern_3"
+				}
+			]
+		},
+		{
+			"id": "denn",
+			"title": "denn",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "Ich bleibe zu Hause, ___ ich krank bin.",
+					"answer": [
+						"denn"
+					],
+					"explanation": "Cause → denn.",
+					"id": "l_conjonctions_coordonnantes_denn_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : car",
+					"answer": [
+						"denn"
+					],
+					"explanation": "Cause → denn.",
+					"id": "l_conjonctions_coordonnantes_denn_2"
+				}
+			]
+		}
+	]
+}

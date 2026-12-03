@@ -1,0 +1,106 @@
+{
+	"schema": 1,
+	"lesson": "l_noms_composes",
+	"title": "Noms composés",
+	"subtopics": [
+		{
+			"id": "genre",
+			"title": "Genre du composé",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "das Haus + die Tür = ___",
+					"choices": [
+						"die Haustür",
+						"der Haustür",
+						"das Haustür"
+					],
+					"answer": 0,
+					"explanation": "Le genre du composé est celui du dernier élément : die Tür → die Haustür.",
+					"id": "l_noms_composes_genre_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "die Küche + der Tisch = ___",
+					"choices": [
+						"der Küchentisch",
+						"die Küchentisch",
+						"das Küchentisch"
+					],
+					"answer": 0,
+					"explanation": "Dernier élément der Tisch → der Küchentisch.",
+					"id": "l_noms_composes_genre_2"
+				},
+				{
+					"type": "mcq",
+					"prompt": "das Kind + der Garten = ___",
+					"choices": [
+						"der Kindergarten",
+						"das Kindergarten",
+						"die Kindergarten"
+					],
+					"answer": 0,
+					"explanation": "Dernier élément der Garten → der Kindergarten.",
+					"id": "l_noms_composes_genre_3"
+				}
+			]
+		},
+		{
+			"id": "sens",
+			"title": "Sens et traduction",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "der Fuß + der Ball = ___",
+					"answer": [
+						"der Fußball"
+					],
+					"explanation": "Fußball = ballon de football.",
+					"id": "l_noms_composes_sens_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "die Sonne + der Schein = ___",
+					"answer": [
+						"der Sonnenschein"
+					],
+					"explanation": "Sonnenschein = rayon de soleil.",
+					"id": "l_noms_composes_sens_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la bouteille d'eau",
+					"answer": [
+						"die Wasserflasche"
+					],
+					"explanation": "das Wasser + die Flasche → die Wasserflasche.",
+					"id": "l_noms_composes_sens_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la salle de classe",
+					"answer": [
+						"das Klassenzimmer"
+					],
+					"explanation": "die Klasse + das Zimmer → das Klassenzimmer.",
+					"id": "l_noms_composes_sens_4"
+				}
+			]
+		},
+		{
+			"id": "application",
+			"title": "Application",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : le gâteau aux fraises",
+					"answer": [
+						"die Erdbeertorte"
+					],
+					"explanation": "die Erdbeere + die Torte → die Erdbeertorte.",
+					"id": "l_noms_composes_application_1"
+				}
+			]
+		}
+	]
+}

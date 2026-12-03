@@ -1,0 +1,97 @@
+{
+	"schema": 1,
+	"lesson": "l_expressions_courantes",
+	"title": "Expressions courantes",
+	"subtopics": [
+		{
+			"id": "questions",
+			"title": "Questions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment ça va ? = ___",
+					"choices": [
+						"Wie geht's?",
+						"Was machst du?",
+						"Wo bist du?"
+					],
+					"answer": 0,
+					"explanation": "Comment ça va → Wie geht's?",
+					"id": "l_expressions_courantes_questions_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Parlez-vous anglais ? = ___",
+					"answer": [
+						"Sprechen Sie Englisch?"
+					],
+					"explanation": "Question polie → Sprechen Sie Englisch?",
+					"id": "l_expressions_courantes_questions_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Où est la gare ?",
+					"answer": [
+						"Wo ist der Bahnhof?"
+					],
+					"explanation": "Où → Wo.",
+					"id": "l_expressions_courantes_questions_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Combien ça coûte ?",
+					"answer": [
+						"Wie viel kostet das?"
+					],
+					"explanation": "Combien → Wie viel.",
+					"id": "l_expressions_courantes_questions_4"
+				}
+			]
+		},
+		{
+			"id": "affirmations",
+			"title": "Affirmations",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Je ne comprends pas = ___",
+					"choices": [
+						"Ich verstehe nicht",
+						"Ich weiß nicht",
+						"Ich spreche nicht"
+					],
+					"answer": 0,
+					"explanation": "Comprendre → verstehen.",
+					"id": "l_expressions_courantes_affirmations_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je m'appelle ... = ___",
+					"answer": [
+						"Ich heiße ..."
+					],
+					"explanation": "Se présenter → Ich heiße ...",
+					"id": "l_expressions_courantes_affirmations_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je ne sais pas.",
+					"answer": [
+						"Ich weiß nicht."
+					],
+					"explanation": "Savoir → wissen.",
+					"id": "l_expressions_courantes_affirmations_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je voudrais un café.",
+					"answer": [
+						"Ich möchte einen Kaffee."
+					],
+					"explanation": "Je voudrais → Ich möchte.",
+					"id": "l_expressions_courantes_affirmations_4"
+				}
+			]
+		}
+	]
+}

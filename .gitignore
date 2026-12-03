@@ -22,3 +22,7 @@ AndroidSdk/
 
 # Export artifacts
 build/
+
+# Python
+__pycache__/
+*.pyc

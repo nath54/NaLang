@@ -1,0 +1,97 @@
+{
+	"schema": 1,
+	"lesson": "l_nombres_ordinaux",
+	"title": "Nombres ordinaux",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "1er = ___",
+					"choices": [
+						"erste",
+						"zweite",
+						"dritte"
+					],
+					"answer": 0,
+					"explanation": "1er → erste.",
+					"id": "l_nombres_ordinaux_formation_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "2e = ___",
+					"choices": [
+						"erste",
+						"zweite",
+						"dritte"
+					],
+					"answer": 1,
+					"explanation": "2e → zweite.",
+					"id": "l_nombres_ordinaux_formation_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "3e = ___",
+					"answer": [
+						"dritte"
+					],
+					"explanation": "3e → dritte.",
+					"id": "l_nombres_ordinaux_formation_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "4e = ___",
+					"answer": [
+						"vierte"
+					],
+					"explanation": "4e → vierte.",
+					"id": "l_nombres_ordinaux_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "5e = ___",
+					"answer": [
+						"fünfte"
+					],
+					"explanation": "5e → fünfte.",
+					"id": "l_nombres_ordinaux_formation_5"
+				}
+			]
+		},
+		{
+			"id": "traduction",
+			"title": "Traduction",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : le premier",
+					"answer": [
+						"der erste"
+					],
+					"explanation": "Ordinal avec article → der erste.",
+					"id": "l_nombres_ordinaux_traduction_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la deuxième",
+					"answer": [
+						"die zweite"
+					],
+					"explanation": "Ordinal avec article → die zweite.",
+					"id": "l_nombres_ordinaux_traduction_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : le dixième",
+					"answer": [
+						"der zehnte"
+					],
+					"explanation": "Ordinal avec article → der zehnte.",
+					"id": "l_nombres_ordinaux_traduction_3"
+				}
+			]
+		}
+	]
+}

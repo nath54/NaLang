@@ -1,0 +1,97 @@
+{
+	"schema": 1,
+	"lesson": "l_verbes_reflechis",
+	"title": "Verbes réfléchis",
+	"subtopics": [
+		{
+			"id": "conjugaison",
+			"title": "Conjugaison",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Ich ___ mich für Musik.",
+					"choices": [
+						"interessiere",
+						"interessiert",
+						"interessieren"
+					],
+					"answer": 0,
+					"explanation": "1re personne → interessiere.",
+					"id": "l_verbes_reflechis_conjugaison_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Er ___ sich die Hände.",
+					"choices": [
+						"wäscht",
+						"waschen",
+						"wäschst"
+					],
+					"answer": 0,
+					"explanation": "3e personne → wäscht.",
+					"id": "l_verbes_reflechis_conjugaison_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Wir ___ uns.",
+					"answer": [
+						"amüsieren"
+					],
+					"explanation": "1re personne du pluriel → amüsieren.",
+					"id": "l_verbes_reflechis_conjugaison_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ihr ___ euch.",
+					"answer": [
+						"freut"
+					],
+					"explanation": "2e personne du pluriel → freut.",
+					"id": "l_verbes_reflechis_conjugaison_4"
+				}
+			]
+		},
+		{
+			"id": "traduction",
+			"title": "Traduction",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je m'intéresse à la musique.",
+					"answer": [
+						"Ich interessiere mich für Musik."
+					],
+					"explanation": "sich interessieren → ich interessiere mich.",
+					"id": "l_verbes_reflechis_traduction_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Il se lave.",
+					"answer": [
+						"Er wäscht sich."
+					],
+					"explanation": "sich waschen → er wäscht sich.",
+					"id": "l_verbes_reflechis_traduction_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Nous nous amusons.",
+					"answer": [
+						"Wir amüsieren uns."
+					],
+					"explanation": "sich amüsieren → wir amüsieren uns.",
+					"id": "l_verbes_reflechis_traduction_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Elle se réjouit.",
+					"answer": [
+						"Sie freut sich."
+					],
+					"explanation": "sich freuen → sie freut sich.",
+					"id": "l_verbes_reflechis_traduction_4"
+				}
+			]
+		}
+	]
+}

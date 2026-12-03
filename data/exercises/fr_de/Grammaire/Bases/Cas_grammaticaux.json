@@ -1,0 +1,151 @@
+{
+	"schema": 1,
+	"lesson": "l_cas",
+	"title": "Cas grammaticaux",
+	"subtopics": [
+		{
+			"id": "nominatif",
+			"title": "Nominatif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "___ Hund bellt.",
+					"choices": [
+						"Der",
+						"Den",
+						"Dem"
+					],
+					"answer": 0,
+					"explanation": "Le nominatif marque le sujet → der Hund.",
+					"id": "l_cas_nominatif_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ Mann kommt.",
+					"answer": [
+						"Der"
+					],
+					"explanation": "Sujet au nominatif → der Mann.",
+					"id": "l_cas_nominatif_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : l'homme (sujet)",
+					"answer": [
+						"der Mann"
+					],
+					"explanation": "Nominatif masculin → der Mann.",
+					"id": "l_cas_nominatif_3"
+				}
+			]
+		},
+		{
+			"id": "accusatif",
+			"title": "Accusatif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Der Mann sieht ___ Frau.",
+					"choices": [
+						"die",
+						"der",
+						"dem"
+					],
+					"answer": 0,
+					"explanation": "Objet direct féminin à l'accusatif → die Frau.",
+					"id": "l_cas_accusatif_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich sehe ___ Hund.",
+					"answer": [
+						"den"
+					],
+					"explanation": "Objet direct masculin à l'accusatif → den Hund.",
+					"id": "l_cas_accusatif_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : l'homme (objet direct)",
+					"answer": [
+						"den Mann"
+					],
+					"explanation": "Accusatif masculin → den Mann.",
+					"id": "l_cas_accusatif_3"
+				}
+			]
+		},
+		{
+			"id": "datif",
+			"title": "Datif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Ich gebe ___ Kind ein Buch.",
+					"choices": [
+						"dem",
+						"den",
+						"der"
+					],
+					"answer": 0,
+					"explanation": "Le datif marque le bénéficiaire → dem Kind.",
+					"id": "l_cas_datif_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich helfe ___ Frau.",
+					"answer": [
+						"der"
+					],
+					"explanation": "Avec helfen, le complément est au datif → der Frau.",
+					"id": "l_cas_datif_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : à l'homme",
+					"answer": [
+						"dem Mann"
+					],
+					"explanation": "Datif masculin → dem Mann.",
+					"id": "l_cas_datif_3"
+				}
+			]
+		},
+		{
+			"id": "genitif",
+			"title": "Génitif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Das ist das Auto ___ Mannes.",
+					"choices": [
+						"des",
+						"dem",
+						"den"
+					],
+					"answer": 0,
+					"explanation": "Le génitif masculin → des Mannes.",
+					"id": "l_cas_genitif_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Das Buch ___ Frau ist neu.",
+					"answer": [
+						"der"
+					],
+					"explanation": "Génitif féminin → der Frau.",
+					"id": "l_cas_genitif_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : de l'homme",
+					"answer": [
+						"des Mannes"
+					],
+					"explanation": "Génitif masculin → des Mannes.",
+					"id": "l_cas_genitif_3"
+				}
+			]
+		}
+	]
+}

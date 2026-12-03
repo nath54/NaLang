@@ -1,0 +1,130 @@
+{
+	"schema": 1,
+	"lesson": "l_pluriel",
+	"title": "Pluriel",
+	"subtopics": [
+		{
+			"id": "pluriel_en_e",
+			"title": "Pluriel en -e",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "der Tisch → ___",
+					"choices": [
+						"die Tische",
+						"die Tischer",
+						"die Tisch"
+					],
+					"answer": 0,
+					"explanation": "Tisch fait son pluriel en -e → die Tische.",
+					"id": "l_pluriel_pluriel_en_e_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "der Mann → ___",
+					"answer": [
+						"die Männer"
+					],
+					"explanation": "Pluriel avec umlaut et -er → die Männer.",
+					"id": "l_pluriel_pluriel_en_e_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "die Stadt → ___",
+					"answer": [
+						"die Städte"
+					],
+					"explanation": "Pluriel avec umlaut et -e → die Städte.",
+					"id": "l_pluriel_pluriel_en_e_3"
+				}
+			]
+		},
+		{
+			"id": "pluriel_en_en",
+			"title": "Pluriel en -en",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "die Frau → ___",
+					"choices": [
+						"die Frauen",
+						"die Fraue",
+						"die Fraus"
+					],
+					"answer": 0,
+					"explanation": "Frau fait son pluriel en -en → die Frauen.",
+					"id": "l_pluriel_pluriel_en_en_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "die Lampe → ___",
+					"answer": [
+						"die Lampen"
+					],
+					"explanation": "Pluriel en -n → die Lampen.",
+					"id": "l_pluriel_pluriel_en_en_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "der Student → ___",
+					"answer": [
+						"die Studenten"
+					],
+					"explanation": "Nom faible : pluriel en -en → die Studenten.",
+					"id": "l_pluriel_pluriel_en_en_3"
+				}
+			]
+		},
+		{
+			"id": "pluriel_en_er",
+			"title": "Pluriel en -er",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "das Buch → ___",
+					"choices": [
+						"die Bücher",
+						"die Bucher",
+						"die Buchs"
+					],
+					"answer": 0,
+					"explanation": "Buch fait son pluriel en -er avec umlaut → die Bücher.",
+					"id": "l_pluriel_pluriel_en_er_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "das Kind → ___",
+					"answer": [
+						"die Kinder"
+					],
+					"explanation": "Pluriel en -er → die Kinder.",
+					"id": "l_pluriel_pluriel_en_er_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "der Apfel → ___",
+					"answer": [
+						"die Äpfel"
+					],
+					"explanation": "Pluriel avec umlaut → die Äpfel.",
+					"id": "l_pluriel_pluriel_en_er_3"
+				}
+			]
+		},
+		{
+			"id": "pluriel_en_s",
+			"title": "Pluriel en -s",
+			"exercises": [
+				{
+					"type": "typing",
+					"prompt": "Traduire : les voitures",
+					"answer": [
+						"die Autos"
+					],
+					"explanation": "Auto fait son pluriel en -s → die Autos.",
+					"id": "l_pluriel_pluriel_en_s_1"
+				}
+			]
+		}
+	]
+}
