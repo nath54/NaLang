@@ -1,0 +1,98 @@
+{
+	"schema": 1,
+	"src": "fr",
+	"dst": "de",
+	"units": [
+		{
+			"id": "u1_bases",
+			"title": "Les bases",
+			"description": "Genres, articles et construction de la phrase.",
+			"lessons": [
+				{
+					"id": "l_genres",
+					"title": "Genres",
+					"course": "Grammaire/Bases/Genres.txt",
+					"exercises": "Grammaire/Bases/Genres.json",
+					"prerequisites": []
+				},
+				{
+					"id": "l_articles_definis",
+					"title": "Articles définis",
+					"course": "Grammaire/Articles/Articles_Définis.txt",
+					"exercises": "Grammaire/Articles/Articles_Définis.json",
+					"prerequisites": ["l_genres"]
+				},
+				{
+					"id": "l_articles_indefinis",
+					"title": "Articles indéfinis",
+					"course": "Grammaire/Articles/Articles_Indéfinis.txt",
+					"exercises": "Grammaire/Articles/Articles_Indéfinis.json",
+					"prerequisites": ["l_articles_definis"]
+				},
+				{
+					"id": "l_construction_phrase",
+					"title": "Construction de la phrase",
+					"course": "Grammaire/Bases/Construction_de_la_phrase.txt",
+					"exercises": "Grammaire/Bases/Construction_de_la_phrase.json",
+					"prerequisites": ["l_articles_indefinis"]
+				}
+			]
+		},
+		{
+			"id": "u2_noms",
+			"title": "Les noms",
+			"description": "Déclinaisons, pluriel et noms composés.",
+			"lessons": [
+				{
+					"id": "l_declinaisons_noms",
+					"title": "Déclinaisons des noms",
+					"course": "Grammaire/Noms/Déclinaisons.txt",
+					"exercises": "Grammaire/Noms/Déclinaisons.json",
+					"prerequisites": ["l_construction_phrase"]
+				},
+				{
+					"id": "l_pluriel",
+					"title": "Pluriel",
+					"course": "Grammaire/Noms/Pluriel.txt",
+					"exercises": "Grammaire/Noms/Pluriel.json",
+					"prerequisites": ["l_declinaisons_noms"]
+				},
+				{
+					"id": "l_noms_composes",
+					"title": "Noms composés",
+					"course": "Grammaire/Noms/Noms_Composés.txt",
+					"exercises": "Grammaire/Noms/Noms_Composés.json",
+					"prerequisites": ["l_pluriel"]
+				}
+			]
+		},
+		{
+			"id": "u3_verbes",
+			"title": "Les verbes",
+			"description": "Présent, prétérit et parfait.",
+			"lessons": [
+				{
+					"id": "l_present",
+					"title": "Présent",
+					"course": "Conjugaison/Indicatif/Présent.txt",
+					"exercises": "Conjugaison/Indicatif/Présent.json",
+					"prerequisites": ["l_noms_composes"]
+				},
+				{
+					"id": "l_preterit",
+					"title": "Prétérit",
+					"course": "Conjugaison/Indicatif/Prétérit.txt",
+					"exercises": "Conjugaison/Indicatif/Prétérit.json",
+					"prerequisites": ["l_present"]
+				},
+				{
+					"id": "l_parfait",
+					"title": "Parfait",
+					"course": "Conjugaison/Indicatif/Parfait.txt",
+					"exercises": "Conjugaison/Indicatif/Parfait.json",
+					"prerequisites": ["l_preterit"]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,77 @@
+{
+	"schema": 1,
+	"lesson": "l_genres",
+	"title": "Genres",
+	"subtopics": [
+		{
+			"id": "masculin",
+			"title": "Masculin",
+			"exercises": [
+				{
+					"id": "genre_m_1",
+					"type": "mcq",
+					"prompt": "___ Mann ist Lehrer.",
+					"choices": ["Der", "Die", "Das"],
+					"answer": 0,
+					"explanation": "Mann est masculin → der."
+				},
+				{
+					"id": "genre_m_2",
+					"type": "cloze",
+					"prompt": "___ Tisch ist groß.",
+					"answer": ["Der"],
+					"explanation": "Tisch est masculin → der."
+				},
+				{
+					"id": "genre_m_3",
+					"type": "typing",
+					"prompt": "Traduire : le père",
+					"answer": ["der Vater"],
+					"explanation": "Vater est masculin → der Vater."
+				}
+			]
+		},
+		{
+			"id": "feminin",
+			"title": "Féminin",
+			"exercises": [
+				{
+					"id": "genre_f_1",
+					"type": "mcq",
+					"prompt": "___ Frau ist Lehrerin.",
+					"choices": ["Der", "Die", "Das"],
+					"answer": 1,
+					"explanation": "Frau est féminin → die."
+				},
+				{
+					"id": "genre_f_2",
+					"type": "cloze",
+					"prompt": "___ Lampe ist neu.",
+					"answer": ["Die"],
+					"explanation": "Lampe est féminin → die."
+				}
+			]
+		},
+		{
+			"id": "neutre",
+			"title": "Neutre",
+			"exercises": [
+				{
+					"id": "genre_n_1",
+					"type": "mcq",
+					"prompt": "___ Kind spielt.",
+					"choices": ["Der", "Die", "Das"],
+					"answer": 2,
+					"explanation": "Kind est neutre → das."
+				},
+				{
+					"id": "genre_n_2",
+					"type": "cloze",
+					"prompt": "___ Buch ist interessant.",
+					"answer": ["Das"],
+					"explanation": "Buch est neutre → das."
+				}
+			]
+		}
+	]
+}

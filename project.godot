@@ -28,6 +28,7 @@ config/windows_native_icon="res://icon.ico"
 Global="*res://global/Global.gd"
 Lib="*res://global/Lib.gd"
 Tracking="*res://global/Tracking.gd"
+CourseProgress="*res://global/CourseProgress.gd"
 
 [display]
 

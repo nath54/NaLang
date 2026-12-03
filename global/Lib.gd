@@ -3,6 +3,13 @@ extends Node
 # Poids minimal pour éviter les divisions par zéro dans la sélection
 const QUIZ_WEIGHT_EPSILON: float = 0.0001;
 
+# Données de parcours et d'exercices
+const CURRICULUM_DIR: String = "res://data/curriculum/";
+const EXERCISES_DIR: String = "res://data/exercises/";
+
+var _curriculum_cache: Dictionary = {};
+var _exercise_cache: Dictionary = {};
+
 # Liste les fichiers et dossiers qui sont dans au path demandé
 func list_files_in_directory(path: String) -> Array[String]:
 	var dir_elts: Array[String] = [];
@@ -274,6 +281,159 @@ func get_sheet_mastery(fiche_path: String, src: String, dst: String) -> Dictiona
 		"attempted": attempted,
 		"total": total,
 		"has_data": attempted > 0,
+	};
+
+
+# ---------------------------------------------------------------------------
+# Parcours de cours et exercices
+# ---------------------------------------------------------------------------
+
+func load_curriculum(src: String, dst: String) -> Dictionary:
+	var key: String = "%s_%s" % [src, dst];
+	if _curriculum_cache.has(key):
+		return _curriculum_cache[key];
+	#
+	var path: String = CURRICULUM_DIR + key + ".json";
+	var data: Dictionary = {};
+	if FileAccess.file_exists(path):
+		data = load_file(path);
+	_curriculum_cache[key] = data;
+	return data;
+
+
+func get_curriculum_lessons(curriculum: Dictionary) -> Array[Dictionary]:
+	var lessons: Array[Dictionary] = [];
+	var units: Variant = curriculum.get("units", []);
+	if typeof(units) != TYPE_ARRAY:
+		return lessons;
+	#
+	for raw_unit in units:
+		if typeof(raw_unit) != TYPE_DICTIONARY:
+			continue;
+		var unit: Dictionary = raw_unit;
+		var raw_lessons: Variant = unit.get("lessons", []);
+		if typeof(raw_lessons) != TYPE_ARRAY:
+			continue;
+		for raw_lesson in raw_lessons:
+			if typeof(raw_lesson) == TYPE_DICTIONARY:
+				lessons.append(raw_lesson);
+	return lessons;
+
+
+func find_lesson(curriculum: Dictionary, lesson_id: String) -> Dictionary:
+	for lesson in get_curriculum_lessons(curriculum):
+		if str(lesson.get("id", "")) == lesson_id:
+			return lesson;
+	return {};
+
+
+func find_lesson_by_course(curriculum: Dictionary, course_path: String, src: String, dst: String) -> Dictionary:
+	var prefix: String = "res://data/cours/%s_%s/" % [src, dst];
+	if not course_path.begins_with(prefix):
+		return {};
+	var relative_path: String = course_path.substr(prefix.length());
+	#
+	for lesson in get_curriculum_lessons(curriculum):
+		if str(lesson.get("course", "")) == relative_path:
+			return lesson;
+	return {};
+
+
+func load_exercise_data(lesson: Dictionary, src: String, dst: String) -> Dictionary:
+	var relative_path: String = str(lesson.get("exercises", ""));
+	if relative_path.is_empty():
+		return {};
+	#
+	var path: String = EXERCISES_DIR + "%s_%s/" % [src, dst] + relative_path;
+	if _exercise_cache.has(path):
+		return _exercise_cache[path];
+	#
+	var data: Dictionary = {};
+	if FileAccess.file_exists(path):
+		data = load_file(path);
+	_exercise_cache[path] = data;
+	return data;
+
+
+func _empty_mastery() -> Dictionary:
+	return {
+		"score": 0.0,
+		"coverage": 0.0,
+		"average": 0.0,
+		"attempted": 0,
+		"total": 0,
+		"has_data": false,
+	};
+
+
+func get_course_mastery(course_path: String, src: String, dst: String) -> Dictionary:
+	var curriculum: Dictionary = load_curriculum(src, dst);
+	if curriculum.is_empty():
+		return _empty_mastery();
+	#
+	var lesson: Dictionary = find_lesson_by_course(curriculum, course_path, src, dst);
+	if lesson.is_empty():
+		return _empty_mastery();
+	#
+	var exercise_data: Dictionary = load_exercise_data(lesson, src, dst);
+	if exercise_data.is_empty():
+		return _empty_mastery();
+	#
+	var subtopics: Variant = exercise_data.get("subtopics", []);
+	if typeof(subtopics) != TYPE_ARRAY:
+		return _empty_mastery();
+	#
+	var lesson_id: String = str(lesson.get("id", ""));
+	if lesson_id.is_empty():
+		return _empty_mastery();
+	#
+	return CourseProgress.get_lesson_mastery(lesson_id, src, dst, subtopics);
+
+
+func get_directory_mastery(dir_path: String, src: String, dst: String) -> Dictionary:
+	var curriculum: Dictionary = load_curriculum(src, dst);
+	if curriculum.is_empty():
+		return _empty_mastery();
+	#
+	var prefix: String = "res://data/cours/%s_%s/" % [src, dst];
+	var relative_dir: String = "";
+	if dir_path.begins_with(prefix):
+		relative_dir = dir_path.substr(prefix.length()).trim_suffix("/");
+	#
+	var score_sum: float = 0.0;
+	var coverage_sum: float = 0.0;
+	var attempted: int = 0;
+	var total: int = 0;
+	var count: int = 0;
+	var has_data: bool = false;
+	#
+	for lesson in get_curriculum_lessons(curriculum):
+		var course: String = str(lesson.get("course", ""));
+		if not relative_dir.is_empty() and not course.begins_with(relative_dir + "/"):
+			continue;
+		#
+		var mastery: Dictionary = get_course_mastery(prefix + course, src, dst);
+		if int(mastery.get("total", 0)) == 0:
+			continue;
+		#
+		count += 1;
+		score_sum += float(mastery.get("score", 0.0));
+		coverage_sum += float(mastery.get("coverage", 0.0));
+		attempted += int(mastery.get("attempted", 0));
+		total += int(mastery.get("total", 0));
+		has_data = has_data or bool(mastery.get("has_data", false));
+	#
+	if count == 0:
+		return _empty_mastery();
+	#
+	var score: float = score_sum / float(count);
+	return {
+		"score": clampf(score, 0.0, 1.0),
+		"coverage": clampf(coverage_sum / float(count), 0.0, 1.0),
+		"average": clampf(score, 0.0, 1.0),
+		"attempted": attempted,
+		"total": total,
+		"has_data": has_data,
 	};
 
 
