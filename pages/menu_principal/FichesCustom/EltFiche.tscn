@@ -1,7 +1,8 @@
-[gd_scene load_steps=3 format=3 uid="uid://brya431mhbnop"]
+[gd_scene load_steps=4 format=3 uid="uid://brya431mhbnop"]
 
 [ext_resource type="StyleBox" uid="uid://bj6mcjml42tu4" path="res://res/Theme/fiches/pn_elt_bg.tres" id="1_ifmgj"]
 [ext_resource type="Script" path="res://pages/menu_principal/FichesCustom/EltFiche.gd" id="2_ukrfa"]
+[ext_resource type="PackedScene" path="res://res/KnowledgeDot.tscn" id="3_dot"]
 
 [node name="ExElt1" type="PanelContainer"]
 custom_minimum_size = Vector2(50, 50)
@@ -13,6 +14,10 @@ script = ExtResource("2_ukrfa")
 [node name="Elt" type="HBoxContainer" parent="."]
 layout_mode = 2
 theme_override_constants/separation = 10
+
+[node name="KnowledgeDot" parent="Elt" instance=ExtResource("3_dot")]
+unique_name_in_owner = true
+layout_mode = 2
 
 [node name="Col1" type="VBoxContainer" parent="Elt"]
 unique_name_in_owner = true

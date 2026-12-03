@@ -8,8 +8,8 @@ var bt_node = preload("res://pages/menu_principal/FichesCustom/Bt_Fiche.tscn");
 func _on_bt_retour_pressed() -> void:
 	get_tree().change_scene_to_file("res://pages/menu_principal/MainMenu.tscn");
 
-func add_fiche_button(f_name: String, f_path: String, readonly: bool) -> Button:
-	var mbt: Button = bt_node.instantiate();
+func add_fiche_button(f_name: String, f_path: String, readonly: bool) -> ButtonFiche:
+	var mbt: ButtonFiche = bt_node.instantiate();
 	mbt.texte = f_name;
 	ListeFiches.add_child(mbt);
 	#
@@ -38,7 +38,21 @@ func _ready() -> void:
 			var label: String = Lib.get_fiche_nom(fp);
 			if not readonly:
 				label += " " + tr("(perso)");
-			add_fiche_button(label, fp, readonly);
+			var mbt: ButtonFiche = add_fiche_button(label, fp, readonly);
+			#
+			var mastery: Dictionary = Lib.get_sheet_mastery(
+				fp,
+				Global.current_lang_src,
+				Global.current_lang_dst
+			);
+			var coverage: float = float(mastery.get("coverage", 0.0));
+			var detail: String = tr("Coverage: %d %%") % int(round(coverage * 100.0));
+			mbt.set_mastery(
+				float(mastery.get("score", 0.0)),
+				bool(mastery.get("has_data", false)),
+				coverage,
+				detail
+			);
 
 func _on_bt_nouvelle_fiche_pressed() -> void:
 	Global.ouverture_fiche = "";

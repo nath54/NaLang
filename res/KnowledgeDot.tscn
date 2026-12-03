@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://res/KnowledgeDot.gd" id="1_dot"]
+
+[node name="KnowledgeDot" type="Control"]
+custom_minimum_size = Vector2(18, 18)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 1
+script = ExtResource("1_dot")

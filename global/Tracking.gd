@@ -15,6 +15,18 @@ const DEFAULT_BETA: float = 1.0
 const DEFAULT_EXPLORE: float = 0.1
 const DEFAULT_FLUSH_EVERY_ANSWER: bool = false
 
+# Seuils de maîtrise (modifiables dans user://tracking/config.json)
+const DEFAULT_MASTERY_GREEN: float = 0.8
+const DEFAULT_MASTERY_ORANGE: float = 0.4
+const DEFAULT_MASTERY_COVERAGE_GREEN: float = 0.8
+const DEFAULT_MASTERY_COVERAGE_ORANGE: float = 0.3
+
+# Couleurs des points de maîtrise
+const MASTERY_COLOR_GREY: Color = Color(0.55, 0.55, 0.55)
+const MASTERY_COLOR_RED: Color = Color(0.86, 0.25, 0.25)
+const MASTERY_COLOR_ORANGE: Color = Color(0.95, 0.64, 0.16)
+const MASTERY_COLOR_GREEN: Color = Color(0.25, 0.72, 0.36)
+
 # Caractères autorisés pour un nom de fichier
 const SAFE_CHARS: String = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_-"
 
@@ -60,6 +72,12 @@ func _default_config() -> Dictionary:
 		"state": {
 			"flush_every_answer": DEFAULT_FLUSH_EVERY_ANSWER,
 		},
+		"mastery": {
+			"green_threshold": DEFAULT_MASTERY_GREEN,
+			"orange_threshold": DEFAULT_MASTERY_ORANGE,
+			"coverage_green": DEFAULT_MASTERY_COVERAGE_GREEN,
+			"coverage_orange": DEFAULT_MASTERY_COVERAGE_ORANGE,
+		},
 	}
 
 
@@ -103,6 +121,51 @@ func _save_config() -> void:
 
 func get_config() -> Dictionary:
 	return config
+
+
+# ---------------------------------------------------------------------------
+# Maîtrise : couleurs et libellés
+# ---------------------------------------------------------------------------
+
+func _mastery_config() -> Dictionary:
+	if typeof(config.get("mastery")) == TYPE_DICTIONARY:
+		return config["mastery"]
+	return {
+		"green_threshold": DEFAULT_MASTERY_GREEN,
+		"orange_threshold": DEFAULT_MASTERY_ORANGE,
+		"coverage_green": DEFAULT_MASTERY_COVERAGE_GREEN,
+		"coverage_orange": DEFAULT_MASTERY_COVERAGE_ORANGE,
+	}
+
+
+func get_mastery_color(score: float, has_data: bool) -> Color:
+	if not has_data:
+		return MASTERY_COLOR_GREY
+	#
+	var mastery_cfg: Dictionary = _mastery_config()
+	var orange: float = float(mastery_cfg.get("orange_threshold", DEFAULT_MASTERY_ORANGE))
+	var green: float = float(mastery_cfg.get("green_threshold", DEFAULT_MASTERY_GREEN))
+	var clamped: float = clampf(score, 0.0, 1.0)
+	if clamped < orange:
+		return MASTERY_COLOR_RED
+	elif clamped < green:
+		return MASTERY_COLOR_ORANGE
+	return MASTERY_COLOR_GREEN
+
+
+func get_mastery_status(score: float, has_data: bool) -> String:
+	if not has_data:
+		return "Not started"
+	#
+	var mastery_cfg: Dictionary = _mastery_config()
+	var orange: float = float(mastery_cfg.get("orange_threshold", DEFAULT_MASTERY_ORANGE))
+	var green: float = float(mastery_cfg.get("green_threshold", DEFAULT_MASTERY_GREEN))
+	var clamped: float = clampf(score, 0.0, 1.0)
+	if clamped < orange:
+		return "Needs work"
+	elif clamped < green:
+		return "In progress"
+	return "Mastered"
 
 
 # ---------------------------------------------------------------------------

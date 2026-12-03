@@ -3,9 +3,32 @@ class_name EltFiche
 
 @export var words_1: Array = [];
 @export var words_2: Array = [];
+@export var sheet_id: String = "";
+@export var element_id: String = "";
+@export var lang_src: String = "";
+@export var lang_dst: String = "";
 var readonly: bool = false;
 
 var mot_node = preload("res://pages/menu_principal/FichesCustom/Mot.tscn");
+
+@onready var _mastery_dot: KnowledgeDot = %KnowledgeDot;
+
+func _ready() -> void:
+	_refresh_mastery_dot();
+
+func _refresh_mastery_dot() -> void:
+	if _mastery_dot == null:
+		return;
+	if sheet_id.is_empty() or element_id.is_empty():
+		_mastery_dot.set_mastery(0.0, false);
+		return;
+	#
+	var tries: int = Tracking.get_tries(sheet_id, element_id, lang_src, lang_dst);
+	var score: float = Tracking.get_score(sheet_id, element_id, lang_src, lang_dst);
+	var detail: String = "";
+	if tries > 0:
+		detail = tr("Attempts: %d") % tries;
+	_mastery_dot.set_mastery(score, tries > 0, 1.0, detail);
 
 func set_words_col(col: VBoxContainer, word_list: Array) -> void:
 	# Cleaning

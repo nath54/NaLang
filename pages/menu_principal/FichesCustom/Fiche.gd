@@ -30,6 +30,10 @@ func _ready() -> void:
 			var eltfiche: EltFiche = elt_node.instantiate();
 			eltfiche.words_1 = wds1;
 			eltfiche.words_2 = wds2;
+			eltfiche.sheet_id = Lib.get_fiche_id(fiche_path_);
+			eltfiche.element_id = str(element_id);
+			eltfiche.lang_src = Global.current_lang_src;
+			eltfiche.lang_dst = Global.current_lang_dst;
 			eltfiche.readonly = readonly;
 			%Elts_Container.add_child(eltfiche);
 		#

@@ -230,6 +230,53 @@ func get_element_importance(element: Dictionary, lang: String) -> float:
 	#
 	return Global.DEFAULT_IMPORTANCE;
 
+# Maîtrise globale d'une fiche pour la paire src>dst.
+# Seuls les éléments disponibles dans les deux langues sont pris en compte.
+# mastery = moyenne des scores * couverture (les éléments non travaillés comptent 0).
+func get_sheet_mastery(fiche_path: String, src: String, dst: String) -> Dictionary:
+	var elements: Dictionary = get_fiche_elements(fiche_path);
+	var sheet_id: String = get_fiche_id(fiche_path);
+	#
+	var total: int = 0;
+	var attempted: int = 0;
+	var score_sum: float = 0.0;
+	var attempted_score_sum: float = 0.0;
+	#
+	for element_key in elements.keys():
+		var element_id: String = str(element_key);
+		var element: Dictionary = elements[element_key];
+		var words_src: Array = element.get(src, []);
+		var words_dst: Array = element.get(dst, []);
+		if words_src.is_empty() or words_dst.is_empty():
+			continue;
+		#
+		total += 1;
+		var tries: int = Tracking.get_tries(sheet_id, element_id, src, dst);
+		if tries > 0:
+			attempted += 1;
+			var item_score: float = Tracking.get_score(sheet_id, element_id, src, dst);
+			score_sum += item_score;
+			attempted_score_sum += item_score;
+	#
+	var mastery: float = 0.0;
+	var coverage: float = 0.0;
+	var average_attempted: float = 0.0;
+	if total > 0:
+		mastery = score_sum / float(total);
+		coverage = float(attempted) / float(total);
+	if attempted > 0:
+		average_attempted = attempted_score_sum / float(attempted);
+	#
+	return {
+		"score": clampf(mastery, 0.0, 1.0),
+		"coverage": clampf(coverage, 0.0, 1.0),
+		"average": clampf(average_attempted, 0.0, 1.0),
+		"attempted": attempted,
+		"total": total,
+		"has_data": attempted > 0,
+	};
+
+
 # Renvoie [src, dst] selon le sens de la question courante
 func get_current_quiz_pair() -> Array[String]:
 	var pair: Array[String] = [];
