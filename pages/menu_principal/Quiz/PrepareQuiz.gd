@@ -59,10 +59,12 @@ func enleve_fiche_selection(fiche_path: String, node: BoutonAjoutFicheQuiz) -> v
 #
 func _on_opt_sens_item_selected(index) -> void:
 	Global.quiz_sens = index;
+	Global.save_settings();
 
 #
 func _on_opt_type_item_selected(index) -> void:
 	Global.quiz_type = index;
+	Global.save_settings();
 
 #
 func _on_bt_plus_pressed():
@@ -82,9 +84,20 @@ func _on_bouton_fiche_deselectionne(fiche_path: String, bt_node: BoutonAjoutFich
 
 #
 func _on_bt_start_quiz_pressed():
-	if len(Global.quiz_selected_fiches) == 0:
+	# On ne garde que les fiches qui contiennent les deux langues actuelles.
+	var availables: Array[String] = Lib.get_fiches_availables_for_theses_langs();
+	var usable: Array[String] = [];
+	for fiche_path in Global.quiz_selected_fiches:
+		if fiche_path in availables:
+			usable.append(fiche_path);
+	Global.quiz_selected_fiches = usable;
+	#
+	if Global.quiz_selected_fiches.is_empty():
 		%PopUpNoFicheSelected.visible = true;
 		return;
+	#
+	Global.save_settings();
+	#
 	if Global.quiz_type == Global.QUIZ_TYPE_CARTES:
 		get_tree().change_scene_to_file("res://pages/menu_principal/Quiz/Quiz_cartes.tscn");
 	elif Global.quiz_type == Global.QUIZ_TYPE_INPUT:
@@ -97,3 +110,4 @@ func _on_bt_ok_pressed():
 #
 func _on_opt_nb_qts_item_selected(index):
 	Global.quiz_tot_questions = OPTS_QUIZ_NB_QTS[index];
+	Global.save_settings();

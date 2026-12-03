@@ -11,29 +11,27 @@ var current_quiz_state: int = 0;
 
 #
 func init_quiz_turn() -> bool:
-	#
-	Global.quiz_nb_current_questions += 1;
-	if Global.quiz_nb_current_questions > Global.quiz_tot_questions:
+	# On ne lance pas plus de questions que demandé.
+	if Global.quiz_nb_current_questions >= Global.quiz_tot_questions:
 		get_tree().change_scene_to_file("res://pages/menu_principal/Quiz/Quiz_result.tscn");
 		return false;
-	#
-	current_quiz_state = 1;
 	#
 	if Global.quiz_sens == Global.QUIZ_SENS_DST_SRC:
 		Global.current_quiz_question_sens = Global.QUIZ_SENS_DST_SRC;
 	elif Global.quiz_sens == Global.QUIZ_SENS_SRC_DST:
 		Global.current_quiz_question_sens = Global.QUIZ_SENS_SRC_DST;
 	else:
-		if Global.rng.randi_range(0, 1) == 0:
-			Global.current_quiz_question_sens = Global.QUIZ_SENS_DST_SRC;
-		else:
-			Global.current_quiz_question_sens = Global.QUIZ_SENS_SRC_DST;
+		Global.current_quiz_question_sens = Global.rng.randi_range(0, 1);
 	#
-	Global.current_quiz_element = Lib.select_quiz_next_question();
-	#
-	if Global.current_quiz_element == "":
+	var element_key: String = Lib.select_quiz_next_question();
+	if element_key == "":
+		# Plus aucun élément disponible : le quiz est terminé.
 		get_tree().change_scene_to_file("res://pages/menu_principal/Quiz/Quiz_result.tscn");
 		return false;
+	#
+	Global.current_quiz_element = element_key;
+	Global.quiz_nb_current_questions += 1;
+	current_quiz_state = 1;
 	#
 	return true;
 

@@ -29,9 +29,16 @@ func load_text_file(path: String) -> String:
 	return txt;
 
 # On charge un fichier json
+# Retourne un dictionnaire vide si le fichier est absent ou invalide.
 func load_file(path: String) -> Dictionary:
 	var txt: String = FileAccess.get_file_as_string(path);
-	var data: Dictionary = JSON.parse_string(txt);
+	if txt.is_empty():
+		return {};
+	#
+	var data: Variant = JSON.parse_string(txt);
+	if typeof(data) != TYPE_DICTIONARY:
+		return {};
+	#
 	return data;
 
 # Retourne true si la fiche a bien été chargée
@@ -43,6 +50,9 @@ func charge_fiche(path: String) -> bool:
 		return false;
 	#
 	var fiche: Dictionary = load_file(path);
+	if fiche.is_empty():
+		push_error("Fiche invalide : " + path);
+		return false;
 	#
 	_normalize_fiche(fiche);
 	#
@@ -91,33 +101,47 @@ func get_fiches_availables_for_theses_langs() -> Array[String]:
 # Récupère le nom d'une fiche avec son path
 func get_fiche_nom(fiche_path: String) -> String:
 	# On s'assure que la fiche soit bien chargée
-	charge_fiche(fiche_path);
-	# On renvoie son nom
-	if Global.current_lang_src in Global.loaded_fiches[fiche_path]["name"]:
-		return Global.loaded_fiches[fiche_path]["name"][Global.current_lang_src];
-	else:
-		return Global.loaded_fiches[fiche_path]["name"][Global.loaded_fiches[fiche_path]["name"].keys()[0]];
+	if not charge_fiche(fiche_path):
+		return fiche_path.get_file().get_basename();
+	#
+	var names: Variant = Global.loaded_fiches[fiche_path].get("name", {});
+	if typeof(names) != TYPE_DICTIONARY or names.is_empty():
+		return fiche_path.get_file().get_basename();
+	#
+	if Global.current_lang_src in names:
+		return str(names[Global.current_lang_src]);
+	return str(names.values()[0]);
 
 # Récupère les langues d'une fiche avec son path
 func get_fiche_langs(fiche_path: String) -> Array[String]:
-	# On s'assure que la fiche soit bien chargée
-	charge_fiche(fiche_path);
-	# On renvoie son nom
 	var langs: Array[String] = [];
-	langs.assign(Global.loaded_fiches[fiche_path]["langs"]);
+	# On s'assure que la fiche soit bien chargée
+	if not charge_fiche(fiche_path):
+		return langs;
+	#
+	var raw: Variant = Global.loaded_fiches[fiche_path].get("langs", []);
+	if typeof(raw) == TYPE_ARRAY:
+		for lang in raw:
+			langs.append(str(lang));
 	return langs;
 
 # Récupère les éléments d'une fiche avec son path
 # (Dictionary : "<element_id>" -> element dict)
 func get_fiche_elements(fiche_path: String) -> Dictionary:
 	# On s'assure que la fiche soit bien chargée
-	charge_fiche(fiche_path);
-	# On renvoie son data
-	return Global.loaded_fiches[fiche_path]["elements"];
+	if not charge_fiche(fiche_path):
+		return {};
+	#
+	var elements: Variant = Global.loaded_fiches[fiche_path].get("elements", {});
+	if typeof(elements) != TYPE_DICTIONARY:
+		return {};
+	return elements;
 
 # Récupère l'identifiant stable d'une fiche (champ "id", sinon son chemin)
 func get_fiche_id(fiche_path: String) -> String:
-	charge_fiche(fiche_path);
+	if not charge_fiche(fiche_path):
+		return fiche_path;
+	#
 	var fiche: Dictionary = Global.loaded_fiches[fiche_path];
 	if fiche.has("id"):
 		return str(fiche["id"]);
@@ -222,6 +246,9 @@ func record_current_quiz_answer(score_value: float, quiz_type: String) -> void:
 	var ref: Dictionary = Global.quiz_all_element_refs.get(Global.current_quiz_element, {});
 	if ref.is_empty():
 		return;
+	#
+	Global.quiz_nb_answers += 1;
+	#
 	var pair: Array[String] = get_current_quiz_pair();
 	var elapsed_ms: int = 0;
 	if Global.current_quiz_question_start_ms > 0:
@@ -284,21 +311,28 @@ func charge_discussion(path: String) -> bool:
 		return false;
 	#
 	var discussion: Dictionary = load_file(path);
+	if discussion.is_empty():
+		push_error("Discussion invalide : " + path);
+		return false;
 	#
 	Global.loaded_discussions[path] = discussion;
 	#
 	return true;
 
-# Réupère la liste des chemins des fiches
+# Réupère la liste des chemins des discussions
 func get_discussions() -> Array[String]:
-	return list_files_in_directory(Global.dir_discussions);
+	var result: Array[String] = [];
+	for path in list_files_in_directory(Global.dir_discussions):
+		if path.ends_with(".json"):
+			result.append(path);
+	return result;
 
-# Réupère la liste des chemins des fiches disponibles pour le couple de langue sélectionné
+# Réupère la liste des discussions disponibles pour le couple de langues sélectionné
 func get_discussions_availables_for_theses_langs() -> Array[String]:
 	#
 	var result: Array[String] = [];
 	#
-	for path in get_fiches():
+	for path in get_discussions():
 		#
 		var discussion_langs: Array[String] = get_discussion_langs(path);
 		#
@@ -307,31 +341,51 @@ func get_discussions_availables_for_theses_langs() -> Array[String]:
 	#
 	return result;
 
-# Récupère le nom d'une fiche avec son path
-func get_discussion_nom(path: String, lang: String = Global.current_lang_src) -> String:
-	# On s'assure que la fiche soit bien chargée
-	charge_discussion(path);
-	# On renvoie son nom
-	if lang in Global.loaded_discussions[path]["name"]:
-		return Global.loaded_discussions[path]["name"][lang];
-	else:
-		return Global.loaded_discussions[path]["name"][Global.loaded_discussions[path]["name"].keys()[0]];
+# Récupère le nom d'une discussion avec son path
+# Si "lang" est vide, on utilise la langue source courante.
+func get_discussion_nom(path: String, lang: String = "") -> String:
+	if lang.is_empty():
+		lang = Global.current_lang_src;
+	#
+	# On s'assure que la discussion soit bien chargée
+	if not charge_discussion(path):
+		return path.get_file().get_basename();
+	#
+	var names: Variant = Global.loaded_discussions[path].get("name", {});
+	if typeof(names) != TYPE_DICTIONARY or names.is_empty():
+		return path.get_file().get_basename();
+	#
+	if lang in names:
+		return str(names[lang]);
+	return str(names.values()[0]);
 
-# Récupère les langues d'une fiche avec son path
+# Récupère les langues d'une discussion avec son path
 func get_discussion_langs(path: String) -> Array[String]:
-	# On s'assure que la fiche soit bien chargée
-	charge_discussion(path);
-	# On renvoie son nom
 	var langs: Array[String] = [];
-	langs.assign(Global.loaded_discussions[path]["langs"]);
+	# On s'assure que la discussion soit bien chargée
+	if not charge_discussion(path):
+		return langs;
+	#
+	var raw: Variant = Global.loaded_discussions[path].get("langs", []);
+	if typeof(raw) == TYPE_ARRAY:
+		for lang in raw:
+			langs.append(str(lang));
 	return langs;
 
-# Récupère les éléments d'une fiche avec son path
+# Récupère les répliques d'une discussion pour une langue
 func get_discussion_discussions(path: String, lang: String) -> Array:
-	# On s'assure que la fiche soit bien chargée
-	charge_discussion(path);
-	# On renvoie son data
-	return Global.loaded_discussions[path]["discussion"][lang];
+	# On s'assure que la discussion soit bien chargée
+	if not charge_discussion(path):
+		return [];
+	#
+	var discussion: Variant = Global.loaded_discussions[path].get("discussion", {});
+	if typeof(discussion) != TYPE_DICTIONARY:
+		return [];
+	#
+	var lines: Variant = discussion.get(lang, []);
+	if typeof(lines) != TYPE_ARRAY:
+		return [];
+	return lines;
 
 # Function to calculate the Levenshtein distance between two strings
 func levenshtein_distance(str1: String, str2: String) -> int:
@@ -599,7 +653,7 @@ const traite_txt_chars_replacement: Dictionary = {
 	"ẓ": "z"
 };
 
-const traite_txt_chars_to_remove: String = " ,?;.:/!§*µ%$£^<>&~\"'{}()[]-|`_\\^@°=+€0123456789";
+const traite_txt_chars_to_remove: String = " ,?;.:/!§*µ%$£^<>&~\"'{}()[]-|`_\\^@°=+€";
 
 #
 func traite_txt(str: String) -> String:
@@ -656,5 +710,6 @@ func init_quiz_variables() -> void:
 	#
 	Global.current_quiz_element = "";
 	Global.quiz_nb_current_questions = 0;
+	Global.quiz_nb_answers = 0;
 	Global.quiz_score = 0;
 	Global.current_quiz_done_elements = {};

@@ -12,12 +12,14 @@ func _ready() -> void:
 		Global.ouverture_fiche = "";
 		#
 		fiche_path = fiche_path_;
-		Lib.charge_fiche(fiche_path_);
-		var data: Dictionary = Global.loaded_fiches[fiche_path_];
+		if not Lib.charge_fiche(fiche_path_):
+			%Titre.text = "Fiche introuvable";
+			return;
+		var data: Dictionary = Global.loaded_fiches.get(fiche_path_, {});
 		#
 		%Titre.text = "Fiche : " + Lib.get_fiche_nom(fiche_path_);
 		#
-		var elements: Dictionary = data["elements"];
+		var elements: Dictionary = data.get("elements", {});
 		for element_id in elements.keys():
 			var elt: Dictionary = elements[element_id];
 			var wds1: Array = elt.get(Global.current_lang_src, []);

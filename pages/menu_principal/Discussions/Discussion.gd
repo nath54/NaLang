@@ -19,7 +19,10 @@ func display_discussion() -> void:
 	var elts_discussion_lang_dst: Array = Lib.get_discussion_discussions(Global.ouverture_discussion, Global.current_lang_dst);
 	var elts_discussion_lang_src: Array = Lib.get_discussion_discussions(Global.ouverture_discussion, Global.current_lang_src);
 	#
-	for i in range(len(elts_discussion_lang_dst)):
+	# Les deux langues peuvent ne pas avoir le même nombre de répliques.
+	var nb_repliques: int = mini(elts_discussion_lang_dst.size(), elts_discussion_lang_src.size());
+	#
+	for i in range(nb_repliques):
 		#
 		var elt_discussion: EltDiscussion = preload("res://pages/menu_principal/Discussions/Elt_Discussion.tscn").instantiate();
 		#

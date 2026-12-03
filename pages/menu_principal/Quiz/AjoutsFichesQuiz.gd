@@ -6,7 +6,7 @@ signal on_fiche_selected(fiche_path: String);
 
 func _ready() -> void:
 	#
-	for fiche_path in Lib.get_fiches():
+	for fiche_path in Lib.get_fiches_availables_for_theses_langs():
 		#
 		if not fiche_path in Global.quiz_selected_fiches:
 			var bt: BoutonAjoutFicheQuiz = resbt.instantiate();
