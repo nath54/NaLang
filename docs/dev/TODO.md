@@ -1,0 +1,408 @@
+# TODO — NaLang
+
+> Dernière mise à jour : 2026-12-03
+>
+> Ce document sert de feuille de route technique. Les cases `[x]` correspondent à ce qui a
+> déjà été corrigé ; les sections suivantes détaillent ce qu'il reste à faire, par priorité.
+
+## Légende
+
+- `[x]` fait
+- `[ ]` à faire
+- **P0** : à faire en premier (bloquant ou risque de régression visible)
+- **P1** : important pour une version propre
+- **P2** : amélioration / dette technique
+
+---
+
+## 1. Fait
+
+### 1.1 Quiz — score et déroulement
+
+- [x] Corriger le décalage d'une question dans `pages/menu_principal/Quiz/Quiz_ecrire.gd`
+      et `Quiz_cartes.gd` : `init_quiz_turn()` n'incrémente plus le compteur avant de vérifier
+      la limite ; il l'incrémente seulement quand une question est réellement affichée.
+- [x] Ajouter `Global.quiz_nb_answers` (nombre de réponses réellement enregistrées), remis à zéro
+      dans `Lib.init_quiz_variables()`.
+- [x] Utiliser `quiz_nb_answers` dans `Quiz_result.gd` pour le score affiché et le ratio
+      (`Score : X / N` où `N` = réponses données, et non questions lancées + 1).
+- [x] Afficher un message dédié quand aucune question n'a été répondue.
+- [x] Terminer proprement le quiz quand `select_quiz_next_question()` ne renvoie plus d'élément.
+
+### 1.2 Discussions
+
+- [x] `Lib.get_discussions()` filtre désormais les `.json` (ignore `Template.json_`).
+- [x] `Lib.get_discussions_availables_for_theses_langs()` parcourt `get_discussions()` et non
+      `get_fiches()`.
+- [x] Remplacer l'argument par défaut invalide
+      `get_discussion_nom(path, lang = Global.current_lang_src)` par
+      `lang: String = ""` + résolution au runtime.
+- [x] Ajouter des gardes dans `get_discussion_nom`, `get_discussion_langs`,
+      `get_discussion_discussions`, `charge_discussion`.
+- [x] `Discussion.gd` itère sur `mini(nb_dst, nb_src)` pour éviter un accès hors bornes quand
+      les deux langues n'ont pas le même nombre de répliques.
+
+### 1.3 Robustesse des données JSON
+
+- [x] `Lib.load_file()` retourne `{}` si le fichier est vide ou si le JSON n'est pas un
+      dictionnaire.
+- [x] `Lib.charge_fiche()` et `Lib.charge_discussion()` valident le contenu et renvoient `false`
+      en cas d'échec (avec `push_error`).
+- [x] `get_fiche_nom`, `get_fiche_langs`, `get_fiche_elements`, `get_fiche_id` ne supposent plus
+      que la fiche est valide.
+- [x] `Fiche.gd` affiche « Fiche introuvable » si le chargement échoue.
+- [x] `EditFiche._load_existing()` gère un échec de chargement et des champs `langs` / `name`
+      mal formés.
+
+### 1.4 Sélection des fiches pour le quiz
+
+- [x] `AjoutsFichesQuiz.gd` ne liste que les fiches compatibles avec la paire de langues active
+      (`Lib.get_fiches_availables_for_theses_langs()`).
+- [x] `PrepareQuiz._on_bt_start_quiz_pressed()` filtre à nouveau `Global.quiz_selected_fiches`
+      et affiche la popup si plus aucune fiche n'est utilisable.
+
+### 1.5 Édition des fiches personnalisées
+
+- [x] Ajouter `title_lang` dans `EditFiche.gd` pour savoir quelle langue a fourni le titre affiché.
+- [x] À l'enregistrement d'une fiche existante, conserver `original_names` et ne mettre à jour
+      que la langue du titre affiché ; les autres langues gardent leur nom.
+- [x] Les nouvelles fiches appliquent toujours le titre saisi à toutes les langues.
+
+### 1.6 Préférences persistantes
+
+- [x] Ajouter `Global.SETTINGS_PATH = "user://settings.json"`.
+- [x] Ajouter `Global._load_settings()` et `Global.save_settings()` (langues, sens du quiz,
+      type de quiz, nombre de questions).
+- [x] Charger les préférences dans `Global._ready()` et appeler `rng.randomize()`.
+- [x] Garantir `current_lang_src != current_lang_dst` au chargement.
+- [x] `Change_Languages_To_Learn.gd` : refuse la même langue des deux côtés, sauvegarde les
+      préférences, supprime le `print()` de debug et la variable locale qui masquait
+      `lang_selection`.
+- [x] `PrepareQuiz.gd` : sauvegarde les préférences à chaque changement d'option.
+
+### 1.7 Normalisation des réponses
+
+- [x] `Lib.traite_txt_chars_to_remove` ne supprime plus les chiffres, ce qui permet de répondre
+      aux fiches de nombres.
+
+### 1.8 Navigation dans les cours
+
+- [x] `Cours.gd` construit les chemins avec `String.path_join()` (plus de double slash à la racine).
+- [x] Détection des dossiers via `DirAccess.dir_exists_absolute()` au lieu de « le nom ne contient
+      pas de point ».
+- [x] Préchargement des scènes `ButtonFile` / `ButtonDirectory` en constantes.
+
+### 1.9 Packaging et documentation
+
+- [x] Nettoyer `project.godot` : suppression de `run/image="res://bh.png"` (fichier inexistant),
+      de `run/description` et `run/name` (« Aprender Español »), correction des fautes dans
+      `config/description`.
+- [x] Réécrire `README.md` : fonctionnalités, langues réellement proposées, prérequis,
+      commandes de lancement, structure, format des fiches v2, suivi de progression, outils,
+      crédits.
+
+### 1.10 Vérification statique
+
+- [x] Parser/linter les scripts modifiés avec `gdtoolkit` : aucune erreur de syntaxe ou
+      d'indentation (seuls des avertissements de style préexistants subsistent).
+- [x] Supprimer l'installation temporaire de `gdtoolkit` du projet.
+
+> **Non validé** : l'exécution réelle dans Godot n'a pas pu être faite (aucun binaire Godot
+> disponible dans l'environnement de travail). C'est l'objet de la section 2.1.
+
+---
+
+## 2. À faire maintenant
+
+### Ordre recommandé
+
+1. **2.1 (P0)** — valider le projet dans Godot : sans cela, les corrections restent théoriques.
+2. **2.5 (P1)** — finir le quiz : c'est la partie la plus visible pour l'utilisateur.
+3. **2.2 (P1)** — CI et tests : verrouiller le score et le tracking avant d'ajouter des features.
+4. **2.4 (P1)** — hygiène des données et des chemins : à faire avant tout export.
+5. **2.3 (P1)** — localisation de l'interface.
+6. **2.6 à 2.8 (P2)** — dette technique, packaging et licence.
+
+### 2.1 P0 — Valider le projet dans Godot
+
+Objectif : s'assurer que les corrections ci-dessus fonctionnent réellement et n'ont rien cassé.
+
+- [ ] Installer **Godot 4.2** (version correspondant à `config/features`).
+- [ ] Vérifier le chargement headless :
+      ```bash
+      godot --headless --path . --quit
+      ```
+      Attendu : aucune erreur de parse, de scène ou de ressource manquante.
+- [ ] Ouvrir l'éditeur et vérifier que tous les scripts se compilent sans erreur
+      (panneau *Debugger* / *Errors*).
+- [ ] Tester le quiz en mode saisie :
+      - lancer 10 questions, vérifier que le résultat affiche bien `/10` ;
+      - arrêter après 3 réponses, vérifier `/3` ;
+      - répondre partiellement (faute de frappe) et vérifier le score partiel ;
+      - tester une fiche de nombres pour vérifier que les chiffres sont acceptés.
+- [ ] Tester le quiz en mode cartes :
+      - 10 questions complètes ;
+      - arrêt en cours de question ;
+      - quiz avec moins d'éléments que le nombre de questions demandé.
+- [ ] Tester les fiches personnalisées :
+      - créer une fiche, vérifier le fichier dans `user://custom_fiches/` ;
+      - modifier le titre, vérifier que les noms des autres langues sont conservés ;
+      - changer les colonnes de langues puis enregistrer ;
+      - supprimer la fiche et vérifier que le suivi (`Tracking.delete_sheet`) est nettoyé.
+- [ ] Tester les discussions :
+      - ouvrir une discussion dont les tableaux `fr` et `es` n'ont pas la même longueur ;
+      - vérifier qu'il n'y a pas de crash et que l'affichage est cohérent.
+- [ ] Tester la robustesse :
+      - placer un JSON invalide dans `user://custom_fiches/` et vérifier que la liste ne crashe pas ;
+      - placer un JSON invalide dans `data/discussions/` (en local) et vérifier le comportement.
+- [ ] Tester la persistance :
+      - changer la langue cible et les options de quiz ;
+      - quitter puis relancer ;
+      - vérifier que `user://settings.json` est relu et que l'interface est cohérente.
+- [ ] Vérifier la navigation dans les cours :
+      - racine de `fr_es`, sous-dossier, fichier `.txt` ;
+      - dossier dont le nom contient un point ;
+      - paire de langues sans dossier de cours (message vide, pas de crash).
+
+**Critère d'acceptation** : aucun crash, scores corrects, préférences conservées, et
+aucune erreur dans la console Godot.
+
+### 2.2 P1 — Tests automatisés et CI
+
+Objectif : éviter les régressions sur le quiz, le tracking et les outils Python.
+
+- [ ] Choisir une stratégie de test GDScript :
+      - option A : **GUT** (Godot Unit Test) ;
+      - option B : scènes/scripts headless lancés par `godot --headless --script`.
+- [ ] Ajouter `tests/` avec au minimum :
+      - [ ] test de `Lib.traite_txt` (accents, chiffres, ponctuation) ;
+      - [ ] test de `Lib.normalized_levenshtein_distance` ;
+      - [ ] test de `Lib.get_fiche_id` / `get_fiche_langs` sur fiche valide et invalide ;
+      - [ ] test de `Tracking.rebuild_state` à partir d'un historique JSONL factice ;
+      - [ ] test de `Tracking.record_answer` (score pondéré, `last_n`, `tries`).
+- [ ] Ajouter un fichier `.gdlintrc` et une commande de lint :
+      ```bash
+      gdlint global pages
+      ```
+      (les warnings de style existants peuvent être corrigés progressivement).
+- [ ] Ajouter une CI GitHub Actions :
+      - [ ] job GDScript : Godot headless + `gdlint` ;
+      - [ ] job Python : `pytest` sur `tools/` et `data/verify_errors.py`.
+- [ ] Rendre `data/verify_errors.py` importable et testable :
+      - [ ] déplacer l'exécution dans `main()` sous `if __name__ == "__main__":` ;
+      - [ ] remplacer `open("./language-codes.json")` par un chemin relatif au fichier
+            (`Path(__file__).parent / "language-codes.json"`) ;
+      - [ ] ajouter des tests sur des extraits BBCode valides/invalides.
+- [ ] Ajouter un `Makefile` ou des scripts `scripts/check.sh` regroupant :
+      ```bash
+      godot --headless --path . --quit
+      gdlint global pages
+      python -m pytest
+      ```
+
+**Critère d'acceptation** : la CI passe sur `main`, et les tests couvrent le calcul du score
+du quiz et la reconstruction du tracking.
+
+### 2.3 P1 — Localiser l'interface
+
+Objectif : l'interface est actuellement entièrement en français, alors que l'application sert
+à apprendre plusieurs langues.
+
+- [ ] Créer `res/i18n/` avec des fichiers CSV de traduction :
+      - [ ] `ui_fr.csv` (référence) ;
+      - [ ] `ui_en.csv` au minimum ;
+      - [ ] éventuellement `ui_es.csv`, `ui_de.csv`.
+- [ ] Déclarer les traductions dans `project.godot` :
+      ```ini
+      [internationalization]
+      locale/translations=PackedStringArray("res://res/i18n/ui_fr.csv", "res://res/i18n/ui_en.csv")
+      ```
+- [ ] Recenser les chaînes en dur :
+      ```bash
+      rg -n 'text = "|\.text = "|%Label.*\.text = "' pages global
+      ```
+- [ ] Remplacer les chaînes par des clés `tr("...")` dans les scripts et les `.tscn`
+      (les `.tscn` acceptent aussi `text = "KEY"` avec `auto_translate_mode`).
+- [ ] Prioriser les écrans :
+      - [ ] `MainMenu.tscn` ;
+      - [ ] `PrepareQuiz.tscn` / `Quiz_*.tscn` / `Quiz_result.tscn` ;
+      - [ ] `FichesCustom/*.tscn` ;
+      - [ ] `Parametres/*.tscn` ;
+      - [ ] `NotionsImportantes/Cours.tscn` ;
+      - [ ] `Discussions/*.tscn`.
+- [ ] Ajouter un sélecteur de langue d'interface (distinct de la paire de langues apprises)
+      dans les paramètres.
+- [ ] Persister la locale d'interface dans `user://settings.json`
+      (`"ui_locale": "fr"`).
+- [ ] Tester le changement de locale à chaud et vérifier que les textes longs ne débordent pas
+      (les libellés allemands/anglais sont souvent plus longs).
+
+**Critère d'acceptation** : l'application démarre en français par défaut, peut basculer en
+anglais, et aucune chaîne visible ne reste codée en dur dans les écrans prioritaires.
+
+### 2.4 P1 — Hygiène des données et des chemins
+
+Objectif : éviter les problèmes de chemins accentués / espaces / apostrophes lors des exports
+(Windows, Android, macOS) et fiabiliser les données.
+
+- [ ] Lister les fichiers à risque :
+      ```bash
+      find data -type f | rg "[^ -~]|'| "
+      ```
+- [ ] Décider d'une convention ASCII pour `data/cours/` (ex. `Structures_Avancees`,
+      `Regles_d_ecriture`, `Etiquette`) et écrire un script de renommage idempotent dans
+      `tools/`.
+- [ ] Mettre à jour les références éventuelles (prompts, README, scripts).
+- [ ] Déplacer `data/discussions/Template.json_` hors de `data/discussions/`
+      (ex. `data/templates/discussion_template.json`) pour ne pas polluer la liste.
+- [ ] Décider du sort du russe :
+      - [ ] soit décommenter `"ru"` dans `Global.LANGUAGES_NAMES` et vérifier les cours `fr_ru` ;
+      - [ ] soit retirer les données `ru` des fiches ou documenter qu'elles sont inactives.
+- [ ] Lancer le vérificateur BBCode sur tous les cours :
+      ```bash
+      cd data && python verify_errors.py
+      ```
+      puis corriger ou consigner les erreurs restantes.
+- [ ] Lancer `compute_importance.py` en `--dry-run` et vérifier les anomalies
+      (importances à 0, langues ignorées faute de dépendances).
+- [ ] Ajouter un validateur de schéma JSON pour `data/fiches/*.json` et
+      `data/discussions/*.json` (script Python ou JSON Schema).
+
+**Critère d'acceptation** : aucun chemin de ressource ne contient de caractère accentué ou
+d'espace, les cours passent le vérificateur BBCode, et les fiches respectent le schéma v2.
+
+### 2.5 P1 — Finir le quiz (UX et robustesse)
+
+- [ ] Corriger le double avancement possible via la touche Entrée :
+      `Quiz_ecrire.gd` écoute à la fois `Bt_Validate` et l'action `Quiz_Input_Validate`.
+      Ajouter un verrou (`is_processing` ou vérification stricte de `current_quiz_state`)
+      pour éviter de passer deux états d'un coup.
+- [ ] Rendre `current_quiz_allow_repetitions` configurable :
+      - [ ] ajouter une option dans `PrepareQuiz.tscn` ;
+      - [ ] la sauvegarder dans `Global.save_settings()` ;
+      - [ ] vérifier le comportement de `select_quiz_next_question()` dans les deux modes.
+- [ ] Persister les fiches sélectionnées :
+      - [ ] stocker `quiz_selected_fiches` dans `settings.json` (ou un fichier séparé) ;
+      - [ ] revalider les chemins au démarrage (fiche supprimée, langues changées).
+- [ ] Afficher un avertissement avant de lancer un quiz si le nombre d'éléments disponibles
+      est inférieur au nombre de questions demandé.
+- [ ] Améliorer le retour utilisateur :
+      - [ ] afficher la réponse attendue même en cas de score partiel ;
+      - [ ] distinguer « réponse vide » de « mauvaise réponse » ;
+      - [ ] proposer un bouton « revoir la fiche » à la fin du quiz.
+- [ ] Ajouter des tests pour `init_quiz_turn` (limite, plus d'éléments, répétitions).
+
+**Critère d'acceptation** : un quiz de 10 questions affiche toujours `/10`, la touche Entrée
+ne saute pas d'état, et les options choisies sont conservées entre deux lancements.
+
+### 2.6 P2 — Caches, historique et schémas
+
+- [ ] Appliquer `MAX_LOADED_FICHES` / `MAX_LOADED_DISCUSSIONS` :
+      - [ ] implémenter une éviction LRU simple dans `Global` ;
+      - [ ] ou supprimer ces constantes si elles restent inutilisées.
+- [ ] Borner l'historique `user://tracking/history/*.jsonl` :
+      - [ ] ajouter une compaction (réécriture périodique) ou une rotation ;
+      - [ ] documenter la politique de conservation.
+- [ ] Versionner explicitement les schémas :
+      - [ ] `schema` dans `settings.json` et `config.json` ;
+      - [ ] migration si une clé change ;
+      - [ ] test de compatibilité avec un ancien `config.json`.
+- [ ] Éviter l'écriture d'historique à chaque réponse si `flush_every_answer` est faux
+      (déjà le cas pour l'état, mais l'historique est toujours écrit) :
+      - [ ] option pour bufferiser l'historique ;
+      - [ ] s'assurer qu'un crash ne perd pas plus d'une réponse.
+- [ ] Ajouter des tests pour `flush()`, `_exit_tree()` et `delete_sheet()`.
+
+**Critère d'acceptation** : le cache ne grandit pas indéfiniment, l'historique reste borné,
+et une montée de version ne casse pas les données existantes.
+
+### 2.7 P2 — Refactoriser les conventions et l'architecture
+
+- [ ] Écrire un guide de style court dans `docs/dev/STYLE.md` :
+      - [ ] identifiants de code en anglais, chaînes UI via `tr()` avec des clés stables ;
+      - [ ] fichiers `snake_case.gd`, classes `PascalCase` ;
+      - [ ] une fonction = une responsabilité ;
+      - [ ] types de retour explicites.
+- [ ] Renommer progressivement les fichiers incohérents
+      (`Quiz_cartes.gd` → `quiz_cards.gd`, `PrepareQuiz.gd` → `quiz_setup.gd`, etc.).
+- [ ] Extraire l'état du quiz de `Global` vers une classe dédiée (`QuizSession`).
+- [ ] Remplacer les dictionnaires à clés String par des `Resource` typées pour les fiches
+      et les éléments (ou au minimum des `class_name`).
+- [ ] Corriger les noms `..._for_theses_langs` → `..._for_current_langs`.
+- [ ] Nettoyer le code mort :
+      - [ ] `MainMenu._on_bt_parametres_pressed()` (`pass`, bouton caché) ;
+      - [ ] `Global.fiches_uses` / `discussions_uses` s'ils ne servent pas ;
+      - [ ] `ListeDiscussions` peut utiliser `Lib.get_discussions()`.
+- [ ] Uniformiser la connexion des signaux (tout dans `_ready()` ou tout dans les `.tscn`).
+
+**Critère d'acceptation** : le guide de style existe, les nouveaux fichiers le respectent, et
+les anciens sont migrés au fur et à mesure sans casser les scènes.
+
+### 2.8 P2 — Packaging, licence et crédits
+
+- [ ] Choisir une licence pour le code et ajouter un fichier `LICENSE`.
+- [ ] Vérifier et créditer les licences des ressources :
+      - [ ] police Merriweather (OFL déjà présent) ;
+      - [ ] drapeaux de `res/Flags/` ;
+      - [ ] icônes de `res/icons/`.
+- [ ] Ajouter des captures d'écran au README (`docs/screenshots/`).
+- [ ] Ajouter des presets d'export (`export_presets.cfg` n'est pas versionné actuellement) :
+      - [ ] desktop Linux/Windows/macOS ;
+      - [ ] Android.
+- [ ] Tester un export réel et vérifier les chemins de données (`res://` en lecture seule,
+      `user://` pour les fiches et le tracking).
+- [ ] Ajouter un `CHANGELOG.md` et une politique de version (SemVer).
+
+**Critère d'acceptation** : un export de test se lance, lit les fiches embarquées et écrit
+les fiches utilisateur dans `user://`.
+
+---
+
+## 3. Backlog (idées)
+
+- [ ] Répétition espacée plus fine (SM-2 ou FSRS) à la place du score pondéré actuel.
+- [ ] Écran de statistiques (mots appris, taux de réussite, temps par question).
+- [ ] Import / export de fiches (CSV, Anki, JSON).
+- [ ] Recherche dans les fiches et les cours.
+- [ ] Prononciation audio / TTS.
+- [ ] Objectifs quotidiens et rappels.
+- [ ] Accessibilité : taille de police, contraste, navigation clavier.
+- [ ] Mode sombre (le thème `DarkAppTheme.tres` existe déjà mais n'est pas utilisé).
+- [ ] Sauvegarde / restauration des données utilisateur.
+
+---
+
+## 4. Commandes utiles
+
+```bash
+# Lancer le projet
+godot --path .
+
+# Vérification headless
+godot --headless --path . --quit
+
+# Lint GDScript (si gdtoolkit est installé)
+gdlint global pages
+
+# Formater GDScript
+gdformat global pages
+
+# Outils Python
+python tools/migrate_fiches.py
+python tools/compute_importance.py --dry-run
+cd data && python verify_errors.py
+```
+
+---
+
+## 5. Notes et risques
+
+- **Pas de binaire Godot dans l'environnement de travail** : les corrections ont été validées
+  par parsing statique (`gdtoolkit`) mais pas par exécution. La section 2.1 est donc prioritaire.
+- **`project.godot` cible Godot 4.2** : ne pas introduire d'API 4.3+ avant décision de montée
+  de version.
+- **Les cours sont générés** (voir `data/prompt_cours.txt`) : toute correction de contenu doit
+  être répercutée dans les prompts ou dans `data/verify_errors.py`.
+- **Chemins accentués** : risque principal pour les exports Android/Windows ; à traiter avant
+  la première release publique.
+- **Pas de licence** : à régler avant toute distribution.
