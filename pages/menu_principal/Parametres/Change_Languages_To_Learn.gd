@@ -2,45 +2,55 @@ extends Control
 
 const LANG_SELECTION_SRC: int = 0;
 const LANG_SELECTION_DST: int = 1;
+const LANG_ITEM_SCENE: PackedScene = preload("res://pages/menu_principal/Parametres/Element_Item_Lang.tscn");
 
 var lang_selection: int = LANG_SELECTION_DST;
 
 # Called when the node enters the scene tree for the first time.
-func _ready():
+func _ready() -> void:
 	#
 	for lang in Global.LANGUAGES_NAMES.keys():
 		#
-		var lang_selection: Element_Item_Lang = preload("res://pages/menu_principal/Parametres/Element_Item_Lang.tscn").instantiate();
-		lang_selection.set_lang(lang);
-		lang_selection.lang_selected.connect(on_lang_selected);
-		%Lang_Selection_Items.add_child(lang_selection);
-		#
-		print("Item select lang added : ", lang);
+		var item: Element_Item_Lang = LANG_ITEM_SCENE.instantiate();
+		item.set_lang(lang);
+		item.lang_selected.connect(on_lang_selected);
+		%Lang_Selection_Items.add_child(item);
 	#
-	%Lang1.texture = load("res://res/Flags/"+Global.current_lang_src+".svg");
-	%Lang2.texture = load("res://res/Flags/"+Global.current_lang_dst+".svg");
+	_update_flags();
 
 
+func _update_flags() -> void:
+	%Lang1.texture = load("res://res/Flags/" + Global.current_lang_src + ".svg");
+	%Lang2.texture = load("res://res/Flags/" + Global.current_lang_dst + ".svg");
 
-func on_lang_selected(lang: String):
+
+func on_lang_selected(lang: String) -> void:
+	var other_lang: String = Global.current_lang_dst if lang_selection == LANG_SELECTION_SRC else Global.current_lang_src;
+	# On ne peut pas apprendre une langue identique à la langue des cours.
+	if lang == other_lang:
+		%PopUp_Select_Language.visible = false;
+		return;
+	#
 	if lang_selection == LANG_SELECTION_SRC:
 		Global.current_lang_src = lang;
-		%Lang1.texture = load("res://res/Flags/"+lang+".svg");
-	elif lang_selection == LANG_SELECTION_DST:
+	else:
 		Global.current_lang_dst = lang;
-		%Lang2.texture = load("res://res/Flags/"+lang+".svg");
 	#
+	Global.save_settings();
+	_update_flags();
 	%PopUp_Select_Language.visible = false;
 
 
-func _on_bt_lang_1_pressed():
+func _on_bt_lang_1_pressed() -> void:
 	lang_selection = LANG_SELECTION_SRC;
 	%PopUp_Select_Language.visible = true;
 
-func _on_bt_lang_2_pressed():
+
+func _on_bt_lang_2_pressed() -> void:
 	lang_selection = LANG_SELECTION_DST;
 	%PopUp_Select_Language.visible = true;
 
 
-func _on_bt_retour_pressed():
+func _on_bt_retour_pressed() -> void:
+	Global.save_settings();
 	get_tree().change_scene_to_file("res://pages/menu_principal/MainMenu.tscn");

@@ -19,6 +19,12 @@ const QUIZ_TYPE_INPUT: int = 1;
 # Importance neutre d'un élément quand aucune valeur n'est fournie
 const DEFAULT_IMPORTANCE: float = 0.5;
 
+# Fichier de préférences utilisateur (langues, options de quiz)
+const SETTINGS_PATH: String = "user://settings.json";
+
+# Nombre de questions proposés dans le quiz
+const VALID_QUIZ_TOT_QUESTIONS = [5, 10, 20];
+
 #
 var ouverture_fiche: String = "";
 var ouverture_fiche_readonly: bool = true;
@@ -33,6 +39,7 @@ var quiz_type: int = QUIZ_TYPE_INPUT;
 var quiz_tot_questions: int = 10;
 var quiz_score: float = 0;
 var quiz_nb_current_questions: int = 0;
+var quiz_nb_answers: int = 0;
 var quiz_all_elements: Dictionary = {}; # "<sheet_id>:<element_id>" -> element dict
 var current_quiz_element: String = "";
 var current_quiz_question_sens: int = QUIZ_SENS_SRC_DST;
@@ -72,7 +79,57 @@ const LANGUAGES_NAMES: Dictionary = {
 	"kr": "Coréen"
 };
 
-# Crée le dossier des fiches utilisateur au démarrage
+# Crée le dossier des fiches utilisateur au démarrage et restaure les préférences
 func _ready() -> void:
 	if not DirAccess.dir_exists_absolute(dir_custom_fiches):
 		DirAccess.make_dir_recursive_absolute(dir_custom_fiches);
+	#
+	rng.randomize();
+	_load_settings();
+
+# Charge les préférences utilisateur (langues, options de quiz)
+func _load_settings() -> void:
+	if not FileAccess.file_exists(SETTINGS_PATH):
+		return;
+	#
+	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(SETTINGS_PATH));
+	if typeof(parsed) != TYPE_DICTIONARY:
+		return;
+	#
+	var src: String = str(parsed.get("lang_src", current_lang_src));
+	var dst: String = str(parsed.get("lang_dst", current_lang_dst));
+	if src in LANGUAGES_NAMES:
+		current_lang_src = src;
+	if dst in LANGUAGES_NAMES and dst != current_lang_src:
+		current_lang_dst = dst;
+	#
+	# On s'assure que les deux langues restent différentes.
+	if current_lang_src == current_lang_dst:
+		for lang in LANGUAGES_NAMES.keys():
+			if lang != current_lang_src:
+				current_lang_dst = lang;
+				break;
+	#
+	quiz_sens = clampi(int(parsed.get("quiz_sens", quiz_sens)), QUIZ_SENS_DST_SRC, QUIZ_SENS_BOTH);
+	quiz_type = clampi(int(parsed.get("quiz_type", quiz_type)), QUIZ_TYPE_CARTES, QUIZ_TYPE_INPUT);
+	var nb_questions: int = int(parsed.get("quiz_tot_questions", quiz_tot_questions));
+	if nb_questions in VALID_QUIZ_TOT_QUESTIONS:
+		quiz_tot_questions = nb_questions;
+
+# Enregistre les préférences utilisateur
+func save_settings() -> void:
+	var data: Dictionary = {
+		"lang_src": current_lang_src,
+		"lang_dst": current_lang_dst,
+		"quiz_sens": quiz_sens,
+		"quiz_type": quiz_type,
+		"quiz_tot_questions": quiz_tot_questions,
+	};
+	#
+	var f: FileAccess = FileAccess.open(SETTINGS_PATH, FileAccess.WRITE);
+	if f == null:
+		push_error("Global: impossible d'écrire " + SETTINGS_PATH);
+		return;
+	#
+	f.store_string(JSON.stringify(data, "\t"));
+	f.close();
