@@ -22,8 +22,14 @@ const DEFAULT_IMPORTANCE: float = 0.5;
 # Fichier de préférences utilisateur (langues, options de quiz)
 const SETTINGS_PATH: String = "user://settings.json";
 
+# Fichier CSV des traductions de l'interface
+const TRANSLATIONS_PATH: String = "res://res/i18n/ui.csv";
+
 # Nombre de questions proposés dans le quiz
 const VALID_QUIZ_TOT_QUESTIONS = [5, 10, 20];
+
+# Langues d'interface proposées
+const SUPPORTED_UI_LOCALES = ["fr", "en"];
 
 #
 var ouverture_fiche: String = "";
@@ -64,6 +70,9 @@ var discussions_uses: Dictionary = {}; # "path" -> Nb access
 var current_lang_src: String = "fr";
 var current_lang_dst: String = "es";
 
+# Langue de l'interface (fr / en)
+var ui_locale: String = "fr";
+
 #
 var rng: RandomNumberGenerator = RandomNumberGenerator.new();
 
@@ -86,6 +95,38 @@ func _ready() -> void:
 	#
 	rng.randomize();
 	_load_settings();
+	_load_translations();
+	TranslationServer.set_locale(ui_locale);
+
+# Charge les traductions depuis le CSV (sans dépendre de l'import Godot)
+func _load_translations() -> void:
+	var f: FileAccess = FileAccess.open(TRANSLATIONS_PATH, FileAccess.READ);
+	if f == null:
+		push_error("Global: impossible de lire " + TRANSLATIONS_PATH);
+		return;
+	#
+	var header: PackedStringArray = f.get_csv_line();
+	if header.size() < 2:
+		f.close();
+		return;
+	#
+	var translations: Array[Translation] = [];
+	for i in range(1, header.size()):
+		var t: Translation = Translation.new();
+		t.locale = header[i];
+		translations.append(t);
+	#
+	while not f.eof_reached():
+		var line: PackedStringArray = f.get_csv_line();
+		if line.size() < 2:
+			continue;
+		var key: String = line[0];
+		for i in range(1, mini(line.size(), header.size())):
+			translations[i - 1].add_message(key, line[i]);
+	f.close();
+	#
+	for t in translations:
+		TranslationServer.add_translation(t);
 
 # Charge les préférences utilisateur (langues, options de quiz)
 func _load_settings() -> void:
@@ -110,6 +151,10 @@ func _load_settings() -> void:
 				current_lang_dst = lang;
 				break;
 	#
+	var locale: String = str(parsed.get("ui_locale", ui_locale));
+	if locale in SUPPORTED_UI_LOCALES:
+		ui_locale = locale;
+	#
 	quiz_sens = clampi(int(parsed.get("quiz_sens", quiz_sens)), QUIZ_SENS_DST_SRC, QUIZ_SENS_BOTH);
 	quiz_type = clampi(int(parsed.get("quiz_type", quiz_type)), QUIZ_TYPE_CARTES, QUIZ_TYPE_INPUT);
 	var nb_questions: int = int(parsed.get("quiz_tot_questions", quiz_tot_questions));
@@ -121,6 +166,7 @@ func save_settings() -> void:
 	var data: Dictionary = {
 		"lang_src": current_lang_src,
 		"lang_dst": current_lang_dst,
+		"ui_locale": ui_locale,
 		"quiz_sens": quiz_sens,
 		"quiz_type": quiz_type,
 		"quiz_tot_questions": quiz_tot_questions,
@@ -133,3 +179,11 @@ func save_settings() -> void:
 	#
 	f.store_string(JSON.stringify(data, "\t"));
 	f.close();
+
+# Change la langue de l'interface et enregistre le choix
+func set_ui_locale(locale: String) -> void:
+	if not locale in SUPPORTED_UI_LOCALES:
+		return;
+	ui_locale = locale;
+	TranslationServer.set_locale(locale);
+	save_settings();

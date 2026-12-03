@@ -12,7 +12,7 @@ func _on_label_ready() -> void:
 	$MarginContainer/HBoxContainer/Label.text = texte;
 
 func _on_button_ready():
-	$MarginContainer/HBoxContainer/Button.text = bt_texte;
+	$MarginContainer/HBoxContainer/Button.text = tr(bt_texte);
 
 func _on_button_pressed() -> void:
 	on_ajout.emit(self.fiche_path, self);

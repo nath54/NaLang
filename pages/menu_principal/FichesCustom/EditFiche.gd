@@ -30,13 +30,21 @@ func _ready() -> void:
 
 	_build_language_selector();
 	_update_language_buttons();
+	#
+	%Nom.placeholder_text = tr("Nom de la fiche");
+	%Bt_LangSrc.tooltip_text = tr("Changer la langue");
+	%Bt_LangDst.tooltip_text = tr("Changer la langue");
+	%ConfirmDelete.title = tr("Supprimer la fiche");
+	%ConfirmDelete.dialog_text = tr("Supprimer définitivement cette fiche et son historique ?");
+	%ConfirmDelete.ok_button_text = tr("Supprimer");
+	%ConfirmDelete.cancel_button_text = tr("Annuler");
 
 	if editing_path != "":
-		%Titre.text = "Modifier la fiche";
+		%Titre.text = tr("Modifier la fiche");
 		%Bt_Delete.visible = true;
 		_load_existing(editing_path);
 	else:
-		%Titre.text = "Nouvelle fiche";
+		%Titre.text = tr("Nouvelle fiche");
 		%Bt_Delete.visible = false;
 		_add_row(Lib.generate_uuid(), {});
 
@@ -58,8 +66,8 @@ func _build_language_selector() -> void:
 func _update_language_buttons() -> void:
 	%Bt_LangSrc.texture_normal = load("res://res/Flags/" + col_lang_src + ".svg");
 	%Bt_LangDst.texture_normal = load("res://res/Flags/" + col_lang_dst + ".svg");
-	%LangSrcLabel.text = Global.LANGUAGES_NAMES.get(col_lang_src, col_lang_src);
-	%LangDstLabel.text = Global.LANGUAGES_NAMES.get(col_lang_dst, col_lang_dst);
+	%LangSrcLabel.text = tr(Global.LANGUAGES_NAMES.get(col_lang_src, col_lang_src));
+	%LangDstLabel.text = tr(Global.LANGUAGES_NAMES.get(col_lang_dst, col_lang_dst));
 
 
 func _on_bt_lang_src_pressed() -> void:
@@ -81,7 +89,7 @@ func _on_lang_selected(lang: String) -> void:
 	var other_lang: String = col_lang_dst if lang_selection == LANG_COL_SRC else col_lang_src;
 
 	if lang == other_lang:
-		_update_error("Choisissez deux langues différentes.");
+		_update_error(tr("Choisissez deux langues différentes."));
 		%PopUp_Select_Language.visible = false;
 		return;
 
@@ -109,7 +117,7 @@ func _on_lang_selected(lang: String) -> void:
 
 func _load_existing(path: String) -> void:
 	if not Lib.charge_fiche(path):
-		_update_error("Impossible de charger la fiche.");
+		_update_error(tr("Impossible de charger la fiche."));
 		_add_row(Lib.generate_uuid(), {});
 		return;
 	#
@@ -153,11 +161,11 @@ func _add_row(element_id: String, element: Dictionary) -> void:
 
 	var src_edit: LineEdit = LineEdit.new();
 	src_edit.size_flags_horizontal = Control.SIZE_EXPAND_FILL;
-	src_edit.placeholder_text = "mot / expression (séparés par ;)";
+	src_edit.placeholder_text = tr("mot / expression (séparés par ;)");
 
 	var dst_edit: LineEdit = LineEdit.new();
 	dst_edit.size_flags_horizontal = Control.SIZE_EXPAND_FILL;
-	dst_edit.placeholder_text = "traduction (séparés par ;)";
+	dst_edit.placeholder_text = tr("traduction (séparés par ;)");
 
 	var remove: Button = Button.new();
 	remove.text = "X";
@@ -246,7 +254,7 @@ func _refresh_rows() -> void:
 func _build_sheet_data() -> Dictionary:
 	var title: String = %Nom.text.strip_edges();
 	if title.is_empty():
-		return {"ok": false, "error": "Le nom de la fiche est obligatoire."};
+		return {"ok": false, "error": tr("Le nom de la fiche est obligatoire.")};
 
 	_commit_rows();
 
@@ -285,7 +293,7 @@ func _build_sheet_data() -> Dictionary:
 		elements[element_id] = element;
 
 	if elements.is_empty():
-		return {"ok": false, "error": "Ajoute au moins un mot."};
+		return {"ok": false, "error": tr("Ajoute au moins un mot.")};
 
 	# Langues : toutes celles présentes dans les éléments + les colonnes affichées.
 	var langs: Array[String] = [];
@@ -347,7 +355,7 @@ func _on_bt_save_pressed() -> void:
 	var data: Dictionary = result["data"];
 	var err: int = Lib.save_json_file(path, data);
 	if err != OK:
-		_update_error("Impossible d'enregistrer la fiche (erreur %d)." % err);
+		_update_error(tr("Impossible d'enregistrer la fiche (erreur %d).") % err);
 		return;
 
 	Lib.forget_fiche(path);

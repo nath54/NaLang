@@ -16,6 +16,11 @@ func _ready() -> void:
 		item.lang_selected.connect(on_lang_selected);
 		%Lang_Selection_Items.add_child(item);
 	#
+	%UiLocaleLabel.text = tr("Langue de l'interface :");
+	%OptUiLocale.select(0 if Global.ui_locale == "fr" else 1);
+	%OptUiLocale.set_item_text(0, "Français");
+	%OptUiLocale.set_item_text(1, "English");
+	#
 	_update_flags();
 
 
@@ -54,3 +59,8 @@ func _on_bt_lang_2_pressed() -> void:
 func _on_bt_retour_pressed() -> void:
 	Global.save_settings();
 	get_tree().change_scene_to_file("res://pages/menu_principal/MainMenu.tscn");
+
+
+func _on_opt_ui_locale_item_selected(index: int) -> void:
+	Global.set_ui_locale("fr" if index == 0 else "en");
+	%UiLocaleLabel.text = tr("Langue de l'interface :");

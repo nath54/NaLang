@@ -138,14 +138,12 @@ columns = 2
 [node name="Bt_NotionsImportantes" type="Button" parent="CenterContainer/VBoxContainer/GridContainer"]
 custom_minimum_size = Vector2(200, 100)
 layout_mode = 2
-text = "Notions
-Importantes"
+text = "Notions importantes"
 
 [node name="Bt_Discussions" type="Button" parent="CenterContainer/VBoxContainer/GridContainer"]
 custom_minimum_size = Vector2(200, 100)
 layout_mode = 2
-text = "Exemples de
-discussions"
+text = "Exemples de discussions"
 
 [node name="Bt_FichesCustoms" type="Button" parent="CenterContainer/VBoxContainer/GridContainer"]
 custom_minimum_size = Vector2(200, 100)

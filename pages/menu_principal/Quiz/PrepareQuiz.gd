@@ -18,6 +18,12 @@ func _ready() -> void:
 	#
 	%OptSens.set_item_text(0, Global.current_lang_src + " -> " + Global.current_lang_dst);
 	%OptSens.set_item_text(1, Global.current_lang_dst + " -> " + Global.current_lang_src);
+	%OptSens.set_item_text(2, tr("les deux sens"));
+	%OptNbQts.set_item_text(0, tr("5 questions"));
+	%OptNbQts.set_item_text(1, tr("10 questions"));
+	%OptNbQts.set_item_text(2, tr("20 questions"));
+	%OptType.set_item_text(0, tr("cartes"));
+	%OptType.set_item_text(1, tr("écrire le texte"));
 	#
 	%OptSens.select(Global.quiz_sens);
 	%OptType.select(Global.quiz_type);

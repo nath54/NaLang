@@ -37,7 +37,7 @@ func _ready() -> void:
 			var readonly: bool = not Lib.is_custom_fiche(fp);
 			var label: String = Lib.get_fiche_nom(fp);
 			if not readonly:
-				label += " (perso)";
+				label += " " + tr("(perso)");
 			add_fiche_button(label, fp, readonly);
 
 func _on_bt_nouvelle_fiche_pressed() -> void:
