@@ -1,0 +1,139 @@
+{
+	"schema": 1,
+	"lesson": "l_debutant_alphabet",
+	"title": "Alphabet et prononciation",
+	"subtopics": [
+		{
+			"id": "sons",
+			"title": "Sons principaux",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment se prononce le « w » allemand ?",
+					"choices": [
+						"Comme un v",
+						"Comme un w",
+						"Comme un f"
+					],
+					"answer": 0,
+					"explanation": "En allemand, w se prononce comme le v français : wie → vi.",
+					"id": "l_debutant_alphabet_sons_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Comment se prononce le « z » allemand ?",
+					"choices": [
+						"ts",
+						"z",
+						"s"
+					],
+					"answer": 0,
+					"explanation": "z se prononce ts : Zeit → tsaïte.",
+					"id": "l_debutant_alphabet_sons_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Le « ß » correspond à ___.",
+					"answer": [
+						"ss"
+					],
+					"explanation": "ß note le son ss.",
+					"id": "l_debutant_alphabet_sons_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "« sch » se prononce...",
+					"choices": [
+						"ch",
+						"sk",
+						"s"
+					],
+					"answer": 0,
+					"explanation": "sch se prononce comme le ch français : Schule → choule.",
+					"id": "l_debutant_alphabet_sons_4"
+				}
+			]
+		},
+		{
+			"id": "umlauts",
+			"title": "Umlauts",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "« ä » se prononce comme...",
+					"choices": [
+						"è",
+						"a",
+						"é"
+					],
+					"answer": 0,
+					"explanation": "ä est proche du è français.",
+					"id": "l_debutant_alphabet_umlauts_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« schön » signifie ___.",
+					"answer": [
+						"beau"
+					],
+					"explanation": "schön = beau.",
+					"id": "l_debutant_alphabet_umlauts_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : au-dessus",
+					"answer": [
+						"über"
+					],
+					"explanation": "über = au-dessus.",
+					"id": "l_debutant_alphabet_umlauts_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la fille",
+					"answer": [
+						"das Mädchen"
+					],
+					"explanation": "Mädchen est neutre : das Mädchen. On apprend toujours le nom avec son article.",
+					"id": "l_debutant_alphabet_umlauts_4"
+				}
+			]
+		},
+		{
+			"id": "alphabet",
+			"title": "Alphabet",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Combien de lettres de base compte l'alphabet allemand ?",
+					"choices": [
+						"26",
+						"24",
+						"28"
+					],
+					"answer": 0,
+					"explanation": "L'alphabet allemand utilise les 26 lettres latines, plus ä, ö, ü et ß.",
+					"id": "l_debutant_alphabet_alphabet_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "La lettre « ß » s'appelle ___.",
+					"answer": [
+						"eszett"
+					],
+					"explanation": "ß = eszett.",
+					"id": "l_debutant_alphabet_alphabet_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Écrire « école » en allemand.",
+					"answer": [
+						"Schule"
+					],
+					"explanation": "Schule = école.",
+					"id": "l_debutant_alphabet_alphabet_3"
+				}
+			]
+		}
+	]
+}

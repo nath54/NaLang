@@ -1,0 +1,163 @@
+{
+	"schema": 1,
+	"lesson": "l_debutant_genres_articles",
+	"title": "Genres et articles (débutant)",
+	"subtopics": [
+		{
+			"id": "articles_definis",
+			"title": "Articles définis",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "___ Mann ist Lehrer.",
+					"choices": [
+						"Der",
+						"Die",
+						"Das"
+					],
+					"answer": 0,
+					"explanation": "Mann est masculin → der.",
+					"id": "l_debutant_genres_articles_articles_definis_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "___ Frau ist Lehrerin.",
+					"choices": [
+						"Der",
+						"Die",
+						"Das"
+					],
+					"answer": 1,
+					"explanation": "Frau est féminin → die.",
+					"id": "l_debutant_genres_articles_articles_definis_2"
+				},
+				{
+					"type": "mcq",
+					"prompt": "___ Kind spielt.",
+					"choices": [
+						"Der",
+						"Die",
+						"Das"
+					],
+					"answer": 2,
+					"explanation": "Kind est neutre → das.",
+					"id": "l_debutant_genres_articles_articles_definis_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ Buch ist interessant.",
+					"answer": [
+						"Das"
+					],
+					"explanation": "Buch est neutre → das.",
+					"id": "l_debutant_genres_articles_articles_definis_4"
+				}
+			]
+		},
+		{
+			"id": "articles_indefinis",
+			"title": "Articles indéfinis",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Das ist ___ Mann.",
+					"choices": [
+						"ein",
+						"eine",
+						"einen"
+					],
+					"answer": 0,
+					"explanation": "Mann masculin au nominatif → ein.",
+					"id": "l_debutant_genres_articles_articles_indefinis_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Das ist ___ Frau.",
+					"choices": [
+						"ein",
+						"eine",
+						"einen"
+					],
+					"answer": 1,
+					"explanation": "Frau féminin au nominatif → eine.",
+					"id": "l_debutant_genres_articles_articles_indefinis_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Das ist ___ Kind.",
+					"answer": [
+						"ein"
+					],
+					"explanation": "Kind neutre au nominatif → ein.",
+					"id": "l_debutant_genres_articles_articles_indefinis_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : un livre",
+					"answer": [
+						"ein Buch"
+					],
+					"explanation": "Buch neutre → ein Buch.",
+					"id": "l_debutant_genres_articles_articles_indefinis_4"
+				}
+			]
+		},
+		{
+			"id": "vocabulaire",
+			"title": "Vocabulaire de base",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la table » ?",
+					"choices": [
+						"der Tisch",
+						"die Tisch",
+						"das Tisch"
+					],
+					"answer": 0,
+					"explanation": "Tisch est masculin → der Tisch.",
+					"id": "l_debutant_genres_articles_vocabulaire_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « le livre » ?",
+					"choices": [
+						"das Buch",
+						"der Buch",
+						"die Buch"
+					],
+					"answer": 0,
+					"explanation": "Buch est neutre → das Buch.",
+					"id": "l_debutant_genres_articles_vocabulaire_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« la voiture » = ___.",
+					"answer": [
+						"das Auto"
+					],
+					"explanation": "Auto est neutre → das Auto.",
+					"id": "l_debutant_genres_articles_vocabulaire_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : le chien",
+					"answer": [
+						"der Hund"
+					],
+					"explanation": "Hund est masculin → der Hund.",
+					"id": "l_debutant_genres_articles_vocabulaire_4"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : l'école",
+					"answer": [
+						"die Schule"
+					],
+					"explanation": "Schule est féminin → die Schule.",
+					"id": "l_debutant_genres_articles_vocabulaire_5"
+				}
+			]
+		}
+	]
+}

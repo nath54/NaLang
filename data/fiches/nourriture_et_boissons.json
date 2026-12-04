@@ -1,0 +1,436 @@
+{
+	"schema": 2,
+	"id": "nourriture_et_boissons",
+	"name": {
+		"fr": "La nourriture et les boissons",
+		"de": "Essen und Trinken",
+		"en": "Food and Drinks"
+	},
+	"langs": [
+		"fr",
+		"de",
+		"en"
+	],
+	"elements": {
+		"f35a9841074b5209a6685786803f1be1": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"L'eau"
+			],
+			"de": [
+				"das Wasser"
+			],
+			"en": [
+				"water"
+			]
+		},
+		"9c68186002e65b42ae181eb8fe584bb8": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le pain"
+			],
+			"de": [
+				"das Brot"
+			],
+			"en": [
+				"bread"
+			]
+		},
+		"24785933978f56a8bf8f4580d7db6796": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le lait"
+			],
+			"de": [
+				"die Milch"
+			],
+			"en": [
+				"milk"
+			]
+		},
+		"7a719bd7e8bf581f82d399536a573e4e": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le café"
+			],
+			"de": [
+				"der Kaffee"
+			],
+			"en": [
+				"coffee"
+			]
+		},
+		"5c8b6e1d613c5d79a0fc6ae31483f714": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le thé"
+			],
+			"de": [
+				"der Tee"
+			],
+			"en": [
+				"tea"
+			]
+		},
+		"b6b3b1f9fcab58569e21bdb1a67e4e6d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le jus"
+			],
+			"de": [
+				"der Saft"
+			],
+			"en": [
+				"juice"
+			]
+		},
+		"5bcdeb2802ce5036b2f83d922c36009b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La pomme"
+			],
+			"de": [
+				"der Apfel"
+			],
+			"en": [
+				"apple"
+			]
+		},
+		"fda17451e72450058be23cfe92a1c64e": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La banane"
+			],
+			"de": [
+				"die Banane"
+			],
+			"en": [
+				"banana"
+			]
+		},
+		"e63a04017cf95b97a8a607fd31e37609": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"L'orange"
+			],
+			"de": [
+				"die Orange"
+			],
+			"en": [
+				"orange"
+			]
+		},
+		"28a7f82ecc775dc68a5925a77ea37d64": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La fraise"
+			],
+			"de": [
+				"die Erdbeere"
+			],
+			"en": [
+				"strawberry"
+			]
+		},
+		"30de50ed06415b559ce00faf4581d70d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La tomate"
+			],
+			"de": [
+				"die Tomate"
+			],
+			"en": [
+				"tomato"
+			]
+		},
+		"a87cfd7d1543503cb02c08ef9506b0e5": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La pomme de terre"
+			],
+			"de": [
+				"die Kartoffel"
+			],
+			"en": [
+				"potato"
+			]
+		},
+		"678d43ff338c5e8eb32a16755bd5fa2c": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le riz"
+			],
+			"de": [
+				"der Reis"
+			],
+			"en": [
+				"rice"
+			]
+		},
+		"d36c178583005f42bd1e19633eabbae0": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Les pâtes"
+			],
+			"de": [
+				"die Nudeln"
+			],
+			"en": [
+				"pasta"
+			]
+		},
+		"456dd3915d075a59bc3793f7147e06a9": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le fromage"
+			],
+			"de": [
+				"der Käse"
+			],
+			"en": [
+				"cheese"
+			]
+		},
+		"3f4d01ee5bc95d568cbca627875b7a4e": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le beurre"
+			],
+			"de": [
+				"die Butter"
+			],
+			"en": [
+				"butter"
+			]
+		},
+		"5bdcde94048e52299820381cda0ff547": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"L'œuf"
+			],
+			"de": [
+				"das Ei"
+			],
+			"en": [
+				"egg"
+			]
+		},
+		"2039483e73405e23937a5326d8961d63": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La viande"
+			],
+			"de": [
+				"das Fleisch"
+			],
+			"en": [
+				"meat"
+			]
+		},
+		"b9501201ca405c12af26ab3279df3f66": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le poisson"
+			],
+			"de": [
+				"der Fisch"
+			],
+			"en": [
+				"fish"
+			]
+		},
+		"0b46a0c7a50c5784aef49cd791b3e695": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le poulet"
+			],
+			"de": [
+				"das Hähnchen"
+			],
+			"en": [
+				"chicken"
+			]
+		},
+		"b7900cfb55cd5e57bfa642cbe978dfdb": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La soupe"
+			],
+			"de": [
+				"die Suppe"
+			],
+			"en": [
+				"soup"
+			]
+		},
+		"62efb6b88e42504d92521797d3f1d310": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La salade"
+			],
+			"de": [
+				"der Salat"
+			],
+			"en": [
+				"salad"
+			]
+		},
+		"0f1172e89b2e521488d11d0ef920f00e": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le gâteau"
+			],
+			"de": [
+				"der Kuchen"
+			],
+			"en": [
+				"cake"
+			]
+		},
+		"fc710b00ab3657d0bcfb3cd253bb2581": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le chocolat"
+			],
+			"de": [
+				"die Schokolade"
+			],
+			"en": [
+				"chocolate"
+			]
+		},
+		"875b7cef334e5d9fbd3f47c789b77dbc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le sucre"
+			],
+			"de": [
+				"der Zucker"
+			],
+			"en": [
+				"sugar"
+			]
+		},
+		"87497548f0bb59f792a4b580364a50e8": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le sel"
+			],
+			"de": [
+				"das Salz"
+			],
+			"en": [
+				"salt"
+			]
+		},
+		"bc1201f0dc4f54aeaf6d4b17f9b6d32e": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le petit-déjeuner"
+			],
+			"de": [
+				"das Frühstück"
+			],
+			"en": [
+				"breakfast"
+			]
+		},
+		"c5230c0a986752a3a740c0d8cf028c05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le déjeuner"
+			],
+			"de": [
+				"das Mittagessen"
+			],
+			"en": [
+				"lunch"
+			]
+		},
+		"61a7c3fd8b2753d1873d66e107523f4d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le dîner"
+			],
+			"de": [
+				"das Abendessen"
+			],
+			"en": [
+				"dinner"
+			]
+		},
+		"17f4a421e985522ba9a6fe36cdec1fbd": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le restaurant"
+			],
+			"de": [
+				"das Restaurant"
+			],
+			"en": [
+				"restaurant"
+			]
+		}
+	}
+}

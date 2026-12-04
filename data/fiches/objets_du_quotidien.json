@@ -1,0 +1,352 @@
+{
+	"schema": 2,
+	"id": "objets_du_quotidien",
+	"name": {
+		"fr": "Les objets du quotidien",
+		"de": "Alltagsgegenstände",
+		"en": "Everyday Objects"
+	},
+	"langs": [
+		"fr",
+		"de",
+		"en"
+	],
+	"elements": {
+		"a0fe8850c5985954a99cef28f17bf7ab": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La maison"
+			],
+			"de": [
+				"das Haus"
+			],
+			"en": [
+				"the house"
+			]
+		},
+		"e4bd7294f7085804b2c73edaac17594f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"L'appartement"
+			],
+			"de": [
+				"die Wohnung"
+			],
+			"en": [
+				"the apartment"
+			]
+		},
+		"689ee076c75653548c70b01c8e24915b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La porte"
+			],
+			"de": [
+				"die Tür"
+			],
+			"en": [
+				"the door"
+			]
+		},
+		"b556f67faba857b2b87615333dcf6f5c": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La fenêtre"
+			],
+			"de": [
+				"das Fenster"
+			],
+			"en": [
+				"the window"
+			]
+		},
+		"b3c176cb82d351b68a2b3335256592e8": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La table"
+			],
+			"de": [
+				"der Tisch"
+			],
+			"en": [
+				"the table"
+			]
+		},
+		"050ba3f7b11f5f01a027321bbe4f5f82": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La chaise"
+			],
+			"de": [
+				"der Stuhl"
+			],
+			"en": [
+				"the chair"
+			]
+		},
+		"a5ff54098fa7523fb91b2a99ef5a1bdf": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le lit"
+			],
+			"de": [
+				"das Bett"
+			],
+			"en": [
+				"the bed"
+			]
+		},
+		"3fa9b0d62bee598dac6b4823006e1cba": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La cuisine"
+			],
+			"de": [
+				"die Küche"
+			],
+			"en": [
+				"the kitchen"
+			]
+		},
+		"9e7c75fbdb7a5017a23e3819adad2f6c": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La salle de bain"
+			],
+			"de": [
+				"das Badezimmer"
+			],
+			"en": [
+				"the bathroom"
+			]
+		},
+		"4fb0a58a821b523cae8aae32a2ceca2f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le livre"
+			],
+			"de": [
+				"das Buch"
+			],
+			"en": [
+				"the book"
+			]
+		},
+		"3fcf1f5ea88b53ad8bd2b42b2f1a2760": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le cahier"
+			],
+			"de": [
+				"das Heft"
+			],
+			"en": [
+				"the notebook"
+			]
+		},
+		"6911f54b3b935c58abfcab21f21abaa8": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le stylo"
+			],
+			"de": [
+				"der Stift"
+			],
+			"en": [
+				"the pen"
+			]
+		},
+		"1e34a5b3695c5f29a2834a8c3d5d2921": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le téléphone"
+			],
+			"de": [
+				"das Telefon"
+			],
+			"en": [
+				"the phone"
+			]
+		},
+		"b289b27672815a8c94c55bc5589e4d35": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"L'ordinateur"
+			],
+			"de": [
+				"der Computer"
+			],
+			"en": [
+				"the computer"
+			]
+		},
+		"f39ed764fd9258c6a420e726010291a9": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La clé"
+			],
+			"de": [
+				"der Schlüssel"
+			],
+			"en": [
+				"the key"
+			]
+		},
+		"0b4ed246f7ef5385b51f36548e7e237d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La lampe"
+			],
+			"de": [
+				"die Lampe"
+			],
+			"en": [
+				"the lamp"
+			]
+		},
+		"34d8992da0b35500a83bfc941b8a2b88": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La voiture"
+			],
+			"de": [
+				"das Auto"
+			],
+			"en": [
+				"the car"
+			]
+		},
+		"e7ab191b1de35a1f9cc89837fef6323c": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le vélo"
+			],
+			"de": [
+				"das Fahrrad"
+			],
+			"en": [
+				"the bicycle"
+			]
+		},
+		"8e06faeebe065f3e98bfef7fa3621567": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La gare"
+			],
+			"de": [
+				"der Bahnhof"
+			],
+			"en": [
+				"the train station"
+			]
+		},
+		"e82d8309b2a45be2b82a51d3d4d61fde": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"L'école"
+			],
+			"de": [
+				"die Schule"
+			],
+			"en": [
+				"the school"
+			]
+		},
+		"863781ecb62e5f7c928dd99eb089d81f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le magasin"
+			],
+			"de": [
+				"das Geschäft"
+			],
+			"en": [
+				"the shop"
+			]
+		},
+		"789bc119cea25d75a483f0cbe2b0ba28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La rue"
+			],
+			"de": [
+				"die Straße"
+			],
+			"en": [
+				"the street"
+			]
+		},
+		"fdc22877c90c5de5a7780980dbd0b5bc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La ville"
+			],
+			"de": [
+				"die Stadt"
+			],
+			"en": [
+				"the city"
+			]
+		},
+		"2a73a3927b775f8fbb780fdc5f990a7b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le pays"
+			],
+			"de": [
+				"das Land"
+			],
+			"en": [
+				"the country"
+			]
+		}
+	}
+}

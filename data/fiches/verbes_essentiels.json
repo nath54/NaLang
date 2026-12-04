@@ -1,0 +1,436 @@
+{
+	"schema": 2,
+	"id": "verbes_essentiels",
+	"name": {
+		"fr": "Les verbes essentiels",
+		"de": "Wichtige Verben",
+		"en": "Essential Verbs"
+	},
+	"langs": [
+		"fr",
+		"de",
+		"en"
+	],
+	"elements": {
+		"358e77e7ae5258a89f9f6cc7151ecdc2": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Être"
+			],
+			"de": [
+				"sein"
+			],
+			"en": [
+				"to be"
+			]
+		},
+		"931162b4f518572e96b5b739d6ffa297": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Avoir"
+			],
+			"de": [
+				"haben"
+			],
+			"en": [
+				"to have"
+			]
+		},
+		"58b6e050699e5b2d9f9aefdc2285e16c": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Aller"
+			],
+			"de": [
+				"gehen"
+			],
+			"en": [
+				"to go"
+			]
+		},
+		"374534a93bc15a06a4d870fd7b6e356a": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Venir"
+			],
+			"de": [
+				"kommen"
+			],
+			"en": [
+				"to come"
+			]
+		},
+		"627578912ee450c8832a7ca0f698902e": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Habiter"
+			],
+			"de": [
+				"wohnen"
+			],
+			"en": [
+				"to live"
+			]
+		},
+		"da91c6d047825e31b439f4d82e744926": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Apprendre"
+			],
+			"de": [
+				"lernen"
+			],
+			"en": [
+				"to learn"
+			]
+		},
+		"925dd12eb624502fa5ce2c83a17c5e59": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Faire"
+			],
+			"de": [
+				"machen"
+			],
+			"en": [
+				"to do / to make"
+			]
+		},
+		"0242479f4bfa5aaebed7a1df15b0ec61": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Parler"
+			],
+			"de": [
+				"sprechen"
+			],
+			"en": [
+				"to speak"
+			]
+		},
+		"5ab34d1f96535bcdae808860043d8758": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Manger"
+			],
+			"de": [
+				"essen"
+			],
+			"en": [
+				"to eat"
+			]
+		},
+		"d2c4a2a8bf2451dd80386bb0217cbb25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Boire"
+			],
+			"de": [
+				"trinken"
+			],
+			"en": [
+				"to drink"
+			]
+		},
+		"b3c4ab290b4150d6870479bee939ad28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Voir"
+			],
+			"de": [
+				"sehen"
+			],
+			"en": [
+				"to see"
+			]
+		},
+		"6c9b0042d3c152e48b32d99cf3019603": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Acheter"
+			],
+			"de": [
+				"kaufen"
+			],
+			"en": [
+				"to buy"
+			]
+		},
+		"cd0476da504256659cff54ebf0231bb8": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Travailler"
+			],
+			"de": [
+				"arbeiten"
+			],
+			"en": [
+				"to work"
+			]
+		},
+		"b2644d679cf65b75b287f619ae83e491": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Étudier"
+			],
+			"de": [
+				"studieren"
+			],
+			"en": [
+				"to study"
+			]
+		},
+		"8909b58f5116567ba5b240e916289060": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Lire"
+			],
+			"de": [
+				"lesen"
+			],
+			"en": [
+				"to read"
+			]
+		},
+		"2b1e8c93e0b55a95b242f499df52f064": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Écrire"
+			],
+			"de": [
+				"schreiben"
+			],
+			"en": [
+				"to write"
+			]
+		},
+		"34ed93ae05c95ad88ef5c4c7d7b59dda": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Comprendre"
+			],
+			"de": [
+				"verstehen"
+			],
+			"en": [
+				"to understand"
+			]
+		},
+		"ff3b9dca43995932ab317e87576afead": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Savoir"
+			],
+			"de": [
+				"wissen"
+			],
+			"en": [
+				"to know"
+			]
+		},
+		"3c30e49747d85272892ed410e8b519a2": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Vouloir"
+			],
+			"de": [
+				"wollen"
+			],
+			"en": [
+				"to want"
+			]
+		},
+		"82314c69097253499c4c46df8228b4ad": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pouvoir"
+			],
+			"de": [
+				"können"
+			],
+			"en": [
+				"to be able to"
+			]
+		},
+		"b78752ad73ec51dda48b35068bc02d6a": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Devoir"
+			],
+			"de": [
+				"müssen"
+			],
+			"en": [
+				"to have to"
+			]
+		},
+		"a3eeb17cef7d5558833226d95f0d4c41": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Aimer"
+			],
+			"de": [
+				"mögen"
+			],
+			"en": [
+				"to like"
+			]
+		},
+		"8cab9912eed65b9f93406f1ce7b75451": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"S'appeler"
+			],
+			"de": [
+				"heißen"
+			],
+			"en": [
+				"to be called"
+			]
+		},
+		"b17af376d41950dd9b3018bb6e503875": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Donner"
+			],
+			"de": [
+				"geben"
+			],
+			"en": [
+				"to give"
+			]
+		},
+		"02bbe4b52a995912bd904c281199ae52": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Prendre"
+			],
+			"de": [
+				"nehmen"
+			],
+			"en": [
+				"to take"
+			]
+		},
+		"96e4cf946eda5fc3848a729824d7b5e2": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Dire"
+			],
+			"de": [
+				"sagen"
+			],
+			"en": [
+				"to say"
+			]
+		},
+		"b994663b2069554f87b1d7c65d513eac": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Venir de"
+			],
+			"de": [
+				"kommen aus"
+			],
+			"en": [
+				"to come from"
+			]
+		},
+		"556e167fe04156a7a6490f494e67750d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Rester"
+			],
+			"de": [
+				"bleiben"
+			],
+			"en": [
+				"to stay"
+			]
+		},
+		"12d546ee1121538a87873538a5159fda": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Aider"
+			],
+			"de": [
+				"helfen"
+			],
+			"en": [
+				"to help"
+			]
+		},
+		"b95d716e538a5f1bab606bcf48bfd23f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Commencer"
+			],
+			"de": [
+				"beginnen"
+			],
+			"en": [
+				"to begin"
+			]
+		}
+	}
+}

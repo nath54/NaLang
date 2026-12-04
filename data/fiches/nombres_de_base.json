@@ -1,0 +1,436 @@
+{
+	"schema": 2,
+	"id": "nombres_de_base",
+	"name": {
+		"fr": "Les nombres de base",
+		"de": "Grundzahlen",
+		"en": "Basic Numbers"
+	},
+	"langs": [
+		"fr",
+		"de",
+		"en"
+	],
+	"elements": {
+		"80291ad497a1589d9f958c19fae31423": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Zéro"
+			],
+			"de": [
+				"null"
+			],
+			"en": [
+				"zero"
+			]
+		},
+		"e0a9d30e7fae5c249710f1a83916df96": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Un"
+			],
+			"de": [
+				"eins"
+			],
+			"en": [
+				"one"
+			]
+		},
+		"a87155d40c56589a821c00e514ae80b5": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Deux"
+			],
+			"de": [
+				"zwei"
+			],
+			"en": [
+				"two"
+			]
+		},
+		"649cfa7a65db5419802d196e8f0922fa": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Trois"
+			],
+			"de": [
+				"drei"
+			],
+			"en": [
+				"three"
+			]
+		},
+		"126f21c5eca456989a2740f9e95f547c": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quatre"
+			],
+			"de": [
+				"vier"
+			],
+			"en": [
+				"four"
+			]
+		},
+		"356fc8669d195bf1867a53aab59e9a78": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cinq"
+			],
+			"de": [
+				"fünf"
+			],
+			"en": [
+				"five"
+			]
+		},
+		"e3b0faa8c3e65947a34e6d4b2450b7b1": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Six"
+			],
+			"de": [
+				"sechs"
+			],
+			"en": [
+				"six"
+			]
+		},
+		"1cf46788772e56c9a401b7533a219ac3": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Sept"
+			],
+			"de": [
+				"sieben"
+			],
+			"en": [
+				"seven"
+			]
+		},
+		"fa023241b4bf5e6f8a1acb6e67ef38e2": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Huit"
+			],
+			"de": [
+				"acht"
+			],
+			"en": [
+				"eight"
+			]
+		},
+		"3a2a6f91aff852579b069c94325ac366": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Neuf"
+			],
+			"de": [
+				"neun"
+			],
+			"en": [
+				"nine"
+			]
+		},
+		"27c71a6625a55dbd990d9d02dcc3829d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Dix"
+			],
+			"de": [
+				"zehn"
+			],
+			"en": [
+				"ten"
+			]
+		},
+		"0b7d30a0d7fa5796aa0aa72691faedf1": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Onze"
+			],
+			"de": [
+				"elf"
+			],
+			"en": [
+				"eleven"
+			]
+		},
+		"caa97902fe2f50fabb1d577346677c9a": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Douze"
+			],
+			"de": [
+				"zwölf"
+			],
+			"en": [
+				"twelve"
+			]
+		},
+		"6f8e65a19321512b8cd247073f16c4ef": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Treize"
+			],
+			"de": [
+				"dreizehn"
+			],
+			"en": [
+				"thirteen"
+			]
+		},
+		"d830b068de7b55cdb3a6d296c17c41a8": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quatorze"
+			],
+			"de": [
+				"vierzehn"
+			],
+			"en": [
+				"fourteen"
+			]
+		},
+		"d01d26d320f25cc58094dc1479e24765": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quinze"
+			],
+			"de": [
+				"fünfzehn"
+			],
+			"en": [
+				"fifteen"
+			]
+		},
+		"024e75ba2c2354bcb3cec3f01ff1ec67": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Seize"
+			],
+			"de": [
+				"sechzehn"
+			],
+			"en": [
+				"sixteen"
+			]
+		},
+		"cf143165ea545b47a029bc7799513f99": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Dix-sept"
+			],
+			"de": [
+				"siebzehn"
+			],
+			"en": [
+				"seventeen"
+			]
+		},
+		"1ff1963d56695030b227810491bff2ff": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Dix-huit"
+			],
+			"de": [
+				"achtzehn"
+			],
+			"en": [
+				"eighteen"
+			]
+		},
+		"1f275b8dc2515b08b5f4b87cea4af208": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Dix-neuf"
+			],
+			"de": [
+				"neunzehn"
+			],
+			"en": [
+				"nineteen"
+			]
+		},
+		"bce2350473265256b244d57a1a5dc7a4": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Vingt"
+			],
+			"de": [
+				"zwanzig"
+			],
+			"en": [
+				"twenty"
+			]
+		},
+		"bfdac5c6974e5ae6b06d554542eaebf4": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Trente"
+			],
+			"de": [
+				"dreißig"
+			],
+			"en": [
+				"thirty"
+			]
+		},
+		"c09634a09183554e996dcebe70fd4937": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quarante"
+			],
+			"de": [
+				"vierzig"
+			],
+			"en": [
+				"forty"
+			]
+		},
+		"a0aca7c797485bf0a0fb1896ad418826": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cinquante"
+			],
+			"de": [
+				"fünfzig"
+			],
+			"en": [
+				"fifty"
+			]
+		},
+		"ea429933d70251698bc6da641895b43b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Soixante"
+			],
+			"de": [
+				"sechzig"
+			],
+			"en": [
+				"sixty"
+			]
+		},
+		"b0ee4b4024615698b1aef4fcaa0a2972": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Soixante-dix"
+			],
+			"de": [
+				"siebzig"
+			],
+			"en": [
+				"seventy"
+			]
+		},
+		"a10850c02a0d566ba8c76ab8e05b55cc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quatre-vingts"
+			],
+			"de": [
+				"achtzig"
+			],
+			"en": [
+				"eighty"
+			]
+		},
+		"6b0cc05b16a251d0ba82c1ab8b839904": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quatre-vingt-dix"
+			],
+			"de": [
+				"neunzig"
+			],
+			"en": [
+				"ninety"
+			]
+		},
+		"be4fe5b2487656abb9b2bf529151406e": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cent"
+			],
+			"de": [
+				"hundert"
+			],
+			"en": [
+				"one hundred"
+			]
+		},
+		"8f3e956e95945bfbb1b52c190fde56f8": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Mille"
+			],
+			"de": [
+				"tausend"
+			],
+			"en": [
+				"one thousand"
+			]
+		}
+	}
+}

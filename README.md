@@ -11,6 +11,11 @@ and tracks per-word knowledge so practice focuses where it matters.
 
 - **Structured courses** — browse grammar, conjugation, vocabulary, culture, and writing
   lessons organized as a tree of BBCode documents.
+- **Beginner fr→de path** — six foundational lessons (alphabet, greetings, pronouns, essential
+  verbs, numbers, simple sentences, noun gender) placed before the grammar roadmap, with
+  matching exercises and early-vocabulary sheets.
+- **Built-in vocabulary** — themed sheets including early fr/de sets for greetings, numbers,
+  essential verbs, everyday objects, food, adjectives, and grammar words.
 - **Custom vocabulary sheets** — create, edit, and delete personal sheets with any number of
   languages per element.
 - **Two quiz modes** — flip cards (self-assessment) or type the translation (fuzzy matching
@@ -42,6 +47,12 @@ exist. Adding a new source language requires:
 1. course content under `data/cours/<src>_<dst>/`;
 2. sheets containing both `<src>` and `<dst>`;
 3. optionally, UI translations for that source language in `res/i18n/ui.csv`.
+
+**Beginner path:** the fr→de curriculum starts with `u0_debutant` in
+`data/curriculum/fr_de.json`, backed by six lessons in `data/cours/fr_de/Débutant/` and matching
+exercises. It introduces noun gender with a controlled vocabulary before the existing
+Genres/Articles lessons. Seven early-vocabulary sheets are included in `data/fiches/`
+(greetings, numbers, essential verbs, everyday objects, food, adjectives, grammar words).
 
 See `docs/dev/TODO.md` for the localization roadmap.
 

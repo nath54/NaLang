@@ -4,6 +4,65 @@
 	"dst": "de",
 	"units": [
 		{
+			"id": "u0_debutant",
+			"title": "Débutant — les vraies bases",
+			"description": "Alphabet, salutations, pronoms, verbes essentiels, nombres, phrases simples et genres.",
+			"lessons": [
+				{
+					"id": "l_debutant_alphabet",
+					"title": "Alphabet et prononciation",
+					"course": "Débutant/Alphabet_et_Prononciation.txt",
+					"exercises": "Débutant/Alphabet_et_Prononciation.json",
+					"prerequisites": []
+				},
+				{
+					"id": "l_debutant_salutations",
+					"title": "Salutations et se présenter",
+					"course": "Débutant/Salutations_et_Se_Présenter.txt",
+					"exercises": "Débutant/Salutations_et_Se_Présenter.json",
+					"prerequisites": [
+						"l_debutant_alphabet"
+					]
+				},
+				{
+					"id": "l_debutant_pronoms_verbes",
+					"title": "Pronoms et verbes essentiels",
+					"course": "Débutant/Pronoms_et_Verbes_Essentiels.txt",
+					"exercises": "Débutant/Pronoms_et_Verbes_Essentiels.json",
+					"prerequisites": [
+						"l_debutant_salutations"
+					]
+				},
+				{
+					"id": "l_debutant_nombres",
+					"title": "Nombres et âge",
+					"course": "Débutant/Nombres_et_Âge.txt",
+					"exercises": "Débutant/Nombres_et_Âge.json",
+					"prerequisites": [
+						"l_debutant_pronoms_verbes"
+					]
+				},
+				{
+					"id": "l_debutant_phrases_questions",
+					"title": "Phrases simples et questions",
+					"course": "Débutant/Phrases_Simples_et_Questions.txt",
+					"exercises": "Débutant/Phrases_Simples_et_Questions.json",
+					"prerequisites": [
+						"l_debutant_nombres"
+					]
+				},
+				{
+					"id": "l_debutant_genres_articles",
+					"title": "Genres et articles (débutant)",
+					"course": "Débutant/Genres_et_Articles_Débutant.txt",
+					"exercises": "Débutant/Genres_et_Articles_Débutant.json",
+					"prerequisites": [
+						"l_debutant_phrases_questions"
+					]
+				}
+			]
+		},
+		{
 			"id": "u1_bases",
 			"title": "Les bases",
 			"description": "Genres, cas, articles définis et indéfinis.",
@@ -13,7 +72,9 @@
 					"title": "Genres",
 					"course": "Grammaire/Bases/Genres.txt",
 					"exercises": "Grammaire/Bases/Genres.json",
-					"prerequisites": []
+					"prerequisites": [
+						"l_debutant_genres_articles"
+					]
 				},
 				{
 					"id": "l_cas",

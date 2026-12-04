@@ -1,0 +1,145 @@
+{
+	"schema": 1,
+	"lesson": "l_debutant_pronoms_verbes",
+	"title": "Pronoms et verbes essentiels",
+	"subtopics": [
+		{
+			"id": "pronoms",
+			"title": "Pronoms",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "« wir » signifie...",
+					"choices": [
+						"nous",
+						"vous",
+						"ils"
+					],
+					"answer": 0,
+					"explanation": "wir = nous.",
+					"id": "l_debutant_pronoms_verbes_pronoms_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "« ihr » signifie...",
+					"choices": [
+						"vous (pluriel informel)",
+						"ils",
+						"elle"
+					],
+					"answer": 0,
+					"explanation": "ihr = vous, pluriel informel.",
+					"id": "l_debutant_pronoms_verbes_pronoms_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« ich » signifie ___.",
+					"answer": [
+						"je"
+					],
+					"explanation": "ich = je.",
+					"id": "l_debutant_pronoms_verbes_pronoms_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : elle",
+					"answer": [
+						"sie"
+					],
+					"explanation": "sie = elle (ou ils/elles selon le contexte).",
+					"id": "l_debutant_pronoms_verbes_pronoms_4"
+				}
+			]
+		},
+		{
+			"id": "sein_haben",
+			"title": "sein et haben",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "ich ___ Schüler.",
+					"choices": [
+						"bin",
+						"bist",
+						"ist"
+					],
+					"answer": 0,
+					"explanation": "sein : ich bin.",
+					"id": "l_debutant_pronoms_verbes_sein_haben_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "du ___ ein Buch.",
+					"answer": [
+						"hast"
+					],
+					"explanation": "haben : du hast.",
+					"id": "l_debutant_pronoms_verbes_sein_haben_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "er ___ nett.",
+					"answer": [
+						"ist"
+					],
+					"explanation": "sein : er ist.",
+					"id": "l_debutant_pronoms_verbes_sein_haben_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Nous sommes en Allemagne.",
+					"answer": [
+						"Wir sind in Deutschland."
+					],
+					"explanation": "sein : wir sind.",
+					"id": "l_debutant_pronoms_verbes_sein_haben_4"
+				}
+			]
+		},
+		{
+			"id": "verbes",
+			"title": "Verbes réguliers",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "ich ___ in Berlin.",
+					"choices": [
+						"wohne",
+						"wohnst",
+						"wohnt"
+					],
+					"answer": 0,
+					"explanation": "wohnen : ich wohne.",
+					"id": "l_debutant_pronoms_verbes_verbes_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "du ___ Deutsch.",
+					"answer": [
+						"lernst"
+					],
+					"explanation": "lernen : du lernst.",
+					"id": "l_debutant_pronoms_verbes_verbes_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "er ___ aus Spanien.",
+					"answer": [
+						"kommt"
+					],
+					"explanation": "kommen : er kommt.",
+					"id": "l_debutant_pronoms_verbes_verbes_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : J'apprends l'allemand.",
+					"answer": [
+						"Ich lerne Deutsch."
+					],
+					"explanation": "lernen = apprendre.",
+					"id": "l_debutant_pronoms_verbes_verbes_4"
+				}
+			]
+		}
+	]
+}

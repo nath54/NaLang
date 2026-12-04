@@ -1,0 +1,124 @@
+{
+	"schema": 1,
+	"lesson": "l_debutant_phrases_questions",
+	"title": "Phrases simples et questions",
+	"subtopics": [
+		{
+			"id": "affirmatif",
+			"title": "Phrases affirmatives",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase est correcte ?",
+					"choices": [
+						"Ich trinke Wasser.",
+						"Ich Wasser trinke.",
+						"Trinke ich Wasser."
+					],
+					"answer": 0,
+					"explanation": "Le verbe est en deuxième position : Ich trinke Wasser.",
+					"id": "l_debutant_phrases_questions_affirmatif_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Anna ___ Deutsch.",
+					"answer": [
+						"lernt"
+					],
+					"explanation": "lernen : Anna lernt.",
+					"id": "l_debutant_phrases_questions_affirmatif_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Nous habitons à Berlin.",
+					"answer": [
+						"Wir wohnen in Berlin."
+					],
+					"explanation": "wohnen + in + ville.",
+					"id": "l_debutant_phrases_questions_affirmatif_3"
+				}
+			]
+		},
+		{
+			"id": "questions",
+			"title": "Questions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment demander « Où habites-tu ? »",
+					"choices": [
+						"Wo wohnst du?",
+						"Was wohnst du?",
+						"Wann wohnst du?"
+					],
+					"answer": 0,
+					"explanation": "Où → wo.",
+					"id": "l_debutant_phrases_questions_questions_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ kommst du?",
+					"answer": [
+						"Woher"
+					],
+					"explanation": "D'où → woher.",
+					"id": "l_debutant_phrases_questions_questions_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Bois-tu de l'eau ?",
+					"answer": [
+						"Trinkst du Wasser?"
+					],
+					"explanation": "Question fermée : verbe en première position.",
+					"id": "l_debutant_phrases_questions_questions_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Pourquoi apprends-tu l'allemand ?",
+					"answer": [
+						"Warum lernst du Deutsch?"
+					],
+					"explanation": "Pourquoi → warum.",
+					"id": "l_debutant_phrases_questions_questions_4"
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Négation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Je n'ai pas de temps. = ___",
+					"choices": [
+						"Ich habe keine Zeit.",
+						"Ich habe nicht Zeit.",
+						"Ich habe kein Zeit."
+					],
+					"answer": 0,
+					"explanation": "keine Zeit (féminin) → keine.",
+					"id": "l_debutant_phrases_questions_negation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ich trinke ___ Kaffee.",
+					"answer": [
+						"keinen"
+					],
+					"explanation": "kein + masculin à l'accusatif → keinen.",
+					"id": "l_debutant_phrases_questions_negation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je ne comprends pas.",
+					"answer": [
+						"Ich verstehe nicht."
+					],
+					"explanation": "nicht après le verbe.",
+					"id": "l_debutant_phrases_questions_negation_3"
+				}
+			]
+		}
+	]
+}

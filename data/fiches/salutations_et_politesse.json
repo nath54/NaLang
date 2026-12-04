@@ -1,0 +1,296 @@
+{
+	"schema": 2,
+	"id": "salutations_et_politesse",
+	"name": {
+		"fr": "Salutations et politesse",
+		"de": "Begrüßungen und Höflichkeit",
+		"en": "Greetings and Politeness"
+	},
+	"langs": [
+		"fr",
+		"de",
+		"en"
+	],
+	"elements": {
+		"5163d56e3731509f95f290cf2c1d4990": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonjour (le matin)"
+			],
+			"de": [
+				"Guten Morgen"
+			],
+			"en": [
+				"Good morning"
+			]
+		},
+		"ba2fc1848edd5beba95f18cdec06f32d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonjour / Bonne journée"
+			],
+			"de": [
+				"Guten Tag"
+			],
+			"en": [
+				"Good day"
+			]
+		},
+		"7608278fb3e4503ca60ccf11f11139ec": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonsoir"
+			],
+			"de": [
+				"Guten Abend"
+			],
+			"en": [
+				"Good evening"
+			]
+		},
+		"0c12bdbf26885ef18bbc0de6d1d95944": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonne nuit"
+			],
+			"de": [
+				"Gute Nacht"
+			],
+			"en": [
+				"Good night"
+			]
+		},
+		"31cf3f51e6115af18b62ac43a138c23e": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Salut"
+			],
+			"de": [
+				"Hallo"
+			],
+			"en": [
+				"Hello"
+			]
+		},
+		"3fc2d769b422569ca334ef0311d118e4": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Au revoir"
+			],
+			"de": [
+				"Auf Wiedersehen"
+			],
+			"en": [
+				"Goodbye"
+			]
+		},
+		"3ac1d550888c5c8f85a4604c04c3937b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Salut (informel, pour partir)"
+			],
+			"de": [
+				"Tschüss"
+			],
+			"en": [
+				"Bye"
+			]
+		},
+		"07f7ae4b874e5cf3ab0ceb6e91e9f4ee": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"À bientôt"
+			],
+			"de": [
+				"Bis bald"
+			],
+			"en": [
+				"See you soon"
+			]
+		},
+		"9523592c9e635ee8b6bb9050a28b12fa": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"S'il vous plaît"
+			],
+			"de": [
+				"Bitte"
+			],
+			"en": [
+				"Please"
+			]
+		},
+		"70edb34904d05cd99e34ecd18ce4ed21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Merci"
+			],
+			"de": [
+				"Danke"
+			],
+			"en": [
+				"Thank you"
+			]
+		},
+		"e81c5178415e5625af824d36c7622d52": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Merci beaucoup"
+			],
+			"de": [
+				"Vielen Dank"
+			],
+			"en": [
+				"Thank you very much"
+			]
+		},
+		"bed6fe73ad145228817b0135de17e5d5": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"De rien"
+			],
+			"de": [
+				"Bitte schön"
+			],
+			"en": [
+				"You're welcome"
+			]
+		},
+		"1099ddb5d1af5e508f569db289f3c711": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Excusez-moi"
+			],
+			"de": [
+				"Entschuldigung"
+			],
+			"en": [
+				"Excuse me"
+			]
+		},
+		"104530d0ea4054d0af8c6ffd009bf108": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pardon / Désolé"
+			],
+			"de": [
+				"Es tut mir leid"
+			],
+			"en": [
+				"I'm sorry"
+			]
+		},
+		"87262683ee3758339736f093f7bff196": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Oui"
+			],
+			"de": [
+				"Ja"
+			],
+			"en": [
+				"Yes"
+			]
+		},
+		"2ed1029e6c5855d98f8b0f2ca0628ed5": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Non"
+			],
+			"de": [
+				"Nein"
+			],
+			"en": [
+				"No"
+			]
+		},
+		"3d6ba3cfb6725fc8ba28a46785dea044": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Enchanté(e)"
+			],
+			"de": [
+				"Freut mich"
+			],
+			"en": [
+				"Nice to meet you"
+			]
+		},
+		"4a0d65394eb75e079e01c57d6b8c82c5": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Comment allez-vous ?"
+			],
+			"de": [
+				"Wie geht es Ihnen?"
+			],
+			"en": [
+				"How are you? (formal)"
+			]
+		},
+		"02a56616b37e5808b581b0cf4978ac6f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Comment vas-tu ?"
+			],
+			"de": [
+				"Wie geht es dir?"
+			],
+			"en": [
+				"How are you? (informal)"
+			]
+		},
+		"a082c39d91fc5c9e8043e050d1dca6c0": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Très bien, merci"
+			],
+			"de": [
+				"Sehr gut, danke"
+			],
+			"en": [
+				"Very well, thanks"
+			]
+		}
+	}
+}

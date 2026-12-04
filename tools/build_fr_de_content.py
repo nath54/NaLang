@@ -59,6 +59,152 @@ def sub(subtopic_id: str, title: str, exercises: list[dict]) -> dict:
 
 LESSONS = [
     {
+        "id": "l_debutant_alphabet",
+        "title": "Alphabet et prononciation",
+        "course": "Débutant/Alphabet_et_Prononciation.txt",
+        "subtopics": [
+            sub("sons", "Sons principaux", [
+                mcq("Comment se prononce le « w » allemand ?", ["Comme un v", "Comme un w", "Comme un f"], 0, "En allemand, w se prononce comme le v français : wie → vi."),
+                mcq("Comment se prononce le « z » allemand ?", ["ts", "z", "s"], 0, "z se prononce ts : Zeit → tsaïte."),
+                cloze("Le « ß » correspond à ___.", "ss", "ß note le son ss."),
+                mcq("« sch » se prononce...", ["ch", "sk", "s"], 0, "sch se prononce comme le ch français : Schule → choule."),
+            ]),
+            sub("umlauts", "Umlauts", [
+                mcq("« ä » se prononce comme...", ["è", "a", "é"], 0, "ä est proche du è français."),
+                cloze("« schön » signifie ___.", "beau", "schön = beau."),
+                typing("Traduire : au-dessus", "über", "über = au-dessus."),
+                typing("Traduire : la fille", "das Mädchen", "Mädchen est neutre : das Mädchen. On apprend toujours le nom avec son article."),
+            ]),
+            sub("alphabet", "Alphabet", [
+                mcq("Combien de lettres de base compte l'alphabet allemand ?", ["26", "24", "28"], 0, "L'alphabet allemand utilise les 26 lettres latines, plus ä, ö, ü et ß."),
+                cloze("La lettre « ß » s'appelle ___.", "eszett", "ß = eszett."),
+                typing("Écrire « école » en allemand.", "Schule", "Schule = école."),
+            ]),
+        ],
+    },
+    {
+        "id": "l_debutant_salutations",
+        "title": "Salutations et se présenter",
+        "course": "Débutant/Salutations_et_Se_Présenter.txt",
+        "subtopics": [
+            sub("salutations", "Salutations", [
+                mcq("Bonjour le matin = ___", ["Guten Morgen", "Guten Abend", "Gute Nacht"], 0, "Le matin → Guten Morgen."),
+                mcq("Bonsoir = ___", ["Guten Abend", "Guten Morgen", "Hallo"], 0, "Le soir → Guten Abend."),
+                cloze("Au revoir = ___.", "Auf Wiedersehen", "Formule de départ → Auf Wiedersehen."),
+                typing("Traduire : Salut !", "Hallo!", "Salutation informelle → Hallo!"),
+            ]),
+            sub("presentation", "Se présenter", [
+                mcq("Comment demander le nom (informel) ?", ["Wie heißt du?", "Wie geht es dir?", "Woher kommst du?"], 0, "Nom → Wie heißt du?"),
+                cloze("Je m'appelle Anna. = ___.", "Ich heiße Anna.", "Se présenter → Ich heiße Anna."),
+                typing("Traduire : Je viens de France.", "Ich komme aus Frankreich.", "Venir de → kommen aus."),
+                typing("Traduire : Où habites-tu ?", "Wo wohnst du?", "Habiter → wohnen."),
+            ]),
+            sub("politesse", "Politesse", [
+                mcq("Comment vas-tu ? = ___", ["Wie geht es dir?", "Wie heißt du?", "Wo wohnst du?"], 0, "Comment ça va → Wie geht es dir?"),
+                cloze("Enchanté(e). = ___.", "Freut mich.", "Formule de présentation → Freut mich."),
+                typing("Traduire : Merci, bien.", "Danke, gut.", "Réponse à Wie geht es dir? → Danke, gut."),
+            ]),
+        ],
+    },
+    {
+        "id": "l_debutant_pronoms_verbes",
+        "title": "Pronoms et verbes essentiels",
+        "course": "Débutant/Pronoms_et_Verbes_Essentiels.txt",
+        "subtopics": [
+            sub("pronoms", "Pronoms", [
+                mcq("« wir » signifie...", ["nous", "vous", "ils"], 0, "wir = nous."),
+                mcq("« ihr » signifie...", ["vous (pluriel informel)", "ils", "elle"], 0, "ihr = vous, pluriel informel."),
+                cloze("« ich » signifie ___.", "je", "ich = je."),
+                typing("Traduire : elle", "sie", "sie = elle (ou ils/elles selon le contexte)."),
+            ]),
+            sub("sein_haben", "sein et haben", [
+                mcq("ich ___ Schüler.", ["bin", "bist", "ist"], 0, "sein : ich bin."),
+                cloze("du ___ ein Buch.", "hast", "haben : du hast."),
+                cloze("er ___ nett.", "ist", "sein : er ist."),
+                typing("Traduire : Nous sommes en Allemagne.", "Wir sind in Deutschland.", "sein : wir sind."),
+            ]),
+            sub("verbes", "Verbes réguliers", [
+                mcq("ich ___ in Berlin.", ["wohne", "wohnst", "wohnt"], 0, "wohnen : ich wohne."),
+                cloze("du ___ Deutsch.", "lernst", "lernen : du lernst."),
+                cloze("er ___ aus Spanien.", "kommt", "kommen : er kommt."),
+                typing("Traduire : J'apprends l'allemand.", "Ich lerne Deutsch.", "lernen = apprendre."),
+            ]),
+        ],
+    },
+    {
+        "id": "l_debutant_nombres",
+        "title": "Nombres et âge",
+        "course": "Débutant/Nombres_et_Âge.txt",
+        "subtopics": [
+            sub("0_12", "De 0 à 12", [
+                mcq("3 = ___", ["drei", "vier", "zwei"], 0, "drei = trois."),
+                cloze("5 = ___.", "fünf", "fünf = cinq."),
+                cloze("12 = ___.", "zwölf", "zwölf = douze."),
+                typing("Traduire : sept", "sieben", "sieben = sept."),
+            ]),
+            sub("13_99", "De 13 à 99", [
+                mcq("21 = ___", ["einundzwanzig", "zwanzigundeins", "zweiundzwanzig"], 0, "21 = einundzwanzig (un + et + vingt)."),
+                cloze("32 = ___.", "zweiunddreißig", "32 = zweiunddreißig."),
+                cloze("40 = ___.", "vierzig", "40 = vierzig."),
+                typing("Traduire : 54", "vierundfünfzig", "54 = vierundfünfzig."),
+            ]),
+            sub("age", "L'âge", [
+                mcq("J'ai 20 ans. = ___", ["Ich bin zwanzig Jahre alt.", "Ich habe zwanzig Jahre.", "Ich bin zwanzig."], 0, "En allemand, on utilise sein pour l'âge : Ich bin ... Jahre alt."),
+                cloze("Wie alt ___ du?", "bist", "Question sur l'âge → Wie alt bist du?"),
+                typing("Traduire : J'ai dix ans.", "Ich bin zehn Jahre alt.", "sein + Jahre alt."),
+            ]),
+        ],
+    },
+    {
+        "id": "l_debutant_phrases_questions",
+        "title": "Phrases simples et questions",
+        "course": "Débutant/Phrases_Simples_et_Questions.txt",
+        "subtopics": [
+            sub("affirmatif", "Phrases affirmatives", [
+                mcq("Quelle phrase est correcte ?", ["Ich trinke Wasser.", "Ich Wasser trinke.", "Trinke ich Wasser."], 0, "Le verbe est en deuxième position : Ich trinke Wasser."),
+                cloze("Anna ___ Deutsch.", "lernt", "lernen : Anna lernt."),
+                typing("Traduire : Nous habitons à Berlin.", "Wir wohnen in Berlin.", "wohnen + in + ville."),
+            ]),
+            sub("questions", "Questions", [
+                mcq("Comment demander « Où habites-tu ? »", ["Wo wohnst du?", "Was wohnst du?", "Wann wohnst du?"], 0, "Où → wo."),
+                cloze("___ kommst du?", "Woher", "D'où → woher."),
+                typing("Traduire : Bois-tu de l'eau ?", "Trinkst du Wasser?", "Question fermée : verbe en première position."),
+                typing("Traduire : Pourquoi apprends-tu l'allemand ?", "Warum lernst du Deutsch?", "Pourquoi → warum."),
+            ]),
+            sub("negation", "Négation", [
+                mcq("Je n'ai pas de temps. = ___", ["Ich habe keine Zeit.", "Ich habe nicht Zeit.", "Ich habe kein Zeit."], 0, "keine Zeit (féminin) → keine."),
+                cloze("Ich trinke ___ Kaffee.", "keinen", "kein + masculin à l'accusatif → keinen."),
+                typing("Traduire : Je ne comprends pas.", "Ich verstehe nicht.", "nicht après le verbe."),
+            ]),
+        ],
+    },
+    {
+        "id": "l_debutant_genres_articles",
+        "title": "Genres et articles (débutant)",
+        "course": "Débutant/Genres_et_Articles_Débutant.txt",
+        "subtopics": [
+            sub("articles_definis", "Articles définis", [
+                mcq("___ Mann ist Lehrer.", ["Der", "Die", "Das"], 0, "Mann est masculin → der."),
+                mcq("___ Frau ist Lehrerin.", ["Der", "Die", "Das"], 1, "Frau est féminin → die."),
+                mcq("___ Kind spielt.", ["Der", "Die", "Das"], 2, "Kind est neutre → das."),
+                cloze("___ Buch ist interessant.", "Das", "Buch est neutre → das."),
+            ]),
+            sub("articles_indefinis", "Articles indéfinis", [
+                mcq("Das ist ___ Mann.", ["ein", "eine", "einen"], 0, "Mann masculin au nominatif → ein."),
+                mcq("Das ist ___ Frau.", ["ein", "eine", "einen"], 1, "Frau féminin au nominatif → eine."),
+                cloze("Das ist ___ Kind.", "ein", "Kind neutre au nominatif → ein."),
+                typing("Traduire : un livre", "ein Buch", "Buch neutre → ein Buch."),
+            ]),
+            sub("vocabulaire", "Vocabulaire de base", [
+                mcq("Comment dit-on « la table » ?", ["der Tisch", "die Tisch", "das Tisch"], 0, "Tisch est masculin → der Tisch."),
+                mcq("Comment dit-on « le livre » ?", ["das Buch", "der Buch", "die Buch"], 0, "Buch est neutre → das Buch."),
+                cloze("« la voiture » = ___.", "das Auto", "Auto est neutre → das Auto."),
+                typing("Traduire : le chien", "der Hund", "Hund est masculin → der Hund."),
+                typing("Traduire : l'école", "die Schule", "Schule est féminin → die Schule."),
+            ]),
+        ],
+    },
+    {
         "id": "l_genres",
         "title": "Genres",
         "course": "Grammaire/Bases/Genres.txt",
@@ -755,6 +901,19 @@ LESSONS = [
 
 
 UNITS = [
+    {
+        "id": "u0_debutant",
+        "title": "Débutant — les vraies bases",
+        "description": "Alphabet, salutations, pronoms, verbes essentiels, nombres, phrases simples et genres.",
+        "lessons": [
+            "l_debutant_alphabet",
+            "l_debutant_salutations",
+            "l_debutant_pronoms_verbes",
+            "l_debutant_nombres",
+            "l_debutant_phrases_questions",
+            "l_debutant_genres_articles",
+        ],
+    },
     {
         "id": "u1_bases",
         "title": "Les bases",

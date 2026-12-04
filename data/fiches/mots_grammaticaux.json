@@ -1,0 +1,674 @@
+{
+	"schema": 2,
+	"id": "mots_grammaticaux",
+	"name": {
+		"fr": "Les mots grammaticaux",
+		"de": "Grammatische Wörter",
+		"en": "Grammar Words"
+	},
+	"langs": [
+		"fr",
+		"de",
+		"en"
+	],
+	"elements": {
+		"f0638978fd8e52158d63e10a5a32b2d1": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je"
+			],
+			"de": [
+				"ich"
+			],
+			"en": [
+				"I"
+			]
+		},
+		"62ce5d8e6e0653c3835150917ad8536d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tu"
+			],
+			"de": [
+				"du"
+			],
+			"en": [
+				"you (informal)"
+			]
+		},
+		"337e1f2066f1525b919a1f6328acd5df": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il"
+			],
+			"de": [
+				"er"
+			],
+			"en": [
+				"he"
+			]
+		},
+		"d94a030647615b3baf5da31c02904e8f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle"
+			],
+			"de": [
+				"sie"
+			],
+			"en": [
+				"she"
+			]
+		},
+		"47ae27b6c42f5b07b453875ba5e3bec6": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il / elle (neutre)"
+			],
+			"de": [
+				"es"
+			],
+			"en": [
+				"it"
+			]
+		},
+		"a1e481f85e045a4d98866ceaab447e00": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous"
+			],
+			"de": [
+				"wir"
+			],
+			"en": [
+				"we"
+			]
+		},
+		"3e6751178bc95349b8f33443b1340af7": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Vous (pluriel informel)"
+			],
+			"de": [
+				"ihr"
+			],
+			"en": [
+				"you (plural informal)"
+			]
+		},
+		"38a0be57a0485db1a48c065e44302fe9": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils / elles"
+			],
+			"de": [
+				"sie"
+			],
+			"en": [
+				"they"
+			]
+		},
+		"ac8366b6c7045594ab3bcf79e4c91545": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Vous (formel)"
+			],
+			"de": [
+				"Sie"
+			],
+			"en": [
+				"you (formal)"
+			]
+		},
+		"d37c7275ec945742a4dfc636474bccfd": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Mon"
+			],
+			"de": [
+				"mein"
+			],
+			"en": [
+				"my"
+			]
+		},
+		"7568756357ad52729d7ec37b61e03eb6": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ton"
+			],
+			"de": [
+				"dein"
+			],
+			"en": [
+				"your (informal)"
+			]
+		},
+		"66afc051c3f256cc966c0eb5eb1d936a": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Son (à lui)"
+			],
+			"de": [
+				"sein"
+			],
+			"en": [
+				"his"
+			]
+		},
+		"e406df199c355323af30be7aff0ed3d5": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Son (à elle)"
+			],
+			"de": [
+				"ihr"
+			],
+			"en": [
+				"her"
+			]
+		},
+		"e3df4ae3b3db5089b8964da9d26dbfec": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Notre"
+			],
+			"de": [
+				"unser"
+			],
+			"en": [
+				"our"
+			]
+		},
+		"364f48e8c0dd5ca3b3a89c2abec1d927": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Votre (pluriel)"
+			],
+			"de": [
+				"euer"
+			],
+			"en": [
+				"your (plural)"
+			]
+		},
+		"1f291d4d10ad5a5abd2d8c8e0fa178c5": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Et"
+			],
+			"de": [
+				"und"
+			],
+			"en": [
+				"and"
+			]
+		},
+		"4bc4520537bd5d208a70fc7c8102bf15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ou"
+			],
+			"de": [
+				"oder"
+			],
+			"en": [
+				"or"
+			]
+		},
+		"3e685e06c29f530e98b253ddcc4e0889": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Mais"
+			],
+			"de": [
+				"aber"
+			],
+			"en": [
+				"but"
+			]
+		},
+		"a592b1c21cd15449916e8dbd3468430e": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Parce que"
+			],
+			"de": [
+				"weil"
+			],
+			"en": [
+				"because"
+			]
+		},
+		"8a0c946d1aae5a26977f749436379d94": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Avec"
+			],
+			"de": [
+				"mit"
+			],
+			"en": [
+				"with"
+			]
+		},
+		"87d52daaa83e5bcfa1c8c7b4cc5b8215": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Sans"
+			],
+			"de": [
+				"ohne"
+			],
+			"en": [
+				"without"
+			]
+		},
+		"7020c4d0d1325632a36098d289cacfdc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Dans"
+			],
+			"de": [
+				"in"
+			],
+			"en": [
+				"in"
+			]
+		},
+		"a51872e1ddf75e3a96d4313df5a7ea96": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Sur"
+			],
+			"de": [
+				"auf"
+			],
+			"en": [
+				"on"
+			]
+		},
+		"f0bae9831c9a564b831440572d09d6dc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Sous"
+			],
+			"de": [
+				"unter"
+			],
+			"en": [
+				"under"
+			]
+		},
+		"3efbb1ae97c4588a91c0639c45bcbe16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ici"
+			],
+			"de": [
+				"hier"
+			],
+			"en": [
+				"here"
+			]
+		},
+		"2e55ac6c10ba52de95af9127e6c1741f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Là"
+			],
+			"de": [
+				"dort"
+			],
+			"en": [
+				"there"
+			]
+		},
+		"46489c366b7055ba9972f04a03cb50f7": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Maintenant"
+			],
+			"de": [
+				"jetzt"
+			],
+			"en": [
+				"now"
+			]
+		},
+		"7e6f288064e857cfbac2d1f2382fa159": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Aujourd'hui"
+			],
+			"de": [
+				"heute"
+			],
+			"en": [
+				"today"
+			]
+		},
+		"4b6c7a2365d25569afb7716b16de9a91": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Demain"
+			],
+			"de": [
+				"morgen"
+			],
+			"en": [
+				"tomorrow"
+			]
+		},
+		"a4d2aa8a96615bd9818bf09ae6f82bab": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Hier"
+			],
+			"de": [
+				"gestern"
+			],
+			"en": [
+				"yesterday"
+			]
+		},
+		"6e03aca44e4654c4a757216fbcfabfb9": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Toujours"
+			],
+			"de": [
+				"immer"
+			],
+			"en": [
+				"always"
+			]
+		},
+		"cf7c897611c151998b639120a9e2d1e2": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Jamais"
+			],
+			"de": [
+				"nie"
+			],
+			"en": [
+				"never"
+			]
+		},
+		"7f8bbaf79f235f39a52e9118e5295f31": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Très"
+			],
+			"de": [
+				"sehr"
+			],
+			"en": [
+				"very"
+			]
+		},
+		"41539be7bc1754438e64314583406282": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Aussi"
+			],
+			"de": [
+				"auch"
+			],
+			"en": [
+				"also"
+			]
+		},
+		"7a5b26ddce6c550a858f6ecfa69a9261": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Seulement"
+			],
+			"de": [
+				"nur"
+			],
+			"en": [
+				"only"
+			]
+		},
+		"99cd5e46078e5fc6ad4c0d9b78c50b23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Beaucoup"
+			],
+			"de": [
+				"viel"
+			],
+			"en": [
+				"much / many"
+			]
+		},
+		"a6d5e6247ebe53d19f750e15e5a4d328": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Peu"
+			],
+			"de": [
+				"wenig"
+			],
+			"en": [
+				"little / few"
+			]
+		},
+		"ab572a61cd0753cfb681b6b46b90fa94": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tout"
+			],
+			"de": [
+				"alles"
+			],
+			"en": [
+				"everything"
+			]
+		},
+		"03bddb599d0758c994f687ffeb3aa29e": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quelque chose"
+			],
+			"de": [
+				"etwas"
+			],
+			"en": [
+				"something"
+			]
+		},
+		"ae98fccc6ead5f28a7ce15bbeffd1a55": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Rien"
+			],
+			"de": [
+				"nichts"
+			],
+			"en": [
+				"nothing"
+			]
+		},
+		"e20508ebfa9856cca9f242fbae0fcd42": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Qui"
+			],
+			"de": [
+				"wer"
+			],
+			"en": [
+				"who"
+			]
+		},
+		"59c117a646cb58f6a3ab35f550987715": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quoi"
+			],
+			"de": [
+				"was"
+			],
+			"en": [
+				"what"
+			]
+		},
+		"cfcb755d232e554498f7523a6f497271": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Où"
+			],
+			"de": [
+				"wo"
+			],
+			"en": [
+				"where"
+			]
+		},
+		"dc9c1f434f735d47bb3f47cc8db37304": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quand"
+			],
+			"de": [
+				"wann"
+			],
+			"en": [
+				"when"
+			]
+		},
+		"68a77b3a7503587884a1f6738a4d9e7b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pourquoi"
+			],
+			"de": [
+				"warum"
+			],
+			"en": [
+				"why"
+			]
+		},
+		"ba78ec2457f25e11ac5340211907804e": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Comment"
+			],
+			"de": [
+				"wie"
+			],
+			"en": [
+				"how"
+			]
+		},
+		"78ad7e6ca89456a4b6f6efc0ad59d7d9": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Combien"
+			],
+			"de": [
+				"wie viel"
+			],
+			"en": [
+				"how much"
+			]
+		}
+	}
+}

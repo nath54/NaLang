@@ -1,0 +1,136 @@
+{
+	"schema": 1,
+	"lesson": "l_debutant_salutations",
+	"title": "Salutations et se présenter",
+	"subtopics": [
+		{
+			"id": "salutations",
+			"title": "Salutations",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Bonjour le matin = ___",
+					"choices": [
+						"Guten Morgen",
+						"Guten Abend",
+						"Gute Nacht"
+					],
+					"answer": 0,
+					"explanation": "Le matin → Guten Morgen.",
+					"id": "l_debutant_salutations_salutations_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Bonsoir = ___",
+					"choices": [
+						"Guten Abend",
+						"Guten Morgen",
+						"Hallo"
+					],
+					"answer": 0,
+					"explanation": "Le soir → Guten Abend.",
+					"id": "l_debutant_salutations_salutations_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Au revoir = ___.",
+					"answer": [
+						"Auf Wiedersehen"
+					],
+					"explanation": "Formule de départ → Auf Wiedersehen.",
+					"id": "l_debutant_salutations_salutations_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Salut !",
+					"answer": [
+						"Hallo!"
+					],
+					"explanation": "Salutation informelle → Hallo!",
+					"id": "l_debutant_salutations_salutations_4"
+				}
+			]
+		},
+		{
+			"id": "presentation",
+			"title": "Se présenter",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment demander le nom (informel) ?",
+					"choices": [
+						"Wie heißt du?",
+						"Wie geht es dir?",
+						"Woher kommst du?"
+					],
+					"answer": 0,
+					"explanation": "Nom → Wie heißt du?",
+					"id": "l_debutant_salutations_presentation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je m'appelle Anna. = ___.",
+					"answer": [
+						"Ich heiße Anna."
+					],
+					"explanation": "Se présenter → Ich heiße Anna.",
+					"id": "l_debutant_salutations_presentation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je viens de France.",
+					"answer": [
+						"Ich komme aus Frankreich."
+					],
+					"explanation": "Venir de → kommen aus.",
+					"id": "l_debutant_salutations_presentation_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Où habites-tu ?",
+					"answer": [
+						"Wo wohnst du?"
+					],
+					"explanation": "Habiter → wohnen.",
+					"id": "l_debutant_salutations_presentation_4"
+				}
+			]
+		},
+		{
+			"id": "politesse",
+			"title": "Politesse",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment vas-tu ? = ___",
+					"choices": [
+						"Wie geht es dir?",
+						"Wie heißt du?",
+						"Wo wohnst du?"
+					],
+					"answer": 0,
+					"explanation": "Comment ça va → Wie geht es dir?",
+					"id": "l_debutant_salutations_politesse_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Enchanté(e). = ___.",
+					"answer": [
+						"Freut mich."
+					],
+					"explanation": "Formule de présentation → Freut mich.",
+					"id": "l_debutant_salutations_politesse_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Merci, bien.",
+					"answer": [
+						"Danke, gut."
+					],
+					"explanation": "Réponse à Wie geht es dir? → Danke, gut.",
+					"id": "l_debutant_salutations_politesse_3"
+				}
+			]
+		}
+	]
+}

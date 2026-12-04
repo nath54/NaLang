@@ -1,0 +1,133 @@
+{
+	"schema": 1,
+	"lesson": "l_debutant_nombres",
+	"title": "Nombres et âge",
+	"subtopics": [
+		{
+			"id": "0_12",
+			"title": "De 0 à 12",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "3 = ___",
+					"choices": [
+						"drei",
+						"vier",
+						"zwei"
+					],
+					"answer": 0,
+					"explanation": "drei = trois.",
+					"id": "l_debutant_nombres_0_12_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "5 = ___.",
+					"answer": [
+						"fünf"
+					],
+					"explanation": "fünf = cinq.",
+					"id": "l_debutant_nombres_0_12_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "12 = ___.",
+					"answer": [
+						"zwölf"
+					],
+					"explanation": "zwölf = douze.",
+					"id": "l_debutant_nombres_0_12_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : sept",
+					"answer": [
+						"sieben"
+					],
+					"explanation": "sieben = sept.",
+					"id": "l_debutant_nombres_0_12_4"
+				}
+			]
+		},
+		{
+			"id": "13_99",
+			"title": "De 13 à 99",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "21 = ___",
+					"choices": [
+						"einundzwanzig",
+						"zwanzigundeins",
+						"zweiundzwanzig"
+					],
+					"answer": 0,
+					"explanation": "21 = einundzwanzig (un + et + vingt).",
+					"id": "l_debutant_nombres_13_99_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "32 = ___.",
+					"answer": [
+						"zweiunddreißig"
+					],
+					"explanation": "32 = zweiunddreißig.",
+					"id": "l_debutant_nombres_13_99_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "40 = ___.",
+					"answer": [
+						"vierzig"
+					],
+					"explanation": "40 = vierzig.",
+					"id": "l_debutant_nombres_13_99_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : 54",
+					"answer": [
+						"vierundfünfzig"
+					],
+					"explanation": "54 = vierundfünfzig.",
+					"id": "l_debutant_nombres_13_99_4"
+				}
+			]
+		},
+		{
+			"id": "age",
+			"title": "L'âge",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "J'ai 20 ans. = ___",
+					"choices": [
+						"Ich bin zwanzig Jahre alt.",
+						"Ich habe zwanzig Jahre.",
+						"Ich bin zwanzig."
+					],
+					"answer": 0,
+					"explanation": "En allemand, on utilise sein pour l'âge : Ich bin ... Jahre alt.",
+					"id": "l_debutant_nombres_age_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Wie alt ___ du?",
+					"answer": [
+						"bist"
+					],
+					"explanation": "Question sur l'âge → Wie alt bist du?",
+					"id": "l_debutant_nombres_age_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : J'ai dix ans.",
+					"answer": [
+						"Ich bin zehn Jahre alt."
+					],
+					"explanation": "sein + Jahre alt.",
+					"id": "l_debutant_nombres_age_3"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,436 @@
+{
+	"schema": 2,
+	"id": "adjectifs_de_base",
+	"name": {
+		"fr": "Les adjectifs de base",
+		"de": "Grundlegende Adjektive",
+		"en": "Basic Adjectives"
+	},
+	"langs": [
+		"fr",
+		"de",
+		"en"
+	],
+	"elements": {
+		"99ea99fa3788563ebef8eb7e66a8ef69": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Grand"
+			],
+			"de": [
+				"groß"
+			],
+			"en": [
+				"big / tall"
+			]
+		},
+		"2218d1b060bb5e75888ba7bd6f0a9750": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Petit"
+			],
+			"de": [
+				"klein"
+			],
+			"en": [
+				"small"
+			]
+		},
+		"750a22209da05424be2be96fba89843b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bon"
+			],
+			"de": [
+				"gut"
+			],
+			"en": [
+				"good"
+			]
+		},
+		"714921cba0815dd69e3c984ee805b805": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Mauvais"
+			],
+			"de": [
+				"schlecht"
+			],
+			"en": [
+				"bad"
+			]
+		},
+		"391031fb06f354ea8f5de89925de62d1": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Beau"
+			],
+			"de": [
+				"schön"
+			],
+			"en": [
+				"beautiful"
+			]
+		},
+		"c198c65b524951408c17a3c151a98c64": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Laid"
+			],
+			"de": [
+				"hässlich"
+			],
+			"en": [
+				"ugly"
+			]
+		},
+		"9ad82c8445ce55188e8b45733c8cc091": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nouveau"
+			],
+			"de": [
+				"neu"
+			],
+			"en": [
+				"new"
+			]
+		},
+		"04d890faa9d451c8a1a8576cfa670113": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Vieux"
+			],
+			"de": [
+				"alt"
+			],
+			"en": [
+				"old"
+			]
+		},
+		"624471da6e0b5242b37aa9a81df6b035": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Jeune"
+			],
+			"de": [
+				"jung"
+			],
+			"en": [
+				"young"
+			]
+		},
+		"3242cfe7531052b1af071e4761f0467a": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Chaud"
+			],
+			"de": [
+				"heiß"
+			],
+			"en": [
+				"hot"
+			]
+		},
+		"17c853688efb59988ad1891fc69d87f4": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Froid"
+			],
+			"de": [
+				"kalt"
+			],
+			"en": [
+				"cold"
+			]
+		},
+		"8b87e27e16d2536ca9bd6b92f7dc3ef9": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Rapide"
+			],
+			"de": [
+				"schnell"
+			],
+			"en": [
+				"fast"
+			]
+		},
+		"78e1ce6eec6658618d2d95cb7c1cc84c": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Lent"
+			],
+			"de": [
+				"langsam"
+			],
+			"en": [
+				"slow"
+			]
+		},
+		"99a34aa6fe095a3ab2b5ade7c093ebc3": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Facile"
+			],
+			"de": [
+				"einfach"
+			],
+			"en": [
+				"easy"
+			]
+		},
+		"4031cfd78e2c52eabdcabb47917d34c7": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Difficile"
+			],
+			"de": [
+				"schwierig"
+			],
+			"en": [
+				"difficult"
+			]
+		},
+		"313b3148080e587299b1cf96955f396d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cher"
+			],
+			"de": [
+				"teuer"
+			],
+			"en": [
+				"expensive"
+			]
+		},
+		"7b8a001631b555929838765bb84e5d82": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bon marché"
+			],
+			"de": [
+				"billig"
+			],
+			"en": [
+				"cheap"
+			]
+		},
+		"03ee5f83b667588ca79cd2bc6a919910": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Heureux"
+			],
+			"de": [
+				"glücklich"
+			],
+			"en": [
+				"happy"
+			]
+		},
+		"bf694068e64f5542b4b494295520b785": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Triste"
+			],
+			"de": [
+				"traurig"
+			],
+			"en": [
+				"sad"
+			]
+		},
+		"402eec6347ae519495f5bf45748b2490": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Fatigué"
+			],
+			"de": [
+				"müde"
+			],
+			"en": [
+				"tired"
+			]
+		},
+		"9370e95223e45392a1dc7ecab54822c9": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Fort"
+			],
+			"de": [
+				"stark"
+			],
+			"en": [
+				"strong"
+			]
+		},
+		"dec02f4823a05c7fba6d2b570b6f196b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Faible"
+			],
+			"de": [
+				"schwach"
+			],
+			"en": [
+				"weak"
+			]
+		},
+		"e52df05631365ba2a45265f75c2670cc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Long"
+			],
+			"de": [
+				"lang"
+			],
+			"en": [
+				"long"
+			]
+		},
+		"c09d8e04a36958caa6c3c9299a219766": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Court"
+			],
+			"de": [
+				"kurz"
+			],
+			"en": [
+				"short"
+			]
+		},
+		"57d28700464a5de19cac4e70bb4f21f0": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Propre"
+			],
+			"de": [
+				"sauber"
+			],
+			"en": [
+				"clean"
+			]
+		},
+		"aa827998b2be51a6a3c1a0f1b21dd3bf": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Sale"
+			],
+			"de": [
+				"schmutzig"
+			],
+			"en": [
+				"dirty"
+			]
+		},
+		"ff1123ce132355d29f4aa41804d757e0": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Plein"
+			],
+			"de": [
+				"voll"
+			],
+			"en": [
+				"full"
+			]
+		},
+		"d527131aa6f15e37922526874b698263": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Vide"
+			],
+			"de": [
+				"leer"
+			],
+			"en": [
+				"empty"
+			]
+		},
+		"be439d51932b5d2794ed96c492917801": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Important"
+			],
+			"de": [
+				"wichtig"
+			],
+			"en": [
+				"important"
+			]
+		},
+		"1164901620945437838d13a30fa39453": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Intéressant"
+			],
+			"de": [
+				"interessant"
+			],
+			"en": [
+				"interesting"
+			]
+		}
+	}
+}

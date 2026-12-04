@@ -1,6 +1,6 @@
 # TODO — NaLang
 
-> Dernière mise à jour : 2026-12-03
+> Dernière mise à jour : 2026-12-04
 >
 > Ce document sert de feuille de route technique. Les cases `[x]` correspondent à ce qui a
 > déjà été corrigé ; les sections suivantes détaillent ce qu'il reste à faire, par priorité.
@@ -128,6 +128,13 @@
 - [x] Activer la sélection de la langue source (`Bt_Lang1` n'est plus `disabled`).
 - [ ] Vérifier le chargement du CSV et le rendu dans Godot (éditeur + headless).
 - [ ] Auditer les chaînes restantes codées en dur et les placeholders de scènes.
+- [x] Ajouter une unité `u0_debutant` au parcours fr→de, avant la grammaire :
+      alphabet, salutations, pronoms et verbes essentiels, nombres et âge, phrases et
+      questions, genres et articles débutants.
+- [x] Ajouter les exercices correspondants dans `data/exercises/fr_de/Débutant/`.
+- [x] Ajouter 7 fiches de vocabulaire de base fr/de/en dans `data/fiches/` :
+      salutations, nombres, verbes essentiels, objets du quotidien, nourriture, adjectifs
+      et mots grammaticaux.
 
 ---
 
@@ -178,6 +185,10 @@ Objectif : s'assurer que les corrections ci-dessus fonctionnent réellement et n
       - changer la langue cible et les options de quiz ;
       - quitter puis relancer ;
       - vérifier que `user://settings.json` est relu et que l'interface est cohérente.
+- [ ] Tester la nouvelle unité `u0_debutant` fr→de :
+      - [ ] les six leçons s'affichent et les exercices se lancent ;
+      - [ ] le déverrouillage progressif fonctionne jusqu'à `l_genres` ;
+      - [ ] les 7 fiches de base apparaissent pour la paire fr→de.
 - [ ] Vérifier la navigation dans les cours :
       - racine de `fr_es`, sous-dossier, fichier `.txt` ;
       - dossier dont le nom contient un point ;
@@ -386,7 +397,10 @@ Objectif : permettre à un apprenant non francophone d'utiliser l'application av
 langue comme langue source (par exemple `en → es`).
 
 - [x] Activer la sélection de la langue source dans `Change_Languages_To_Learn.tscn`.
+- [x] Ajouter le parcours débutant fr→de (`u0_debutant`, six leçons et exercices) comme
+      modèle de progression pour les autres paires source/cible.
 - [ ] Ajouter du contenu de cours pour chaque nouvelle paire source/cible :
+      - [ ] adapter le parcours débutant aux paires `en→es`, `en→de`, etc. ;
       - [ ] créer `data/cours/<src>_<dst>/` avec la même arborescence que `fr_es` ;
       - [ ] adapter `data/prompt_cours.txt` pour générer les cours dans la langue source ;
       - [ ] vérifier les tags BBCode avec `verify_errors.py`.
