@@ -57,13 +57,6 @@ custom_minimum_size = Vector2(100, 40)
 layout_mode = 2
 text = "Retour"
 
-[node name="Bt_Entrainer" type="Button" parent="CenterContainer/Container/VBoxContainer/HBoxContainer"]
-unique_name_in_owner = true
-visible = false
-custom_minimum_size = Vector2(150, 40)
-layout_mode = 2
-text = "S'entraîner"
-
 [node name="Titre" type="Label" parent="CenterContainer/Container/VBoxContainer"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
@@ -90,12 +83,7 @@ layout_mode = 2
 [node name="Tabs" type="HBoxContainer" parent="CenterContainer/Container/VBoxContainer"]
 layout_mode = 2
 theme_override_constants/separation = 10
-
-[node name="Bt_Explorer" type="Button" parent="CenterContainer/Container/VBoxContainer/Tabs"]
-unique_name_in_owner = true
-custom_minimum_size = Vector2(120, 36)
-layout_mode = 2
-text = "Explorer"
+alignment = 1
 
 [node name="Bt_Roadmap" type="Button" parent="CenterContainer/Container/VBoxContainer/Tabs"]
 unique_name_in_owner = true
@@ -214,5 +202,34 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 15
+
+[node name="BottomBar" type="VBoxContainer" parent="CenterContainer/Container/VBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="LessonHintLabel" type="Label" parent="CenterContainer/Container/VBoxContainer/BottomBar"]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="LessonStatusLabel" type="Label" parent="CenterContainer/Container/VBoxContainer/BottomBar"]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="TrainCenter" type="CenterContainer" parent="CenterContainer/Container/VBoxContainer/BottomBar"]
+layout_mode = 2
+
+[node name="Bt_Entrainer" type="Button" parent="CenterContainer/Container/VBoxContainer/BottomBar/TrainCenter"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(220, 44)
+layout_mode = 2
+text = "S'entraîner"
 
 [connection signal="pressed" from="CenterContainer/Container/VBoxContainer/HBoxContainer/Bt_Retour" to="." method="_on_bt_retour_pressed"]

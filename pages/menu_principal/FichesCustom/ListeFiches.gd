@@ -26,6 +26,7 @@ func click_fiche_bt(fp: String, readonly: bool) -> void:
 
 func _ready() -> void:
 	#
+	var sheet_count: int = 0;
 	for fp in Lib.get_fiches():
 		if not fp.ends_with(".json"):
 			continue;
@@ -53,6 +54,15 @@ func _ready() -> void:
 				coverage,
 				detail
 			);
+			sheet_count += 1;
+	#
+	if sheet_count == 0:
+		var hint: Label = Lib.make_hint_label(tr("No sheets for this language pair yet. Create one with +."));
+		ListeFiches.add_child(hint);
+	else:
+		var hint: Label = Lib.make_hint_label(tr("Practice a sheet in Quiz to improve its mastery."));
+		ListeFiches.add_child(hint);
+		ListeFiches.move_child(hint, 0);
 
 func _on_bt_nouvelle_fiche_pressed() -> void:
 	Global.ouverture_fiche = "";

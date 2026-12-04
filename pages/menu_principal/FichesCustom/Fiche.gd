@@ -41,6 +41,11 @@ func _ready() -> void:
 			%Bt_modif.visible = false;
 		else:
 			%Bt_modif.pressed.connect(_on_bt_modif_pressed);
+		#
+		var container: VBoxContainer = $CenterContainer/Container;
+		var hint: Label = Lib.make_hint_label(tr("Tap a word to see its details. Use Quiz to practice this sheet."));
+		container.add_child(hint);
+		container.move_child(hint, $CenterContainer/Container/HBoxContainer2.get_index() + 1);
 
 
 func _on_bt_modif_pressed() -> void:

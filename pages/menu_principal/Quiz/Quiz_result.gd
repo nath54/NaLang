@@ -24,6 +24,11 @@ func _ready():
 		%Label_Commentaire.text = tr("Mauvais score, il faut travailler !");
 	else:
 		%Label_Commentaire.text = tr("Très mauvais score, il faut commencer à travailler !");
+	#
+	var parent: VBoxContainer = %Label_Commentaire.get_parent();
+	var hint: Label = Lib.make_hint_label(tr("Practice again to improve your mastery; perfect answers earn a bonus in course exercises."));
+	parent.add_child(hint);
+	parent.move_child(hint, %Label_Commentaire.get_index() + 1);
 
 #
 func _on_bt_quit_quiz_pressed():

@@ -14,6 +14,7 @@ const DEFAULT_ALPHA: float = 1.0
 const DEFAULT_BETA: float = 1.0
 const DEFAULT_EXPLORE: float = 0.1
 const DEFAULT_FLUSH_EVERY_ANSWER: bool = false
+const DEFAULT_PERFECT_BONUS: float = 0.1
 
 # Seuils de maîtrise (modifiables dans user://tracking/config.json)
 const DEFAULT_MASTERY_GREEN: float = 0.8
@@ -63,6 +64,7 @@ func _default_config() -> Dictionary:
 			"old_weight": DEFAULT_OLD_WEIGHT,
 			"new_weight": DEFAULT_NEW_WEIGHT,
 			"last_n": DEFAULT_LAST_N,
+			"perfect_bonus": DEFAULT_PERFECT_BONUS,
 		},
 		"selection": {
 			"alpha": DEFAULT_ALPHA,

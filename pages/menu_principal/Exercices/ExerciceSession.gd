@@ -11,6 +11,7 @@ var current_state: int = 0 # 0 = question, 1 = feedback, 2 = terminé
 var question_start_ms: int = 0
 var session_scores: Array[float] = []
 var selected_choice: int = -1
+var perfect_count: int = 0
 
 
 func _ready() -> void:
@@ -18,6 +19,7 @@ func _ready() -> void:
 	%Bt_Validate.text = tr("Validate");
 	%Bt_Next.text = tr("Next");
 	%Input.placeholder_text = tr("Votre réponse ici");
+	%HintLabel.text = tr("Perfect answers earn a mastery bonus.");
 	#
 	%Bt_Quit.pressed.connect(_on_bt_quit_pressed);
 	%Bt_Validate.pressed.connect(_on_bt_validate_pressed);
@@ -216,6 +218,8 @@ func _submit_answer(score: float) -> void:
 		elapsed_ms
 	);
 	session_scores.append(score);
+	if score >= 0.999:
+		perfect_count += 1;
 	current_state = 1;
 	#
 	%ScoreLabel.text = tr("Score: %d %%") % int(round(score * 100.0));
@@ -223,6 +227,8 @@ func _submit_answer(score: float) -> void:
 	var explanation: String = str(current_exercise.get("explanation", ""));
 	if not explanation.is_empty():
 		%FeedbackLabel.text += "\n" + explanation;
+	if score >= 0.999:
+		%FeedbackLabel.text += "\n" + tr("Perfect answer! Mastery bonus applied.");
 	#
 	%Bt_Next.visible = true;
 	if current_index + 1 < exercises.size():
@@ -277,6 +283,8 @@ func _finish_session() -> void:
 	%ProgressLabel.text = tr("Session complete");
 	%PromptLabel.text = tr("Average score: %.0f %%") % (average * 100.0);
 	%FeedbackLabel.text = tr("You can repeat this session to improve your mastery.");
+	if perfect_count > 0:
+		%FeedbackLabel.text += "\n" + tr("Perfect answers: %d. Mastery bonus applied.") % perfect_count;
 	%ScoreLabel.text = "";
 	%Choices.visible = false;
 	%Input.visible = false;

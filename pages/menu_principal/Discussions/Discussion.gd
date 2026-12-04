@@ -4,6 +4,11 @@ extends Control
 #
 func _ready() -> void:
 	display_discussion();
+	#
+	var title_box: HBoxContainer = $CenterContainer/Container/HBoxContainer2;
+	var hint: Label = Lib.make_hint_label(tr("Read both languages side by side. Use Quiz to practice vocabulary."));
+	title_box.get_parent().add_child(hint);
+	title_box.get_parent().move_child(hint, title_box.get_index() + 1);
 
 #
 func display_discussion() -> void:

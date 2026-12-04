@@ -4,6 +4,7 @@ class_name ButtonFile
 @export var content_return_on_pressed: String = "";
 
 var display_text: String = "";
+var status_text: String = "";
 var is_ready: bool = false;
 
 var _mastery_score: float = 0.0;
@@ -25,6 +26,8 @@ func _ready():
 	is_ready = true;
 	if display_text != "":
 		%Label.text = display_text;
+	%StatusLabel.text = status_text;
+	%StatusLabel.visible = not status_text.is_empty();
 	_apply_mastery();
 
 #
@@ -32,6 +35,12 @@ func set_display_text(txt: String):
 	display_text = txt;
 	if is_ready:
 		%Label.text = display_text;
+
+func set_status(txt: String) -> void:
+	status_text = txt;
+	if is_node_ready() and %StatusLabel != null:
+		%StatusLabel.text = status_text;
+		%StatusLabel.visible = not status_text.is_empty();
 
 func set_mastery(score: float, has_data: bool, coverage: float = 1.0, detail: String = "") -> void:
 	_mastery_score = score;

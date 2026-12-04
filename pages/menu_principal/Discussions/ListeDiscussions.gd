@@ -33,4 +33,9 @@ func _ready() -> void:
 			if (Global.current_lang_src in langs) and (Global.current_lang_dst in langs):
 				#
 				add_discussion_button(Lib.get_discussion_nom(fp), fp, true);
+	#
+	var title: Label = $CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/Titre;
+	var hint: Label = Lib.make_hint_label(tr("Read the dialogue, then practice its vocabulary in Quiz."));
+	title.get_parent().add_child(hint);
+	title.get_parent().move_child(hint, title.get_index() + 1);
 

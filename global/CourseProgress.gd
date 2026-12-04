@@ -6,10 +6,14 @@ extends Node
 
 const COURSES_DIR: String = "user://tracking/courses/"
 const SAFE_CHARS: String = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_-"
+const UNLOCKS_FILE: String = "unlocks.json"
 
 # "<lesson_id>|<src>><dst>" -> état
 var _states: Dictionary = {}
 var _dirty: Dictionary = {}
+
+# "src>dst" -> { lesson_id: true }
+var _unlocked: Dictionary = {}
 
 
 func _ready() -> void:
@@ -70,6 +74,77 @@ func _state_path(lesson_id: String, src: String, dst: String) -> String:
 
 func _state_key(lesson_id: String, src: String, dst: String) -> String:
 	return "%s|%s>%s" % [lesson_id, src, dst]
+
+
+# ---------------------------------------------------------------------------
+# Déblocage persistant des leçons
+# ---------------------------------------------------------------------------
+
+func _unlock_key(src: String, dst: String) -> String:
+	return "%s>%s" % [src, dst]
+
+
+func _unlocks_path(src: String, dst: String) -> String:
+	return _pair_dir(src, dst) + UNLOCKS_FILE
+
+
+func _load_unlocks(src: String, dst: String) -> Dictionary:
+	var key: String = _unlock_key(src, dst)
+	if _unlocked.has(key):
+		return _unlocked[key]
+	#
+	var result: Dictionary = {}
+	var path: String = _unlocks_path(src, dst)
+	if FileAccess.file_exists(path):
+		var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
+		if typeof(parsed) == TYPE_DICTIONARY:
+			var raw: Variant = parsed.get("unlocked", [])
+			if typeof(raw) == TYPE_ARRAY:
+				for lesson_id in raw:
+					result[str(lesson_id)] = true
+	_unlocked[key] = result
+	return result
+
+
+func is_lesson_unlocked(lesson_id: String, src: String, dst: String) -> bool:
+	if lesson_id.is_empty():
+		return false
+	return _load_unlocks(src, dst).has(lesson_id)
+
+
+func unlock_lesson(lesson_id: String, src: String, dst: String) -> bool:
+	if lesson_id.is_empty():
+		return false
+	var key: String = _unlock_key(src, dst)
+	var unlocks: Dictionary = _load_unlocks(src, dst)
+	if unlocks.has(lesson_id):
+		return false
+	unlocks[lesson_id] = true
+	_unlocked[key] = unlocks
+	_save_unlocks(src, dst)
+	return true
+
+
+func _save_unlocks(src: String, dst: String) -> void:
+	var path: String = _unlocks_path(src, dst)
+	_ensure_dir(path.get_base_dir())
+	var unlocks: Dictionary = _load_unlocks(src, dst)
+	var ids: Array = unlocks.keys()
+	ids.sort()
+	var f: FileAccess = FileAccess.open(path, FileAccess.WRITE)
+	if f == null:
+		push_error("CourseProgress: impossible d'écrire " + path)
+		return
+	f.store_string(JSON.stringify({"schema": 1, "unlocked": ids}, "	"))
+	f.close()
+
+
+func clear_unlocks(src: String, dst: String) -> void:
+	var key: String = _unlock_key(src, dst)
+	_unlocked.erase(key)
+	var path: String = _unlocks_path(src, dst)
+	if FileAccess.file_exists(path):
+		DirAccess.remove_absolute(path)
 
 
 # ---------------------------------------------------------------------------
@@ -313,6 +388,9 @@ func _apply_record_to_state(state: Dictionary, record: Dictionary) -> void:
 		var old_weight: float = float(score_cfg.get("old_weight", 0.7))
 		var new_weight: float = float(score_cfg.get("new_weight", 0.3))
 		new_score = old_score * old_weight + score * new_weight
+		if score >= 0.999:
+			var perfect_bonus: float = float(score_cfg.get("perfect_bonus", Tracking.DEFAULT_PERFECT_BONUS))
+			new_score = minf(new_score + perfect_bonus, 1.0)
 
 	item["score"] = new_score
 	item["tries"] = tries + 1
