@@ -4,7 +4,8 @@ extends Control
 #
 func _ready() -> void:
 	display_discussion();
-	%HintLabel.text = tr("Read both languages side by side. Use Quiz to practice vocabulary.");
+	if Global.ui_locale != "fr":
+		%HintLabel.text = tr("Read both languages side by side. Use Quiz to practice vocabulary.");
 
 #
 func display_discussion() -> void:

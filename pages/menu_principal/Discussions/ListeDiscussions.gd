@@ -33,5 +33,6 @@ func _ready() -> void:
 			if (Global.current_lang_src in langs) and (Global.current_lang_dst in langs):
 				#
 				add_discussion_button(Lib.get_discussion_nom(fp), fp, true);
-	%HintLabel.text = tr("Read the dialogue, then practice its vocabulary in Quiz.");
+	if Global.ui_locale != "fr":
+		%HintLabel.text = tr("Read the dialogue, then practice its vocabulary in Quiz.");
 

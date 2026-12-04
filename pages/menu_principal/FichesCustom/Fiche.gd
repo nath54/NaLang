@@ -41,7 +41,8 @@ func _ready() -> void:
 			%Bt_modif.visible = false;
 		else:
 			%Bt_modif.pressed.connect(_on_bt_modif_pressed);
-		%HintLabel.text = tr("Tap a word to see its details. Use Quiz to practice this sheet.");
+		if Global.ui_locale != "fr":
+			%HintLabel.text = tr("Tap a word to see its details. Use Quiz to practice this sheet.");
 
 
 func _on_bt_modif_pressed() -> void:

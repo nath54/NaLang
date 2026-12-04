@@ -58,7 +58,7 @@ func _ready() -> void:
 	#
 	if sheet_count == 0:
 		%HintLabel.text = tr("No sheets for this language pair yet. Create one with +.");
-	else:
+	elif Global.ui_locale != "fr":
 		%HintLabel.text = tr("Practice a sheet in Quiz to improve its mastery.");
 
 func _on_bt_nouvelle_fiche_pressed() -> void:

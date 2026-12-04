@@ -6,7 +6,8 @@ func _ready():
 	var text_path_dst = "res://res/Flags/"+Global.current_lang_dst+".svg";
 	%Lang1.texture = load(text_path_src);
 	%Lang2.texture = load(text_path_dst);
-	%HintLabel.text = tr("Tip: practice a sheet in Quiz, then follow the Roadmap to unlock lessons.");
+	if Global.ui_locale != "fr":
+		%HintLabel.text = tr("Tip: practice a sheet in Quiz, then follow the Roadmap to unlock lessons.");
 
 
 func _on_bt_quitter_pressed() -> void:

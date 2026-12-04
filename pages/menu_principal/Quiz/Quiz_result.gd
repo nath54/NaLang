@@ -24,7 +24,8 @@ func _ready():
 		%Label_Commentaire.text = tr("Mauvais score, il faut travailler !");
 	else:
 		%Label_Commentaire.text = tr("Très mauvais score, il faut commencer à travailler !");
-	%HintLabel.text = tr("Practice again to improve your mastery; perfect answers earn a bonus in course exercises.");
+	if Global.ui_locale != "fr":
+		%HintLabel.text = tr("Practice again to improve your mastery; perfect answers earn a bonus in course exercises.");
 
 #
 func _on_bt_quit_quiz_pressed():
