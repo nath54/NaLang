@@ -250,8 +250,14 @@ text = "Annuler"
 [node name="ConfirmDelete" type="ConfirmationDialog" parent="."]
 unique_name_in_owner = true
 title = "Supprimer la fiche"
+initial_position = 2
+size = Vector2i(300, 180)
+popup_window = true
+extend_to_title = true
+min_size = Vector2i(200, 180)
 ok_button_text = "Supprimer"
 dialog_text = "Supprimer définitivement cette fiche et son historique ?"
+dialog_autowrap = true
 
 [connection signal="pressed" from="CenterContainer/Container/Header/Bt_Retour" to="." method="_on_bt_retour_pressed"]
 [connection signal="pressed" from="CenterContainer/Container/Header/Bt_Delete" to="." method="_on_bt_delete_pressed"]

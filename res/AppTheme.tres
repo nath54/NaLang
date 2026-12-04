@@ -1,4 +1,4 @@
-[gd_resource type="Theme" load_steps=22 format=3 uid="uid://dg0hhnxq60knj"]
+[gd_resource type="Theme" load_steps=26 format=3 uid="uid://dg0hhnxq60knj"]
 
 [ext_resource type="FontFile" uid="uid://bsr8nhufh0a8q" path="res://res/Merriweather/Merriweather-Regular.ttf" id="1_jpc4o"]
 [ext_resource type="StyleBox" uid="uid://bhp2fpt6yc0vo" path="res://res/Theme/Bt_Disabled.tres" id="2_7gbjd"]
@@ -15,6 +15,18 @@
 [ext_resource type="StyleBox" uid="uid://dd75ahkq8d6tc" path="res://res/Theme/SliderVertical.tres" id="12_nulhc"]
 [ext_resource type="StyleBox" uid="uid://ne1eax380evq" path="res://res/Theme/TabUnselected.tres" id="13_yn755"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_daakk"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.831373, 0.596078, 0.772549, 1)
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
 [sub_resource type="StyleBoxLine" id="StyleBoxLine_1cgrp"]
 color = Color(0, 0, 0, 0.847059)
 grow_end = 5.0
@@ -22,6 +34,34 @@ thickness = 2
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_umf8s"]
 bg_color = Color(0.917647, 0.85098, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u0vyi"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.831373, 0.596078, 0.772549, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ht3ob"]
+bg_color = Color(0.878431, 0.709804, 0.847059, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kspiw"]
 bg_color = Color(1, 1, 0, 1)
@@ -64,11 +104,20 @@ grow_end = 5.0
 thickness = 2
 vertical = true
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2ii1m"]
+bg_color = Color(0.811765, 0.721569, 0.803922, 1)
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_top = 35.0
+
 [resource]
 default_font = ExtResource("1_jpc4o")
 default_font_size = 20
-AcceptDialog/constants/buttons_separation = 0
-AcceptDialog/styles/panel = null
+AcceptDialog/constants/buttons_separation = 5
+AcceptDialog/styles/panel = SubResource("StyleBoxFlat_daakk")
 BoxContainer/constants/separation = 0
 Button/colors/font_color = Color(0, 0, 0, 1)
 Button/colors/font_disabled_color = Color(0, 0, 0, 1)
@@ -434,7 +483,7 @@ OptionButton/styles/pressed = null
 OptionButton/styles/pressed_mirrored = null
 Panel/styles/panel = SubResource("StyleBoxFlat_umf8s")
 PanelContainer/styles/panel = null
-PopupDialog/styles/panel = null
+PopupDialog/styles/panel = SubResource("StyleBoxFlat_u0vyi")
 PopupMenu/colors/font_accelerator_color = Color(0, 0, 0, 1)
 PopupMenu/colors/font_color = Color(0, 0, 0, 1)
 PopupMenu/colors/font_disabled_color = Color(0, 0, 0, 1)
@@ -445,11 +494,11 @@ PopupMenu/colors/font_separator_outline_color = Color(0, 0, 0, 1)
 PopupMenu/constants/h_separation = 0
 PopupMenu/constants/icon_max_width = 0
 PopupMenu/constants/indent = 0
-PopupMenu/constants/item_end_padding = 0
-PopupMenu/constants/item_start_padding = 0
+PopupMenu/constants/item_end_padding = 5
+PopupMenu/constants/item_start_padding = 5
 PopupMenu/constants/outline_size = 0
 PopupMenu/constants/separator_outline_size = 0
-PopupMenu/constants/v_separation = 0
+PopupMenu/constants/v_separation = 10
 PopupMenu/font_sizes/font_separator_size = 20
 PopupMenu/font_sizes/font_size = 20
 PopupMenu/fonts/font = ExtResource("1_jpc4o")
@@ -467,7 +516,7 @@ PopupMenu/icons/unchecked_disabled = null
 PopupMenu/styles/hover = null
 PopupMenu/styles/labeled_separator_left = null
 PopupMenu/styles/labeled_separator_right = null
-PopupMenu/styles/panel = null
+PopupMenu/styles/panel = SubResource("StyleBoxFlat_ht3ob")
 PopupMenu/styles/panel_disabled = null
 PopupMenu/styles/separator = null
 PopupPanel/styles/panel = null
@@ -681,13 +730,13 @@ VSplitContainer/constants/separation = 0
 VSplitContainer/icons/grabber = null
 Window/colors/title_color = Color(0, 0, 0, 1)
 Window/colors/title_outline_modulate = Color(0, 0, 0, 1)
-Window/constants/close_h_offset = 0
-Window/constants/close_v_offset = 0
-Window/constants/resize_margin = 0
-Window/constants/title_height = 0
+Window/constants/close_h_offset = 20
+Window/constants/close_v_offset = 25
+Window/constants/resize_margin = 10
+Window/constants/title_height = 35
 Window/constants/title_outline_size = 0
 Window/font_sizes/title_font_size = 20
 Window/fonts/title_font = ExtResource("1_jpc4o")
 Window/icons/close = null
 Window/icons/close_pressed = null
-Window/styles/embedded_border = null
+Window/styles/embedded_border = SubResource("StyleBoxFlat_2ii1m")
