@@ -173,12 +173,22 @@ text = "Langue de l'interface :"
 unique_name_in_owner = true
 custom_minimum_size = Vector2(200, 40)
 layout_mode = 2
-item_count = 2
+item_count = 7
 selected = 0
 popup/item_0/text = "Français"
 popup/item_0/id = 0
 popup/item_1/text = "English"
 popup/item_1/id = 1
+popup/item_2/text = "中文（普通话）"
+popup/item_2/id = 2
+popup/item_3/text = "日本語"
+popup/item_3/id = 3
+popup/item_4/text = "Español"
+popup/item_4/id = 4
+popup/item_5/text = "Deutsch"
+popup/item_5/id = 5
+popup/item_6/text = "한국어"
+popup/item_6/id = 6
 
 [node name="HSeparator2" type="HSeparator" parent="CenterContainer/VBoxContainer"]
 layout_mode = 2

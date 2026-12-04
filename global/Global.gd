@@ -28,13 +28,18 @@ const TRANSLATIONS_PATH: String = "res://res/i18n/ui.csv";
 const TRANSLATION_RESOURCES: Array[String] = [
 	"res://res/i18n/ui.fr.translation",
 	"res://res/i18n/ui.en.translation",
+	"res://res/i18n/ui.cn.translation",
+	"res://res/i18n/ui.jp.translation",
+	"res://res/i18n/ui.es.translation",
+	"res://res/i18n/ui.de.translation",
+	"res://res/i18n/ui.kr.translation",
 ];
 
 # Nombre de questions proposés dans le quiz
 const VALID_QUIZ_TOT_QUESTIONS = [5, 10, 20];
 
 # Langues d'interface proposées
-const SUPPORTED_UI_LOCALES = ["fr", "en"];
+const SUPPORTED_UI_LOCALES = ["fr", "en", "cn", "jp", "es", "de", "kr"];
 
 #
 var ouverture_fiche: String = "";
@@ -81,7 +86,7 @@ var discussions_uses: Dictionary = {}; # "path" -> Nb access
 var current_lang_src: String = "fr";
 var current_lang_dst: String = "es";
 
-# Langue de l'interface (fr / en)
+# Langue de l'interface (fr / en / cn / jp / es / de / kr)
 var ui_locale: String = "fr";
 
 #

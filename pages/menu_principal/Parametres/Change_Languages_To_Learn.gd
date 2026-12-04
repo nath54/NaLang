@@ -3,6 +3,8 @@ extends Control
 const LANG_SELECTION_SRC: int = 0;
 const LANG_SELECTION_DST: int = 1;
 const LANG_ITEM_SCENE: PackedScene = preload("res://pages/menu_principal/Parametres/Element_Item_Lang.tscn");
+const UI_LOCALES: Array[String] = ["fr", "en", "cn", "jp", "es", "de", "kr"];
+const UI_LOCALE_LABELS: Array[String] = ["Français", "English", "中文（普通话）", "日本語", "Español", "Deutsch", "한국어"];
 
 var lang_selection: int = LANG_SELECTION_DST;
 
@@ -17,9 +19,13 @@ func _ready() -> void:
 		%Lang_Selection_Items.add_child(item);
 	#
 	%UiLocaleLabel.text = tr("Langue de l'interface :");
-	%OptUiLocale.select(0 if Global.ui_locale == "fr" else 1);
-	%OptUiLocale.set_item_text(0, "Français");
-	%OptUiLocale.set_item_text(1, "English");
+	%OptUiLocale.clear();
+	for i in range(UI_LOCALES.size()):
+		%OptUiLocale.add_item(UI_LOCALE_LABELS[i], i);
+	var locale_index: int = UI_LOCALES.find(Global.ui_locale);
+	if locale_index < 0:
+		locale_index = 0;
+	%OptUiLocale.select(locale_index);
 	#
 	_update_flags();
 
@@ -62,5 +68,7 @@ func _on_bt_retour_pressed() -> void:
 
 
 func _on_opt_ui_locale_item_selected(index: int) -> void:
-	Global.set_ui_locale("fr" if index == 0 else "en");
+	if index < 0 or index >= UI_LOCALES.size():
+		return;
+	Global.set_ui_locale(UI_LOCALES[index]);
 	%UiLocaleLabel.text = tr("Langue de l'interface :");
