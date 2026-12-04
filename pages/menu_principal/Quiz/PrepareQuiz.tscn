@@ -80,6 +80,16 @@ layout_mode = 2
 text = "Sélectionnez les fiches sur lesquelles vous souhaitez vous interroger:"
 autowrap_mode = 3
 
+[node name="HintLabel" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.35, 0.35, 0.35, 1)
+theme_override_font_sizes/font_size = 14
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+text = "Les questions privilégient les mots que vous connaissez le moins. Les réponses parfaites rapportent un bonus de maîtrise."
+
 [node name="FicheBtSelecContainer" type="HFlowContainer" parent="ScrollContainer/CenterContainer/VBoxContainer"]
 unique_name_in_owner = true
 layout_mode = 2

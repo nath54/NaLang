@@ -40,11 +40,7 @@ func _ready() -> void:
 		Global.quiz_tot_questions = OPTS_QUIZ_NB_QTS[idx_opt_nb_qts];
 	#
 	%OptNbQts.select(idx_opt_nb_qts);
-	#
-	var parent: VBoxContainer = %FicheBtSelecContainer.get_parent();
-	var hint: Label = Lib.make_hint_label(tr("Questions are weighted toward words you know less. Perfect answers earn a mastery bonus."));
-	parent.add_child(hint);
-	parent.move_child(hint, %FicheBtSelecContainer.get_index());
+	%HintLabel.text = tr("Questions are weighted toward words you know less. Perfect answers earn a mastery bonus.");
 
 #
 func _on_bt_retour_pressed() -> void:

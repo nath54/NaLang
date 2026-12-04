@@ -69,6 +69,16 @@ modulate = Color(1, 1, 1, 0)
 layout_mode = 2
 size_flags_stretch_ratio = 2.0
 
+[node name="HintLabel" type="Label" parent="CenterContainer/Container"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.35, 0.35, 0.35, 1)
+theme_override_font_sizes/font_size = 14
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+text = "Lisez les deux langues côte à côte. Utilisez Quiz pour travailler le vocabulaire."
+
 [node name="HSeparator" type="HSeparator" parent="CenterContainer/Container"]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2

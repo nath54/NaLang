@@ -347,18 +347,6 @@ func get_next_lesson(curriculum: Dictionary, lesson_id: String) -> Dictionary:
 	return {};
 
 
-func make_hint_label(text: String) -> Label:
-	var label: Label = Label.new();
-	label.text = text;
-	label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART;
-	label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER;
-	label.size_flags_horizontal = Control.SIZE_EXPAND_FILL;
-	label.add_theme_font_size_override("font_size", 14);
-	label.add_theme_color_override("font_color", Color(0.35, 0.35, 0.35, 1));
-	label.mouse_filter = Control.MOUSE_FILTER_IGNORE;
-	return label;
-
-
 func load_exercise_data(lesson: Dictionary, src: String, dst: String) -> Dictionary:
 	var relative_path: String = str(lesson.get("exercises", ""));
 	if relative_path.is_empty():

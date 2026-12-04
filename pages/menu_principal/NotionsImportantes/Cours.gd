@@ -64,6 +64,8 @@ func _lesson_mastery(lesson: Dictionary) -> Dictionary:
 
 func _build_roadmap() -> void:
 	for child in %Roadmap_Container.get_children():
+		if child == %RoadmapHintLabel:
+			continue;
 		child.queue_free();
 	#
 	var curriculum: Dictionary = Lib.load_curriculum(Global.current_lang_src, Global.current_lang_dst);
@@ -75,10 +77,7 @@ func _build_roadmap() -> void:
 		return;
 	#
 	var threshold_pct: int = int(round(_green_threshold() * 100.0));
-	var roadmap_hint: Label = Lib.make_hint_label(
-		tr("Follow the path: reach %d %% in a lesson to unlock the next one. Unlocked lessons stay unlocked.") % threshold_pct
-	);
-	%Roadmap_Container.add_child(roadmap_hint);
+	%RoadmapHintLabel.text = tr("Follow the path: reach %d %% in a lesson to unlock the next one. Unlocked lessons stay unlocked.") % threshold_pct;
 	#
 	var units: Variant = curriculum.get("units", []);
 	if typeof(units) != TYPE_ARRAY:

@@ -57,12 +57,9 @@ func _ready() -> void:
 			sheet_count += 1;
 	#
 	if sheet_count == 0:
-		var hint: Label = Lib.make_hint_label(tr("No sheets for this language pair yet. Create one with +."));
-		ListeFiches.add_child(hint);
+		%HintLabel.text = tr("No sheets for this language pair yet. Create one with +.");
 	else:
-		var hint: Label = Lib.make_hint_label(tr("Practice a sheet in Quiz to improve its mastery."));
-		ListeFiches.add_child(hint);
-		ListeFiches.move_child(hint, 0);
+		%HintLabel.text = tr("Practice a sheet in Quiz to improve its mastery.");
 
 func _on_bt_nouvelle_fiche_pressed() -> void:
 	Global.ouverture_fiche = "";
