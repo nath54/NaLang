@@ -75,6 +75,7 @@ layout_mode = 2
 size_flags_horizontal = 3
 text = "Langue"
 vertical_alignment = 1
+autowrap_mode = 3
 
 [node name="CenterContainer" type="CenterContainer" parent="MarginContainer/HBoxContainer"]
 layout_mode = 2

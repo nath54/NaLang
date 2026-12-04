@@ -72,3 +72,7 @@ func _on_opt_ui_locale_item_selected(index: int) -> void:
 		return;
 	Global.set_ui_locale(UI_LOCALES[index]);
 	%UiLocaleLabel.text = tr("Langue de l'interface :");
+
+
+func _on_bt_cancel_pressed():
+	%PopUp_Select_Language.hide();

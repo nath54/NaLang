@@ -103,7 +103,6 @@ mouse_filter = 2
 [node name="Label" type="Label" parent="CenterContainer/Container/VBoxContainer/Tabs/Bt_FileExplorer/MarginContainer"]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
-mouse_filter = 2
 text = "Tous les cours"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -127,7 +126,6 @@ mouse_filter = 2
 [node name="Label" type="Label" parent="CenterContainer/Container/VBoxContainer/Tabs/Bt_Roadmap/MarginContainer"]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
-mouse_filter = 2
 text = "Parcours d'Apprentissage"
 horizontal_alignment = 1
 vertical_alignment = 1
