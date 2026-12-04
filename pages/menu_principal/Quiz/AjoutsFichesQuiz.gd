@@ -10,7 +10,7 @@ func _ready() -> void:
 		#
 		if not fiche_path in Global.quiz_selected_fiches:
 			var bt: BoutonAjoutFicheQuiz = resbt.instantiate();
-			bt.texte = Lib.get_fiche_nom(fiche_path);
+			bt.texte = Lib.get_quiz_source_label(fiche_path);
 			bt.fiche_path = fiche_path;
 			bt.connect("on_ajout", _on_bt_pressed);
 			#
@@ -26,7 +26,7 @@ func _on_bt_annuler_pressed():
 
 func on_deselected_fiche(fiche_path: String):
 	var bt: BoutonAjoutFicheQuiz = resbt.instantiate();
-	bt.texte = Lib.get_fiche_nom(fiche_path);
+	bt.texte = Lib.get_quiz_source_label(fiche_path);
 	bt.fiche_path = fiche_path;
 	bt.connect("on_ajout", _on_bt_pressed);
 	#

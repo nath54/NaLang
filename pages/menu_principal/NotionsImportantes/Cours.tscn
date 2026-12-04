@@ -60,7 +60,7 @@ text = "Retour"
 [node name="Titre" type="Label" parent="CenterContainer/Container/VBoxContainer"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
-text = "Notions Importantes"
+text = "Leçons"
 label_settings = SubResource("LabelSettings_aest7")
 horizontal_alignment = 1
 vertical_alignment = 1

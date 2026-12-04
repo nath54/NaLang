@@ -80,10 +80,10 @@ unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.35, 0.35, 0.35, 1)
 theme_override_font_sizes/font_size = 14
+text = "Touchez un mot pour voir ses détails. Utilisez Quiz pour vous entraîner sur cette fiche."
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
-text = "Touchez un mot pour voir ses détails. Utilisez Quiz pour vous entraîner sur cette fiche."
 
 [node name="HSeparator" type="HSeparator" parent="CenterContainer/Container"]
 custom_minimum_size = Vector2(500, 0)

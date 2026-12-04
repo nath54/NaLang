@@ -48,7 +48,13 @@ func load_file(path: String) -> Dictionary:
 	#
 	return data;
 
-# Retourne true si la fiche a bien été chargée
+# Vrai si le chemin pointe vers un fichier de discussion.
+func is_discussion_path(path: String) -> bool:
+	return path.begins_with(Global.dir_discussions) and path.ends_with(".json");
+
+# Retourne true si la fiche a bien été chargée.
+# Les discussions sont exposées au quiz comme des fiches virtuelles :
+# chaque réplique devient un élément à traduire.
 func charge_fiche(path: String) -> bool:
 	if path in Global.loaded_fiches:
 		return true;
@@ -56,12 +62,17 @@ func charge_fiche(path: String) -> bool:
 	if not FileAccess.file_exists(path):
 		return false;
 	#
-	var fiche: Dictionary = load_file(path);
+	var fiche: Dictionary
+	if is_discussion_path(path):
+		fiche = _discussion_to_fiche(path)
+	else:
+		fiche = load_file(path)
+		if not fiche.is_empty():
+			_normalize_fiche(fiche)
+	#
 	if fiche.is_empty():
 		push_error("Fiche invalide : " + path);
 		return false;
-	#
-	_normalize_fiche(fiche);
 	#
 	Global.loaded_fiches[path] = fiche;
 	#
@@ -83,6 +94,56 @@ func _normalize_fiche(fiche: Dictionary) -> void:
 	#
 	fiche["elements"] = elements;
 
+# Convertit une discussion en fiche virtuelle pour le quiz.
+func _discussion_to_fiche(path: String) -> Dictionary:
+	if not charge_discussion(path):
+		return {};
+	#
+	var discussion: Dictionary = Global.loaded_discussions[path];
+	var langs: Array[String] = [];
+	var raw_langs: Variant = discussion.get("langs", []);
+	if typeof(raw_langs) == TYPE_ARRAY:
+		for lang in raw_langs:
+			langs.append(str(lang));
+	#
+	var names: Dictionary = {};
+	var raw_names: Variant = discussion.get("name", {});
+	if typeof(raw_names) == TYPE_DICTIONARY:
+		names = raw_names.duplicate(true);
+	#
+	var raw_lines: Variant = discussion.get("discussion", {});
+	if typeof(raw_lines) != TYPE_DICTIONARY:
+		return {};
+	#
+	var max_lines: int = 0;
+	for lang in langs:
+		var lines: Variant = raw_lines.get(lang, []);
+		if typeof(lines) == TYPE_ARRAY:
+			max_lines = maxi(max_lines, lines.size());
+	#
+	var elements: Dictionary = {};
+	for i in range(max_lines):
+		var element: Dictionary = {};
+		for lang in langs:
+			var lines: Variant = raw_lines.get(lang, []);
+			if typeof(lines) != TYPE_ARRAY or i >= lines.size():
+				continue;
+			var text: String = str(lines[i]);
+			if text.is_empty():
+				continue;
+			element[lang] = [text];
+		if not element.is_empty():
+			elements["line_%d" % i] = element;
+	#
+	return {
+		"schema": 2,
+		"id": "discussion_" + path.get_file().get_basename(),
+		"name": names,
+		"langs": langs,
+		"elements": elements,
+		"is_discussion": true,
+	};
+
 # Récupère la liste des chemins des fiches (officielles + utilisateur)
 func get_fiches() -> Array[String]:
 	var result: Array[String] = [];
@@ -103,7 +164,17 @@ func get_fiches_availables_for_theses_langs() -> Array[String]:
 		if (Global.current_lang_src in fiche_lang) and (Global.current_lang_dst in fiche_lang):
 			result.append(fiche_path);
 	#
+	for discussion_path in get_discussions_availables_for_theses_langs():
+		result.append(discussion_path);
+	#
 	return result;
+
+# Libellé à afficher dans le sélecteur de quiz.
+func get_quiz_source_label(path: String) -> String:
+	var name: String = get_fiche_nom(path);
+	if is_discussion_path(path):
+		return tr("Discussion: %s") % name;
+	return name;
 
 # Récupère le nom d'une fiche avec son path
 func get_fiche_nom(fiche_path: String) -> String:

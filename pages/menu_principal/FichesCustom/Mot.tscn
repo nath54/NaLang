@@ -18,6 +18,6 @@ size_flags_vertical = 6
 text = "Mot"
 horizontal_alignment = 1
 vertical_alignment = 1
-autowrap_mode = 2
+autowrap_mode = 3
 
 [connection signal="ready" from="texte" to="." method="_on_texte_ready"]

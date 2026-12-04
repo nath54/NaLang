@@ -77,7 +77,7 @@ layout_mode = 2
 [node name="DescrFiches" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
-text = "Sélectionnez les fiches sur lesquelles vous souhaitez vous interroger:"
+text = "Sélectionnez les fiches et discussions sur lesquelles vous souhaitez vous interroger:"
 autowrap_mode = 3
 
 [node name="HintLabel" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
@@ -240,7 +240,7 @@ theme_override_constants/separation = 25
 [node name="Label" type="Label" parent="PopUpNoFicheSelected/MarginContainer/Control/CenterContainer/VBoxContainer"]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
-text = "Attention, il n'y a pas de fiches sélectionnées pour lancer de quiz !"
+text = "Attention, il n'y a pas de fiches ou discussions sélectionnées pour lancer de quiz !"
 autowrap_mode = 2
 
 [node name="CenterContainer" type="CenterContainer" parent="PopUpNoFicheSelected/MarginContainer/Control/CenterContainer/VBoxContainer"]

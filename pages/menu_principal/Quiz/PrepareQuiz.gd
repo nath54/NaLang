@@ -53,7 +53,7 @@ func ajout_fiche_selection(fiche_path: String) -> void:
 		Lib.charge_fiche(fiche_path);
 	#
 	var btf: BoutonAjoutFicheQuiz = resbt.instantiate();
-	btf.texte = Lib.get_fiche_nom(fiche_path);
+	btf.texte = Lib.get_quiz_source_label(fiche_path);
 	btf.bt_texte = "enlever";
 	btf.fiche_path = fiche_path;
 	btf.connect("on_ajout", _on_bouton_fiche_deselectionne);

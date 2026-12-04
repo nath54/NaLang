@@ -43,6 +43,7 @@ grow_vertical = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
 layout_mode = 2
+theme_override_constants/separation = 10
 alignment = 1
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/VBoxContainer"]
@@ -141,7 +142,7 @@ columns = 2
 [node name="Bt_NotionsImportantes" type="Button" parent="CenterContainer/VBoxContainer/GridContainer"]
 custom_minimum_size = Vector2(200, 100)
 layout_mode = 2
-text = "Notions importantes"
+text = "Leçons"
 
 [node name="Bt_Discussions" type="Button" parent="CenterContainer/VBoxContainer/GridContainer"]
 custom_minimum_size = Vector2(200, 100)
@@ -160,13 +161,14 @@ text = "Quiz"
 
 [node name="HintLabel" type="Label" parent="CenterContainer/VBoxContainer"]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.35, 0.35, 0.35, 1)
 theme_override_font_sizes/font_size = 14
+text = "Astuce : entraînez-vous sur une fiche dans Quiz, puis suivez le Parcours pour débloquer des leçons."
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
-text = "Astuce : entraînez-vous sur une fiche dans Quiz, puis suivez le Parcours pour débloquer des leçons."
 
 [node name="HSeparator2" type="HSeparator" parent="CenterContainer/VBoxContainer"]
 layout_mode = 2

@@ -17,7 +17,6 @@ theme_override_constants/separation = 10
 
 [node name="KnowledgeDot" parent="Elt" instance=ExtResource("3_dot")]
 unique_name_in_owner = true
-layout_mode = 2
 
 [node name="Col1" type="VBoxContainer" parent="Elt"]
 unique_name_in_owner = true
