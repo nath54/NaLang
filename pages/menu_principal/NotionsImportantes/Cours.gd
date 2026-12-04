@@ -15,7 +15,7 @@ func _ready():
 		Global.course_return_path = "";
 	#
 	_update_tab_labels();
-	%Bt_FileExplorer.pressed.connect(_show_explorer);
+	%Bt_FileExplorer.pressed.connect(_on_bt_file_explorer_pressed);
 	%Bt_Roadmap.pressed.connect(_show_roadmap);
 	%Bt_Entrainer.pressed.connect(_on_bt_entrainer_pressed);
 	%BottomBar.visible = false;
@@ -53,6 +53,13 @@ func _on_roadmap_file_pressed(file_path: String):
 	_show_explorer();
 	update_display();
 
+func _on_bt_file_explorer_pressed() -> void:
+	if not roadmap_mode and not roadmap_course and not current_file.is_empty():
+		current_file = "";
+		roadmap_course = false;
+		update_display();
+	_show_explorer();
+
 func _show_explorer() -> void:
 	roadmap_mode = false;
 	%ScrollContainer.visible = true;
@@ -74,15 +81,20 @@ func _show_roadmap() -> void:
 	_build_roadmap();
 
 func _update_tab_labels() -> void:
-	if Global.ui_locale != "fr":
-		var explorer_label: Label = %Bt_FileExplorer.get_node("MarginContainer/Label");
-		explorer_label.text = tr("Tous les cours");
-		var roadmap_label: Label = %Bt_Roadmap.get_node("MarginContainer/Label");
-		roadmap_label.text = tr("Parcours d'Apprentissage");
+	var roadmap_label: Label = %Bt_Roadmap.get_node("MarginContainer/Label");
+	roadmap_label.text = tr("Parcours d'Apprentissage");
+	_update_file_explorer_label();
+
+func _update_file_explorer_label() -> void:
+	var explorer_label: Label = %Bt_FileExplorer.get_node("MarginContainer/Label");
+	var explorer_course_open: bool = not roadmap_mode and not roadmap_course and not current_file.is_empty();
+	explorer_label.text = tr("Revenir au dossier") if explorer_course_open else tr("Tous les cours");
 
 func _update_tabs() -> void:
-	%Bt_FileExplorer.disabled = not roadmap_mode;
+	var explorer_course_open: bool = not roadmap_mode and not roadmap_course and not current_file.is_empty();
+	%Bt_FileExplorer.disabled = not roadmap_mode and not explorer_course_open;
 	%Bt_Roadmap.disabled = roadmap_mode;
+	_update_file_explorer_label();
 
 func _is_roadmap_course(course_path: String) -> bool:
 	var curriculum: Dictionary = Lib.load_curriculum(Global.current_lang_src, Global.current_lang_dst);
