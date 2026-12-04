@@ -5,6 +5,8 @@ const BT_DIR_SCENE: PackedScene = preload("res://pages/menu_principal/NotionsImp
 
 var current_path: PackedStringArray = [];
 var current_file: String = "";
+var roadmap_mode: bool = false;
+var roadmap_course: bool = false;
 
 #
 func _ready():
@@ -12,34 +14,108 @@ func _ready():
 		current_file = Global.course_return_path;
 		Global.course_return_path = "";
 	#
-	%Bt_Roadmap.text = tr("Roadmap");
+	_update_tab_labels();
+	%Bt_FileExplorer.pressed.connect(_show_explorer);
 	%Bt_Roadmap.pressed.connect(_show_roadmap);
 	%Bt_Entrainer.pressed.connect(_on_bt_entrainer_pressed);
 	%BottomBar.visible = false;
-	update_display();
-	_build_roadmap();
+	#
+	if not current_file.is_empty():
+		roadmap_course = _is_roadmap_course(current_file);
+		roadmap_mode = false;
+		update_display();
+		_show_explorer();
+	else:
+		roadmap_course = false;
+		roadmap_mode = true;
+		_show_roadmap();
 
 #
 func on_directory_bt_pressed(directory_name: String):
+	roadmap_mode = false;
+	roadmap_course = false;
 	current_path.push_back(directory_name);
+	_show_explorer();
 	update_display();
 
 #
 func on_file_bt_pressed(file_path: String):
 	current_file = file_path;
+	roadmap_course = false;
+	roadmap_mode = false;
+	_show_explorer();
+	update_display();
+
+func _on_roadmap_file_pressed(file_path: String):
+	current_file = file_path;
+	roadmap_course = true;
+	roadmap_mode = false;
 	_show_explorer();
 	update_display();
 
 func _show_explorer() -> void:
+	roadmap_mode = false;
 	%ScrollContainer.visible = true;
 	%RoadmapScroll.visible = false;
 	%BottomBar.visible = not current_file.is_empty();
+	_update_path_label();
+	_update_tabs();
 
 func _show_roadmap() -> void:
+	roadmap_mode = true;
+	roadmap_course = false;
+	current_file = "";
+	update_display();
 	%ScrollContainer.visible = false;
 	%RoadmapScroll.visible = true;
 	%BottomBar.visible = false;
+	_update_path_label();
+	_update_tabs();
 	_build_roadmap();
+
+func _update_tab_labels() -> void:
+	if Global.ui_locale != "fr":
+		var explorer_label: Label = %Bt_FileExplorer.get_node("MarginContainer/Label");
+		explorer_label.text = tr("Tous les cours");
+		var roadmap_label: Label = %Bt_Roadmap.get_node("MarginContainer/Label");
+		roadmap_label.text = tr("Parcours d'Apprentissage");
+
+func _update_tabs() -> void:
+	%Bt_FileExplorer.disabled = not roadmap_mode;
+	%Bt_Roadmap.disabled = roadmap_mode;
+
+func _is_roadmap_course(course_path: String) -> bool:
+	var curriculum: Dictionary = Lib.load_curriculum(Global.current_lang_src, Global.current_lang_dst);
+	if curriculum.is_empty():
+		return false;
+	var lesson: Dictionary = Lib.find_lesson_by_course(
+		curriculum,
+		course_path,
+		Global.current_lang_src,
+		Global.current_lang_dst
+	);
+	return not lesson.is_empty();
+
+func _roadmap_course_title(course_path: String) -> String:
+	var curriculum: Dictionary = Lib.load_curriculum(Global.current_lang_src, Global.current_lang_dst);
+	if not curriculum.is_empty():
+		var lesson: Dictionary = Lib.find_lesson_by_course(
+			curriculum,
+			course_path,
+			Global.current_lang_src,
+			Global.current_lang_dst
+		);
+		if not lesson.is_empty():
+			return str(lesson.get("title", course_path.get_file().get_basename().replace("_", " ")));
+	return course_path.get_file().get_basename().replace("_", " ");
+
+func _update_path_label() -> void:
+	if roadmap_mode:
+		%Path.text = tr("Roadmap") + ":";
+	elif roadmap_course and not current_file.is_empty():
+		%Path.text = tr("Roadmap") + ": /" + _roadmap_course_title(current_file);
+	else:
+		%Path.text = "/" + "/".join(current_path);
 
 func _mastery_detail(mastery: Dictionary) -> String:
 	var coverage: float = float(mastery.get("coverage", 0.0));
@@ -144,7 +220,7 @@ func _build_roadmap() -> void:
 			if locked:
 				bt.tooltip_text = _lock_tooltip(prerequisites);
 			else:
-				bt.bt_pressed.connect(on_file_bt_pressed);
+				bt.bt_pressed.connect(_on_roadmap_file_pressed);
 				bt.tooltip_text = _unlocked_tooltip(lesson, curriculum, mastery);
 			%Roadmap_Container.add_child(bt);
 
@@ -282,7 +358,8 @@ func update_display() -> void:
 	%Directories_Files_Listing.visible = false;
 	%TextContent.visible = false;
 	# Affichage du chemin
-	%Path.text = "/" + "/".join(current_path);
+	_update_path_label();
+	_update_tabs();
 	#
 	for node in %Directories_Files_Listing.get_children():
 		node.queue_free();
@@ -432,6 +509,8 @@ func _on_bt_entrainer_pressed() -> void:
 func _on_bt_retour_pressed() -> void:
 	if current_file != "":
 		current_file = "";
+		roadmap_course = false;
+		roadmap_mode = false;
 		update_display();
 	elif len(current_path) > 0:
 		current_path.remove_at(len(current_path)-1);

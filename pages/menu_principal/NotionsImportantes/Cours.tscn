@@ -73,7 +73,7 @@ layout_mode = 2
 unique_name_in_owner = true
 custom_minimum_size = Vector2(500, 25)
 layout_mode = 2
-text = "Conjugaison / Indicatif / "
+text = "Roadmap:"
 autowrap_mode = 2
 
 [node name="HSeparator2" type="HSeparator" parent="CenterContainer/Container/VBoxContainer"]
@@ -85,11 +85,53 @@ layout_mode = 2
 theme_override_constants/separation = 10
 alignment = 1
 
+[node name="Bt_FileExplorer" type="Button" parent="CenterContainer/Container/VBoxContainer/Tabs"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/Container/VBoxContainer/Tabs/Bt_FileExplorer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="CenterContainer/Container/VBoxContainer/Tabs/Bt_FileExplorer/MarginContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+mouse_filter = 2
+text = "Tous les cours"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
 [node name="Bt_Roadmap" type="Button" parent="CenterContainer/Container/VBoxContainer/Tabs"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(120, 36)
+custom_minimum_size = Vector2(200, 36)
 layout_mode = 2
-text = "Roadmap"
+size_flags_horizontal = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/Container/VBoxContainer/Tabs/Bt_Roadmap"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="CenterContainer/Container/VBoxContainer/Tabs/Bt_Roadmap/MarginContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+mouse_filter = 2
+text = "Parcours d'Apprentissage"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
 
 [node name="ScrollContainer" type="ScrollContainer" parent="CenterContainer/Container/VBoxContainer"]
 unique_name_in_owner = true
@@ -208,10 +250,10 @@ unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.35, 0.35, 0.35, 1)
 theme_override_font_sizes/font_size = 14
+text = "Suivez le parcours : atteignez 80 % dans une leçon pour débloquer la suivante. Les leçons débloquées le restent."
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
-text = "Suivez le parcours : atteignez 80 % dans une leçon pour débloquer la suivante. Les leçons débloquées le restent."
 
 [node name="BottomBar" type="VBoxContainer" parent="CenterContainer/Container/VBoxContainer"]
 unique_name_in_owner = true
