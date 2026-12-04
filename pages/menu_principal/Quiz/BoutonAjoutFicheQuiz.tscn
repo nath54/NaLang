@@ -11,6 +11,8 @@ border_width_bottom = 2
 border_color = Color(0, 0, 0, 1)
 
 [node name="BoutonFiche" type="PanelContainer"]
+size_flags_horizontal = 3
+size_flags_vertical = 4
 theme_override_styles/panel = SubResource("StyleBoxFlat_s7pco")
 script = ExtResource("1_2y6w5")
 
@@ -28,11 +30,14 @@ theme_override_constants/separation = 15
 [node name="Button" type="Button" parent="MarginContainer/HBoxContainer"]
 custom_minimum_size = Vector2(100, 40)
 layout_mode = 2
+size_flags_vertical = 4
 text = "ajouter"
 
 [node name="Label" type="Label" parent="MarginContainer/HBoxContainer"]
 layout_mode = 2
+size_flags_horizontal = 3
 text = "Nom de la fiche"
+autowrap_mode = 3
 
 [connection signal="pressed" from="MarginContainer/HBoxContainer/Button" to="." method="_on_button_pressed"]
 [connection signal="ready" from="MarginContainer/HBoxContainer/Button" to="." method="_on_button_ready"]
