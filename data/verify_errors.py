@@ -8,10 +8,12 @@ Auteur: Nathan Cerisara
 """
 
 from __future__ import annotations
-from typing import Optional, IO, List
+from pathlib import Path
+from typing import Optional, List
+import argparse
 import json
-import os
 import re
+import sys
 
 
 # source : https://docs.godotengine.org/en/stable/tutorials/ui/bbcode_in_richtextlabel.html#reference
@@ -29,11 +31,11 @@ TAG_TYPES: dict[str, int] = {
     "right": 0,
     "fill": 0,
     "indent": 0,
-    "url": 4,
-    "hint": 4,
+    "url": 3,
+    "hint": 3,
     "font_size": 1,
     "color": 2,
-    "lang": 5,
+    "lang": 4,
     "bgcolor": 2,
     "fgcolor": 2,
     "outline_size": 1,
@@ -52,16 +54,14 @@ COLOR_NAMES: set[str] = {"black", "white", "grey", "purple", "blue", "red", "ora
 
 HEX_CHARS: str = "0123456789abcdef"
 
-with open("./language-codes.json", "r", encoding="utf-8") as f:
+LANGUAGE_CODES_PATH: Path = Path(__file__).resolve().parent / "language-codes.json"
+
+with open(LANGUAGE_CODES_PATH, "r", encoding="utf-8") as f:
     ISO_LANGS: dict[str, str] = json.load(f)
 
 # Motif regex pour capturer les tags BBCode
 OPENING_TAG_REGEX_PATTERN = r'\[([a-zA-Z0-9_]+)(?:=([^\]]+))?\]'
 CLOSING_TAG_REGEX_PATTERN = r'\[/([a-zA-Z0-9_]+)\]'
-
-# Variable globale pour savoir si on a détecté des erreurs ou non
-error_detected: bool = False
-
 
 #
 def is_integer(txt: str) -> bool:
@@ -202,16 +202,16 @@ class ErrorDetection:
     """
 
     #
-    def __init__(self, file_path: str) -> None:
+    def __init__(self, file_path: str | Path) -> None:
         #
-        self.file_path: str = file_path
+        self.file_path: str = str(file_path)
         #
-        if not os.path.exists(file_path):
-            raise FileNotFoundError(f"Erreur: le fichier {file_path} n'existe pas!")
+        if not Path(self.file_path).exists():
+            raise FileNotFoundError(f"Erreur: le fichier {self.file_path} n'existe pas!")
 
         #
         self.file_lines: list[str] = []
-        with open(file_path, "r", encoding="utf-8") as f:
+        with open(self.file_path, "r", encoding="utf-8") as f:
             self.file_lines = f.read().split("\n")
         #
         self.current_line: int = 0
@@ -322,43 +322,83 @@ class ErrorDetection:
 
 
 #
-def exploration_and_detection(path: str) -> None:
+def exploration_and_detection(path: str | Path, interactive: bool = False) -> bool:
     """
-    Fonction récursive qui va explorer les sous dossiers et qui va vérifier les erreurs de chaque fichier qu'il rencontre.
+    Fonction récursive qui explore les sous-dossiers et vérifie les erreurs de
+    chaque fichier rencontré.
 
     Args:
-        path (str): Chemin à explorer
+        path (str | Path): Chemin à explorer
+        interactive (bool): Demande une pause entre deux fichiers en erreur
+
+    Returns:
+        bool: True si au moins une erreur a été détectée.
     """
 
+    root = Path(path)
+
     # On renvoie une erreur si problèmes de chemin, ca veut dire qu'il y a un gros problème dans ce code
-    if not os.path.exists(path):
-        raise FileNotFoundError(f"Erreur, ce chemin n'existe pas : {path}")
+    if not root.exists():
+        raise FileNotFoundError(f"Erreur, ce chemin n'existe pas : {root}")
+
+    error_detected: bool = False
 
     #
-    for p in os.listdir(path):
+    for p in sorted(root.iterdir()):
         #
-        if os.path.isfile(path+p) and p != "prompt_to_gen.txt":
+        if p.is_file() and p.name != "prompt_to_gen.txt":
             #
-            err_detect: ErrorDetection = ErrorDetection(path+p)
+            err_detect: ErrorDetection = ErrorDetection(str(p))
             if err_detect.detect():
                 #
                 error_detected = True
                 #
                 err_detect.print_errors()
                 #
-                input("\n[Press Enter For Next File]")
+                if interactive:
+                    input("\n[Press Enter For Next File]")
         #
-        elif os.path.isdir(path+p):
+        elif p.is_dir():
             #
-            exploration_and_detection(path+p+"/")
+            if exploration_and_detection(p, interactive):
+                error_detected = True
 
+    return error_detected
+
+
+#
+def main(argv: Optional[List[str]] = None) -> int:
+    """Point d'entrée CLI. Retourne 0 si aucun problème n'est détecté."""
+
+    parser = argparse.ArgumentParser(description="Vérifie les balises BBCode des cours.")
+    parser.add_argument(
+        "path",
+        nargs="?",
+        default=str(Path(__file__).resolve().parent / "cours"),
+        help="Dossier à explorer (par défaut : data/cours)",
+    )
+    parser.add_argument(
+        "--interactive",
+        action="store_true",
+        help="Marquer une pause entre deux fichiers en erreur",
+    )
+    args = parser.parse_args(argv)
+
+    try:
+        error_detected = exploration_and_detection(args.path, args.interactive)
+    except FileNotFoundError as exc:
+        print(exc)
+        return 2
+
+    if error_detected:
+        print("\n\033[91mDes erreurs ont été détectées.\033[m\n")
+        return 1
+
+    print("\n\033[92mPas d'erreurs détectées. Tout est bon !\033[m\n")
+    return 0
 
 
 #
 if __name__ == "__main__":
-    #
-    exploration_and_detection("./cours/")
-    #
-    if not error_detected:
-        print("\n\033[92mPas d'erreurs détectées. Tout est bon !\033[m\n")
+    sys.exit(main())
 

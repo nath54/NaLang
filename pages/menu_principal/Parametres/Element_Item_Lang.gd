@@ -21,7 +21,7 @@ func set_lang(l: String) -> void:
 		%Label.text = tr(Global.LANGUAGES_NAMES[lang]);
 	if is_ready and %TextureRect != null:
 		%TextureRect.texture = load("res://res/Flags/"+lang+".svg");
-	
+
 
 func _on_select_button_pressed():
 	emit_signal("lang_selected", lang);

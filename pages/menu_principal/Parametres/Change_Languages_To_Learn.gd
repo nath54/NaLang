@@ -4,7 +4,9 @@ const LANG_SELECTION_SRC: int = 0;
 const LANG_SELECTION_DST: int = 1;
 const LANG_ITEM_SCENE: PackedScene = preload("res://pages/menu_principal/Parametres/Element_Item_Lang.tscn");
 const UI_LOCALES: Array[String] = ["fr", "en", "cn", "jp", "es", "de", "kr"];
-const UI_LOCALE_LABELS: Array[String] = ["Français", "English", "中文（普通话）", "日本語", "Español", "Deutsch", "한국어"];
+const UI_LOCALE_LABELS: Array[String] = [
+	"Français", "English", "中文（普通话）", "日本語", "Español", "Deutsch", "한국어"
+];
 
 var lang_selection: int = LANG_SELECTION_DST;
 

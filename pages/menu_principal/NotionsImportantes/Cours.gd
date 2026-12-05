@@ -165,7 +165,10 @@ func _build_roadmap() -> void:
 		return;
 	#
 	var threshold_pct: int = int(round(_green_threshold() * 100.0));
-	%RoadmapHintLabel.text = tr("Follow the path: reach %d %% in a lesson to unlock the next one. Unlocked lessons stay unlocked.") % threshold_pct;
+	%RoadmapHintLabel.text = tr(
+		"Follow the path: reach %d %% in a lesson to unlock the next one. "
+		+ "Unlocked lessons stay unlocked."
+	) % threshold_pct;
 	#
 	var units: Variant = curriculum.get("units", []);
 	if typeof(units) != TYPE_ARRAY:
@@ -293,7 +296,12 @@ func _unlocked_tooltip(lesson: Dictionary, curriculum: Dictionary, mastery: Dict
 		return tr("Unlocked. Current score: %d %%; reach %d %% to strengthen it.") % [score_pct, threshold_pct];
 	return tr("Mastered with %d %%. Next lesson unlocked.") % score_pct;
 
-func _roadmap_status_text(lesson: Dictionary, curriculum: Dictionary, mastery: Dictionary, unlocked: bool) -> String:
+func _roadmap_status_text(
+	_lesson: Dictionary,
+	_curriculum: Dictionary,
+	mastery: Dictionary,
+	unlocked: bool
+) -> String:
 	var threshold_pct: int = int(round(_green_threshold() * 100.0));
 	var score_pct: int = int(round(float(mastery.get("score", 0.0)) * 100.0));
 	var has_data: bool = bool(mastery.get("has_data", false));
@@ -332,11 +340,20 @@ func _lesson_guidance(lesson: Dictionary, curriculum: Dictionary, mastery: Dicti
 		return tr("Do the exercises to unlock %s.") % next_title;
 	if score < threshold:
 		if next_unlocked:
-			return tr("%s is already unlocked. Your current score is %d %%; keep practicing to strengthen it.") % [next_title, score_pct];
+			return tr(
+				"%s is already unlocked. Your current score is %d %%; "
+				+ "keep practicing to strengthen it."
+			) % [next_title, score_pct];
 		var gap: float = threshold - score;
 		if gap <= 0.15:
-			return tr("You are close: %d %% compared to the %d %% threshold. Improve your exercise scores to unlock %s.") % [score_pct, threshold_pct, next_title];
-		return tr("Your recent training score is %d %%. Reach %d %% to unlock %s; repeat the exercises to improve.") % [score_pct, threshold_pct, next_title];
+			return tr(
+				"You are close: %d %% compared to the %d %% threshold. "
+				+ "Improve your exercise scores to unlock %s."
+			) % [score_pct, threshold_pct, next_title];
+		return tr(
+			"Your recent training score is %d %%. Reach %d %% to unlock %s; "
+			+ "repeat the exercises to improve."
+		) % [score_pct, threshold_pct, next_title];
 	if score >= 0.95:
 		return tr("Near-perfect score: %d %%! %s is unlocked.") % [score_pct, next_title];
 	return tr("Good: %d %% (threshold %d %%). %s is unlocked.") % [score_pct, threshold_pct, next_title];

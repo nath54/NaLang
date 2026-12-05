@@ -1,0 +1,21 @@
+# NaLang GDScript lint configuration.
+#
+# Naming and ordering rules are relaxed to match conventions already used in
+# the codebase (lowercase dir_* constants, PascalCase_with_underscores class
+# names, trailing underscores to avoid shadowing). They can be tightened
+# progressively during the refactor tracked in docs/dev/TODO.md (section 2.7).
+
+disable:
+- class-definitions-order
+- class-name
+- class-variable-name
+- constant-name
+- function-argument-name
+- function-variable-name
+- max-file-lines
+- max-public-methods
+- max-returns
+- no-elif-return
+- no-else-return
+
+max-line-length: 120

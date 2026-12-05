@@ -1,5 +1,9 @@
 extends Control
 
+const ELT_DISCUSSION_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/Discussions/Elt_Discussion.tscn"
+)
+
 
 #
 func _ready() -> void:
@@ -18,15 +22,21 @@ func display_discussion() -> void:
 	#
 	%Titre.text = discussion_name_dst + " - " + discussion_name_src;
 	#
-	var elts_discussion_lang_dst: Array = Lib.get_discussion_discussions(Global.ouverture_discussion, Global.current_lang_dst);
-	var elts_discussion_lang_src: Array = Lib.get_discussion_discussions(Global.ouverture_discussion, Global.current_lang_src);
+	var elts_discussion_lang_dst: Array = Lib.get_discussion_discussions(
+		Global.ouverture_discussion,
+		Global.current_lang_dst
+	);
+	var elts_discussion_lang_src: Array = Lib.get_discussion_discussions(
+		Global.ouverture_discussion,
+		Global.current_lang_src
+	);
 	#
 	# Les deux langues peuvent ne pas avoir le même nombre de répliques.
 	var nb_repliques: int = mini(elts_discussion_lang_dst.size(), elts_discussion_lang_src.size());
 	#
 	for i in range(nb_repliques):
 		#
-		var elt_discussion: EltDiscussion = preload("res://pages/menu_principal/Discussions/Elt_Discussion.tscn").instantiate();
+		var elt_discussion: EltDiscussion = ELT_DISCUSSION_SCENE.instantiate();
 		#
 		var text_lang_dst_: String = elts_discussion_lang_dst[i];
 		var text_lang_src_: String = elts_discussion_lang_src[i];

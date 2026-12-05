@@ -50,7 +50,7 @@ var ouverture_discussion: String = "";
 
 # Paramètres du quiz actuel
 var quiz_selected_fiches: Array[String] = []; # list of "paths"
-var quiz_sens: int = QUIZ_SENS_SRC_DST; 
+var quiz_sens: int = QUIZ_SENS_SRC_DST;
 var quiz_type: int = QUIZ_TYPE_INPUT;
 var quiz_tot_questions: int = 10;
 var quiz_score: float = 0;

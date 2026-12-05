@@ -26,3 +26,9 @@ build/
 # Python
 __pycache__/
 *.pyc
+
+# Test / lint caches
+.pytest_cache/
+
+# Godot regenerates the CSV import descriptor (it breaks clean imports when committed)
+res/i18n/ui.csv.import

@@ -108,8 +108,9 @@
       d'indentation (seuls des avertissements de style préexistants subsistent).
 - [x] Supprimer l'installation temporaire de `gdtoolkit` du projet.
 
-> **Non validé** : l'exécution réelle dans Godot n'a pas pu être faite (aucun binaire Godot
-> disponible dans l'environnement de travail). C'est l'objet de la section 2.1.
+> **Validé en headless** : Godot 4.2 est disponible et les tests automatisés (section 2.2)
+> couvrent le chargement, le score, le tracking et les parcours principaux. Il reste à faire
+> les vérifications manuelles de l'éditeur et des écrans listées en 2.1.
 
 ### 1.11 Localisation et support des langues sources
 
@@ -131,7 +132,7 @@
 - [x] Ajouter une unité `u0_debutant` au parcours fr→de, avant la grammaire :
       alphabet, salutations, pronoms et verbes essentiels, nombres et âge, phrases et
       questions, genres et articles débutants.
-- [x] Ajouter les exercices correspondants dans `data/exercises/fr_de/Débutant/`.
+- [x] Ajouter les exercices correspondants dans `data/exercises/fr_de/Debutant/`.
 - [x] Ajouter 7 fiches de vocabulaire de base fr/de/en dans `data/fiches/` :
       salutations, nombres, verbes essentiels, objets du quotidien, nourriture, adjectifs
       et mots grammaticaux.
@@ -142,10 +143,11 @@
 
 ### Ordre recommandé
 
-1. **2.1 (P0)** — valider le projet dans Godot : sans cela, les corrections restent théoriques.
+1. **2.1 (P0)** — terminer les vérifications manuelles dans l'éditeur (les contrôles headless
+   et les tests automatisés sont en place).
 2. **2.5 (P1)** — finir le quiz : c'est la partie la plus visible pour l'utilisateur.
-3. **2.2 (P1)** — CI et tests : verrouiller le score et le tracking avant d'ajouter des features.
-4. **2.4 (P1)** — hygiène des données et des chemins : à faire avant tout export.
+3. **2.2 (P1)** — fait : CI et tests en place ; les étendre au fil des correctifs.
+4. **2.4 (P1)** — fait : chemins ASCII et validations de données en place.
 5. **2.3 (P1)** — localisation de l'interface.
 6. **2.6 à 2.8 (P2)** — dette technique, packaging et licence.
 
@@ -153,14 +155,19 @@
 
 Objectif : s'assurer que les corrections ci-dessus fonctionnent réellement et n'ont rien cassé.
 
-- [ ] Installer **Godot 4.2** (version correspondant à `config/features`).
-- [ ] Vérifier le chargement headless :
+- [x] Installer **Godot 4.2** (version correspondant à `config/features`).
+- [x] Vérifier le chargement headless :
       ```bash
       godot --headless --path . --quit
       ```
       Attendu : aucune erreur de parse, de scène ou de ressource manquante.
-- [ ] Ouvrir l'éditeur et vérifier que tous les scripts se compilent sans erreur
+      *Note : en headless, `--quit` renvoie 1 même quand tout va bien ; se fier à la sortie,
+      pas au code de retour. Le vrai garde-fou est `tests/test_runner.tscn`.*
+- [x] Ouvrir l'éditeur et vérifier que tous les scripts se compilent sans erreur
       (panneau *Debugger* / *Errors*).
+      *Vérifié via l'import headless de l'éditeur et le chargement de tous les scripts/scènes.*
+      *Corrigé au passage : `res/i18n/ui.csv.import` cassait l'import de toutes les textures/
+      polices sur un clone propre ; il est désormais régénéré par Godot et ignoré par git.*
 - [ ] Tester le quiz en mode saisie :
       - lancer 10 questions, vérifier que le résultat affiche bien `/10` ;
       - arrêter après 3 réponses, vérifier `/3` ;
@@ -201,37 +208,48 @@ aucune erreur dans la console Godot.
 
 Objectif : éviter les régressions sur le quiz, le tracking et les outils Python.
 
-- [ ] Choisir une stratégie de test GDScript :
-      - option A : **GUT** (Godot Unit Test) ;
-      - option B : scènes/scripts headless lancés par `godot --headless --script`.
-- [ ] Ajouter `tests/` avec au minimum :
-      - [ ] test de `Lib.traite_txt` (accents, chiffres, ponctuation) ;
-      - [ ] test de `Lib.normalized_levenshtein_distance` ;
-      - [ ] test de `Lib.get_fiche_id` / `get_fiche_langs` sur fiche valide et invalide ;
-      - [ ] test de `Tracking.rebuild_state` à partir d'un historique JSONL factice ;
-      - [ ] test de `Tracking.record_answer` (score pondéré, `last_n`, `tries`).
-- [ ] Ajouter un fichier `.gdlintrc` et une commande de lint :
+- [x] Choisir une stratégie de test GDScript :
+      - option B retenue : scène headless `tests/test_runner.tscn` sans dépendance externe
+        (pas de GUT).
+- [x] Ajouter `tests/` avec :
+      - [x] test de `Lib.traite_txt` (accents, chiffres, ponctuation) ;
+      - [x] test de `Lib.normalized_levenshtein_distance` ;
+      - [x] test de `Lib.get_fiche_id` / `get_fiche_langs` sur fiche valide et invalide ;
+      - [x] test de `Tracking.rebuild_state` à partir d'un historique JSONL factice ;
+      - [x] test de `Tracking.record_answer` (score pondéré, `last_n`, `tries`) ;
+      - [x] tests de sélection du quiz (`get_quiz_weight`, sans répétition) ;
+      - [x] tests de `Lib.get_sheet_mastery` et `CourseProgress` ;
+      - [x] tests pytest de `data/verify_errors.py`, `tools/migrate_fiches.py` et des données
+            JSON livrées (`data/fiches`, `data/discussions`, `data/exercises`,
+            `data/curriculum`).
+- [x] Ajouter un fichier `.gdlintrc` et une commande de lint :
       ```bash
-      gdlint global pages
+      gdlint global pages tests
       ```
-      (les warnings de style existants peuvent être corrigés progressivement).
-- [ ] Ajouter une CI GitHub Actions :
-      - [ ] job GDScript : Godot headless + `gdlint` ;
-      - [ ] job Python : `pytest` sur `tools/` et `data/verify_errors.py`.
-- [ ] Rendre `data/verify_errors.py` importable et testable :
-      - [ ] déplacer l'exécution dans `main()` sous `if __name__ == "__main__":` ;
-      - [ ] remplacer `open("./language-codes.json")` par un chemin relatif au fichier
+      (les règles de nommage/ordre existantes sont désactivées et documentées ; les corriger
+      progressivement lors du refactor 2.7).
+- [x] Ajouter une CI GitHub Actions (`.github/workflows/ci.yml`) :
+      - [x] job GDScript : Godot 4.2 headless + `gdlint` + tests ;
+      - [x] job Python : `pytest` sur `tests/` + `data/verify_errors.py`.
+- [x] Rendre `data/verify_errors.py` importable et testable :
+      - [x] déplacer l'exécution dans `main()` sous `if __name__ == "__main__":` ;
+      - [x] remplacer `open("./language-codes.json")` par un chemin relatif au fichier
             (`Path(__file__).parent / "language-codes.json"`) ;
-      - [ ] ajouter des tests sur des extraits BBCode valides/invalides.
-- [ ] Ajouter un `Makefile` ou des scripts `scripts/check.sh` regroupant :
+      - [x] ajouter des tests sur des extraits BBCode valides/invalides ;
+      - [x] corriger `TAG_TYPES` : `url`/`hint` attendent du texte, `lang` attend un code ISO
+            (le type 5 n'était pas validé, ce qui laissait passer `[lang=zz]`).
+- [x] Ajouter un `Makefile` regroupant :
       ```bash
+      gdlint global pages tests
+      python -m pytest tests -q
+      python data/verify_errors.py
       godot --headless --path . --quit
-      gdlint global pages
-      python -m pytest
+      godot --headless --path . res://tests/test_runner.tscn
       ```
 
 **Critère d'acceptation** : la CI passe sur `main`, et les tests couvrent le calcul du score
-du quiz et la reconstruction du tracking.
+du quiz et la reconstruction du tracking. *(Vérifié localement : 15 tests GDScript / 93
+assertions, 92 tests pytest, `gdlint` sans erreur.)*
 
 ### 2.3 P1 — Localiser l'interface
 
@@ -280,31 +298,32 @@ anglais, et aucune chaîne visible ne reste codée en dur dans les écrans prior
 Objectif : éviter les problèmes de chemins accentués / espaces / apostrophes lors des exports
 (Windows, Android, macOS) et fiabiliser les données.
 
-- [ ] Lister les fichiers à risque :
-      ```bash
-      find data -type f | rg "[^ -~]|'| "
-      ```
-- [ ] Décider d'une convention ASCII pour `data/cours/` (ex. `Structures_Avancees`,
-      `Regles_d_ecriture`, `Etiquette`) et écrire un script de renommage idempotent dans
-      `tools/`.
-- [ ] Mettre à jour les références éventuelles (prompts, README, scripts).
-- [ ] Déplacer `data/discussions/Template.json_` hors de `data/discussions/`
-      (ex. `data/templates/discussion_template.json`) pour ne pas polluer la liste.
+- [x] Lister les fichiers à risque : 195 chemins renommés (accents, CJK, apostrophes).
+      Convention retenue : ASCII, sans espace, apostrophe remplacée par `_`, translittération
+      `unidecode` pour le chinois/japonais/coréen (ex. `Debutant`, `Structures_Avancees`,
+      `Regles_d_ecriture`, `Etiquette`, `Ba_ba.txt`, `Se_presenter.json`).
+- [x] Script de renommage idempotent : `tools/ascii_paths.py` (dry-run par défaut,
+      `--apply` pour exécuter ; nécessite `unidecode`). Il met à jour `data/curriculum/*.json`
+      et `tools/build_fr_de_content.py`.
+- [x] Mettre à jour les références (curriculum, générateur, README, TODO).
+- [x] Déplacer `data/discussions/Template.json_` vers `data/templates/discussion_template.json`
+      pour ne pas polluer la liste des discussions.
 - [ ] Décider du sort du russe :
       - [ ] soit décommenter `"ru"` dans `Global.LANGUAGES_NAMES` et vérifier les cours `fr_ru` ;
       - [ ] soit retirer les données `ru` des fiches ou documenter qu'elles sont inactives.
-- [ ] Lancer le vérificateur BBCode sur tous les cours :
+- [x] Lancer le vérificateur BBCode sur tous les cours :
       ```bash
-      cd data && python verify_errors.py
+      python data/verify_errors.py
       ```
-      puis corriger ou consigner les erreurs restantes.
-- [ ] Lancer `compute_importance.py` en `--dry-run` et vérifier les anomalies
-      (importances à 0, langues ignorées faute de dépendances).
-- [ ] Ajouter un validateur de schéma JSON pour `data/fiches/*.json` et
-      `data/discussions/*.json` (script Python ou JSON Schema).
+      Résultat : aucune erreur.
+- [x] Lancer `compute_importance.py` en `--dry-run` : 6041 valeurs calculées, aucun
+      avertissement bloquant.
+- [x] Validateur de schéma JSON : `tests/test_data.py` vérifie les fiches v2, les discussions,
+      les curriculum et les exercices (mcq/cloze/typing).
 
 **Critère d'acceptation** : aucun chemin de ressource ne contient de caractère accentué ou
 d'espace, les cours passent le vérificateur BBCode, et les fiches respectent le schéma v2.
+Vérifié : 0 chemin non ASCII / avec espace / avec apostrophe sous `data/`.
 
 ### 2.5 P1 — Finir le quiz (UX et robustesse)
 

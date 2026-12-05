@@ -49,7 +49,7 @@ exist. Adding a new source language requires:
 3. optionally, UI translations for that source language in `res/i18n/ui.csv`.
 
 **Beginner path:** the fr→de curriculum starts with `u0_debutant` in
-`data/curriculum/fr_de.json`, backed by six lessons in `data/cours/fr_de/Débutant/` and matching
+`data/curriculum/fr_de.json`, backed by six lessons in `data/cours/fr_de/Debutant/` and matching
 exercises. It introduces noun gender with a controlled vocabulary before the existing
 Genres/Articles lessons. Seven early-vocabulary sheets are included in `data/fiches/`
 (greetings, numbers, essential verbs, everyday objects, food, adjectives, grammar words).
@@ -74,6 +74,31 @@ godot --headless --path . --quit
 Or import the project in the Godot editor and press **Play**. The main scene is
 `res://pages/menu_principal/MainMenu.tscn`.
 
+## Testing
+
+The project ships a dependency-free headless test runner and a pytest suite:
+
+```bash
+# GDScript tests (Lib math, tracking, quiz selection, course progress)
+godot --headless --path . res://tests/test_runner.tscn
+
+# Python tests (BBCode validator, sheet migration, shipped JSON data)
+python -m pytest tests -q
+
+# Lint
+pip install "gdtoolkit==4.*"
+gdlint global pages tests
+
+# Everything at once
+make check
+```
+
+CI runs the same checks on every push and pull request (`.github/workflows/ci.yml`).
+
+On a fresh clone, let Godot import the project once (open the editor, or run
+`godot --headless --editor --quit-after 5000 --path .`) before the boot smoke test.
+The GDScript tests themselves do not need imported textures or fonts.
+
 ## Project structure
 
 ```
@@ -91,7 +116,10 @@ pages/                  UI scenes and scripts
 data/
   fiches/               Vocabulary sheets (JSON, schema v2)
   cours/                BBCode courses, one directory per language pair
+  curriculum/           Lesson roadmaps (JSON, one per language pair)
+  exercises/            Exercise banks (JSON, aligned with the curriculum)
   discussions/          Bilingual dialogues (JSON)
+  templates/            Authoring templates (not loaded by the game)
   prompt_cours.txt      Prompt used to generate course content
   prompt_discussion.txt Prompt used to generate dialogues
   language-codes.json   ISO language codes for BBCode validation
@@ -100,7 +128,10 @@ res/
   i18n/ui.csv           UI translations (French source strings → English)
   Flags/, icons/        Language flags and icons
   Merriweather/         UI font (SIL OFL)
-tools/                  Python maintenance scripts
+tools/                  Python maintenance scripts (incl. ascii_paths.py)
+tests/                  Headless GDScript tests + pytest suite
+.github/workflows/      CI (lint, pytest, headless Godot tests)
+Makefile                Local check targets
 docs/dev/TODO.md        Technical roadmap
 ```
 
@@ -167,7 +198,7 @@ pip install wordfreq
 python tools/compute_importance.py --dry-run
 
 # Validate BBCode tags in generated courses
-cd data && python verify_errors.py
+python data/verify_errors.py
 ```
 
 ## Localization
@@ -188,9 +219,11 @@ cd data && python verify_errors.py
 ## Contributing
 
 - Keep GDScript identifiers in English, and make user-facing strings translatable via `tr()`.
-- Run `godot --headless --path . --quit` before opening a PR.
+- Run `make check` (or the individual commands from the Testing section) before opening a PR.
 - Update `res/i18n/ui.csv` for any new UI string.
 - Add course content under `data/cours/<src>_<dst>/` using the existing BBCode conventions.
+- Keep every path under `data/` ASCII, without spaces or apostrophes (`tools/ascii_paths.py`
+  can rename existing files and update the curriculum).
 - See `docs/dev/TODO.md` for known gaps and planned work.
 
 ## License

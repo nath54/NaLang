@@ -1,0 +1,32 @@
+# NaLang development checks.
+#
+# Usage:
+#   make check          # lint + Python tests + headless Godot tests
+#   make lint           # gdlint
+#   make python-test    # pytest
+#   make smoke          # boot the project and run the GDScript tests
+#   make data           # validate the shipped BBCode courses
+
+GODOT ?= godot
+PYTHON ?= python
+
+.PHONY: check lint python-test data smoke import
+
+check: lint python-test data smoke
+
+lint:
+	gdlint global pages tests
+
+python-test:
+	$(PYTHON) -m pytest tests -q
+
+data:
+	$(PYTHON) data/verify_errors.py
+
+import:
+	$(GODOT) --headless --editor --quit --path .
+
+smoke:
+	# `--quit` exits with status 1 in headless mode, so it is informational.
+	-$(GODOT) --headless --path . --quit
+	$(GODOT) --headless --path . res://tests/test_runner.tscn

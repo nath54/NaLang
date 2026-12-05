@@ -687,7 +687,7 @@ func levenshtein_distance(str1: String, str2: String) -> int:
 
 	#
 	var matrix: Array = [];
-	
+
 	# Initialize the matrix
 	for i in range(len1 + 1):
 		matrix.append([i])
@@ -707,12 +707,16 @@ func levenshtein_distance(str1: String, str2: String) -> int:
 			else:
 				cost = 1;
 			#
-			matrix[i].append(min(matrix[i - 1][j] + 1,      # Deletion
-								 matrix[i][j - 1] + 1,      # Insertion
-								 matrix[i - 1][j - 1] + cost))  # Substitution
+			matrix[i].append(
+				min(
+					matrix[i - 1][j] + 1,      # Deletion
+					matrix[i][j - 1] + 1,      # Insertion
+					matrix[i - 1][j - 1] + cost  # Substitution
+				)
+			)
 	return matrix[len1][len2];
 
-# Returns a value between 0 and 1, normalized by the 
+# Returns a value between 0 and 1, normalized by the
 func normalized_levenshtein_distance(str1: String, str2: String) -> float:
 	#
 	var len1: int = len(str1);

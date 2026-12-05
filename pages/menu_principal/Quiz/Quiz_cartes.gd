@@ -57,8 +57,11 @@ func init_quiz_display() -> void:
 	#
 	Global.current_quiz_question_start_ms = Time.get_ticks_msec();
 	#
-	var txt_src: String = "; ".join(PackedStringArray(Global.quiz_all_elements[Global.current_quiz_element][Global.current_lang_src]));
-	var txt_dst: String = "; ".join(PackedStringArray(Global.quiz_all_elements[Global.current_quiz_element][Global.current_lang_dst]));
+	var element: Dictionary = Global.quiz_all_elements[Global.current_quiz_element];
+	var words_src: Array = element[Global.current_lang_src];
+	var words_dst: Array = element[Global.current_lang_dst];
+	var txt_src: String = "; ".join(PackedStringArray(words_src));
+	var txt_dst: String = "; ".join(PackedStringArray(words_dst));
 	#
 	if Global.current_quiz_question_sens == Global.QUIZ_SENS_SRC_DST:
 		%Card1.set_text_content(txt_src, Global.current_lang_src);

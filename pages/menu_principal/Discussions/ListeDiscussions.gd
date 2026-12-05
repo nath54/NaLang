@@ -18,7 +18,7 @@ func add_discussion_button(d_name: String, d_path: String, readonly: bool) -> Bu
 	return mbt;
 
 
-func click_discussion_bt(dp: String, readonly: bool) -> void:
+func click_discussion_bt(dp: String, _readonly: bool) -> void:
 	Global.ouverture_discussion = dp;
 	get_tree().change_scene_to_file("res://pages/menu_principal/Discussions/Discussion.tscn");
 

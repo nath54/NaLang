@@ -11,15 +11,15 @@
 				{
 					"id": "l_debutant_alphabet",
 					"title": "Alphabet et prononciation",
-					"course": "Débutant/Alphabet_et_Prononciation.txt",
-					"exercises": "Débutant/Alphabet_et_Prononciation.json",
+					"course": "Debutant/Alphabet_et_Prononciation.txt",
+					"exercises": "Debutant/Alphabet_et_Prononciation.json",
 					"prerequisites": []
 				},
 				{
 					"id": "l_debutant_salutations",
 					"title": "Salutations et se présenter",
-					"course": "Débutant/Salutations_et_Se_Présenter.txt",
-					"exercises": "Débutant/Salutations_et_Se_Présenter.json",
+					"course": "Debutant/Salutations_et_Se_Presenter.txt",
+					"exercises": "Debutant/Salutations_et_Se_Presenter.json",
 					"prerequisites": [
 						"l_debutant_alphabet"
 					]
@@ -27,8 +27,8 @@
 				{
 					"id": "l_debutant_pronoms_verbes",
 					"title": "Pronoms et verbes essentiels",
-					"course": "Débutant/Pronoms_et_Verbes_Essentiels.txt",
-					"exercises": "Débutant/Pronoms_et_Verbes_Essentiels.json",
+					"course": "Debutant/Pronoms_et_Verbes_Essentiels.txt",
+					"exercises": "Debutant/Pronoms_et_Verbes_Essentiels.json",
 					"prerequisites": [
 						"l_debutant_salutations"
 					]
@@ -36,8 +36,8 @@
 				{
 					"id": "l_debutant_nombres",
 					"title": "Nombres et âge",
-					"course": "Débutant/Nombres_et_Âge.txt",
-					"exercises": "Débutant/Nombres_et_Âge.json",
+					"course": "Debutant/Nombres_et_Age.txt",
+					"exercises": "Debutant/Nombres_et_Age.json",
 					"prerequisites": [
 						"l_debutant_pronoms_verbes"
 					]
@@ -45,8 +45,8 @@
 				{
 					"id": "l_debutant_phrases_questions",
 					"title": "Phrases simples et questions",
-					"course": "Débutant/Phrases_Simples_et_Questions.txt",
-					"exercises": "Débutant/Phrases_Simples_et_Questions.json",
+					"course": "Debutant/Phrases_Simples_et_Questions.txt",
+					"exercises": "Debutant/Phrases_Simples_et_Questions.json",
 					"prerequisites": [
 						"l_debutant_nombres"
 					]
@@ -54,8 +54,8 @@
 				{
 					"id": "l_debutant_genres_articles",
 					"title": "Genres et articles (débutant)",
-					"course": "Débutant/Genres_et_Articles_Débutant.txt",
-					"exercises": "Débutant/Genres_et_Articles_Débutant.json",
+					"course": "Debutant/Genres_et_Articles_Debutant.txt",
+					"exercises": "Debutant/Genres_et_Articles_Debutant.json",
 					"prerequisites": [
 						"l_debutant_phrases_questions"
 					]
@@ -88,8 +88,8 @@
 				{
 					"id": "l_articles_definis",
 					"title": "Articles définis",
-					"course": "Grammaire/Articles/Articles_Définis.txt",
-					"exercises": "Grammaire/Articles/Articles_Définis.json",
+					"course": "Grammaire/Articles/Articles_Definis.txt",
+					"exercises": "Grammaire/Articles/Articles_Definis.json",
 					"prerequisites": [
 						"l_cas"
 					]
@@ -97,8 +97,8 @@
 				{
 					"id": "l_articles_indefinis",
 					"title": "Articles indéfinis",
-					"course": "Grammaire/Articles/Articles_Indéfinis.txt",
-					"exercises": "Grammaire/Articles/Articles_Indéfinis.json",
+					"course": "Grammaire/Articles/Articles_Indefinis.txt",
+					"exercises": "Grammaire/Articles/Articles_Indefinis.json",
 					"prerequisites": [
 						"l_articles_definis"
 					]
@@ -113,8 +113,8 @@
 				{
 					"id": "l_declinaisons_noms",
 					"title": "Déclinaisons des noms",
-					"course": "Grammaire/Noms/Déclinaisons.txt",
-					"exercises": "Grammaire/Noms/Déclinaisons.json",
+					"course": "Grammaire/Noms/Declinaisons.txt",
+					"exercises": "Grammaire/Noms/Declinaisons.json",
 					"prerequisites": [
 						"l_articles_indefinis"
 					]
@@ -131,8 +131,8 @@
 				{
 					"id": "l_noms_composes",
 					"title": "Noms composés",
-					"course": "Grammaire/Noms/Noms_Composés.txt",
-					"exercises": "Grammaire/Noms/Noms_Composés.json",
+					"course": "Grammaire/Noms/Noms_Composes.txt",
+					"exercises": "Grammaire/Noms/Noms_Composes.json",
 					"prerequisites": [
 						"l_pluriel"
 					]
@@ -140,8 +140,8 @@
 				{
 					"id": "l_adjectifs_declinaisons",
 					"title": "Déclinaisons des adjectifs",
-					"course": "Grammaire/Adjectifs/Déclinaisons.txt",
-					"exercises": "Grammaire/Adjectifs/Déclinaisons.json",
+					"course": "Grammaire/Adjectifs/Declinaisons.txt",
+					"exercises": "Grammaire/Adjectifs/Declinaisons.json",
 					"prerequisites": [
 						"l_noms_composes"
 					]
@@ -192,8 +192,8 @@
 				{
 					"id": "l_pronoms_reflechis",
 					"title": "Pronoms réfléchis",
-					"course": "Grammaire/Pronoms/Réfléchis.txt",
-					"exercises": "Grammaire/Pronoms/Réfléchis.json",
+					"course": "Grammaire/Pronoms/Reflechis.txt",
+					"exercises": "Grammaire/Pronoms/Reflechis.json",
 					"prerequisites": [
 						"l_pronoms_possessifs"
 					]
@@ -217,8 +217,8 @@
 				{
 					"id": "l_prepositions_accusatif",
 					"title": "Prépositions avec accusatif",
-					"course": "Grammaire/Prépositions/Avec_Accusatif.txt",
-					"exercises": "Grammaire/Prépositions/Avec_Accusatif.json",
+					"course": "Grammaire/Prepositions/Avec_Accusatif.txt",
+					"exercises": "Grammaire/Prepositions/Avec_Accusatif.json",
 					"prerequisites": [
 						"l_pronoms_relatifs"
 					]
@@ -226,8 +226,8 @@
 				{
 					"id": "l_prepositions_datif",
 					"title": "Prépositions avec datif",
-					"course": "Grammaire/Prépositions/Avec_Datif.txt",
-					"exercises": "Grammaire/Prépositions/Avec_Datif.json",
+					"course": "Grammaire/Prepositions/Avec_Datif.txt",
+					"exercises": "Grammaire/Prepositions/Avec_Datif.json",
 					"prerequisites": [
 						"l_prepositions_accusatif"
 					]
@@ -235,8 +235,8 @@
 				{
 					"id": "l_prepositions_mixtes",
 					"title": "Prépositions mixtes",
-					"course": "Grammaire/Prépositions/Mixtes.txt",
-					"exercises": "Grammaire/Prépositions/Mixtes.json",
+					"course": "Grammaire/Prepositions/Mixtes.txt",
+					"exercises": "Grammaire/Prepositions/Mixtes.json",
 					"prerequisites": [
 						"l_prepositions_datif"
 					]
@@ -269,8 +269,8 @@
 				{
 					"id": "l_present",
 					"title": "Présent",
-					"course": "Conjugaison/Indicatif/Présent.txt",
-					"exercises": "Conjugaison/Indicatif/Présent.json",
+					"course": "Conjugaison/Indicatif/Present.txt",
+					"exercises": "Conjugaison/Indicatif/Present.json",
 					"prerequisites": [
 						"l_conjonctions_subordonnantes"
 					]
@@ -278,8 +278,8 @@
 				{
 					"id": "l_preterit",
 					"title": "Prétérit",
-					"course": "Conjugaison/Indicatif/Prétérit.txt",
-					"exercises": "Conjugaison/Indicatif/Prétérit.json",
+					"course": "Conjugaison/Indicatif/Preterit.txt",
+					"exercises": "Conjugaison/Indicatif/Preterit.json",
 					"prerequisites": [
 						"l_present"
 					]
@@ -305,8 +305,8 @@
 				{
 					"id": "l_imperatif",
 					"title": "Impératif",
-					"course": "Conjugaison/Impératif/Impératif.txt",
-					"exercises": "Conjugaison/Impératif/Impératif.json",
+					"course": "Conjugaison/Imperatif/Imperatif.txt",
+					"exercises": "Conjugaison/Imperatif/Imperatif.json",
 					"prerequisites": [
 						"l_futur_simple"
 					]
@@ -314,8 +314,8 @@
 				{
 					"id": "l_verbes_modalite",
 					"title": "Verbes de modalité",
-					"course": "Conjugaison/Types_de_Verbes/Verbes_de_Modalité.txt",
-					"exercises": "Conjugaison/Types_de_Verbes/Verbes_de_Modalité.json",
+					"course": "Conjugaison/Types_de_Verbes/Verbes_de_Modalite.txt",
+					"exercises": "Conjugaison/Types_de_Verbes/Verbes_de_Modalite.json",
 					"prerequisites": [
 						"l_imperatif"
 					]
@@ -323,8 +323,8 @@
 				{
 					"id": "l_verbes_particules_separables",
 					"title": "Verbes à particules séparables",
-					"course": "Conjugaison/Types_de_Verbes/Verbes_à_Particules_Séparables.txt",
-					"exercises": "Conjugaison/Types_de_Verbes/Verbes_à_Particules_Séparables.json",
+					"course": "Conjugaison/Types_de_Verbes/Verbes_a_Particules_Separables.txt",
+					"exercises": "Conjugaison/Types_de_Verbes/Verbes_a_Particules_Separables.json",
 					"prerequisites": [
 						"l_verbes_modalite"
 					]
@@ -332,8 +332,8 @@
 				{
 					"id": "l_verbes_reflechis",
 					"title": "Verbes réfléchis",
-					"course": "Conjugaison/Types_de_Verbes/Verbes_Réfléchis.txt",
-					"exercises": "Conjugaison/Types_de_Verbes/Verbes_Réfléchis.json",
+					"course": "Conjugaison/Types_de_Verbes/Verbes_Reflechis.txt",
+					"exercises": "Conjugaison/Types_de_Verbes/Verbes_Reflechis.json",
 					"prerequisites": [
 						"l_verbes_particules_separables"
 					]

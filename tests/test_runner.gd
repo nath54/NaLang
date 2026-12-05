@@ -1,0 +1,497 @@
+extends Node
+
+# Minimal headless test runner (no external dependency such as GUT).
+# Run with:
+#   godot --headless --path . res://tests/test_runner.tscn
+
+var _passed: int = 0
+var _failed: int = 0
+var _checks: int = 0
+var _current: String = ""
+
+const QUIZ_RESULT_SCENE: PackedScene = preload("res://pages/menu_principal/Quiz/Quiz_result.tscn")
+
+
+func _ready() -> void:
+	_run("traite_txt", _test_traite_txt)
+	_run("levenshtein", _test_levenshtein)
+	_run("uuid / sheet id", _test_uuid_and_sheet_id)
+	_run("load_file", _test_load_file)
+	_run("fiche accessors", _test_fiche_accessors)
+	_run("element importance", _test_importance)
+	_run("tracking: record_answer", _test_tracking_record)
+	_run("tracking: rebuild_state", _test_tracking_rebuild)
+	_run("tracking: delete_sheet", _test_tracking_delete)
+	_run("tracking: mastery", _test_tracking_mastery)
+	_run("quiz: current pair", _test_quiz_pair)
+	_run("quiz: selection", _test_quiz_selection)
+	_run("quiz: init variables", _test_init_quiz_variables)
+	_run("quiz: sheet mastery", _test_sheet_mastery)
+	_run("course progress", _test_course_progress)
+	_run("curriculum paths", _test_curriculum_paths)
+	_run("quiz result display", _test_quiz_result)
+
+	Tracking.flush()
+	CourseProgress.flush()
+
+	print("")
+	print("--- %d tests, %d checks, %d failure(s) ---" % [_passed + _failed, _checks, _failed])
+	get_tree().quit(1 if _failed > 0 else 0)
+
+
+# ---------------------------------------------------------------------------
+# Mini framework
+# ---------------------------------------------------------------------------
+
+func _run(name: String, fn: Callable) -> void:
+	_current = name
+	var before: int = _failed
+	fn.call()
+	if _failed == before:
+		_passed += 1
+		print("PASS  " + name)
+	else:
+		print("FAIL  " + name)
+
+
+func _check(condition: bool, message: String) -> void:
+	_checks += 1
+	if not condition:
+		_failed += 1
+		printerr("  -> %s: %s" % [_current, message])
+
+
+func _eq(actual: Variant, expected: Variant, message: String) -> void:
+	_check(actual == expected, "%s (got %s, expected %s)" % [message, actual, expected])
+
+
+func _approx(actual: float, expected: float, message: String) -> void:
+	_check(absf(actual - expected) < 0.0001, "%s (got %f, expected %f)" % [message, actual, expected])
+
+
+func _tmp_sheet(sheet_id: String, elements: Dictionary) -> String:
+	var path: String = Global.dir_custom_fiches + sheet_id + ".json"
+	var data: Dictionary = {
+		"schema": 2,
+		"id": sheet_id,
+		"name": {"fr": sheet_id},
+		"langs": ["fr", "de"],
+		"elements": elements,
+	}
+	Lib.save_json_file(path, data)
+	Lib.forget_fiche(path)
+	return path
+
+
+func _remove_sheet(path: String) -> void:
+	Lib.forget_fiche(path)
+	if FileAccess.file_exists(path):
+		DirAccess.remove_absolute(path)
+
+
+# ---------------------------------------------------------------------------
+# Lib: text normalization and distance
+# ---------------------------------------------------------------------------
+
+func _test_traite_txt() -> void:
+	_eq(Lib.traite_txt("Bonne journée, 42!"), "bonnejournee42", "accents, digits, punctuation")
+	_eq(Lib.traite_txt("Ça va ?"), "cava", "spaces and question mark")
+	_eq(Lib.traite_txt("  HéLLo---World  "), "helloworld", "case and dashes")
+	_eq(Lib.traite_txt("123"), "123", "digits are kept")
+	_eq(Lib.traite_txt(""), "", "empty input")
+
+
+func _test_levenshtein() -> void:
+	_eq(Lib.levenshtein_distance("kitten", "sitting"), 3, "kitten/sitting")
+	_eq(Lib.levenshtein_distance("", "abc"), 3, "empty/abc")
+	_approx(Lib.normalized_levenshtein_distance("abc", "abc"), 0.0, "identical strings")
+	_approx(Lib.normalized_levenshtein_distance("bonjour", "bonjur"), 1.0 / 7.0, "one deletion")
+	_approx(Lib.normalized_levenshtein_distance("a", "b"), 1.0, "one substitution")
+	_approx(Lib.normalized_levenshtein_distance("", "abc"), 1.0, "empty input is max distance")
+	_approx(Lib.normalized_levenshtein_distance("abc", ""), 1.0, "empty solution is max distance")
+	_approx(
+		Lib.normalized_levenshtein_distance("bonjour", "bonjur"),
+		Lib.normalized_levenshtein_distance("bonjur", "bonjour"),
+		"distance is symmetric"
+	)
+
+
+func _test_uuid_and_sheet_id() -> void:
+	var uuid: String = Lib.generate_uuid()
+	_eq(uuid.length(), 32, "uuid length")
+	_check(uuid != Lib.generate_uuid(), "uuid must be unique")
+
+	var slug: String = Lib.make_sheet_id("Les Animaux !")
+	_check(slug.begins_with("les_animaux_"), "slug prefix: " + slug)
+	_check(not slug.contains(" "), "slug has no space")
+	_eq(Lib.get_element_key("s", "e"), "s:e", "element key format")
+
+	_check(Lib.is_custom_fiche(Global.dir_custom_fiches + "x.json"), "user:// sheet is custom")
+	_check(not Lib.is_custom_fiche("res://data/fiches/x.json"), "res:// sheet is not custom")
+
+
+# ---------------------------------------------------------------------------
+# Lib: file loading and fiche accessors
+# ---------------------------------------------------------------------------
+
+func _test_load_file() -> void:
+	_eq(Lib.load_file("res://data/fiches/__missing__.json"), {}, "missing file -> empty dict")
+
+	var bad_path: String = Global.dir_custom_fiches + "__bad_test.json"
+	var f: FileAccess = FileAccess.open(bad_path, FileAccess.WRITE)
+	f.store_string("{not valid json")
+	f.close()
+	_eq(Lib.load_file(bad_path), {}, "invalid json -> empty dict")
+
+	f = FileAccess.open(bad_path, FileAccess.WRITE)
+	f.store_string("")
+	f.close()
+	_eq(Lib.load_file(bad_path), {}, "empty file -> empty dict")
+	DirAccess.remove_absolute(bad_path)
+
+	f = FileAccess.open(bad_path, FileAccess.WRITE)
+	f.store_string("[1, 2, 3]")
+	f.close()
+	_eq(Lib.load_file(bad_path), {}, "array json -> empty dict")
+	DirAccess.remove_absolute(bad_path)
+
+
+func _test_fiche_accessors() -> void:
+	var fiches: Array[String] = Lib.get_fiches()
+	_check(not fiches.is_empty(), "at least one shipped fiche")
+	if fiches.is_empty():
+		return
+
+	var path: String = fiches[0]
+	_check(Lib.charge_fiche(path), "charge_fiche(" + path + ")")
+	_check(not Lib.get_fiche_id(path).is_empty(), "fiche id")
+	_check(not Lib.get_fiche_langs(path).is_empty(), "fiche langs")
+	_check(not Lib.get_fiche_elements(path).is_empty(), "fiche elements")
+	_check(not Lib.get_fiche_nom(path).is_empty(), "fiche name")
+
+	Lib.forget_fiche(path)
+	_check(Lib.charge_fiche(path), "charge_fiche after forget")
+
+	var missing: String = "res://data/fiches/__missing__.json"
+	_check(not Lib.charge_fiche(missing), "missing fiche is rejected")
+	_eq(Lib.get_fiche_id(missing), missing, "missing fiche id falls back to path")
+	_check(Lib.get_fiche_langs(missing).is_empty(), "missing fiche langs")
+	_check(Lib.get_fiche_elements(missing).is_empty(), "missing fiche elements")
+	_eq(Lib.get_fiche_nom(missing), "__missing__", "missing fiche name falls back to file name")
+
+
+func _test_importance() -> void:
+	var per_lang: Dictionary = {"importance": {"default": 0.5, "de": 0.8}}
+	_approx(Lib.get_element_importance(per_lang, "de"), 0.8, "per-language importance")
+	_approx(Lib.get_element_importance(per_lang, "fr"), 0.5, "default importance")
+	_approx(Lib.get_element_importance({"importance": 0.3}, "fr"), 0.3, "scalar importance")
+	_approx(
+		Lib.get_element_importance({}, "fr"),
+		Global.DEFAULT_IMPORTANCE,
+		"missing importance falls back to default"
+	)
+	_approx(
+		Lib.get_element_importance({"importance": {"es": 0.9}}, "fr"),
+		Global.DEFAULT_IMPORTANCE,
+		"unknown language falls back to default"
+	)
+
+
+# ---------------------------------------------------------------------------
+# Tracking
+# ---------------------------------------------------------------------------
+
+func _test_tracking_record() -> void:
+	var sheet: String = "__test_record"
+	Tracking.delete_sheet(sheet)
+
+	Tracking.record_answer(sheet, "e1", "fr", "de", "input", 1.0, 100)
+	_approx(Tracking.get_score(sheet, "e1", "fr", "de"), 1.0, "first score")
+	_eq(Tracking.get_tries(sheet, "e1", "fr", "de"), 1, "first tries")
+
+	Tracking.record_answer(sheet, "e1", "fr", "de", "input", 0.0, 100)
+	_approx(Tracking.get_score(sheet, "e1", "fr", "de"), 0.7, "weighted average 1.0 -> 0.0")
+	_eq(Tracking.get_tries(sheet, "e1", "fr", "de"), 2, "second tries")
+
+	Tracking.record_answer(sheet, "e1", "fr", "de", "input", 1.0, 100)
+	_approx(Tracking.get_score(sheet, "e1", "fr", "de"), 0.79, "weighted average 0.7 -> 1.0")
+
+	# last_n truncation
+	for i in range(10):
+		Tracking.record_answer(sheet, "e1", "fr", "de", "input", 1.0, 50)
+	var item: Dictionary = Tracking.get_item_state(sheet, "e1", "fr", "de")
+	var last_n: int = int(Tracking.get_config()["score"]["last_n"])
+	_eq(item.get("last", []).size(), last_n, "last answers are capped to last_n")
+
+	# Scores are clamped to [0, 1].
+	Tracking.record_answer(sheet, "e1", "fr", "de", "input", 2.0, 0)
+	var clamped: float = Tracking.get_score(sheet, "e1", "fr", "de")
+	_check(clamped >= 0.0 and clamped <= 1.0, "score is clamped")
+
+	Tracking.delete_sheet(sheet)
+
+
+func _test_tracking_rebuild() -> void:
+	var sheet: String = "__test_rebuild"
+	Tracking.delete_sheet(sheet)
+
+	for value in [1.0, 0.5, 0.0]:
+		Tracking.record_answer(sheet, "e1", "fr", "de", "input", value, 100)
+
+	var incremental: float = Tracking.get_score(sheet, "e1", "fr", "de")
+	var tries: int = Tracking.get_tries(sheet, "e1", "fr", "de")
+	var last: Array = Tracking.get_item_state(sheet, "e1", "fr", "de").get("last", [])
+
+	Tracking.rebuild_state(sheet, "fr", "de")
+
+	_approx(Tracking.get_score(sheet, "e1", "fr", "de"), incremental, "rebuilt score")
+	_eq(Tracking.get_tries(sheet, "e1", "fr", "de"), tries, "rebuilt tries")
+	_eq(Tracking.get_item_state(sheet, "e1", "fr", "de").get("last", []).size(), last.size(),
+		"rebuilt last size")
+
+	Tracking.delete_sheet(sheet)
+
+
+func _test_tracking_delete() -> void:
+	var sheet: String = "__test_delete"
+	Tracking.delete_sheet(sheet)
+	Tracking.record_answer(sheet, "e1", "fr", "de", "input", 1.0, 0)
+
+	var history: String = "user://tracking/history/" + sheet + ".jsonl"
+	_check(FileAccess.file_exists(history), "history file exists")
+
+	Tracking.delete_sheet(sheet)
+	_check(not FileAccess.file_exists(history), "history file is removed")
+	_approx(Tracking.get_score(sheet, "e1", "fr", "de"), 0.0, "score is cleared")
+	_eq(Tracking.get_tries(sheet, "e1", "fr", "de"), 0, "tries are cleared")
+
+
+func _test_tracking_mastery() -> void:
+	_approx(Tracking.get_score("__test_none", "e1", "fr", "de"), 0.0, "unknown score is 0")
+	_eq(Tracking.get_tries("__test_none", "e1", "fr", "de"), 0, "unknown tries are 0")
+	_check(Tracking.get_mastery_status(0.0, false) == "Not started", "mastery: not started")
+	_check(Tracking.get_mastery_status(0.1, true) == "Needs work", "mastery: needs work")
+	_check(Tracking.get_mastery_status(0.5, true) == "In progress", "mastery: in progress")
+	_check(Tracking.get_mastery_status(0.9, true) == "Mastered", "mastery: mastered")
+
+
+# ---------------------------------------------------------------------------
+# Quiz
+# ---------------------------------------------------------------------------
+
+func _test_quiz_pair() -> void:
+	var old_src: String = Global.current_lang_src
+	var old_dst: String = Global.current_lang_dst
+	var old_sens: int = Global.current_quiz_question_sens
+
+	Global.current_lang_src = "fr"
+	Global.current_lang_dst = "de"
+	Global.current_quiz_question_sens = Global.QUIZ_SENS_SRC_DST
+	var pair: Array[String] = Lib.get_current_quiz_pair()
+	_eq(pair[0], "fr", "src -> dst pair[0]")
+	_eq(pair[1], "de", "src -> dst pair[1]")
+
+	Global.current_quiz_question_sens = Global.QUIZ_SENS_DST_SRC
+	pair = Lib.get_current_quiz_pair()
+	_eq(pair[0], "de", "dst -> src pair[0]")
+	_eq(pair[1], "fr", "dst -> src pair[1]")
+
+	Global.current_lang_src = old_src
+	Global.current_lang_dst = old_dst
+	Global.current_quiz_question_sens = old_sens
+
+
+func _test_quiz_selection() -> void:
+	var old_src: String = Global.current_lang_src
+	var old_dst: String = Global.current_lang_dst
+	var old_repetitions: bool = Global.current_quiz_allow_repetitions
+	var old_elements: Dictionary = Global.quiz_all_elements
+	var old_refs: Dictionary = Global.quiz_all_element_refs
+	var old_available: Array[String] = Global.current_quiz_availables_elements
+
+	Global.current_lang_src = "fr"
+	Global.current_lang_dst = "de"
+	Global.quiz_all_elements = {
+		"s:a": {"importance": {"de": 0.9}, "fr": ["a"], "de": ["A"]},
+		"s:b": {"importance": {"de": 0.1}, "fr": ["b"], "de": ["B"]},
+	}
+	Global.quiz_all_element_refs = {
+		"s:a": {"sheet": "__test_none", "element": "a"},
+		"s:b": {"sheet": "__test_none", "element": "b"},
+	}
+
+	Global.current_quiz_allow_repetitions = false
+	Global.current_quiz_availables_elements = ["s:a", "s:b"]
+	var first: String = Lib.select_quiz_next_question()
+	var second: String = Lib.select_quiz_next_question()
+	_check(not first.is_empty() and not second.is_empty(), "two elements are picked")
+	_check(first != second, "no repetition without replacement")
+	_eq(Lib.select_quiz_next_question(), "", "no element left")
+
+	Global.current_quiz_allow_repetitions = true
+	var repeated: String = Lib.select_quiz_next_question()
+	_check(repeated in Global.quiz_all_elements, "repetition mode picks a valid element")
+
+	Global.current_quiz_allow_repetitions = false
+	Global.current_quiz_availables_elements = ["s:a", "s:b"]
+	var weight_high: float = Lib.get_quiz_weight("s:a")
+	var weight_low: float = Lib.get_quiz_weight("s:b")
+	_check(weight_high > weight_low, "higher importance yields a higher weight")
+	_check(weight_low > 0.0, "weights are positive")
+
+	# A mastered element should weigh less than an unknown one.
+	Tracking.record_answer("__test_selection", "a", "fr", "de", "input", 1.0, 0)
+	Global.quiz_all_element_refs["s:a"] = {"sheet": "__test_selection", "element": "a"}
+	var weight_mastered: float = Lib.get_quiz_weight("s:a")
+	_check(weight_mastered < weight_high, "mastered element weighs less")
+	Tracking.delete_sheet("__test_selection")
+
+	Global.current_lang_src = old_src
+	Global.current_lang_dst = old_dst
+	Global.current_quiz_allow_repetitions = old_repetitions
+	Global.quiz_all_elements = old_elements
+	Global.quiz_all_element_refs = old_refs
+	Global.current_quiz_availables_elements = old_available
+
+
+func _test_init_quiz_variables() -> void:
+	var old_src: String = Global.current_lang_src
+	var old_dst: String = Global.current_lang_dst
+	var old_selected: Array[String] = Global.quiz_selected_fiches
+	var old_repetitions: bool = Global.current_quiz_allow_repetitions
+
+	var path: String = _tmp_sheet("__test_quiz", {
+		"e_fr_de": {"importance": {"default": 0.5}, "fr": ["chat"], "de": ["Katze"]},
+		"e_fr_only": {"importance": {"default": 0.5}, "fr": ["chien"]},
+		"e_de_only": {"importance": {"default": 0.5}, "de": ["Hund"]},
+	})
+
+	Global.current_lang_src = "fr"
+	Global.current_lang_dst = "de"
+	Global.current_quiz_allow_repetitions = false
+	Global.quiz_selected_fiches = [path]
+	Lib.init_quiz_variables()
+
+	_eq(Global.quiz_all_elements.size(), 1, "only elements with both languages are kept")
+	_check(Global.quiz_all_elements.has("__test_quiz:e_fr_de"), "element key is sheet:element")
+	_eq(Global.quiz_nb_current_questions, 0, "question counter reset")
+	_eq(Global.quiz_nb_answers, 0, "answer counter reset")
+
+	_remove_sheet(path)
+	Global.current_lang_src = old_src
+	Global.current_lang_dst = old_dst
+	Global.quiz_selected_fiches = old_selected
+	Global.current_quiz_allow_repetitions = old_repetitions
+	Lib.init_quiz_variables()
+
+
+func _test_sheet_mastery() -> void:
+	var path: String = _tmp_sheet("__test_mastery", {
+		"e1": {"importance": {"default": 0.5}, "fr": ["un"], "de": ["eins"]},
+		"e2": {"importance": {"default": 0.5}, "fr": ["deux"], "de": ["zwei"]},
+	})
+
+	var mastery: Dictionary = Lib.get_sheet_mastery(path, "fr", "de")
+	_eq(int(mastery["total"]), 2, "mastery total")
+	_approx(float(mastery["score"]), 0.0, "mastery score without data")
+	_approx(float(mastery["coverage"]), 0.0, "mastery coverage without data")
+	_check(not bool(mastery["has_data"]), "mastery has no data")
+
+	Tracking.record_answer("__test_mastery", "e1", "fr", "de", "input", 1.0, 0)
+	mastery = Lib.get_sheet_mastery(path, "fr", "de")
+	_approx(float(mastery["score"]), 0.5, "mastery score with one perfect element")
+	_approx(float(mastery["coverage"]), 0.5, "mastery coverage with one element")
+	_check(bool(mastery["has_data"]), "mastery has data")
+
+	Tracking.delete_sheet("__test_mastery")
+	_remove_sheet(path)
+
+
+# ---------------------------------------------------------------------------
+# Course progress
+# ---------------------------------------------------------------------------
+
+func _test_course_progress() -> void:
+	var lesson: String = "__test_lesson"
+	var src: String = "xx"
+	var dst: String = "yy"
+	var subtopics: Array = [{"id": "s1", "exercises": [{"id": "e1"}]}]
+
+	CourseProgress.delete_lesson(lesson, src, dst)
+	CourseProgress.clear_unlocks(src, dst)
+
+	_check(not CourseProgress.is_lesson_unlocked(lesson, src, dst), "lesson starts locked")
+	_check(CourseProgress.unlock_lesson(lesson, src, dst), "lesson can be unlocked")
+	_check(CourseProgress.is_lesson_unlocked(lesson, src, dst), "lesson is unlocked")
+
+	CourseProgress.record_exercise(lesson, "s1", "e1", src, dst, 1.0, 100)
+	var mastery: Dictionary = CourseProgress.get_lesson_mastery(lesson, src, dst, subtopics)
+	_approx(float(mastery["score"]), 1.0, "lesson mastery after a perfect exercise")
+	_approx(float(mastery["coverage"]), 1.0, "lesson coverage")
+	_check(bool(mastery["has_data"]), "lesson has data")
+
+	CourseProgress.rebuild_state(lesson, src, dst)
+	mastery = CourseProgress.get_lesson_mastery(lesson, src, dst, subtopics)
+	_approx(float(mastery["score"]), 1.0, "rebuilt lesson mastery")
+
+	CourseProgress.delete_lesson(lesson, src, dst)
+	CourseProgress.clear_unlocks(src, dst)
+	mastery = CourseProgress.get_lesson_mastery(lesson, src, dst, subtopics)
+	_approx(float(mastery["score"]), 0.0, "lesson mastery cleared")
+	_check(not bool(mastery["has_data"]), "lesson data cleared")
+	_check(not CourseProgress.is_lesson_unlocked(lesson, src, dst), "unlock cleared")
+
+
+# ---------------------------------------------------------------------------
+# Quiz result screen
+# ---------------------------------------------------------------------------
+
+func _test_quiz_result() -> void:
+	var old_score: float = Global.quiz_score
+	var old_answers: int = Global.quiz_nb_answers
+	var old_locale: String = Global.ui_locale
+
+	Global.ui_locale = "fr"
+	TranslationServer.set_locale("fr")
+	Global.quiz_score = 7.5
+	Global.quiz_nb_answers = 10
+
+	var node: Node = QUIZ_RESULT_SCENE.instantiate()
+	add_child(node)
+	var label: Label = node.get_node("%Label_Score")
+	_check(label.text.contains("7.5") and label.text.contains("10"), "score / answers displayed")
+	remove_child(node)
+	node.free()
+
+	Global.quiz_score = 0.0
+	Global.quiz_nb_answers = 0
+	node = QUIZ_RESULT_SCENE.instantiate()
+	add_child(node)
+	var comment: Label = node.get_node("%Label_Commentaire")
+	_check(comment.text.contains("Aucune question"), "no-answer message displayed")
+	remove_child(node)
+	node.free()
+
+	Global.quiz_score = old_score
+	Global.quiz_nb_answers = old_answers
+	Global.ui_locale = old_locale
+	TranslationServer.set_locale(old_locale)
+
+
+# ---------------------------------------------------------------------------
+# Curriculum references
+# ---------------------------------------------------------------------------
+
+func _test_curriculum_paths() -> void:
+	var curriculum: Dictionary = Lib.load_curriculum("fr", "de")
+	var lessons: Array[Dictionary] = Lib.get_curriculum_lessons(curriculum)
+	_check(lessons.size() > 0, "fr_de curriculum has lessons")
+	for lesson in lessons:
+		var course_rel: String = str(lesson.get("course", ""))
+		var exercises_rel: String = str(lesson.get("exercises", ""))
+		var course_path: String = "res://data/cours/fr_de/" + course_rel
+		var exercises_path: String = "res://data/exercises/fr_de/" + exercises_rel
+		_check(course_rel != "" and FileAccess.file_exists(course_path),
+				"course file exists: " + course_rel)
+		_check(exercises_rel != "" and FileAccess.file_exists(exercises_path),
+				"exercise file exists: " + exercises_rel)

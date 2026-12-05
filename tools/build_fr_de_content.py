@@ -61,7 +61,7 @@ LESSONS = [
     {
         "id": "l_debutant_alphabet",
         "title": "Alphabet et prononciation",
-        "course": "Débutant/Alphabet_et_Prononciation.txt",
+        "course": "Debutant/Alphabet_et_Prononciation.txt",
         "subtopics": [
             sub("sons", "Sons principaux", [
                 mcq("Comment se prononce le « w » allemand ?", ["Comme un v", "Comme un w", "Comme un f"], 0, "En allemand, w se prononce comme le v français : wie → vi."),
@@ -85,7 +85,7 @@ LESSONS = [
     {
         "id": "l_debutant_salutations",
         "title": "Salutations et se présenter",
-        "course": "Débutant/Salutations_et_Se_Présenter.txt",
+        "course": "Debutant/Salutations_et_Se_Presenter.txt",
         "subtopics": [
             sub("salutations", "Salutations", [
                 mcq("Bonjour le matin = ___", ["Guten Morgen", "Guten Abend", "Gute Nacht"], 0, "Le matin → Guten Morgen."),
@@ -109,7 +109,7 @@ LESSONS = [
     {
         "id": "l_debutant_pronoms_verbes",
         "title": "Pronoms et verbes essentiels",
-        "course": "Débutant/Pronoms_et_Verbes_Essentiels.txt",
+        "course": "Debutant/Pronoms_et_Verbes_Essentiels.txt",
         "subtopics": [
             sub("pronoms", "Pronoms", [
                 mcq("« wir » signifie...", ["nous", "vous", "ils"], 0, "wir = nous."),
@@ -134,7 +134,7 @@ LESSONS = [
     {
         "id": "l_debutant_nombres",
         "title": "Nombres et âge",
-        "course": "Débutant/Nombres_et_Âge.txt",
+        "course": "Debutant/Nombres_et_Age.txt",
         "subtopics": [
             sub("0_12", "De 0 à 12", [
                 mcq("3 = ___", ["drei", "vier", "zwei"], 0, "drei = trois."),
@@ -158,7 +158,7 @@ LESSONS = [
     {
         "id": "l_debutant_phrases_questions",
         "title": "Phrases simples et questions",
-        "course": "Débutant/Phrases_Simples_et_Questions.txt",
+        "course": "Debutant/Phrases_Simples_et_Questions.txt",
         "subtopics": [
             sub("affirmatif", "Phrases affirmatives", [
                 mcq("Quelle phrase est correcte ?", ["Ich trinke Wasser.", "Ich Wasser trinke.", "Trinke ich Wasser."], 0, "Le verbe est en deuxième position : Ich trinke Wasser."),
@@ -181,7 +181,7 @@ LESSONS = [
     {
         "id": "l_debutant_genres_articles",
         "title": "Genres et articles (débutant)",
-        "course": "Débutant/Genres_et_Articles_Débutant.txt",
+        "course": "Debutant/Genres_et_Articles_Debutant.txt",
         "subtopics": [
             sub("articles_definis", "Articles définis", [
                 mcq("___ Mann ist Lehrer.", ["Der", "Die", "Das"], 0, "Mann est masculin → der."),
@@ -259,7 +259,7 @@ LESSONS = [
     {
         "id": "l_articles_definis",
         "title": "Articles définis",
-        "course": "Grammaire/Articles/Articles_Définis.txt",
+        "course": "Grammaire/Articles/Articles_Definis.txt",
         "subtopics": [
             sub("nominatif", "Nominatif", [
                 mcq("___ Mann ist Lehrer.", ["Der", "Die", "Das"], 0, "Nominatif masculin → der."),
@@ -284,7 +284,7 @@ LESSONS = [
     {
         "id": "l_articles_indefinis",
         "title": "Articles indéfinis",
-        "course": "Grammaire/Articles/Articles_Indéfinis.txt",
+        "course": "Grammaire/Articles/Articles_Indefinis.txt",
         "subtopics": [
             sub("nominatif", "Nominatif", [
                 mcq("Das ist ___ Mann.", ["ein", "eine", "einen"], 0, "Nominatif masculin → ein."),
@@ -307,7 +307,7 @@ LESSONS = [
     {
         "id": "l_declinaisons_noms",
         "title": "Déclinaisons des noms",
-        "course": "Grammaire/Noms/Déclinaisons.txt",
+        "course": "Grammaire/Noms/Declinaisons.txt",
         "subtopics": [
             sub("articles", "Articles et cas", [
                 mcq("___ Mann kommt.", ["Der", "Den", "Dem"], 0, "Nominatif → der Mann."),
@@ -355,7 +355,7 @@ LESSONS = [
     {
         "id": "l_noms_composes",
         "title": "Noms composés",
-        "course": "Grammaire/Noms/Noms_Composés.txt",
+        "course": "Grammaire/Noms/Noms_Composes.txt",
         "subtopics": [
             sub("genre", "Genre du composé", [
                 mcq("das Haus + die Tür = ___", ["die Haustür", "der Haustür", "das Haustür"], 0, "Le genre du composé est celui du dernier élément : die Tür → die Haustür."),
@@ -376,7 +376,7 @@ LESSONS = [
     {
         "id": "l_adjectifs_declinaisons",
         "title": "Déclinaisons des adjectifs",
-        "course": "Grammaire/Adjectifs/Déclinaisons.txt",
+        "course": "Grammaire/Adjectifs/Declinaisons.txt",
         "subtopics": [
             sub("article_defini", "Après article défini", [
                 mcq("Der ___ Mann kommt.", ["alte", "alter", "alten"], 0, "Nominatif masculin avec article défini → -e : der alte Mann."),
@@ -483,7 +483,7 @@ LESSONS = [
     {
         "id": "l_pronoms_reflechis",
         "title": "Pronoms réfléchis",
-        "course": "Grammaire/Pronoms/Réfléchis.txt",
+        "course": "Grammaire/Pronoms/Reflechis.txt",
         "subtopics": [
             sub("formes", "Formes", [
                 mcq("Ich freue ___.", ["mich", "mir", "dich"], 0, "Verbe réfléchi à la 1re personne → mich."),
@@ -525,7 +525,7 @@ LESSONS = [
     {
         "id": "l_prepositions_accusatif",
         "title": "Prépositions avec accusatif",
-        "course": "Grammaire/Prépositions/Avec_Accusatif.txt",
+        "course": "Grammaire/Prepositions/Avec_Accusatif.txt",
         "subtopics": [
             sub("durch_fur", "durch / für", [
                 mcq("Ich gehe ___ den Park.", ["durch", "für", "ohne"], 0, "durch + accusatif → durch den Park."),
@@ -544,7 +544,7 @@ LESSONS = [
     {
         "id": "l_prepositions_datif",
         "title": "Prépositions avec datif",
-        "course": "Grammaire/Prépositions/Avec_Datif.txt",
+        "course": "Grammaire/Prepositions/Avec_Datif.txt",
         "subtopics": [
             sub("aus_bei_mit", "aus / bei / mit", [
                 mcq("Ich komme ___ Deutschland.", ["aus", "von", "bei"], 0, "aus + datif → aus Deutschland."),
@@ -563,7 +563,7 @@ LESSONS = [
     {
         "id": "l_prepositions_mixtes",
         "title": "Prépositions mixtes",
-        "course": "Grammaire/Prépositions/Mixtes.txt",
+        "course": "Grammaire/Prepositions/Mixtes.txt",
         "subtopics": [
             sub("mouvement", "Mouvement (accusatif)", [
                 mcq("Ich gehe ___ die Schule.", ["in", "in der", "im"], 0, "Mouvement → in + accusatif → in die Schule."),
@@ -628,7 +628,7 @@ LESSONS = [
     {
         "id": "l_verbes_modalite",
         "title": "Verbes de modalité",
-        "course": "Conjugaison/Types_de_Verbes/Verbes_de_Modalité.txt",
+        "course": "Conjugaison/Types_de_Verbes/Verbes_de_Modalite.txt",
         "subtopics": [
             sub("kann_muss", "können / müssen", [
                 mcq("Ich ___ schwimmen.", ["kann", "muss", "darf"], 0, "Capacité → kann."),
@@ -651,7 +651,7 @@ LESSONS = [
     {
         "id": "l_verbes_particules_separables",
         "title": "Verbes à particules séparables",
-        "course": "Conjugaison/Types_de_Verbes/Verbes_à_Particules_Séparables.txt",
+        "course": "Conjugaison/Types_de_Verbes/Verbes_a_Particules_Separables.txt",
         "subtopics": [
             sub("separation", "Séparation", [
                 mcq("Quelle phrase est correcte ?", ["Ich stehe um 7 Uhr auf.", "Ich aufstehe um 7 Uhr.", "Ich stehe auf um 7 Uhr."], 0, "La particule auf se place en fin de proposition → Ich stehe um 7 Uhr auf."),
@@ -671,7 +671,7 @@ LESSONS = [
     {
         "id": "l_verbes_reflechis",
         "title": "Verbes réfléchis",
-        "course": "Conjugaison/Types_de_Verbes/Verbes_Réfléchis.txt",
+        "course": "Conjugaison/Types_de_Verbes/Verbes_Reflechis.txt",
         "subtopics": [
             sub("conjugaison", "Conjugaison", [
                 mcq("Ich ___ mich für Musik.", ["interessiere", "interessiert", "interessieren"], 0, "1re personne → interessiere."),
@@ -690,7 +690,7 @@ LESSONS = [
     {
         "id": "l_present",
         "title": "Présent",
-        "course": "Conjugaison/Indicatif/Présent.txt",
+        "course": "Conjugaison/Indicatif/Present.txt",
         "subtopics": [
             sub("verbes_reguliers", "Verbes réguliers", [
                 mcq("Ich ___ Deutsch.", ["lerne", "lernst", "lernt"], 0, "1re personne → lerne."),
@@ -715,7 +715,7 @@ LESSONS = [
     {
         "id": "l_preterit",
         "title": "Prétérit",
-        "course": "Conjugaison/Indicatif/Prétérit.txt",
+        "course": "Conjugaison/Indicatif/Preterit.txt",
         "subtopics": [
             sub("verbes_forts", "Verbes forts", [
                 mcq("Ich ___ gestern.", ["ging", "gehte", "gegangen"], 0, "Prétérit de gehen → ging."),
@@ -780,7 +780,7 @@ LESSONS = [
     {
         "id": "l_imperatif",
         "title": "Impératif",
-        "course": "Conjugaison/Impératif/Impératif.txt",
+        "course": "Conjugaison/Imperatif/Imperatif.txt",
         "subtopics": [
             sub("du_ihr", "du / ihr", [
                 mcq("___ bitte! (kommen, du)", ["Komm", "Kommst", "Kommt"], 0, "Impératif du → Komm."),

@@ -1,0 +1,160 @@
+"""Integrity tests for the shipped JSON content under data/."""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+
+FICHE_FILES = sorted((DATA / "fiches").glob("*.json"))
+DISCUSSION_FILES = sorted((DATA / "discussions").glob("*.json"))
+CURRICULUM_FILES = sorted((DATA / "curriculum").glob("*.json"))
+EXERCISE_FILES = sorted((DATA / "exercises").rglob("*.json"))
+
+
+def _load(path: Path) -> dict:
+    with path.open(encoding="utf-8") as f:
+        return json.load(f)
+
+
+@pytest.mark.parametrize("path", FICHE_FILES, ids=lambda p: p.name)
+def test_fiche_schema(path: Path) -> None:
+    fiche = _load(path)
+
+    assert fiche.get("schema") == 2, f"{path.name}: expected schema 2"
+    assert isinstance(fiche.get("id"), str) and fiche["id"], f"{path.name}: missing id"
+    assert isinstance(fiche.get("name"), dict), f"{path.name}: 'name' must be a dict"
+    assert isinstance(fiche.get("langs"), list), f"{path.name}: 'langs' must be a list"
+    assert isinstance(fiche.get("elements"), dict), f"{path.name}: 'elements' must be a dict"
+    assert fiche["elements"], f"{path.name}: no elements"
+
+    langs = set(fiche["langs"])
+    for element_id, element in fiche["elements"].items():
+        assert isinstance(element, dict), f"{path.name}/{element_id}: element must be a dict"
+        importance = element.get("importance")
+        assert isinstance(importance, (dict, int, float)), (
+            f"{path.name}/{element_id}: bad importance {importance!r}"
+        )
+        word_langs = [key for key in element if key not in {"importance", "frequency"}]
+        assert word_langs, f"{path.name}/{element_id}: no words"
+        assert all(isinstance(element[key], list) for key in word_langs), (
+            f"{path.name}/{element_id}: words must be lists"
+        )
+        assert any(element[key] for key in word_langs), (
+            f"{path.name}/{element_id}: all word lists are empty"
+        )
+        assert any(key in langs for key in word_langs), (
+            f"{path.name}/{element_id}: no word in a declared lang {sorted(langs)}"
+        )
+
+
+@pytest.mark.parametrize("path", DISCUSSION_FILES, ids=lambda p: p.name)
+def test_discussion_schema(path: Path) -> None:
+    discussion = _load(path)
+
+    assert isinstance(discussion.get("name"), dict), f"{path.name}: 'name' must be a dict"
+    assert isinstance(discussion.get("langs"), list), f"{path.name}: 'langs' must be a list"
+    assert isinstance(discussion.get("discussion"), dict), (
+        f"{path.name}: 'discussion' must be a dict"
+    )
+
+    lines = discussion["discussion"]
+    for lang in discussion["langs"]:
+        assert isinstance(lines.get(lang), list), f"{path.name}: missing lines for {lang}"
+        assert all(isinstance(line, str) for line in lines[lang]), (
+            f"{path.name}: non-string line for {lang}"
+        )
+        assert lines[lang], f"{path.name}: no lines for {lang}"
+
+
+@pytest.mark.parametrize("path", CURRICULUM_FILES, ids=lambda p: p.name)
+def test_curriculum_references_existing_files(path: Path) -> None:
+    curriculum = _load(path)
+    src = curriculum["src"]
+    dst = curriculum["dst"]
+    pair = f"{src}_{dst}"
+
+    lessons = [
+        lesson
+        for unit in curriculum["units"]
+        for lesson in unit["lessons"]
+    ]
+    lesson_ids = {lesson["id"] for lesson in lessons}
+    assert lesson_ids, f"{path.name}: no lessons"
+
+    for lesson in lessons:
+        assert lesson.get("id"), f"{path.name}: lesson without id"
+        assert lesson.get("title"), f"{path.name}/{lesson['id']}: missing title"
+        for key, base in (("course", "cours"), ("exercises", "exercises")):
+            assert lesson.get(key), f"{path.name}/{lesson['id']}: missing {key}"
+            target = DATA / base / pair / lesson[key]
+            assert target.exists(), f"{path.name}/{lesson['id']}: missing {target}"
+        for prerequisite in lesson.get("prerequisites", []):
+            assert prerequisite in lesson_ids, (
+                f"{path.name}/{lesson['id']}: unknown prerequisite {prerequisite}"
+            )
+
+
+@pytest.mark.parametrize("path", EXERCISE_FILES, ids=lambda p: str(p.relative_to(DATA)))
+def test_exercise_schema(path: Path) -> None:
+    exercise_file = _load(path)
+
+    assert exercise_file.get("lesson"), f"{path.name}: missing lesson id"
+    assert exercise_file.get("title"), f"{path.name}: missing title"
+    assert isinstance(exercise_file.get("subtopics"), list), (
+        f"{path.name}: 'subtopics' must be a list"
+    )
+
+    seen_ids: set[str] = set()
+    for subtopic in exercise_file["subtopics"]:
+        assert subtopic.get("id"), f"{path.name}: subtopic without id"
+        assert isinstance(subtopic.get("exercises"), list), (
+            f"{path.name}/{subtopic['id']}: 'exercises' must be a list"
+        )
+        assert subtopic["exercises"], f"{path.name}/{subtopic['id']}: no exercises"
+
+        for exercise in subtopic["exercises"]:
+            assert exercise.get("id"), f"{path.name}: exercise without id"
+            assert exercise["id"] not in seen_ids, (
+                f"{path.name}: duplicate exercise id {exercise['id']}"
+            )
+            seen_ids.add(exercise["id"])
+            assert exercise.get("type") in {"mcq", "cloze", "typing"}, (
+                f"{path.name}/{exercise['id']}: unknown type {exercise.get('type')!r}"
+            )
+            assert isinstance(exercise.get("prompt"), str) and exercise["prompt"], (
+                f"{path.name}/{exercise['id']}: missing prompt"
+            )
+
+            answer = exercise.get("answer")
+            if exercise["type"] == "mcq":
+                choices = exercise.get("choices")
+                assert isinstance(choices, list) and choices, (
+                    f"{path.name}/{exercise['id']}: mcq without choices"
+                )
+                assert isinstance(answer, int), (
+                    f"{path.name}/{exercise['id']}: mcq answer must be an int"
+                )
+                assert 0 <= answer < len(choices), (
+                    f"{path.name}/{exercise['id']}: mcq answer out of range"
+                )
+            else:
+                assert isinstance(answer, list) and answer, (
+                    f"{path.name}/{exercise['id']}: answer must be a non-empty list"
+                )
+                assert all(isinstance(item, str) for item in answer), (
+                    f"{path.name}/{exercise['id']}: answer items must be strings"
+                )
+
+
+def test_data_paths_are_portable() -> None:
+    """Every shipped path must be ASCII, without spaces or apostrophes."""
+    for path in DATA.rglob("*"):
+        relative = path.relative_to(DATA).as_posix()
+        assert relative.isascii(), f"non-ASCII path: {relative}"
+        assert " " not in relative, f"space in path: {relative}"
+        assert "'" not in relative, f"apostrophe in path: {relative}"

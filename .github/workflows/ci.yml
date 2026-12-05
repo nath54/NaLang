@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  python:
+    name: Python tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install pytest
+        run: python -m pip install --upgrade pytest
+      - name: Run tests
+        run: python -m pytest tests -q
+      - name: Validate BBCode courses
+        run: python data/verify_errors.py
+
+  gdscript:
+    name: GDScript lint and tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install gdtoolkit
+        run: python -m pip install "gdtoolkit==4.*"
+      - name: Lint
+        run: gdlint global pages tests
+      - name: Download Godot 4.2
+        run: |
+          wget -q https://github.com/godotengine/godot/releases/download/4.2-stable/Godot_v4.2-stable_linux.x86_64.zip
+          unzip -q Godot_v4.2-stable_linux.x86_64.zip
+          chmod +x Godot_v4.2-stable_linux.x86_64
+          sudo mv Godot_v4.2-stable_linux.x86_64 /usr/local/bin/godot
+      - name: Import project
+        # The editor exits with status 1 even when imports succeed, so the
+        # exit code is ignored and the presence of imported assets is checked.
+        run: |
+          for attempt in 1 2 3; do
+            godot --headless --editor --quit-after 5000 --path . || true
+            ls .godot/imported/Merriweather-Regular.ttf-*.fontdata >/dev/null 2>&1 && break
+          done
+          test -n "$(ls .godot/imported 2>/dev/null)"
+      - name: Boot smoke test
+        run: |
+          godot --headless --path . --quit > boot.log 2>&1 || true
+          ! grep -q "Failed loading scene" boot.log
+      - name: Run GDScript tests
+        run: godot --headless --path . res://tests/test_runner.tscn
