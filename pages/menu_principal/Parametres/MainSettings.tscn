@@ -214,42 +214,41 @@ vertical_alignment = 1
 [node name="ConfirmReset" type="ConfirmationDialog" parent="."]
 unique_name_in_owner = true
 title = "Réinitialiser les données"
-dialog_text = "Réinitialiser toutes les données utilisateur ? Cette action est irréversible."
-ok_button_text = "Confirmer"
-cancel_button_text = "Annuler"
+initial_position = 2
 size = Vector2i(440, 200)
 min_size = Vector2i(360, 160)
-initial_position = 2
+ok_button_text = "Confirmer"
+dialog_text = "Réinitialiser toutes les données utilisateur ? Cette action est irréversible."
+cancel_button_text = "Annuler"
 
 [node name="ConfirmImport" type="ConfirmationDialog" parent="."]
 unique_name_in_owner = true
 title = "Importer les données"
-dialog_text = "Importer ce fichier ? Les données utilisateur actuelles seront remplacées."
-ok_button_text = "Confirmer"
-cancel_button_text = "Annuler"
+initial_position = 2
 size = Vector2i(440, 200)
 min_size = Vector2i(360, 160)
-initial_position = 2
+ok_button_text = "Confirmer"
+dialog_text = "Importer ce fichier ? Les données utilisateur actuelles seront remplacées."
+cancel_button_text = "Annuler"
 
 [node name="ExportDialog" type="FileDialog" parent="."]
 unique_name_in_owner = true
 title = "Exporter les données"
 size = Vector2i(700, 500)
-file_mode = 4
 access = 2
 filters = PackedStringArray("*.zip ; Fichier ZIP")
-current_file = "NaLang-backup.zip"
 
 [node name="ImportDialog" type="FileDialog" parent="."]
 unique_name_in_owner = true
-title = "Importer les données"
+title = "Open a File"
 size = Vector2i(700, 500)
+ok_button_text = "Ouvrir"
 file_mode = 0
 access = 2
 filters = PackedStringArray("*.zip ; Fichier ZIP")
 
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour" to="." method="_on_bt_retour_pressed"]
-[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/CenterContainer/Bt_Save" to="." method="_on_bt_save_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/DataButtons/Bt_Export" to="." method="_on_bt_export_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/DataButtons/Bt_Import" to="." method="_on_bt_import_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/Bt_Reset" to="." method="_on_bt_reset_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/CenterContainer/Bt_Save" to="." method="_on_bt_save_pressed"]
