@@ -24,7 +24,9 @@ data:
 	$(PYTHON) data/verify_errors.py
 
 import:
-	$(GODOT) --headless --editor --quit --path .
+	# Run twice: the first pass imports assets and registers class_name scripts.
+	-$(GODOT) --headless --editor --quit-after 5000 --path .
+	-$(GODOT) --headless --editor --quit-after 5000 --path .
 
 smoke:
 	# `--quit` exits with status 1 in headless mode, so it is informational.

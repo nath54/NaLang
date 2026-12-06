@@ -248,7 +248,7 @@ Objectif : éviter les régressions sur le quiz, le tracking et les outils Pytho
       ```
 
 **Critère d'acceptation** : la CI passe sur `main`, et les tests couvrent le calcul du score
-du quiz et la reconstruction du tracking. *(Vérifié localement : 15 tests GDScript / 93
+du quiz et la reconstruction du tracking. *(Vérifié localement : 20 tests GDScript / 240
 assertions, 92 tests pytest, `gdlint` sans erreur.)*
 
 ### 2.3 P1 — Localiser l'interface
@@ -379,6 +379,16 @@ et une montée de version ne casse pas les données existantes.
       - [ ] types de retour explicites.
 - [ ] Renommer progressivement les fichiers incohérents
       (`Quiz_cartes.gd` → `quiz_cards.gd`, `PrepareQuiz.gd` → `quiz_setup.gd`, etc.).
+- [x] Découper `Global`/`Lib` en modules domaine sous `global/modules/` : `FileLib`,
+      `FicheLib`, `DiscussionLib`, `CurriculumLib`, `MasteryLib`, `QuizLib`, `TextLib`,
+      `I18nLib`, `SettingsLib`. `Global`/`Lib` restent des façades compatibles pour ne pas
+      casser les scènes existantes.
+- [x] Ajouter `SettingsLib` : `check_setting`, `get_setting`, `set_setting` (langues
+      source/destination et langue de l'interface) et `reset_user_data_and_quit()`.
+- [x] Déplacer les styles inline des scènes vers des variations de thème
+      (`CardButton`, `WhiteCard`, `WordChip`, `PurpleCard`, `PurpleCardPanel`, `ListRow`,
+      `DiscussionBubble`, `CoursePanel`, `PopupCard`, `SelectionPanel`) définies dans
+      `AppTheme.tres` et `DarkAppTheme.tres`. Les styles très proches ont été fusionnés.
 - [ ] Extraire l'état du quiz de `Global` vers une classe dédiée (`QuizSession`).
 - [ ] Remplacer les dictionnaires à clés String par des `Resource` typées pour les fiches
       et les éléments (ou au minimum des `class_name`).
@@ -448,7 +458,7 @@ fonctionnent, et le navigateur de cours affiche le contenu `data/cours/<src>_<ds
 - [ ] Prononciation audio / TTS.
 - [ ] Objectifs quotidiens et rappels.
 - [ ] Accessibilité : taille de police, contraste, navigation clavier.
-- [ ] Mode sombre (le thème `DarkAppTheme.tres` existe déjà mais n'est pas utilisé).
+- [ ] Mode sombre (le thème `DarkAppTheme.tres` définit les mêmes variations mais reste clair ; à retravailler et à brancher dans les paramètres).
 - [ ] Sauvegarde / restauration des données utilisateur.
 
 ---

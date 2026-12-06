@@ -45,9 +45,14 @@ jobs:
         run: |
           for attempt in 1 2 3; do
             godot --headless --editor --quit-after 5000 --path . || true
-            ls .godot/imported/Merriweather-Regular.ttf-*.fontdata >/dev/null 2>&1 && break
+            ls .godot/imported/Merriweather-Regular.ttf-*.fontdata >/dev/null 2>&1 || continue
+            grep -q "SettingsLib" .godot/global_script_class_cache.cfg || continue
+            break
           done
           test -n "$(ls .godot/imported 2>/dev/null)"
+          test -f .godot/global_script_class_cache.cfg
+          # A second pass settles class_name registration on a fresh checkout.
+          godot --headless --editor --quit-after 5000 --path . || true
       - name: Boot smoke test
         run: |
           godot --headless --path . --quit > boot.log 2>&1 || true

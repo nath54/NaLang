@@ -29,7 +29,10 @@ func _ready() -> void:
 	_run("quiz: sheet mastery", _test_sheet_mastery)
 	_run("course progress", _test_course_progress)
 	_run("curriculum paths", _test_curriculum_paths)
+	_run("discussions", _test_discussions)
 	_run("quiz result display", _test_quiz_result)
+	_run("settings lib", _test_settings_lib)
+	_run("theme variations", _test_theme_variations)
 
 	Tracking.flush()
 	CourseProgress.flush()
@@ -495,3 +498,113 @@ func _test_curriculum_paths() -> void:
 				"course file exists: " + course_rel)
 		_check(exercises_rel != "" and FileAccess.file_exists(exercises_path),
 				"exercise file exists: " + exercises_rel)
+
+
+# ---------------------------------------------------------------------------
+# SettingsLib
+# ---------------------------------------------------------------------------
+
+func _test_settings_lib() -> void:
+	var original_src: String = Global.current_lang_src
+	var original_dst: String = Global.current_lang_dst
+	var original_locale: String = Global.ui_locale
+
+	_check(SettingsLib.check_setting("lang_src"), "lang_src is a valid setting")
+	_check(not SettingsLib.check_setting("unknown_key"), "unknown key rejected")
+	_check(not SettingsLib.check_setting("lang_src", "zz"), "invalid language rejected")
+	_check(not SettingsLib.check_setting("ui_locale", "zz"), "invalid locale rejected")
+	_eq(SettingsLib.get_setting("lang_src"), Global.current_lang_src, "get_setting lang_src")
+	_eq(SettingsLib.get_setting("ui_locale"), Global.ui_locale, "get_setting ui_locale")
+	_eq(SettingsLib.get_src_lang(), Global.current_lang_src, "get_src_lang")
+	_eq(SettingsLib.get_dst_lang(), Global.current_lang_dst, "get_dst_lang")
+	_eq(SettingsLib.get_app_lang(), Global.ui_locale, "get_app_lang")
+
+	var target_src: String = "de" if original_dst != "de" else "en"
+	_check(SettingsLib.set_src_lang(target_src), "set_src_lang accepts a valid language")
+	_eq(Global.current_lang_src, target_src, "src language updated")
+	_check(not SettingsLib.set_src_lang(Global.current_lang_dst), "src cannot equal dst")
+	_check(not SettingsLib.set_setting("lang_src", "zz"), "invalid set rejected")
+
+	_check(SettingsLib.set_app_lang("en"), "set_app_lang accepts a supported locale")
+	_eq(Global.ui_locale, "en", "app language updated")
+	_check(TranslationServer.get_locale().begins_with("en"), "translation locale updated")
+
+	var tmp_dir: String = "user://__settings_test/"
+	DirAccess.make_dir_recursive_absolute(tmp_dir)
+	var tmp_file: FileAccess = FileAccess.open(tmp_dir + "/probe.txt", FileAccess.WRITE)
+	tmp_file.store_string("probe")
+	tmp_file.close()
+	SettingsLib._delete_dir_recursive(tmp_dir)
+	_check(not DirAccess.dir_exists_absolute(tmp_dir), "recursive delete removes the directory")
+
+	Global.current_lang_src = original_src
+	Global.current_lang_dst = original_dst
+	Global.ui_locale = original_locale
+	TranslationServer.set_locale(original_locale)
+	Global.save_settings()
+
+
+# ---------------------------------------------------------------------------
+# Discussions
+# ---------------------------------------------------------------------------
+
+func _test_discussions() -> void:
+	var discussions: Array[String] = Lib.get_discussions()
+	_check(discussions.size() >= 4, "discussions listed")
+
+	var path: String = ""
+	for discussion_path in discussions:
+		if discussion_path.ends_with("Se_presenter.json"):
+			path = discussion_path
+	_check(path != "", "Se_presenter discussion found")
+	if path.is_empty():
+		return
+
+	_check(Lib.is_discussion_path(path), "discussion path detected")
+	_check(Lib.charge_discussion(path), "discussion loaded")
+	var langs: Array[String] = Lib.get_discussion_langs(path)
+	_check("fr" in langs and "de" in langs, "discussion languages")
+	_check(not Lib.get_discussion_nom(path).is_empty(), "discussion name")
+	_check(Lib.get_discussion_discussions(path, "fr").size() > 0, "discussion lines")
+	_check(path in Lib.get_discussions_availables_for_theses_langs(), "discussion available for current pair")
+	var label: String = Lib.get_quiz_source_label(path)
+	_check(label.begins_with("Discussion"), "discussion quiz label")
+
+
+# ---------------------------------------------------------------------------
+# Theme variations
+# ---------------------------------------------------------------------------
+
+const THEME_PATHS: Array[String] = [
+	"res://res/AppTheme.tres",
+	"res://res/DarkAppTheme.tres",
+]
+const THEME_VARIATIONS: Array[Array] = [
+	["CardButton", "Button", "normal"],
+	["WhiteCard", "Panel", "panel"],
+	["WordChip", "PanelContainer", "panel"],
+	["PurpleCard", "PanelContainer", "panel"],
+	["PurpleCardPanel", "Panel", "panel"],
+	["ListRow", "PanelContainer", "panel"],
+	["DiscussionBubble", "PanelContainer", "panel"],
+	["CoursePanel", "Panel", "panel"],
+	["PopupCard", "Panel", "panel"],
+	["SelectionPanel", "PanelContainer", "panel"],
+]
+
+func _test_theme_variations() -> void:
+	for theme_path in THEME_PATHS:
+		var theme: Theme = load(theme_path)
+		_check(theme != null, "theme loads: " + theme_path)
+		if theme == null:
+			continue
+		for entry in THEME_VARIATIONS:
+			var variation: String = entry[0]
+			var base: String = entry[1]
+			var item: String = entry[2]
+			_eq(theme.get_type_variation_base(variation), base, variation + " base type")
+			var node: Control = ClassDB.instantiate(base)
+			node.theme = theme
+			node.theme_type_variation = variation
+			_check(node.get_theme_stylebox(item) != null, variation + " style: " + item)
+			node.free()

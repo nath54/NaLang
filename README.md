@@ -102,10 +102,13 @@ The GDScript tests themselves do not need imported textures or fonts.
 ## Project structure
 
 ```
-global/                 Autoloads
-  Global.gd             Shared state, language pair, user settings
-  Lib.gd                File loading, sheet/discussion helpers, quiz math
+global/                 Autoloads and domain modules
+  Global.gd             Shared state and constants (settings/i18n facade)
+  Lib.gd                Compatibility facade for the domain modules
+  modules/              FileLib, FicheLib, DiscussionLib, CurriculumLib,
+                        MasteryLib, QuizLib, TextLib, I18nLib, SettingsLib
   Tracking.gd           Answer history, derived state, scoring config
+  CourseProgress.gd     Lesson unlock and mastery state
 pages/                  UI scenes and scripts
   menu_principal/
     FichesCustom/       Sheet list, viewer, editor
@@ -125,6 +128,9 @@ data/
   language-codes.json   ISO language codes for BBCode validation
   verify_errors.py      BBCode tag validator
 res/
+  AppTheme.tres         Light app theme + reusable type variations
+  DarkAppTheme.tres     Alternate theme with the same variation names
+  Theme/                Shared StyleBox resources
   i18n/ui.csv           UI translations (French source strings → English)
   Flags/, icons/        Language flags and icons
   Merriweather/         UI font (SIL OFL)
@@ -134,6 +140,23 @@ tests/                  Headless GDScript tests + pytest suite
 Makefile                Local check targets
 docs/dev/TODO.md        Technical roadmap
 ```
+
+## Theme variations
+
+Scenes no longer embed `StyleBoxFlat` resources. Reusable styles are defined as theme
+type variations in `res/AppTheme.tres` and `res/DarkAppTheme.tres`, then applied with
+`theme_type_variation`:
+
+- `CardButton` — large white card button (fiches, discussions)
+- `WhiteCard` / `WordChip` — white card panels
+- `PurpleCard` / `PurpleCardPanel` — purple cards (elements, language selection)
+- `ListRow` — dark list row
+- `DiscussionBubble` — rounded dialogue bubble
+- `CoursePanel` — soft lavender course panel
+- `PopupCard` — modal/popup panel
+- `SelectionPanel` — large rounded selection modal
+
+Any new theme must define the same variation names to switch cleanly at runtime.
 
 ## Data formats
 
@@ -174,6 +197,14 @@ docs/dev/TODO.md        Technical roadmap
   }
 }
 ```
+
+### User settings
+
+`global/modules/SettingsLib.gd` owns `user://settings.json` and exposes
+`check_setting(key, value?)`, `get_setting(key)` and `set_setting(key, value)` for
+`lang_src`, `lang_dst` and `ui_locale` (plus `get_*` / `set_*` convenience helpers).
+`reset_user_data_and_quit()` removes `settings.json`, `custom_fiches/` and `tracking/`,
+restores the default settings and quits the app.
 
 ## Progress tracking
 

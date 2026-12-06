@@ -1,6 +1,7 @@
 [gd_scene load_steps=9 format=3 uid="uid://ctmsybx8hsmrm"]
 
 [ext_resource type="Script" path="res://pages/menu_principal/NotionsImportantes/Cours.gd" id="1_15o7o"]
+[ext_resource type="Texture2D" uid="uid://dx8ler07liq0p" path="res://res/icons/back.svg" id="2_reeix"]
 [ext_resource type="FontFile" uid="uid://d4ccl5aysy53m" path="res://res/Merriweather/Merriweather-Bold.ttf" id="2_t0v1v"]
 [ext_resource type="PackedScene" uid="uid://v5vu3snk6ao5" path="res://pages/menu_principal/NotionsImportantes/ButtonDirectory.tscn" id="3_blc0g"]
 [ext_resource type="FontFile" uid="uid://bsr8nhufh0a8q" path="res://res/Merriweather/Merriweather-Regular.ttf" id="4_8p5yh"]
@@ -11,13 +12,6 @@
 font = ExtResource("2_t0v1v")
 font_size = 24
 font_color = Color(0, 0, 0, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_567al"]
-bg_color = Color(0.94902, 0.909804, 0.980392, 1)
-corner_radius_top_left = 15
-corner_radius_top_right = 15
-corner_radius_bottom_right = 15
-corner_radius_bottom_left = 15
 
 [node name="NotionsImportantes" type="Control"]
 layout_mode = 3
@@ -60,9 +54,39 @@ theme_override_constants/separation = 10
 layout_mode = 2
 
 [node name="Bt_Retour" type="Button" parent="CenterContainer/Container/VBoxContainer/HBoxContainer"]
-custom_minimum_size = Vector2(100, 40)
+custom_minimum_size = Vector2(140, 40)
 layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/Container/VBoxContainer/HBoxContainer/Bt_Retour"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/Container/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/Container/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+texture = ExtResource("2_reeix")
+expand_mode = 5
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="CenterContainer/Container/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
 text = "Retour"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Titre" type="Label" parent="CenterContainer/Container/VBoxContainer"]
 layout_mode = 2
@@ -148,7 +172,7 @@ follow_focus = true
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_567al")
+theme_type_variation = &"CoursePanel"
 
 [node name="MarginContainer" type="MarginContainer" parent="CenterContainer/Container/VBoxContainer/ScrollContainer/Panel"]
 layout_mode = 1
@@ -226,7 +250,6 @@ Pour conjuguer les verbes au présent, on remplace les terminaisons ar/er/ir de 
    [i]vosotros[/i] : [b][color=red]-áis[/color][/b]
    [i]ellos/ellas/ustedes[/i] : [b][color=red]-an[/color][/b] 
 
-
 [b]Verbes en -ER[/b] :
    [i]yo[/i] : [b][color=red]-o[/color][/b]
    [i]tu[/i] : [b][color=red]-es[/color][/b]
@@ -235,7 +258,6 @@ Pour conjuguer les verbes au présent, on remplace les terminaisons ar/er/ir de 
    [i]vosotros[/i] : [b][color=red]-éis[/color][/b]
    [i]ellos/ellas/ustedes[/i] : [b][color=red]-en[/color][/b] 
 
-
 [b]Verbes en -IR[/b] :
    [i]yo[/i] : [b][color=red]-o[/color][/b]
    [i]tu[/i] : [b][color=red]-es[/color][/b]
@@ -243,7 +265,6 @@ Pour conjuguer les verbes au présent, on remplace les terminaisons ar/er/ir de 
    [i]nosotros[/i] : [b][color=red]-imos[/color][/b]
    [i]vosotros[/i] : [b][color=red]-ís[/color][/b]
    [i]ellos/ellas/ustedes[/i] : [b][color=red]-en[/color][/b] 
-
 
 [b]Exemple pour le verbe tomar[/b] :
    [i]yo[/i] : [b][color=blue]tomo[/color][/b]

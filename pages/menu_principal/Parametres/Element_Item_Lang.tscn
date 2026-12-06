@@ -1,21 +1,7 @@
-[gd_scene load_steps=4 format=3 uid="uid://dnsxcfyp11mff"]
+[gd_scene load_steps=3 format=3 uid="uid://dnsxcfyp11mff"]
 
 [ext_resource type="Texture2D" uid="uid://bgofumqgkirch" path="res://res/Flags/eu.svg" id="1_301qu"]
 [ext_resource type="Script" path="res://pages/menu_principal/Parametres/Element_Item_Lang.gd" id="1_tfqpe"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_648b5"]
-bg_color = Color(0.611765, 0.607843, 0.729412, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0, 0, 0, 1)
-corner_radius_top_left = 4
-corner_radius_top_right = 4
-corner_radius_bottom_right = 4
-corner_radius_bottom_left = 4
-shadow_size = 2
-shadow_offset = Vector2(2, 2)
 
 [node name="Element_Item_Lang" type="Control"]
 custom_minimum_size = Vector2(250, 120)
@@ -36,7 +22,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_648b5")
+theme_type_variation = &"PurpleCardPanel"
 
 [node name="MarginContainer" type="MarginContainer" parent="."]
 layout_mode = 1

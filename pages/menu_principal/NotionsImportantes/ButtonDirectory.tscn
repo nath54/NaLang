@@ -37,7 +37,6 @@ stretch_mode = 5
 
 [node name="KnowledgeDot" parent="MarginContainer/HBoxContainer" instance=ExtResource("2_dot")]
 unique_name_in_owner = true
-layout_mode = 2
 
 [node name="Label" type="Label" parent="MarginContainer/HBoxContainer"]
 unique_name_in_owner = true

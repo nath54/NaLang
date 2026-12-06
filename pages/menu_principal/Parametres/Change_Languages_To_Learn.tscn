@@ -1,8 +1,9 @@
-[gd_scene load_steps=8 format=3 uid="uid://dsyrsefer0lbe"]
+[gd_scene load_steps=7 format=3 uid="uid://dsyrsefer0lbe"]
 
 [ext_resource type="Script" path="res://pages/menu_principal/Parametres/Change_Languages_To_Learn.gd" id="1_bfp82"]
 [ext_resource type="Texture2D" uid="uid://csfumuixporbi" path="res://res/Flags/fr.svg" id="3_n738d"]
 [ext_resource type="FontFile" uid="uid://bsr8nhufh0a8q" path="res://res/Merriweather/Merriweather-Regular.ttf" id="4_1tnei"]
+[ext_resource type="Texture2D" uid="uid://dx8ler07liq0p" path="res://res/icons/back.svg" id="5_2jd12"]
 [ext_resource type="Texture2D" uid="uid://bughjxo6wga5s" path="res://res/Flags/es.svg" id="5_7s0t3"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_irfoa"]
@@ -10,22 +11,6 @@ font = ExtResource("4_1tnei")
 font_size = 40
 outline_size = 5
 outline_color = Color(0, 0, 0, 1)
-
-[sub_resource type="StyleBoxLine" id="StyleBoxLine_fr8l7"]
-color = Color(0, 0, 0, 0.85098)
-thickness = 2
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tid2i"]
-bg_color = Color(0.701961, 0.705882, 0.909804, 1)
-border_width_left = 4
-border_width_top = 4
-border_width_right = 4
-border_width_bottom = 4
-border_color = Color(0, 0, 0, 1)
-corner_radius_top_left = 5
-corner_radius_top_right = 5
-corner_radius_bottom_right = 5
-corner_radius_bottom_left = 5
 
 [node name="Change_Languages" type="Control"]
 layout_mode = 3
@@ -193,17 +178,46 @@ popup/item_6/id = 6
 [node name="HSeparator2" type="HSeparator" parent="CenterContainer/VBoxContainer"]
 layout_mode = 2
 theme_override_constants/separation = 50
-theme_override_styles/separator = SubResource("StyleBoxLine_fr8l7")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer"]
 layout_mode = 2
 alignment = 1
 
 [node name="Bt_Retour" type="Button" parent="CenterContainer/VBoxContainer/HBoxContainer"]
-custom_minimum_size = Vector2(100, 40)
+custom_minimum_size = Vector2(140, 40)
 layout_mode = 2
 size_flags_horizontal = 6
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+texture = ExtResource("5_2jd12")
+expand_mode = 5
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
 text = "Retour"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="PopUp_Select_Language" type="CenterContainer" parent="."]
 unique_name_in_owner = true
@@ -226,7 +240,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_tid2i")
+theme_type_variation = &"PopupCard"
 
 [node name="MarginContainer" type="MarginContainer" parent="PopUp_Select_Language/Control"]
 layout_mode = 1

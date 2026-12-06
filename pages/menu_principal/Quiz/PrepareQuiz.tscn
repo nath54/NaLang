@@ -3,18 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://fn4oy0g4eyja" path="res://pages/menu_principal/Quiz/AjoutsFichesQuiz.tscn" id="1_5wikr"]
 [ext_resource type="Script" path="res://pages/menu_principal/Quiz/PrepareQuiz.gd" id="1_78kla"]
 [ext_resource type="PackedScene" uid="uid://b8loywylao3cp" path="res://pages/menu_principal/Quiz/PrepareFicheSelect.tscn" id="2_3jg8t"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f34ug"]
-bg_color = Color(0.694118, 0.682353, 0.909804, 1)
-border_width_left = 3
-border_width_top = 3
-border_width_right = 3
-border_width_bottom = 3
-border_color = Color(0, 0, 0, 1)
-corner_radius_top_left = 4
-corner_radius_top_right = 4
-corner_radius_bottom_right = 4
-corner_radius_bottom_left = 4
+[ext_resource type="Texture2D" uid="uid://dx8ler07liq0p" path="res://res/icons/back.svg" id="2_ulhog"]
 
 [node name="PrepareQuiz" type="Control"]
 layout_mode = 3
@@ -59,9 +48,39 @@ layout_mode = 2
 layout_mode = 2
 
 [node name="Bt_Retour" type="Button" parent="ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer"]
-custom_minimum_size = Vector2(100, 40)
+custom_minimum_size = Vector2(130, 40)
 layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="HBoxContainer" parent="ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TextureRect" type="TextureRect" parent="ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+texture = ExtResource("2_ulhog")
+expand_mode = 5
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
 text = "Retour"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Titre" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
 layout_mode = 2
@@ -85,10 +104,10 @@ unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.35, 0.35, 0.35, 1)
 theme_override_font_sizes/font_size = 14
+text = "Les questions privilégient les mots que vous connaissez le moins. Les réponses parfaites rapportent un bonus de maîtrise."
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
-text = "Les questions privilégient les mots que vous connaissez le moins. Les réponses parfaites rapportent un bonus de maîtrise."
 
 [node name="FicheBtSelecContainer" type="HFlowContainer" parent="ScrollContainer/CenterContainer/VBoxContainer"]
 unique_name_in_owner = true
@@ -223,7 +242,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_f34ug")
+theme_type_variation = &"PopupCard"
 
 [node name="CenterContainer" type="CenterContainer" parent="PopUpNoFicheSelected/MarginContainer/Control"]
 layout_mode = 1

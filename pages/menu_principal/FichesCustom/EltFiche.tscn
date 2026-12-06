@@ -1,6 +1,5 @@
-[gd_scene load_steps=4 format=3 uid="uid://brya431mhbnop"]
+[gd_scene load_steps=3 format=3 uid="uid://brya431mhbnop"]
 
-[ext_resource type="StyleBox" uid="uid://bj6mcjml42tu4" path="res://res/Theme/fiches/pn_elt_bg.tres" id="1_ifmgj"]
 [ext_resource type="Script" path="res://pages/menu_principal/FichesCustom/EltFiche.gd" id="2_ukrfa"]
 [ext_resource type="PackedScene" path="res://res/KnowledgeDot.tscn" id="3_dot"]
 
@@ -8,7 +7,7 @@
 custom_minimum_size = Vector2(50, 50)
 size_flags_vertical = 3
 mouse_filter = 1
-theme_override_styles/panel = ExtResource("1_ifmgj")
+theme_type_variation = &"PurpleCard"
 script = ExtResource("2_ukrfa")
 
 [node name="Elt" type="HBoxContainer" parent="."]

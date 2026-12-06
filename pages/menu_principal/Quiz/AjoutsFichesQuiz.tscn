@@ -1,16 +1,7 @@
-[gd_scene load_steps=4 format=3 uid="uid://fn4oy0g4eyja"]
+[gd_scene load_steps=3 format=3 uid="uid://fn4oy0g4eyja"]
 
 [ext_resource type="PackedScene" uid="uid://53vcgsqbwpdm" path="res://pages/menu_principal/Quiz/BoutonAjoutFicheQuiz.tscn" id="1_3rkvh"]
 [ext_resource type="Script" path="res://pages/menu_principal/Quiz/AjoutsFichesQuiz.gd" id="1_vi5ln"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8gkam"]
-bg_color = Color(0.658824, 0.658824, 0.901961, 1)
-corner_radius_top_left = 25
-corner_radius_top_right = 25
-corner_radius_bottom_right = 25
-corner_radius_bottom_left = 25
-shadow_size = 5
-shadow_offset = Vector2(4, 5)
 
 [node name="AjoutsFichesQuiz" type="CenterContainer"]
 anchors_preset = 15
@@ -25,7 +16,7 @@ script = ExtResource("1_vi5ln")
 [node name="PanelContainer" type="PanelContainer" parent="."]
 custom_minimum_size = Vector2(580, 750)
 layout_mode = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_8gkam")
+theme_type_variation = &"SelectionPanel"
 
 [node name="MarginContainer" type="MarginContainer" parent="."]
 layout_mode = 2

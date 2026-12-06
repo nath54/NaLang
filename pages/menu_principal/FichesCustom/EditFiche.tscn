@@ -1,18 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://7edrq3ox7gqt"]
+[gd_scene load_steps=5 format=3 uid="uid://7edrq3ox7gqt"]
 
 [ext_resource type="Script" path="res://pages/menu_principal/FichesCustom/EditFiche.gd" id="1_edit"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_popup"]
-bg_color = Color(0.701961, 0.705882, 0.909804, 1)
-border_width_left = 4
-border_width_top = 4
-border_width_right = 4
-border_width_bottom = 4
-border_color = Color(0, 0, 0, 1)
-corner_radius_top_left = 5
-corner_radius_top_right = 5
-corner_radius_bottom_right = 5
-corner_radius_bottom_left = 5
+[ext_resource type="Texture2D" uid="uid://dx8ler07liq0p" path="res://res/icons/back.svg" id="2_bxdue"]
+[ext_resource type="Texture2D" uid="uid://cee3oybdxcnhe" path="res://res/icons/delete.svg" id="3_cycbf"]
+[ext_resource type="Texture2D" uid="uid://ut8vqevjryhu" path="res://res/icons/save.svg" id="4_j55sc"]
 
 [node name="EditFiche" type="Control"]
 layout_mode = 3
@@ -53,24 +44,114 @@ layout_mode = 2
 theme_override_constants/separation = 10
 
 [node name="Bt_Retour" type="Button" parent="CenterContainer/Container/Header"]
-custom_minimum_size = Vector2(100, 40)
+custom_minimum_size = Vector2(140, 40)
 layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/Container/Header/Bt_Retour"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/Container/Header/Bt_Retour/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/Container/Header/Bt_Retour/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+texture = ExtResource("2_bxdue")
+expand_mode = 5
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="CenterContainer/Container/Header/Bt_Retour/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
 text = "Retour"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Bt_Delete" type="Button" parent="CenterContainer/Container/Header"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(100, 40)
+custom_minimum_size = Vector2(160, 40)
 layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/Container/Header/Bt_Delete"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/Container/Header/Bt_Delete/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/Container/Header/Bt_Delete/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+texture = ExtResource("3_cycbf")
+expand_mode = 5
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="CenterContainer/Container/Header/Bt_Delete/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
 text = "Supprimer"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Vide" type="Control" parent="CenterContainer/Container/Header"]
 layout_mode = 2
 size_flags_horizontal = 3
 
 [node name="Bt_Save" type="Button" parent="CenterContainer/Container/Header"]
-custom_minimum_size = Vector2(130, 40)
+custom_minimum_size = Vector2(160, 40)
 layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/Container/Header/Bt_Save"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/Container/Header/Bt_Save/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/Container/Header/Bt_Save/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+texture = ExtResource("4_j55sc")
+expand_mode = 5
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="CenterContainer/Container/Header/Bt_Save/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
 text = "Enregistrer"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Titre" type="Label" parent="CenterContainer/Container"]
 unique_name_in_owner = true
@@ -204,7 +285,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_popup")
+theme_type_variation = &"PopupCard"
 
 [node name="MarginContainer" type="MarginContainer" parent="PopUp_Select_Language/Control"]
 layout_mode = 1

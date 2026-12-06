@@ -1,19 +1,12 @@
-[gd_scene load_steps=7 format=3 uid="uid://bpoi6dfbwqqeb"]
+[gd_scene load_steps=3 format=3 uid="uid://bpoi6dfbwqqeb"]
 
-[ext_resource type="StyleBox" uid="uid://csy0b1cb3uevh" path="res://res/Theme/WBt_Normal.tres" id="1_0eqhp"]
 [ext_resource type="Script" path="res://pages/menu_principal/FichesCustom/Bt_Fiche.gd" id="1_slse0"]
-[ext_resource type="StyleBox" uid="uid://cd07p2it74hxu" path="res://res/Theme/WBt_Hover.tres" id="2_j2e8v"]
-[ext_resource type="StyleBox" uid="uid://dgp6vvl6fngov" path="res://res/Theme/WBt_pressed.tres" id="3_ei8yf"]
-[ext_resource type="StyleBox" uid="uid://j58gk6jfpypn" path="res://res/Theme/WBt_Disabled.tres" id="4_tgdfd"]
 [ext_resource type="PackedScene" path="res://res/KnowledgeDot.tscn" id="5_dot"]
 
 [node name="Bt_Fiche" type="Button"]
 custom_minimum_size = Vector2(300, 55)
 mouse_filter = 1
-theme_override_styles/normal = ExtResource("1_0eqhp")
-theme_override_styles/hover = ExtResource("2_j2e8v")
-theme_override_styles/pressed = ExtResource("3_ei8yf")
-theme_override_styles/disabled = ExtResource("4_tgdfd")
+theme_type_variation = &"CardButton"
 script = ExtResource("1_slse0")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="."]

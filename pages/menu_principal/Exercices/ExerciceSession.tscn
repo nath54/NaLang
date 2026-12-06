@@ -1,6 +1,7 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene load_steps=3 format=3 uid="uid://dv6dcv4wthsuu"]
 
 [ext_resource type="Script" path="res://pages/menu_principal/Exercices/ExerciceSession.gd" id="1_session"]
+[ext_resource type="Texture2D" uid="uid://dx8ler07liq0p" path="res://res/icons/back.svg" id="2_l2d1j"]
 
 [node name="ExerciceSession" type="Control"]
 layout_mode = 3
@@ -37,9 +38,39 @@ layout_mode = 2
 
 [node name="Bt_Quit" type="Button" parent="CenterContainer/Container/HBoxContainer"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(100, 40)
+custom_minimum_size = Vector2(140, 40)
 layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/Container/HBoxContainer/Bt_Quit"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/Container/HBoxContainer/Bt_Quit/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/Container/HBoxContainer/Bt_Quit/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+texture = ExtResource("2_l2d1j")
+expand_mode = 5
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="CenterContainer/Container/HBoxContainer/Bt_Quit/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
 text = "Retour"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="TitleLabel" type="Label" parent="CenterContainer/Container"]
 unique_name_in_owner = true

@@ -19,28 +19,6 @@ const QUIZ_TYPE_INPUT: int = 1;
 # Importance neutre d'un élément quand aucune valeur n'est fournie
 const DEFAULT_IMPORTANCE: float = 0.5;
 
-# Fichier de préférences utilisateur (langues, options de quiz)
-const SETTINGS_PATH: String = "user://settings.json";
-
-# Fichier CSV des traductions de l'interface
-const TRANSLATIONS_PATH: String = "res://res/i18n/ui.csv";
-# Ressources Translation importées depuis le CSV (incluses dans les exports)
-const TRANSLATION_RESOURCES: Array[String] = [
-	"res://res/i18n/ui.fr.translation",
-	"res://res/i18n/ui.en.translation",
-	"res://res/i18n/ui.cn.translation",
-	"res://res/i18n/ui.jp.translation",
-	"res://res/i18n/ui.es.translation",
-	"res://res/i18n/ui.de.translation",
-	"res://res/i18n/ui.kr.translation",
-];
-
-# Nombre de questions proposés dans le quiz
-const VALID_QUIZ_TOT_QUESTIONS = [5, 10, 20];
-
-# Langues d'interface proposées
-const SUPPORTED_UI_LOCALES = ["fr", "en", "cn", "jp", "es", "de", "kr"];
-
 #
 var ouverture_fiche: String = "";
 var ouverture_fiche_readonly: bool = true;
@@ -116,101 +94,16 @@ func _ready() -> void:
 
 # Charge les traductions depuis les ressources importées, avec repli sur le CSV brut.
 func _load_translations() -> void:
-	var loaded_translation: bool = false;
-	for path in TRANSLATION_RESOURCES:
-		if ResourceLoader.exists(path):
-			var resource: Resource = load(path);
-			if resource is Translation:
-				TranslationServer.add_translation(resource);
-				loaded_translation = true;
-	if loaded_translation:
-		return;
-	#
-	# Repli : lecture directe du CSV (éditeur, builds incluant le fichier brut).
-	var f: FileAccess = FileAccess.open(TRANSLATIONS_PATH, FileAccess.READ);
-	if f == null:
-		push_error("Global: impossible de lire " + TRANSLATIONS_PATH);
-		return;
-	#
-	var header: PackedStringArray = f.get_csv_line();
-	if header.size() < 2:
-		f.close();
-		return;
-	#
-	var translations: Array[Translation] = [];
-	for i in range(1, header.size()):
-		var t: Translation = Translation.new();
-		t.locale = header[i];
-		translations.append(t);
-	#
-	while not f.eof_reached():
-		var line: PackedStringArray = f.get_csv_line();
-		if line.size() < 2:
-			continue;
-		var key: String = line[0];
-		for i in range(1, mini(line.size(), header.size())):
-			translations[i - 1].add_message(key, line[i]);
-	f.close();
-	#
-	for t in translations:
-		TranslationServer.add_translation(t);
+	I18nLib.load_translations();
 
 # Charge les préférences utilisateur (langues, options de quiz)
 func _load_settings() -> void:
-	if not FileAccess.file_exists(SETTINGS_PATH):
-		return;
-	#
-	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(SETTINGS_PATH));
-	if typeof(parsed) != TYPE_DICTIONARY:
-		return;
-	#
-	var src: String = str(parsed.get("lang_src", current_lang_src));
-	var dst: String = str(parsed.get("lang_dst", current_lang_dst));
-	if src in LANGUAGES_NAMES:
-		current_lang_src = src;
-	if dst in LANGUAGES_NAMES and dst != current_lang_src:
-		current_lang_dst = dst;
-	#
-	# On s'assure que les deux langues restent différentes.
-	if current_lang_src == current_lang_dst:
-		for lang in LANGUAGES_NAMES.keys():
-			if lang != current_lang_src:
-				current_lang_dst = lang;
-				break;
-	#
-	var locale: String = str(parsed.get("ui_locale", ui_locale));
-	if locale in SUPPORTED_UI_LOCALES:
-		ui_locale = locale;
-	#
-	quiz_sens = clampi(int(parsed.get("quiz_sens", quiz_sens)), QUIZ_SENS_DST_SRC, QUIZ_SENS_BOTH);
-	quiz_type = clampi(int(parsed.get("quiz_type", quiz_type)), QUIZ_TYPE_CARTES, QUIZ_TYPE_INPUT);
-	var nb_questions: int = int(parsed.get("quiz_tot_questions", quiz_tot_questions));
-	if nb_questions in VALID_QUIZ_TOT_QUESTIONS:
-		quiz_tot_questions = nb_questions;
+	SettingsLib.load_settings();
 
 # Enregistre les préférences utilisateur
 func save_settings() -> void:
-	var data: Dictionary = {
-		"lang_src": current_lang_src,
-		"lang_dst": current_lang_dst,
-		"ui_locale": ui_locale,
-		"quiz_sens": quiz_sens,
-		"quiz_type": quiz_type,
-		"quiz_tot_questions": quiz_tot_questions,
-	};
-	#
-	var f: FileAccess = FileAccess.open(SETTINGS_PATH, FileAccess.WRITE);
-	if f == null:
-		push_error("Global: impossible d'écrire " + SETTINGS_PATH);
-		return;
-	#
-	f.store_string(JSON.stringify(data, "\t"));
-	f.close();
+	SettingsLib.save_settings();
 
 # Change la langue de l'interface et enregistre le choix
 func set_ui_locale(locale: String) -> void:
-	if not locale in SUPPORTED_UI_LOCALES:
-		return;
-	ui_locale = locale;
-	TranslationServer.set_locale(locale);
-	save_settings();
+	SettingsLib.set_app_lang(locale);
