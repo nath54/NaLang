@@ -16,7 +16,7 @@ func _on_bt_quitter_pressed() -> void:
 
 
 func _on_bt_parametres_pressed() -> void:
-	pass # Replace with function body.
+	get_tree().change_scene_to_file("res://pages/menu_principal/Parametres/MainSettings.tscn");
 
 
 func _on_bt_notions_importantes_pressed() -> void:

@@ -80,7 +80,8 @@ texture = ExtResource("1_sqbaa")
 expand_mode = 5
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer"]
+[node name="BackLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
@@ -89,6 +90,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Titre" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
 text = "Paramètres"
@@ -102,6 +104,73 @@ layout_mode = 2
 [node name="HSeparator3" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
+
+[node name="SettingsForm" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="LabelUiLocale" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Langue de l'application :"
+
+[node name="OptUiLocale" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="LabelTheme" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Thème de l'application :"
+
+[node name="OptTheme" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="HSeparatorData" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm"]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+
+[node name="LabelData" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Données utilisateur"
+horizontal_alignment = 1
+
+[node name="DataButtons" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm"]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="Bt_Export" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/DataButtons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 40)
+layout_mode = 2
+text = "Exporter les données"
+
+[node name="Bt_Import" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/DataButtons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 40)
+layout_mode = 2
+text = "Importer les données"
+
+[node name="Bt_Reset" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(220, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Réinitialiser les données"
+
+[node name="StatusLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+horizontal_alignment = 1
+autowrap_mode = 2
 
 [node name="CenterContainer" type="CenterContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
 layout_mode = 2
@@ -133,7 +202,8 @@ texture = ExtResource("3_1qnaw")
 expand_mode = 5
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/CenterContainer/Bt_Save/MarginContainer/VBoxContainer"]
+[node name="SaveLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/CenterContainer/Bt_Save/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
@@ -141,5 +211,45 @@ text = "Enregistrer"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="ConfirmReset" type="ConfirmationDialog" parent="."]
+unique_name_in_owner = true
+title = "Réinitialiser les données"
+dialog_text = "Réinitialiser toutes les données utilisateur ? Cette action est irréversible."
+ok_button_text = "Confirmer"
+cancel_button_text = "Annuler"
+size = Vector2i(440, 200)
+min_size = Vector2i(360, 160)
+initial_position = 2
+
+[node name="ConfirmImport" type="ConfirmationDialog" parent="."]
+unique_name_in_owner = true
+title = "Importer les données"
+dialog_text = "Importer ce fichier ? Les données utilisateur actuelles seront remplacées."
+ok_button_text = "Confirmer"
+cancel_button_text = "Annuler"
+size = Vector2i(440, 200)
+min_size = Vector2i(360, 160)
+initial_position = 2
+
+[node name="ExportDialog" type="FileDialog" parent="."]
+unique_name_in_owner = true
+title = "Exporter les données"
+size = Vector2i(700, 500)
+file_mode = 4
+access = 2
+filters = PackedStringArray("*.zip ; Fichier ZIP")
+current_file = "NaLang-backup.zip"
+
+[node name="ImportDialog" type="FileDialog" parent="."]
+unique_name_in_owner = true
+title = "Importer les données"
+size = Vector2i(700, 500)
+file_mode = 0
+access = 2
+filters = PackedStringArray("*.zip ; Fichier ZIP")
+
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour" to="." method="_on_bt_retour_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/CenterContainer/Bt_Save" to="." method="_on_bt_save_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/DataButtons/Bt_Export" to="." method="_on_bt_export_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/DataButtons/Bt_Import" to="." method="_on_bt_import_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/Bt_Reset" to="." method="_on_bt_reset_pressed"]

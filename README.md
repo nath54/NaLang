@@ -106,7 +106,8 @@ global/                 Autoloads and domain modules
   Global.gd             Shared state and constants (settings/i18n facade)
   Lib.gd                Compatibility facade for the domain modules
   modules/              FileLib, FicheLib, DiscussionLib, CurriculumLib,
-                        MasteryLib, QuizLib, TextLib, I18nLib, SettingsLib
+                        MasteryLib, QuizLib, TextLib, I18nLib, SettingsLib,
+                        BackupLib
   Tracking.gd           Answer history, derived state, scoring config
   CourseProgress.gd     Lesson unlock and mastery state
 pages/                  UI scenes and scripts
@@ -129,7 +130,7 @@ data/
   verify_errors.py      BBCode tag validator
 res/
   AppTheme.tres         Light app theme + reusable type variations
-  DarkAppTheme.tres     Alternate theme with the same variation names
+  DarkAppTheme.tres     Dark theme with the same variation names
   Theme/                Shared StyleBox resources
   i18n/ui.csv           UI translations (French source strings → English)
   Flags/, icons/        Language flags and icons
@@ -202,9 +203,27 @@ Any new theme must define the same variation names to switch cleanly at runtime.
 
 `global/modules/SettingsLib.gd` owns `user://settings.json` and exposes
 `check_setting(key, value?)`, `get_setting(key)` and `set_setting(key, value)` for
-`lang_src`, `lang_dst` and `ui_locale` (plus `get_*` / `set_*` convenience helpers).
-`reset_user_data_and_quit()` removes `settings.json`, `custom_fiches/` and `tracking/`,
-restores the default settings and quits the app.
+`lang_src`, `lang_dst`, `ui_locale` and `ui_theme` (plus `get_*` / `set_*` convenience
+helpers). `reset_user_data_and_quit()` removes `settings.json`, `custom_fiches/` and
+`tracking/`, restores the default settings and quits the app. The settings page also
+exposes the interface language and theme selectors; changes are persisted immediately
+and the theme is applied to the scene-tree root.
+
+### User data backup
+
+The settings page can export/import `user://settings.json`, `user://custom_fiches/` and
+`user://tracking/` as a ZIP archive:
+
+```
+NaLangBackup/
+  manifest.json
+  settings.json
+  custom_fiches/...
+  tracking/...
+```
+
+`global/modules/BackupLib.gd` writes the manifest, validates paths on import, replaces
+the current user data and reloads settings, translations and the theme.
 
 ## Progress tracking
 

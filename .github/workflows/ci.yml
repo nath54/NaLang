@@ -47,6 +47,7 @@ jobs:
             godot --headless --editor --quit-after 5000 --path . || true
             ls .godot/imported/Merriweather-Regular.ttf-*.fontdata >/dev/null 2>&1 || continue
             grep -q "SettingsLib" .godot/global_script_class_cache.cfg || continue
+            grep -q "BackupLib" .godot/global_script_class_cache.cfg || continue
             break
           done
           test -n "$(ls .godot/imported 2>/dev/null)"

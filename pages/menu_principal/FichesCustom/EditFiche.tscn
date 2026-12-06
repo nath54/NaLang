@@ -235,7 +235,7 @@ layout_mode = 2
 
 [node name="SyntaxHint" type="Label" parent="CenterContainer/Container/Form"]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.25, 0.25, 0.25, 1)
+theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
 theme_override_font_sizes/font_size = 14
 text = "Plusieurs mots / expressions : séparez-les par « ; » (exemple : bonjour ; salut)."
 horizontal_alignment = 1
@@ -260,7 +260,7 @@ text = "Ajouter un mot"
 [node name="Error" type="Label" parent="CenterContainer/Container"]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_colors/font_color = Color(1, 0.25, 0.25, 1)
+theme_override_colors/font_color = Color(0.9, 0.3, 0.3, 1)
 horizontal_alignment = 1
 autowrap_mode = 2
 

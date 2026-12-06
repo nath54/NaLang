@@ -67,6 +67,9 @@ var current_lang_dst: String = "es";
 # Langue de l'interface (fr / en / cn / jp / es / de / kr)
 var ui_locale: String = "fr";
 
+# Thème de l'interface ("light" / "dark")
+var ui_theme: String = "light";
+
 #
 var rng: RandomNumberGenerator = RandomNumberGenerator.new();
 

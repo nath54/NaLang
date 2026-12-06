@@ -86,11 +86,15 @@ func _default_config() -> Dictionary:
 func _load_config() -> void:
 	var defaults: Dictionary = _default_config()
 	if FileAccess.file_exists(CONFIG_PATH):
-		var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(CONFIG_PATH))
-		if typeof(parsed) == TYPE_DICTIONARY:
-			config = _merge_dicts(defaults, parsed)
-		else:
+		var txt: String = FileAccess.get_file_as_string(CONFIG_PATH)
+		if txt.strip_edges().is_empty():
 			config = defaults
+		else:
+			var parsed: Variant = JSON.parse_string(txt)
+			if typeof(parsed) == TYPE_DICTIONARY:
+				config = _merge_dicts(defaults, parsed)
+			else:
+				config = defaults
 	else:
 		config = defaults
 	# On réécrit le fichier fusionné pour que les nouvelles clés apparaissent.
@@ -224,14 +228,18 @@ func _load_state(sheet_id: String, src: String, dst: String) -> Dictionary:
 	}
 
 	if FileAccess.file_exists(path):
-		var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
-		if typeof(parsed) == TYPE_DICTIONARY:
-			state = parsed
-			if not state.has("items") or typeof(state["items"]) != TYPE_DICTIONARY:
-				state["items"] = {}
-			state["sheet"] = sheet_id
-			state["src"] = src
-			state["dst"] = dst
+		var txt: String = FileAccess.get_file_as_string(path)
+		if txt.strip_edges().is_empty():
+			pass
+		else:
+			var parsed: Variant = JSON.parse_string(txt)
+			if typeof(parsed) == TYPE_DICTIONARY:
+				state = parsed
+				if not state.has("items") or typeof(state["items"]) != TYPE_DICTIONARY:
+					state["items"] = {}
+				state["sheet"] = sheet_id
+				state["src"] = src
+				state["dst"] = dst
 	elif FileAccess.file_exists(_history_path(sheet_id)):
 		# Fichier d'état manquant (crash, première version) : on le reconstruit.
 		rebuild_state(sheet_id, src, dst)

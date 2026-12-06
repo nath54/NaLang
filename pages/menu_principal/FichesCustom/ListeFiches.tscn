@@ -140,7 +140,7 @@ popup/item_1/id = 1
 [node name="HintLabel" type="Label" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer"]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_colors/font_color = Color(0.35, 0.35, 0.35, 1)
+theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
 theme_override_font_sizes/font_size = 14
 text = "Entraînez-vous sur une fiche dans Quiz pour améliorer sa maîtrise."
 horizontal_alignment = 1

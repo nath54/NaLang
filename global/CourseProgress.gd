@@ -96,12 +96,14 @@ func _load_unlocks(src: String, dst: String) -> Dictionary:
 	var result: Dictionary = {}
 	var path: String = _unlocks_path(src, dst)
 	if FileAccess.file_exists(path):
-		var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
-		if typeof(parsed) == TYPE_DICTIONARY:
-			var raw: Variant = parsed.get("unlocked", [])
-			if typeof(raw) == TYPE_ARRAY:
-				for lesson_id in raw:
-					result[str(lesson_id)] = true
+		var txt: String = FileAccess.get_file_as_string(path)
+		if not txt.strip_edges().is_empty():
+			var parsed: Variant = JSON.parse_string(txt)
+			if typeof(parsed) == TYPE_DICTIONARY:
+				var raw: Variant = parsed.get("unlocked", [])
+				if typeof(raw) == TYPE_ARRAY:
+					for lesson_id in raw:
+						result[str(lesson_id)] = true
 	_unlocked[key] = result
 	return result
 
@@ -170,14 +172,18 @@ func _load_state(lesson_id: String, src: String, dst: String) -> Dictionary:
 	var state: Dictionary = _new_state(lesson_id, src, dst)
 
 	if FileAccess.file_exists(path):
-		var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
-		if typeof(parsed) == TYPE_DICTIONARY:
-			state = parsed
-			if typeof(state.get("subtopics")) != TYPE_DICTIONARY:
-				state["subtopics"] = {}
-			state["lesson"] = lesson_id
-			state["src"] = src
-			state["dst"] = dst
+		var txt: String = FileAccess.get_file_as_string(path)
+		if txt.strip_edges().is_empty():
+			pass
+		else:
+			var parsed: Variant = JSON.parse_string(txt)
+			if typeof(parsed) == TYPE_DICTIONARY:
+				state = parsed
+				if typeof(state.get("subtopics")) != TYPE_DICTIONARY:
+					state["subtopics"] = {}
+				state["lesson"] = lesson_id
+				state["src"] = src
+				state["dst"] = dst
 	elif FileAccess.file_exists(_history_path(lesson_id, src, dst)):
 		rebuild_state(lesson_id, src, dst)
 		return _states[key]

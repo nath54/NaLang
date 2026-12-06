@@ -248,7 +248,7 @@ Objectif : éviter les régressions sur le quiz, le tracking et les outils Pytho
       ```
 
 **Critère d'acceptation** : la CI passe sur `main`, et les tests couvrent le calcul du score
-du quiz et la reconstruction du tracking. *(Vérifié localement : 20 tests GDScript / 240
+du quiz et la reconstruction du tracking. *(Vérifié localement : 22 tests GDScript / 272
 assertions, 92 tests pytest, `gdlint` sans erreur.)*
 
 ### 2.3 P1 — Localiser l'interface
@@ -389,6 +389,10 @@ et une montée de version ne casse pas les données existantes.
       (`CardButton`, `WhiteCard`, `WordChip`, `PurpleCard`, `PurpleCardPanel`, `ListRow`,
       `DiscussionBubble`, `CoursePanel`, `PopupCard`, `SelectionPanel`) définies dans
       `AppTheme.tres` et `DarkAppTheme.tres`. Les styles très proches ont été fusionnés.
+- [x] Page Paramètres : sélecteur de langue d'interface, sélecteur de thème, export/import
+      ZIP des données utilisateur et réinitialisation complète sous confirmation.
+- [x] `DarkAppTheme.tres` : palette sombre réelle (fond, panneaux, boutons, champs,
+      séparateurs, barres de défilement) et mêmes variations que le thème clair.
 - [ ] Extraire l'état du quiz de `Global` vers une classe dédiée (`QuizSession`).
 - [ ] Remplacer les dictionnaires à clés String par des `Resource` typées pour les fiches
       et les éléments (ou au minimum des `class_name`).
@@ -458,8 +462,6 @@ fonctionnent, et le navigateur de cours affiche le contenu `data/cours/<src>_<ds
 - [ ] Prononciation audio / TTS.
 - [ ] Objectifs quotidiens et rappels.
 - [ ] Accessibilité : taille de police, contraste, navigation clavier.
-- [ ] Mode sombre (le thème `DarkAppTheme.tres` définit les mêmes variations mais reste clair ; à retravailler et à brancher dans les paramètres).
-- [ ] Sauvegarde / restauration des données utilisateur.
 
 ---
 

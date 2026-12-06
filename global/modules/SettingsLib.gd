@@ -9,19 +9,28 @@ const SETTINGS_PATH: String = "user://settings.json";
 
 const VALID_QUIZ_TOT_QUESTIONS = [5, 10, 20];
 const SUPPORTED_UI_LOCALES = ["fr", "en", "cn", "jp", "es", "de", "kr"];
+const SUPPORTED_UI_THEMES: Array[String] = ["light", "dark"];
+const THEME_PATHS: Dictionary = {
+	"light": "res://res/AppTheme.tres",
+	"dark": "res://res/DarkAppTheme.tres",
+};
 
-const SETTING_KEYS: Array[String] = ["lang_src", "lang_dst", "ui_locale"];
+const SETTING_KEYS: Array[String] = ["lang_src", "lang_dst", "ui_locale", "ui_theme"];
 
 const DEFAULT_SRC_LANG: String = "fr";
 const DEFAULT_DST_LANG: String = "es";
 const DEFAULT_UI_LOCALE: String = "fr";
+const DEFAULT_UI_THEME: String = "light";
 
 # Charge les préférences utilisateur (langues, options de quiz)
 static func load_settings() -> void:
 	if not FileAccess.file_exists(SettingsLib.SETTINGS_PATH):
 		return;
 	#
-	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(SettingsLib.SETTINGS_PATH));
+	var txt: String = FileAccess.get_file_as_string(SettingsLib.SETTINGS_PATH);
+	if txt.strip_edges().is_empty():
+		return;
+	var parsed: Variant = JSON.parse_string(txt);
 	if typeof(parsed) != TYPE_DICTIONARY:
 		return;
 	#
@@ -43,6 +52,11 @@ static func load_settings() -> void:
 	if locale in SettingsLib.SUPPORTED_UI_LOCALES:
 		Global.ui_locale = locale;
 	#
+	var theme_name: String = str(parsed.get("ui_theme", Global.ui_theme));
+	if theme_name in SettingsLib.SUPPORTED_UI_THEMES:
+		Global.ui_theme = theme_name;
+	SettingsLib.apply_ui_theme();
+	#
 	Global.quiz_sens = clampi(
 		int(parsed.get("quiz_sens", Global.quiz_sens)),
 		Global.QUIZ_SENS_DST_SRC,
@@ -63,6 +77,7 @@ static func save_settings() -> void:
 		"lang_src": Global.current_lang_src,
 		"lang_dst": Global.current_lang_dst,
 		"ui_locale": Global.ui_locale,
+		"ui_theme": Global.ui_theme,
 		"quiz_sens": Global.quiz_sens,
 		"quiz_type": Global.quiz_type,
 		"quiz_tot_questions": Global.quiz_tot_questions,
@@ -88,6 +103,8 @@ static func check_setting(key: String, value: Variant = null) -> bool:
 			return str(candidate) in Global.LANGUAGES_NAMES;
 		"ui_locale":
 			return str(candidate) in SettingsLib.SUPPORTED_UI_LOCALES;
+		"ui_theme":
+			return str(candidate) in SettingsLib.SUPPORTED_UI_THEMES;
 	return false;
 
 # Retourne la valeur courante d'un réglage.
@@ -99,6 +116,8 @@ static func get_setting(key: String) -> Variant:
 			return Global.current_lang_dst;
 		"ui_locale":
 			return Global.ui_locale;
+		"ui_theme":
+			return Global.ui_theme;
 	return null;
 
 # Modifie un réglage, le valide et l'enregistre.
@@ -106,19 +125,22 @@ static func set_setting(key: String, value: Variant) -> bool:
 	if value == null or not SettingsLib.check_setting(key, value):
 		return false;
 	#
-	var lang: String = str(value);
+	var value_str: String = str(value);
 	match key:
 		"lang_src":
-			if lang == Global.current_lang_dst:
+			if value_str == Global.current_lang_dst:
 				return false;
-			Global.current_lang_src = lang;
+			Global.current_lang_src = value_str;
 		"lang_dst":
-			if lang == Global.current_lang_src:
+			if value_str == Global.current_lang_src:
 				return false;
-			Global.current_lang_dst = lang;
+			Global.current_lang_dst = value_str;
 		"ui_locale":
-			Global.ui_locale = lang;
-			TranslationServer.set_locale(lang);
+			Global.ui_locale = value_str;
+			TranslationServer.set_locale(value_str);
+		"ui_theme":
+			Global.ui_theme = value_str;
+			SettingsLib.apply_ui_theme();
 	#
 	SettingsLib.save_settings();
 	return true;
@@ -141,6 +163,23 @@ static func set_dst_lang(lang: String) -> bool:
 static func set_app_lang(locale: String) -> bool:
 	return SettingsLib.set_setting("ui_locale", locale);
 
+static func get_ui_theme() -> String:
+	return Global.ui_theme;
+
+static func set_ui_theme(theme_name: String) -> bool:
+	return SettingsLib.set_setting("ui_theme", theme_name);
+
+# Applique le thème courant à la racine de l'arbre de scène.
+static func apply_ui_theme() -> void:
+	if Global.get_tree() == null:
+		return;
+	#
+	var fallback: String = SettingsLib.THEME_PATHS[SettingsLib.DEFAULT_UI_THEME];
+	var path: String = str(SettingsLib.THEME_PATHS.get(Global.ui_theme, fallback));
+	var theme: Theme = load(path);
+	if theme != null:
+		Global.get_tree().root.theme = theme;
+
 # Supprime les données utilisateur (réglages, fiches personnalisées, suivi),
 # remet les réglages par défaut en mémoire et quitte l'application.
 static func reset_user_data_and_quit() -> void:
@@ -151,7 +190,9 @@ static func reset_user_data_and_quit() -> void:
 	Global.current_lang_src = SettingsLib.DEFAULT_SRC_LANG;
 	Global.current_lang_dst = SettingsLib.DEFAULT_DST_LANG;
 	Global.ui_locale = SettingsLib.DEFAULT_UI_LOCALE;
+	Global.ui_theme = SettingsLib.DEFAULT_UI_THEME;
 	TranslationServer.set_locale(Global.ui_locale);
+	SettingsLib.apply_ui_theme();
 	Global.loaded_fiches.clear();
 	Global.loaded_discussions.clear();
 	Global.fiches_uses.clear();

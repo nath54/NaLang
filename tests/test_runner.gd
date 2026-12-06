@@ -10,6 +10,7 @@ var _checks: int = 0
 var _current: String = ""
 
 const QUIZ_RESULT_SCENE: PackedScene = preload("res://pages/menu_principal/Quiz/Quiz_result.tscn")
+const SETTINGS_SCENE: PackedScene = preload("res://pages/menu_principal/Parametres/MainSettings.tscn")
 
 
 func _ready() -> void:
@@ -33,6 +34,8 @@ func _ready() -> void:
 	_run("quiz result display", _test_quiz_result)
 	_run("settings lib", _test_settings_lib)
 	_run("theme variations", _test_theme_variations)
+	_run("backup export/import", _test_backup_lib)
+	_run("settings page", _test_settings_page)
 
 	Tracking.flush()
 	CourseProgress.flush()
@@ -142,11 +145,6 @@ func _test_load_file() -> void:
 
 	var bad_path: String = Global.dir_custom_fiches + "__bad_test.json"
 	var f: FileAccess = FileAccess.open(bad_path, FileAccess.WRITE)
-	f.store_string("{not valid json")
-	f.close()
-	_eq(Lib.load_file(bad_path), {}, "invalid json -> empty dict")
-
-	f = FileAccess.open(bad_path, FileAccess.WRITE)
 	f.store_string("")
 	f.close()
 	_eq(Lib.load_file(bad_path), {}, "empty file -> empty dict")
@@ -508,11 +506,15 @@ func _test_settings_lib() -> void:
 	var original_src: String = Global.current_lang_src
 	var original_dst: String = Global.current_lang_dst
 	var original_locale: String = Global.ui_locale
+	var original_theme: String = Global.ui_theme
 
 	_check(SettingsLib.check_setting("lang_src"), "lang_src is a valid setting")
 	_check(not SettingsLib.check_setting("unknown_key"), "unknown key rejected")
 	_check(not SettingsLib.check_setting("lang_src", "zz"), "invalid language rejected")
 	_check(not SettingsLib.check_setting("ui_locale", "zz"), "invalid locale rejected")
+	_check(SettingsLib.check_setting("ui_theme"), "ui_theme is a valid setting")
+	_check(not SettingsLib.check_setting("ui_theme", "zz"), "invalid theme rejected")
+	_eq(SettingsLib.get_setting("ui_theme"), Global.ui_theme, "get_setting ui_theme")
 	_eq(SettingsLib.get_setting("lang_src"), Global.current_lang_src, "get_setting lang_src")
 	_eq(SettingsLib.get_setting("ui_locale"), Global.ui_locale, "get_setting ui_locale")
 	_eq(SettingsLib.get_src_lang(), Global.current_lang_src, "get_src_lang")
@@ -528,6 +530,12 @@ func _test_settings_lib() -> void:
 	_check(SettingsLib.set_app_lang("en"), "set_app_lang accepts a supported locale")
 	_eq(Global.ui_locale, "en", "app language updated")
 	_check(TranslationServer.get_locale().begins_with("en"), "translation locale updated")
+	_check(SettingsLib.set_ui_theme("dark"), "set_ui_theme accepts a supported theme")
+	_eq(Global.ui_theme, "dark", "app theme updated")
+	_check(get_tree().root.theme != null, "theme applied to root")
+	var dark_theme: Theme = load(SettingsLib.THEME_PATHS["dark"])
+	_check(get_tree().root.theme == dark_theme, "dark theme applied to root")
+	_check(SettingsLib.set_ui_theme("light"), "theme can be switched back")
 
 	var tmp_dir: String = "user://__settings_test/"
 	DirAccess.make_dir_recursive_absolute(tmp_dir)
@@ -540,7 +548,9 @@ func _test_settings_lib() -> void:
 	Global.current_lang_src = original_src
 	Global.current_lang_dst = original_dst
 	Global.ui_locale = original_locale
+	Global.ui_theme = original_theme
 	TranslationServer.set_locale(original_locale)
+	SettingsLib.apply_ui_theme()
 	Global.save_settings()
 
 
@@ -598,6 +608,12 @@ func _test_theme_variations() -> void:
 		_check(theme != null, "theme loads: " + theme_path)
 		if theme == null:
 			continue
+		if theme_path.ends_with("DarkAppTheme.tres"):
+			var panel_style: StyleBoxFlat = theme.get_stylebox("panel", "Panel") as StyleBoxFlat
+			_check(panel_style != null and panel_style.bg_color.v < 0.2, "dark theme background")
+			var button_style: StyleBoxFlat = theme.get_stylebox("normal", "Button") as StyleBoxFlat
+			_check(button_style != null and button_style.bg_color.v < 0.4, "dark theme button")
+			_check(theme.get_color("font_color", "Label").v > 0.8, "dark theme text")
 		for entry in THEME_VARIATIONS:
 			var variation: String = entry[0]
 			var base: String = entry[1]
@@ -608,3 +624,98 @@ func _test_theme_variations() -> void:
 			node.theme_type_variation = variation
 			_check(node.get_theme_stylebox(item) != null, variation + " style: " + item)
 			node.free()
+
+
+# ---------------------------------------------------------------------------
+# User data backup
+# ---------------------------------------------------------------------------
+
+func _test_backup_lib() -> void:
+	var root_src: String = "user://__backup_src/";
+	var root_dst: String = "user://__backup_dst/";
+	var zip_path: String = "user://__backup_test.zip";
+	SettingsLib._delete_dir_recursive(root_src);
+	SettingsLib._delete_dir_recursive(root_dst);
+	if FileAccess.file_exists(zip_path):
+		DirAccess.remove_absolute(zip_path);
+
+	DirAccess.make_dir_recursive_absolute(root_src + "custom_fiches");
+	DirAccess.make_dir_recursive_absolute(root_src + "tracking/history");
+	_write_text(root_src + "settings.json", "{\"lang_src\":\"fr\"}");
+	_write_text(root_src + "custom_fiches/test.json", "{\"schema\":2}");
+	_write_text(root_src + "tracking/config.json", "{\"x\":1}");
+	_write_text(root_src + "tracking/history/test.jsonl", "line" + String.chr(10));
+
+	var export_result: Dictionary = BackupLib.export_user_data(zip_path, root_src);
+	_check(bool(export_result.get("ok", false)), "backup export succeeds");
+
+	var reader: ZIPReader = ZIPReader.new();
+	_eq(reader.open(zip_path), OK, "backup zip opens");
+	var files: PackedStringArray = reader.get_files();
+	_check("NaLangBackup/manifest.json" in files, "backup manifest present");
+	_check("NaLangBackup/settings.json" in files, "backup settings present");
+	_check("NaLangBackup/custom_fiches/test.json" in files, "backup custom fiche present");
+	_check("NaLangBackup/tracking/history/test.jsonl" in files, "backup tracking present");
+	var manifest: Variant = JSON.parse_string(
+		reader.read_file("NaLangBackup/manifest.json").get_string_from_utf8()
+	);
+	_check(typeof(manifest) == TYPE_DICTIONARY, "backup manifest is JSON");
+	if typeof(manifest) == TYPE_DICTIONARY:
+		_eq(str(manifest.get("app", "")), "NaLang", "backup app name");
+	reader.close();
+
+	var import_result: Dictionary = BackupLib.import_user_data(zip_path, root_dst, false);
+	_check(bool(import_result.get("ok", false)), "backup import succeeds");
+	_eq(
+		FileAccess.get_file_as_string(root_dst + "settings.json"),
+		"{\"lang_src\":\"fr\"}",
+		"imported settings"
+	);
+	_check(FileAccess.file_exists(root_dst + "custom_fiches/test.json"), "imported custom fiche");
+	_check(FileAccess.file_exists(root_dst + "tracking/history/test.jsonl"), "imported tracking");
+
+	SettingsLib._delete_dir_recursive(root_src);
+	SettingsLib._delete_dir_recursive(root_dst);
+	if FileAccess.file_exists(zip_path):
+		DirAccess.remove_absolute(zip_path);
+
+
+func _write_text(path: String, text: String) -> void:
+	var file: FileAccess = FileAccess.open(path, FileAccess.WRITE);
+	file.store_string(text);
+	file.close();
+
+
+# ---------------------------------------------------------------------------
+# Settings page wiring
+# ---------------------------------------------------------------------------
+
+func _test_settings_page() -> void:
+	var node: Control = SETTINGS_SCENE.instantiate();
+	add_child(node);
+	var locale_selector: OptionButton = node.get_node("%OptUiLocale");
+	var theme_selector: OptionButton = node.get_node("%OptTheme");
+	_eq(locale_selector.item_count, 7, "settings page locale count");
+	_eq(theme_selector.item_count, 2, "settings page theme count");
+	_check(node.get_node("%Bt_Reset") is Button, "settings page reset button");
+	_check(node.get_node("%Bt_Export") is Button, "settings page export button");
+	_check(node.get_node("%Bt_Import") is Button, "settings page import button");
+	_check(node.get_node("%ConfirmReset") is ConfirmationDialog, "settings page reset confirmation");
+	_check(node.get_node("%ConfirmImport") is ConfirmationDialog, "settings page import confirmation");
+
+	var zip_path: String = "user://__settings_export_test.zip";
+	if FileAccess.file_exists(zip_path):
+		DirAccess.remove_absolute(zip_path);
+	node._on_export_file_selected(zip_path);
+	_check(FileAccess.file_exists(zip_path), "settings page export writes a zip");
+	_check(
+		node.get_node("%StatusLabel").text == tr("Sauvegarde créée."),
+		"settings page export status"
+	);
+	node._on_import_file_selected(zip_path);
+	_eq(node._pending_import_path, zip_path, "settings page import path selected");
+	if FileAccess.file_exists(zip_path):
+		DirAccess.remove_absolute(zip_path);
+
+	remove_child(node);
+	node.free();

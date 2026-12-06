@@ -28,7 +28,7 @@ static func load_text_file(path: String) -> String:
 
 static func load_file(path: String) -> Dictionary:
 	var txt: String = FileAccess.get_file_as_string(path);
-	if txt.is_empty():
+	if txt.strip_edges().is_empty():
 		return {};
 	#
 	var data: Variant = JSON.parse_string(txt);
