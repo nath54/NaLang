@@ -484,6 +484,9 @@ gdformat global pages
 python tools/migrate_fiches.py
 python tools/compute_importance.py --dry-run
 cd data && python verify_errors.py
+
+# Exporter toutes les plateformes et générer les sommes SHA-256
+python tools/export_all.py --godot "D:/path/to/Godot_v4.2-stable_win64_console.exe"
 ```
 
 ---

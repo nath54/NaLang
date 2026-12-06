@@ -9,8 +9,9 @@
 
 GODOT ?= godot
 PYTHON ?= python
+VERSION := $(shell sed -n 's/^config\/version="\(.*\)"//p' project.godot)
 
-.PHONY: check lint python-test data smoke import
+.PHONY: check lint python-test data smoke import exports
 
 check: lint python-test data smoke
 
@@ -32,3 +33,6 @@ smoke:
 	# `--quit` exits with status 1 in headless mode, so it is informational.
 	-$(GODOT) --headless --path . --quit
 	$(GODOT) --headless --path . res://tests/test_runner.tscn
+
+exports:
+	$(PYTHON) tools/export_all.py --godot "$(GODOT)"

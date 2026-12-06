@@ -256,6 +256,9 @@ python tools/compute_importance.py --dry-run
 
 # Validate BBCode tags in generated courses
 python data/verify_errors.py
+
+# Export every preset and write build/SHA256SUMS-<version>.txt
+python tools/export_all.py --godot "D:/path/to/Godot_v4.2-stable_win64_console.exe"
 ```
 
 ## Localization
@@ -270,8 +273,9 @@ python data/verify_errors.py
   `Global.SUPPORTED_UI_LOCALES`, and add it to the selector in the language settings screen.
 - Make sure `res/i18n/ui.csv` is included in export presets (the default "Export all
   resources" mode includes it).
-- Dynamic strings in scripts are wrapped with `tr()`; static scene text is auto-translated by
-  Godot's `Control` nodes.
+- Dynamic strings in scripts are wrapped with `tr()`.
+- Static scene text (`Label`, `Button`, `RichTextLabel`, placeholder text) is translated by
+  `Global.translate_ui()` when a scene becomes current and whenever the UI locale changes.
 
 ## Contributing
 
