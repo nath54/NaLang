@@ -70,6 +70,9 @@ var ui_locale: String = "fr";
 # Thème de l'interface ("light" / "dark")
 var ui_theme: String = "light";
 
+# Dernière scène dont les textes statiques ont été traduits.
+var _translated_scene: Node = null;
+
 #
 var rng: RandomNumberGenerator = RandomNumberGenerator.new();
 
@@ -94,6 +97,44 @@ func _ready() -> void:
 	_load_settings();
 	_load_translations();
 	TranslationServer.set_locale(ui_locale);
+
+# Traduit les textes statiques quand la scène courante change.
+func _process(_delta: float) -> void:
+	var scene: Node = get_tree().current_scene;
+	if scene != null and scene != _translated_scene:
+		_translated_scene = scene;
+		translate_current_scene();
+
+# Traduit récursivement les Label et Button d'une scène.
+func translate_ui(root: Node = null) -> void:
+	if root == null:
+		root = get_tree().current_scene;
+	if root == null:
+		return;
+	_translate_node(root);
+
+func translate_current_scene() -> void:
+	translate_ui();
+
+func _translate_node(node: Node) -> void:
+	if node is Label:
+		var label: Label = node;
+		label.text = tr(label.text);
+	elif node is Button:
+		var button: Button = node;
+		if not button.text.is_empty():
+			button.text = tr(button.text);
+	elif node is RichTextLabel:
+		var rich_label: RichTextLabel = node;
+		if not rich_label.text.is_empty():
+			rich_label.text = tr(rich_label.text);
+	elif node is LineEdit:
+		var line_edit: LineEdit = node;
+		if not line_edit.placeholder_text.is_empty():
+			line_edit.placeholder_text = tr(line_edit.placeholder_text);
+	#
+	for child in node.get_children():
+		_translate_node(child);
 
 # Charge les traductions depuis les ressources importées, avec repli sur le CSV brut.
 func _load_translations() -> void:

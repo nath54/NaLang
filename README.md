@@ -225,6 +225,13 @@ NaLangBackup/
 `global/modules/BackupLib.gd` writes the manifest, validates paths on import, replaces
 the current user data and reloads settings, translations and the theme.
 
+### UI translations
+
+Static `Label`, `Button`, `RichTextLabel` and placeholder texts authored in `.tscn` files
+are passed through `tr()` when a scene becomes current and whenever the UI locale
+changes. This keeps scene text translated on startup/mobile, where Godot's automatic
+translation is not always triggered.
+
 ## Progress tracking
 
 `global/Tracking.gd` stores data under `user://tracking/`:

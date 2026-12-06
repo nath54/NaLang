@@ -248,7 +248,7 @@ Objectif : éviter les régressions sur le quiz, le tracking et les outils Pytho
       ```
 
 **Critère d'acceptation** : la CI passe sur `main`, et les tests couvrent le calcul du score
-du quiz et la reconstruction du tracking. *(Vérifié localement : 22 tests GDScript / 272
+du quiz et la reconstruction du tracking. *(Vérifié localement : 23 tests GDScript / 279
 assertions, 92 tests pytest, `gdlint` sans erreur.)*
 
 ### 2.3 P1 — Localiser l'interface

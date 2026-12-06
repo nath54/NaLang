@@ -138,6 +138,7 @@ static func set_setting(key: String, value: Variant) -> bool:
 		"ui_locale":
 			Global.ui_locale = value_str;
 			TranslationServer.set_locale(value_str);
+			Global.translate_current_scene();
 		"ui_theme":
 			Global.ui_theme = value_str;
 			SettingsLib.apply_ui_theme();

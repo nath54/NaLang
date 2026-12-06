@@ -11,6 +11,7 @@ var _current: String = ""
 
 const QUIZ_RESULT_SCENE: PackedScene = preload("res://pages/menu_principal/Quiz/Quiz_result.tscn")
 const SETTINGS_SCENE: PackedScene = preload("res://pages/menu_principal/Parametres/MainSettings.tscn")
+const MAIN_MENU_SCENE: PackedScene = preload("res://pages/menu_principal/MainMenu.tscn")
 
 
 func _ready() -> void:
@@ -36,6 +37,7 @@ func _ready() -> void:
 	_run("theme variations", _test_theme_variations)
 	_run("backup export/import", _test_backup_lib)
 	_run("settings page", _test_settings_page)
+	_run("static translations", _test_static_translations)
 
 	Tracking.flush()
 	CourseProgress.flush()
@@ -719,3 +721,38 @@ func _test_settings_page() -> void:
 
 	remove_child(node);
 	node.free();
+
+
+# ---------------------------------------------------------------------------
+# Static UI translations
+# ---------------------------------------------------------------------------
+
+func _test_static_translations() -> void:
+	var original_locale: String = TranslationServer.get_locale();
+	TranslationServer.set_locale("en");
+	var node: Control = MAIN_MENU_SCENE.instantiate();
+	add_child(node);
+	Global.translate_ui(node);
+	var labels: Dictionary = {
+		"CenterContainer/VBoxContainer/GridContainer/Bt_NotionsImportantes/MarginContainer/HBoxContainer/Label": "Lessons",
+		"CenterContainer/VBoxContainer/GridContainer/Bt_Discussions/MarginContainer/HBoxContainer/Label":
+			"Sample discussions",
+		"CenterContainer/VBoxContainer/GridContainer/Bt_FichesCustoms/MarginContainer/HBoxContainer/Label": "Sheets",
+		"CenterContainer/VBoxContainer/HBoxContainer/Bt_Parametres/MarginContainer/VBoxContainer/Label":
+			"Settings",
+		"CenterContainer/VBoxContainer/HBoxContainer/Bt_Quitter/MarginContainer/VBoxContainer/Label":
+			"Quit",
+	}
+	for path in labels.keys():
+		var label: Label = node.get_node(path);
+		_eq(label.text, labels[path], "main menu translation: " + path.get_file());
+	var change_label: Label = node.get_node(
+		"CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/CenterContainer/"
+		+ "Bt_Change_Lang/MarginContainer/VBoxContainer/Label"
+	);
+	_eq(change_label.text, "Change", "main menu change translation");
+	var tagline: RichTextLabel = node.get_node("CenterContainer/VBoxContainer/RichTextLabel");
+	_eq(tagline.text, "Learn new languages more easily!", "main menu tagline translation");
+	remove_child(node);
+	node.free();
+	TranslationServer.set_locale(original_locale);
