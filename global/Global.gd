@@ -70,8 +70,7 @@ var ui_locale: String = "fr";
 # Thème de l'interface ("light" / "dark")
 var ui_theme: String = "light";
 
-# Dernière scène dont les textes statiques ont été traduits.
-var _translated_scene: Node = null;
+
 
 #
 var rng: RandomNumberGenerator = RandomNumberGenerator.new();
@@ -97,13 +96,12 @@ func _ready() -> void:
 	_load_settings();
 	_load_translations();
 	TranslationServer.set_locale(ui_locale);
+	get_tree().node_added.connect(_on_node_added);
 
-# Traduit les textes statiques quand la scène courante change.
-func _process(_delta: float) -> void:
-	var scene: Node = get_tree().current_scene;
-	if scene != null and scene != _translated_scene:
-		_translated_scene = scene;
-		translate_current_scene();
+# Traduit une nouvelle scène dès que sa racine est ajoutée à l'arbre.
+func _on_node_added(node: Node) -> void:
+	if node.get_parent() == get_tree().root:
+		translate_ui.call_deferred(node);
 
 # Traduit récursivement les Label et Button d'une scène.
 func translate_ui(root: Node = null) -> void:
