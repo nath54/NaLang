@@ -44,7 +44,7 @@ layout_mode = 2
 [node name="Titre" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
-text = "Résultats du Quiz"
+text = "Quiz results"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -55,13 +55,13 @@ layout_mode = 2
 [node name="Label_Score" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
 unique_name_in_owner = true
 layout_mode = 2
-text = "Score : 0 / 0"
+text = "Score: 0 / 0"
 horizontal_alignment = 1
 
 [node name="Label_Commentaire" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
 unique_name_in_owner = true
 layout_mode = 2
-text = "C'est bien mais peut mieux faire"
+text = "Good, but could be better"
 horizontal_alignment = 1
 
 [node name="HintLabel" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
@@ -69,7 +69,7 @@ unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
 theme_override_font_sizes/font_size = 14
-text = "Entraînez-vous à nouveau pour améliorer votre maîtrise; les réponses parfaites rapportent un bonus dans les exercices de cours."
+text = "Practice again to improve your mastery; perfect answers earn a bonus in course exercises."
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
@@ -86,12 +86,12 @@ alignment = 1
 [node name="Bt_quit_Quiz" type="Button" parent="ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer"]
 custom_minimum_size = Vector2(175, 40)
 layout_mode = 2
-text = "Arrêter"
+text = "Stop"
 
 [node name="Bt_redo_Quiz" type="Button" parent="ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer"]
 custom_minimum_size = Vector2(175, 40)
 layout_mode = 2
-text = "Recommencer"
+text = "Restart"
 
 [node name="HSeparator3" type="HSeparator" parent="ScrollContainer/CenterContainer/VBoxContainer"]
 custom_minimum_size = Vector2(500, 0)

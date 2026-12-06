@@ -18,12 +18,12 @@ func _ready() -> void:
 	#
 	%OptSens.set_item_text(0, Global.current_lang_src + " -> " + Global.current_lang_dst);
 	%OptSens.set_item_text(1, Global.current_lang_dst + " -> " + Global.current_lang_src);
-	%OptSens.set_item_text(2, tr("les deux sens"));
+	%OptSens.set_item_text(2, tr("both directions"));
 	%OptNbQts.set_item_text(0, tr("5 questions"));
 	%OptNbQts.set_item_text(1, tr("10 questions"));
 	%OptNbQts.set_item_text(2, tr("20 questions"));
-	%OptType.set_item_text(0, tr("cartes"));
-	%OptType.set_item_text(1, tr("écrire le texte"));
+	%OptType.set_item_text(0, tr("cards"));
+	%OptType.set_item_text(1, tr("write the text"));
 	#
 	%OptSens.select(Global.quiz_sens);
 	%OptType.select(Global.quiz_type);
@@ -54,7 +54,7 @@ func ajout_fiche_selection(fiche_path: String) -> void:
 	#
 	var btf: BoutonAjoutFicheQuiz = resbt.instantiate();
 	btf.texte = Lib.get_quiz_source_label(fiche_path);
-	btf.bt_texte = "enlever";
+	btf.bt_texte = "remove";
 	btf.fiche_path = fiche_path;
 	btf.connect("on_ajout", _on_bouton_fiche_deselectionne);
 	%FicheBtSelecContainer.add_child(btf);

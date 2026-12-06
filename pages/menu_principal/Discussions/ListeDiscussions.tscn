@@ -85,14 +85,14 @@ stretch_mode = 5
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Retour"
+text = "Back"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Titre" type="Label" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
-text = "Exemples de discussions"
+text = "Sample discussions"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -101,7 +101,7 @@ unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
 theme_override_font_sizes/font_size = 14
-text = "Lisez le dialogue, puis entraînez son vocabulaire dans Quiz."
+text = "Read the dialogue, then practice its vocabulary in Quiz."
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2

@@ -16,22 +16,22 @@ const TRANSLATION_RESOURCES: Array[String] = [
 ];
 
 static func load_translations() -> void:
-	var loaded_translation: bool = false;
+	# Le CSV est inclus dans tous les exports et produit des Translation simples.
+	# Les .translation importés sont optimisés (OptimizedTranslation), dont la
+	# table de hachage dépend de la plateforme pour les clés non ASCII.
+	var f: FileAccess = FileAccess.open(I18nLib.TRANSLATIONS_PATH, FileAccess.READ);
+	if f != null:
+		_load_csv(f);
+		return;
+	#
+	# Repli : ressources importées si le CSV brut n'est pas disponible.
 	for path in I18nLib.TRANSLATION_RESOURCES:
 		if ResourceLoader.exists(path):
 			var resource: Resource = load(path);
 			if resource is Translation:
 				TranslationServer.add_translation(resource);
-				loaded_translation = true;
-	if loaded_translation:
-		return;
-	#
-	# Repli : lecture directe du CSV (éditeur, builds incluant le fichier brut).
-	var f: FileAccess = FileAccess.open(I18nLib.TRANSLATIONS_PATH, FileAccess.READ);
-	if f == null:
-		push_error("I18nLib: impossible de lire " + I18nLib.TRANSLATIONS_PATH);
-		return;
-	#
+
+static func _load_csv(f: FileAccess) -> void:
 	var header: PackedStringArray = f.get_csv_line();
 	if header.size() < 2:
 		f.close();

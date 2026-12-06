@@ -711,7 +711,7 @@ func _test_settings_page() -> void:
 	node._on_export_file_selected(zip_path);
 	_check(FileAccess.file_exists(zip_path), "settings page export writes a zip");
 	_check(
-		node.get_node("%StatusLabel").text == tr("Sauvegarde créée."),
+		node.get_node("%StatusLabel").text == tr("Backup created."),
 		"settings page export status"
 	);
 	node._on_import_file_selected(zip_path);

@@ -11,7 +11,7 @@ var current_quiz_state: int = 0;
 
 
 func _ready() -> void:
-	%LineEdit.placeholder_text = tr("Votre réponse ici");
+	%LineEdit.placeholder_text = tr("Your answer here");
 
 #
 func init_quiz_turn() -> bool:
@@ -52,7 +52,7 @@ func next_stage_quiz() -> void:
 		var user_input_traited: String = Lib.traite_txt(user_input);
 		var score: float = 0.0;
 		# Affichage de votre réponse
-		%Label_Votre_Reponse.text = tr("Votre réponse était : %s") % [user_input];
+		%Label_Votre_Reponse.text = tr("Your answer was: %s") % [user_input];
 		#
 		var element: Dictionary = Global.quiz_all_elements[Global.current_quiz_element];
 		var words_src: Array = element[Global.current_lang_src];
@@ -75,11 +75,11 @@ func next_stage_quiz() -> void:
 		var to_lang: String = Global.current_lang_dst if ask_src else Global.current_lang_src;
 		var from_txt: String = txt_src if ask_src else txt_dst;
 		var to_txt: String = txt_dst if ask_src else txt_src;
-		%Label_Reponse.text = tr("La traduction de %s (%s) en (%s) est : %s") % [
+		%Label_Reponse.text = tr("The translation of %s (%s) into (%s) is: %s") % [
 			from_txt, from_lang, to_lang, to_txt
 		];
 		# Affichage du score
-		%Label_Score.text = tr("Score : %.1f") % [score];
+		%Label_Score.text = tr("Score: %.1f") % [score];
 		Global.quiz_score += score;
 		Global.current_quiz_done_elements[Global.current_quiz_element] = score;
 		Lib.record_current_quiz_answer(score, "input");
@@ -108,7 +108,7 @@ func init_quiz_display() -> void:
 	var to_lang: String = Global.current_lang_dst if ask_src else Global.current_lang_src;
 	var from_lang: String = Global.current_lang_src if ask_src else Global.current_lang_dst;
 	var question_txt: String = txt_src if ask_src else txt_dst;
-	%Label_Question.text = tr("Veuillez traduire en [%s] : %s (%s)") % [
+	%Label_Question.text = tr("Translate into [%s]: %s (%s)") % [
 		to_lang, question_txt, from_lang
 	];
 

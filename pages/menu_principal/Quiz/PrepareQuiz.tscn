@@ -78,14 +78,14 @@ stretch_mode = 5
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Retour"
+text = "Back"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Titre" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
-text = "Préparation du quiz"
+text = "Quiz setup"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -96,7 +96,7 @@ layout_mode = 2
 [node name="DescrFiches" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
-text = "Sélectionnez les fiches et discussions sur lesquelles vous souhaitez vous interroger:"
+text = "Select the sheets and discussions you want to be quizzed on:"
 autowrap_mode = 3
 
 [node name="HintLabel" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
@@ -104,7 +104,7 @@ unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
 theme_override_font_sizes/font_size = 14
-text = "Les questions privilégient les mots que vous connaissez le moins. Les réponses parfaites rapportent un bonus de maîtrise."
+text = "Questions are weighted toward words you know less. Perfect answers earn a mastery bonus."
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
@@ -132,7 +132,7 @@ layout_mode = 2
 [node name="DescrSens" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
-text = "Sélectionnez le sens de l'interrogation:"
+text = "Select the quiz direction:"
 autowrap_mode = 3
 
 [node name="OptSens" type="OptionButton" parent="ScrollContainer/CenterContainer/VBoxContainer"]
@@ -146,7 +146,7 @@ popup/item_0/text = "fr -> esp"
 popup/item_0/id = 0
 popup/item_1/text = "esp -> fr"
 popup/item_1/id = 1
-popup/item_2/text = "les deux sens"
+popup/item_2/text = "both directions"
 popup/item_2/id = 2
 
 [node name="HSeparator7" type="HSeparator" parent="ScrollContainer/CenterContainer/VBoxContainer"]
@@ -156,7 +156,7 @@ layout_mode = 2
 [node name="DescrNbQuestions" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
-text = "Sélectionnez le nombre de questions à faire:"
+text = "Select the number of questions:"
 autowrap_mode = 3
 
 [node name="OptNbQts" type="OptionButton" parent="ScrollContainer/CenterContainer/VBoxContainer"]
@@ -180,7 +180,7 @@ layout_mode = 2
 [node name="DescrType" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
-text = "Sélectionnez le type de quiz:"
+text = "Select the quiz type:"
 autowrap_mode = 3
 
 [node name="OptType" type="OptionButton" parent="ScrollContainer/CenterContainer/VBoxContainer"]
@@ -190,9 +190,9 @@ layout_mode = 2
 alignment = 1
 item_count = 2
 selected = 1
-popup/item_0/text = "cartes"
+popup/item_0/text = "cards"
 popup/item_0/id = 0
-popup/item_1/text = "écrire le texte"
+popup/item_1/text = "write the text"
 popup/item_1/id = 1
 
 [node name="HSeparator5" type="HSeparator" parent="ScrollContainer/CenterContainer/VBoxContainer"]
@@ -202,7 +202,7 @@ layout_mode = 2
 [node name="BtStartQuiz" type="Button" parent="ScrollContainer/CenterContainer/VBoxContainer"]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
-text = "Lancer le quiz"
+text = "Start quiz"
 
 [node name="HSeparator6" type="HSeparator" parent="ScrollContainer/CenterContainer/VBoxContainer"]
 custom_minimum_size = Vector2(500, 0)
@@ -259,7 +259,7 @@ theme_override_constants/separation = 25
 [node name="Label" type="Label" parent="PopUpNoFicheSelected/MarginContainer/Control/CenterContainer/VBoxContainer"]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
-text = "Attention, il n'y a pas de fiches ou discussions sélectionnées pour lancer de quiz !"
+text = "Warning: no sheets or discussions selected to start a quiz!"
 autowrap_mode = 2
 
 [node name="CenterContainer" type="CenterContainer" parent="PopUpNoFicheSelected/MarginContainer/Control/CenterContainer/VBoxContainer"]
@@ -268,7 +268,7 @@ layout_mode = 2
 [node name="Bt_ok" type="Button" parent="PopUpNoFicheSelected/MarginContainer/Control/CenterContainer/VBoxContainer/CenterContainer"]
 custom_minimum_size = Vector2(100, 50)
 layout_mode = 2
-text = "ok"
+text = "OK"
 
 [connection signal="pressed" from="ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour" to="." method="_on_bt_retour_pressed"]
 [connection signal="pressed" from="ScrollContainer/CenterContainer/VBoxContainer/FicheBtSelecContainer/Bt_plus" to="." method="_on_bt_plus_pressed"]

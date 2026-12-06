@@ -74,7 +74,7 @@ stretch_mode = 5
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Retour"
+text = "Back"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -91,7 +91,7 @@ custom_minimum_size = Vector2(250, 0)
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 25
-text = "Fiche"
+text = "Sheet"
 vertical_alignment = 1
 autowrap_mode = 2
 
@@ -133,7 +133,7 @@ stretch_mode = 5
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Modifier"
+text = "Edit"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -142,7 +142,7 @@ unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
 theme_override_font_sizes/font_size = 14
-text = "Touchez un mot pour voir ses détails. Utilisez Quiz pour vous entraîner sur cette fiche."
+text = "Tap a word to see its details. Use Quiz to practice this sheet."
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2

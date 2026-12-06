@@ -82,13 +82,13 @@ func _show_roadmap() -> void:
 
 func _update_tab_labels() -> void:
 	var roadmap_label: Label = %Bt_Roadmap.get_node("MarginContainer/Label");
-	roadmap_label.text = tr("Parcours d'Apprentissage");
+	roadmap_label.text = tr("Learning path");
 	_update_file_explorer_label();
 
 func _update_file_explorer_label() -> void:
 	var explorer_label: Label = %Bt_FileExplorer.get_node("MarginContainer/Label");
 	var explorer_course_open: bool = not roadmap_mode and not roadmap_course and not current_file.is_empty();
-	explorer_label.text = tr("Revenir au dossier") if explorer_course_open else tr("Tous les cours");
+	explorer_label.text = tr("Back to folder") if explorer_course_open else tr("All courses");
 
 func _update_tabs() -> void:
 	var explorer_course_open: bool = not roadmap_mode and not roadmap_course and not current_file.is_empty();
@@ -306,12 +306,12 @@ func _roadmap_status_text(
 	var score_pct: int = int(round(float(mastery.get("score", 0.0)) * 100.0));
 	var has_data: bool = bool(mastery.get("has_data", false));
 	if not unlocked:
-		return tr("Locked · reach %d %% in the previous lesson") % threshold_pct;
+		return tr("Locked - reach %d %% in the previous lesson") % threshold_pct;
 	if not has_data:
-		return tr("Unlocked · not practiced");
+		return tr("Unlocked - not practiced");
 	if float(mastery.get("score", 0.0)) >= _green_threshold():
-		return tr("Unlocked · mastered %d %%") % score_pct;
-	return tr("Unlocked · %d %% / %d %%") % [score_pct, threshold_pct];
+		return tr("Unlocked - mastered %d %%") % score_pct;
+	return tr("Unlocked - %d %% / %d %%") % [score_pct, threshold_pct];
 
 func _lesson_guidance(lesson: Dictionary, curriculum: Dictionary, mastery: Dictionary) -> String:
 	var threshold: float = _green_threshold();

@@ -18,7 +18,7 @@ theme_override_constants/separation = 10
 
 [node name="Label" type="Label" parent="MarginContainer/HBoxContainer"]
 layout_mode = 2
-text = "Nom de fiche 1"
+text = "Sheet name 1"
 
 [node name="Button" type="Button" parent="MarginContainer/HBoxContainer"]
 custom_minimum_size = Vector2(30, 30)

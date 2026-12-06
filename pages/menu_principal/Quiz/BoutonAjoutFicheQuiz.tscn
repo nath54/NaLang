@@ -23,12 +23,12 @@ theme_override_constants/separation = 15
 custom_minimum_size = Vector2(100, 40)
 layout_mode = 2
 size_flags_vertical = 4
-text = "ajouter"
+text = "add"
 
 [node name="Label" type="Label" parent="MarginContainer/HBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
-text = "Nom de la fiche"
+text = "Sheet name"
 autowrap_mode = 3
 
 [connection signal="pressed" from="MarginContainer/HBoxContainer/Button" to="." method="_on_button_pressed"]

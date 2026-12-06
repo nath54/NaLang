@@ -85,7 +85,7 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Retour"
+text = "Back"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -93,7 +93,7 @@ vertical_alignment = 1
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
-text = "Paramètres"
+text = "Settings"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -112,7 +112,7 @@ theme_override_constants/separation = 10
 [node name="LabelUiLocale" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm"]
 unique_name_in_owner = true
 layout_mode = 2
-text = "Langue de l'application :"
+text = "Application language:"
 
 [node name="OptUiLocale" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm"]
 unique_name_in_owner = true
@@ -123,7 +123,7 @@ size_flags_horizontal = 4
 [node name="LabelTheme" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm"]
 unique_name_in_owner = true
 layout_mode = 2
-text = "Thème de l'application :"
+text = "Application theme:"
 
 [node name="OptTheme" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm"]
 unique_name_in_owner = true
@@ -138,7 +138,7 @@ layout_mode = 2
 [node name="LabelData" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm"]
 unique_name_in_owner = true
 layout_mode = 2
-text = "Données utilisateur"
+text = "User data"
 horizontal_alignment = 1
 
 [node name="DataButtons" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm"]
@@ -150,20 +150,20 @@ alignment = 1
 unique_name_in_owner = true
 custom_minimum_size = Vector2(180, 40)
 layout_mode = 2
-text = "Exporter les données"
+text = "Export data"
 
 [node name="Bt_Import" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/DataButtons"]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(180, 40)
 layout_mode = 2
-text = "Importer les données"
+text = "Import data"
 
 [node name="Bt_Reset" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm"]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(220, 40)
 layout_mode = 2
 size_flags_horizontal = 4
-text = "Réinitialiser les données"
+text = "Reset data"
 
 [node name="StatusLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm"]
 unique_name_in_owner = true
@@ -207,7 +207,7 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Enregistrer"
+text = "Save"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -217,9 +217,9 @@ title = "Réinitialiser les données"
 initial_position = 2
 size = Vector2i(440, 200)
 min_size = Vector2i(360, 160)
-ok_button_text = "Confirmer"
-dialog_text = "Réinitialiser toutes les données utilisateur ? Cette action est irréversible."
-cancel_button_text = "Annuler"
+ok_button_text = "Confirm"
+dialog_text = "Reset all user data? This cannot be undone."
+cancel_button_text = "Cancel"
 
 [node name="ConfirmImport" type="ConfirmationDialog" parent="."]
 unique_name_in_owner = true
@@ -227,9 +227,9 @@ title = "Importer les données"
 initial_position = 2
 size = Vector2i(440, 200)
 min_size = Vector2i(360, 160)
-ok_button_text = "Confirmer"
-dialog_text = "Importer ce fichier ? Les données utilisateur actuelles seront remplacées."
-cancel_button_text = "Annuler"
+ok_button_text = "Confirm"
+dialog_text = "Import this file? Current user data will be replaced."
+cancel_button_text = "Cancel"
 
 [node name="ExportDialog" type="FileDialog" parent="."]
 unique_name_in_owner = true

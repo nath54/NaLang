@@ -81,14 +81,14 @@ stretch_mode = 5
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Retour"
+text = "Back"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Titre" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
-text = "Titre de la page"
+text = "Page title"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -98,5 +98,5 @@ layout_mode = 2
 
 [node name="Description" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
 layout_mode = 2
-text = "Ecrire ici une description de la page"
+text = "Write a page description here"
 autowrap_mode = 3

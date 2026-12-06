@@ -11,7 +11,7 @@ const UI_LOCALE_LABELS: Array[String] = [
 	"한국어",
 ];
 const THEME_NAMES: Array[String] = ["light", "dark"];
-const THEME_LABELS: Array[String] = ["Clair", "Sombre"];
+const THEME_LABELS: Array[String] = ["Light", "Dark"];
 
 var _pending_import_path: String = "";
 
@@ -51,26 +51,26 @@ func _populate_themes() -> void:
 
 
 func _refresh_texts() -> void:
-	%Titre.text = tr("Paramètres");
-	%BackLabel.text = tr("Retour");
-	%SaveLabel.text = tr("Enregistrer");
-	%LabelUiLocale.text = tr("Langue de l'application :");
-	%LabelTheme.text = tr("Thème de l'application :");
-	%LabelData.text = tr("Données utilisateur");
-	%Bt_Export.text = tr("Exporter les données");
-	%Bt_Import.text = tr("Importer les données");
-	%Bt_Reset.text = tr("Réinitialiser les données");
+	%Titre.text = tr("Settings");
+	%BackLabel.text = tr("Back");
+	%SaveLabel.text = tr("Save");
+	%LabelUiLocale.text = tr("Application language:");
+	%LabelTheme.text = tr("Application theme:");
+	%LabelData.text = tr("User data");
+	%Bt_Export.text = tr("Export data");
+	%Bt_Import.text = tr("Import data");
+	%Bt_Reset.text = tr("Reset data");
 	#
-	%ConfirmReset.title = tr("Réinitialiser les données");
-	%ConfirmReset.dialog_text = tr("Réinitialiser toutes les données utilisateur ? Cette action est irréversible.");
-	%ConfirmReset.ok_button_text = tr("Confirmer");
-	%ConfirmReset.cancel_button_text = tr("Annuler");
-	%ConfirmImport.title = tr("Importer les données");
-	%ConfirmImport.dialog_text = tr("Importer ce fichier ? Les données utilisateur actuelles seront remplacées.");
-	%ConfirmImport.ok_button_text = tr("Confirmer");
-	%ConfirmImport.cancel_button_text = tr("Annuler");
-	%ExportDialog.title = tr("Exporter les données");
-	%ImportDialog.title = tr("Importer les données");
+	%ConfirmReset.title = tr("Reset data");
+	%ConfirmReset.dialog_text = tr("Reset all user data? This cannot be undone.");
+	%ConfirmReset.ok_button_text = tr("Confirm");
+	%ConfirmReset.cancel_button_text = tr("Cancel");
+	%ConfirmImport.title = tr("Import data");
+	%ConfirmImport.dialog_text = tr("Import this file? Current user data will be replaced.");
+	%ConfirmImport.ok_button_text = tr("Confirm");
+	%ConfirmImport.cancel_button_text = tr("Cancel");
+	%ExportDialog.title = tr("Export data");
+	%ImportDialog.title = tr("Import data");
 
 
 func _refresh_theme_labels() -> void:
@@ -93,9 +93,9 @@ func _on_ui_locale_selected(index: int) -> void:
 	if SettingsLib.set_app_lang(locale):
 		_refresh_texts();
 		_refresh_theme_labels();
-		_update_status(tr("Langue de l'application mise à jour."));
+		_update_status(tr("Application language updated."));
 	else:
-		_update_status(tr("Impossible de changer la langue de l'application."), true);
+		_update_status(tr("Could not change the application language."), true);
 
 
 func _on_theme_selected(index: int) -> void:
@@ -104,9 +104,9 @@ func _on_theme_selected(index: int) -> void:
 	#
 	var theme_name: String = THEME_NAMES[index];
 	if SettingsLib.set_ui_theme(theme_name):
-		_update_status(tr("Thème appliqué."));
+		_update_status(tr("Theme applied."));
 	else:
-		_update_status(tr("Impossible d'appliquer ce thème."), true);
+		_update_status(tr("Could not apply this theme."), true);
 
 
 func _on_bt_retour_pressed() -> void:
@@ -135,10 +135,10 @@ func _on_bt_export_pressed() -> void:
 func _on_export_file_selected(path: String) -> void:
 	var result: Dictionary = BackupLib.export_user_data(path);
 	if bool(result.get("ok", false)):
-		_update_status(tr("Sauvegarde créée."));
+		_update_status(tr("Backup created."));
 	else:
 		_update_status(
-			tr("Échec de l'export : %s") % str(result.get("error", "?")),
+			tr("Export failed: %s") % str(result.get("error", "?")),
 			true
 		);
 
@@ -162,6 +162,6 @@ func _on_confirm_import_confirmed() -> void:
 		get_tree().reload_current_scene();
 	else:
 		_update_status(
-			tr("Échec de l'import : %s") % str(result.get("error", "?")),
+			tr("Import failed: %s") % str(result.get("error", "?")),
 			true
 		);

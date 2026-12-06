@@ -132,7 +132,7 @@ res/
   AppTheme.tres         Light app theme + reusable type variations
   DarkAppTheme.tres     Dark theme with the same variation names
   Theme/                Shared StyleBox resources
-  i18n/ui.csv           UI translations (French source strings → English)
+  i18n/ui.csv           UI translations (English source strings → locales)
   Flags/, icons/        Language flags and icons
   Merriweather/         UI font (SIL OFL)
 tools/                  Python maintenance scripts (incl. ascii_paths.py)
@@ -263,10 +263,11 @@ python tools/export_all.py --godot "D:/path/to/Godot_v4.2-stable_win64_console.e
 
 ## Localization
 
-- UI strings are keyed by their French source text in `res/i18n/ui.csv`; the English column
-  provides the translation.
-- The CSV is read at runtime by `Global._load_translations()` using
-  `FileAccess.get_csv_line()`, so no editor import step is required.
+- UI strings are keyed by their English source text in `res/i18n/ui.csv`; the other columns
+  provide the translations. Keys must stay ASCII (Godot's optimized translation hashes
+  non-ASCII keys differently on Android).
+- `I18nLib.load_translations()` reads the CSV at runtime when it is available (editor) and
+  falls back to the generated `Translation` resources in exports.
 - `TranslationServer.set_locale()` is driven by `Global.ui_locale`, persisted in
   `user://settings.json`.
 - To add a locale, add a column to `ui.csv`, add the locale code to

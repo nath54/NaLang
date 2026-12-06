@@ -85,14 +85,14 @@ stretch_mode = 5
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Retour"
+text = "Back"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Titre" type="Label" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
-text = "Fiches"
+text = "Sheets"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -116,7 +116,7 @@ text = "+"
 
 [node name="Label" type="Label" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer/Fiche+"]
 layout_mode = 2
-text = "Nouvelle Fiche"
+text = "New sheet"
 
 [node name="VSeparator" type="VSeparator" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer/Fiche+"]
 visible = false
@@ -125,7 +125,7 @@ layout_mode = 2
 [node name="TrierPar" type="Label" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer/Fiche+"]
 visible = false
 layout_mode = 2
-text = "Trier par"
+text = "Sort by"
 
 [node name="OptionButton" type="OptionButton" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer/Fiche+"]
 visible = false
@@ -134,7 +134,7 @@ item_count = 2
 selected = 0
 popup/item_0/text = "modification"
 popup/item_0/id = 0
-popup/item_1/text = "utilisation"
+popup/item_1/text = "usage"
 popup/item_1/id = 1
 
 [node name="HintLabel" type="Label" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer"]
@@ -142,7 +142,7 @@ unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
 theme_override_font_sizes/font_size = 14
-text = "Entraînez-vous sur une fiche dans Quiz pour améliorer sa maîtrise."
+text = "Practice a sheet in Quiz to improve its mastery."
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2

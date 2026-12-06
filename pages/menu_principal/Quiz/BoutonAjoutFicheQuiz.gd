@@ -3,7 +3,7 @@ class_name BoutonAjoutFicheQuiz
 
 @export var texte = "";
 @export var fiche_path = "";
-var bt_texte = "ajouter";
+var bt_texte = "add";
 
 signal on_ajout(fiche_path: String, node: BoutonAjoutFicheQuiz);
 

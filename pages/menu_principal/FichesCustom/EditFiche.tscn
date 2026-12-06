@@ -74,7 +74,7 @@ stretch_mode = 5
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Retour"
+text = "Back"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -110,7 +110,7 @@ stretch_mode = 5
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Supprimer"
+text = "Delete"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -149,7 +149,7 @@ stretch_mode = 5
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Enregistrer"
+text = "Save"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -157,7 +157,7 @@ vertical_alignment = 1
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
-text = "Nouvelle fiche"
+text = "New sheet"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -177,13 +177,13 @@ theme_override_constants/separation = 10
 [node name="Label" type="Label" parent="CenterContainer/Container/Form/NameRow"]
 custom_minimum_size = Vector2(120, 0)
 layout_mode = 2
-text = "Nom"
+text = "Name"
 
 [node name="Nom" type="LineEdit" parent="CenterContainer/Container/Form/NameRow"]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
-placeholder_text = "Nom de la fiche"
+placeholder_text = "Sheet name"
 
 [node name="Cols" type="HBoxContainer" parent="CenterContainer/Container/Form"]
 layout_mode = 2
@@ -199,14 +199,14 @@ unique_name_in_owner = true
 custom_minimum_size = Vector2(90, 60)
 layout_mode = 2
 size_flags_horizontal = 4
-tooltip_text = "Changer la langue"
+tooltip_text = "Change language"
 ignore_texture_size = true
 stretch_mode = 5
 
 [node name="LangSrcLabel" type="Label" parent="CenterContainer/Container/Form/Cols/ColSrc"]
 unique_name_in_owner = true
 layout_mode = 2
-text = "Langue 1"
+text = "Language 1"
 horizontal_alignment = 1
 
 [node name="ColDst" type="VBoxContainer" parent="CenterContainer/Container/Form/Cols"]
@@ -219,14 +219,14 @@ unique_name_in_owner = true
 custom_minimum_size = Vector2(90, 60)
 layout_mode = 2
 size_flags_horizontal = 4
-tooltip_text = "Changer la langue"
+tooltip_text = "Change language"
 ignore_texture_size = true
 stretch_mode = 5
 
 [node name="LangDstLabel" type="Label" parent="CenterContainer/Container/Form/Cols/ColDst"]
 unique_name_in_owner = true
 layout_mode = 2
-text = "Langue 2"
+text = "Language 2"
 horizontal_alignment = 1
 
 [node name="Vide" type="Control" parent="CenterContainer/Container/Form/Cols"]
@@ -237,7 +237,7 @@ layout_mode = 2
 layout_mode = 2
 theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
 theme_override_font_sizes/font_size = 14
-text = "Plusieurs mots / expressions : séparez-les par « ; » (exemple : bonjour ; salut)."
+text = "Multiple words / expressions: separate them with ; (example: bonjour ; salut)."
 horizontal_alignment = 1
 autowrap_mode = 2
 
@@ -255,7 +255,7 @@ theme_override_constants/separation = 8
 [node name="Bt_AddRow" type="Button" parent="CenterContainer/Container/Form"]
 custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
-text = "Ajouter un mot"
+text = "Add a word"
 
 [node name="Error" type="Label" parent="CenterContainer/Container"]
 unique_name_in_owner = true
@@ -305,7 +305,7 @@ theme_override_constants/separation = 25
 
 [node name="Label" type="Label" parent="PopUp_Select_Language/Control/MarginContainer/VBoxContainer"]
 layout_mode = 2
-text = "Sélectionner une langue :"
+text = "Select a language:"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -326,7 +326,7 @@ theme_override_constants/separation = 15
 [node name="Bt_CancelLang" type="Button" parent="PopUp_Select_Language/Control/MarginContainer/VBoxContainer"]
 custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
-text = "Annuler"
+text = "Cancel"
 
 [node name="ConfirmDelete" type="ConfirmationDialog" parent="."]
 unique_name_in_owner = true
@@ -336,8 +336,8 @@ size = Vector2i(300, 180)
 popup_window = true
 extend_to_title = true
 min_size = Vector2i(200, 180)
-ok_button_text = "Supprimer"
-dialog_text = "Supprimer définitivement cette fiche et son historique ?"
+ok_button_text = "Delete"
+dialog_text = "Permanently delete this sheet and its history?"
 dialog_autowrap = true
 
 [connection signal="pressed" from="CenterContainer/Container/Header/Bt_Retour" to="." method="_on_bt_retour_pressed"]

@@ -115,7 +115,7 @@
 ### 1.11 Localisation et support des langues sources
 
 - [x] Créer `res/i18n/ui.csv` (colonnes `keys`, `fr`, `en`) avec les chaînes d'interface
-      françaises comme clés et leur traduction anglaise.
+      anglaises comme clés (ASCII) et leurs traductions.
 - [x] Charger les traductions au runtime dans `Global._load_translations()` via
       `FileAccess.get_csv_line()`, sans dépendre de l'import Godot.
 - [x] Ajouter `Global.ui_locale` et `Global.set_ui_locale()`, appliquer la locale via
@@ -265,8 +265,8 @@ Objectif : l'interface est actuellement entièrement en français, alors que l'a
       var header := f.get_csv_line(); # ["keys", "fr", "en"]
       ```
       Chaque colonne de locale devient une ressource `Translation` ajoutée via
-      `TranslationServer.add_translation()`. Cela évite de dépendre de l'import CSV de
-      l'éditeur et fonctionne aussi en headless/export.
+      `TranslationServer.add_translation()`. En export, le CSV n'est pas inclus : le
+      runtime retombe sur les ressources `.translation` générées par l'éditeur.
 - [ ] Vérifier que `res/i18n/ui.csv` est bien inclus dans les exports (mode « toutes les
       ressources »).
 - [ ] Recenser les chaînes en dur restantes :

@@ -77,14 +77,14 @@ var rng: RandomNumberGenerator = RandomNumberGenerator.new();
 
 #
 const LANGUAGES_NAMES: Dictionary = {
-	"fr": "Français",
-	"cn": "Chinois / Mandarin",
-	"jp": "Japonais",
-	"es": "Espagnol",
-	"en": "Anglais",
-	"de": "Allemand",
-	# "ru": "Russe",
-	"kr": "Coréen"
+	"fr": "French",
+	"cn": "Chinese / Mandarin",
+	"jp": "Japanese",
+	"es": "Spanish",
+	"en": "English",
+	"de": "German",
+	# "ru": "Russian",
+	"kr": "Korean"
 };
 
 # Crée le dossier des fiches utilisateur au démarrage et restaure les préférences

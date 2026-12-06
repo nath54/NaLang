@@ -48,7 +48,7 @@ theme_override_constants/separation = 50
 [node name="RichTextLabel" type="RichTextLabel" parent="CenterContainer/VBoxContainer"]
 custom_minimum_size = Vector2(0, 30)
 layout_mode = 2
-text = "Changer la langue d'apprentissage."
+text = "Change the learning language."
 
 [node name="HSeparator3" type="HSeparator" parent="CenterContainer/VBoxContainer"]
 layout_mode = 2
@@ -60,7 +60,7 @@ theme_override_constants/separation = 20
 
 [node name="Label" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2"]
 layout_mode = 2
-text = "Langue d'apprentissage sélectionnée :"
+text = "Selected learning language:"
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="CenterContainer/VBoxContainer/VBoxContainer2"]
 layout_mode = 2
@@ -99,14 +99,14 @@ stretch_mode = 5
 [node name="Label" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/col_lang1"]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
-text = "langue des cours"
+text = "course language"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
 [node name="Label" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2"]
 layout_mode = 2
-text = "→"
+text = "->"
 label_settings = SubResource("LabelSettings_irfoa")
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -144,7 +144,7 @@ stretch_mode = 5
 [node name="Label" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/VBoxContainer"]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
-text = "langue à apprendre"
+text = "language to learn"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
@@ -152,7 +152,7 @@ autowrap_mode = 2
 [node name="UiLocaleLabel" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2"]
 unique_name_in_owner = true
 layout_mode = 2
-text = "Langue de l'interface :"
+text = "Interface language:"
 
 [node name="OptUiLocale" type="OptionButton" parent="CenterContainer/VBoxContainer/VBoxContainer2"]
 unique_name_in_owner = true
@@ -160,7 +160,7 @@ custom_minimum_size = Vector2(200, 40)
 layout_mode = 2
 item_count = 7
 selected = 0
-popup/item_0/text = "Français"
+popup/item_0/text = "French"
 popup/item_0/id = 0
 popup/item_1/text = "English"
 popup/item_1/id = 1
@@ -215,7 +215,7 @@ stretch_mode = 5
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Retour"
+text = "Back"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -260,7 +260,7 @@ theme_override_constants/separation = 25
 
 [node name="Label" type="Label" parent="PopUp_Select_Language/Control/MarginContainer/VBoxContainer"]
 layout_mode = 2
-text = "Sélectionner une langue :"
+text = "Select a language:"
 horizontal_alignment = 1
 vertical_alignment = 1
 

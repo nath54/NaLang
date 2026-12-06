@@ -81,7 +81,7 @@ theme_override_constants/separation = 35
 layout_direction = 1
 layout_mode = 2
 size_flags_vertical = 6
-text = "Apprenez de nouvelles langues plus facilement !"
+text = "Learn new languages more easily!"
 fit_content = true
 scroll_following = true
 
@@ -94,7 +94,7 @@ layout_mode = 2
 
 [node name="Label" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2"]
 layout_mode = 2
-text = "Langue d'apprentissage sélectionnée :"
+text = "Selected learning language:"
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="CenterContainer/VBoxContainer/VBoxContainer2"]
 layout_mode = 2
@@ -111,7 +111,7 @@ stretch_mode = 5
 
 [node name="Label" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2"]
 layout_mode = 2
-text = "→"
+text = "->"
 label_settings = SubResource("LabelSettings_irfoa")
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -158,7 +158,7 @@ stretch_mode = 5
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Changer"
+text = "Change"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -204,7 +204,7 @@ stretch_mode = 5
 custom_minimum_size = Vector2(50, 0)
 layout_mode = 2
 size_flags_horizontal = 3
-text = "Leçons"
+text = "Lessons"
 vertical_alignment = 1
 autowrap_mode = 2
 
@@ -239,7 +239,7 @@ stretch_mode = 5
 custom_minimum_size = Vector2(50, 0)
 layout_mode = 2
 size_flags_horizontal = 3
-text = "Échanges types"
+text = "Sample discussions"
 vertical_alignment = 1
 autowrap_mode = 2
 
@@ -274,7 +274,7 @@ stretch_mode = 5
 custom_minimum_size = Vector2(50, 0)
 layout_mode = 2
 size_flags_horizontal = 3
-text = "Fiches"
+text = "Sheets"
 vertical_alignment = 1
 autowrap_mode = 2
 
@@ -319,7 +319,7 @@ custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
 theme_override_font_sizes/font_size = 14
-text = "Astuce : entraînez-vous sur une fiche dans Quiz, puis suivez le Parcours pour débloquer des leçons."
+text = "Tip: practice a sheet in Quiz, then follow the Roadmap to unlock lessons."
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
@@ -365,7 +365,7 @@ stretch_mode = 5
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Paramètres"
+text = "Settings"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -401,7 +401,7 @@ stretch_mode = 5
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Quitter"
+text = "Quit"
 horizontal_alignment = 1
 vertical_alignment = 1
 

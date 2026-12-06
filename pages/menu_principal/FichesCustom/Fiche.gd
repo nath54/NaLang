@@ -13,11 +13,11 @@ func _ready() -> void:
 		#
 		fiche_path = fiche_path_;
 		if not Lib.charge_fiche(fiche_path_):
-			%Titre.text = tr("Fiche introuvable");
+			%Titre.text = tr("Sheet not found");
 			return;
 		var data: Dictionary = Global.loaded_fiches.get(fiche_path_, {});
 		#
-		%Titre.text = tr("Fiche : %s") % Lib.get_fiche_nom(fiche_path_);
+		%Titre.text = tr("Sheet: %s") % Lib.get_fiche_nom(fiche_path_);
 		#
 		var elements: Dictionary = data.get("elements", {});
 		for element_id in elements.keys():
