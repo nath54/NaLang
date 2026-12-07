@@ -15,7 +15,6 @@ var perfect_count: int = 0
 
 
 func _ready() -> void:
-	%Bt_Quit.text = tr("Back");
 	%Bt_Validate.text = tr("Validate");
 	%Bt_Next.text = tr("Next");
 	%Input.placeholder_text = tr("Your answer here");

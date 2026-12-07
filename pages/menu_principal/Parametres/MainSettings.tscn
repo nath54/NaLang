@@ -219,7 +219,6 @@ size = Vector2i(440, 200)
 min_size = Vector2i(360, 160)
 ok_button_text = "Confirm"
 dialog_text = "Reset all user data? This cannot be undone."
-cancel_button_text = "Cancel"
 
 [node name="ConfirmImport" type="ConfirmationDialog" parent="."]
 unique_name_in_owner = true
@@ -229,7 +228,6 @@ size = Vector2i(440, 200)
 min_size = Vector2i(360, 160)
 ok_button_text = "Confirm"
 dialog_text = "Import this file? Current user data will be replaced."
-cancel_button_text = "Cancel"
 
 [node name="ExportDialog" type="FileDialog" parent="."]
 unique_name_in_owner = true

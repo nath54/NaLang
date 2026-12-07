@@ -1,7 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://dv6dcv4wthsuu"]
+[gd_scene load_steps=5 format=3 uid="uid://dv6dcv4wthsuu"]
 
 [ext_resource type="Script" path="res://pages/menu_principal/Exercices/ExerciceSession.gd" id="1_session"]
 [ext_resource type="Texture2D" uid="uid://dx8ler07liq0p" path="res://res/icons/back.svg" id="2_l2d1j"]
+[ext_resource type="Texture2D" uid="uid://d4b7vy2b7qt7f" path="res://res/icons/ok.svg" id="3_herhu"]
+[ext_resource type="Texture2D" uid="uid://ccnvoh6amr2hv" path="res://res/icons/next.svg" id="4_knyvu"]
 
 [node name="ExerciceSession" type="Control"]
 layout_mode = 3
@@ -136,17 +138,78 @@ autowrap_mode = 2
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="CenterContainer/Container"]
 layout_mode = 2
+alignment = 1
 
 [node name="Bt_Validate" type="Button" parent="CenterContainer/Container/HBoxContainer2"]
 unique_name_in_owner = true
 visible = false
-custom_minimum_size = Vector2(120, 40)
+custom_minimum_size = Vector2(160, 40)
 layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/Container/HBoxContainer2/Bt_Validate"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/Container/HBoxContainer2/Bt_Validate/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/Container/HBoxContainer2/Bt_Validate/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+texture = ExtResource("3_herhu")
+expand_mode = 5
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="CenterContainer/Container/HBoxContainer2/Bt_Validate/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
 text = "Validate"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Bt_Next" type="Button" parent="CenterContainer/Container/HBoxContainer2"]
 unique_name_in_owner = true
 visible = false
 custom_minimum_size = Vector2(120, 40)
 layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/Container/HBoxContainer2/Bt_Next"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/Container/HBoxContainer2/Bt_Next/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/Container/HBoxContainer2/Bt_Next/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+texture = ExtResource("4_knyvu")
+expand_mode = 5
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="CenterContainer/Container/HBoxContainer2/Bt_Next/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
 text = "Next"
+horizontal_alignment = 1
+vertical_alignment = 1

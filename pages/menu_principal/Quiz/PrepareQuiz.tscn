@@ -276,6 +276,6 @@ text = "OK"
 [connection signal="item_selected" from="ScrollContainer/CenterContainer/VBoxContainer/OptNbQts" to="." method="_on_opt_nb_qts_item_selected"]
 [connection signal="item_selected" from="ScrollContainer/CenterContainer/VBoxContainer/OptType" to="." method="_on_opt_type_item_selected"]
 [connection signal="pressed" from="ScrollContainer/CenterContainer/VBoxContainer/BtStartQuiz" to="." method="_on_bt_start_quiz_pressed"]
-[connection signal="on_fiche_selected" from="AjoutFicheMenu" to="." method="_on_ajout_fiche_menu_on_fiche_selected"]
 [connection signal="on_attempted_lessons_selected" from="AjoutFicheMenu" to="." method="_on_attempted_lessons_selected"]
+[connection signal="on_fiche_selected" from="AjoutFicheMenu" to="." method="_on_ajout_fiche_menu_on_fiche_selected"]
 [connection signal="pressed" from="PopUpNoFicheSelected/MarginContainer/Control/CenterContainer/VBoxContainer/CenterContainer/Bt_ok" to="." method="_on_bt_ok_pressed"]
