@@ -1,0 +1,181 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_salutations",
+	"name": {
+		"fr": "Salutations",
+		"de": "Salutations"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_salutations",
+	"curriculum": "fr_de",
+	"elements": {
+		"8b297332abf6567ab7b55f6dd92edf5c": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonjour (le matin)"
+			],
+			"de": [
+				"Guten Morgen"
+			]
+		},
+		"c00bad5dba7e599fa4ce5fbb73b7b432": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonjour"
+			],
+			"de": [
+				"Guten Tag"
+			]
+		},
+		"dac5b1630382570595475f36e12ca2b9": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonsoir"
+			],
+			"de": [
+				"Guten Abend"
+			]
+		},
+		"01f741595227572f9ae47d6e2d99ff56": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonne nuit"
+			],
+			"de": [
+				"Gute Nacht"
+			]
+		},
+		"35359cdb28a552b58da95683b595f567": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Salut"
+			],
+			"de": [
+				"Hallo"
+			]
+		},
+		"1da1f4e354a9551886e6d2bbdc0c1c8b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Au revoir (informel)"
+			],
+			"de": [
+				"Tschüss"
+			]
+		},
+		"15eca74c7d5159de943cc27709ca6342": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Au revoir (formel)"
+			],
+			"de": [
+				"Auf Wiedersehen"
+			]
+		},
+		"571f601a4d785b5b9afbe1a06b7a0f4f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"À bientôt"
+			],
+			"de": [
+				"Bis bald"
+			]
+		},
+		"fce0173aeeb35bb5b25417d3287637ad": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Salut (Bavière et Autriche)"
+			],
+			"de": [
+				"Servus"
+			]
+		},
+		"6f2821341d1e585989579bc74838bfb9": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonjour (Bavière et Autriche)"
+			],
+			"de": [
+				"Grüß Gott"
+			]
+		},
+		"9e2da320515450ae85bce35cd56e3752": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonjour (Nord de l'Allemagne)"
+			],
+			"de": [
+				"Moin"
+			]
+		},
+		"e719c5b9558f5247bd0536a97f9a27fe": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Joyeux Noël"
+			],
+			"de": [
+				"Frohe Weihnachten"
+			]
+		},
+		"7795726f2ec05c6480ca01a3cdd8ee7f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonne année"
+			],
+			"de": [
+				"Frohes Neues Jahr"
+			]
+		},
+		"b3dd35c30ef35c56914fa9ce93c3a492": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bon anniversaire"
+			],
+			"de": [
+				"Alles Gute zum Geburtstag"
+			]
+		},
+		"17abd925f0ce5d28a04314e9c03dd35e": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Merci"
+			],
+			"de": [
+				"Danke"
+			]
+		}
+	}
+}

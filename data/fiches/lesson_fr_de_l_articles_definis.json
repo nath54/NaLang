@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_articles_definis",
+	"name": {
+		"fr": "Articles définis",
+		"de": "Articles définis"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_articles_definis",
+	"curriculum": "fr_de",
+	"elements": {
+		"522bb00ce0b35b3486e40d887aa76ee4": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le livre de l'homme"
+			],
+			"de": [
+				"das Buch des Mannes"
+			]
+		},
+		"c09ad542463450349e2cd52f9f1e2a49": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la femme"
+			],
+			"de": [
+				"die Frau"
+			]
+		},
+		"4135dec39288532c8f78961956243b4a": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'enfant"
+			],
+			"de": [
+				"das Kind"
+			]
+		},
+		"3675355a9e505b859a68fc7414ca7f99": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les hommes"
+			],
+			"de": [
+				"die Männer"
+			]
+		},
+		"17798e84139a50749ba347a06128a41b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les femmes"
+			],
+			"de": [
+				"die Frauen"
+			]
+		},
+		"5ae7fc9dc748512ebc36ccbccf3c5480": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les enfants"
+			],
+			"de": [
+				"die Kinder"
+			]
+		},
+		"b1d4f650d2cc5a57abee85684c379ff1": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le chien est grand"
+			],
+			"de": [
+				"Der Hund ist groß"
+			]
+		},
+		"e5da8990e198595da3c38c34e9c70d5a": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vois le chien"
+			],
+			"de": [
+				"Ich sehe den Hund"
+			]
+		},
+		"1ea0a4546f375f59b3ef99834ebad901": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je donne un os au chien"
+			],
+			"de": [
+				"Ich gebe dem Hund einen Knochen"
+			]
+		},
+		"286ec25b1c5a5fdbbe9c9cb0d42a6246": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La maison de l'homme"
+			],
+			"de": [
+				"Das Haus des Mannes"
+			]
+		}
+	}
+}

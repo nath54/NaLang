@@ -42,6 +42,18 @@ vertical_alignment = 1
 [node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer"]
 layout_mode = 2
 
+[node name="Bt_SelectAttempted" type="Button" parent="MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Select sheets of attempted lessons"
+
+[node name="StatusLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 1
+autowrap_mode = 3
+
 [node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer"]
 custom_minimum_size = Vector2(400, 475)
 layout_mode = 2
@@ -76,4 +88,5 @@ text = "cancel"
 [node name="HSeparator4" type="HSeparator" parent="MarginContainer/VBoxContainer"]
 layout_mode = 2
 
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Bt_SelectAttempted" to="." method="_on_bt_select_attempted_pressed"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/Bt_Annuler" to="." method="_on_bt_annuler_pressed"]

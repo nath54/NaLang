@@ -8,6 +8,7 @@ var _passed: int = 0
 var _failed: int = 0
 var _checks: int = 0
 var _current: String = ""
+var _captured_attempted_sheets: Array[String] = []
 
 const QUIZ_RESULT_SCENE: PackedScene = preload("res://pages/menu_principal/Quiz/Quiz_result.tscn")
 const SETTINGS_SCENE: PackedScene = preload("res://pages/menu_principal/Parametres/MainSettings.tscn")
@@ -31,6 +32,8 @@ func _ready() -> void:
 	_run("quiz: sheet mastery", _test_sheet_mastery)
 	_run("course progress", _test_course_progress)
 	_run("curriculum paths", _test_curriculum_paths)
+	_run("lesson sheets", _test_lesson_sheets)
+	_run("attempted lesson sheets", _test_attempted_lesson_sheets)
 	_run("discussions", _test_discussions)
 	_run("quiz result display", _test_quiz_result)
 	_run("settings lib", _test_settings_lib)
@@ -498,6 +501,77 @@ func _test_curriculum_paths() -> void:
 				"course file exists: " + course_rel)
 		_check(exercises_rel != "" and FileAccess.file_exists(exercises_path),
 				"exercise file exists: " + exercises_rel)
+		var sheet_rel: String = str(lesson.get("sheet", ""))
+		var sheet_path: String = "res://data/fiches/" + sheet_rel
+		_check(sheet_rel != "" and FileAccess.file_exists(sheet_path),
+				"lesson sheet exists: " + sheet_rel)
+
+
+func _capture_attempted_sheets(paths: Array[String]) -> void:
+	_captured_attempted_sheets.assign(paths);
+
+
+func _test_lesson_sheets() -> void:
+	var curriculum: Dictionary = Lib.load_curriculum("fr", "de")
+	var lessons: Array[Dictionary] = Lib.get_curriculum_lessons(curriculum)
+	for lesson in lessons:
+		var sheet_path: String = CurriculumLib.get_lesson_sheet_path(lesson)
+		_check(sheet_path != "" and FileAccess.file_exists(sheet_path),
+				"sheet path resolves: " + str(lesson.get("id", "")))
+		_check(Lib.charge_fiche(sheet_path), "sheet loads: " + sheet_path.get_file())
+		var fiche: Dictionary = Global.loaded_fiches.get(sheet_path, {})
+		_eq(fiche.get("schema"), 2, "sheet schema: " + sheet_path.get_file())
+		_check("fr" in fiche.get("langs", []), "sheet declares fr: " + sheet_path.get_file())
+		_check("de" in fiche.get("langs", []), "sheet declares de: " + sheet_path.get_file())
+		var elements: Dictionary = fiche.get("elements", {})
+		_check(elements.size() >= 8, "sheet has at least 8 elements: " + sheet_path.get_file())
+		for element_id in elements.keys():
+			var element: Dictionary = elements[element_id]
+			_check(element.get("fr", []).size() > 0, "element has fr: " + element_id)
+			_check(element.get("de", []).size() > 0, "element has de: " + element_id)
+
+
+func _test_attempted_lesson_sheets() -> void:
+	var scene: PackedScene = load("res://pages/menu_principal/Quiz/AjoutsFichesQuiz.tscn")
+	var node: Control = scene.instantiate()
+	add_child(node)
+	_check(node.has_signal("on_attempted_lessons_selected"), "bulk selection signal")
+	var button: Button = node.get_node("%Bt_SelectAttempted")
+	_check(button is Button, "bulk selection button")
+	_check(not CourseProgress.has_attempts("__missing_lesson__", "fr", "de"),
+			"missing lesson has no attempts")
+
+	var history_path: String = "user://tracking/courses/fr_de/history/__attempt_test__.jsonl"
+	DirAccess.make_dir_recursive_absolute(history_path.get_base_dir())
+	var file: FileAccess = FileAccess.open(history_path, FileAccess.WRITE)
+	_check(file != null, "attempt history file opens")
+	if file != null:
+		file.store_line("{}")
+		file.close()
+		_check(CourseProgress.has_attempts("__attempt_test__", "fr", "de"),
+				"lesson with history has attempts")
+		var old_curriculum: Variant = CurriculumLib._curriculum_cache.get("fr_de", {});
+		CurriculumLib._curriculum_cache["fr_de"] = {
+			"units": [{
+				"lessons": [{
+					"id": "__attempt_test__",
+					"sheet": "lesson_fr_de_l_genres.json",
+				}],
+			}],
+		};
+		_captured_attempted_sheets.clear();
+		node.connect("on_attempted_lessons_selected", _capture_attempted_sheets);
+		node._on_bt_select_attempted_pressed();
+		_eq(_captured_attempted_sheets.size(), 1, "bulk selection emits one sheet");
+		_eq(_captured_attempted_sheets[0], "res://data/fiches/lesson_fr_de_l_genres.json",
+				"bulk selection sheet path");
+		CurriculumLib._curriculum_cache["fr_de"] = old_curriculum;
+		DirAccess.remove_absolute(history_path)
+		_check(not CourseProgress.has_attempts("__attempt_test__", "fr", "de"),
+				"removed history is not reported")
+
+	remove_child(node)
+	node.free()
 
 
 # ---------------------------------------------------------------------------

@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
 FICHE_FILES = sorted((DATA / "fiches").glob("*.json"))
+LESSON_SHEET_FILES = sorted((DATA / "fiches").glob("lesson_fr_de_*.json"))
 DISCUSSION_FILES = sorted((DATA / "discussions").glob("*.json"))
 CURRICULUM_FILES = sorted((DATA / "curriculum").glob("*.json"))
 EXERCISE_FILES = sorted((DATA / "exercises").rglob("*.json"))
@@ -50,6 +51,20 @@ def test_fiche_schema(path: Path) -> None:
         assert any(key in langs for key in word_langs), (
             f"{path.name}/{element_id}: no word in a declared lang {sorted(langs)}"
         )
+
+
+@pytest.mark.parametrize("path", LESSON_SHEET_FILES, ids=lambda p: p.name)
+def test_lesson_sheet_schema(path: Path) -> None:
+    fiche = _load(path)
+
+    lesson = fiche.get("lesson")
+    assert isinstance(lesson, str) and lesson, f"{path.name}: missing lesson id"
+    assert path.name == f"lesson_fr_de_{lesson}.json", f"{path.name}: filename/lesson mismatch"
+    assert fiche.get("curriculum") == "fr_de", f"{path.name}: wrong curriculum"
+    assert len(fiche["elements"]) >= 8, f"{path.name}: fewer than 8 elements"
+    for element_id, element in fiche["elements"].items():
+        assert element.get("fr"), f"{path.name}/{element_id}: missing fr"
+        assert element.get("de"), f"{path.name}/{element_id}: missing de"
 
 
 @pytest.mark.parametrize("path", DISCUSSION_FILES, ids=lambda p: p.name)
@@ -96,6 +111,11 @@ def test_curriculum_references_existing_files(path: Path) -> None:
         for prerequisite in lesson.get("prerequisites", []):
             assert prerequisite in lesson_ids, (
                 f"{path.name}/{lesson['id']}: unknown prerequisite {prerequisite}"
+            )
+        sheet = lesson.get("sheet")
+        if sheet:
+            assert (DATA / "fiches" / sheet).exists(), (
+                f"{path.name}/{lesson['id']}: missing sheet {sheet}"
             )
 
 

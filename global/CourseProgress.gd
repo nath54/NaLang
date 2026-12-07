@@ -76,6 +76,24 @@ func _state_key(lesson_id: String, src: String, dst: String) -> String:
 	return "%s|%s>%s" % [lesson_id, src, dst]
 
 
+func has_attempts(lesson_id: String, src: String, dst: String) -> bool:
+	if lesson_id.is_empty():
+		return false
+	var path: String = _history_path(lesson_id, src, dst)
+	if not FileAccess.file_exists(path):
+		return false
+	var file: FileAccess = FileAccess.open(path, FileAccess.READ)
+	if file == null:
+		return false
+	while not file.eof_reached():
+		var line: String = file.get_line()
+		if not line.strip_edges().is_empty():
+			file.close()
+			return true
+	file.close()
+	return false
+
+
 # ---------------------------------------------------------------------------
 # Déblocage persistant des leçons
 # ---------------------------------------------------------------------------

@@ -7,6 +7,8 @@ const CURRICULUM_DIR: String = "res://data/curriculum/";
 
 const EXERCISES_DIR: String = "res://data/exercises/";
 
+const FICHES_DIR: String = "res://data/fiches/";
+
 static var _curriculum_cache: Dictionary = {};
 
 static var _exercise_cache: Dictionary = {};
@@ -46,6 +48,13 @@ static func find_lesson(curriculum: Dictionary, lesson_id: String) -> Dictionary
 		if str(lesson.get("id", "")) == lesson_id:
 			return lesson;
 	return {};
+
+static func get_lesson_sheet_path(lesson: Dictionary) -> String:
+	var sheet: String = str(lesson.get("sheet", ""))
+	if sheet.is_empty():
+		return ""
+	return FICHES_DIR + sheet
+
 
 static func find_lesson_by_course(curriculum: Dictionary, course_path: String, src: String, dst: String) -> Dictionary:
 	var prefix: String = "res://data/cours/%s_%s/" % [src, dst];

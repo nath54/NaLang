@@ -1,0 +1,159 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_pronoms_reflechis",
+	"name": {
+		"fr": "Pronoms réfléchis",
+		"de": "Pronoms réfléchis"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_pronoms_reflechis",
+	"curriculum": "fr_de",
+	"elements": {
+		"bda953cd745b57a080743039df6010a8": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je me lave"
+			],
+			"de": [
+				"ich wasche mich"
+			]
+		},
+		"a8bc8077c51052fbb36776609c11848f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu te laves"
+			],
+			"de": [
+				"du wäschst dich"
+			]
+		},
+		"57133d5a181459df89ee401c02f96fab": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il/elle se lave"
+			],
+			"de": [
+				"er/sie/es wäscht sich"
+			]
+		},
+		"069a0294153357b699c6862c07de2d70": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous nous lavons"
+			],
+			"de": [
+				"wir waschen uns"
+			]
+		},
+		"2d5dcad12c19523f8da48ca1c475af6a": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous vous lavez"
+			],
+			"de": [
+				"ihr wascht euch"
+			]
+		},
+		"ad776242afda5106b0dc68bf8e33841f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils/elles se lavent"
+			],
+			"de": [
+				"sie/Sie waschen sich"
+			]
+		},
+		"18e42063cde854dbab7c92a0989f6be3": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"se laver"
+			],
+			"de": [
+				"sich waschen"
+			]
+		},
+		"859d62ada39852c9badb67d0da77dbee": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"se regarder quelque chose"
+			],
+			"de": [
+				"sich etwas ansehen"
+			]
+		},
+		"5b106b3800f7566794d44f2c29f1255c": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je me regarde quelque chose"
+			],
+			"de": [
+				"ich sehe mir etwas an"
+			]
+		},
+		"67202b8dd9b25d4e9c232dbcc88e09e5": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu te regardes quelque chose"
+			],
+			"de": [
+				"du siehst dir etwas an"
+			]
+		},
+		"44b6a58bb69151b6bbd1b8228e94f9c7": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je me regarde un film"
+			],
+			"de": [
+				"Ich sehe mir einen Film an"
+			]
+		},
+		"2211da86e8055840941bb5c6b1525794": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je me souviens de toi"
+			],
+			"de": [
+				"Ich erinnere mich an dich"
+			]
+		},
+		"043a09ddff9257d48c0cfc344577d8fe": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il se souvient de son enfance"
+			],
+			"de": [
+				"Er erinnert sich an seine Kindheit"
+			]
+		}
+	}
+}

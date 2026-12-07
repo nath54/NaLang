@@ -1,0 +1,181 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_genres",
+	"name": {
+		"fr": "Genres",
+		"de": "Genres"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_genres",
+	"curriculum": "fr_de",
+	"elements": {
+		"fe809013b2e6590f9e66971fd18cb210": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'homme"
+			],
+			"de": [
+				"der Mann"
+			]
+		},
+		"a1566568611b5800801aabc055e54010": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la femme"
+			],
+			"de": [
+				"die Frau"
+			]
+		},
+		"c5aa19fec7ff559fb4e2186315cbd7f3": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'enfant"
+			],
+			"de": [
+				"das Kind"
+			]
+		},
+		"d42c90bd5b5f5e6e9986d2c66713bb45": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le père"
+			],
+			"de": [
+				"der Vater"
+			]
+		},
+		"8ed04bdbeafb56e0aa6430da0f9abdd3": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la mère"
+			],
+			"de": [
+				"die Mutter"
+			]
+		},
+		"ad837a976efc522ab27fec134ba5f798": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le frère"
+			],
+			"de": [
+				"der Bruder"
+			]
+		},
+		"8210ed24c0eb5f199338a5ac89f8ca65": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la sœur"
+			],
+			"de": [
+				"die Schwester"
+			]
+		},
+		"fc4d827b568a594a8edf438bccbc787f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le chien"
+			],
+			"de": [
+				"der Hund"
+			]
+		},
+		"881bf2d81c3c52eab1bbbf8a2169b54f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le chat"
+			],
+			"de": [
+				"die Katze"
+			]
+		},
+		"6778f772e490577d9c0ca1c7bfa61c95": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la maison"
+			],
+			"de": [
+				"das Haus"
+			]
+		},
+		"00d9cf560d065836869ef5bd6f7ee80e": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le livre"
+			],
+			"de": [
+				"das Buch"
+			]
+		},
+		"c8d2b3dc7e735b0a8f500160a8761c9a": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'école"
+			],
+			"de": [
+				"die Schule"
+			]
+		},
+		"09a23ad2616d53eeb2125d589021afd9": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la table"
+			],
+			"de": [
+				"der Tisch"
+			]
+		},
+		"d96ff66231655de7bf2513cab5f5f632": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la fenêtre"
+			],
+			"de": [
+				"das Fenster"
+			]
+		},
+		"f4cc2863bbb95a4cbadb53da17a3b285": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la porte"
+			],
+			"de": [
+				"die Tür"
+			]
+		}
+	}
+}

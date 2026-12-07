@@ -248,8 +248,8 @@ Objectif : éviter les régressions sur le quiz, le tracking et les outils Pytho
       ```
 
 **Critère d'acceptation** : la CI passe sur `main`, et les tests couvrent le calcul du score
-du quiz et la reconstruction du tracking. *(Vérifié localement : 23 tests GDScript / 279
-assertions, 92 tests pytest, `gdlint` sans erreur.)*
+du quiz et la reconstruction du tracking. *(Vérifié localement : 25 tests GDScript / 1859
+assertions, 169 tests pytest, `gdlint` sans erreur.)*
 
 ### 2.3 P1 — Localiser l'interface
 
@@ -326,6 +326,13 @@ d'espace, les cours passent le vérificateur BBCode, et les fiches respectent le
 Vérifié : 0 chemin non ASCII / avec espace / avec apostrophe sous `data/`.
 
 ### 2.5 P1 — Finir le quiz (UX et robustesse)
+
+- [x] Ajouter une fiche de vocabulaire par leçon fr→de (`data/fiches/lesson_fr_de_*.json`,
+      générées par `tools/generate_lesson_sheets.py`) et référencer chaque fiche dans le champ
+      `sheet` du curriculum.
+- [x] Ajouter le bouton **Select sheets of attempted lessons** dans le sélecteur de fiches du
+      quiz : il ajoute toutes les fiches de leçons pour lesquelles au moins un exercice a été
+      essayé (`CourseProgress.has_attempts`).
 
 - [ ] Corriger le double avancement possible via la touche Entrée :
       `Quiz_ecrire.gd` écoute à la fois `Bt_Validate` et l'action `Quiz_Input_Validate`.
@@ -482,6 +489,7 @@ gdformat global pages
 
 # Outils Python
 python tools/migrate_fiches.py
+python tools/generate_lesson_sheets.py --apply
 python tools/compute_importance.py --dry-run
 cd data && python verify_errors.py
 

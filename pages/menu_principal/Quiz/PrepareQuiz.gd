@@ -84,6 +84,14 @@ func _on_ajout_fiche_menu_on_fiche_selected(fiche_path: String) -> void:
 	Global.quiz_selected_fiches.append(fiche_path);
 	%AjoutFicheMenu.visible = false;
 
+
+func _on_attempted_lessons_selected(fiche_paths: Array[String]) -> void:
+	for fiche_path in fiche_paths:
+		if fiche_path in Global.quiz_selected_fiches:
+			continue;
+		ajout_fiche_selection(fiche_path);
+		Global.quiz_selected_fiches.append(fiche_path);
+
 #
 func _on_bouton_fiche_deselectionne(fiche_path: String, bt_node: BoutonAjoutFicheQuiz):
 	bt_node.queue_free();

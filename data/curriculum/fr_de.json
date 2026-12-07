@@ -13,7 +13,8 @@
 					"title": "Alphabet et prononciation",
 					"course": "Debutant/Alphabet_et_Prononciation.txt",
 					"exercises": "Debutant/Alphabet_et_Prononciation.json",
-					"prerequisites": []
+					"prerequisites": [],
+					"sheet": "lesson_fr_de_l_debutant_alphabet.json"
 				},
 				{
 					"id": "l_debutant_salutations",
@@ -22,7 +23,8 @@
 					"exercises": "Debutant/Salutations_et_Se_Presenter.json",
 					"prerequisites": [
 						"l_debutant_alphabet"
-					]
+					],
+					"sheet": "lesson_fr_de_l_debutant_salutations.json"
 				},
 				{
 					"id": "l_debutant_pronoms_verbes",
@@ -31,7 +33,8 @@
 					"exercises": "Debutant/Pronoms_et_Verbes_Essentiels.json",
 					"prerequisites": [
 						"l_debutant_salutations"
-					]
+					],
+					"sheet": "lesson_fr_de_l_debutant_pronoms_verbes.json"
 				},
 				{
 					"id": "l_debutant_nombres",
@@ -40,7 +43,8 @@
 					"exercises": "Debutant/Nombres_et_Age.json",
 					"prerequisites": [
 						"l_debutant_pronoms_verbes"
-					]
+					],
+					"sheet": "lesson_fr_de_l_debutant_nombres.json"
 				},
 				{
 					"id": "l_debutant_phrases_questions",
@@ -49,7 +53,8 @@
 					"exercises": "Debutant/Phrases_Simples_et_Questions.json",
 					"prerequisites": [
 						"l_debutant_nombres"
-					]
+					],
+					"sheet": "lesson_fr_de_l_debutant_phrases_questions.json"
 				},
 				{
 					"id": "l_debutant_genres_articles",
@@ -58,7 +63,8 @@
 					"exercises": "Debutant/Genres_et_Articles_Debutant.json",
 					"prerequisites": [
 						"l_debutant_phrases_questions"
-					]
+					],
+					"sheet": "lesson_fr_de_l_debutant_genres_articles.json"
 				}
 			]
 		},
@@ -74,7 +80,8 @@
 					"exercises": "Grammaire/Bases/Genres.json",
 					"prerequisites": [
 						"l_debutant_genres_articles"
-					]
+					],
+					"sheet": "lesson_fr_de_l_genres.json"
 				},
 				{
 					"id": "l_cas",
@@ -83,7 +90,8 @@
 					"exercises": "Grammaire/Bases/Cas_grammaticaux.json",
 					"prerequisites": [
 						"l_genres"
-					]
+					],
+					"sheet": "lesson_fr_de_l_cas.json"
 				},
 				{
 					"id": "l_articles_definis",
@@ -92,7 +100,8 @@
 					"exercises": "Grammaire/Articles/Articles_Definis.json",
 					"prerequisites": [
 						"l_cas"
-					]
+					],
+					"sheet": "lesson_fr_de_l_articles_definis.json"
 				},
 				{
 					"id": "l_articles_indefinis",
@@ -101,7 +110,8 @@
 					"exercises": "Grammaire/Articles/Articles_Indefinis.json",
 					"prerequisites": [
 						"l_articles_definis"
-					]
+					],
+					"sheet": "lesson_fr_de_l_articles_indefinis.json"
 				}
 			]
 		},
@@ -117,7 +127,8 @@
 					"exercises": "Grammaire/Noms/Declinaisons.json",
 					"prerequisites": [
 						"l_articles_indefinis"
-					]
+					],
+					"sheet": "lesson_fr_de_l_declinaisons_noms.json"
 				},
 				{
 					"id": "l_pluriel",
@@ -126,7 +137,8 @@
 					"exercises": "Grammaire/Noms/Pluriel.json",
 					"prerequisites": [
 						"l_declinaisons_noms"
-					]
+					],
+					"sheet": "lesson_fr_de_l_pluriel.json"
 				},
 				{
 					"id": "l_noms_composes",
@@ -135,7 +147,8 @@
 					"exercises": "Grammaire/Noms/Noms_Composes.json",
 					"prerequisites": [
 						"l_pluriel"
-					]
+					],
+					"sheet": "lesson_fr_de_l_noms_composes.json"
 				},
 				{
 					"id": "l_adjectifs_declinaisons",
@@ -144,7 +157,8 @@
 					"exercises": "Grammaire/Adjectifs/Declinaisons.json",
 					"prerequisites": [
 						"l_noms_composes"
-					]
+					],
+					"sheet": "lesson_fr_de_l_adjectifs_declinaisons.json"
 				},
 				{
 					"id": "l_adjectifs_comparatifs",
@@ -153,7 +167,8 @@
 					"exercises": "Grammaire/Adjectifs/Comparatifs.json",
 					"prerequisites": [
 						"l_adjectifs_declinaisons"
-					]
+					],
+					"sheet": "lesson_fr_de_l_adjectifs_comparatifs.json"
 				},
 				{
 					"id": "l_adjectifs_superlatifs",
@@ -162,7 +177,8 @@
 					"exercises": "Grammaire/Adjectifs/Superlatifs.json",
 					"prerequisites": [
 						"l_adjectifs_comparatifs"
-					]
+					],
+					"sheet": "lesson_fr_de_l_adjectifs_superlatifs.json"
 				}
 			]
 		},
@@ -178,7 +194,8 @@
 					"exercises": "Grammaire/Pronoms/Personnels.json",
 					"prerequisites": [
 						"l_adjectifs_superlatifs"
-					]
+					],
+					"sheet": "lesson_fr_de_l_pronoms_personnels.json"
 				},
 				{
 					"id": "l_pronoms_possessifs",
@@ -187,7 +204,8 @@
 					"exercises": "Grammaire/Pronoms/Possessifs.json",
 					"prerequisites": [
 						"l_pronoms_personnels"
-					]
+					],
+					"sheet": "lesson_fr_de_l_pronoms_possessifs.json"
 				},
 				{
 					"id": "l_pronoms_reflechis",
@@ -196,7 +214,8 @@
 					"exercises": "Grammaire/Pronoms/Reflechis.json",
 					"prerequisites": [
 						"l_pronoms_possessifs"
-					]
+					],
+					"sheet": "lesson_fr_de_l_pronoms_reflechis.json"
 				},
 				{
 					"id": "l_pronoms_relatifs",
@@ -205,7 +224,8 @@
 					"exercises": "Grammaire/Pronoms/Relatifs.json",
 					"prerequisites": [
 						"l_pronoms_reflechis"
-					]
+					],
+					"sheet": "lesson_fr_de_l_pronoms_relatifs.json"
 				}
 			]
 		},
@@ -221,7 +241,8 @@
 					"exercises": "Grammaire/Prepositions/Avec_Accusatif.json",
 					"prerequisites": [
 						"l_pronoms_relatifs"
-					]
+					],
+					"sheet": "lesson_fr_de_l_prepositions_accusatif.json"
 				},
 				{
 					"id": "l_prepositions_datif",
@@ -230,7 +251,8 @@
 					"exercises": "Grammaire/Prepositions/Avec_Datif.json",
 					"prerequisites": [
 						"l_prepositions_accusatif"
-					]
+					],
+					"sheet": "lesson_fr_de_l_prepositions_datif.json"
 				},
 				{
 					"id": "l_prepositions_mixtes",
@@ -239,7 +261,8 @@
 					"exercises": "Grammaire/Prepositions/Mixtes.json",
 					"prerequisites": [
 						"l_prepositions_datif"
-					]
+					],
+					"sheet": "lesson_fr_de_l_prepositions_mixtes.json"
 				},
 				{
 					"id": "l_conjonctions_coordonnantes",
@@ -248,7 +271,8 @@
 					"exercises": "Grammaire/Conjonctions/Coordonnantes.json",
 					"prerequisites": [
 						"l_prepositions_mixtes"
-					]
+					],
+					"sheet": "lesson_fr_de_l_conjonctions_coordonnantes.json"
 				},
 				{
 					"id": "l_conjonctions_subordonnantes",
@@ -257,7 +281,8 @@
 					"exercises": "Grammaire/Conjonctions/Subordonnantes.json",
 					"prerequisites": [
 						"l_conjonctions_coordonnantes"
-					]
+					],
+					"sheet": "lesson_fr_de_l_conjonctions_subordonnantes.json"
 				}
 			]
 		},
@@ -273,7 +298,8 @@
 					"exercises": "Conjugaison/Indicatif/Present.json",
 					"prerequisites": [
 						"l_conjonctions_subordonnantes"
-					]
+					],
+					"sheet": "lesson_fr_de_l_present.json"
 				},
 				{
 					"id": "l_preterit",
@@ -282,7 +308,8 @@
 					"exercises": "Conjugaison/Indicatif/Preterit.json",
 					"prerequisites": [
 						"l_present"
-					]
+					],
+					"sheet": "lesson_fr_de_l_preterit.json"
 				},
 				{
 					"id": "l_parfait",
@@ -291,7 +318,8 @@
 					"exercises": "Conjugaison/Indicatif/Parfait.json",
 					"prerequisites": [
 						"l_preterit"
-					]
+					],
+					"sheet": "lesson_fr_de_l_parfait.json"
 				},
 				{
 					"id": "l_futur_simple",
@@ -300,7 +328,8 @@
 					"exercises": "Conjugaison/Indicatif/Futur_Simple.json",
 					"prerequisites": [
 						"l_parfait"
-					]
+					],
+					"sheet": "lesson_fr_de_l_futur_simple.json"
 				},
 				{
 					"id": "l_imperatif",
@@ -309,7 +338,8 @@
 					"exercises": "Conjugaison/Imperatif/Imperatif.json",
 					"prerequisites": [
 						"l_futur_simple"
-					]
+					],
+					"sheet": "lesson_fr_de_l_imperatif.json"
 				},
 				{
 					"id": "l_verbes_modalite",
@@ -318,7 +348,8 @@
 					"exercises": "Conjugaison/Types_de_Verbes/Verbes_de_Modalite.json",
 					"prerequisites": [
 						"l_imperatif"
-					]
+					],
+					"sheet": "lesson_fr_de_l_verbes_modalite.json"
 				},
 				{
 					"id": "l_verbes_particules_separables",
@@ -327,7 +358,8 @@
 					"exercises": "Conjugaison/Types_de_Verbes/Verbes_a_Particules_Separables.json",
 					"prerequisites": [
 						"l_verbes_modalite"
-					]
+					],
+					"sheet": "lesson_fr_de_l_verbes_particules_separables.json"
 				},
 				{
 					"id": "l_verbes_reflechis",
@@ -336,7 +368,8 @@
 					"exercises": "Conjugaison/Types_de_Verbes/Verbes_Reflechis.json",
 					"prerequisites": [
 						"l_verbes_particules_separables"
-					]
+					],
+					"sheet": "lesson_fr_de_l_verbes_reflechis.json"
 				}
 			]
 		},
@@ -352,7 +385,8 @@
 					"exercises": "Nombres/Cardinaux.json",
 					"prerequisites": [
 						"l_verbes_reflechis"
-					]
+					],
+					"sheet": "lesson_fr_de_l_nombres_cardinaux.json"
 				},
 				{
 					"id": "l_nombres_ordinaux",
@@ -361,7 +395,8 @@
 					"exercises": "Nombres/Ordinaux.json",
 					"prerequisites": [
 						"l_nombres_cardinaux"
-					]
+					],
+					"sheet": "lesson_fr_de_l_nombres_ordinaux.json"
 				},
 				{
 					"id": "l_salutations",
@@ -370,7 +405,8 @@
 					"exercises": "Expressions_Idiomatiques/Salutations.json",
 					"prerequisites": [
 						"l_nombres_ordinaux"
-					]
+					],
+					"sheet": "lesson_fr_de_l_salutations.json"
 				},
 				{
 					"id": "l_politesse",
@@ -379,7 +415,8 @@
 					"exercises": "Expressions_Idiomatiques/Politesse.json",
 					"prerequisites": [
 						"l_salutations"
-					]
+					],
+					"sheet": "lesson_fr_de_l_politesse.json"
 				},
 				{
 					"id": "l_expressions_courantes",
@@ -388,7 +425,8 @@
 					"exercises": "Expressions_Idiomatiques/Expressions_Courantes.json",
 					"prerequisites": [
 						"l_politesse"
-					]
+					],
+					"sheet": "lesson_fr_de_l_expressions_courantes.json"
 				}
 			]
 		}

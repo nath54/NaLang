@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_debutant_nombres",
+	"name": {
+		"fr": "Nombres et âge",
+		"de": "Nombres et âge"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_debutant_nombres",
+	"curriculum": "fr_de",
+	"elements": {
+		"99e745ad675556028c13a9ee6aa4be5b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sept"
+			],
+			"de": [
+				"sieben"
+			]
+		},
+		"df7ec51e54955bb6b25ce47ec1c93a2b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"54"
+			],
+			"de": [
+				"vierundfünfzig"
+			]
+		},
+		"188cdf99074459f48a8430e2733c5473": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai dix ans"
+			],
+			"de": [
+				"Ich bin zehn Jahre alt"
+			]
+		},
+		"de4dd43f43c55249bfd94a0e634bb6f8": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quel âge as-tu ? (informel)"
+			],
+			"de": [
+				"Wie alt bist du?"
+			]
+		},
+		"a9a9431028cf58feb1903ad5487e5826": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quel âge avez-vous ? (formel)"
+			],
+			"de": [
+				"Wie alt sind Sie?"
+			]
+		},
+		"8c50afea672a560e9953c6773fdb5397": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai ... ans"
+			],
+			"de": [
+				"Ich bin ... Jahre alt"
+			]
+		},
+		"a27fee4bc7a2566d8afda2dd5b404f72": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cela coûte cinq euros"
+			],
+			"de": [
+				"Das kostet fünf Euro"
+			]
+		},
+		"f70760f1fb6f5b6da1a0ff0bcc4ce7f3": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Mon numéro est"
+			],
+			"de": [
+				"Meine Nummer ist"
+			]
+		},
+		"a30042776b7f5bb78f4c3f3f9d29aba1": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est dix heures"
+			],
+			"de": [
+				"Es ist zehn Uhr"
+			]
+		}
+	}
+}

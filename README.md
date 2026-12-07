@@ -53,6 +53,9 @@ exist. Adding a new source language requires:
 exercises. It introduces noun gender with a controlled vocabulary before the existing
 Genres/Articles lessons. Seven early-vocabulary sheets are included in `data/fiches/`
 (greetings, numbers, essential verbs, everyday objects, food, adjectives, grammar words).
+Every fr→de lesson also has its own `lesson_fr_de_<lesson_id>.json` sheet, generated from
+the lesson exercises and course text. In the quiz sheet selector, **Select sheets of attempted
+lessons** adds all lesson sheets for which at least one exercise has been attempted.
 
 See `docs/dev/TODO.md` for the localization roadmap.
 
@@ -118,7 +121,7 @@ pages/                  UI scenes and scripts
     NotionsImportantes/ Course browser
     Parametres/         Language pair and UI locale selection
 data/
-  fiches/               Vocabulary sheets (JSON, schema v2)
+  fiches/               Vocabulary sheets and lesson sheets (JSON, schema v2)
   cours/                BBCode courses, one directory per language pair
   curriculum/           Lesson roadmaps (JSON, one per language pair)
   exercises/            Exercise banks (JSON, aligned with the curriculum)
@@ -186,6 +189,17 @@ Any new theme must define the same variation names to switch cleanly at runtime.
 - `importance` and `frequency` can be numbers or per-language dictionaries.
 - Legacy sheets (`elements` as an array) are normalized at load time.
 
+### Lesson sheets
+
+Each fr→de curriculum lesson has a matching sheet in `data/fiches/lesson_fr_de_<id>.json`.
+The curriculum lesson stores the filename in its `sheet` field. Lesson sheets use the same
+schema v2 and add `lesson` and `curriculum` metadata. Regenerate them with:
+
+```bash
+python tools/generate_lesson_sheets.py          # dry run
+python tools/generate_lesson_sheets.py --apply  # write sheets + curriculum fields
+```
+
 ### Conversations
 
 ```json
@@ -249,6 +263,9 @@ Question selection combines element importance and `1 - knowledge`, controlled b
 ```bash
 # Migrate legacy sheets to schema v2
 python tools/migrate_fiches.py
+
+# Regenerate the fr→de lesson sheets and curriculum sheet references
+python tools/generate_lesson_sheets.py --apply
 
 # Recompute importance from word frequency (requires wordfreq)
 pip install wordfreq
