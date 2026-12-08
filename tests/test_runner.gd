@@ -776,6 +776,7 @@ func _test_settings_page() -> void:
 	_check(node.get_node("%Bt_Reset") is Button, "settings page reset button");
 	_check(node.get_node("%Bt_Export") is Button, "settings page export button");
 	_check(node.get_node("%Bt_Import") is Button, "settings page import button");
+	_check(node.get_node("%Bt_Privacy") is Button, "settings page privacy button");
 	_check(node.get_node("%ConfirmReset") is ConfirmationDialog, "settings page reset confirmation");
 	_check(node.get_node("%ConfirmImport") is ConfirmationDialog, "settings page import confirmation");
 

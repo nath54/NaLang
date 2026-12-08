@@ -1,7 +1,7 @@
 # NaLang
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Godot Engine](https://img.shields.io/badge/Godot-4.2-478cbf?logo=godotengine&logoColor=white)](https://godotengine.org)
+[![Godot Engine](https://img.shields.io/badge/Godot-4.7.2-478cbf?logo=godotengine&logoColor=white)](https://godotengine.org)
 
 NaLang is a cross-platform language-learning application built with Godot 4. It combines
 hierarchical grammar and vocabulary courses with customizable flashcards and adaptive quizzes,
@@ -61,13 +61,15 @@ See `docs/dev/TODO.md` for the localization roadmap.
 
 ## Requirements
 
-- **Godot 4.2** (GL Compatibility renderer).
+- **Godot 4.7.2** (GL Compatibility renderer).
+- For Android exports: Android SDK Platform 37, Build-Tools 37.0.0, JDK 17, and the
+  Godot Android build template installed in `android/`.
 - Python 3.9+ for the data-maintenance scripts (optional).
 
 ## Running
 
 ```bash
-# From the project root, with the Godot 4.2 binary on your PATH:
+# From the project root, with the Godot 4.7.2 binary on your PATH:
 godot --path .
 
 # Headless smoke test:
@@ -275,7 +277,7 @@ python tools/compute_importance.py --dry-run
 python data/verify_errors.py
 
 # Export every preset and write build/SHA256SUMS-<version>.txt
-python tools/export_all.py --godot "D:/path/to/Godot_v4.2-stable_win64_console.exe"
+python tools/export_all.py --godot "D:/path/to/Godot_v4.7.2-stable_win64.exe"
 ```
 
 ## Localization
@@ -294,6 +296,10 @@ python tools/export_all.py --godot "D:/path/to/Godot_v4.2-stable_win64_console.e
 - Dynamic strings in scripts are wrapped with `tr()`.
 - Static scene text (`Label`, `Button`, `RichTextLabel`, placeholder text) is translated by
   `Global.translate_ui()` when a scene becomes current and whenever the UI locale changes.
+
+## Privacy
+
+Privacy policy: https://nath54.github.io/NaLang/privacy.html
 
 ## Contributing
 

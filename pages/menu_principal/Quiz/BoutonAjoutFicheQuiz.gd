@@ -16,5 +16,3 @@ func _on_button_ready():
 
 func _on_button_pressed() -> void:
 	on_ajout.emit(self.fiche_path, self);
-
-

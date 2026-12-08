@@ -65,4 +65,3 @@ func _on_bt_nouvelle_fiche_pressed() -> void:
 	Global.ouverture_fiche = "";
 	Global.ouverture_fiche_readonly = false;
 	get_tree().change_scene_to_file("res://pages/menu_principal/FichesCustom/EditFiche.tscn");
-

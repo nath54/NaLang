@@ -108,7 +108,7 @@
       d'indentation (seuls des avertissements de style préexistants subsistent).
 - [x] Supprimer l'installation temporaire de `gdtoolkit` du projet.
 
-> **Validé en headless** : Godot 4.2 est disponible et les tests automatisés (section 2.2)
+> **Validé en headless** : Godot 4.7.2 est disponible et les tests automatisés (section 2.2)
 > couvrent le chargement, le score, le tracking et les parcours principaux. Il reste à faire
 > les vérifications manuelles de l'éditeur et des écrans listées en 2.1.
 
@@ -155,7 +155,7 @@
 
 Objectif : s'assurer que les corrections ci-dessus fonctionnent réellement et n'ont rien cassé.
 
-- [x] Installer **Godot 4.2** (version correspondant à `config/features`).
+- [x] Installer **Godot 4.7.2** (version correspondant à `config/features`).
 - [x] Vérifier le chargement headless :
       ```bash
       godot --headless --path . --quit
@@ -229,7 +229,7 @@ Objectif : éviter les régressions sur le quiz, le tracking et les outils Pytho
       (les règles de nommage/ordre existantes sont désactivées et documentées ; les corriger
       progressivement lors du refactor 2.7).
 - [x] Ajouter une CI GitHub Actions (`.github/workflows/ci.yml`) :
-      - [x] job GDScript : Godot 4.2 headless + `gdlint` + tests ;
+      - [x] job GDScript : Godot 4.7.2 headless + `gdlint` + tests ;
       - [x] job Python : `pytest` sur `tests/` + `data/verify_errors.py`.
 - [x] Rendre `data/verify_errors.py` importable et testable :
       - [x] déplacer l'exécution dans `main()` sous `if __name__ == "__main__":` ;
@@ -248,7 +248,7 @@ Objectif : éviter les régressions sur le quiz, le tracking et les outils Pytho
       ```
 
 **Critère d'acceptation** : la CI passe sur `main`, et les tests couvrent le calcul du score
-du quiz et la reconstruction du tracking. *(Vérifié localement : 25 tests GDScript / 1859
+du quiz et la reconstruction du tracking. *(Vérifié localement : 25 tests GDScript / 1860
 assertions, 169 tests pytest, `gdlint` sans erreur.)*
 
 ### 2.3 P1 — Localiser l'interface
@@ -494,7 +494,7 @@ python tools/compute_importance.py --dry-run
 cd data && python verify_errors.py
 
 # Exporter toutes les plateformes et générer les sommes SHA-256
-python tools/export_all.py --godot "D:/path/to/Godot_v4.2-stable_win64_console.exe"
+python tools/export_all.py --godot "D:/path/to/Godot_v4.7.2-stable_win64.exe"
 ```
 
 ---
@@ -503,8 +503,8 @@ python tools/export_all.py --godot "D:/path/to/Godot_v4.2-stable_win64_console.e
 
 - **Pas de binaire Godot dans l'environnement de travail** : les corrections ont été validées
   par parsing statique (`gdtoolkit`) mais pas par exécution. La section 2.1 est donc prioritaire.
-- **`project.godot` cible Godot 4.2** : ne pas introduire d'API 4.3+ avant décision de montée
-  de version.
+- **`project.godot` cible Godot 4.7.2** : les exports Android utilisent Target SDK 37 et
+  Build-Tools 37.0.0.
 - **Les cours sont générés** (voir `data/prompt_cours.txt`) : toute correction de contenu doit
   être répercutée dans les prompts ou dans `data/verify_errors.py`.
 - **Chemins accentués** : risque principal pour les exports Android/Windows ; à traiter avant

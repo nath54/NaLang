@@ -94,7 +94,7 @@ static func import_user_data(
 	#
 	var targets: Dictionary = {};
 	for file in files:
-		if file == MANIFEST_PATH:
+		if file == MANIFEST_PATH or file.ends_with("/"):
 			continue;
 		#
 		var relative_path: String = _backup_relative_path(file);

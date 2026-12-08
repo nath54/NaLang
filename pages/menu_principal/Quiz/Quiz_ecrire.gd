@@ -153,5 +153,3 @@ func _input(_event):
 
 func _exit_tree() -> void:
 	Tracking.flush();
-
-

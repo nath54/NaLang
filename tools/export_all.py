@@ -2,7 +2,7 @@
 """Export every preset from export_presets.cfg and write SHA-256 checksums.
 
 Usage:
-    python tools/export_all.py --godot "D:/Apps/Godot.../Godot_v4.2-stable_win64_console.exe"
+    python tools/export_all.py --godot "D:/Apps/Godot.../Godot_v4.7.2-stable_win64.exe"
 
 The Android keystore environment file is read from
 ~/.config/NaLang/nalang-release.env when it exists.

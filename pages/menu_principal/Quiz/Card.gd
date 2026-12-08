@@ -23,5 +23,3 @@ func set_text_content(txt: String, lang: String) -> void:
 	if is_ready and %Label != null:
 		%Label.text = text_content;
 		%Lang.text = "("+lang_content+")";
-
-

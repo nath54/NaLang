@@ -8,15 +8,19 @@
 
 config_version=5
 
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
 [application]
 
 config/name="NaLang"
 config/description="\"NaLang\" est une petite application faite pour apprendre diverses langues de façon ludique, en proposant des fiches de cours pour se rappeler des différents éléments de grammaire, conjugaison et lexique.
 Cette application permet aussi de se créer des fiches de vocabulaire personnalisées pour pouvoir s'interroger dessus au moyen de quiz pour réviser de façon approfondie votre vocabulaire et vous permettre d'apprendre ainsi plus efficacement beaucoup de mots dans diverses langues."
-config/version="0.9.7.3"
+config/version="0.9.7.4"
 config/tags=PackedStringArray("serious_project")
 run/main_scene="res://pages/menu_principal/MainMenu.tscn"
-config/features=PackedStringArray("4.2", "GL Compatibility")
+config/features=PackedStringArray("4.7", "GL Compatibility")
 run/low_processor_mode=true
 boot_splash/show_image=false
 config/icon="res://icon.svg"
@@ -47,7 +51,7 @@ theme/custom_font="res://res/Merriweather/Merriweather-Regular.ttf"
 
 Quiz_Input_Validate={
 "deadzone": 0.5,
-"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":4194309,"key_label":0,"unicode":0,"echo":false,"script":null)
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":4194309,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
 ]
 }
 
