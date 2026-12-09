@@ -21,9 +21,9 @@ func _ready() -> void:
 		%Lang_Selection_Items.add_child(item);
 	#
 	%UiLocaleLabel.text = tr("Interface language:");
-	%OptUiLocale.clear();
-	for i in range(UI_LOCALES.size()):
-		%OptUiLocale.add_item(UI_LOCALE_LABELS[i], i);
+	# %OptUiLocale.clear();
+	# for i in range(UI_LOCALES.size()):
+	# 	%OptUiLocale.add_item(UI_LOCALE_LABELS[i], i);
 	var locale_index: int = UI_LOCALES.find(Global.ui_locale);
 	if locale_index < 0:
 		locale_index = 0;

@@ -1,4 +1,4 @@
-[gd_resource type="Theme" load_steps=37 format=3 uid="uid://dg0hhnxq60knj"]
+[gd_resource type="Theme" format=3 uid="uid://dg0hhnxq60knj"]
 
 [ext_resource type="FontFile" uid="uid://bsr8nhufh0a8q" path="res://res/Merriweather/Merriweather-Regular.ttf" id="1_jpc4o"]
 [ext_resource type="StyleBox" uid="uid://bhp2fpt6yc0vo" path="res://res/Theme/Bt_Disabled.tres" id="2_7gbjd"]
@@ -591,10 +591,10 @@ PopupMenu/colors/font_hover_color = Color(0, 0, 0, 1)
 PopupMenu/colors/font_outline_color = Color(0, 0, 0, 1)
 PopupMenu/colors/font_separator_color = Color(0, 0, 0, 1)
 PopupMenu/colors/font_separator_outline_color = Color(0, 0, 0, 1)
-PopupMenu/constants/h_separation = 0
-PopupMenu/constants/icon_max_width = 0
+PopupMenu/constants/h_separation = 15
+PopupMenu/constants/icon_max_width = 32
 PopupMenu/constants/indent = 0
-PopupMenu/constants/item_end_padding = 5
+PopupMenu/constants/item_end_padding = 15
 PopupMenu/constants/item_start_padding = 5
 PopupMenu/constants/outline_size = 0
 PopupMenu/constants/separator_outline_size = 0
