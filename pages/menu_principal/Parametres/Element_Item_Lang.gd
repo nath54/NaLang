@@ -1,11 +1,12 @@
 extends Control
 class_name Element_Item_Lang
 
-var lang: String = "fr";
+@export var lang: String = "fr";
 
 var is_ready: bool = false;
 
 signal lang_selected(l: String);
+
 
 func _ready():
 	#

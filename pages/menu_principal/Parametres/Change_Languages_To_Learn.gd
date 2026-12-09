@@ -3,9 +3,23 @@ extends Control
 const LANG_SELECTION_SRC: int = 0;
 const LANG_SELECTION_DST: int = 1;
 const LANG_ITEM_SCENE: PackedScene = preload("res://pages/menu_principal/Parametres/Element_Item_Lang.tscn");
-const UI_LOCALES: Array[String] = ["fr", "en", "cn", "jp", "es", "de", "kr"];
+const UI_LOCALES: Array[String] = [
+	"en",
+	"fr",
+	"de",
+	"es",
+	"jp",
+	"cn",
+	"kr"
+];
 const UI_LOCALE_LABELS: Array[String] = [
-	"French", "English", "中文（普通话）", "日本語", "Español", "Deutsch", "한국어"
+	"English",
+	"French",
+	"Deutsch",
+	"Español",
+	"中文（普通话）",
+	"日本語",
+	"한국어"
 ];
 
 var lang_selection: int = LANG_SELECTION_DST;
@@ -13,17 +27,6 @@ var lang_selection: int = LANG_SELECTION_DST;
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	#
-	for lang in Global.LANGUAGES_NAMES.keys():
-		#
-		var item: Element_Item_Lang = LANG_ITEM_SCENE.instantiate();
-		item.set_lang(lang);
-		item.lang_selected.connect(on_lang_selected);
-		%Lang_Selection_Items.add_child(item);
-	#
-	%UiLocaleLabel.text = tr("Interface language:");
-	# %OptUiLocale.clear();
-	# for i in range(UI_LOCALES.size()):
-	# 	%OptUiLocale.add_item(UI_LOCALE_LABELS[i], i);
 	var locale_index: int = UI_LOCALES.find(Global.ui_locale);
 	if locale_index < 0:
 		locale_index = 0;
@@ -73,7 +76,7 @@ func _on_opt_ui_locale_item_selected(index: int) -> void:
 	if index < 0 or index >= UI_LOCALES.size():
 		return;
 	Global.set_ui_locale(UI_LOCALES[index]);
-	%UiLocaleLabel.text = tr("Interface language:");
+	get_tree().reload_current_scene();
 
 
 func _on_bt_cancel_pressed():

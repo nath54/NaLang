@@ -1,6 +1,14 @@
 [gd_scene format=3 uid="uid://cieyct027hnjr"]
 
 [ext_resource type="Texture2D" uid="uid://d4b7vy2b7qt7f" path="res://res/icons/ok.svg" id="1_anptl"]
+[ext_resource type="Script" uid="uid://dkheqd18tur4l" path="res://pages/menu_principal/Welcoming/welcoming.gd" id="1_djae3"]
+[ext_resource type="Texture2D" uid="uid://gpaaoih118xc" path="res://res/Flags/us.png" id="2_py2in"]
+[ext_resource type="Texture2D" uid="uid://54evjn4djwmm" path="res://res/Flags/fr.png" id="3_36rfu"]
+[ext_resource type="Texture2D" uid="uid://6w807wkq62l1" path="res://res/Flags/de.png" id="4_h7lx2"]
+[ext_resource type="Texture2D" uid="uid://didafshln06n7" path="res://res/Flags/es.png" id="5_jssks"]
+[ext_resource type="Texture2D" uid="uid://djhjqbi4d0to" path="res://res/Flags/jp.png" id="6_uga1y"]
+[ext_resource type="Texture2D" uid="uid://b55y7i3jn0atk" path="res://res/Flags/cn.png" id="7_afuve"]
+[ext_resource type="Texture2D" uid="uid://bjrbfq4bgajnd" path="res://res/Flags/kr.png" id="8_heqhe"]
 
 [node name="Welcoming" type="Control" unique_id=1626080541]
 layout_mode = 3
@@ -9,6 +17,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_djae3")
 
 [node name="Panel" type="Panel" parent="." unique_id=1573195729]
 layout_mode = 1
@@ -43,15 +52,59 @@ size_flags_horizontal = 3
 layout_mode = 2
 theme_override_constants/separation = 15
 
+[node name="OptUiLocale" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=816020428]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 40)
+layout_mode = 2
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 0
+theme_override_constants/h_separation = 10
+theme_override_constants/icon_max_width = 35
+theme_override_constants/align_to_largest_stylebox = 0
+theme_override_constants/line_spacing = 0
+theme_override_constants/arrow_margin = 0
+autowrap_mode = 3
+expand_icon = true
+selected = 0
+fit_to_longest_item = false
+allow_reselect = true
+item_count = 7
+popup/item_0/text = "English"
+popup/item_0/icon = ExtResource("2_py2in")
+popup/item_0/id = 1
+popup/item_1/text = "French"
+popup/item_1/icon = ExtResource("3_36rfu")
+popup/item_1/id = 0
+popup/item_2/text = "Deutsch"
+popup/item_2/icon = ExtResource("4_h7lx2")
+popup/item_2/id = 5
+popup/item_3/text = "Español"
+popup/item_3/icon = ExtResource("5_jssks")
+popup/item_3/id = 4
+popup/item_4/text = "中文（普通话）"
+popup/item_4/icon = ExtResource("6_uga1y")
+popup/item_4/id = 2
+popup/item_5/text = "日本語"
+popup/item_5/icon = ExtResource("7_afuve")
+popup/item_5/id = 3
+popup/item_6/text = "한국어"
+popup/item_6/icon = ExtResource("8_heqhe")
+popup/item_6/id = 6
+
 [node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=186273269]
 layout_mode = 2
 alignment = 1
 
-[node name="Bt_Retour" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=108560200]
+[node name="Bt_Valider" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=108560200]
 custom_minimum_size = Vector2(140, 40)
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour" unique_id=700200032]
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Valider" unique_id=700200032]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -63,21 +116,23 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="VBoxContainer" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer" unique_id=1646531568]
+[node name="VBoxContainer" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Valider/MarginContainer" unique_id=1646531568]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="TextureRect" type="TextureRect" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer" unique_id=1066636952]
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Valider/MarginContainer/VBoxContainer" unique_id=1066636952]
 custom_minimum_size = Vector2(30, 30)
 layout_mode = 2
 texture = ExtResource("1_anptl")
 expand_mode = 5
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer" unique_id=1615450218]
+[node name="Label" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Valider/MarginContainer/VBoxContainer" unique_id=1615450218]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Valider"
+text = "Validate"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[connection signal="item_selected" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OptUiLocale" to="." method="_on_opt_ui_locale_item_selected"]
