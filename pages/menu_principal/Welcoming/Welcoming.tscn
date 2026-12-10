@@ -54,7 +54,6 @@ size_flags_vertical = 3
 
 [node name="WelcomePage1" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer" unique_id=119504058]
 unique_name_in_owner = true
-visible = false
 layout_mode = 2
 theme_override_constants/separation = 50
 
@@ -93,7 +92,7 @@ transparent_bg = true
 handle_input_locally = false
 gui_disable_input = true
 size = Vector2i(400, 250)
-render_target_update_mode = 0
+render_target_update_mode = 4
 
 [node name="WelcomingAnimation" parent="MarginContainer/ScrollContainer/CenterContainer/WelcomePage1/SubViewportContainer/SubViewport" unique_id=391174808 instance=ExtResource("2_36rfu")]
 
@@ -183,6 +182,7 @@ vertical_alignment = 1
 
 [node name="WelcomePage2" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer" unique_id=1894272888]
 unique_name_in_owner = true
+visible = false
 layout_mode = 2
 theme_override_constants/separation = 50
 

@@ -2,6 +2,11 @@ extends Control
 
 
 func _ready():
+	# Premier lancement : aucune sauvegarde utilisateur -> page de bienvenue.
+	if not FileAccess.file_exists(SettingsLib.SETTINGS_PATH):
+		get_tree().change_scene_to_file("res://pages/menu_principal/Welcoming/Welcoming.tscn");
+		return;
+	#
 	var text_path_src = "res://res/Flags/"+Global.current_lang_src+".svg";
 	var text_path_dst = "res://res/Flags/"+Global.current_lang_dst+".svg";
 	%Lang1.texture = load(text_path_src);

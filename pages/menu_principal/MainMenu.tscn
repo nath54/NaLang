@@ -1,6 +1,6 @@
-[gd_scene load_steps=14 format=3 uid="uid://d013h3og61ea2"]
+[gd_scene format=3 uid="uid://d013h3og61ea2"]
 
-[ext_resource type="Script" path="res://pages/menu_principal/MainMenu.gd" id="1_ai6pd"]
+[ext_resource type="Script" uid="uid://bllmdpycnoiqp" path="res://pages/menu_principal/MainMenu.gd" id="1_ai6pd"]
 [ext_resource type="FontFile" uid="uid://yt2613vljm7s" path="res://res/Merriweather/Merriweather-Italic.ttf" id="1_cuyiy"]
 [ext_resource type="Texture2D" uid="uid://csfumuixporbi" path="res://res/Flags/fr.svg" id="3_ihvs5"]
 [ext_resource type="FontFile" uid="uid://bsr8nhufh0a8q" path="res://res/Merriweather/Merriweather-Regular.ttf" id="4_2f6tj"]
@@ -19,7 +19,7 @@ font_size = 40
 outline_size = 5
 outline_color = Color(0, 0, 0, 1)
 
-[node name="MainMenu" type="Control"]
+[node name="MainMenu" type="Control" unique_id=223241570]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -28,7 +28,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ai6pd")
 
-[node name="Panel" type="Panel" parent="."]
+[node name="Panel" type="Panel" parent="." unique_id=1391002535]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -36,7 +36,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="CenterContainer" type="CenterContainer" parent="."]
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1205519370]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -44,16 +44,16 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=933336598]
 layout_mode = 2
 theme_override_constants/separation = 10
 alignment = 1
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/VBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/VBoxContainer" unique_id=1775934654]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="Titre" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer"]
+[node name="Titre" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer" unique_id=102455050]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.74902, 0.705882, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
@@ -66,42 +66,42 @@ text = "NaLang"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Signature" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer"]
+[node name="Signature" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer" unique_id=1542918771]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_cuyiy")
 text = "by Nathan Cerisara"
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="HSeparator" type="HSeparator" parent="CenterContainer/VBoxContainer"]
+[node name="HSeparator" type="HSeparator" parent="CenterContainer/VBoxContainer" unique_id=49656283]
 layout_mode = 2
 theme_override_constants/separation = 35
 
-[node name="RichTextLabel" type="RichTextLabel" parent="CenterContainer/VBoxContainer"]
-layout_direction = 1
+[node name="RichTextLabel" type="RichTextLabel" parent="CenterContainer/VBoxContainer" unique_id=1473991035]
 layout_mode = 2
 size_flags_vertical = 6
+layout_direction = 1
 text = "Learn new languages more easily!"
 fit_content = true
 scroll_following = true
 
-[node name="HSeparator3" type="HSeparator" parent="CenterContainer/VBoxContainer"]
+[node name="HSeparator3" type="HSeparator" parent="CenterContainer/VBoxContainer" unique_id=1515936121]
 layout_mode = 2
 theme_override_constants/separation = 35
 
-[node name="VBoxContainer2" type="VBoxContainer" parent="CenterContainer/VBoxContainer"]
+[node name="VBoxContainer2" type="VBoxContainer" parent="CenterContainer/VBoxContainer" unique_id=1887598901]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2"]
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2" unique_id=557299380]
 layout_mode = 2
 text = "Selected learning language:"
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="CenterContainer/VBoxContainer/VBoxContainer2"]
+[node name="HBoxContainer2" type="HBoxContainer" parent="CenterContainer/VBoxContainer/VBoxContainer2" unique_id=1723887250]
 layout_mode = 2
 theme_override_constants/separation = 25
 alignment = 1
 
-[node name="Lang1" type="TextureRect" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2"]
+[node name="Lang1" type="TextureRect" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2" unique_id=45664842]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 100)
 layout_mode = 2
@@ -109,7 +109,7 @@ texture = ExtResource("3_ihvs5")
 expand_mode = 2
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2"]
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2" unique_id=1151113937]
 layout_mode = 2
 text = "->"
 label_settings = SubResource("LabelSettings_irfoa")
@@ -117,21 +117,21 @@ horizontal_alignment = 1
 vertical_alignment = 1
 text_direction = 1
 
-[node name="Lang2" type="TextureRect" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2"]
+[node name="Lang2" type="TextureRect" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2" unique_id=190453743]
 unique_name_in_owner = true
 layout_mode = 2
 texture = ExtResource("4_625v4")
 expand_mode = 2
 stretch_mode = 5
 
-[node name="CenterContainer" type="CenterContainer" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2"]
+[node name="CenterContainer" type="CenterContainer" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2" unique_id=821768711]
 layout_mode = 2
 
-[node name="Bt_Change_Lang" type="Button" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/CenterContainer"]
+[node name="Bt_Change_Lang" type="Button" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/CenterContainer" unique_id=1354187560]
 custom_minimum_size = Vector2(140, 60)
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/CenterContainer/Bt_Change_Lang"]
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/CenterContainer/Bt_Change_Lang" unique_id=227993587]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -143,18 +143,18 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/CenterContainer/Bt_Change_Lang/MarginContainer"]
+[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/CenterContainer/Bt_Change_Lang/MarginContainer" unique_id=1403550965]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/CenterContainer/Bt_Change_Lang/MarginContainer/VBoxContainer"]
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/CenterContainer/Bt_Change_Lang/MarginContainer/VBoxContainer" unique_id=1646114185]
 custom_minimum_size = Vector2(30, 30)
 layout_mode = 2
 texture = ExtResource("6_5vp33")
 expand_mode = 5
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/CenterContainer/Bt_Change_Lang/MarginContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/CenterContainer/Bt_Change_Lang/MarginContainer/VBoxContainer" unique_id=1165891074]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
@@ -162,22 +162,22 @@ text = "Change"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="HSeparator4" type="HSeparator" parent="CenterContainer/VBoxContainer"]
+[node name="HSeparator4" type="HSeparator" parent="CenterContainer/VBoxContainer" unique_id=1788046234]
 layout_mode = 2
 theme_override_constants/separation = 35
 
-[node name="GridContainer" type="GridContainer" parent="CenterContainer/VBoxContainer"]
+[node name="GridContainer" type="GridContainer" parent="CenterContainer/VBoxContainer" unique_id=1423432729]
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_constants/h_separation = 20
 theme_override_constants/v_separation = 20
 columns = 2
 
-[node name="Bt_NotionsImportantes" type="Button" parent="CenterContainer/VBoxContainer/GridContainer"]
+[node name="Bt_NotionsImportantes" type="Button" parent="CenterContainer/VBoxContainer/GridContainer" unique_id=691562459]
 custom_minimum_size = Vector2(200, 100)
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_NotionsImportantes"]
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_NotionsImportantes" unique_id=501069282]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -189,30 +189,30 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_NotionsImportantes/MarginContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_NotionsImportantes/MarginContainer" unique_id=861792392]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/GridContainer/Bt_NotionsImportantes/MarginContainer/HBoxContainer"]
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/GridContainer/Bt_NotionsImportantes/MarginContainer/HBoxContainer" unique_id=1433698252]
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 texture = ExtResource("6_cn1g1")
 expand_mode = 4
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/GridContainer/Bt_NotionsImportantes/MarginContainer/HBoxContainer"]
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/GridContainer/Bt_NotionsImportantes/MarginContainer/HBoxContainer" unique_id=1122981184]
 custom_minimum_size = Vector2(50, 0)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Lessons"
 vertical_alignment = 1
-autowrap_mode = 2
+autowrap_mode = 3
 
-[node name="Bt_Discussions" type="Button" parent="CenterContainer/VBoxContainer/GridContainer"]
+[node name="Bt_Discussions" type="Button" parent="CenterContainer/VBoxContainer/GridContainer" unique_id=676597810]
 custom_minimum_size = Vector2(200, 100)
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Discussions"]
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Discussions" unique_id=1015821875]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -224,30 +224,30 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Discussions/MarginContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Discussions/MarginContainer" unique_id=1838745358]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Discussions/MarginContainer/HBoxContainer"]
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Discussions/MarginContainer/HBoxContainer" unique_id=1937650144]
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 texture = ExtResource("7_7jvhe")
 expand_mode = 4
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Discussions/MarginContainer/HBoxContainer"]
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Discussions/MarginContainer/HBoxContainer" unique_id=1921159007]
 custom_minimum_size = Vector2(50, 0)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Sample discussions"
 vertical_alignment = 1
-autowrap_mode = 2
+autowrap_mode = 3
 
-[node name="Bt_FichesCustoms" type="Button" parent="CenterContainer/VBoxContainer/GridContainer"]
+[node name="Bt_FichesCustoms" type="Button" parent="CenterContainer/VBoxContainer/GridContainer" unique_id=783799916]
 custom_minimum_size = Vector2(200, 100)
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_FichesCustoms"]
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_FichesCustoms" unique_id=212746939]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -259,30 +259,30 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_FichesCustoms/MarginContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_FichesCustoms/MarginContainer" unique_id=136071096]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/GridContainer/Bt_FichesCustoms/MarginContainer/HBoxContainer"]
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/GridContainer/Bt_FichesCustoms/MarginContainer/HBoxContainer" unique_id=1675059331]
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 texture = ExtResource("8_xnmgo")
 expand_mode = 4
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/GridContainer/Bt_FichesCustoms/MarginContainer/HBoxContainer"]
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/GridContainer/Bt_FichesCustoms/MarginContainer/HBoxContainer" unique_id=663242606]
 custom_minimum_size = Vector2(50, 0)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Sheets"
 vertical_alignment = 1
-autowrap_mode = 2
+autowrap_mode = 3
 
-[node name="Bt_Quiz" type="Button" parent="CenterContainer/VBoxContainer/GridContainer"]
+[node name="Bt_Quiz" type="Button" parent="CenterContainer/VBoxContainer/GridContainer" unique_id=1584483209]
 custom_minimum_size = Vector2(200, 100)
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Quiz"]
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Quiz" unique_id=1815446164]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -294,26 +294,26 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Quiz/MarginContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Quiz/MarginContainer" unique_id=1505915449]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Quiz/MarginContainer/HBoxContainer"]
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Quiz/MarginContainer/HBoxContainer" unique_id=863487641]
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 texture = ExtResource("9_lmcfw")
 expand_mode = 4
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Quiz/MarginContainer/HBoxContainer"]
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Quiz/MarginContainer/HBoxContainer" unique_id=1591956751]
 custom_minimum_size = Vector2(50, 0)
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Quiz"
 vertical_alignment = 1
-autowrap_mode = 2
+autowrap_mode = 3
 
-[node name="HintLabel" type="Label" parent="CenterContainer/VBoxContainer"]
+[node name="HintLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=201225636]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
@@ -324,21 +324,21 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="HSeparator2" type="HSeparator" parent="CenterContainer/VBoxContainer"]
+[node name="HSeparator2" type="HSeparator" parent="CenterContainer/VBoxContainer" unique_id=1775572566]
 layout_mode = 2
 theme_override_constants/separation = 35
 
-[node name="HBoxContainer" type="VBoxContainer" parent="CenterContainer/VBoxContainer"]
+[node name="HBoxContainer" type="VBoxContainer" parent="CenterContainer/VBoxContainer" unique_id=84139484]
 layout_mode = 2
 theme_override_constants/separation = 15
 alignment = 1
 
-[node name="Bt_Parametres" type="Button" parent="CenterContainer/VBoxContainer/HBoxContainer"]
+[node name="Bt_Parametres" type="Button" parent="CenterContainer/VBoxContainer/HBoxContainer" unique_id=277458389]
 custom_minimum_size = Vector2(180, 50)
 layout_mode = 2
 size_flags_horizontal = 6
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Parametres"]
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Parametres" unique_id=1853771171]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -350,18 +350,18 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Parametres/MarginContainer"]
+[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Parametres/MarginContainer" unique_id=637641114]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Parametres/MarginContainer/VBoxContainer"]
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Parametres/MarginContainer/VBoxContainer" unique_id=1050361663]
 custom_minimum_size = Vector2(30, 30)
 layout_mode = 2
 texture = ExtResource("11_8wnmj")
 expand_mode = 5
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Parametres/MarginContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Parametres/MarginContainer/VBoxContainer" unique_id=2064150291]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
@@ -369,12 +369,12 @@ text = "Settings"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Bt_Quitter" type="Button" parent="CenterContainer/VBoxContainer/HBoxContainer"]
+[node name="Bt_Quitter" type="Button" parent="CenterContainer/VBoxContainer/HBoxContainer" unique_id=746113082]
 custom_minimum_size = Vector2(150, 50)
 layout_mode = 2
 size_flags_horizontal = 6
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Quitter"]
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Quitter" unique_id=1262792385]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -386,18 +386,18 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Quitter/MarginContainer"]
+[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Quitter/MarginContainer" unique_id=409377061]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Quitter/MarginContainer/VBoxContainer"]
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Quitter/MarginContainer/VBoxContainer" unique_id=11560742]
 custom_minimum_size = Vector2(30, 30)
 layout_mode = 2
 texture = ExtResource("11_8ds7s")
 expand_mode = 5
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Quitter/MarginContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Quitter/MarginContainer/VBoxContainer" unique_id=973240237]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
