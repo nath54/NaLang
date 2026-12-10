@@ -29,7 +29,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/margin_left = 15
-theme_override_constants/margin_top = 50
+theme_override_constants/margin_top = 15
 theme_override_constants/margin_right = 15
 theme_override_constants/margin_bottom = 15
 
@@ -41,6 +41,7 @@ follow_focus = true
 custom_minimum_size = Vector2(0, 300)
 layout_mode = 2
 size_flags_horizontal = 3
+size_flags_vertical = 3
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer" unique_id=1609663104]
 layout_mode = 2
@@ -138,6 +139,7 @@ text = "User data"
 horizontal_alignment = 1
 
 [node name="DataButtons" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm" unique_id=1789395664]
+visible = false
 layout_mode = 2
 theme_override_constants/separation = 10
 alignment = 1
