@@ -6,6 +6,7 @@
 [ext_resource type="FontFile" uid="uid://yt2613vljm7s" path="res://res/Merriweather/Merriweather-Italic.ttf" id="2_jssks"]
 [ext_resource type="Texture2D" uid="uid://gpaaoih118xc" path="res://res/Flags/us.png" id="2_py2in"]
 [ext_resource type="Texture2D" uid="uid://54evjn4djwmm" path="res://res/Flags/fr.png" id="3_36rfu"]
+[ext_resource type="Script" uid="uid://8wrxh4mntblx" path="res://pages/menu_principal/Welcoming/welcome_background.gd" id="3_bg"]
 [ext_resource type="Texture2D" uid="uid://6w807wkq62l1" path="res://res/Flags/de.png" id="4_h7lx2"]
 [ext_resource type="Texture2D" uid="uid://didafshln06n7" path="res://res/Flags/es.png" id="5_jssks"]
 [ext_resource type="Texture2D" uid="uid://djhjqbi4d0to" path="res://res/Flags/jp.png" id="6_uga1y"]
@@ -23,12 +24,25 @@ grow_vertical = 2
 script = ExtResource("1_djae3")
 
 [node name="Panel" type="Panel" parent="." unique_id=1573195729]
+z_index = -10
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="BackgroundAnimation" type="Control" parent="." unique_id=1975312048]
+z_index = -1
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("3_bg")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=1822498840]
 layout_mode = 1
