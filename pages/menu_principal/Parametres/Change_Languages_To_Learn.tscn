@@ -37,54 +37,64 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1280850612]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1777102289]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 15
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=581276019]
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer" unique_id=659330436]
+layout_mode = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="MarginContainer/ScrollContainer" unique_id=1280850612]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer" unique_id=581276019]
 layout_mode = 2
 alignment = 1
 
-[node name="HSeparator" type="HSeparator" parent="CenterContainer/VBoxContainer" unique_id=95143635]
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=95143635]
 layout_mode = 2
 theme_override_constants/separation = 50
 
-[node name="RichTextLabel" type="RichTextLabel" parent="CenterContainer/VBoxContainer" unique_id=1734105138]
+[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1734105138]
 custom_minimum_size = Vector2(0, 30)
 layout_mode = 2
 text = "Change the learning language."
 
-[node name="HSeparator3" type="HSeparator" parent="CenterContainer/VBoxContainer" unique_id=1803125661]
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1803125661]
 layout_mode = 2
 theme_override_constants/separation = 50
 
-[node name="VBoxContainer2" type="VBoxContainer" parent="CenterContainer/VBoxContainer" unique_id=160435210]
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=160435210]
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2" unique_id=1885791723]
+[node name="Label" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2" unique_id=1885791723]
 layout_mode = 2
 text = "Selected learning language:"
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="CenterContainer/VBoxContainer/VBoxContainer2" unique_id=1217443504]
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2" unique_id=1217443504]
 layout_mode = 2
 theme_override_constants/separation = 25
 alignment = 1
 
-[node name="col_lang1" type="VBoxContainer" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2" unique_id=225998030]
+[node name="col_lang1" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2" unique_id=225998030]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="Bt_Lang1" type="Button" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/col_lang1" unique_id=827712737]
+[node name="Bt_Lang1" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/col_lang1" unique_id=827712737]
 self_modulate = Color(0.588235, 0.588235, 0.588235, 1)
 custom_minimum_size = Vector2(150, 110)
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/col_lang1/Bt_Lang1" unique_id=1497402762]
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/col_lang1/Bt_Lang1" unique_id=1497402762]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -96,7 +106,7 @@ theme_override_constants/margin_top = 20
 theme_override_constants/margin_right = 20
 theme_override_constants/margin_bottom = 20
 
-[node name="Lang1" type="TextureRect" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/col_lang1/Bt_Lang1/MarginContainer" unique_id=1897699859]
+[node name="Lang1" type="TextureRect" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/col_lang1/Bt_Lang1/MarginContainer" unique_id=1897699859]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 100)
 layout_mode = 2
@@ -104,7 +114,7 @@ texture = ExtResource("3_n738d")
 expand_mode = 2
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/col_lang1" unique_id=115182739]
+[node name="Label" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/col_lang1" unique_id=115182739]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 text = "course language"
@@ -112,7 +122,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2" unique_id=1687429369]
+[node name="Label" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2" unique_id=1687429369]
 custom_maximum_size = Vector2(-1, 120)
 layout_mode = 2
 size_flags_vertical = 1
@@ -122,16 +132,16 @@ horizontal_alignment = 1
 vertical_alignment = 1
 text_direction = 1
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2" unique_id=174816137]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2" unique_id=174816137]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="Bt_Lang2" type="Button" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/VBoxContainer" unique_id=1581713847]
+[node name="Bt_Lang2" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/VBoxContainer" unique_id=1581713847]
 self_modulate = Color(0.588235, 0.588235, 0.588235, 1)
 custom_minimum_size = Vector2(150, 110)
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/VBoxContainer/Bt_Lang2" unique_id=1083268378]
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/VBoxContainer/Bt_Lang2" unique_id=1083268378]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -143,7 +153,7 @@ theme_override_constants/margin_top = 20
 theme_override_constants/margin_right = 20
 theme_override_constants/margin_bottom = 20
 
-[node name="Lang2" type="TextureRect" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/VBoxContainer/Bt_Lang2/MarginContainer" unique_id=856711968]
+[node name="Lang2" type="TextureRect" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/VBoxContainer/Bt_Lang2/MarginContainer" unique_id=856711968]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 100)
 layout_mode = 2
@@ -151,7 +161,7 @@ texture = ExtResource("5_7s0t3")
 expand_mode = 2
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/VBoxContainer" unique_id=1446164895]
+[node name="Label" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/VBoxContainer" unique_id=1446164895]
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 text = "language to learn"
@@ -159,12 +169,12 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="UiLocaleLabel" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2" unique_id=1208134750]
+[node name="UiLocaleLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2" unique_id=1208134750]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Interface language:"
 
-[node name="OptUiLocale" type="OptionButton" parent="CenterContainer/VBoxContainer/VBoxContainer2" unique_id=320762098]
+[node name="OptUiLocale" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2" unique_id=320762098]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(200, 40)
 layout_mode = 2
@@ -208,20 +218,20 @@ popup/item_6/text = "한국어"
 popup/item_6/icon = ExtResource("10_gyg3a")
 popup/item_6/id = 6
 
-[node name="HSeparator2" type="HSeparator" parent="CenterContainer/VBoxContainer" unique_id=137593086]
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=137593086]
 layout_mode = 2
 theme_override_constants/separation = 50
 
-[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer" unique_id=1789773195]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1789773195]
 layout_mode = 2
 alignment = 1
 
-[node name="Bt_Retour" type="Button" parent="CenterContainer/VBoxContainer/HBoxContainer" unique_id=1993029748]
+[node name="Bt_Retour" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=1993029748]
 custom_minimum_size = Vector2(140, 40)
 layout_mode = 2
 size_flags_horizontal = 6
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour" unique_id=856562861]
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour" unique_id=856562861]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -233,18 +243,18 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer" unique_id=1945937097]
+[node name="VBoxContainer" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer" unique_id=1945937097]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer" unique_id=1813775606]
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer" unique_id=1813775606]
 custom_minimum_size = Vector2(30, 30)
 layout_mode = 2
 texture = ExtResource("5_2jd12")
 expand_mode = 5
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer" unique_id=1650483176]
+[node name="Label" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer" unique_id=1650483176]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
@@ -347,10 +357,10 @@ layout_mode = 2
 size_flags_horizontal = 6
 text = "Cancel"
 
-[connection signal="pressed" from="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/col_lang1/Bt_Lang1" to="." method="_on_bt_lang_1_pressed"]
-[connection signal="pressed" from="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/VBoxContainer/Bt_Lang2" to="." method="_on_bt_lang_2_pressed"]
-[connection signal="item_selected" from="CenterContainer/VBoxContainer/VBoxContainer2/OptUiLocale" to="." method="_on_opt_ui_locale_item_selected"]
-[connection signal="pressed" from="CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour" to="." method="_on_bt_retour_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/col_lang1/Bt_Lang1" to="." method="_on_bt_lang_1_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/VBoxContainer/Bt_Lang2" to="." method="_on_bt_lang_2_pressed"]
+[connection signal="item_selected" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer2/OptUiLocale" to="." method="_on_opt_ui_locale_item_selected"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour" to="." method="_on_bt_retour_pressed"]
 [connection signal="lang_selected" from="PopUp_Select_Language/Control/MarginContainer/VBoxContainer/ScrollContainer/Lang_Selection_Items/Element_Item_Lang" to="." method="on_lang_selected"]
 [connection signal="lang_selected" from="PopUp_Select_Language/Control/MarginContainer/VBoxContainer/ScrollContainer/Lang_Selection_Items/Element_Item_Lang2" to="." method="on_lang_selected"]
 [connection signal="lang_selected" from="PopUp_Select_Language/Control/MarginContainer/VBoxContainer/ScrollContainer/Lang_Selection_Items/Element_Item_Lang3" to="." method="on_lang_selected"]

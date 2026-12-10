@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://cvgf5xhiriegj"]
+[gd_scene format=3 uid="uid://cvgf5xhiriegj"]
 
-[ext_resource type="Script" path="res://pages/menu_principal/Discussions/ListeDiscussions.gd" id="1_2ty5m"]
+[ext_resource type="Script" uid="uid://bvqbvkb3h0isg" path="res://pages/menu_principal/Discussions/ListeDiscussions.gd" id="1_2ty5m"]
 [ext_resource type="Texture2D" uid="uid://dx8ler07liq0p" path="res://res/icons/back.svg" id="2_ugja7"]
 
-[node name="Fiches" type="Control"]
+[node name="Fiches" type="Control" unique_id=400420383]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -12,7 +12,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_2ty5m")
 
-[node name="Panel" type="Panel" parent="."]
+[node name="Panel" type="Panel" parent="." unique_id=37224219]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -20,7 +20,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="CenterContainer" type="CenterContainer" parent="."]
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1959558166]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -28,12 +28,12 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ScrollContainer" type="ScrollContainer" parent="CenterContainer"]
+[node name="ScrollContainer" type="ScrollContainer" parent="CenterContainer" unique_id=263905915]
 custom_minimum_size = Vector2(600, 900)
 layout_mode = 2
 follow_focus = true
 
-[node name="CenterContainer" type="MarginContainer" parent="CenterContainer/ScrollContainer"]
+[node name="CenterContainer" type="MarginContainer" parent="CenterContainer/ScrollContainer" unique_id=617286834]
 custom_minimum_size = Vector2(0, 500)
 layout_mode = 2
 size_flags_horizontal = 3
@@ -43,22 +43,22 @@ theme_override_constants/margin_top = 50
 theme_override_constants/margin_right = 50
 theme_override_constants/margin_bottom = 50
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/ScrollContainer/CenterContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/ScrollContainer/CenterContainer" unique_id=862527651]
 layout_mode = 2
 theme_override_constants/separation = 15
 
-[node name="HSeparator2" type="HSeparator" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HSeparator2" type="HSeparator" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1958249216]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=39514133]
 layout_mode = 2
 
-[node name="Bt_Retour" type="Button" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer"]
+[node name="Bt_Retour" type="Button" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=831103133]
 custom_minimum_size = Vector2(140, 40)
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour"]
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour" unique_id=1591631168]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -70,18 +70,18 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer"]
+[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer" unique_id=625910464]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="TextureRect" type="TextureRect" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer"]
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer" unique_id=690495617]
 custom_minimum_size = Vector2(30, 30)
 layout_mode = 2
 texture = ExtResource("2_ugja7")
 expand_mode = 5
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer" unique_id=1311346127]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
@@ -89,14 +89,14 @@ text = "Back"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Titre" type="Label" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="Titre" type="Label" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=2028153463]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
 text = "Sample discussions"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="HintLabel" type="Label" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HintLabel" type="Label" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1424186592]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
@@ -106,20 +106,20 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="HSeparator" type="HSeparator" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HSeparator" type="HSeparator" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1478107923]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=591734202]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_constants/separation = 25
 
-[node name="ScrollContainer" type="ScrollContainer" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer"]
+[node name="ScrollContainer" type="ScrollContainer" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer" unique_id=222436538]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer/ScrollContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer/ScrollContainer" unique_id=1595948503]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -128,7 +128,7 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="ListeDiscussions" type="VBoxContainer" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer/ScrollContainer/MarginContainer"]
+[node name="ListeDiscussions" type="VBoxContainer" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer/ScrollContainer/MarginContainer" unique_id=1697215585]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3

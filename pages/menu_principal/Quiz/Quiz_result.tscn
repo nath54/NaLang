@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://cx1b8vbv5mq2m"]
+[gd_scene format=3 uid="uid://cx1b8vbv5mq2m"]
 
-[ext_resource type="Script" path="res://pages/menu_principal/Quiz/Quiz_result.gd" id="1_my6li"]
+[ext_resource type="Script" uid="uid://ciaw3wl2obqdj" path="res://pages/menu_principal/Quiz/Quiz_result.gd" id="1_my6li"]
 
-[node name="Résultats_du_quiz" type="Control"]
+[node name="Résultats_du_quiz" type="Control" unique_id=577069972]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,7 +11,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_my6li")
 
-[node name="Panel" type="Panel" parent="."]
+[node name="Panel" type="Panel" parent="." unique_id=231800483]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -19,52 +19,57 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ScrollContainer" type="ScrollContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=721436013]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 15
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer" unique_id=1479432566]
+layout_mode = 2
 follow_focus = true
 
-[node name="CenterContainer" type="CenterContainer" parent="ScrollContainer"]
+[node name="CenterContainer" type="CenterContainer" parent="MarginContainer/ScrollContainer" unique_id=61779215]
 layout_mode = 2
 size_flags_horizontal = 3
-size_flags_vertical = 3
 
-[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer/CenterContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer" unique_id=1872392]
 layout_mode = 2
 theme_override_constants/separation = 15
 
-[node name="HSeparator2" type="HSeparator" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=628167171]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
-[node name="Titre" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="Titre" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1172311386]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
 text = "Quiz results"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="HSeparator" type="HSeparator" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1825556057]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
-[node name="Label_Score" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="Label_Score" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1443663748]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Score: 0 / 0"
 horizontal_alignment = 1
 
-[node name="Label_Commentaire" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="Label_Commentaire" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=443028965]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Good, but could be better"
 horizontal_alignment = 1
 
-[node name="HintLabel" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HintLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1237827129]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
@@ -74,28 +79,28 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="HSeparator4" type="HSeparator" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1508456337]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1757814877]
 layout_mode = 2
 theme_override_constants/separation = 25
 alignment = 1
 
-[node name="Bt_quit_Quiz" type="Button" parent="ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer"]
+[node name="Bt_quit_Quiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=1916494435]
 custom_minimum_size = Vector2(175, 40)
 layout_mode = 2
 text = "Stop"
 
-[node name="Bt_redo_Quiz" type="Button" parent="ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer"]
+[node name="Bt_redo_Quiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=1652668720]
 custom_minimum_size = Vector2(175, 40)
 layout_mode = 2
 text = "Restart"
 
-[node name="HSeparator3" type="HSeparator" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=656464184]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
-[connection signal="pressed" from="ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_quit_Quiz" to="." method="_on_bt_quit_quiz_pressed"]
-[connection signal="pressed" from="ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_redo_Quiz" to="." method="_on_bt_redo_quiz_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_quit_Quiz" to="." method="_on_bt_quit_quiz_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_redo_Quiz" to="." method="_on_bt_redo_quiz_pressed"]

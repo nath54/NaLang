@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://pnip32i0k0jn"]
+[gd_scene format=3 uid="uid://pnip32i0k0jn"]
 
-[ext_resource type="Script" path="res://pages/menu_principal/Quiz/Quiz_cartes.gd" id="1_d43y1"]
+[ext_resource type="Script" uid="uid://b8gn36amn2hoc" path="res://pages/menu_principal/Quiz/Quiz_cartes.gd" id="1_d43y1"]
 [ext_resource type="PackedScene" uid="uid://cc8kdkafi5mkt" path="res://pages/menu_principal/Quiz/Card.tscn" id="2_4mndf"]
 
-[node name="Quiz_cartes" type="Control"]
+[node name="Quiz_cartes" type="Control" unique_id=1077215986]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -12,7 +12,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_d43y1")
 
-[node name="Panel" type="Panel" parent="."]
+[node name="Panel" type="Panel" parent="." unique_id=1919731406]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -20,137 +20,142 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ScrollContainer" type="ScrollContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=551395946]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 15
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer" unique_id=2072031960]
+layout_mode = 2
 follow_focus = true
 
-[node name="CenterContainer" type="CenterContainer" parent="ScrollContainer"]
+[node name="CenterContainer" type="CenterContainer" parent="MarginContainer/ScrollContainer" unique_id=1877306174]
 layout_mode = 2
 size_flags_horizontal = 3
-size_flags_vertical = 3
 
-[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer/CenterContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer" unique_id=1002145115]
 layout_mode = 2
 theme_override_constants/separation = 15
 
-[node name="HSeparator2" type="HSeparator" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=311341213]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 theme_override_constants/separation = 50
 
-[node name="HBoxContainer" type="HBoxContainer" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=348055022]
 layout_mode = 2
 
-[node name="Bt_Stop_Quiz" type="Button" parent="ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer"]
+[node name="Bt_Stop_Quiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=15396189]
 custom_minimum_size = Vector2(100, 40)
 layout_mode = 2
 text = "Stop"
 
-[node name="Titre" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="Titre" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1644384819]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
 text = "Quiz"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="HSeparator" type="HSeparator" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=416786886]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 theme_override_constants/separation = 50
 
-[node name="Quiz_State_0" type="VBoxContainer" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="Quiz_State_0" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1335417593]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 15
 
-[node name="Label" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_0"]
+[node name="Label" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_0" unique_id=1741909521]
 layout_mode = 2
 text = "Try to guess the translation of this card."
 horizontal_alignment = 1
 
-[node name="Bt_start_quiz" type="Button" parent="ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_0"]
+[node name="Bt_start_quiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_0" unique_id=2040208150]
 custom_minimum_size = Vector2(200, 40)
 layout_mode = 2
 text = "start quiz"
 
-[node name="Quiz_State_1" type="VBoxContainer" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="Quiz_State_1" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=42506246]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 theme_override_constants/separation = 15
 
-[node name="Label" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_1"]
+[node name="Label" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_1" unique_id=1033885200]
 layout_mode = 2
 text = "Try to guess the translation of this card."
 horizontal_alignment = 1
 
-[node name="Card1" parent="ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_1" instance=ExtResource("2_4mndf")]
+[node name="Card1" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_1" unique_id=555845971 instance=ExtResource("2_4mndf")]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 300)
 layout_mode = 2
 
-[node name="Quiz_State_2" type="VBoxContainer" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="Quiz_State_2" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=498308607]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 theme_override_constants/separation = 15
 
-[node name="Label" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2"]
+[node name="Label" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2" unique_id=128671601]
 layout_mode = 2
 text = "Here is the translation."
 horizontal_alignment = 1
 
-[node name="Card2" parent="ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2" instance=ExtResource("2_4mndf")]
+[node name="Card2" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2" unique_id=1633081240 instance=ExtResource("2_4mndf")]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 300)
 layout_mode = 2
 
-[node name="Result" type="VBoxContainer" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="Result" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=155830142]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 theme_override_constants/separation = 15
 
-[node name="Label" type="Label" parent="ScrollContainer/CenterContainer/VBoxContainer/Result"]
+[node name="Label" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Result" unique_id=1174084143]
 layout_mode = 2
 text = "How did you feel about this card?"
 
-[node name="HFlowContainer" type="HFlowContainer" parent="ScrollContainer/CenterContainer/VBoxContainer/Result"]
+[node name="HFlowContainer" type="HFlowContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Result" unique_id=624838975]
 layout_mode = 2
 theme_override_constants/h_separation = 15
 theme_override_constants/v_separation = 15
 alignment = 1
 
-[node name="Bt_0" type="Button" parent="ScrollContainer/CenterContainer/VBoxContainer/Result/HFlowContainer"]
+[node name="Bt_0" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Result/HFlowContainer" unique_id=768819863]
 self_modulate = Color(1, 0, 0, 1)
 custom_minimum_size = Vector2(150, 40)
 layout_mode = 2
 text = "didn't know"
 
-[node name="Bt_5" type="Button" parent="ScrollContainer/CenterContainer/VBoxContainer/Result/HFlowContainer"]
+[node name="Bt_5" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Result/HFlowContainer" unique_id=364886209]
 self_modulate = Color(1, 0.458824, 0, 1)
 custom_minimum_size = Vector2(150, 40)
 layout_mode = 2
 text = "it's coming back"
 
-[node name="bt_10" type="Button" parent="ScrollContainer/CenterContainer/VBoxContainer/Result/HFlowContainer"]
+[node name="bt_10" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Result/HFlowContainer" unique_id=297956327]
 self_modulate = Color(0, 1, 0, 1)
 custom_minimum_size = Vector2(150, 40)
 layout_mode = 2
 text = "knew it"
 
-[node name="HSeparator3" type="HSeparator" parent="ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1278093856]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 theme_override_constants/separation = 50
 
-[connection signal="pressed" from="ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Stop_Quiz" to="." method="_on_bt_stop_quiz_pressed"]
-[connection signal="pressed" from="ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_0/Bt_start_quiz" to="." method="_on_bt_start_quiz_pressed"]
-[connection signal="pressed" from="ScrollContainer/CenterContainer/VBoxContainer/Result/HFlowContainer/Bt_0" to="." method="_on_bt_0_pressed"]
-[connection signal="pressed" from="ScrollContainer/CenterContainer/VBoxContainer/Result/HFlowContainer/Bt_5" to="." method="_on_bt_5_pressed"]
-[connection signal="pressed" from="ScrollContainer/CenterContainer/VBoxContainer/Result/HFlowContainer/bt_10" to="." method="_on_bt_10_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Stop_Quiz" to="." method="_on_bt_stop_quiz_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_0/Bt_start_quiz" to="." method="_on_bt_start_quiz_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Result/HFlowContainer/Bt_0" to="." method="_on_bt_0_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Result/HFlowContainer/Bt_5" to="." method="_on_bt_5_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Result/HFlowContainer/bt_10" to="." method="_on_bt_10_pressed"]

@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://b0vl1pdlfdfbg"]
+
+[ext_resource type="Script" uid="uid://cwwnvds0teaf8" path="res://pages/menu_principal/Welcoming/welcoming_animation.gd" id="1_script"]
+
+[sub_resource type="Curve3D" id="Curve3D_epl3m"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, -2, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, -4),
+"tilts": PackedFloat32Array(0, 0, 0, 0)
+}
+point_count = 4
+
+[node name="WelcomingAnimation" type="Node3D" unique_id=391174808]
+script = ExtResource("1_script")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=416475414]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.0281333)
+keep_aspect = 0
+fov = 41.9
+size = 2.6015
+
+[node name="StepTimer" type="Timer" parent="." unique_id=184739201]
+wait_time = 2.0
+autostart = true
+
+[node name="Path3D" type="Path3D" parent="." unique_id=704736911]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03860402, -2)
+curve = SubResource("Curve3D_epl3m")
+
+[node name="PathFollow3D_KR" type="PathFollow3D" parent="Path3D" unique_id=914124120]
+transform = Transform3D(0.9999985, 0, 0, 0, 0.9999997, 0, 0, 0, 0.9999998, 0, 1.2000406, -2.4000812)
+progress = 7.1554184
+rotation_mode = 0
+
+[node name="Label3DKR" type="Label3D" parent="Path3D/PathFollow3D_KR" unique_id=1158132756]
+modulate = Color(0, 0, 0, 1)
+outline_modulate = Color(0, 0, 0, 0)
+text = "당신은 어떤 언어를 사용하시나요?"
+
+[node name="PathFollow3D_CN" type="PathFollow3D" parent="Path3D" unique_id=22971208]
+transform = Transform3D(0.9999985, 0, 0, 0, 0.9999997, 0, 0, 0, 0.9999998, 0, 0.7999594, -1.5999188)
+progress = 6.260991
+rotation_mode = 0
+
+[node name="Label3DCN" type="Label3D" parent="Path3D/PathFollow3D_CN" unique_id=1150823610]
+modulate = Color(0, 0, 0, 1)
+outline_modulate = Color(0, 0, 0, 0)
+text = "你会讲什么语言？"
+
+[node name="PathFollow3D_JP" type="PathFollow3D" parent="Path3D" unique_id=374517798]
+transform = Transform3D(0.9999985, 0, 0, 0, 0.9999997, 0, 0, 0, 0.9999998, 0, 0.39962563, -0.79925126)
+progress = 5.366564
+rotation_mode = 0
+
+[node name="Label3DJP" type="Label3D" parent="Path3D/PathFollow3D_JP" unique_id=1573820474]
+modulate = Color(0, 0, 0, 1)
+outline_modulate = Color(0, 0, 0, 0)
+text = "あなたは何語を話しますか？"
+
+[node name="PathFollow3D_FR" type="PathFollow3D" parent="Path3D" unique_id=273322360]
+transform = Transform3D(0.9999985, 0, 0, 0, 0.9999997, 0, 0, 0, 0.9999998, 0, 0, 0)
+progress = 4.4721365
+rotation_mode = 0
+
+[node name="Label3DFR" type="Label3D" parent="Path3D/PathFollow3D_FR" unique_id=126438832]
+modulate = Color(0, 0, 0, 1)
+outline_modulate = Color(0, 0, 0, 0)
+text = "Quelle langue parles-tu ?"
+
+[node name="PathFollow3D_EN" type="PathFollow3D" parent="Path3D" unique_id=1597616866]
+transform = Transform3D(0.9999985, 0, 0, 0, 0.9999997, 0, 0, 0, 0.9999998, 0, -0.39962563, -0.79925126)
+progress = 3.5777092
+rotation_mode = 0
+
+[node name="Label3DEN" type="Label3D" parent="Path3D/PathFollow3D_EN" unique_id=1501456013]
+modulate = Color(0, 0, 0, 1)
+outline_modulate = Color(0, 0, 0, 0)
+text = "What language do you speak?"
+
+[node name="PathFollow3D_DE" type="PathFollow3D" parent="Path3D" unique_id=1208331764]
+transform = Transform3D(0.9999985, 0, 0, 0, 0.9999997, 0, 0, 0, 0.9999998, 0, -0.79995924, -1.5999185)
+progress = 2.683282
+rotation_mode = 0
+
+[node name="Label3DDE" type="Label3D" parent="Path3D/PathFollow3D_DE" unique_id=155010465]
+modulate = Color(0, 0, 0, 1)
+outline_modulate = Color(0, 0, 0, 0)
+text = "Welche Sprache sprichst du?"
+
+[node name="PathFollow3D_ES" type="PathFollow3D" parent="Path3D" unique_id=1326167925]
+transform = Transform3D(0.9999985, 0, 0, 0, 0.9999997, 0, 0, 0, 0.9999998, 0, -1.2000407, -2.4000814)
+progress = 1.7888546
+rotation_mode = 0
+
+[node name="Label3DES" type="Label3D" parent="Path3D/PathFollow3D_ES" unique_id=1487878084]
+modulate = Color(0, 0, 0, 1)
+outline_modulate = Color(0, 0, 0, 0)
+text = "¿Qué idioma hablas?"
+
+[connection signal="timeout" from="StepTimer" to="." method="_on_step_timer_timeout"]

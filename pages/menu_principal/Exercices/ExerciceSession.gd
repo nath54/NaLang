@@ -15,10 +15,7 @@ var perfect_count: int = 0
 
 
 func _ready() -> void:
-	%Bt_Validate.text = tr("Validate");
-	%Bt_Next.text = tr("Next");
 	%Input.placeholder_text = tr("Your answer here");
-	%HintLabel.text = tr("Perfect answers earn a mastery bonus.");
 	#
 	%Bt_Quit.pressed.connect(_on_bt_quit_pressed);
 	%Bt_Validate.pressed.connect(_on_bt_validate_pressed);
@@ -29,33 +26,42 @@ func _ready() -> void:
 
 
 func _load_session() -> void:
+
 	var lesson_id: String = Global.exercise_lesson_id;
+
 	if lesson_id.is_empty():
 		_show_empty(tr("No exercises available."));
 		return;
+
 	#
 	var curriculum: Dictionary = Lib.load_curriculum(
 		Global.current_lang_src,
 		Global.current_lang_dst
 	);
+
 	var lesson: Dictionary = Lib.find_lesson(curriculum, lesson_id);
+
 	if lesson.is_empty():
 		_show_empty(tr("No exercises available."));
 		return;
+
 	#
 	var exercise_data: Dictionary = Lib.load_exercise_data(
 		lesson,
 		Global.current_lang_src,
 		Global.current_lang_dst
 	);
+
 	if exercise_data.is_empty():
 		_show_empty(tr("No exercises available."));
 		return;
+
 	#
 	var subtopics: Variant = exercise_data.get("subtopics", []);
 	if typeof(subtopics) != TYPE_ARRAY:
 		_show_empty(tr("No exercises available."));
 		return;
+
 	#
 	for raw_subtopic in subtopics:
 		if typeof(raw_subtopic) != TYPE_DICTIONARY:
@@ -95,7 +101,7 @@ func _show_empty(message: String) -> void:
 	%Input.visible = false;
 	%Bt_Validate.visible = false;
 	%Bt_Next.visible = true;
-	%Bt_Next.text = tr("Back to course");
+	%BtNextLabel.text = tr("Back to course");
 	current_state = 2;
 
 
@@ -231,9 +237,9 @@ func _submit_answer(score: float) -> void:
 	#
 	%Bt_Next.visible = true;
 	if current_index + 1 < exercises.size():
-		%Bt_Next.text = tr("Next");
+		%BtNextLabel.text = tr("Next");
 	else:
-		%Bt_Next.text = tr("Finish");
+		%BtNextLabel.text = tr("Finish");
 	%Bt_Validate.visible = false;
 	%Input.editable = false;
 	for child in %Choices.get_children():
@@ -289,7 +295,7 @@ func _finish_session() -> void:
 	%Input.visible = false;
 	%Bt_Validate.visible = false;
 	%Bt_Next.visible = true;
-	%Bt_Next.text = tr("Back to course");
+	%BtNextLabel.text = tr("Back to course");
 	CourseProgress.flush();
 
 
