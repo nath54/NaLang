@@ -97,10 +97,6 @@ text = "Settings"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="HSeparator" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=5072197]
-custom_minimum_size = Vector2(500, 0)
-layout_mode = 2
-
 [node name="HSeparator3" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1456512156]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
