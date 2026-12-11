@@ -116,6 +116,9 @@ func _test_traite_txt() -> void:
 	_eq(Lib.traite_txt("(seulement)"), "", "only parenthesised content")
 	_eq(Lib.traite_txt("der Mann (nominatif"), "dermann", "unclosed parenthesis is ignored")
 	_eq(Lib.traite_txt("der Mann )"), "dermann", "unmatched closing parenthesis is removed")
+	_eq(Lib.traite_txt("Straße"), "strasse", "eszett becomes ss")
+	_eq(Lib.traite_txt("Fußball"), "fussball", "eszett inside a word becomes ss")
+	_eq(Lib.traite_txt("ẞ"), "ss", "capital eszett becomes ss")
 
 
 func _test_levenshtein() -> void:
@@ -538,6 +541,10 @@ func _test_lesson_sheets() -> void:
 
 
 func _test_attempted_lesson_sheets() -> void:
+	var old_src: String = Global.current_lang_src
+	var old_dst: String = Global.current_lang_dst
+	Global.current_lang_src = "fr"
+	Global.current_lang_dst = "de"
 	var scene: PackedScene = load("res://pages/menu_principal/Quiz/AjoutsFichesQuiz.tscn")
 	var node: Control = scene.instantiate()
 	add_child(node)
@@ -578,6 +585,8 @@ func _test_attempted_lesson_sheets() -> void:
 
 	remove_child(node)
 	node.free()
+	Global.current_lang_src = old_src
+	Global.current_lang_dst = old_dst
 
 
 # ---------------------------------------------------------------------------
