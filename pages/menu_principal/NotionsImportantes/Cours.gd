@@ -73,7 +73,7 @@ func _explorer_dir_path() -> String:
 
 func _setup_mode_option() -> void:
 	%OptCrtLessonMode.clear();
-	%OptCrtLessonMode.add_item(tr("All courses"), 0);
+	%OptCrtLessonMode.add_item(tr("File Explorer"), 0);
 	%OptCrtLessonMode.add_item(tr("Learning path"), 1);
 	%OptCrtLessonMode.item_selected.connect(_on_mode_selected);
 	_update_mode_option();
