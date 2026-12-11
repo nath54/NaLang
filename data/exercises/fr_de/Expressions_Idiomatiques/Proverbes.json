@@ -1,0 +1,87 @@
+{
+	"schema": 1,
+	"lesson": "l_proverbes",
+	"src": "fr",
+	"dst": "de",
+	"title": "Proverbes — exercices",
+	"subtopics": [
+		{
+			"id": "l_proverbes_sub_01",
+			"title": "Traductions",
+			"exercises": [
+				{
+					"id": "l_proverbes_ex_01",
+					"type": "typing",
+					"prompt": "Tel père, tel fils.",
+					"answer": [
+						"Der Apfel fällt nicht weit vom Stamm."
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_proverbes_ex_02",
+					"type": "typing",
+					"prompt": "L'avenir appartient à ceux qui se lèvent tôt.",
+					"answer": [
+						"Morgenstund hat Gold im Mund."
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_proverbes_ex_03",
+					"type": "typing",
+					"prompt": "Tel est pris qui croyait prendre.",
+					"answer": [
+						"Wer anderen eine Grube gräbt, fällt selbst hinein."
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_proverbes_ex_04",
+					"type": "typing",
+					"prompt": "Un service en vaut un autre.",
+					"answer": [
+						"Eine Hand wäscht die andere."
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_proverbes_ex_05",
+					"type": "typing",
+					"prompt": "C'est en forgeant qu'on devient forgeron.",
+					"answer": [
+						"Übung macht den Meister."
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_proverbes_ex_06",
+					"type": "typing",
+					"prompt": "J'ai beaucoup pratiqué ; c'est en forgeant qu'on devient forgeron !",
+					"answer": [
+						"Ich habe lange geübt; Übung macht den Meister!"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_proverbes_ex_07",
+					"type": "typing",
+					"prompt": "Attention ! Tel est pris qui croyait prendre.",
+					"answer": [
+						"Vorsicht! Wer anderen eine Grube gräbt, fällt selbst hinein."
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_proverbes_ex_08",
+					"type": "typing",
+					"prompt": "Ne t'inquiète pas, un service en vaut un autre.",
+					"answer": [
+						"Keine Sorge, eine Hand wäscht die andere."
+					],
+					"explanation": "Traduire en allemand."
+				}
+			]
+		}
+	]
+}

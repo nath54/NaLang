@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_construction_phrase",
+	"name": {
+		"fr": "Construction de la phrase",
+		"de": "Satzbau"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_construction_phrase",
+	"curriculum": "fr_de",
+	"elements": {
+		"e09efcb2aa42509a87eba17921b6db2b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais au cinéma."
+			],
+			"de": [
+				"Ich gehe ins Kino."
+			]
+		},
+		"2199282f640e54168bdc2b79c879eaf2": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il lit un livre."
+			],
+			"de": [
+				"Er liest ein Buch."
+			]
+		},
+		"f9ec6c74042853d68ae9a9f0c521fb03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je veux voir un film."
+			],
+			"de": [
+				"Ich will einen Film sehen."
+			]
+		},
+		"32f05f1043605eba901786d974029d2d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a quitté la maison."
+			],
+			"de": [
+				"Er hat das Haus verlassen."
+			]
+		},
+		"b877f4cb3f8b5a0ba40e1d1fda1a1a42": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Allez-vous au cinéma ?"
+			],
+			"de": [
+				"Gehen Sie ins Kino?"
+			]
+		},
+		"4d80323106765cd1a24c17508abf20db": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Lis-tu un livre ?"
+			],
+			"de": [
+				"Liest du ein Buch?"
+			]
+		},
+		"a1d3af84397f5fa5a96e53478353da58": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quand viens-tu ?"
+			],
+			"de": [
+				"Wann kommst du?"
+			]
+		},
+		"be27678c560d5e468c6e43e8fa569c68": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Où habite-t-il ?"
+			],
+			"de": [
+				"Wo wohnt er?"
+			]
+		},
+		"35b307f4704f55be83e5182e84332564": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je sais qu'il va au cinéma."
+			],
+			"de": [
+				"Ich weiß, dass er ins Kino geht."
+			]
+		},
+		"ad672d4013e45f5b842d04340d9a144d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il dit qu'il lit un livre."
+			],
+			"de": [
+				"Er sagt, dass er ein Buch liest."
+			]
+		},
+		"0705860738be5881b7b036778e0e8805": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il va tous les jours au travail en bus."
+			],
+			"de": [
+				"Er fährt jeden Tag mit dem Bus zur Arbeit."
+			]
+		},
+		"d01e7ca5760a55aab42402312cc42edb": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous sommes restés hier à la maison à cause du temps."
+			],
+			"de": [
+				"Wir haben gestern wegen des Wetters zu Hause geblieben."
+			]
+		}
+	}
+}

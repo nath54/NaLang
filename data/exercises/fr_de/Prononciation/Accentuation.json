@@ -1,0 +1,105 @@
+{
+	"schema": 1,
+	"lesson": "l_accentuation",
+	"src": "fr",
+	"dst": "de",
+	"title": "Accentuation — exercices",
+	"subtopics": [
+		{
+			"id": "l_accentuation_sub_01",
+			"title": "Traductions",
+			"exercises": [
+				{
+					"id": "l_accentuation_ex_01",
+					"type": "typing",
+					"prompt": "eau",
+					"answer": [
+						"Wasser"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_accentuation_ex_02",
+					"type": "typing",
+					"prompt": "devoir à la maison",
+					"answer": [
+						"Hausaufgabe"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_accentuation_ex_03",
+					"type": "typing",
+					"prompt": "comprendre",
+					"answer": [
+						"verstehen"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_accentuation_ex_04",
+					"type": "typing",
+					"prompt": "se lever",
+					"answer": [
+						"aufstehen"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_accentuation_ex_05",
+					"type": "typing",
+					"prompt": "restaurant",
+					"answer": [
+						"Restaurant"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_accentuation_ex_06",
+					"type": "typing",
+					"prompt": "bibliothèque (meuble)",
+					"answer": [
+						"Bücherschrank"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_accentuation_ex_07",
+					"type": "typing",
+					"prompt": "de haute qualité",
+					"answer": [
+						"hochwertig"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_accentuation_ex_08",
+					"type": "typing",
+					"prompt": "accentuation",
+					"answer": [
+						"Betonung"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_accentuation_ex_09",
+					"type": "typing",
+					"prompt": "syllabe",
+					"answer": [
+						"Silbe"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_accentuation_ex_10",
+					"type": "typing",
+					"prompt": "accent",
+					"answer": [
+						"Akzent"
+					],
+					"explanation": "Traduire en allemand."
+				}
+			]
+		}
+	]
+}

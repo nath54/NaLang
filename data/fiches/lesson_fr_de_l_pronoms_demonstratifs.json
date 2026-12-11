@@ -1,0 +1,236 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_pronoms_demonstratifs",
+	"name": {
+		"fr": "Pronoms démonstratifs",
+		"de": "Demonstrativpronomen"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_pronoms_demonstratifs",
+	"curriculum": "fr_de",
+	"elements": {
+		"3949a55d78e35ad696b3b5927882d348": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ce (nominatif masculin)"
+			],
+			"de": [
+				"dieser"
+			]
+		},
+		"4fefe9164dfe5a5087a0a602a1d90bd4": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cette (nominatif féminin)"
+			],
+			"de": [
+				"diese"
+			]
+		},
+		"2f3eea3a908d51138e9b24b5d5001caa": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ce (nominatif neutre)"
+			],
+			"de": [
+				"dieses"
+			]
+		},
+		"09febcf4136c5608b6a2ef1d8703c73a": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ces (nominatif pluriel)"
+			],
+			"de": [
+				"diese"
+			]
+		},
+		"841e52268f025c32a8f2b103bf862e80": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ce (accusatif masculin)"
+			],
+			"de": [
+				"diesen"
+			]
+		},
+		"5c910e36f1775700b9e4261a24a5415d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cette (accusatif féminin)"
+			],
+			"de": [
+				"diese"
+			]
+		},
+		"9d75b6329a9759058f9a4d4e423e4781": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ce (accusatif neutre)"
+			],
+			"de": [
+				"dieses"
+			]
+		},
+		"dd17652e3be15213998c1481e78b3cd2": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ces (accusatif pluriel)"
+			],
+			"de": [
+				"diese"
+			]
+		},
+		"cca84c3fc8635950846f0aa7a741e723": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à ce (datif masculin)"
+			],
+			"de": [
+				"diesem"
+			]
+		},
+		"9ee3d53ff4f3512eba6799cf6f507371": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à cette (datif féminin)"
+			],
+			"de": [
+				"dieser"
+			]
+		},
+		"b25c546e7d4d58cfbdefcfbcc1686f13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à ce (datif neutre)"
+			],
+			"de": [
+				"diesem"
+			]
+		},
+		"d65e7c2bd06a5df38ce6fb67c62e20b3": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à ces (datif pluriel)"
+			],
+			"de": [
+				"diesen"
+			]
+		},
+		"b90fe9f7db5351f6956d16c92133630c": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"de ce (génitif masculin)"
+			],
+			"de": [
+				"dieses"
+			]
+		},
+		"3ccd528da28959b09585309bca8ead15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"de cette (génitif féminin)"
+			],
+			"de": [
+				"dieser"
+			]
+		},
+		"2f120ef870c35db8bcf560d8de6aaa97": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"de ce (génitif neutre)"
+			],
+			"de": [
+				"dieses"
+			]
+		},
+		"e9e37e79923751d5bee68beca57b8372": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"de ces (génitif pluriel)"
+			],
+			"de": [
+				"dieser"
+			]
+		},
+		"a6509e49580451ef9fefa1409630f28d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"celui-là (nominatif masculin)"
+			],
+			"de": [
+				"jener"
+			]
+		},
+		"02e5d3ec5cbb55e59722dc5bf93f2051": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"celle-là (nominatif féminin)"
+			],
+			"de": [
+				"jene"
+			]
+		},
+		"fe59732fad955a74b0d643fb8ef724be": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"celui-là (nominatif neutre)"
+			],
+			"de": [
+				"jenes"
+			]
+		},
+		"a6a5d1a42d765ecf894885e54a2e8470": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ceux-là (nominatif pluriel)"
+			],
+			"de": [
+				"jene"
+			]
+		}
+	}
+}

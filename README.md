@@ -14,6 +14,9 @@ and tracks per-word knowledge so practice focuses where it matters.
 - **Beginner fr→de path** — six foundational lessons (alphabet, greetings, pronouns, essential
   verbs, numbers, simple sentences, noun gender) placed before the grammar roadmap, with
   matching exercises and early-vocabulary sheets.
+- **Complete fr→de roadmap** — 68 lessons across 10 units, from beginner basics to advanced
+  conjugation, grammar, quantities, proverbs, and pronunciation. Every lesson has exercises
+  and a generated vocabulary sheet.
 - **Built-in vocabulary** — themed sheets including early fr/de sets for greetings, numbers,
   essential verbs, everyday objects, food, adjectives, and grammar words.
 - **Custom vocabulary sheets** — create, edit, and delete personal sheets with any number of
@@ -48,14 +51,18 @@ exist. Adding a new source language requires:
 2. sheets containing both `<src>` and `<dst>`;
 3. optionally, UI translations for that source language in `res/i18n/ui.csv`.
 
-**Beginner path:** the fr→de curriculum starts with `u0_debutant` in
-`data/curriculum/fr_de.json`, backed by six lessons in `data/cours/fr_de/Debutant/` and matching
-exercises. It introduces noun gender with a controlled vocabulary before the existing
-Genres/Articles lessons. Seven early-vocabulary sheets are included in `data/fiches/`
-(greetings, numbers, essential verbs, everyday objects, food, adjectives, grammar words).
-Every fr→de lesson also has its own `lesson_fr_de_<lesson_id>.json` sheet, generated from
-the lesson exercises and course text. In the quiz sheet selector, **Select sheets of attempted
-lessons** adds all lesson sheets for which at least one exercise has been attempted.
+**fr→de roadmap:** `data/curriculum/fr_de.json` now contains 68 lessons in 10 units, starting
+with `u0_debutant` in `data/cours/fr_de/Debutant/`. The beginner unit introduces noun gender
+with a controlled vocabulary before the Genres/Articles lessons. Later units cover advanced
+conjugation (`u7_conjugaison_avancee`), advanced grammar (`u8_grammaire_avancee`), and
+expressions/pronunciation (`u9_expressions_et_prononciation`). Seven early-vocabulary sheets
+are included in `data/fiches/` (greetings, numbers, essential verbs, everyday objects, food,
+adjectives, grammar words).
+
+Every fr→de lesson has exercises in `data/exercises/fr_de/` and its own
+`lesson_fr_de_<lesson_id>.json` sheet, generated from the lesson exercises and course text.
+In the quiz sheet selector, **Select sheets of attempted lessons** adds all lesson sheets for
+which at least one exercise has been attempted.
 
 See `docs/dev/TODO.md` for the localization roadmap.
 
@@ -200,6 +207,13 @@ schema v2 and add `lesson` and `curriculum` metadata. Regenerate them with:
 ```bash
 python tools/generate_lesson_sheets.py          # dry run
 python tools/generate_lesson_sheets.py --apply  # write sheets + curriculum fields
+```
+
+Missing fr→de exercises can be generated deterministically with:
+
+```bash
+python tools/generate_missing_exercises.py          # dry run
+python tools/generate_missing_exercises.py --apply  # write exercises, overrides, curriculum
 ```
 
 ### Conversations

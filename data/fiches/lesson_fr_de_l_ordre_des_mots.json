@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_ordre_des_mots",
+	"name": {
+		"fr": "Ordre des mots",
+		"de": "Wortstellung"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_ordre_des_mots",
+	"curriculum": "fr_de",
+	"elements": {
+		"09d58f4508d0510ba8d0b4ccd0fa52ee": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Demain, je vais en ville."
+			],
+			"de": [
+				"Morgen gehe ich in die Stadt."
+			]
+		},
+		"05a30447daeb541399460cc1e01ef6ef": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Parce qu'il est fatigué"
+			],
+			"de": [
+				"Weil er müde ist"
+			]
+		},
+		"bad09906fdcf536dbd2d1ac82da29cb6": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le livre qu'il lit"
+			],
+			"de": [
+				"Das Buch, das er liest"
+			]
+		},
+		"494b1521e6c952dab69abd39e3a09f32": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais à Berlin en train demain."
+			],
+			"de": [
+				"Ich fahre morgen mit dem Zug nach Berlin."
+			]
+		},
+		"d0f55a20bf8e58a9bdc58e4af996927b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"À Berlin, je vais en train demain."
+			],
+			"de": [
+				"Nach Berlin fahre ich morgen mit dem Zug."
+			]
+		},
+		"51c7bf08d9da58539f4c0fd4d3c1cf16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais en ville demain."
+			],
+			"de": [
+				"Ich gehe morgen in die Stadt."
+			]
+		},
+		"b18369b78446500fa766bc33cfd1a66c": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il reste à la maison parce qu'il est fatigué."
+			],
+			"de": [
+				"Er bleibt zu Hause, weil er müde ist."
+			]
+		},
+		"a4ac24da9b9e556dbba28860fdfe9b7f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le livre qu'il lit est intéressant."
+			],
+			"de": [
+				"Das Buch, das er liest, ist interessant."
+			]
+		},
+		"d01a162f36bd52bba40b7fed0ea28306": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Peux-tu m'aider ?"
+			],
+			"de": [
+				"Kannst du mir helfen?"
+			]
+		},
+		"86f44818d6275f1f9ba97099e1fa13cd": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Où habites-tu ?"
+			],
+			"de": [
+				"Wo wohnst du?"
+			]
+		},
+		"c8a79da43a0658a99a2fc82a275a919e": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je sais qu'il vient."
+			],
+			"de": [
+				"Ich weiß, dass er kommt."
+			]
+		},
+		"a6ee090438475950b16b4a0fd73cb5fd": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quand rentres-tu à la maison ?"
+			],
+			"de": [
+				"Wann kommst du nach Hause?"
+			]
+		}
+	}
+}

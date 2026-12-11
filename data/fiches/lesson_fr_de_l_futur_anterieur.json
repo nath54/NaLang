@@ -1,0 +1,137 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_futur_anterieur",
+	"name": {
+		"fr": "Futur antérieur",
+		"de": "Futur II"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_futur_anterieur",
+	"curriculum": "fr_de",
+	"elements": {
+		"deb227bc17f551249f2338b2c18cd45d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je serai fait"
+			],
+			"de": [
+				"ich werde gemacht haben"
+			]
+		},
+		"90973628d9de5ce1a127f0351712e741": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu seras fait"
+			],
+			"de": [
+				"du wirst gemacht haben"
+			]
+		},
+		"bb4e6987697e5b579fb78dac6295db19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous serons faits"
+			],
+			"de": [
+				"wir werden gemacht haben"
+			]
+		},
+		"dd09aba842d35acb8af242960428b343": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous serez faits"
+			],
+			"de": [
+				"ihr werdet gemacht haben"
+			]
+		},
+		"0f2c00288ab6557b9c2d9c021d6686ff": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je serai allé"
+			],
+			"de": [
+				"ich werde gegangen sein"
+			]
+		},
+		"2bd1bcf28ed05a6fac533672b597630b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu seras allé"
+			],
+			"de": [
+				"du wirst gegangen sein"
+			]
+		},
+		"7ba1816e71bc5e26be5b72f5b0f885bf": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous serons allés"
+			],
+			"de": [
+				"wir werden gegangen sein"
+			]
+		},
+		"c95f85b1cb3d5a4ab7894c53879e74a2": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous serez allés"
+			],
+			"de": [
+				"ihr werdet gegangen sein"
+			]
+		},
+		"d97c3b31d0845692ae06dd37fbeffeae": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il sera probablement déjà arrivé à la maison"
+			],
+			"de": [
+				"Er wird wohl schon zu Hause angekommen sein"
+			]
+		},
+		"8b5746ea13e65fb0a45060ca133860ed": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'aurai lu le livre avant que tu n'arrives"
+			],
+			"de": [
+				"Ich werde das Buch gelesen haben, bevor du kommst"
+			]
+		},
+		"8b4a6cb30ae85cb190ef0204eb2015c4": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous serons rentrés à la maison"
+			],
+			"de": [
+				"Wir werden nach Hause gegangen sein"
+			]
+		}
+	}
+}

@@ -330,6 +330,9 @@ Vérifié : 0 chemin non ASCII / avec espace / avec apostrophe sous `data/`.
 - [x] Ajouter une fiche de vocabulaire par leçon fr→de (`data/fiches/lesson_fr_de_*.json`,
       générées par `tools/generate_lesson_sheets.py`) et référencer chaque fiche dans le champ
       `sheet` du curriculum.
+- [x] Ajouter des exercices pour toutes les leçons fr→de (68 leçons, 10 unités) via
+      `tools/generate_missing_exercises.py` ; chaque cours a désormais un JSON d'exercices
+      correspondant dans `data/exercises/fr_de/`.
 - [x] Ajouter le bouton **Select sheets of attempted lessons** dans le sélecteur de fiches du
       quiz : il ajoute toutes les fiches de leçons pour lesquelles au moins un exercice a été
       essayé (`CourseProgress.has_attempts`).

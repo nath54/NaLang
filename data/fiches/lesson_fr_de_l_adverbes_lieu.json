@@ -1,0 +1,236 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_adverbes_lieu",
+	"name": {
+		"fr": "Adverbes de lieu",
+		"de": "Ortsadverbien"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_adverbes_lieu",
+	"curriculum": "fr_de",
+	"elements": {
+		"b6433101ce5a59f083a74c3100b71e81": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ici"
+			],
+			"de": [
+				"hier"
+			]
+		},
+		"124c7fbec809524297caa7616d4c2eaa": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"là-bas"
+			],
+			"de": [
+				"dort"
+			]
+		},
+		"90cea466423d53e689e6eb959334c8a4": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"partout"
+			],
+			"de": [
+				"überall"
+			]
+		},
+		"99f35ce66295515cb51c4a56cacfd76d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nulle part"
+			],
+			"de": [
+				"nirgends"
+			]
+		},
+		"45b088bd8e7e57ff814f49213b33a0fd": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en haut"
+			],
+			"de": [
+				"oben"
+			]
+		},
+		"4adbe9c5fe1a5b29933109c16ade05b7": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en bas"
+			],
+			"de": [
+				"unten"
+			]
+		},
+		"13f5aa847c5a59479d971549170b2492": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à l'intérieur"
+			],
+			"de": [
+				"drinnen"
+			]
+		},
+		"daf0bc0eeb9a5d909d545f275e7273b9": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à l'extérieur"
+			],
+			"de": [
+				"draußen"
+			]
+		},
+		"8ae3993b4fac52f58690617a7fe3a90b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vers le haut"
+			],
+			"de": [
+				"aufwärts"
+			]
+		},
+		"63b16e94ce115657ab82c28c3661c39a": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vers le bas"
+			],
+			"de": [
+				"abwärts"
+			]
+		},
+		"a55248a865e9594cbe4e2a3849611f21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vers l'avant"
+			],
+			"de": [
+				"vorwärts"
+			]
+		},
+		"2c09e1e22b6c510c8c3937f31ca25e44": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vers l'arrière"
+			],
+			"de": [
+				"rückwärts"
+			]
+		},
+		"d7d63aef5c2254d59a56078627450fa0": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dedans, à l'intérieur"
+			],
+			"de": [
+				"innen"
+			]
+		},
+		"4953048e752259f88af5cb3c2d62f974": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dehors, à l'extérieur"
+			],
+			"de": [
+				"außen"
+			]
+		},
+		"b676bd09ead852669c6ae25651c5e91b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à l'intérieur de"
+			],
+			"de": [
+				"innerhalb"
+			]
+		},
+		"2b736d9efe785b209aff924b753fa4d1": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à l'extérieur de"
+			],
+			"de": [
+				"außerhalb"
+			]
+		},
+		"f73f793931f650d5892c7c3d420355d0": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis ici"
+			],
+			"de": [
+				"Ich bin hier"
+			]
+		},
+		"d92fb587997f538683a4c872f90ae0b7": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est allé à l'extérieur"
+			],
+			"de": [
+				"Er ging nach draußen"
+			]
+		},
+		"4025f4385f4f5abe8f9be398cc2c356d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le livre est là-bas"
+			],
+			"de": [
+				"Das Buch ist dort"
+			]
+		},
+		"f2d0b507d611557d9da371f975ea8f92": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle marche vers le haut"
+			],
+			"de": [
+				"Sie läuft aufwärts"
+			]
+		}
+	}
+}

@@ -1,0 +1,105 @@
+{
+	"schema": 1,
+	"lesson": "l_pronoms_indefinis",
+	"src": "fr",
+	"dst": "de",
+	"title": "Pronoms indéfinis — exercices",
+	"subtopics": [
+		{
+			"id": "l_pronoms_indefinis_sub_01",
+			"title": "Traductions",
+			"exercises": [
+				{
+					"id": "l_pronoms_indefinis_ex_01",
+					"type": "typing",
+					"prompt": "quelqu’un",
+					"answer": [
+						"jemand"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_pronoms_indefinis_ex_02",
+					"type": "typing",
+					"prompt": "personne",
+					"answer": [
+						"niemand"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_pronoms_indefinis_ex_03",
+					"type": "typing",
+					"prompt": "quelque chose",
+					"answer": [
+						"etwas"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_pronoms_indefinis_ex_04",
+					"type": "typing",
+					"prompt": "rien",
+					"answer": [
+						"nichts"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_pronoms_indefinis_ex_05",
+					"type": "typing",
+					"prompt": "tout le monde",
+					"answer": [
+						"alle"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_pronoms_indefinis_ex_06",
+					"type": "typing",
+					"prompt": "on",
+					"answer": [
+						"man"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_pronoms_indefinis_ex_07",
+					"type": "typing",
+					"prompt": "n’importe qui",
+					"answer": [
+						"irgendjemand"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_pronoms_indefinis_ex_08",
+					"type": "typing",
+					"prompt": "n’importe quoi",
+					"answer": [
+						"irgendetwas"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_pronoms_indefinis_ex_09",
+					"type": "typing",
+					"prompt": "quelque part",
+					"answer": [
+						"irgendwo"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_pronoms_indefinis_ex_10",
+					"type": "typing",
+					"prompt": "nulle part",
+					"answer": [
+						"nirgendwo"
+					],
+					"explanation": "Traduire en allemand."
+				}
+			]
+		}
+	]
+}

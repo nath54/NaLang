@@ -281,6 +281,36 @@ GERMAN_TITLES: dict[str, str] = {
     "l_salutations": "Begrüßungen",
     "l_politesse": "Höflichkeit",
     "l_expressions_courantes": "Alltagsausdrücke",
+    "l_conditionnel_1": "Konjunktiv I — indirekte Rede",
+    "l_conditionnel_2": "Konjunktiv II — Höflichkeit und Wünsche",
+    "l_futur_anterieur": "Futur II",
+    "l_plus_que_parfait": "Plusquamperfekt",
+    "l_subjonctif_1": "Konjunktiv I — Bildung",
+    "l_subjonctif_2": "Konjunktiv II — Bildung",
+    "l_infinitif": "Infinitiv",
+    "l_participe_passe": "Partizip II",
+    "l_participe_present": "Partizip I",
+    "l_verbes_faibles": "Schwache Verben",
+    "l_verbes_forts": "Starke Verben",
+    "l_verbes_mixtes": "Gemischte Verben",
+    "l_verbes_particules_inseparables": "Untrennbare Verben",
+    "l_adverbes_lieu": "Ortsadverbien",
+    "l_adverbes_maniere": "Art und Weise",
+    "l_adverbes_temps": "Zeitadverbien",
+    "l_articles_nuls": "Nullartikel",
+    "l_construction_phrase": "Satzbau",
+    "l_ordre_des_mots": "Wortstellung",
+    "l_particules_modalite": "Modalpartikeln",
+    "l_particules_negation": "Negationspartikeln",
+    "l_prepositions_genitif": "Präpositionen mit Genitiv",
+    "l_pronoms_demonstratifs": "Demonstrativpronomen",
+    "l_pronoms_indefinis": "Indefinitpronomen",
+    "l_expressions_quantite": "Mengenangaben",
+    "l_proverbes": "Sprichwörter",
+    "l_accentuation": "Akzentuierung",
+    "l_alphabet": "Das Alphabet",
+    "l_intonation": "Satzmelodie",
+    "l_sons_specifiques": "Besondere Laute",
 }
 
 # Disambiguate French prompts that map to several German forms.
@@ -396,6 +426,23 @@ CONTEXT_HINTS: dict[str, dict[tuple[str, str], str]] = {
         ("j'ai la permission, je peux", "ich darf"): "j'ai la permission, je peux (permission)",
     },
 }
+
+PAIR_OVERRIDES_PATH = DATA / "lesson_pair_overrides.json"
+
+
+def _load_pair_overrides() -> dict[str, list[tuple[str, str]]]:
+    if not PAIR_OVERRIDES_PATH.exists():
+        return {}
+    raw = json.loads(PAIR_OVERRIDES_PATH.read_text(encoding="utf-8"))
+    overrides: dict[str, list[tuple[str, str]]] = {}
+    for lesson_id, pairs in raw.items():
+        overrides[str(lesson_id)] = [
+            (str(german), str(french)) for german, french in pairs
+        ]
+    return overrides
+
+
+PAIR_OVERRIDES = _load_pair_overrides()
 
 PHONETIC_FR = {"choos", "moyn"}
 
@@ -587,6 +634,8 @@ def lesson_pairs(lesson: dict) -> list[tuple[str, str]]:
     lesson_id = lesson["id"]
     if lesson_id in OVERRIDES:
         candidates = list(OVERRIDES[lesson_id])
+    elif lesson_id in PAIR_OVERRIDES:
+        candidates = list(PAIR_OVERRIDES[lesson_id])
     else:
         candidates = extract_exercises(EXERCISES / lesson["exercises"])
         candidates.extend(

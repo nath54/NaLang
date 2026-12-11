@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_accentuation",
+	"name": {
+		"fr": "Accentuation",
+		"de": "Akzentuierung"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_accentuation",
+	"curriculum": "fr_de",
+	"elements": {
+		"96e392693ddb56a0b7d8ce58fb4e16f3": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"eau"
+			],
+			"de": [
+				"Wasser"
+			]
+		},
+		"6e7dc42905aa5a209d5ed410940f4cae": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"devoir à la maison"
+			],
+			"de": [
+				"Hausaufgabe"
+			]
+		},
+		"61467159fac855059a9c47b3264b2ac3": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comprendre"
+			],
+			"de": [
+				"verstehen"
+			]
+		},
+		"3153dd95a74c5c22ba62af8e767ef303": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"se lever"
+			],
+			"de": [
+				"aufstehen"
+			]
+		},
+		"89b927025dc65643a0d8ea077b9f5dd5": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"restaurant"
+			],
+			"de": [
+				"Restaurant"
+			]
+		},
+		"c726a145be38548193b2d1a0cae8b2f7": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bibliothèque (meuble)"
+			],
+			"de": [
+				"Bücherschrank"
+			]
+		},
+		"b91f049b4d1b5f85b002c121b41ad9d6": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"de haute qualité"
+			],
+			"de": [
+				"hochwertig"
+			]
+		},
+		"2c261bfb8fc7592b8dc6e57eb8347da5": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"accentuation"
+			],
+			"de": [
+				"Betonung"
+			]
+		},
+		"86bd6b6e48265592b8056867e216ab84": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"syllabe"
+			],
+			"de": [
+				"Silbe"
+			]
+		},
+		"b758fc7923fe5c9d95faea2c903b451b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"accent"
+			],
+			"de": [
+				"Akzent"
+			]
+		}
+	}
+}

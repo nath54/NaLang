@@ -162,6 +162,32 @@ def test_discussion_schema(path: Path) -> None:
         assert lines[lang], f"{path.name}: no lines for {lang}"
 
 
+@pytest.mark.parametrize(
+    "path",
+    COURSE_FILES,
+    ids=lambda p: p.relative_to(DATA / "cours" / "fr_de").as_posix(),
+)
+def test_every_course_has_matching_exercise(path: Path) -> None:
+    relative = path.relative_to(DATA / "cours" / "fr_de").with_suffix(".json")
+    exercise = DATA / "exercises" / "fr_de" / relative
+    assert exercise.exists(), f"{path.relative_to(DATA)}: missing {exercise.relative_to(DATA)}"
+
+
+def test_all_courses_are_referenced_by_curriculum() -> None:
+    curriculum = _load(DATA / "curriculum" / "fr_de.json")
+    referenced = {
+        lesson["course"]
+        for unit in curriculum["units"]
+        for lesson in unit["lessons"]
+    }
+    missing = [
+        path.relative_to(DATA / "cours" / "fr_de").as_posix()
+        for path in COURSE_FILES
+        if path.relative_to(DATA / "cours" / "fr_de").as_posix() not in referenced
+    ]
+    assert not missing, f"courses missing from curriculum: {missing}"
+
+
 @pytest.mark.parametrize("path", CURRICULUM_FILES, ids=lambda p: p.name)
 def test_curriculum_references_existing_files(path: Path) -> None:
     curriculum = _load(path)

@@ -1,0 +1,236 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_adverbes_temps",
+	"name": {
+		"fr": "Adverbes de temps",
+		"de": "Zeitadverbien"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_adverbes_temps",
+	"curriculum": "fr_de",
+	"elements": {
+		"3639582951675b28883cd33bf74860ee": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aujourd'hui"
+			],
+			"de": [
+				"heute"
+			]
+		},
+		"b95f67de748e5cf6a821ab61a1323d1f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"hier"
+			],
+			"de": [
+				"gestern"
+			]
+		},
+		"82901c0b851256438a4290744bd1fe80": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"demain"
+			],
+			"de": [
+				"morgen"
+			]
+		},
+		"71f9e731ad725256a2ad3839113d5e56": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"maintenant"
+			],
+			"de": [
+				"jetzt"
+			]
+		},
+		"ba73e0e32cd4552696366d6b15a3b8c0": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bientôt"
+			],
+			"de": [
+				"bald"
+			]
+		},
+		"cfc0ed7547d6528b9ab206c2ced05027": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"plus tôt"
+			],
+			"de": [
+				"früher"
+			]
+		},
+		"5c242479fba954ebb5c6bfe7f59fa6ee": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"plus tard"
+			],
+			"de": [
+				"später"
+			]
+		},
+		"dd9f7de2a3d55925b6ad5d65288c52d9": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"toujours"
+			],
+			"de": [
+				"immer"
+			]
+		},
+		"ef3925f1e0e0524188362c8dbe866864": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jamais"
+			],
+			"de": [
+				"nie"
+			]
+		},
+		"bf169000e5c35ef5a4974838f5c1e915": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"parfois"
+			],
+			"de": [
+				"manchmal"
+			]
+		},
+		"37db9f4f99665f80951f00b1a9933ba7": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"souvent"
+			],
+			"de": [
+				"oft"
+			]
+		},
+		"841009142db757378040b32dfb89aa1f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rarement"
+			],
+			"de": [
+				"selten"
+			]
+		},
+		"e2cf9d182f71527185f898bc76d93ac2": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"d'abord"
+			],
+			"de": [
+				"zuerst"
+			]
+		},
+		"55b5b5eddbc05224915aad89ed7028a0": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ensuite"
+			],
+			"de": [
+				"dann"
+			]
+		},
+		"127c31ca43615c4e81721344e8408684": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"enfin"
+			],
+			"de": [
+				"endlich"
+			]
+		},
+		"9bbf2d893db8555c95bc98288a4f90cf": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avant"
+			],
+			"de": [
+				"Vorher"
+			]
+		},
+		"7602042c79a35418897611125ef61ba7": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"après"
+			],
+			"de": [
+				"Nachher"
+			]
+		},
+		"771b5a8a96c8528b95205421ee5acc50": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pendant ce temps"
+			],
+			"de": [
+				"Währenddessen"
+			]
+		},
+		"a62aab3312b6549db4fae8daf6c18c97": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"depuis lors"
+			],
+			"de": [
+				"Seitdem"
+			]
+		},
+		"baa4447cefc75c5d893ebe387dad7d7a": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jusque-là"
+			],
+			"de": [
+				"Bis dahin"
+			]
+		}
+	}
+}

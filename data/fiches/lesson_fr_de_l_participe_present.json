@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_participe_present",
+	"name": {
+		"fr": "Participe présent",
+		"de": "Partizip I"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_participe_present",
+	"curriculum": "fr_de",
+	"elements": {
+		"f762d703c4b75e3d8c05b5651c7008a0": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"apprenant"
+			],
+			"de": [
+				"lernend"
+			]
+		},
+		"1b7d498983a356dea93f1c1d9d34269b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jouant"
+			],
+			"de": [
+				"spielend"
+			]
+		},
+		"53919214bf3d5d3cbf2606c148cc321c": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"travaillant"
+			],
+			"de": [
+				"arbeitend"
+			]
+		},
+		"448fa51212145608b34c65c470b034f7": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"courant"
+			],
+			"de": [
+				"laufend"
+			]
+		},
+		"ff14b7ea5731570da260e5b23abe914a": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"L'élève qui apprend"
+			],
+			"de": [
+				"Der lernende Schüler"
+			]
+		},
+		"0b2babf5ac6a5ccf84d1a2cf81848466": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le joueur"
+			],
+			"de": [
+				"Der Spielende"
+			]
+		},
+		"e0a2283feb015116a954a605a51c6f28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La travailleuse"
+			],
+			"de": [
+				"Die Arbeitende"
+			]
+		},
+		"e78b7fe3e06c58d4826ad563580cb983": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le coureur"
+			],
+			"de": [
+				"Das Laufende"
+			]
+		},
+		"e15f0cbc970652caa9edf227b2743388": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le chien qui aboie"
+			],
+			"de": [
+				"Der bellende Hund"
+			]
+		},
+		"e1b352176cae55a8987613fbd9126703": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Une femme qui court"
+			],
+			"de": [
+				"Eine laufende Frau"
+			]
+		},
+		"31731e54cf7d591797d5bdb690ea3f4d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le livre appartient au lecteur"
+			],
+			"de": [
+				"Das Buch gehört dem Lesenden"
+			]
+		},
+		"773566526b225fd8ad2e2821cd113806": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le chien, aboyant, s'est enfui"
+			],
+			"de": [
+				"Der Hund, bellend, lief weg"
+			]
+		}
+	}
+}

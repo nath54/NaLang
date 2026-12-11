@@ -429,6 +429,327 @@
 					"sheet": "lesson_fr_de_l_expressions_courantes.json"
 				}
 			]
+		},
+		{
+			"id": "u7_conjugaison_avancee",
+			"title": "Conjugaison avancée — modes et temps",
+			"description": "Conditionnel, futur antérieur, plus-que-parfait, subjonctif, infinitif et participes.",
+			"lessons": [
+				{
+					"id": "l_conditionnel_1",
+					"title": "Conditionnel I",
+					"course": "Conjugaison/Conditionnel/Conditionnel_I.txt",
+					"exercises": "Conjugaison\\Conditionnel\\Conditionnel_I.json",
+					"prerequisites": [
+						"l_expressions_courantes"
+					],
+					"sheet": "lesson_fr_de_l_conditionnel_1.json"
+				},
+				{
+					"id": "l_conditionnel_2",
+					"title": "Conditionnel II",
+					"course": "Conjugaison/Conditionnel/Conditionnel_II.txt",
+					"exercises": "Conjugaison\\Conditionnel\\Conditionnel_II.json",
+					"prerequisites": [
+						"l_conditionnel_1"
+					],
+					"sheet": "lesson_fr_de_l_conditionnel_2.json"
+				},
+				{
+					"id": "l_futur_anterieur",
+					"title": "Futur antérieur",
+					"course": "Conjugaison/Indicatif/Futur_Anterieur.txt",
+					"exercises": "Conjugaison\\Indicatif\\Futur_Anterieur.json",
+					"prerequisites": [
+						"l_conditionnel_2"
+					],
+					"sheet": "lesson_fr_de_l_futur_anterieur.json"
+				},
+				{
+					"id": "l_plus_que_parfait",
+					"title": "Plus-que-parfait",
+					"course": "Conjugaison/Indicatif/Plus_Que_Parfait.txt",
+					"exercises": "Conjugaison\\Indicatif\\Plus_Que_Parfait.json",
+					"prerequisites": [
+						"l_futur_anterieur"
+					],
+					"sheet": "lesson_fr_de_l_plus_que_parfait.json"
+				},
+				{
+					"id": "l_subjonctif_1",
+					"title": "Subjonctif I",
+					"course": "Conjugaison/Subjonctif/Subjonctif_I.txt",
+					"exercises": "Conjugaison\\Subjonctif\\Subjonctif_I.json",
+					"prerequisites": [
+						"l_plus_que_parfait"
+					],
+					"sheet": "lesson_fr_de_l_subjonctif_1.json"
+				},
+				{
+					"id": "l_subjonctif_2",
+					"title": "Subjonctif II",
+					"course": "Conjugaison/Subjonctif/Subjonctif_II.txt",
+					"exercises": "Conjugaison\\Subjonctif\\Subjonctif_II.json",
+					"prerequisites": [
+						"l_subjonctif_1"
+					],
+					"sheet": "lesson_fr_de_l_subjonctif_2.json"
+				},
+				{
+					"id": "l_infinitif",
+					"title": "Infinitif",
+					"course": "Conjugaison/Formes/Infinitif.txt",
+					"exercises": "Conjugaison\\Formes\\Infinitif.json",
+					"prerequisites": [
+						"l_subjonctif_2"
+					],
+					"sheet": "lesson_fr_de_l_infinitif.json"
+				},
+				{
+					"id": "l_participe_passe",
+					"title": "Participe passé",
+					"course": "Conjugaison/Formes/Participe_Passe.txt",
+					"exercises": "Conjugaison\\Formes\\Participe_Passe.json",
+					"prerequisites": [
+						"l_infinitif"
+					],
+					"sheet": "lesson_fr_de_l_participe_passe.json"
+				},
+				{
+					"id": "l_participe_present",
+					"title": "Participe présent",
+					"course": "Conjugaison/Formes/Participe_Present.txt",
+					"exercises": "Conjugaison\\Formes\\Participe_Present.json",
+					"prerequisites": [
+						"l_participe_passe"
+					],
+					"sheet": "lesson_fr_de_l_participe_present.json"
+				},
+				{
+					"id": "l_verbes_faibles",
+					"title": "Verbes faibles",
+					"course": "Conjugaison/Types_de_Verbes/Verbes_Faibles.txt",
+					"exercises": "Conjugaison\\Types_de_Verbes\\Verbes_Faibles.json",
+					"prerequisites": [
+						"l_participe_present"
+					],
+					"sheet": "lesson_fr_de_l_verbes_faibles.json"
+				},
+				{
+					"id": "l_verbes_forts",
+					"title": "Verbes forts",
+					"course": "Conjugaison/Types_de_Verbes/Verbes_Forts.txt",
+					"exercises": "Conjugaison\\Types_de_Verbes\\Verbes_Forts.json",
+					"prerequisites": [
+						"l_verbes_faibles"
+					],
+					"sheet": "lesson_fr_de_l_verbes_forts.json"
+				},
+				{
+					"id": "l_verbes_mixtes",
+					"title": "Verbes mixtes",
+					"course": "Conjugaison/Types_de_Verbes/Verbes_Mixtes.txt",
+					"exercises": "Conjugaison\\Types_de_Verbes\\Verbes_Mixtes.json",
+					"prerequisites": [
+						"l_verbes_forts"
+					],
+					"sheet": "lesson_fr_de_l_verbes_mixtes.json"
+				},
+				{
+					"id": "l_verbes_particules_inseparables",
+					"title": "Verbes à particules inséparables",
+					"course": "Conjugaison/Types_de_Verbes/Verbes_a_Particules_Inseparables.txt",
+					"exercises": "Conjugaison\\Types_de_Verbes\\Verbes_a_Particules_Inseparables.json",
+					"prerequisites": [
+						"l_verbes_mixtes"
+					],
+					"sheet": "lesson_fr_de_l_verbes_particules_inseparables.json"
+				}
+			]
+		},
+		{
+			"id": "u8_grammaire_avancee",
+			"title": "Grammaire avancée — adverbes, articles et ordre des mots",
+			"description": "Adverbes, articles nuls, construction de la phrase, particules et pronoms.",
+			"lessons": [
+				{
+					"id": "l_adverbes_lieu",
+					"title": "Adverbes de lieu",
+					"course": "Grammaire/Adverbes/Lieu.txt",
+					"exercises": "Grammaire\\Adverbes\\Lieu.json",
+					"prerequisites": [
+						"l_verbes_particules_inseparables"
+					],
+					"sheet": "lesson_fr_de_l_adverbes_lieu.json"
+				},
+				{
+					"id": "l_adverbes_maniere",
+					"title": "Adverbes de manière",
+					"course": "Grammaire/Adverbes/Maniere.txt",
+					"exercises": "Grammaire\\Adverbes\\Maniere.json",
+					"prerequisites": [
+						"l_adverbes_lieu"
+					],
+					"sheet": "lesson_fr_de_l_adverbes_maniere.json"
+				},
+				{
+					"id": "l_adverbes_temps",
+					"title": "Adverbes de temps",
+					"course": "Grammaire/Adverbes/Temps.txt",
+					"exercises": "Grammaire\\Adverbes\\Temps.json",
+					"prerequisites": [
+						"l_adverbes_maniere"
+					],
+					"sheet": "lesson_fr_de_l_adverbes_temps.json"
+				},
+				{
+					"id": "l_articles_nuls",
+					"title": "Articles nuls",
+					"course": "Grammaire/Articles/Articles_Nuls.txt",
+					"exercises": "Grammaire\\Articles\\Articles_Nuls.json",
+					"prerequisites": [
+						"l_adverbes_temps"
+					],
+					"sheet": "lesson_fr_de_l_articles_nuls.json"
+				},
+				{
+					"id": "l_construction_phrase",
+					"title": "Construction de la phrase",
+					"course": "Grammaire/Bases/Construction_de_la_phrase.txt",
+					"exercises": "Grammaire\\Bases\\Construction_de_la_phrase.json",
+					"prerequisites": [
+						"l_articles_nuls"
+					],
+					"sheet": "lesson_fr_de_l_construction_phrase.json"
+				},
+				{
+					"id": "l_ordre_des_mots",
+					"title": "Ordre des mots",
+					"course": "Grammaire/Bases/Ordre_des_mots.txt",
+					"exercises": "Grammaire\\Bases\\Ordre_des_mots.json",
+					"prerequisites": [
+						"l_construction_phrase"
+					],
+					"sheet": "lesson_fr_de_l_ordre_des_mots.json"
+				},
+				{
+					"id": "l_particules_modalite",
+					"title": "Particules de modalité",
+					"course": "Grammaire/Particules/Particules_de_modalite.txt",
+					"exercises": "Grammaire\\Particules\\Particules_de_modalite.json",
+					"prerequisites": [
+						"l_ordre_des_mots"
+					],
+					"sheet": "lesson_fr_de_l_particules_modalite.json"
+				},
+				{
+					"id": "l_particules_negation",
+					"title": "Particules de négation",
+					"course": "Grammaire/Particules/Particules_de_negation.txt",
+					"exercises": "Grammaire\\Particules\\Particules_de_negation.json",
+					"prerequisites": [
+						"l_particules_modalite"
+					],
+					"sheet": "lesson_fr_de_l_particules_negation.json"
+				},
+				{
+					"id": "l_prepositions_genitif",
+					"title": "Prépositions avec le génitif",
+					"course": "Grammaire/Prepositions/Avec_Genitif.txt",
+					"exercises": "Grammaire\\Prepositions\\Avec_Genitif.json",
+					"prerequisites": [
+						"l_particules_negation"
+					],
+					"sheet": "lesson_fr_de_l_prepositions_genitif.json"
+				},
+				{
+					"id": "l_pronoms_demonstratifs",
+					"title": "Pronoms démonstratifs",
+					"course": "Grammaire/Pronoms/Demonstratifs.txt",
+					"exercises": "Grammaire\\Pronoms\\Demonstratifs.json",
+					"prerequisites": [
+						"l_prepositions_genitif"
+					],
+					"sheet": "lesson_fr_de_l_pronoms_demonstratifs.json"
+				},
+				{
+					"id": "l_pronoms_indefinis",
+					"title": "Pronoms indéfinis",
+					"course": "Grammaire/Pronoms/Indefinis.txt",
+					"exercises": "Grammaire\\Pronoms\\Indefinis.json",
+					"prerequisites": [
+						"l_pronoms_demonstratifs"
+					],
+					"sheet": "lesson_fr_de_l_pronoms_indefinis.json"
+				}
+			]
+		},
+		{
+			"id": "u9_expressions_et_prononciation",
+			"title": "Expressions, quantités et prononciation",
+			"description": "Quantités, proverbes, accentuation, alphabet, intonation et sons spécifiques.",
+			"lessons": [
+				{
+					"id": "l_expressions_quantite",
+					"title": "Expressions de quantité",
+					"course": "Nombres/Expressions_de_Quantite.txt",
+					"exercises": "Nombres\\Expressions_de_Quantite.json",
+					"prerequisites": [
+						"l_pronoms_indefinis"
+					],
+					"sheet": "lesson_fr_de_l_expressions_quantite.json"
+				},
+				{
+					"id": "l_proverbes",
+					"title": "Proverbes",
+					"course": "Expressions_Idiomatiques/Proverbes.txt",
+					"exercises": "Expressions_Idiomatiques\\Proverbes.json",
+					"prerequisites": [
+						"l_expressions_quantite"
+					],
+					"sheet": "lesson_fr_de_l_proverbes.json"
+				},
+				{
+					"id": "l_accentuation",
+					"title": "Accentuation",
+					"course": "Prononciation/Accentuation.txt",
+					"exercises": "Prononciation\\Accentuation.json",
+					"prerequisites": [
+						"l_proverbes"
+					],
+					"sheet": "lesson_fr_de_l_accentuation.json"
+				},
+				{
+					"id": "l_alphabet",
+					"title": "Alphabet",
+					"course": "Prononciation/Alphabet.txt",
+					"exercises": "Prononciation\\Alphabet.json",
+					"prerequisites": [
+						"l_accentuation"
+					],
+					"sheet": "lesson_fr_de_l_alphabet.json"
+				},
+				{
+					"id": "l_intonation",
+					"title": "Intonation",
+					"course": "Prononciation/Intonation.txt",
+					"exercises": "Prononciation\\Intonation.json",
+					"prerequisites": [
+						"l_alphabet"
+					],
+					"sheet": "lesson_fr_de_l_intonation.json"
+				},
+				{
+					"id": "l_sons_specifiques",
+					"title": "Sons spécifiques",
+					"course": "Prononciation/Sons_Specifiques.txt",
+					"exercises": "Prononciation\\Sons_Specifiques.json",
+					"prerequisites": [
+						"l_intonation"
+					],
+					"sheet": "lesson_fr_de_l_sons_specifiques.json"
+				}
+			]
 		}
 	]
 }

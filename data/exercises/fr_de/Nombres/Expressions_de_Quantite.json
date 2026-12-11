@@ -1,0 +1,87 @@
+{
+	"schema": 1,
+	"lesson": "l_expressions_quantite",
+	"src": "fr",
+	"dst": "de",
+	"title": "Expressions de quantité — exercices",
+	"subtopics": [
+		{
+			"id": "l_expressions_quantite_sub_01",
+			"title": "Traductions",
+			"exercises": [
+				{
+					"id": "l_expressions_quantite_ex_01",
+					"type": "typing",
+					"prompt": "Il y a beaucoup d'eau",
+					"answer": [
+						"Es gibt viel Wasser"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_expressions_quantite_ex_02",
+					"type": "typing",
+					"prompt": "Il boit peu de lait",
+					"answer": [
+						"Er trinkt wenig Milch"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_expressions_quantite_ex_03",
+					"type": "typing",
+					"prompt": "J'ai quelques livres",
+					"answer": [
+						"Ich habe einige Bücher"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_expressions_quantite_ex_04",
+					"type": "typing",
+					"prompt": "Il y a plusieurs problèmes",
+					"answer": [
+						"Es gibt mehrere Probleme"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_expressions_quantite_ex_05",
+					"type": "typing",
+					"prompt": "J'ai besoin de quelques minutes",
+					"answer": [
+						"Ich brauche ein paar Minuten"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_expressions_quantite_ex_06",
+					"type": "typing",
+					"prompt": "Il a une grande quantité d'argent",
+					"answer": [
+						"Er hat eine Menge Geld"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_expressions_quantite_ex_07",
+					"type": "typing",
+					"prompt": "Je n'ai pas d'argent",
+					"answer": [
+						"Ich habe kein Geld"
+					],
+					"explanation": "Traduire en allemand."
+				},
+				{
+					"id": "l_expressions_quantite_ex_08",
+					"type": "typing",
+					"prompt": "Il n'y a rien à faire",
+					"answer": [
+						"Es gibt nichts zu tun"
+					],
+					"explanation": "Traduire en allemand."
+				}
+			]
+		}
+	]
+}

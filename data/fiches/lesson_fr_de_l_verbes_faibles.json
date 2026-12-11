@@ -1,0 +1,236 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_verbes_faibles",
+	"name": {
+		"fr": "Verbes faibles",
+		"de": "Schwache Verben"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_verbes_faibles",
+	"curriculum": "fr_de",
+	"elements": {
+		"2e18159656615953a582ed2f211a10a2": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je fais"
+			],
+			"de": [
+				"ich mache"
+			]
+		},
+		"d0515c98674c5a1b89da02acc6bba4e7": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu fais"
+			],
+			"de": [
+				"du machst"
+			]
+		},
+		"95f411eb191c592399f5556fa8d37f4f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous faisons"
+			],
+			"de": [
+				"wir machen"
+			]
+		},
+		"43bdeba3d4045ed2a5bba95d5d852b71": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous faites"
+			],
+			"de": [
+				"ihr macht"
+			]
+		},
+		"35ff862cffd655ed9b5f07eb03bcef8b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je fis"
+			],
+			"de": [
+				"ich machte"
+			]
+		},
+		"d154d0c180ff5301b718e41d774fce6a": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu fis"
+			],
+			"de": [
+				"du machtest"
+			]
+		},
+		"34bbd0e5bd565ff597072d3f39a124ed": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous fîmes"
+			],
+			"de": [
+				"wir machten"
+			]
+		},
+		"d37a9ebf84af555b9053684388c7e1bb": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous fîtes"
+			],
+			"de": [
+				"ihr machtet"
+			]
+		},
+		"305e39157d8d5ca69c5639724eb4fddb": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"joué"
+			],
+			"de": [
+				"gespielt"
+			]
+		},
+		"b06ee43eb5b656928c097977e1a2d59e": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"appris"
+			],
+			"de": [
+				"gelernt"
+			]
+		},
+		"525d264e58565372b69980a4cda1263b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"faire"
+			],
+			"de": [
+				"machen"
+			]
+		},
+		"7d4c6582ebb759108125bacda6b2c5b4": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jouer"
+			],
+			"de": [
+				"spielen"
+			]
+		},
+		"8cf43d77f76c590ba10dd0343dbdb894": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rire"
+			],
+			"de": [
+				"lachen"
+			]
+		},
+		"032f73ed1ca55fa5a445e66c70e7614d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"apprendre"
+			],
+			"de": [
+				"lernen"
+			]
+		},
+		"b041438e07e054abaf6cbaf211261df5": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"acheter"
+			],
+			"de": [
+				"kaufen"
+			]
+		},
+		"2f88b39b5382524fb483386cb1e79550": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"habiter"
+			],
+			"de": [
+				"wohnen"
+			]
+		},
+		"95b7b5b1168950d790217bc211ce1fd1": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"demander"
+			],
+			"de": [
+				"fragen"
+			]
+		},
+		"ae0a8b32d88050a1b9b2419295b7f31f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"répondre"
+			],
+			"de": [
+				"antworten"
+			]
+		},
+		"d11ae2a4d17e5dc6b8d7281f59d137fc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il fait ses devoirs tous les jours"
+			],
+			"de": [
+				"Er macht seine Hausaufgaben jeden Tag"
+			]
+		},
+		"d89ca22fb98e5cd580f1806f563503da": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous avons joué au football hier"
+			],
+			"de": [
+				"Wir haben gestern Fußball gespielt"
+			]
+		}
+	}
+}

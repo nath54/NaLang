@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_pronoms_indefinis",
+	"name": {
+		"fr": "Pronoms indéfinis",
+		"de": "Indefinitpronomen"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_pronoms_indefinis",
+	"curriculum": "fr_de",
+	"elements": {
+		"6d7046e3fe535de09afdef3cb4779c0b": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quelqu’un"
+			],
+			"de": [
+				"jemand"
+			]
+		},
+		"af4cf55d0afc508cbeca343aa600392e": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"personne"
+			],
+			"de": [
+				"niemand"
+			]
+		},
+		"47f9d5f2d5515d6fbc94f9a177fec8a1": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quelque chose"
+			],
+			"de": [
+				"etwas"
+			]
+		},
+		"22e07a3315e25475bdefebf45542f3f2": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rien"
+			],
+			"de": [
+				"nichts"
+			]
+		},
+		"a3f0124dbcdf507f86160e95ebfe7780": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tout le monde"
+			],
+			"de": [
+				"alle"
+			]
+		},
+		"066eb81e428c50ed90c7caf61d83605d": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"on"
+			],
+			"de": [
+				"man"
+			]
+		},
+		"7f0a41fd3c135b3bb021b0b615fcfe04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"n’importe qui"
+			],
+			"de": [
+				"irgendjemand"
+			]
+		},
+		"f8ba4aa5ca9150ada3968efe9f403728": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"n’importe quoi"
+			],
+			"de": [
+				"irgendetwas"
+			]
+		},
+		"9d8c4ee28ab25442b2747a582db30287": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quelque part"
+			],
+			"de": [
+				"irgendwo"
+			]
+		},
+		"0fc7ef58bd39513491b781cceba17041": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nulle part"
+			],
+			"de": [
+				"nirgendwo"
+			]
+		}
+	}
+}

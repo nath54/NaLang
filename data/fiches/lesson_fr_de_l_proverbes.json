@@ -1,0 +1,104 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_proverbes",
+	"name": {
+		"fr": "Proverbes",
+		"de": "Sprichwörter"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_proverbes",
+	"curriculum": "fr_de",
+	"elements": {
+		"0a6aa01ca41c55d3a7d5512a3083676c": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tel père, tel fils."
+			],
+			"de": [
+				"Der Apfel fällt nicht weit vom Stamm."
+			]
+		},
+		"063f610aa9fa55e69ce4f4470dd4fcf4": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"L'avenir appartient à ceux qui se lèvent tôt."
+			],
+			"de": [
+				"Morgenstund hat Gold im Mund."
+			]
+		},
+		"952e442abfbb5508b026110f9b2ba77f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tel est pris qui croyait prendre."
+			],
+			"de": [
+				"Wer anderen eine Grube gräbt, fällt selbst hinein."
+			]
+		},
+		"da5908602ff759998a04011268c2d587": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Un service en vaut un autre."
+			],
+			"de": [
+				"Eine Hand wäscht die andere."
+			]
+		},
+		"95152752e86a5e619dde4c4bc97a3afa": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"C'est en forgeant qu'on devient forgeron."
+			],
+			"de": [
+				"Übung macht den Meister."
+			]
+		},
+		"0ba7d18af2285f1f9125e8f21d65e040": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai beaucoup pratiqué ; c'est en forgeant qu'on devient forgeron !"
+			],
+			"de": [
+				"Ich habe lange geübt; Übung macht den Meister!"
+			]
+		},
+		"89de490b8e4f5177ae78de1aecb4f3f1": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Attention ! Tel est pris qui croyait prendre."
+			],
+			"de": [
+				"Vorsicht! Wer anderen eine Grube gräbt, fällt selbst hinein."
+			]
+		},
+		"33dc861285e0567abe437db7af14131c": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ne t'inquiète pas, un service en vaut un autre."
+			],
+			"de": [
+				"Keine Sorge, eine Hand wäscht die andere."
+			]
+		}
+	}
+}
