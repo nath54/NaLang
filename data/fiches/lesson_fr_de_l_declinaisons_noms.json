@@ -3,7 +3,7 @@
 	"id": "lesson_fr_de_l_declinaisons_noms",
 	"name": {
 		"fr": "Déclinaisons des noms",
-		"de": "Déclinaisons des noms"
+		"de": "Deklination der Nomen"
 	},
 	"langs": [
 		"fr",
@@ -34,17 +34,6 @@
 				"des Mannes"
 			]
 		},
-		"162f45334f945403900791bc2dc2ac28": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"l'homme"
-			],
-			"de": [
-				"Der Mann"
-			]
-		},
 		"bd5ca5bb1aa65f0a956d6bba734f4d49": {
 			"importance": {
 				"default": 0.5
@@ -67,12 +56,12 @@
 				"Das Kind"
 			]
 		},
-		"eccb76b33fe559d4b22d223089b09cce": {
+		"a61b0c2f075d536189d789466a810142": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"l'homme"
+				"l'homme (accusatif)"
 			],
 			"de": [
 				"Den Mann"
@@ -89,12 +78,12 @@
 				"Dem Mann"
 			]
 		},
-		"3f0c1095d842587ca0efc9ae629eff02": {
+		"18d51698d7c555d48fb33aca023e5c71": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"à la femme"
+				"à la femme (datif)"
 			],
 			"de": [
 				"Der Frau"
@@ -111,23 +100,12 @@
 				"Dem Kind"
 			]
 		},
-		"729faaf07da456c4b0361a34034f6949": {
+		"4917dc8f8d7651bdb484537670aff132": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"de l'homme"
-			],
-			"de": [
-				"Des Mannes"
-			]
-		},
-		"6b5047e5512e549eb2e3b5c6a69e9db8": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"de la femme"
+				"de la femme (génitif)"
 			],
 			"de": [
 				"Der Frau"
@@ -144,92 +122,114 @@
 				"Des Kindes"
 			]
 		},
-		"0f510627b2e85eafb5e3e5b72727e5ee": {
+		"c84f332306c35e66b38de6067422bfce": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"le"
+				"le (nominatif masculin)"
 			],
 			"de": [
 				"der"
 			]
 		},
-		"eb263006dc495b599949f48cebed1044": {
+		"3f901ab3fc0f5f11ac19129e2b8bcee8": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"la"
+				"la (nominatif/accusatif féminin)"
 			],
 			"de": [
 				"die"
 			]
 		},
-		"2d421205f46454e5be14bf15885eaacf": {
+		"d46a32c2e45d53f28e51349ef981c6ea": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"le/l'"
+				"le/l' (nominatif/accusatif neutre)"
 			],
 			"de": [
 				"das"
 			]
 		},
-		"4d6d712d50ee59a2a398cf6fefdc2547": {
+		"25e2b07f19fe55dc8d4e8e2845a9d570": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"le"
+				"le (accusatif masculin)"
 			],
 			"de": [
 				"den"
 			]
 		},
-		"b1c14bd6173c58d7a39e01debc787b02": {
+		"9d67fbd73ebc52dd9b6a34f7baa2fcc2": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"au"
+				"au (datif masculin/neutre)"
 			],
 			"de": [
 				"dem"
 			]
 		},
-		"605b32eb14cc5f67b98c68adf8666b22": {
+		"f960289d161a5ab6b96e0eada623ace7": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"à la"
+				"à la (datif féminin)"
 			],
 			"de": [
 				"der"
 			]
 		},
-		"bae6a579ba705f1f8c75ae9364c3a3b0": {
+		"834695ce152957a093ac3a267ba4e567": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"du"
+				"du (génitif masculin/neutre)"
 			],
 			"de": [
 				"des"
 			]
 		},
-		"35bc4d4acbcf5ec5a34258612d4ca9ba": {
+		"be40b8e792e55e81a950e88a4015d022": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"de la"
+				"de la (génitif féminin)"
 			],
 			"de": [
 				"der"
+			]
+		},
+		"6ed8853cdfe55d70af4be0c46260ef41": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un (nominatif masculin/neutre)"
+			],
+			"de": [
+				"ein"
+			]
+		},
+		"aa41a31007f1508ea8bf60ba1d0f2994": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une (nominatif/accusatif féminin)"
+			],
+			"de": [
+				"eine"
 			]
 		}
 	}

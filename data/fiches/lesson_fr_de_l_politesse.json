@@ -3,7 +3,7 @@
 	"id": "lesson_fr_de_l_politesse",
 	"name": {
 		"fr": "Politesse",
-		"de": "Politesse"
+		"de": "Höflichkeit"
 	},
 	"langs": [
 		"fr",
@@ -12,12 +12,12 @@
 	"lesson": "l_politesse",
 	"curriculum": "fr_de",
 	"elements": {
-		"2c47ce4102ae5ce1b6723fc49a6e9d73": {
+		"1e96567ace7f59e99bc7c705e02f3f51": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Pardon"
+				"Pardon (s'excuser)"
 			],
 			"de": [
 				"Entschuldigung"
@@ -45,12 +45,12 @@
 				"Bitte"
 			]
 		},
-		"70ca34148b6d59908977e74012643548": {
+		"393e4d116c6753ff9c0a180842c7b112": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Merci beaucoup"
+				"Merci beaucoup (formel)"
 			],
 			"de": [
 				"Vielen Dank"
@@ -67,12 +67,12 @@
 				"Danke"
 			]
 		},
-		"6e4b882afbd851e5aab9d67dda4b6c17": {
+		"844fcaa98c755ae8a8b0c95d3638f348": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Merci beaucoup"
+				"Merci beaucoup (courant)"
 			],
 			"de": [
 				"Danke schön"
@@ -111,12 +111,12 @@
 				"Kein Problem"
 			]
 		},
-		"3860c886bc025e4189ef0a976896f4ce": {
+		"9d84c878b3e2537086fc0adf1f340670": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Pardon"
+				"Pardon (formel)"
 			],
 			"de": [
 				"Verzeihung"

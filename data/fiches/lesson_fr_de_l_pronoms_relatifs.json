@@ -3,7 +3,7 @@
 	"id": "lesson_fr_de_l_pronoms_relatifs",
 	"name": {
 		"fr": "Pronoms relatifs",
-		"de": "Pronoms relatifs"
+		"de": "Relativpronomen"
 	},
 	"langs": [
 		"fr",
@@ -34,59 +34,70 @@
 				"die Frau, die ich sehe"
 			]
 		},
-		"71fd7fc2f395532192ea660388eed0d5": {
+		"10b1a0afb6985c988918308262995598": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"que"
+				"que (accusatif masculin)"
 			],
 			"de": [
 				"den"
 			]
 		},
-		"62d6fa18741e5729988370923ccaa29d": {
+		"a89380d9ce1b5c169da86dabe0b6a008": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"dont"
+				"dont (génitif masculin/neutre)"
 			],
 			"de": [
 				"dessen"
 			]
 		},
-		"06955dcda79255c19e527beac41b3aa4": {
+		"bcbc4290939f5e8792ef9f3f7061f816": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"que"
+				"que (accusatif féminin/pluriel)"
 			],
 			"de": [
 				"die"
 			]
 		},
-		"cfef66b94f1359d290768421c1590ba2": {
+		"e35f68e1707f58a69a6064957c448e55": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"dont"
+				"dont (génitif féminin/pluriel)"
 			],
 			"de": [
 				"deren"
 			]
 		},
-		"96cc0a2bb2e15fcdaa85c311a5d8d2c8": {
+		"506ff7f8b1d054cda8e1404b67a0b338": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"que"
+				"que (accusatif neutre)"
 			],
 			"de": [
 				"das"
+			]
+		},
+		"f9ef4dfcccb155ceb4f84d8387a2495e": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"L'homme qui se tient là est mon père"
+			],
+			"de": [
+				"Der Mann, der dort steht, ist mein Vater"
 			]
 		},
 		"412bb46d23bb5500ae570a3d1621812b": {

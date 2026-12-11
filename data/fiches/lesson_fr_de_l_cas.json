@@ -3,7 +3,7 @@
 	"id": "lesson_fr_de_l_cas",
 	"name": {
 		"fr": "Cas grammaticaux",
-		"de": "Cas grammaticaux"
+		"de": "Grammatische Fälle"
 	},
 	"langs": [
 		"fr",
@@ -56,17 +56,6 @@
 				"des Mannes"
 			]
 		},
-		"a6acd7c5141c5cd3a3b6a39fd823fb37": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"l'homme"
-			],
-			"de": [
-				"Der Mann"
-			]
-		},
 		"f369ccc5ff2458589bd17044ec37067f": {
 			"importance": {
 				"default": 0.5
@@ -100,23 +89,12 @@
 				"Die Bücher"
 			]
 		},
-		"a175aa8157e7541ea4b1ba7945fb949e": {
+		"06173f7fbb375cf194fb8351b52d5e20": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"l'homme"
-			],
-			"de": [
-				"Den Mann"
-			]
-		},
-		"0590645593e75584b1f1b994c2a73a65": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"à la femme"
+				"à la femme (datif)"
 			],
 			"de": [
 				"Der Frau"
@@ -144,12 +122,12 @@
 				"Den Büchern"
 			]
 		},
-		"b606b4424a51571598850b62dd23aa31": {
+		"7bcc8970400058c8bb6288e6607b1e54": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"de la femme"
+				"de la femme (génitif)"
 			],
 			"de": [
 				"Der Frau"
@@ -175,6 +153,17 @@
 			],
 			"de": [
 				"Der Bücher"
+			]
+		},
+		"29013fc767535f97a9366fc5a749325f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"L'homme mange"
+			],
+			"de": [
+				"Der Mann isst"
 			]
 		},
 		"5bcc6fc085705c4ea18844e0105a2d2d": {

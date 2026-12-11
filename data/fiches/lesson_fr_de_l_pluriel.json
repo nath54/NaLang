@@ -3,7 +3,7 @@
 	"id": "lesson_fr_de_l_pluriel",
 	"name": {
 		"fr": "Pluriel",
-		"de": "Pluriel"
+		"de": "Plural"
 	},
 	"langs": [
 		"fr",
@@ -12,6 +12,105 @@
 	"lesson": "l_pluriel",
 	"curriculum": "fr_de",
 	"elements": {
+		"9ce009a5c54e5cd38c09b6829fa229fe": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les chiens"
+			],
+			"de": [
+				"die Hunde"
+			]
+		},
+		"5d309737c1b7588ea17132ff19e89977": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les livres"
+			],
+			"de": [
+				"die Bücher"
+			]
+		},
+		"c64bb566b68f5576b079e0e84efd128f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les villes"
+			],
+			"de": [
+				"die Städte"
+			]
+		},
+		"8825abbd96fa585b99cdf3435a716641": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les enfants"
+			],
+			"de": [
+				"die Kinder"
+			]
+		},
+		"c3b1ddc25666530e93a0ba4fe9670536": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les maisons"
+			],
+			"de": [
+				"die Häuser"
+			]
+		},
+		"6a66504073b654d2a608765cf77cb97c": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les mots"
+			],
+			"de": [
+				"die Wörter"
+			]
+		},
+		"a6d7b8c74e4457bdb2092f8506526190": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les femmes"
+			],
+			"de": [
+				"die Frauen"
+			]
+		},
+		"155f271b26265dd3a0ba167e083ff3fc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les fleurs"
+			],
+			"de": [
+				"die Blumen"
+			]
+		},
+		"5bb4a81b24d6509fbdb3f88b87c6c745": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les professeures"
+			],
+			"de": [
+				"die Lehrerinnen"
+			]
+		},
 		"773d795386025c5c81d7c61ba9acfae5": {
 			"importance": {
 				"default": 0.5
@@ -23,136 +122,26 @@
 				"die Autos"
 			]
 		},
-		"6a37e91722495a6c96ebfca15c4bfb6f": {
+		"072f245d96aa570883cd03b07aa45f1d": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"le chien"
+				"les hôtels"
 			],
 			"de": [
-				"der Hund"
+				"die Hotels"
 			]
 		},
-		"18230e4ec0ab57ba894d6221401b0051": {
+		"3013b84b5e7a500c86ccc093b2838a50": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"le livre"
+				"les parcs"
 			],
 			"de": [
-				"das Buch"
-			]
-		},
-		"dbedd168bcb65295b7fe07a3ae6b525a": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"la ville"
-			],
-			"de": [
-				"die Stadt"
-			]
-		},
-		"7d762473c98059e7bcc94cece7474835": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"l'enfant"
-			],
-			"de": [
-				"das Kind"
-			]
-		},
-		"6f5abc9c942a5b568cfd01bf2dcdc6c7": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"la maison"
-			],
-			"de": [
-				"das Haus"
-			]
-		},
-		"016247fa448c513dadf0fb1c1c34dd08": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"le mot"
-			],
-			"de": [
-				"das Wort"
-			]
-		},
-		"f677faebb37d595bbcc9c987dbc4058e": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"la femme"
-			],
-			"de": [
-				"die Frau"
-			]
-		},
-		"31e94f32266a571b8c64a4025ffd4b8d": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"la fleur"
-			],
-			"de": [
-				"die Blume"
-			]
-		},
-		"d4b433ad831c5f8292a1ab993618dd07": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"la professeure"
-			],
-			"de": [
-				"die Lehrerin"
-			]
-		},
-		"3365b519923750b08180612e9792df9b": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"la voiture"
-			],
-			"de": [
-				"das Auto"
-			]
-		},
-		"8c683fc61b6e5312b17672b6cb2382c2": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"l'hôtel"
-			],
-			"de": [
-				"das Hotel"
-			]
-		},
-		"d4124c5ea7bd5a13817365fc2a3c54cc": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"le parc"
-			],
-			"de": [
-				"der Park"
+				"die Parks"
 			]
 		},
 		"1a08cc83772a5a109fe761c7f2216feb": {

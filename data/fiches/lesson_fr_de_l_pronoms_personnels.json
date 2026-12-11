@@ -3,7 +3,7 @@
 	"id": "lesson_fr_de_l_pronoms_personnels",
 	"name": {
 		"fr": "Pronoms personnels",
-		"de": "Pronoms personnels"
+		"de": "Personalpronomen"
 	},
 	"langs": [
 		"fr",
@@ -12,221 +12,221 @@
 	"lesson": "l_pronoms_personnels",
 	"curriculum": "fr_de",
 	"elements": {
-		"06ccdf483f2f5133a9ec863dc79f4934": {
+		"2ad902e162a5509391f5b2f7893dd286": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"je"
+				"je (nominatif)"
 			],
 			"de": [
 				"ich"
 			]
 		},
-		"5dc2ad015f6854d0af033014b1427238": {
+		"ae25eb473cb9557c819ab26654ab8e1f": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"nous"
+				"nous (nominatif)"
 			],
 			"de": [
 				"wir"
 			]
 		},
-		"169913b427725efbae0f8a242b774cc8": {
+		"e65de1ec6ebe557e813b630807066e39": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"tu"
+				"tu (nominatif)"
 			],
 			"de": [
 				"du"
 			]
 		},
-		"57cbc64080565d5da1564b86016fcb0a": {
+		"e21b3770d0de5bada870e5d5d9867489": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ils"
+				"ils (nominatif)"
 			],
 			"de": [
 				"sie"
 			]
 		},
-		"417ae866e87c54b199696e1134dee552": {
+		"148a146f9b2051ddbf6ab1fe3f133f2e": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il"
+				"il (nominatif)"
 			],
 			"de": [
 				"er"
 			]
 		},
-		"af2a135033435d3c961b122d0041899f": {
+		"ed76518c780a5182980e189ad62a7f34": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"elle"
+				"elle (nominatif)"
 			],
 			"de": [
 				"sie"
 			]
 		},
-		"51fd533a3da559c68d840e4ed2520fc8": {
+		"1824445ea66653e285f81b6191120941": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il/elle neutre"
+				"il/elle neutre (nominatif)"
 			],
 			"de": [
 				"es"
 			]
 		},
-		"4310cad44db65c61aa921e872743734e": {
+		"1d4276b26a935c98a8ba7b1660722509": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"vous"
+				"vous (nominatif, pluriel informel)"
 			],
 			"de": [
 				"ihr"
 			]
 		},
-		"c3c13d5b0094563a9321c2375f390a64": {
+		"0ef665d4af19547b97e8e6fe077bd433": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ils/elles"
+				"ils/elles (nominatif)"
 			],
 			"de": [
 				"sie"
 			]
 		},
-		"61bb68ad5324585baaa261d924d96eac": {
+		"7007342a3e2059a2a2a6fb0c8e03548c": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"vous - forme polie"
+				"vous - forme polie (nominatif/accusatif)"
 			],
 			"de": [
 				"Sie"
 			]
 		},
-		"aefc0ab7be205315ad553c228ece4e9f": {
+		"6bd5a11297825ac78b805f24fcd34be1": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"me"
+				"me (accusatif)"
 			],
 			"de": [
 				"mich"
 			]
 		},
-		"f11d64ad1ce855ea8afada06bc377450": {
+		"8452f80e485a5eba946c12bd80b5b35e": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"te"
+				"te (accusatif)"
 			],
 			"de": [
 				"dich"
 			]
 		},
-		"7d9036cb8aaa5eedb35e3a695969ec10": {
+		"21f431010ea154bba7b8761d5689eebd": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"le"
+				"le (accusatif)"
 			],
 			"de": [
 				"ihn"
 			]
 		},
-		"ea3a53d56736508eaae787e4aea11a77": {
+		"42260f0232ff52dd96ad1c6aea767517": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"la"
+				"la (accusatif)"
 			],
 			"de": [
 				"sie"
 			]
 		},
-		"10d1dac15cec59a0bd9f787d322bf1e0": {
+		"7afc42ada7695f529123104e661aff53": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"le/la neutre"
+				"le/la neutre (accusatif)"
 			],
 			"de": [
 				"es"
 			]
 		},
-		"68594f23cb675c89823e6d651dd3d14f": {
+		"f8bd71feffaf573692540e14634632ba": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"nous"
+				"nous (accusatif/datif)"
 			],
 			"de": [
 				"uns"
 			]
 		},
-		"aa86e97ebfd3510eb034611f6d1c2514": {
+		"5aa69992ecce576aa8e4fc2f12b471a5": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"vous"
+				"vous (accusatif/datif)"
 			],
 			"de": [
 				"euch"
 			]
 		},
-		"efe6dc9f30fc539d99527ccc4c208232": {
+		"2c8156e827125de193ae192879164c6b": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"les"
+				"les (accusatif)"
 			],
 			"de": [
 				"sie"
 			]
 		},
-		"009d7bd1f3515838b28eb14890976bba": {
+		"d0c264e0c0305fcab6a99640f3097361": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"me"
+				"me (datif)"
 			],
 			"de": [
 				"mir"
 			]
 		},
-		"f540adf95dbc50eb99e3fd20a1d01bcf": {
+		"1f20b9e4e21f545d893593b6846207fb": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"te"
+				"te (datif)"
 			],
 			"de": [
 				"dir"

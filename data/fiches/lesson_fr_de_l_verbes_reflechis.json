@@ -3,7 +3,7 @@
 	"id": "lesson_fr_de_l_verbes_reflechis",
 	"name": {
 		"fr": "Verbes réfléchis",
-		"de": "Verbes réfléchis"
+		"de": "Reflexive Verben"
 	},
 	"langs": [
 		"fr",
@@ -56,72 +56,6 @@
 				"Sie freut sich"
 			]
 		},
-		"87f50d79f0c7551ba8b2b563346d74d2": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"me / moi"
-			],
-			"de": [
-				"ich – mich"
-			]
-		},
-		"b3db1a0af55d577586e1a4e82b1ff880": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"te / toi"
-			],
-			"de": [
-				"du – dich"
-			]
-		},
-		"16387a48141f5a5a9fcfc271b94ab0cf": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"se / soi"
-			],
-			"de": [
-				"er/sie/es/man – sich"
-			]
-		},
-		"285c47ee20605138965da42f497237c6": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"nous"
-			],
-			"de": [
-				"wir – uns"
-			]
-		},
-		"fb47f57c69ad5f22b6a0c8560e9e5beb": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"vous"
-			],
-			"de": [
-				"ihr – euch"
-			]
-		},
-		"e5cb9d0b47a050a59fbad789e2ff7757": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"se / soi, politesse"
-			],
-			"de": [
-				"sie/Sie – sich"
-			]
-		},
 		"e7e57a3b41505cf8a8bfb2b547846ce5": {
 			"importance": {
 				"default": 0.5
@@ -142,6 +76,17 @@
 			],
 			"de": [
 				"Du putzt dir die Zähne"
+			]
+		},
+		"78d08b73deac5211932fc79388619041": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il se brosse les dents"
+			],
+			"de": [
+				"Er putzt sich die Zähne"
 			]
 		},
 		"ca1f34f82d825d4098654cd843fb11bb": {
@@ -166,6 +111,17 @@
 				"Du wachst auf"
 			]
 		},
+		"d78364c6e47c5e51b8706ab3f24c1666": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous nous réveillons"
+			],
+			"de": [
+				"Wir wachen auf"
+			]
+		},
 		"405e9ac508f75cb1ac490f8172d40f6d": {
 			"importance": {
 				"default": 0.5
@@ -188,29 +144,7 @@
 				"Er erinnert sich an seine Kindheit"
 			]
 		},
-		"78d08b73deac5211932fc79388619041": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Il se brosse les dents"
-			],
-			"de": [
-				"Er putzt sich die Zähne"
-			]
-		},
-		"d78364c6e47c5e51b8706ab3f24c1666": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Nous nous réveillons"
-			],
-			"de": [
-				"Wir wachen auf"
-			]
-		},
-		"f4d3f1e9b0c75b98bd94c19eef65ea2f": {
+		"e4a6a96ddd7f5a209f7ae2be4a144f0f": {
 			"importance": {
 				"default": 0.5
 			},
@@ -218,7 +152,7 @@
 				"Ils se souviennent de leurs vacances"
 			],
 			"de": [
-				"Sie erinnern sich an ihre Urlaub"
+				"Sie erinnern sich an ihre Ferien"
 			]
 		}
 	}

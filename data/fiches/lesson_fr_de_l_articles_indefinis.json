@@ -3,7 +3,7 @@
 	"id": "lesson_fr_de_l_articles_indefinis",
 	"name": {
 		"fr": "Articles indéfinis",
-		"de": "Articles indéfinis"
+		"de": "Unbestimmte Artikel"
 	},
 	"langs": [
 		"fr",
@@ -12,221 +12,221 @@
 	"lesson": "l_articles_indefinis",
 	"curriculum": "fr_de",
 	"elements": {
-		"a9708316f4d15282b544f17dff96c788": {
+		"300b21f9a7e8582ba0b65792cfea7f10": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un homme"
+				"à un homme"
 			],
 			"de": [
-				"ein Mann"
+				"einem Mann"
 			]
 		},
-		"0054268a30fd5e59a99546a354deec28": {
+		"d1c0e8bea90a53f69ff8a23f7f30c2fb": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un"
+				"un (nominatif)"
 			],
 			"de": [
 				"ein"
 			]
 		},
-		"647527d909bc505d8a34571be7e1d7d1": {
+		"ff9759cb9108597a86f08cba5c9e660c": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un"
+				"un (accusatif)"
 			],
 			"de": [
 				"einen"
 			]
 		},
-		"550ebc72bcc951da8998f04013d7c8a6": {
+		"cae1cdf8e8b751ddad2dd7a970229ddb": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un"
+				"un (datif)"
 			],
 			"de": [
 				"einem"
 			]
 		},
-		"714ab7d6af185f51931d14e7503da13b": {
+		"ca5681e813cc558f86f98450c6bba1a5": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"d'un"
+				"d'un (génitif)"
 			],
 			"de": [
 				"eines"
 			]
 		},
-		"c135b438d6425c099d7e9468ed1324ea": {
+		"114000103af85182ad67c81714932435": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"une"
+				"une (nominatif/accusatif)"
 			],
 			"de": [
 				"eine"
 			]
 		},
-		"90f49aca971d558a938653168c5b9363": {
+		"cc50f6eac3525de39912249028c26dc7": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"une"
+				"une (datif/génitif)"
 			],
 			"de": [
 				"einer"
 			]
 		},
-		"885bba4078105901a1949fd1a35f0bdc": {
+		"b493f4eacdee56a5b86bd1a12533ab4c": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"d'une"
+				"d'une (génitif)"
 			],
 			"de": [
 				"einer"
 			]
 		},
-		"82ba016446855cbdbcf09ddf8dc89d28": {
+		"8c0f344661ec54838b3617aa6a495fec": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un / une"
+				"un / une (nominatif)"
 			],
 			"de": [
 				"ein"
 			]
 		},
-		"db2fc009cfd85a04929b2edec6dc61eb": {
+		"80e2c33a3ead59eea84416cfc5ac3904": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un / une"
+				"un / une (datif)"
 			],
 			"de": [
 				"einem"
 			]
 		},
-		"3eb46ded4e0d5bef856bea7fdee85c8f": {
+		"84161afcafaf5d819558ec567d0951f6": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"d'un / d'une"
+				"d'un / d'une (génitif)"
 			],
 			"de": [
 				"eines"
 			]
 		},
-		"3fba2a08f04552e28a998a8cf2a1c86f": {
+		"e26a442231e85da5a7ad1c99123bfbf2": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un homme bon"
+				"un homme bon (nominatif)"
 			],
 			"de": [
 				"ein guter Mann"
 			]
 		},
-		"43e0e1222f765f1498949a7e5f062123": {
+		"d9bbaec20bb15439bcbd6643d84e0bb1": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un homme bon"
+				"un homme bon (accusatif)"
 			],
 			"de": [
 				"einen guten Mann"
 			]
 		},
-		"66fe2b53460053cab2a329e777823704": {
+		"c910387f4c325a9b85e8cb3cf28f9dfc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un homme bon"
+				"un homme bon (datif)"
 			],
 			"de": [
 				"einem guten Mann"
 			]
 		},
-		"276c5fc443c2513a808de167583d742c": {
+		"163feb1f3ce65df59874d88c94c4221e": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"d'un homme bon"
+				"d'un homme bon (génitif)"
 			],
 			"de": [
 				"eines guten Mannes"
 			]
 		},
-		"4928a62615665c7892d9dd2abc4ac049": {
+		"4c385d6637dc539d9878845dabac712b": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"une femme bonne"
+				"une femme bonne (nominatif/accusatif)"
 			],
 			"de": [
 				"eine gute Frau"
 			]
 		},
-		"5c4c0faf22d751baa5124aa6e01dd5b0": {
+		"bfd0e3afa1315ac881350688f1c83358": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"une femme bonne"
+				"une femme bonne (datif)"
 			],
 			"de": [
 				"einer guten Frau"
 			]
 		},
-		"9f187f1e678b5617a486221706fbcf8e": {
+		"046e639562ca5cf2ab79d4d893fc7601": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"d'une femme bonne"
+				"d'une femme bonne (génitif)"
 			],
 			"de": [
 				"einer guten Frau"
 			]
 		},
-		"3675a19817355bd1ad1d23d6443f5b23": {
+		"bff2dcc6bf57585f87a1c02320f669aa": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un enfant bon"
+				"un enfant bon (nominatif/accusatif)"
 			],
 			"de": [
 				"ein gutes Kind"
 			]
 		},
-		"8871227686305c3692b0d397af1b9dda": {
+		"7b77f05fcc26573fad9cbf85a9b628ba": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un enfant bon"
+				"un enfant bon (datif)"
 			],
 			"de": [
 				"einem guten Kind"

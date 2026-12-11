@@ -3,7 +3,7 @@
 	"id": "lesson_fr_de_l_present",
 	"name": {
 		"fr": "Présent",
-		"de": "Présent"
+		"de": "Präsens"
 	},
 	"langs": [
 		"fr",
@@ -32,6 +32,83 @@
 			],
 			"de": [
 				"er macht"
+			]
+		},
+		"b9b341f269eb52b390a7b931f649b0c8": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Apprendre"
+			],
+			"de": [
+				"lernen"
+			]
+		},
+		"4719c2315fb7501a8691edd2b13167b3": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'apprends"
+			],
+			"de": [
+				"ich lerne"
+			]
+		},
+		"4ab39fe56c9858cba9a61dddac96f83f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu apprends"
+			],
+			"de": [
+				"du lernst"
+			]
+		},
+		"b8cf9ac880585d9c90e821f6f370cc31": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il/elle apprend"
+			],
+			"de": [
+				"er/sie/es lernt"
+			]
+		},
+		"64cd32c331e151d1802972616a5e2a4c": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous apprenons"
+			],
+			"de": [
+				"wir lernen"
+			]
+		},
+		"9d83a395543358408557e33f2cfd0613": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous apprenez"
+			],
+			"de": [
+				"ihr lernt"
+			]
+		},
+		"41fafa34e17f5c2093970e0381981654": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils/elles apprennent"
+			],
+			"de": [
+				"sie/Sie lernen"
 			]
 		},
 		"8ea5832170135af4995d3603ab39528e": {
@@ -111,72 +188,6 @@
 				"sie/Sie essen"
 			]
 		},
-		"6668149477c85ee4a379881593625ef9": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Aller"
-			],
-			"de": [
-				"gehen"
-			]
-		},
-		"2b7ac8ceb6c0578ab74bd866ba38ae34": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"tu vas"
-			],
-			"de": [
-				"du gehst"
-			]
-		},
-		"abcd0ab81694572b998763f3e632fe28": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"il/elle va"
-			],
-			"de": [
-				"er/sie/es geht"
-			]
-		},
-		"8002c515f7b759f1a98185b5d9150b55": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"nous allons"
-			],
-			"de": [
-				"wir gehen"
-			]
-		},
-		"a70a0c0077d050b6a5ecd39b5db668cf": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"vous allez"
-			],
-			"de": [
-				"ihr geht"
-			]
-		},
-		"c67b7c6c5ad35539b48dff1e8d4870e4": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"ils/elles vont"
-			],
-			"de": [
-				"sie/Sie gehen"
-			]
-		},
 		"f611e19eedde5129bd304c712f3ec862": {
 			"importance": {
 				"default": 0.5
@@ -219,17 +230,6 @@
 			],
 			"de": [
 				"er/sie/es kann"
-			]
-		},
-		"2f3c3e13d9a6589088f7a5f8539abee3": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"nous pouvons"
-			],
-			"de": [
-				"wir können"
 			]
 		}
 	}

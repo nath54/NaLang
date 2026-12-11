@@ -3,7 +3,7 @@
 	"id": "lesson_fr_de_l_verbes_modalite",
 	"name": {
 		"fr": "Verbes de modalité",
-		"de": "Verbes de modalité"
+		"de": "Modalverben"
 	},
 	"langs": [
 		"fr",
@@ -12,23 +12,23 @@
 	"lesson": "l_verbes_modalite",
 	"curriculum": "fr_de",
 	"elements": {
-		"3b6ce80a90c8542594a3b1b57a33aee0": {
+		"235cb9d3f54551b6a8135a355189a9b0": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"je peux"
+				"je peux (capacité)"
 			],
 			"de": [
 				"ich kann"
 			]
 		},
-		"2001bcd7657e51e78c35d28325af3dca": {
+		"0b96f935c8f85005b78d0d81bb731e22": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"tu dois"
+				"tu dois (obligation)"
 			],
 			"de": [
 				"du musst"
@@ -45,188 +45,188 @@
 				"er will"
 			]
 		},
-		"ebfe2e03b1ac5c1fa2206f6fda047e49": {
+		"f10000b28daf5a3d8a0ae79bab031748": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"nous pouvons"
+				"nous pouvons (capacité)"
 			],
 			"de": [
 				"wir können"
 			]
 		},
-		"a6e6d6b1424d512c9345365b5ec80765": {
+		"69bb72b5babf560e84aae80ab20a0d41": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"je dois"
+				"je dois (obligation)"
 			],
 			"de": [
 				"ich muss"
 			]
 		},
-		"b409804683d8518889e8822a74729f59": {
+		"7fa55604def157a18e8c4e3ac25b9c42": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il/elle/on doit"
+				"il/elle/on doit (obligation)"
 			],
 			"de": [
 				"er/sie/es muss"
 			]
 		},
-		"7d4002c39d9d56d5864c43fd3d42e6cd": {
+		"89a4e21b65cd596da8e334da0a4669a1": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"nous devons"
+				"nous devons (obligation)"
 			],
 			"de": [
 				"wir müssen"
 			]
 		},
-		"da6a43aa4a885524b25f504206edb0f3": {
+		"5ab041e91de3528da552698a2fbd9cde": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"vous devez"
+				"vous devez (obligation)"
 			],
 			"de": [
 				"ihr müsst"
 			]
 		},
-		"8de13a92a9e958f89688cb77a3a1ab95": {
+		"09bdfde964a25f11aa1651dc26da60e7": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ils/elles/Vous doivent"
+				"ils/elles/vous doivent (obligation)"
 			],
 			"de": [
 				"sie/Sie müssen"
 			]
 		},
-		"92d150d0ddae51e4a83d9b883a1fc641": {
+		"49afb7a838ed511f8981eb0dffb66650": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"je dois"
+				"je dois (conseil / devoir moral)"
 			],
 			"de": [
 				"ich soll"
 			]
 		},
-		"fc06e134525a568a99f3e50c1bf2e5b7": {
+		"a03cfaa300765700bfd3d1af35868090": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"tu dois"
+				"tu dois (conseil / devoir moral)"
 			],
 			"de": [
 				"du sollst"
 			]
 		},
-		"1441173f389b5520a73f33fcd921e7ce": {
+		"db02dd47ab945d2086c8bb463c7e74cd": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il/elle/on doit"
+				"il/elle/on doit (conseil / devoir moral)"
 			],
 			"de": [
 				"er/sie/es soll"
 			]
 		},
-		"87ba5a16d0825efa9496790a1af10fb6": {
+		"93dbf480e72553e5937c406f25b2f79e": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"nous devons"
+				"nous devons (conseil / devoir moral)"
 			],
 			"de": [
 				"wir sollen"
 			]
 		},
-		"9a5575de139c5c068302e9503b698d83": {
+		"ed1b3af5d97f511d8d368869fa56ae64": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"vous devez"
+				"vous devez (conseil / devoir moral)"
 			],
 			"de": [
 				"ihr sollt"
 			]
 		},
-		"02be00e08687537590757501020c00e6": {
+		"5e5c647410fc5d6ca0b50666371f3f99": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ils/elles/Vous doivent"
+				"ils/elles/vous doivent (conseil / devoir moral)"
 			],
 			"de": [
 				"sie/Sie sollen"
 			]
 		},
-		"f5af95eba387524bba4d2db8461f2fbc": {
+		"a8a1e1fc7ce250b8b993cc21ddfc9930": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"tu peux"
+				"tu peux (capacité)"
 			],
 			"de": [
 				"du kannst"
 			]
 		},
-		"dcaf0f95a3215c3bad5f2101cacc92f8": {
+		"0baa6841a7975cd99cde969b17548fc3": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il/elle/on peut"
+				"il/elle/on peut (capacité)"
 			],
 			"de": [
 				"er/sie/es kann"
 			]
 		},
-		"e64795888591510186adad10f3bf30ec": {
+		"c318bb1a32b35b318129d401e2964c12": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"vous pouvez"
+				"vous pouvez (capacité)"
 			],
 			"de": [
 				"ihr könnt"
 			]
 		},
-		"192eb5676559571db9280b0726badd74": {
+		"3802e5086745573aa82976cb2dac969b": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ils/elles/Vous peuvent"
+				"ils/elles/vous peuvent (capacité)"
 			],
 			"de": [
 				"sie/Sie können"
 			]
 		},
-		"4c647f6d30fc53dc8db9b5dd2f2b0004": {
+		"5928e696a88b57979fb6432a7a63f37d": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"j'ai la permission, je peux"
+				"j'ai la permission, je peux (permission)"
 			],
 			"de": [
 				"ich darf"

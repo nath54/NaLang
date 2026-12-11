@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 import pytest
@@ -12,9 +13,46 @@ DATA = ROOT / "data"
 
 FICHE_FILES = sorted((DATA / "fiches").glob("*.json"))
 LESSON_SHEET_FILES = sorted((DATA / "fiches").glob("lesson_fr_de_*.json"))
+COURSE_FILES = sorted((DATA / "cours" / "fr_de").rglob("*.txt"))
 DISCUSSION_FILES = sorted((DATA / "discussions").glob("*.json"))
 CURRICULUM_FILES = sorted((DATA / "curriculum").glob("*.json"))
 EXERCISE_FILES = sorted((DATA / "exercises").rglob("*.json"))
+
+KNOWN_BBCODE_TAGS = {
+    "b",
+    "i",
+    "u",
+    "s",
+    "code",
+    "center",
+    "indent",
+    "left",
+    "right",
+    "fill",
+    "url",
+    "img",
+    "font",
+    "table",
+    "cell",
+    "ul",
+    "ol",
+    "p",
+    "br",
+    "hr",
+    "quote",
+    "bgcolor",
+    "fgcolor",
+    "font_size",
+    "color",
+    "wave",
+    "tornado",
+    "shake",
+    "fade",
+    "rainbow",
+    "pulse",
+    "char",
+    "lang",
+}
 
 
 def _load(path: Path) -> dict:
@@ -65,6 +103,44 @@ def test_lesson_sheet_schema(path: Path) -> None:
     for element_id, element in fiche["elements"].items():
         assert element.get("fr"), f"{path.name}/{element_id}: missing fr"
         assert element.get("de"), f"{path.name}/{element_id}: missing de"
+
+
+@pytest.mark.parametrize("path", LESSON_SHEET_FILES, ids=lambda p: p.name)
+def test_lesson_sheet_german_name(path: Path) -> None:
+    fiche = _load(path)
+    names = fiche["name"]
+    assert names.get("fr"), f"{path.name}: missing French name"
+    assert names.get("de"), f"{path.name}: missing German name"
+    assert names["de"] != names["fr"], f"{path.name}: German name is still French"
+
+
+@pytest.mark.parametrize("path", LESSON_SHEET_FILES, ids=lambda p: p.name)
+def test_lesson_sheet_prompts_are_unambiguous(path: Path) -> None:
+    fiche = _load(path)
+    by_french: dict[str, set[str]] = {}
+    for element in fiche["elements"].values():
+        for french, german in zip(element.get("fr", []), element.get("de", [])):
+            by_french.setdefault(french, set()).add(german)
+    ambiguous = {
+        french: sorted(german)
+        for french, german in by_french.items()
+        if len(german) > 1
+    }
+    assert not ambiguous, f"{path.name}: ambiguous prompts {ambiguous}"
+
+
+@pytest.mark.parametrize("path", COURSE_FILES, ids=lambda p: str(p.relative_to(DATA)))
+def test_course_text_bbcode_tags(path: Path) -> None:
+    text = path.read_text(encoding="utf-8")
+    unknown: set[str] = set()
+    for match in re.finditer(r"\[([^\]]*)\]", text):
+        tag = match.group(1)
+        base = tag.split("=", 1)[0].split(" ", 1)[0]
+        if base.startswith("/"):
+            base = base[1:]
+        if base not in KNOWN_BBCODE_TAGS:
+            unknown.add(match.group(0))
+    assert not unknown, f"{path.name}: malformed BBCode tags {sorted(unknown)}"
 
 
 @pytest.mark.parametrize("path", DISCUSSION_FILES, ids=lambda p: p.name)

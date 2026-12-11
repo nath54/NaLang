@@ -3,7 +3,7 @@
 	"id": "lesson_fr_de_l_preterit",
 	"name": {
 		"fr": "Prétérit",
-		"de": "Prétérit"
+		"de": "Präteritum"
 	},
 	"langs": [
 		"fr",
@@ -12,34 +12,34 @@
 	"lesson": "l_preterit",
 	"curriculum": "fr_de",
 	"elements": {
-		"1a0e2c729b165d118468c766833e4850": {
+		"1f2f0ce4294f567ba65d3b28b2cfe367": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"je suis allé"
+				"j'allais"
 			],
 			"de": [
 				"ich ging"
 			]
 		},
-		"1358c9035f8f5cf68f09e75ee2e0a76a": {
+		"cbfa90fea0be5b5daf113f1ba3032a81": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il a lu"
+				"il lisait"
 			],
 			"de": [
 				"er las"
 			]
 		},
-		"2c1c147cb345509e856201ebc68fd104": {
+		"a30bd2fb57ef5c8ea4fdeae34a366cd4": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"nous sommes venus"
+				"nous venions"
 			],
 			"de": [
 				"wir kamen"
@@ -144,17 +144,6 @@
 				"gehen"
 			]
 		},
-		"1f2f0ce4294f567ba65d3b28b2cfe367": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"j'allais"
-			],
-			"de": [
-				"ich ging"
-			]
-		},
 		"19e4a161d0325cfcbf232c95498006e7": {
 			"importance": {
 				"default": 0.5
@@ -230,6 +219,17 @@
 			],
 			"de": [
 				"haben"
+			]
+		},
+		"5db288c94f525c709cc672c47f016041": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"devenir"
+			],
+			"de": [
+				"werden"
 			]
 		}
 	}
