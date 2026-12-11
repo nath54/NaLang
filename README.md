@@ -121,7 +121,7 @@ global/                 Autoloads and domain modules
                         MasteryLib, QuizLib, TextLib, I18nLib, SettingsLib,
                         BackupLib
   Tracking.gd           Answer history, derived state, scoring config
-  CourseProgress.gd     Lesson unlock and mastery state
+  CourseProgress.gd     Course lesson mastery state
 pages/                  UI scenes and scripts
   menu_principal/
     FichesCustom/       Sheet list, viewer, editor

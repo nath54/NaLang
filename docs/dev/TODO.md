@@ -194,7 +194,7 @@ Objectif : s'assurer que les corrections ci-dessus fonctionnent réellement et n
       - vérifier que `user://settings.json` est relu et que l'interface est cohérente.
 - [ ] Tester la nouvelle unité `u0_debutant` fr→de :
       - [ ] les six leçons s'affichent et les exercices se lancent ;
-      - [ ] le déverrouillage progressif fonctionne jusqu'à `l_genres` ;
+      - [ ] toutes les leçons sont accessibles, sans verrouillage ;
       - [ ] les 7 fiches de base apparaissent pour la paire fr→de.
 - [ ] Vérifier la navigation dans les cours :
       - racine de `fr_es`, sous-dossier, fichier `.txt` ;

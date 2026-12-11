@@ -433,11 +433,6 @@ func _test_course_progress() -> void:
 	var subtopics: Array = [{"id": "s1", "exercises": [{"id": "e1"}]}]
 
 	CourseProgress.delete_lesson(lesson, src, dst)
-	CourseProgress.clear_unlocks(src, dst)
-
-	_check(not CourseProgress.is_lesson_unlocked(lesson, src, dst), "lesson starts locked")
-	_check(CourseProgress.unlock_lesson(lesson, src, dst), "lesson can be unlocked")
-	_check(CourseProgress.is_lesson_unlocked(lesson, src, dst), "lesson is unlocked")
 
 	CourseProgress.record_exercise(lesson, "s1", "e1", src, dst, 1.0, 100)
 	var mastery: Dictionary = CourseProgress.get_lesson_mastery(lesson, src, dst, subtopics)
@@ -450,11 +445,9 @@ func _test_course_progress() -> void:
 	_approx(float(mastery["score"]), 1.0, "rebuilt lesson mastery")
 
 	CourseProgress.delete_lesson(lesson, src, dst)
-	CourseProgress.clear_unlocks(src, dst)
 	mastery = CourseProgress.get_lesson_mastery(lesson, src, dst, subtopics)
 	_approx(float(mastery["score"]), 0.0, "lesson mastery cleared")
 	_check(not bool(mastery["has_data"]), "lesson data cleared")
-	_check(not CourseProgress.is_lesson_unlocked(lesson, src, dst), "unlock cleared")
 
 
 # ---------------------------------------------------------------------------

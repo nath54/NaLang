@@ -12,7 +12,7 @@ func _ready():
 	%Lang1.texture = load(text_path_src);
 	%Lang2.texture = load(text_path_dst);
 	if Global.ui_locale != "fr":
-		%HintLabel.text = tr("Tip: practice a sheet in Quiz, then follow the Roadmap to unlock lessons.");
+		%HintLabel.text = tr("Tip: practice a sheet in Quiz, then explore the Roadmap at your own pace.");
 
 
 func _on_bt_quitter_pressed() -> void:

@@ -164,11 +164,7 @@ func _build_roadmap() -> void:
 		%Roadmap_Container.add_child(no_roadmap);
 		return;
 	#
-	var threshold_pct: int = int(round(_green_threshold() * 100.0));
-	%RoadmapHintLabel.text = tr(
-		"Follow the path: reach %d %% in a lesson to unlock the next one. "
-		+ "Unlocked lessons stay unlocked."
-	) % threshold_pct;
+	%RoadmapHintLabel.text = tr("All lessons are available. Practice at your own pace.");
 	#
 	var units: Variant = curriculum.get("units", []);
 	if typeof(units) != TYPE_ARRAY:
@@ -198,22 +194,7 @@ func _build_roadmap() -> void:
 			if typeof(raw_lesson) != TYPE_DICTIONARY:
 				continue;
 			var lesson: Dictionary = raw_lesson;
-			var lesson_id: String = str(lesson.get("id", ""));
 			var mastery: Dictionary = _lesson_mastery(lesson);
-			var prerequisites: Dictionary = _prerequisites_status(lesson, curriculum);
-			var unlocked: bool = CourseProgress.is_lesson_unlocked(
-				lesson_id,
-				Global.current_lang_src,
-				Global.current_lang_dst
-			);
-			if not unlocked and bool(prerequisites.get("met", false)):
-				CourseProgress.unlock_lesson(
-					lesson_id,
-					Global.current_lang_src,
-					Global.current_lang_dst
-				);
-				unlocked = true;
-			var locked: bool = not unlocked;
 			#
 			var bt: ButtonFile = BT_FILE_SCENE.instantiate();
 			var course: String = str(lesson.get("course", ""));
@@ -230,88 +211,30 @@ func _build_roadmap() -> void:
 				float(mastery.get("coverage", 0.0)),
 				_mastery_detail(mastery)
 			);
-			bt.set_status(_roadmap_status_text(lesson, curriculum, mastery, unlocked));
-			bt.disabled = locked;
-			if locked:
-				bt.tooltip_text = _lock_tooltip(prerequisites);
-			else:
-				bt.bt_pressed.connect(_on_roadmap_file_pressed);
-				bt.tooltip_text = _unlocked_tooltip(lesson, curriculum, mastery);
+			bt.set_status(_roadmap_status_text(mastery));
+			bt.disabled = false;
+			bt.bt_pressed.connect(_on_roadmap_file_pressed);
+			bt.tooltip_text = _lesson_tooltip(mastery);
 			%Roadmap_Container.add_child(bt);
 
-func _prerequisites_status(lesson: Dictionary, curriculum: Dictionary) -> Dictionary:
-	var missing: Array[String] = [];
-	var prerequisites: Variant = lesson.get("prerequisites", []);
-	if typeof(prerequisites) != TYPE_ARRAY:
-		return {"met": true, "missing": missing};
-	#
-	var threshold: float = _green_threshold();
-	for raw_prerequisite in prerequisites:
-		var prerequisite_id: String = str(raw_prerequisite);
-		var prerequisite_lesson: Dictionary = Lib.find_lesson(curriculum, prerequisite_id);
-		if prerequisite_lesson.is_empty():
-			missing.append(prerequisite_id);
-			continue;
-		#
-		var prerequisite_title: String = str(prerequisite_lesson.get("title", prerequisite_id));
-		if not CourseProgress.is_lesson_unlocked(
-			prerequisite_id,
-			Global.current_lang_src,
-			Global.current_lang_dst
-		):
-			missing.append(tr("%s (not unlocked)") % prerequisite_title);
-			continue;
-		#
-		var prerequisite_mastery: Dictionary = _lesson_mastery(prerequisite_lesson);
-		if not bool(prerequisite_mastery.get("has_data", false)):
-			missing.append(tr("%s (not practiced)") % prerequisite_title);
-		elif float(prerequisite_mastery.get("score", 0.0)) < threshold:
-			missing.append(tr("%s (%d %% / %d %%)") % [
-				prerequisite_title,
-				int(round(float(prerequisite_mastery.get("score", 0.0)) * 100.0)),
-				int(round(threshold * 100.0))
-			]);
-	#
-	return {"met": missing.is_empty(), "missing": missing};
-
-func _lock_tooltip(prerequisites: Dictionary) -> String:
-	var missing: Variant = prerequisites.get("missing", []);
-	if typeof(missing) != TYPE_ARRAY or missing.is_empty():
-		return tr("Locked. Complete the previous lesson first.");
-	#
-	var parts: PackedStringArray = [];
-	for item in missing:
-		parts.append(str(item));
-	return tr("Locked. Complete: %s") % ", ".join(parts);
-
-func _unlocked_tooltip(lesson: Dictionary, curriculum: Dictionary, mastery: Dictionary) -> String:
+func _lesson_tooltip(mastery: Dictionary) -> String:
 	var threshold_pct: int = int(round(_green_threshold() * 100.0));
 	var score_pct: int = int(round(float(mastery.get("score", 0.0)) * 100.0));
-	var next_lesson: Dictionary = Lib.get_next_lesson(curriculum, str(lesson.get("id", "")));
 	if not bool(mastery.get("has_data", false)):
-		return tr("Unlocked. Do the exercises to reach %d %%.") % threshold_pct;
-	if next_lesson.is_empty():
-		return tr("Final lesson. Current score: %d %%.") % score_pct;
-	if float(mastery.get("score", 0.0)) < _green_threshold():
-		return tr("Unlocked. Current score: %d %%; reach %d %% to strengthen it.") % [score_pct, threshold_pct];
-	return tr("Mastered with %d %%. Next lesson unlocked.") % score_pct;
+		return tr("Practice this lesson to build mastery.");
+	if float(mastery.get("score", 0.0)) >= _green_threshold():
+		return tr("Mastered with %d %%.") % score_pct;
+	return tr("Current score: %d %%. Reach %d %% for mastery.") % [score_pct, threshold_pct];
 
-func _roadmap_status_text(
-	_lesson: Dictionary,
-	_curriculum: Dictionary,
-	mastery: Dictionary,
-	unlocked: bool
-) -> String:
+func _roadmap_status_text(mastery: Dictionary) -> String:
 	var threshold_pct: int = int(round(_green_threshold() * 100.0));
 	var score_pct: int = int(round(float(mastery.get("score", 0.0)) * 100.0));
 	var has_data: bool = bool(mastery.get("has_data", false));
-	if not unlocked:
-		return tr("Locked - reach %d %% in the previous lesson") % threshold_pct;
 	if not has_data:
-		return tr("Unlocked - not practiced");
+		return tr("Not practiced yet");
 	if float(mastery.get("score", 0.0)) >= _green_threshold():
-		return tr("Unlocked - mastered %d %%") % score_pct;
-	return tr("Unlocked - %d %% / %d %%") % [score_pct, threshold_pct];
+		return tr("Mastered %d %%") % score_pct;
+	return tr("Score %d %% / %d %%") % [score_pct, threshold_pct];
 
 func _lesson_guidance(lesson: Dictionary, curriculum: Dictionary, mastery: Dictionary) -> String:
 	var threshold: float = _green_threshold();
@@ -327,36 +250,15 @@ func _lesson_guidance(lesson: Dictionary, curriculum: Dictionary, mastery: Dicti
 			return tr("Do the exercises to complete this final lesson.");
 		if score >= threshold:
 			return tr("Final lesson complete: %d %% (threshold %d %%). Well done!") % [score_pct, threshold_pct];
-		return tr("Reach %d %% to complete this final lesson. Your current score is %d %%.") % [threshold_pct, score_pct];
+		return tr("Current score: %d %%. Keep practicing to reach %d %%.") % [score_pct, threshold_pct];
 	#
-	var next_title: String = str(next_lesson.get("title", next_lesson.get("id", "")));
-	var next_id: String = str(next_lesson.get("id", ""));
-	var next_unlocked: bool = CourseProgress.is_lesson_unlocked(
-		next_id,
-		Global.current_lang_src,
-		Global.current_lang_dst
-	);
 	if not has_data:
-		return tr("Do the exercises to unlock %s.") % next_title;
-	if score < threshold:
-		if next_unlocked:
-			return tr(
-				"%s is already unlocked. Your current score is %d %%; "
-				+ "keep practicing to strengthen it."
-			) % [next_title, score_pct];
-		var gap: float = threshold - score;
-		if gap <= 0.15:
-			return tr(
-				"You are close: %d %% compared to the %d %% threshold. "
-				+ "Improve your exercise scores to unlock %s."
-			) % [score_pct, threshold_pct, next_title];
-		return tr(
-			"Your recent training score is %d %%. Reach %d %% to unlock %s; "
-			+ "repeat the exercises to improve."
-		) % [score_pct, threshold_pct, next_title];
+		return tr("Do the exercises to practice this lesson.");
 	if score >= 0.95:
-		return tr("Near-perfect score: %d %%! %s is unlocked.") % [score_pct, next_title];
-	return tr("Good: %d %% (threshold %d %%). %s is unlocked.") % [score_pct, threshold_pct, next_title];
+		return tr("Near-perfect score: %d %%!") % score_pct;
+	if score >= threshold:
+		return tr("Good: %d %% (threshold %d %%).") % [score_pct, threshold_pct];
+	return tr("Current score: %d %%. Keep practicing to reach %d %%.") % [score_pct, threshold_pct];
 
 func _lesson_status_text(lesson: Dictionary, curriculum: Dictionary, mastery: Dictionary) -> String:
 	var score: float = float(mastery.get("score", 0.0));
@@ -371,14 +273,6 @@ func _lesson_status_text(lesson: Dictionary, curriculum: Dictionary, mastery: Di
 	var next_lesson: Dictionary = Lib.get_next_lesson(curriculum, str(lesson.get("id", "")));
 	if next_lesson.is_empty():
 		parts.append(tr("Final lesson"));
-	elif CourseProgress.is_lesson_unlocked(
-		str(next_lesson.get("id", "")),
-		Global.current_lang_src,
-		Global.current_lang_dst
-	):
-		parts.append(tr("Next lesson: unlocked"));
-	else:
-		parts.append(tr("Next lesson: locked"));
 	return " · ".join(parts);
 
 #
@@ -489,45 +383,16 @@ func _update_train_button(course_path: String) -> void:
 	#
 	var lesson_id: String = str(lesson.get("id", ""));
 	var mastery: Dictionary = _lesson_mastery(lesson);
-	var threshold: float = _green_threshold();
-	var next_lesson: Dictionary = Lib.get_next_lesson(curriculum, lesson_id);
-	if not next_lesson.is_empty():
-		var next_id: String = str(next_lesson.get("id", ""));
-		if bool(mastery.get("has_data", false)) and float(mastery.get("score", 0.0)) >= threshold:
-			CourseProgress.unlock_lesson(
-				next_id,
-				Global.current_lang_src,
-				Global.current_lang_dst
-			);
-	#
-	var unlocked: bool = CourseProgress.is_lesson_unlocked(
-		lesson_id,
-		Global.current_lang_src,
-		Global.current_lang_dst
-	);
-	var prerequisites: Dictionary = _prerequisites_status(lesson, curriculum);
-	if not unlocked and bool(prerequisites.get("met", false)):
-		CourseProgress.unlock_lesson(
-			lesson_id,
-			Global.current_lang_src,
-			Global.current_lang_dst
-		);
-		unlocked = true;
 	#
 	%Bt_Entrainer.visible = true;
+	%Bt_Entrainer.disabled = false;
+	%Bt_Entrainer.text = tr("Practice");
 	%BottomBar.visible = true;
 	Global.exercise_lesson_id = lesson_id;
 	Global.exercise_course_path = course_path;
 	Global.exercise_title = str(lesson.get("title", ""));
 	%LessonHintLabel.text = _lesson_guidance(lesson, curriculum, mastery);
 	%LessonStatusLabel.text = _lesson_status_text(lesson, curriculum, mastery);
-	if not unlocked:
-		%Bt_Entrainer.disabled = true;
-		%Bt_Entrainer.text = tr("Locked");
-		%LessonHintLabel.text = _lock_tooltip(prerequisites);
-		%LessonStatusLabel.text = tr("Locked lesson. You can read the course, but practice is locked.");
-	else:
-		%Bt_Entrainer.text = tr("Practice");
 
 func _on_bt_entrainer_pressed() -> void:
 	if Global.exercise_lesson_id.is_empty():
