@@ -272,7 +272,25 @@ static func normalized_levenshtein_distance(str1: String, str2: String) -> float
 	#
 	return float(TextLib.levenshtein_distance(str1, str2)) / float(max(len1, len2));
 
+static func strip_parentheses(str: String) -> String:
+	# Remove parenthesised context hints, including nested parentheses.
+	var result: String = "";
+	var depth: int = 0;
+	for i in range(str.length()):
+		var c: String = str[i];
+		if c == "(":
+			depth += 1;
+		elif c == ")":
+			if depth > 0:
+				depth -= 1;
+			else:
+				result += c;
+		elif depth == 0:
+			result += c;
+	return result;
+
 static func traite_txt(str: String) -> String:
+	str = TextLib.strip_parentheses(str);
 	str = str.to_lower();
 	#
 	for l in traite_txt_chars_replacement.keys():

@@ -110,6 +110,12 @@ func _test_traite_txt() -> void:
 	_eq(Lib.traite_txt("  HéLLo---World  "), "helloworld", "case and dashes")
 	_eq(Lib.traite_txt("123"), "123", "digits are kept")
 	_eq(Lib.traite_txt(""), "", "empty input")
+	_eq(Lib.traite_txt("der Mann (nominatif)"), "dermann", "parenthesised context is ignored")
+	_eq(Lib.traite_txt("l'homme (sujet)"), "lhomme", "context with apostrophe is ignored")
+	_eq(Lib.traite_txt("a (b (c)) d"), "ad", "nested parentheses are ignored")
+	_eq(Lib.traite_txt("(seulement)"), "", "only parenthesised content")
+	_eq(Lib.traite_txt("der Mann (nominatif"), "dermann", "unclosed parenthesis is ignored")
+	_eq(Lib.traite_txt("der Mann )"), "dermann", "unmatched closing parenthesis is removed")
 
 
 func _test_levenshtein() -> void:

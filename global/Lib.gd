@@ -162,5 +162,8 @@ func levenshtein_distance(str1: String, str2: String) -> int:
 func normalized_levenshtein_distance(str1: String, str2: String) -> float:
 	return TextLib.normalized_levenshtein_distance(str1, str2);
 
+func strip_parentheses(str: String) -> String:
+	return TextLib.strip_parentheses(str);
+
 func traite_txt(str: String) -> String:
 	return TextLib.traite_txt(str);
