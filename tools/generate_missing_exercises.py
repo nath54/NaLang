@@ -40,7 +40,7 @@ def lesson(
         "id": lesson_id,
         "title": title,
         "course": course,
-        "exercises": str(Path(course).with_suffix(".json")),
+        "exercises": Path(course).with_suffix(".json").as_posix(),
         "prerequisites": prerequisites,
         "sheet": f"lesson_fr_de_{lesson_id}.json",
     }

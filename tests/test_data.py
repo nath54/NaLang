@@ -208,6 +208,9 @@ def test_curriculum_references_existing_files(path: Path) -> None:
         assert lesson.get("title"), f"{path.name}/{lesson['id']}: missing title"
         for key, base in (("course", "cours"), ("exercises", "exercises")):
             assert lesson.get(key), f"{path.name}/{lesson['id']}: missing {key}"
+            assert "\\" not in lesson[key], (
+                f"{path.name}/{lesson['id']}: {key} must use forward slashes"
+            )
             target = DATA / base / pair / lesson[key]
             assert target.exists(), f"{path.name}/{lesson['id']}: missing {target}"
         for prerequisite in lesson.get("prerequisites", []):
@@ -216,6 +219,9 @@ def test_curriculum_references_existing_files(path: Path) -> None:
             )
         sheet = lesson.get("sheet")
         if sheet:
+            assert "\\" not in sheet, (
+                f"{path.name}/{lesson['id']}: sheet must use forward slashes"
+            )
             assert (DATA / "fiches" / sheet).exists(), (
                 f"{path.name}/{lesson['id']}: missing sheet {sheet}"
             )
