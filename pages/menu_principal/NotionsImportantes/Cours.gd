@@ -2,6 +2,7 @@ extends Control
 
 const BT_FILE_SCENE: PackedScene = preload("res://pages/menu_principal/NotionsImportantes/ButtonFile.tscn");
 const BT_DIR_SCENE: PackedScene = preload("res://pages/menu_principal/NotionsImportantes/ButtonDirectory.tscn");
+const UP_ICON: Texture2D = preload("res://res/icons/up.svg");
 
 const MODE_EXPLORER: String = "explorer";
 const MODE_ROADMAP: String = "roadmap";
@@ -451,6 +452,7 @@ func _add_parent_folder_button() -> void:
 	bt.content_return_on_pressed = "";
 	bt.set_display_text(tr("Parent folder"));
 	bt.set_status("");
+	bt.get_node("MarginContainer/HBoxContainer/TextureRect").texture = UP_ICON;
 	bt.get_node("%KnowledgeDot").visible = false;
 	bt.bt_pressed.connect(_on_parent_folder_pressed);
 	%Directories_Files_Listing.add_child(bt);
