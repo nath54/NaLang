@@ -96,6 +96,8 @@ func _show_empty(message: String) -> void:
 	%TitleLabel.text = Global.exercise_title if not Global.exercise_title.is_empty() else tr("Exercises");
 	%ProgressLabel.text = "";
 	%PromptLabel.text = message;
+	%TranslationLabel.text = "";
+	%TranslationLabel.visible = false;
 	%FeedbackLabel.text = "";
 	%ScoreLabel.text = "";
 	%Choices.visible = false;
@@ -121,7 +123,13 @@ func _start_question() -> void:
 	current_subtopic_id = str(current_exercise.get("_subtopic_id", ""));
 	#
 	%ProgressLabel.text = tr("Question %d/%d") % [current_index + 1, exercises.size()];
+	var exercise_type: String = str(current_exercise.get("type", ""));
 	%PromptLabel.text = str(current_exercise.get("prompt", ""));
+	var translation: String = "";
+	if exercise_type == "cloze":
+		translation = str(current_exercise.get("translation", ""));
+	%TranslationLabel.text = translation;
+	%TranslationLabel.visible = not translation.is_empty() and translation != %PromptLabel.text;
 	%FeedbackLabel.text = "";
 	%ScoreLabel.text = "";
 	%Bt_Next.visible = false;
@@ -132,7 +140,6 @@ func _start_question() -> void:
 	%Input.text = "";
 	_clear_choices();
 	#
-	var exercise_type: String = str(current_exercise.get("type", ""));
 	if exercise_type == "mcq":
 		_build_choices();
 	else:
@@ -307,6 +314,8 @@ func _finish_session() -> void:
 	#
 	%ProgressLabel.text = tr("Session complete");
 	%PromptLabel.text = tr("Average score: %.0f %%") % (average * 100.0);
+	%TranslationLabel.text = "";
+	%TranslationLabel.visible = false;
 	%FeedbackLabel.text = tr("You can repeat this session to improve your mastery.");
 	if perfect_count > 0:
 		%FeedbackLabel.text += "\n" + tr("Perfect answers: %d. Mastery bonus applied.") % perfect_count;

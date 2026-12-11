@@ -34,6 +34,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Er kommt nicht, ___ er krank ist.",
+					"translation": "Il ne vient pas, ___ il est malade.",
 					"answer": [
 						"weil"
 					],
@@ -43,6 +44,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich weiß, ___ du recht hast.",
+					"translation": "Je sais ___ tu as raison.",
 					"answer": [
 						"dass"
 					],
@@ -58,6 +60,7 @@
 				{
 					"type": "cloze",
 					"prompt": "___ ich Zeit habe, lese ich.",
+					"translation": "___ j'ai le temps, je lis.",
 					"answer": [
 						"Wenn"
 					],

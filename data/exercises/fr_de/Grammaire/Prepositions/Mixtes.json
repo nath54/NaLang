@@ -22,6 +22,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich lege das Buch ___ den Tisch.",
+					"translation": "Je pose le livre ___ la table.",
 					"answer": [
 						"auf"
 					],
@@ -31,6 +32,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich gehe ___ den Park.",
+					"translation": "Je vais ___ le parc.",
 					"answer": [
 						"in"
 					],
@@ -58,6 +60,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Das Buch liegt ___ dem Tisch.",
+					"translation": "Le livre est ___ la table.",
 					"answer": [
 						"auf"
 					],
@@ -67,6 +70,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Die Katze ist ___ dem Sofa.",
+					"translation": "Le chat est ___ le canapé.",
 					"answer": [
 						"unter"
 					],
@@ -76,6 +80,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Das Bild hängt ___ der Wand.",
+					"translation": "Le tableau est accroché ___ le mur.",
 					"answer": [
 						"an"
 					],

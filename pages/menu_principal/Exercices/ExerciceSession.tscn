@@ -111,6 +111,16 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
+[node name="TranslationLabel" type="Label" parent="CenterContainer/Container" unique_id=1738426105]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.35, 0.35, 0.35, 1)
+theme_override_font_sizes/font_size = 16
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
 [node name="Choices" type="VBoxContainer" parent="CenterContainer/Container" unique_id=1008739817]
 unique_name_in_owner = true
 visible = false

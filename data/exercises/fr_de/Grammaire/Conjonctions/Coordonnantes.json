@@ -22,6 +22,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich mag Äpfel ___ Birnen.",
+					"translation": "J'aime les pommes ___ les poires.",
 					"answer": [
 						"und"
 					],
@@ -58,6 +59,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Er ist nicht mein Bruder, ___ mein Freund.",
+					"translation": "Il n'est pas mon frère, ___ mon ami.",
 					"answer": [
 						"sondern"
 					],
@@ -82,6 +84,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich bleibe zu Hause, ___ ich krank bin.",
+					"translation": "Je reste à la maison, ___ je suis malade.",
 					"answer": [
 						"denn"
 					],

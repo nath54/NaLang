@@ -46,6 +46,7 @@
 				{
 					"type": "cloze",
 					"prompt": "___ Buch ist interessant.",
+					"translation": "___ livre est intéressant.",
 					"answer": [
 						"Das"
 					],
@@ -85,6 +86,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Das ist ___ Kind.",
+					"translation": "C'est ___ enfant.",
 					"answer": [
 						"ein"
 					],
@@ -133,6 +135,7 @@
 				{
 					"type": "cloze",
 					"prompt": "« la voiture » = ___.",
+					"translation": "« la voiture » = ___.",
 					"answer": [
 						"das Auto"
 					],

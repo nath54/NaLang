@@ -58,6 +58,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich sehe ___. (lui)",
+					"translation": "Je le vois. (lui)",
 					"answer": [
 						"ihn"
 					],
@@ -67,6 +68,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich sehe ___. (elle)",
+					"translation": "Je la vois. (elle)",
 					"answer": [
 						"sie"
 					],
@@ -91,6 +93,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich helfe ___. (lui)",
+					"translation": "Je l'aide. (lui)",
 					"answer": [
 						"ihm"
 					],
@@ -100,6 +103,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich helfe ___. (elle)",
+					"translation": "Je l'aide. (elle)",
 					"answer": [
 						"ihr"
 					],

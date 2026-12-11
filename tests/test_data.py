@@ -257,6 +257,11 @@ def test_exercise_schema(path: Path) -> None:
             assert isinstance(exercise.get("prompt"), str) and exercise["prompt"], (
                 f"{path.name}/{exercise['id']}: missing prompt"
             )
+            if exercise["type"] == "cloze":
+                translation = exercise.get("translation")
+                assert isinstance(translation, str) and translation.strip(), (
+                    f"{path.name}/{exercise['id']}: cloze without translation"
+                )
 
             answer = exercise.get("answer")
             if exercise["type"] == "mcq":

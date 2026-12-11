@@ -34,6 +34,7 @@ func _ready() -> void:
 	_run("quiz: sheet mastery", _test_sheet_mastery)
 	_run("course progress", _test_course_progress)
 	_run("mcq choice order", _test_mcq_choice_order)
+	_run("cloze translation", _test_cloze_translation)
 	_run("course view state", _test_course_view_state)
 	_run("curriculum paths", _test_curriculum_paths)
 	_run("lesson sheets", _test_lesson_sheets)
@@ -483,6 +484,50 @@ func _test_mcq_choice_order() -> void:
 		var original_index: int = displayed[i];
 		_eq(buttons[i].text, str(choices[original_index]), "button text follows shuffled index");
 		_approx(node._score_mcq(original_index), 1.0 if original_index == 2 else 0.0, "score uses original answer index");
+	remove_child(node);
+	node.free();
+
+
+func _test_cloze_translation() -> void:
+	var node: Control = EXERCISE_SESSION_SCENE.instantiate();
+	add_child(node);
+	#
+	var cloze: Array[Dictionary] = [{
+		"type": "cloze",
+		"prompt": "Wir ___ morgen kommen.",
+		"translation": "Nous viendrons demain.",
+		"answer": ["werden"],
+		"id": "test_cloze",
+	}];
+	node.exercises = cloze;
+	node.current_index = 0;
+	node._start_question();
+	var label: Label = node.get_node("%TranslationLabel");
+	_eq(label.text, "Nous viendrons demain.", "cloze translation displayed");
+	_check(label.visible, "cloze translation visible");
+	#
+	cloze = [{
+		"type": "cloze",
+		"prompt": "Au revoir = ___.",
+		"translation": "Au revoir = ___.",
+		"answer": ["Auf Wiedersehen"],
+		"id": "test_cloze_same",
+	}];
+	node.exercises = cloze;
+	node._start_question();
+	_check(not label.visible, "identical translation hidden");
+	#
+	cloze = [{
+		"type": "mcq",
+		"prompt": "Bonjour = ___",
+		"choices": ["Hallo", "Tschüss"],
+		"answer": 0,
+		"id": "test_mcq",
+	}];
+	node.exercises = cloze;
+	node._start_question();
+	_check(not label.visible, "translation hidden for mcq");
+	#
 	remove_child(node);
 	node.free();
 

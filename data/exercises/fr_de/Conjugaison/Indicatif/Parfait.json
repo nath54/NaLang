@@ -22,6 +22,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Wir ___ Deutsch.",
+					"translation": "Nous avons appris l'allemand.",
 					"answer": [
 						"haben gelernt"
 					],
@@ -31,6 +32,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Anna ___ ein Buch.",
+					"translation": "Anna a lu un livre.",
 					"answer": [
 						"hat gelesen"
 					],
@@ -40,6 +42,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Er ___ das Buch.",
+					"translation": "Il a acheté le livre.",
 					"answer": [
 						"hat gekauft"
 					],
@@ -67,6 +70,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich ___ nach Hause.",
+					"translation": "Je suis allé à la maison.",
 					"answer": [
 						"bin gegangen"
 					],

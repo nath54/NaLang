@@ -15,6 +15,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from add_cloze_translations import TRANSLATIONS as CLOZE_TRANSLATIONS
+
 ROOT = Path(__file__).resolve().parents[1]
 COURSES_DIR = ROOT / "data" / "cours" / "fr_de"
 EXERCISES_DIR = ROOT / "data" / "exercises" / "fr_de"
@@ -1026,6 +1028,10 @@ def main() -> None:
             for index, exercise in enumerate(subtopic["exercises"], start=1):
                 exercise = dict(exercise)
                 exercise["id"] = f"{lesson['id']}_{subtopic['id']}_{index}"
+                if exercise["type"] == "cloze":
+                    translation = CLOZE_TRANSLATIONS.get(exercise["id"])
+                    if translation:
+                        exercise["translation"] = translation
                 exercises.append(exercise)
                 total_exercises += 1
             subtopics.append(
