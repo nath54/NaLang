@@ -578,6 +578,17 @@ func _test_course_view_state() -> void:
 	node._on_parent_folder_pressed();
 	_eq(node.current_path.size(), 0, "parent folder button goes up one level");
 	#
+	node.current_file = "res://data/cours/fr_de/Grammaire/Bases/Genres.txt";
+	node._show_lesson_view();
+	_check(not node.get_node("%OptCrtLessonMode").visible, "mode menu hidden in lesson");
+	_check(not node.get_node("%Path").visible, "path hidden in lesson");
+	_check(not node.get_node("%HSeparator2").visible, "path separator hidden in lesson");
+	node.current_file = "";
+	node._show_current_mode();
+	_check(node.get_node("%OptCrtLessonMode").visible, "mode menu visible outside lesson");
+	_check(node.get_node("%Path").visible, "path visible outside lesson");
+	_check(node.get_node("%HSeparator2").visible, "path separator visible outside lesson");
+	#
 	remove_child(node);
 	node.free();
 	Global.course_view = old_view;

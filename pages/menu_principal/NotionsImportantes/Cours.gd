@@ -100,6 +100,7 @@ func _show_explorer() -> void:
 	current_mode = MODE_EXPLORER;
 	current_file = "";
 	roadmap_course = false;
+	_set_navigation_visible(true);
 	%FileExplorerScroll.visible = true;
 	%RoadmapScroll.visible = false;
 	%BottomBar.visible = false;
@@ -113,6 +114,7 @@ func _show_roadmap() -> void:
 	current_mode = MODE_ROADMAP;
 	current_file = "";
 	roadmap_course = false;
+	_set_navigation_visible(true);
 	%FileExplorerScroll.visible = false;
 	%RoadmapScroll.visible = true;
 	%BottomBar.visible = false;
@@ -123,11 +125,17 @@ func _show_roadmap() -> void:
 	_save_view_state();
 
 func _show_lesson_view() -> void:
+	_set_navigation_visible(false);
 	%FileExplorerScroll.visible = true;
 	%RoadmapScroll.visible = false;
 	%BottomBar.visible = true;
 	_update_path_label();
 	_update_mode_option();
+
+func _set_navigation_visible(is_visible: bool) -> void:
+	%OptCrtLessonMode.visible = is_visible;
+	%Path.visible = is_visible;
+	%HSeparator2.visible = is_visible;
 
 func _restore_scroll(key: String) -> void:
 	var value: int = int(view_scroll.get(key, 0));

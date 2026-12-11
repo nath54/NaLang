@@ -37,9 +37,9 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/margin_left = 15
-theme_override_constants/margin_top = 15
+theme_override_constants/margin_top = 75
 theme_override_constants/margin_right = 15
-theme_override_constants/margin_bottom = 15
+theme_override_constants/margin_bottom = 75
 
 [node name="CenterContainer" type="VBoxContainer" parent="MarginContainer" unique_id=570231804]
 layout_mode = 2
@@ -107,7 +107,6 @@ theme_override_constants/h_separation = 15
 theme_override_constants/icon_max_width = 10
 theme_override_constants/line_spacing = 15
 theme_override_constants/arrow_margin = 5
-selected = 1
 allow_reselect = true
 
 [node name="Titre" type="Label" parent="MarginContainer/CenterContainer/Container/VBoxContainer" unique_id=1730149762]
@@ -130,6 +129,7 @@ text = "Roadmap:"
 autowrap_mode = 2
 
 [node name="HSeparator2" type="HSeparator" parent="MarginContainer/CenterContainer/Container/VBoxContainer" unique_id=448866664]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
