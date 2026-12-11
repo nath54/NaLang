@@ -11,6 +11,7 @@ var current_state: int = 0 # 0 = question, 1 = feedback, 2 = terminé
 var question_start_ms: int = 0
 var session_scores: Array[float] = []
 var selected_choice: int = -1
+var displayed_choice_indices: Array[int] = []
 var perfect_count: int = 0
 
 
@@ -145,7 +146,20 @@ func _start_question() -> void:
 func _clear_choices() -> void:
 	for child in %Choices.get_children():
 		child.queue_free();
+	displayed_choice_indices.clear();
 	%Choices.visible = false;
+
+
+func _shuffled_indices(size: int) -> Array[int]:
+	var indices: Array[int] = [];
+	for i in range(size):
+		indices.append(i);
+	for i in range(indices.size() - 1, 0, -1):
+		var j: int = Global.rng.randi_range(0, i);
+		var tmp: int = indices[i];
+		indices[i] = indices[j];
+		indices[j] = tmp;
+	return indices;
 
 
 func _build_choices() -> void:
@@ -153,23 +167,29 @@ func _build_choices() -> void:
 	if typeof(choices) != TYPE_ARRAY:
 		return;
 	#
+	displayed_choice_indices = _shuffled_indices(choices.size());
+	#
 	%Choices.visible = true;
-	for i in range(choices.size()):
+	for display_index in range(displayed_choice_indices.size()):
+		var original_index: int = displayed_choice_indices[display_index];
 		var bt: Button = Button.new();
-		bt.text = str(choices[i]);
+		bt.text = str(choices[original_index]);
 		bt.custom_minimum_size = Vector2(0, 44);
-		bt.pressed.connect(_on_choice_pressed.bind(i));
+		bt.pressed.connect(_on_choice_pressed.bind(display_index));
 		%Choices.add_child(bt);
 
 
-func _on_choice_pressed(index: int) -> void:
+func _on_choice_pressed(display_index: int) -> void:
 	if current_state != 0:
 		return;
-	selected_choice = index;
+	selected_choice = display_index;
 	for child in %Choices.get_children():
 		if child is Button:
 			child.disabled = true;
-	_submit_answer(_score_mcq(index));
+	var original_index: int = display_index;
+	if display_index >= 0 and display_index < displayed_choice_indices.size():
+		original_index = displayed_choice_indices[display_index];
+	_submit_answer(_score_mcq(original_index));
 
 
 func _on_bt_validate_pressed() -> void:

@@ -13,6 +13,7 @@ var _captured_attempted_sheets: Array[String] = []
 const QUIZ_RESULT_SCENE: PackedScene = preload("res://pages/menu_principal/Quiz/Quiz_result.tscn")
 const SETTINGS_SCENE: PackedScene = preload("res://pages/menu_principal/Parametres/MainSettings.tscn")
 const MAIN_MENU_SCENE: PackedScene = preload("res://pages/menu_principal/MainMenu.tscn")
+const EXERCISE_SESSION_SCENE: PackedScene = preload("res://pages/menu_principal/Exercices/ExerciceSession.tscn")
 
 
 func _ready() -> void:
@@ -31,6 +32,7 @@ func _ready() -> void:
 	_run("quiz: init variables", _test_init_quiz_variables)
 	_run("quiz: sheet mastery", _test_sheet_mastery)
 	_run("course progress", _test_course_progress)
+	_run("mcq choice order", _test_mcq_choice_order)
 	_run("curriculum paths", _test_curriculum_paths)
 	_run("lesson sheets", _test_lesson_sheets)
 	_run("attempted lesson sheets", _test_attempted_lesson_sheets)
@@ -453,6 +455,35 @@ func _test_course_progress() -> void:
 # ---------------------------------------------------------------------------
 # Quiz result screen
 # ---------------------------------------------------------------------------
+
+func _test_mcq_choice_order() -> void:
+	var node: Control = EXERCISE_SESSION_SCENE.instantiate();
+	add_child(node);
+	#
+	var orders: Dictionary = {};
+	for _attempt in range(20):
+		var indices: Array[int] = node._shuffled_indices(4);
+		_eq(indices.size(), 4, "shuffled index count");
+		var sorted_indices: Array[int] = indices.duplicate();
+		sorted_indices.sort();
+		_eq(sorted_indices, [0, 1, 2, 3], "shuffled indices are a permutation");
+		orders[str(indices)] = true;
+	_check(orders.size() > 1, "mcq choice order changes between builds");
+	#
+	var choices: Array = ["A", "B", "C", "D"];
+	node.current_exercise = {"type": "mcq", "choices": choices, "answer": 2};
+	node._clear_choices();
+	node._build_choices();
+	var displayed: Array[int] = node.displayed_choice_indices;
+	var buttons: Array = node.get_node("%Choices").get_children();
+	_eq(buttons.size(), choices.size(), "all mcq choices displayed");
+	for i in range(buttons.size()):
+		var original_index: int = displayed[i];
+		_eq(buttons[i].text, str(choices[original_index]), "button text follows shuffled index");
+		_approx(node._score_mcq(original_index), 1.0 if original_index == 2 else 0.0, "score uses original answer index");
+	remove_child(node);
+	node.free();
+
 
 func _test_quiz_result() -> void:
 	var old_score: float = Global.quiz_score
