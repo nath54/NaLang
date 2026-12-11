@@ -49,6 +49,14 @@ var exercise_course_path: String = "";
 var exercise_title: String = "";
 var course_return_path: String = "";
 
+# Dernier état de la page Cours : mode, dossier courant et positions de scroll.
+const DEFAULT_COURSE_VIEW: Dictionary = {
+	"mode": "roadmap",
+	"path": [],
+	"scroll": {"lesson": 0, "explorer": 0, "roadmap": 0},
+}
+var course_view: Dictionary = DEFAULT_COURSE_VIEW.duplicate(true);
+
 # Charger ici les fiches
 const MAX_LOADED_FICHES: int = 100;
 var loaded_fiches: Dictionary = {}; # "path" -> fiche dict

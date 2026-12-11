@@ -57,6 +57,10 @@ static func load_settings() -> void:
 		Global.ui_theme = theme_name;
 	SettingsLib.apply_ui_theme();
 	#
+	var course_view: Variant = parsed.get("course_view", {});
+	if typeof(course_view) == TYPE_DICTIONARY:
+		Global.course_view = course_view.duplicate(true);
+	#
 	Global.quiz_sens = clampi(
 		int(parsed.get("quiz_sens", Global.quiz_sens)),
 		Global.QUIZ_SENS_DST_SRC,
@@ -81,6 +85,7 @@ static func save_settings() -> void:
 		"quiz_sens": Global.quiz_sens,
 		"quiz_type": Global.quiz_type,
 		"quiz_tot_questions": Global.quiz_tot_questions,
+		"course_view": Global.course_view,
 	};
 	#
 	var f: FileAccess = FileAccess.open(SettingsLib.SETTINGS_PATH, FileAccess.WRITE);
@@ -192,6 +197,7 @@ static func reset_user_data_and_quit() -> void:
 	Global.current_lang_dst = SettingsLib.DEFAULT_DST_LANG;
 	Global.ui_locale = SettingsLib.DEFAULT_UI_LOCALE;
 	Global.ui_theme = SettingsLib.DEFAULT_UI_THEME;
+	Global.course_view = Global.DEFAULT_COURSE_VIEW.duplicate(true);
 	TranslationServer.set_locale(Global.ui_locale);
 	SettingsLib.apply_ui_theme();
 	Global.loaded_fiches.clear();

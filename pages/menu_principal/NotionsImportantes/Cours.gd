@@ -3,98 +3,192 @@ extends Control
 const BT_FILE_SCENE: PackedScene = preload("res://pages/menu_principal/NotionsImportantes/ButtonFile.tscn");
 const BT_DIR_SCENE: PackedScene = preload("res://pages/menu_principal/NotionsImportantes/ButtonDirectory.tscn");
 
+const MODE_EXPLORER: String = "explorer";
+const MODE_ROADMAP: String = "roadmap";
+
 var current_path: PackedStringArray = [];
 var current_file: String = "";
-var roadmap_mode: bool = false;
+var current_mode: String = MODE_ROADMAP;
 var roadmap_course: bool = false;
+var view_scroll: Dictionary = {"lesson": 0, "explorer": 0, "roadmap": 0};
 
 #
 func _ready():
+	_load_view_state();
+	_setup_mode_option();
+	%FileExplorerScroll.get_v_scroll_bar().value_changed.connect(_on_file_scroll_changed);
+	%RoadmapScroll.get_v_scroll_bar().value_changed.connect(_on_roadmap_scroll_changed);
+	%BottomBar.visible = false;
+	#
 	if not Global.course_return_path.is_empty():
 		current_file = Global.course_return_path;
 		Global.course_return_path = "";
-	#
-	_update_tab_labels();
-	%Bt_FileExplorer.pressed.connect(_on_bt_file_explorer_pressed);
-	%Bt_Roadmap.pressed.connect(_show_roadmap);
-	%Bt_Entrainer.pressed.connect(_on_bt_entrainer_pressed);
-	%BottomBar.visible = false;
-	#
-	if not current_file.is_empty():
 		roadmap_course = _is_roadmap_course(current_file);
-		roadmap_mode = false;
 		update_display();
-		_show_explorer();
+		_show_lesson_view();
+		_restore_scroll("lesson");
+		_save_view_state();
 	else:
-		roadmap_course = false;
-		roadmap_mode = true;
+		_show_current_mode();
+
+func _load_view_state() -> void:
+	var view: Variant = Global.course_view;
+	if typeof(view) != TYPE_DICTIONARY:
+		view = Global.DEFAULT_COURSE_VIEW.duplicate(true);
+	#
+	var mode: String = str(view.get("mode", MODE_ROADMAP));
+	current_mode = mode if mode in [MODE_EXPLORER, MODE_ROADMAP] else MODE_ROADMAP;
+	#
+	var raw_path: Variant = view.get("path", []);
+	if typeof(raw_path) == TYPE_ARRAY:
+		current_path = PackedStringArray(raw_path);
+	else:
+		current_path = PackedStringArray();
+	#
+	var scroll: Variant = view.get("scroll", {});
+	if typeof(scroll) == TYPE_DICTIONARY:
+		view_scroll = {
+			"lesson": maxi(int(scroll.get("lesson", 0)), 0),
+			"explorer": maxi(int(scroll.get("explorer", 0)), 0),
+			"roadmap": maxi(int(scroll.get("roadmap", 0)), 0),
+		};
+	else:
+		view_scroll = {"lesson": 0, "explorer": 0, "roadmap": 0};
+	_validate_path();
+
+func _validate_path() -> void:
+	while current_path.size() > 0:
+		if DirAccess.dir_exists_absolute(_explorer_dir_path()):
+			return;
+		current_path.remove_at(current_path.size() - 1);
+
+func _explorer_dir_path() -> String:
+	var dir_path: String = "res://data/cours/".path_join(
+		Global.current_lang_src + "_" + Global.current_lang_dst
+	);
+	for part in current_path:
+		dir_path = dir_path.path_join(part);
+	return dir_path + "/";
+
+func _setup_mode_option() -> void:
+	%OptCrtLessonMode.clear();
+	%OptCrtLessonMode.add_item(tr("All courses"), 0);
+	%OptCrtLessonMode.add_item(tr("Learning path"), 1);
+	%OptCrtLessonMode.item_selected.connect(_on_mode_selected);
+	_update_mode_option();
+
+func _update_mode_option() -> void:
+	%OptCrtLessonMode.select(1 if current_mode == MODE_ROADMAP else 0);
+
+func _on_mode_selected(index: int) -> void:
+	var new_mode: String = MODE_ROADMAP if index == 1 else MODE_EXPLORER;
+	if new_mode == current_mode and current_file.is_empty():
+		return;
+	current_mode = new_mode;
+	current_file = "";
+	roadmap_course = false;
+	_show_current_mode();
+
+func _show_current_mode() -> void:
+	if current_mode == MODE_ROADMAP:
 		_show_roadmap();
+	else:
+		_show_explorer();
+
+func _show_explorer() -> void:
+	current_mode = MODE_EXPLORER;
+	current_file = "";
+	roadmap_course = false;
+	%FileExplorerScroll.visible = true;
+	%RoadmapScroll.visible = false;
+	%BottomBar.visible = false;
+	_update_path_label();
+	_update_mode_option();
+	update_display();
+	_restore_scroll("explorer");
+	_save_view_state();
+
+func _show_roadmap() -> void:
+	current_mode = MODE_ROADMAP;
+	current_file = "";
+	roadmap_course = false;
+	%FileExplorerScroll.visible = false;
+	%RoadmapScroll.visible = true;
+	%BottomBar.visible = false;
+	_update_path_label();
+	_update_mode_option();
+	_build_roadmap();
+	_restore_scroll("roadmap");
+	_save_view_state();
+
+func _show_lesson_view() -> void:
+	%FileExplorerScroll.visible = true;
+	%RoadmapScroll.visible = false;
+	%BottomBar.visible = true;
+	_update_path_label();
+	_update_mode_option();
+
+func _restore_scroll(key: String) -> void:
+	var value: int = int(view_scroll.get(key, 0));
+	if key == "roadmap":
+		%RoadmapScroll.set_deferred("scroll_vertical", value);
+	else:
+		%FileExplorerScroll.set_deferred("scroll_vertical", value);
+
+func _on_file_scroll_changed(_value: float) -> void:
+	if current_file.is_empty():
+		view_scroll["explorer"] = int(%FileExplorerScroll.scroll_vertical);
+	else:
+		view_scroll["lesson"] = int(%FileExplorerScroll.scroll_vertical);
+
+func _on_roadmap_scroll_changed(_value: float) -> void:
+	view_scroll["roadmap"] = int(%RoadmapScroll.scroll_vertical);
+
+func _save_view_state() -> void:
+	Global.course_view = {
+		"mode": current_mode,
+		"path": Array(current_path),
+		"scroll": view_scroll.duplicate(true),
+	};
+	SettingsLib.save_settings();
+
+func _exit_tree() -> void:
+	_save_view_state();
 
 #
 func on_directory_bt_pressed(directory_name: String):
-	roadmap_mode = false;
-	roadmap_course = false;
 	current_path.push_back(directory_name);
+	current_file = "";
+	roadmap_course = false;
+	current_mode = MODE_EXPLORER;
 	_show_explorer();
-	update_display();
 
 #
 func on_file_bt_pressed(file_path: String):
 	current_file = file_path;
 	roadmap_course = false;
-	roadmap_mode = false;
-	_show_explorer();
+	current_mode = MODE_EXPLORER;
 	update_display();
+	_show_lesson_view();
+	_restore_scroll("lesson");
+	_save_view_state();
 
 func _on_roadmap_file_pressed(file_path: String):
 	current_file = file_path;
 	roadmap_course = true;
-	roadmap_mode = false;
-	_show_explorer();
+	current_mode = MODE_ROADMAP;
 	update_display();
+	_show_lesson_view();
+	_restore_scroll("lesson");
+	_save_view_state();
 
-func _on_bt_file_explorer_pressed() -> void:
-	if not roadmap_mode and not roadmap_course and not current_file.is_empty():
+func _on_parent_folder_pressed(_content: String = "") -> void:
+	if current_path.size() > 0:
+		current_path.remove_at(current_path.size() - 1);
 		current_file = "";
 		roadmap_course = false;
-		update_display();
-	_show_explorer();
-
-func _show_explorer() -> void:
-	roadmap_mode = false;
-	%ScrollContainer.visible = true;
-	%RoadmapScroll.visible = false;
-	%BottomBar.visible = not current_file.is_empty();
-	_update_path_label();
-	_update_tabs();
-
-func _show_roadmap() -> void:
-	roadmap_mode = true;
-	roadmap_course = false;
-	current_file = "";
-	update_display();
-	%ScrollContainer.visible = false;
-	%RoadmapScroll.visible = true;
-	%BottomBar.visible = false;
-	_update_path_label();
-	_update_tabs();
-	_build_roadmap();
-
-func _update_tab_labels() -> void:
-	var roadmap_label: Label = %Bt_Roadmap.get_node("MarginContainer/Label");
-	roadmap_label.text = tr("Learning path");
-	_update_file_explorer_label();
-
-func _update_file_explorer_label() -> void:
-	var explorer_label: Label = %Bt_FileExplorer.get_node("MarginContainer/Label");
-	var explorer_course_open: bool = not roadmap_mode and not roadmap_course and not current_file.is_empty();
-	explorer_label.text = tr("Back to folder") if explorer_course_open else tr("All courses");
-
-func _update_tabs() -> void:
-	var explorer_course_open: bool = not roadmap_mode and not roadmap_course and not current_file.is_empty();
-	%Bt_FileExplorer.disabled = not roadmap_mode and not explorer_course_open;
-	%Bt_Roadmap.disabled = roadmap_mode;
-	_update_file_explorer_label();
+		current_mode = MODE_EXPLORER;
+		_show_explorer();
 
 func _is_roadmap_course(course_path: String) -> bool:
 	var curriculum: Dictionary = Lib.load_curriculum(Global.current_lang_src, Global.current_lang_dst);
@@ -122,10 +216,11 @@ func _roadmap_course_title(course_path: String) -> String:
 	return course_path.get_file().get_basename().replace("_", " ");
 
 func _update_path_label() -> void:
-	if roadmap_mode:
-		%Path.text = tr("Roadmap") + ":";
-	elif roadmap_course and not current_file.is_empty():
-		%Path.text = tr("Roadmap") + ": /" + _roadmap_course_title(current_file);
+	if current_mode == MODE_ROADMAP:
+		if not current_file.is_empty() and roadmap_course:
+			%Path.text = tr("Roadmap") + ": /" + _roadmap_course_title(current_file);
+		else:
+			%Path.text = tr("Roadmap") + ":";
 	else:
 		%Path.text = "/" + "/".join(current_path);
 
@@ -151,12 +246,16 @@ func _lesson_mastery(lesson: Dictionary) -> Dictionary:
 	);
 
 func _build_roadmap() -> void:
+	# Cleaning of the current roadmap
 	for child in %Roadmap_Container.get_children():
 		if child == %RoadmapHintLabel:
 			continue;
 		child.queue_free();
 	#
+	# Load the curriculum (the roadmap parcours)
 	var curriculum: Dictionary = Lib.load_curriculum(Global.current_lang_src, Global.current_lang_dst);
+	#
+	# If there are no parcours for this language pair, indicate it and stop here
 	if curriculum.is_empty():
 		var no_roadmap: Label = Label.new();
 		no_roadmap.text = tr("No roadmap for this language pair.");
@@ -176,6 +275,7 @@ func _build_roadmap() -> void:
 		var unit: Dictionary = raw_unit;
 		var unit_title: Label = Label.new();
 		unit_title.text = str(unit.get("title", ""));
+		unit_title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART;
 		unit_title.add_theme_font_size_override("font_size", 22);
 		%Roadmap_Container.add_child(unit_title);
 		#
@@ -215,7 +315,13 @@ func _build_roadmap() -> void:
 			bt.disabled = false;
 			bt.bt_pressed.connect(_on_roadmap_file_pressed);
 			bt.tooltip_text = _lesson_tooltip(mastery);
-			%Roadmap_Container.add_child(bt);
+			#
+			var margin_bt: MarginContainer = MarginContainer.new();
+			margin_bt.add_child(bt);
+			margin_bt.add_theme_constant_override("margin_left", 15);
+			margin_bt.add_theme_constant_override("margin_right", 25);
+			margin_bt.add_theme_constant_override("margin_top", 2);
+			%Roadmap_Container.add_child(margin_bt);
 
 func _lesson_tooltip(mastery: Dictionary) -> String:
 	var threshold_pct: int = int(round(_green_threshold() * 100.0));
@@ -282,7 +388,6 @@ func update_display() -> void:
 	%TextContent.visible = false;
 	# Affichage du chemin
 	_update_path_label();
-	_update_tabs();
 	#
 	for node in %Directories_Files_Listing.get_children():
 		node.queue_free();
@@ -294,14 +399,10 @@ func update_display() -> void:
 		_update_train_button(current_file);
 	else:
 		_update_train_button("");
-		# On construit le dossier des cours pour la paire de langues courante.
-		var dir_path: String = "res://data/cours/".path_join(Global.current_lang_src + "_" + Global.current_lang_dst);
-		for part in current_path:
-			dir_path = dir_path.path_join(part);
-		dir_path += "/";
-		#
+		if current_path.size() > 0:
+			_add_parent_folder_button();
+		var dir_path: String = _explorer_dir_path();
 		for dir_elt in Lib.list_files_in_directory(dir_path):
-			#
 			var dir_elt_split: PackedStringArray = dir_elt.split("/");
 			var dir_elt_name: String = dir_elt_split[len(dir_elt_split) - 1];
 			#
@@ -345,6 +446,14 @@ func update_display() -> void:
 				%Directories_Files_Listing.add_child(bt);
 		%Directories_Files_Listing.visible = true;
 
+func _add_parent_folder_button() -> void:
+	var bt: ButtonFile = BT_FILE_SCENE.instantiate();
+	bt.content_return_on_pressed = "";
+	bt.set_display_text(tr("Parent folder"));
+	bt.set_status("");
+	bt.get_node("%KnowledgeDot").visible = false;
+	bt.bt_pressed.connect(_on_parent_folder_pressed);
+	%Directories_Files_Listing.add_child(bt);
 
 func _update_train_button(course_path: String) -> void:
 	%Bt_Entrainer.visible = false;
@@ -401,13 +510,11 @@ func _on_bt_entrainer_pressed() -> void:
 
 #
 func _on_bt_retour_pressed() -> void:
-	if current_file != "":
+	if not current_file.is_empty():
 		current_file = "";
 		roadmap_course = false;
-		roadmap_mode = false;
-		update_display();
-	elif len(current_path) > 0:
-		current_path.remove_at(len(current_path)-1);
-		update_display();
+		_save_view_state();
+		_show_current_mode();
 	else:
+		_save_view_state();
 		get_tree().change_scene_to_file("res://pages/menu_principal/MainMenu.tscn");

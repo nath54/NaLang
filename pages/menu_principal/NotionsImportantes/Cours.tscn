@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://kllol3st40ro" path="res://pages/menu_principal/NotionsImportantes/Cours.gd" id="1_15o7o"]
 [ext_resource type="Texture2D" uid="uid://dx8ler07liq0p" path="res://res/icons/back.svg" id="2_reeix"]
 [ext_resource type="FontFile" uid="uid://d4ccl5aysy53m" path="res://res/Merriweather/Merriweather-Bold.ttf" id="2_t0v1v"]
-[ext_resource type="PackedScene" uid="uid://v5vu3snk6ao5" path="res://pages/menu_principal/NotionsImportantes/ButtonDirectory.tscn" id="3_blc0g"]
 [ext_resource type="FontFile" uid="uid://bsr8nhufh0a8q" path="res://res/Merriweather/Merriweather-Regular.ttf" id="4_8p5yh"]
 [ext_resource type="FontFile" uid="uid://yt2613vljm7s" path="res://res/Merriweather/Merriweather-Italic.ttf" id="5_trt75"]
 [ext_resource type="FontFile" uid="uid://b4lyjsycmvjsi" path="res://res/Merriweather/Merriweather-BoldItalic.ttf" id="6_eq7s0"]
@@ -42,14 +41,15 @@ theme_override_constants/margin_top = 15
 theme_override_constants/margin_right = 15
 theme_override_constants/margin_bottom = 15
 
-[node name="CenterContainer" type="CenterContainer" parent="MarginContainer" unique_id=570231804]
+[node name="CenterContainer" type="VBoxContainer" parent="MarginContainer" unique_id=570231804]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="Container" type="ScrollContainer" parent="MarginContainer/CenterContainer" unique_id=1321998213]
-custom_minimum_size = Vector2(600, 900)
+[node name="Container" type="VBoxContainer" parent="MarginContainer/CenterContainer" unique_id=1321998213]
 layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/CenterContainer/Container" unique_id=1921339575]
 layout_mode = 2
@@ -95,6 +95,21 @@ text = "Back"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="Control" type="Control" parent="MarginContainer/CenterContainer/Container/VBoxContainer/HBoxContainer" unique_id=1482687883]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="OptCrtLessonMode" type="OptionButton" parent="MarginContainer/CenterContainer/Container/VBoxContainer/HBoxContainer" unique_id=1932629784]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_constants/h_separation = 15
+theme_override_constants/icon_max_width = 10
+theme_override_constants/line_spacing = 15
+theme_override_constants/arrow_margin = 5
+selected = 1
+allow_reselect = true
+
 [node name="Titre" type="Label" parent="MarginContainer/CenterContainer/Container/VBoxContainer" unique_id=1730149762]
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
@@ -118,70 +133,19 @@ autowrap_mode = 2
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
-[node name="Tabs" type="HBoxContainer" parent="MarginContainer/CenterContainer/Container/VBoxContainer" unique_id=1975262825]
-layout_mode = 2
-theme_override_constants/separation = 10
-alignment = 1
-
-[node name="Bt_FileExplorer" type="Button" parent="MarginContainer/CenterContainer/Container/VBoxContainer/Tabs" unique_id=505010960]
-unique_name_in_owner = true
-custom_minimum_size = Vector2(200, 50)
-layout_mode = 2
-size_flags_horizontal = 3
-
-[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/CenterContainer/Container/VBoxContainer/Tabs/Bt_FileExplorer" unique_id=1708065101]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-
-[node name="Label" type="Label" parent="MarginContainer/CenterContainer/Container/VBoxContainer/Tabs/Bt_FileExplorer/MarginContainer" unique_id=1181050006]
-custom_minimum_size = Vector2(0, 50)
-layout_mode = 2
-text = "All courses"
-horizontal_alignment = 1
-vertical_alignment = 1
-autowrap_mode = 3
-
-[node name="Bt_Roadmap" type="Button" parent="MarginContainer/CenterContainer/Container/VBoxContainer/Tabs" unique_id=39030601]
-unique_name_in_owner = true
-custom_minimum_size = Vector2(200, 36)
-layout_mode = 2
-size_flags_horizontal = 3
-
-[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/CenterContainer/Container/VBoxContainer/Tabs/Bt_Roadmap" unique_id=1062173851]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-
-[node name="Label" type="Label" parent="MarginContainer/CenterContainer/Container/VBoxContainer/Tabs/Bt_Roadmap/MarginContainer" unique_id=1047416727]
-custom_minimum_size = Vector2(0, 50)
-layout_mode = 2
-text = "Learning path"
-horizontal_alignment = 1
-vertical_alignment = 1
-autowrap_mode = 3
-
-[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/CenterContainer/Container/VBoxContainer" unique_id=559679337]
+[node name="FileExplorerScroll" type="ScrollContainer" parent="MarginContainer/CenterContainer/Container/VBoxContainer" unique_id=559679337]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 follow_focus = true
 
-[node name="Panel" type="Panel" parent="MarginContainer/CenterContainer/Container/VBoxContainer/ScrollContainer" unique_id=592894754]
+[node name="Panel" type="Panel" parent="MarginContainer/CenterContainer/Container/VBoxContainer/FileExplorerScroll" unique_id=592894754]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_type_variation = &"CoursePanel"
 
-[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/CenterContainer/Container/VBoxContainer/ScrollContainer/Panel" unique_id=921746028]
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/CenterContainer/Container/VBoxContainer/FileExplorerScroll/Panel" unique_id=921746028]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -193,20 +157,17 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/CenterContainer/Container/VBoxContainer/ScrollContainer/Panel/MarginContainer" unique_id=2085828661]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/CenterContainer/Container/VBoxContainer/FileExplorerScroll/Panel/MarginContainer" unique_id=2085828661]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="Directories_Files_Listing" type="VBoxContainer" parent="MarginContainer/CenterContainer/Container/VBoxContainer/ScrollContainer/Panel/MarginContainer/VBoxContainer" unique_id=1056394082]
+[node name="Directories_Files_Listing" type="VBoxContainer" parent="MarginContainer/CenterContainer/Container/VBoxContainer/FileExplorerScroll/Panel/MarginContainer/VBoxContainer" unique_id=1056394082]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 15
 
-[node name="ButtonDirectory" parent="MarginContainer/CenterContainer/Container/VBoxContainer/ScrollContainer/Panel/MarginContainer/VBoxContainer/Directories_Files_Listing" unique_id=710008965 instance=ExtResource("3_blc0g")]
-layout_mode = 2
-
-[node name="TextContent" type="RichTextLabel" parent="MarginContainer/CenterContainer/Container/VBoxContainer/ScrollContainer/Panel/MarginContainer/VBoxContainer" unique_id=1623621206]
+[node name="TextContent" type="RichTextLabel" parent="MarginContainer/CenterContainer/Container/VBoxContainer/FileExplorerScroll/Panel/MarginContainer/VBoxContainer" unique_id=1623621206]
 unique_name_in_owner = true
 visible = false
 custom_minimum_size = Vector2(0, 350)
@@ -285,7 +246,6 @@ Pour conjuguer les verbes au présent, on remplace les terminaisons ar/er/ir de 
 
 [node name="RoadmapScroll" type="ScrollContainer" parent="MarginContainer/CenterContainer/Container/VBoxContainer" unique_id=1546131653]
 unique_name_in_owner = true
-visible = false
 layout_mode = 2
 size_flags_vertical = 3
 follow_focus = true
@@ -343,3 +303,4 @@ layout_mode = 2
 text = "Practice"
 
 [connection signal="pressed" from="MarginContainer/CenterContainer/Container/VBoxContainer/HBoxContainer/Bt_Retour" to="." method="_on_bt_retour_pressed"]
+[connection signal="pressed" from="MarginContainer/CenterContainer/Container/VBoxContainer/BottomBar/TrainCenter/Bt_Entrainer" to="." method="_on_bt_entrainer_pressed"]

@@ -14,6 +14,7 @@ const QUIZ_RESULT_SCENE: PackedScene = preload("res://pages/menu_principal/Quiz/
 const SETTINGS_SCENE: PackedScene = preload("res://pages/menu_principal/Parametres/MainSettings.tscn")
 const MAIN_MENU_SCENE: PackedScene = preload("res://pages/menu_principal/MainMenu.tscn")
 const EXERCISE_SESSION_SCENE: PackedScene = preload("res://pages/menu_principal/Exercices/ExerciceSession.tscn")
+const COURSE_SCENE: PackedScene = preload("res://pages/menu_principal/NotionsImportantes/Cours.tscn")
 
 
 func _ready() -> void:
@@ -33,6 +34,7 @@ func _ready() -> void:
 	_run("quiz: sheet mastery", _test_sheet_mastery)
 	_run("course progress", _test_course_progress)
 	_run("mcq choice order", _test_mcq_choice_order)
+	_run("course view state", _test_course_view_state)
 	_run("curriculum paths", _test_curriculum_paths)
 	_run("lesson sheets", _test_lesson_sheets)
 	_run("attempted lesson sheets", _test_attempted_lesson_sheets)
@@ -483,6 +485,49 @@ func _test_mcq_choice_order() -> void:
 		_approx(node._score_mcq(original_index), 1.0 if original_index == 2 else 0.0, "score uses original answer index");
 	remove_child(node);
 	node.free();
+
+
+func _test_course_view_state() -> void:
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	var old_view: Dictionary = Global.course_view.duplicate(true);
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	Global.course_view = {
+		"mode": "explorer",
+		"path": ["Grammaire"],
+		"scroll": {"lesson": 12, "explorer": 34, "roadmap": 56},
+	};
+	#
+	var node: Control = COURSE_SCENE.instantiate();
+	add_child(node);
+	_eq(node.current_mode, "explorer", "persisted explorer mode restored");
+	_eq(node.current_path, PackedStringArray(["Grammaire"]), "persisted folder path restored");
+	_eq(node.get_node("%OptCrtLessonMode").selected, 0, "explorer mode selected in option menu");
+	#
+	var listing: VBoxContainer = node.get_node("%Directories_Files_Listing");
+	var first: Node = listing.get_child(0);
+	_check(first is ButtonFile, "parent folder uses a file-like button");
+	if first is ButtonFile:
+		_eq(first.get_node("%Label").text, tr("Parent folder"), "parent folder label");
+	#
+	node._on_mode_selected(1);
+	_eq(node.current_mode, "roadmap", "switch to roadmap mode");
+	_eq(str(Global.course_view.get("mode", "")), "roadmap", "roadmap mode persisted");
+	#
+	node._on_mode_selected(0);
+	_eq(node.current_mode, "explorer", "switch back to explorer mode");
+	_eq(node.current_path, PackedStringArray(["Grammaire"]), "folder path kept after mode switch");
+	#
+	node._on_parent_folder_pressed();
+	_eq(node.current_path.size(), 0, "parent folder button goes up one level");
+	#
+	remove_child(node);
+	node.free();
+	Global.course_view = old_view;
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
+	SettingsLib.save_settings();
 
 
 func _test_quiz_result() -> void:
