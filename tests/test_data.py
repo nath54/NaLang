@@ -262,6 +262,10 @@ def test_exercise_schema(path: Path) -> None:
                 assert isinstance(translation, str) and translation.strip(), (
                     f"{path.name}/{exercise['id']}: cloze without translation"
                 )
+                if translation != exercise["prompt"]:
+                    assert "___" not in translation, (
+                        f"{path.name}/{exercise['id']}: displayed translation must be complete"
+                    )
 
             answer = exercise.get("answer")
             if exercise["type"] == "mcq":

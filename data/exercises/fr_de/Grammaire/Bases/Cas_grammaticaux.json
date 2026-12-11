@@ -22,7 +22,7 @@
 				{
 					"type": "cloze",
 					"prompt": "___ Mann kommt.",
-					"translation": "___ homme arrive.",
+					"translation": "L'homme arrive.",
 					"answer": [
 						"Der"
 					],
@@ -59,7 +59,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich sehe ___ Hund.",
-					"translation": "Je vois ___ chien.",
+					"translation": "Je vois le chien.",
 					"answer": [
 						"den"
 					],
@@ -96,7 +96,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich helfe ___ Frau.",
-					"translation": "J'aide ___ femme.",
+					"translation": "J'aide la femme.",
 					"answer": [
 						"der"
 					],
@@ -133,7 +133,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Das Buch ___ Frau ist neu.",
-					"translation": "Le livre de ___ femme est neuf.",
+					"translation": "Le livre de la femme est neuf.",
 					"answer": [
 						"der"
 					],

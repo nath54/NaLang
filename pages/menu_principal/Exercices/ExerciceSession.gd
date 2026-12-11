@@ -129,7 +129,11 @@ func _start_question() -> void:
 	if exercise_type == "cloze":
 		translation = str(current_exercise.get("translation", ""));
 	%TranslationLabel.text = translation;
-	%TranslationLabel.visible = not translation.is_empty() and translation != %PromptLabel.text;
+	%TranslationLabel.visible = (
+		not translation.is_empty()
+		and translation != %PromptLabel.text
+		and not translation.contains("___")
+	);
 	%FeedbackLabel.text = "";
 	%ScoreLabel.text = "";
 	%Bt_Next.visible = false;

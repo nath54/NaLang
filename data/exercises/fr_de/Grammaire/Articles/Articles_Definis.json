@@ -52,7 +52,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich sehe ___ Mann.",
-					"translation": "Je vois ___ homme.",
+					"translation": "Je vois l'homme.",
 					"answer": [
 						"den"
 					],
@@ -62,7 +62,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich sehe ___ Frau.",
-					"translation": "Je vois ___ femme.",
+					"translation": "Je vois la femme.",
 					"answer": [
 						"die"
 					],
@@ -72,7 +72,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich sehe ___ Kind.",
-					"translation": "Je vois ___ enfant.",
+					"translation": "Je vois l'enfant.",
 					"answer": [
 						"das"
 					],
@@ -88,7 +88,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich gebe ___ Mann das Buch.",
-					"translation": "Je donne le livre à ___ homme.",
+					"translation": "Je donne le livre à l'homme.",
 					"answer": [
 						"dem"
 					],
@@ -98,7 +98,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich gebe ___ Frau das Buch.",
-					"translation": "Je donne le livre à ___ femme.",
+					"translation": "Je donne le livre à la femme.",
 					"answer": [
 						"der"
 					],
@@ -108,7 +108,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich gebe ___ Kind das Buch.",
-					"translation": "Je donne le livre à ___ enfant.",
+					"translation": "Je donne le livre à l'enfant.",
 					"answer": [
 						"dem"
 					],

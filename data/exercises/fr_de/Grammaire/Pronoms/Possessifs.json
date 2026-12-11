@@ -34,7 +34,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich sehe ___ Bruder.",
-					"translation": "Je vois ___ frère.",
+					"translation": "Je vois mon frère.",
 					"answer": [
 						"meinen"
 					],
@@ -44,7 +44,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich helfe ___ Schwester.",
-					"translation": "J'aide ___ sœur.",
+					"translation": "J'aide ma sœur.",
 					"answer": [
 						"meiner"
 					],
@@ -54,7 +54,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Das ist ___ Kind.",
-					"translation": "C'est ___ enfant.",
+					"translation": "C'est mon enfant.",
 					"answer": [
 						"mein"
 					],
@@ -79,7 +79,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Das ist ___ Vater.",
-					"translation": "C'est ___ père.",
+					"translation": "C'est ton père.",
 					"answer": [
 						"dein"
 					],

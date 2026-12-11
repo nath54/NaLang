@@ -22,7 +22,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Die Frau, ___ dort steht, ist meine Mutter.",
-					"translation": "La femme ___ se tient là-bas est ma mère.",
+					"translation": "La femme qui se tient là-bas est ma mère.",
 					"answer": [
 						"die"
 					],
@@ -32,7 +32,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Das Kind, ___ spielt, ist mein Sohn.",
-					"translation": "L'enfant ___ joue est mon fils.",
+					"translation": "L'enfant qui joue est mon fils.",
 					"answer": [
 						"das"
 					],
@@ -60,7 +60,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Die Bücher, ___ ich lese, sind interessant.",
-					"translation": "Les livres ___ je lis sont intéressants.",
+					"translation": "Les livres que je lis sont intéressants.",
 					"answer": [
 						"die"
 					],

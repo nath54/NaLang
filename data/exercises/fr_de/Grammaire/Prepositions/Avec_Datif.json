@@ -34,7 +34,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich fahre ___ dem Bus.",
-					"translation": "Je vais ___ le bus.",
+					"translation": "Je vais en bus.",
 					"answer": [
 						"mit"
 					],
@@ -59,7 +59,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich gehe ___ der Schule.",
-					"translation": "Je vais ___ l'école.",
+					"translation": "Je vais à l'école.",
 					"answer": [
 						"nach"
 					],
@@ -69,7 +69,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich bin ___ zwei Jahren hier.",
-					"translation": "Je suis ici ___ deux ans.",
+					"translation": "Je suis ici depuis deux ans.",
 					"answer": [
 						"seit"
 					],
@@ -79,7 +79,7 @@
 				{
 					"type": "cloze",
 					"prompt": "Ich komme ___ der Arbeit.",
-					"translation": "Je viens ___ le travail.",
+					"translation": "Je viens du travail.",
 					"answer": [
 						"von"
 					],

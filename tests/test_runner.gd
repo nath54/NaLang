@@ -518,6 +518,17 @@ func _test_cloze_translation() -> void:
 	_check(not label.visible, "identical translation hidden");
 	#
 	cloze = [{
+		"type": "cloze",
+		"prompt": "Ich gebe ___ Mann das Buch.",
+		"translation": "Je donne le livre à ___ homme.",
+		"answer": ["dem"],
+		"id": "test_cloze_incomplete",
+	}];
+	node.exercises = cloze;
+	node._start_question();
+	_check(not label.visible, "incomplete translation hidden");
+	#
+	cloze = [{
 		"type": "mcq",
 		"prompt": "Bonjour = ___",
 		"choices": ["Hallo", "Tschüss"],
