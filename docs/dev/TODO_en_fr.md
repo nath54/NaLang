@@ -57,12 +57,14 @@ Target: six lessons that can be used immediately by an English-speaking beginner
 
 - [x] Passé composé and agreement of the past participle.
 - [x] Imparfait.
-- [ ] Passé récent.
+- [x] Passé récent.
 - [x] Futur simple and futur proche.
-- [ ] Plus-que-parfait, conditionnel, and subjonctif.
+- [x] Plus-que-parfait, conditionnel, and subjonctif.
 - [x] Negation, question formation, and word order.
 - [x] Prepositions, conjunctions, and relative clauses.
-- [ ] Numbers, quantities, idioms, proverbs, and pronunciation/liaison.
+- [x] Numbers and quantities.
+- [x] Idioms and proverbs.
+- [ ] Pronunciation and liaison.
 
 ## Phase 4 — parity and polish — P2
 

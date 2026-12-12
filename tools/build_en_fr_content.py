@@ -23,8 +23,10 @@ from pathlib import Path
 
 try:
     from en_fr_phase3_lessons import EXTRA_LESSONS
+    from en_fr_phase4_lessons import EXTRA_LESSONS as EXTRA_LESSONS_2
 except ModuleNotFoundError:  # when run as ``python -m tools.build_en_fr_content``
     from tools.en_fr_phase3_lessons import EXTRA_LESSONS
+    from tools.en_fr_phase4_lessons import EXTRA_LESSONS as EXTRA_LESSONS_2
 
 ROOT = Path(__file__).resolve().parents[1]
 COURSES_DIR = ROOT / "data" / "cours" / "en_fr"
@@ -1417,7 +1419,7 @@ LESSONS = [
             ("don't get up! (tu)", "Ne te lève pas !"),
         ],
     },
-] + EXTRA_LESSONS
+] + EXTRA_LESSONS + EXTRA_LESSONS_2
 
 
 UNITS = [
@@ -1507,6 +1509,33 @@ UNITS = [
         "lessons": [
             "l_negation_questions",
             "l_prepositions_conjonctions",
+        ],
+    },
+    {
+        "id": "u8_temps_avances",
+        "title": "Advanced Past Tenses",
+        "description": "The passé récent for immediate past actions and the plus-que-parfait for actions completed before another past event.",
+        "lessons": [
+            "l_passe_recent",
+            "l_plus_que_parfait",
+        ],
+    },
+    {
+        "id": "u9_modes",
+        "title": "Conditional and Subjunctive",
+        "description": "The conditionnel présent for politeness and hypotheses, and the subjonctif présent after necessity, desire, doubt, and emotion.",
+        "lessons": [
+            "l_conditionnel",
+            "l_subjonctif",
+        ],
+    },
+    {
+        "id": "u10_quantites_idiomes",
+        "title": "Quantities and Idioms",
+        "description": "Expressions of quantity, containers, negation with quantities, and common French idioms and proverbs.",
+        "lessons": [
+            "l_quantites",
+            "l_idiomes_proverbes",
         ],
     },
 ]

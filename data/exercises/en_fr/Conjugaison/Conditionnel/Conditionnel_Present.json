@@ -1,0 +1,184 @@
+{
+	"schema": 1,
+	"lesson": "l_conditionnel",
+	"title": "The Conditionnel Présent",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which endings are used in the conditionnel présent?",
+					"choices": [
+						"-ais, -ais, -ait, -ions, -iez, -aient",
+						"-ai, -as, -a, -ons, -ez, -ont",
+						"-e, -es, -e, -ions, -iez, -ent"
+					],
+					"answer": 0,
+					"explanation": "The conditional uses the imparfait endings.",
+					"id": "l_conditionnel_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ (parler) français.",
+					"translation": "I would speak French.",
+					"answer": [
+						"parlerais"
+					],
+					"explanation": "parler + -ais.",
+					"id": "l_conditionnel_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: they would finish.",
+					"answer": [
+						"Ils finiraient"
+					],
+					"explanation": "finir + -aient.",
+					"id": "l_conditionnel_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "For -re verbs, what happens to the final -e before adding endings?",
+					"choices": [
+						"It is dropped",
+						"It is doubled",
+						"It becomes -é"
+					],
+					"answer": 0,
+					"explanation": "Vendre → vendr-.",
+					"id": "l_conditionnel_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle ___ (vendre) sa voiture.",
+					"translation": "She would sell her car.",
+					"answer": [
+						"vendrait"
+					],
+					"explanation": "vendre → vendr- + -ait.",
+					"id": "l_conditionnel_formation_5"
+				}
+			]
+		},
+		{
+			"id": "irregular",
+			"title": "Irregular stems",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is the conditional stem of « être »?",
+					"choices": [
+						"ser-",
+						"ét-",
+						"s-"
+					],
+					"answer": 0,
+					"explanation": "Être → ser-.",
+					"id": "l_conditionnel_irregular_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ (être) content.",
+					"translation": "I would be happy.",
+					"answer": [
+						"serais"
+					],
+					"explanation": "être → ser- + -ais.",
+					"id": "l_conditionnel_irregular_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I would have.",
+					"answer": [
+						"J'aurais"
+					],
+					"explanation": "avoir → aur- + -ais.",
+					"id": "l_conditionnel_irregular_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What is the conditional stem of « aller »?",
+					"choices": [
+						"ir-",
+						"all-",
+						"va-"
+					],
+					"answer": 0,
+					"explanation": "Aller → ir-.",
+					"id": "l_conditionnel_irregular_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous ___ (aller) à Paris.",
+					"translation": "We would go to Paris.",
+					"answer": [
+						"irions"
+					],
+					"explanation": "aller → ir- + -ions.",
+					"id": "l_conditionnel_irregular_5"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Uses",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is a polite request?",
+					"choices": [
+						"Je voudrais un café.",
+						"Je veux un café.",
+						"J'ai voulu un café."
+					],
+					"answer": 0,
+					"explanation": "Je voudrais is a polite conditional form.",
+					"id": "l_conditionnel_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Si j'avais le temps, je ___ (voyager).",
+					"translation": "If I had time, I would travel.",
+					"answer": [
+						"voyagerais"
+					],
+					"explanation": "Si + imparfait, conditionnel.",
+					"id": "l_conditionnel_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: could you help me?",
+					"answer": [
+						"Pourriez-vous m'aider ?"
+					],
+					"explanation": "Pourriez-vous is a polite conditional question.",
+					"id": "l_conditionnel_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence expresses a future event seen from the past?",
+					"choices": [
+						"Il a dit qu'il viendrait.",
+						"Il dit qu'il viendra.",
+						"Il est venu."
+					],
+					"answer": 0,
+					"explanation": "The conditional expresses future-in-the-past.",
+					"id": "l_conditionnel_usage_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il a dit qu'il ___ (venir).",
+					"translation": "He said that he would come.",
+					"answer": [
+						"viendrait"
+					],
+					"explanation": "venir → viendr- + -ait.",
+					"id": "l_conditionnel_usage_5"
+				}
+			]
+		}
+	]
+}

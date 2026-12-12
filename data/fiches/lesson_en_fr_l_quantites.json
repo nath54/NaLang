@@ -1,0 +1,302 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_quantites",
+	"name": {
+		"en": "Expressions of Quantity",
+		"fr": "Les expressions de quantité"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_quantites",
+	"curriculum": "en_fr",
+	"elements": {
+		"6be00254a2e05e429e5ee70a3d8ba783": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"some bread"
+			],
+			"fr": [
+				"du pain"
+			]
+		},
+		"c19d96d1b81f597abe00163fe784886c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"some soup"
+			],
+			"fr": [
+				"de la soupe"
+			]
+		},
+		"06b4c42fb2d95b9cb89cd6a4bd1cc62d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"some water"
+			],
+			"fr": [
+				"de l'eau"
+			]
+		},
+		"e010c88914755e94a1940af233edea54": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"some fruit"
+			],
+			"fr": [
+				"des fruits"
+			]
+		},
+		"5a0635db8c445909b8355097fa5ad304": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a lot of"
+			],
+			"fr": [
+				"beaucoup de"
+			]
+		},
+		"17276d368fd8520d82a5666b1e7191a3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a little"
+			],
+			"fr": [
+				"un peu de"
+			]
+		},
+		"6fe3d1e6eca75dd3812e14f2c431719b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"little / few"
+			],
+			"fr": [
+				"peu de"
+			]
+		},
+		"6e906faa591d53068f2565ef63ca1137": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"enough"
+			],
+			"fr": [
+				"assez de"
+			]
+		},
+		"e4e03730cb0853158371800cf42874f8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"too much / too many"
+			],
+			"fr": [
+				"trop de"
+			]
+		},
+		"9742fab499b75b3da8c9afdc97a2e362": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"how much / how many"
+			],
+			"fr": [
+				"combien de"
+			]
+		},
+		"a31928ce0f4a53c9ad168c71ef6564e1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"as much / as many"
+			],
+			"fr": [
+				"autant de"
+			]
+		},
+		"3ef0f916060e5ecba4ec8d1946432e4a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"less / fewer"
+			],
+			"fr": [
+				"moins de"
+			]
+		},
+		"a09a9d6ad4c6566d85d4dc9cb6fab061": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"more"
+			],
+			"fr": [
+				"plus de"
+			]
+		},
+		"efa525782f6053d4947945724fac827f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a glass of"
+			],
+			"fr": [
+				"un verre de"
+			]
+		},
+		"a2a5e1be83285a84923c5883274651f1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a cup of"
+			],
+			"fr": [
+				"une tasse de"
+			]
+		},
+		"0b8334dd0f855343b2422f9ea1311769": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a bottle of"
+			],
+			"fr": [
+				"une bouteille de"
+			]
+		},
+		"630413b4044f5ca094ca328e90085346": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a kilo of"
+			],
+			"fr": [
+				"un kilo de"
+			]
+		},
+		"da10f6b3b18156168a3116a5adc028b0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a slice of"
+			],
+			"fr": [
+				"une tranche de"
+			]
+		},
+		"0f42a64ad7755c77ac53da0a058015b2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a piece of"
+			],
+			"fr": [
+				"un morceau de"
+			]
+		},
+		"3dbe5a78c5555a7794ae573c1e5ca8f4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have a lot of work"
+			],
+			"fr": [
+				"J'ai beaucoup de travail"
+			]
+		},
+		"b88ea6f1b49c51299fbde99a83bc0dae": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She drinks little water"
+			],
+			"fr": [
+				"Elle boit peu d'eau"
+			]
+		},
+		"7f73daae2b2d589f9d0c041ed48c5474": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We have enough time"
+			],
+			"fr": [
+				"Nous avons assez de temps"
+			]
+		},
+		"b4f674c8c46d5a3d8a64480cc76fa5c5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"There are too many people"
+			],
+			"fr": [
+				"Il y a trop de monde"
+			]
+		},
+		"f9dfc487881b58ee87795b45f027a218": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"How many books do you have?"
+			],
+			"fr": [
+				"Combien de livres as-tu ?"
+			]
+		},
+		"d294e57770935a3ab5463a9063a65ead": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I do not have any bread"
+			],
+			"fr": [
+				"Je n'ai pas de pain"
+			]
+		},
+		"3b0c2120196758d28879e639f7694455": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"There is no water"
+			],
+			"fr": [
+				"Il n'y a pas d'eau"
+			]
+		}
+	}
+}

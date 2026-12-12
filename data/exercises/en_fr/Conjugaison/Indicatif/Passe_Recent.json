@@ -1,0 +1,164 @@
+{
+	"schema": 1,
+	"lesson": "l_passe_recent",
+	"title": "The Passé Récent",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which verb is used in the passé récent?",
+					"choices": [
+						"venir",
+						"aller",
+						"avoir"
+					],
+					"answer": 0,
+					"explanation": "Passé récent = venir + de + infinitive.",
+					"id": "l_passe_recent_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ de partir.",
+					"translation": "I have just left.",
+					"answer": [
+						"viens"
+					],
+					"explanation": "venir in the present: je viens.",
+					"id": "l_passe_recent_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I have just arrived.",
+					"answer": [
+						"Je viens d'arriver"
+					],
+					"explanation": "Before a vowel, de becomes d'.",
+					"id": "l_passe_recent_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Before a vowel, what happens to « de »?",
+					"choices": [
+						"It becomes d'",
+						"It becomes du",
+						"It disappears"
+					],
+					"answer": 0,
+					"explanation": "de + vowel = d'.",
+					"id": "l_passe_recent_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il ___ d'arriver.",
+					"translation": "He has just arrived.",
+					"answer": [
+						"vient"
+					],
+					"explanation": "venir: il vient.",
+					"id": "l_passe_recent_formation_5"
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Negation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Where does « pas » go in the passé récent?",
+					"choices": [
+						"After the conjugated form of venir",
+						"After the infinitive",
+						"Before venir"
+					],
+					"answer": 0,
+					"explanation": "ne ... pas surrounds venir.",
+					"id": "l_passe_recent_negation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ pas de partir.",
+					"translation": "I have not just left.",
+					"answer": [
+						"ne viens"
+					],
+					"explanation": "Negation: je ne viens pas de partir.",
+					"id": "l_passe_recent_negation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: she has not just arrived.",
+					"answer": [
+						"Elle ne vient pas d'arriver"
+					],
+					"explanation": "Negation surrounds venir.",
+					"id": "l_passe_recent_negation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is correct?",
+					"choices": [
+						"Je ne viens pas de partir.",
+						"Je viens ne pas de partir.",
+						"Je ne pas viens de partir."
+					],
+					"answer": 0,
+					"explanation": "ne ... pas surrounds the conjugated verb venir.",
+					"id": "l_passe_recent_negation_4"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Uses",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which sentence describes something that has just happened?",
+					"choices": [
+						"Je viens de manger.",
+						"J'ai mangé.",
+						"Je mangeais."
+					],
+					"answer": 0,
+					"explanation": "The passé récent expresses an immediate past action.",
+					"id": "l_passe_recent_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Le train ___ de partir.",
+					"translation": "The train has just left.",
+					"answer": [
+						"vient"
+					],
+					"explanation": "venir: le train vient.",
+					"id": "l_passe_recent_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: we have just finished.",
+					"answer": [
+						"Nous venons de finir"
+					],
+					"explanation": "venir + de + infinitive.",
+					"id": "l_passe_recent_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "How does the passé récent differ from the passé composé?",
+					"choices": [
+						"It is more immediate",
+						"It describes the future",
+						"It describes a habit"
+					],
+					"answer": 0,
+					"explanation": "The passé récent is more immediate than the passé composé.",
+					"id": "l_passe_recent_usage_4"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,172 @@
+{
+	"schema": 1,
+	"lesson": "l_plus_que_parfait",
+	"title": "The Plus-que-parfait",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which tense is used for the auxiliary in the plus-que-parfait?",
+					"choices": [
+						"imparfait",
+						"présent",
+						"futur simple"
+					],
+					"answer": 0,
+					"explanation": "The auxiliary is in the imparfait.",
+					"id": "l_plus_que_parfait_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'___ déjà mangé.",
+					"translation": "I had already eaten.",
+					"answer": [
+						"avais"
+					],
+					"explanation": "avoir in the imparfait: j'avais.",
+					"id": "l_plus_que_parfait_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I had spoken.",
+					"answer": [
+						"J'avais parlé"
+					],
+					"explanation": "avoir in the imparfait + past participle.",
+					"id": "l_plus_que_parfait_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is in the plus-que-parfait with être?",
+					"choices": [
+						"Elle était partie.",
+						"Elle avait partie.",
+						"Elle est partie."
+					],
+					"answer": 0,
+					"explanation": "Partir uses être in the imparfait, and the participle agrees with the subject.",
+					"id": "l_plus_que_parfait_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous ___ partis avant lui.",
+					"translation": "We had left before him.",
+					"answer": [
+						"étions"
+					],
+					"explanation": "être in the imparfait: nous étions.",
+					"id": "l_plus_que_parfait_formation_5"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Use",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does the plus-que-parfait describe?",
+					"choices": [
+						"An action completed before another past action",
+						"An action happening now",
+						"An action in the near future"
+					],
+					"answer": 0,
+					"explanation": "It is the past of the past.",
+					"id": "l_plus_que_parfait_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Quand je suis arrivé, elle ___ déjà mangé.",
+					"translation": "When I arrived, she had already eaten.",
+					"answer": [
+						"avait"
+					],
+					"explanation": "The earlier action is in the plus-que-parfait.",
+					"id": "l_plus_que_parfait_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: he had finished before noon.",
+					"answer": [
+						"Il avait fini avant midi"
+					],
+					"explanation": "The plus-que-parfait marks the earlier action.",
+					"id": "l_plus_que_parfait_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is in the plus-que-parfait?",
+					"choices": [
+						"J'avais mangé.",
+						"J'ai mangé.",
+						"Je mangeais."
+					],
+					"answer": 0,
+					"explanation": "Auxiliary in the imparfait + past participle.",
+					"id": "l_plus_que_parfait_usage_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle m'a dit qu'elle ___ vu le film.",
+					"translation": "She told me that she had seen the film.",
+					"answer": [
+						"avait"
+					],
+					"explanation": "Reported speech often uses the plus-que-parfait.",
+					"id": "l_plus_que_parfait_usage_5"
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Negation and agreement",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "Je ___ pas parlé.",
+					"translation": "I had not spoken.",
+					"answer": [
+						"n'avais"
+					],
+					"explanation": "Negation: je n'avais pas parlé.",
+					"id": "l_plus_que_parfait_negation_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: she had not left.",
+					"answer": [
+						"Elle n'était pas partie"
+					],
+					"explanation": "Negation surrounds the auxiliary être.",
+					"id": "l_plus_que_parfait_negation_2"
+				},
+				{
+					"type": "mcq",
+					"prompt": "With être, the past participle agrees with...",
+					"choices": [
+						"the subject",
+						"the object",
+						"nothing"
+					],
+					"answer": 0,
+					"explanation": "With être, the participle agrees with the subject.",
+					"id": "l_plus_que_parfait_negation_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elles ___ allées à Paris.",
+					"translation": "They had gone to Paris.",
+					"answer": [
+						"étaient"
+					],
+					"explanation": "With être, the participle agrees: elles étaient allées.",
+					"id": "l_plus_que_parfait_negation_4"
+				}
+			]
+		}
+	]
+}

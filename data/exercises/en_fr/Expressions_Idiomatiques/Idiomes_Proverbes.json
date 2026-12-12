@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_idiomes_proverbes",
+	"title": "Common Idioms and Proverbs",
+	"subtopics": [
+		{
+			"id": "idioms",
+			"title": "Everyday idioms",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « avoir le coup de foudre » mean?",
+					"choices": [
+						"to fall in love at first sight",
+						"to be struck by lightning",
+						"to be angry"
+					],
+					"answer": 0,
+					"explanation": "It literally mentions lightning, but it means love at first sight.",
+					"id": "l_idiomes_proverbes_idioms_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai du ___ à me lever le matin.",
+					"translation": "I have trouble getting up in the morning.",
+					"answer": [
+						"mal"
+					],
+					"explanation": "avoir du mal à = to have difficulty.",
+					"id": "l_idiomes_proverbes_idioms_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: he is daydreaming.",
+					"answer": [
+						"Il est dans la lune"
+					],
+					"explanation": "être dans la lune = to daydream.",
+					"id": "l_idiomes_proverbes_idioms_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What does « poser un lapin » mean?",
+					"choices": [
+						"to stand someone up",
+						"to give someone a rabbit",
+						"to arrive early"
+					],
+					"answer": 0,
+					"explanation": "It means to fail to meet someone as planned.",
+					"id": "l_idiomes_proverbes_idioms_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Tu me ___ les pieds !",
+					"translation": "You are annoying me!",
+					"answer": [
+						"casses"
+					],
+					"explanation": "casser les pieds à quelqu'un = to annoy someone.",
+					"id": "l_idiomes_proverbes_idioms_5"
+				}
+			]
+		},
+		{
+			"id": "body",
+			"title": "Idioms with body parts",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « avoir le cœur sur la main » mean?",
+					"choices": [
+						"to be generous",
+						"to be in love",
+						"to be afraid"
+					],
+					"answer": 0,
+					"explanation": "It describes a generous person.",
+					"id": "l_idiomes_proverbes_body_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle a les pieds sur ___.",
+					"translation": "She is down-to-earth.",
+					"answer": [
+						"terre"
+					],
+					"explanation": "avoir les pieds sur terre = to be down-to-earth.",
+					"id": "l_idiomes_proverbes_body_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: to be homesick.",
+					"answer": [
+						"avoir le mal du pays"
+					],
+					"explanation": "This idiom uses « mal » and « pays ».",
+					"id": "l_idiomes_proverbes_body_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What does « avoir les yeux plus gros que le ventre » mean?",
+					"choices": [
+						"to take more food than one can eat",
+						"to have big eyes",
+						"to be hungry"
+					],
+					"answer": 0,
+					"explanation": "It means your eyes are bigger than your stomach.",
+					"id": "l_idiomes_proverbes_body_4"
+				}
+			]
+		},
+		{
+			"id": "proverbs",
+			"title": "Proverbs",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « Qui vivra verra » mean?",
+					"choices": [
+						"Time will tell",
+						"Live and let live",
+						"Seeing is believing"
+					],
+					"answer": 0,
+					"explanation": "It means the future will reveal the answer.",
+					"id": "l_idiomes_proverbes_proverbs_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Mieux vaut ___ que jamais.",
+					"translation": "Better late than never.",
+					"answer": [
+						"tard"
+					],
+					"explanation": "Mieux vaut tard que jamais = better late than never.",
+					"id": "l_idiomes_proverbes_proverbs_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: don't judge a book by its cover.",
+					"answer": [
+						"L'habit ne fait pas le moine"
+					],
+					"explanation": "The literal image is « the habit does not make the monk ».",
+					"id": "l_idiomes_proverbes_proverbs_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What does « Petit à petit, l'oiseau fait son nid » mean?",
+					"choices": [
+						"Slow and steady wins the race",
+						"Birds build nests",
+						"Small things are unimportant"
+					],
+					"answer": 0,
+					"explanation": "It encourages steady progress.",
+					"id": "l_idiomes_proverbes_proverbs_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Après la pluie, le ___ temps.",
+					"translation": "After rain comes sunshine.",
+					"answer": [
+						"beau"
+					],
+					"explanation": "Après la pluie, le beau temps = after rain comes sunshine.",
+					"id": "l_idiomes_proverbes_proverbs_5"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,184 @@
+{
+	"schema": 1,
+	"lesson": "l_subjonctif",
+	"title": "The Subjonctif Présent",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which present-tense form gives the stem for most subjunctive verbs?",
+					"choices": [
+						"ils/elles",
+						"je",
+						"nous"
+					],
+					"answer": 0,
+					"explanation": "Take the ils/elles form and remove -ent.",
+					"id": "l_subjonctif_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il faut que je ___ (parler).",
+					"translation": "I must speak.",
+					"answer": [
+						"parle"
+					],
+					"explanation": "parler → ils parlent → parl- + -e.",
+					"id": "l_subjonctif_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: that we finish.",
+					"answer": [
+						"que nous finissions"
+					],
+					"explanation": "finir → ils finissent → finiss- + -ions.",
+					"id": "l_subjonctif_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which ending is used for « nous » in the subjunctive?",
+					"choices": [
+						"-ions",
+						"-ons",
+						"-ez"
+					],
+					"answer": 0,
+					"explanation": "The nous ending is -ions.",
+					"id": "l_subjonctif_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je veux que tu ___ (vendre).",
+					"translation": "I want you to sell.",
+					"answer": [
+						"vendes"
+					],
+					"explanation": "vendre → ils vendent → vend- + -es.",
+					"id": "l_subjonctif_formation_5"
+				}
+			]
+		},
+		{
+			"id": "irregular",
+			"title": "Irregular forms",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is the subjunctive form of « être » for « je »?",
+					"choices": [
+						"sois",
+						"suis",
+						"serai"
+					],
+					"answer": 0,
+					"explanation": "Être → que je sois.",
+					"id": "l_subjonctif_irregular_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il faut que tu ___ (être) là.",
+					"translation": "You must be there.",
+					"answer": [
+						"sois"
+					],
+					"explanation": "Être → que tu sois.",
+					"id": "l_subjonctif_irregular_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: that I have.",
+					"answer": [
+						"que j'aie"
+					],
+					"explanation": "Avoir → que j'aie.",
+					"id": "l_subjonctif_irregular_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What is the subjunctive form of « aller » for « nous »?",
+					"choices": [
+						"allions",
+						"allons",
+						"irons"
+					],
+					"answer": 0,
+					"explanation": "Aller → que nous allions.",
+					"id": "l_subjonctif_irregular_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je veux qu'il ___ (aller) au marché.",
+					"translation": "I want him to go to the market.",
+					"answer": [
+						"aille"
+					],
+					"explanation": "Aller → qu'il aille.",
+					"id": "l_subjonctif_irregular_5"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "When to use it",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which expression triggers the subjunctive?",
+					"choices": [
+						"il faut que",
+						"je pense que",
+						"parce que"
+					],
+					"answer": 0,
+					"explanation": "Il faut que requires the subjunctive.",
+					"id": "l_subjonctif_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je veux qu'elle ___ (venir).",
+					"translation": "I want her to come.",
+					"answer": [
+						"vienne"
+					],
+					"explanation": "venir → ils viennent → vienn- + -e.",
+					"id": "l_subjonctif_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: although he is tired, he works.",
+					"answer": [
+						"Bien qu'il soit fatigué, il travaille"
+					],
+					"explanation": "Bien que triggers the subjunctive.",
+					"id": "l_subjonctif_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence expresses doubt?",
+					"choices": [
+						"Je doute qu'elle soit là.",
+						"Je sais qu'elle est là.",
+						"Elle est là."
+					],
+					"answer": 0,
+					"explanation": "Doubt triggers the subjunctive.",
+					"id": "l_subjonctif_usage_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il est possible qu'il ___ (pleuvoir).",
+					"translation": "It is possible that it is raining.",
+					"answer": [
+						"pleuve"
+					],
+					"explanation": "Pleuvoir → qu'il pleuve.",
+					"id": "l_subjonctif_usage_5"
+				}
+			]
+		}
+	]
+}

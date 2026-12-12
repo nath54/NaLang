@@ -376,6 +376,87 @@
 					"sheet": "lesson_en_fr_l_prepositions_conjonctions.json"
 				}
 			]
+		},
+		{
+			"id": "u8_temps_avances",
+			"title": "Advanced Past Tenses",
+			"description": "The passé récent for immediate past actions and the plus-que-parfait for actions completed before another past event.",
+			"lessons": [
+				{
+					"id": "l_passe_recent",
+					"title": "The Passé Récent",
+					"course": "Conjugaison/Indicatif/Passe_Recent.txt",
+					"exercises": "Conjugaison/Indicatif/Passe_Recent.json",
+					"prerequisites": [
+						"l_prepositions_conjonctions"
+					],
+					"sheet": "lesson_en_fr_l_passe_recent.json"
+				},
+				{
+					"id": "l_plus_que_parfait",
+					"title": "The Plus-que-parfait",
+					"course": "Conjugaison/Indicatif/Plus_Que_Parfait.txt",
+					"exercises": "Conjugaison/Indicatif/Plus_Que_Parfait.json",
+					"prerequisites": [
+						"l_passe_recent"
+					],
+					"sheet": "lesson_en_fr_l_plus_que_parfait.json"
+				}
+			]
+		},
+		{
+			"id": "u9_modes",
+			"title": "Conditional and Subjunctive",
+			"description": "The conditionnel présent for politeness and hypotheses, and the subjonctif présent after necessity, desire, doubt, and emotion.",
+			"lessons": [
+				{
+					"id": "l_conditionnel",
+					"title": "The Conditionnel Présent",
+					"course": "Conjugaison/Conditionnel/Conditionnel_Present.txt",
+					"exercises": "Conjugaison/Conditionnel/Conditionnel_Present.json",
+					"prerequisites": [
+						"l_plus_que_parfait"
+					],
+					"sheet": "lesson_en_fr_l_conditionnel.json"
+				},
+				{
+					"id": "l_subjonctif",
+					"title": "The Subjonctif Présent",
+					"course": "Conjugaison/Subjonctif/Subjonctif_Present.txt",
+					"exercises": "Conjugaison/Subjonctif/Subjonctif_Present.json",
+					"prerequisites": [
+						"l_conditionnel"
+					],
+					"sheet": "lesson_en_fr_l_subjonctif.json"
+				}
+			]
+		},
+		{
+			"id": "u10_quantites_idiomes",
+			"title": "Quantities and Idioms",
+			"description": "Expressions of quantity, containers, negation with quantities, and common French idioms and proverbs.",
+			"lessons": [
+				{
+					"id": "l_quantites",
+					"title": "Expressions of Quantity",
+					"course": "Grammaire/Quantites/Expressions_de_Quantite.txt",
+					"exercises": "Grammaire/Quantites/Expressions_de_Quantite.json",
+					"prerequisites": [
+						"l_subjonctif"
+					],
+					"sheet": "lesson_en_fr_l_quantites.json"
+				},
+				{
+					"id": "l_idiomes_proverbes",
+					"title": "Common Idioms and Proverbs",
+					"course": "Expressions_Idiomatiques/Idiomes_Proverbes.txt",
+					"exercises": "Expressions_Idiomatiques/Idiomes_Proverbes.json",
+					"prerequisites": [
+						"l_quantites"
+					],
+					"sheet": "lesson_en_fr_l_idiomes_proverbes.json"
+				}
+			]
 		}
 	]
 }

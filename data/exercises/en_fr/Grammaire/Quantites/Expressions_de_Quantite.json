@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_quantites",
+	"title": "Expressions of Quantity",
+	"subtopics": [
+		{
+			"id": "partitive",
+			"title": "Partitive articles",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which form means « some bread »?",
+					"choices": [
+						"du pain",
+						"de pain",
+						"le pain"
+					],
+					"answer": 0,
+					"explanation": "Masculine singular uses du.",
+					"id": "l_quantites_partitive_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je mange ___ fromage.",
+					"translation": "I eat some cheese.",
+					"answer": [
+						"du"
+					],
+					"explanation": "Masculine singular: du fromage.",
+					"id": "l_quantites_partitive_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: some water.",
+					"answer": [
+						"de l'eau"
+					],
+					"explanation": "Use de l' before a vowel.",
+					"id": "l_quantites_partitive_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "In a negative sentence, « Je n'ai pas ___ pain » uses:",
+					"choices": [
+						"de",
+						"du",
+						"le"
+					],
+					"answer": 0,
+					"explanation": "Negation usually replaces the partitive with de.",
+					"id": "l_quantites_partitive_4"
+				}
+			]
+		},
+		{
+			"id": "expressions",
+			"title": "Quantity expressions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which expression means « a lot of »?",
+					"choices": [
+						"beaucoup de",
+						"peu de",
+						"assez de"
+					],
+					"answer": 0,
+					"explanation": "beaucoup de = a lot of.",
+					"id": "l_quantites_expressions_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle boit ___ d'eau.",
+					"translation": "She drinks little water.",
+					"answer": [
+						"peu"
+					],
+					"explanation": "peu de = little / not much.",
+					"id": "l_quantites_expressions_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: too many people.",
+					"answer": [
+						"trop de monde"
+					],
+					"explanation": "trop de = too much / too many.",
+					"id": "l_quantites_expressions_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which question asks « how many books »?",
+					"choices": [
+						"Combien de livres ?",
+						"Quels livres ?",
+						"Où sont les livres ?"
+					],
+					"answer": 0,
+					"explanation": "Combien de = how many.",
+					"id": "l_quantites_expressions_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous avons ___ de temps.",
+					"translation": "We have enough time.",
+					"answer": [
+						"assez"
+					],
+					"explanation": "assez de = enough.",
+					"id": "l_quantites_expressions_5"
+				}
+			]
+		},
+		{
+			"id": "containers",
+			"title": "Containers and negation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which expression means « a glass of water »?",
+					"choices": [
+						"un verre d'eau",
+						"une tasse d'eau",
+						"une bouteille d'eau"
+					],
+					"answer": 0,
+					"explanation": "un verre = a glass.",
+					"id": "l_quantites_containers_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "une tasse ___ café",
+					"translation": "a cup of coffee",
+					"answer": [
+						"de"
+					],
+					"explanation": "une tasse de café = a cup of coffee.",
+					"id": "l_quantites_containers_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: a kilo of apples.",
+					"answer": [
+						"un kilo de pommes"
+					],
+					"explanation": "Quantity + de.",
+					"id": "l_quantites_containers_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence means « I have no bread »?",
+					"choices": [
+						"Je n'ai pas de pain.",
+						"Je n'ai pas du pain.",
+						"Je n'ai pas le pain."
+					],
+					"answer": 0,
+					"explanation": "Negation uses de.",
+					"id": "l_quantites_containers_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il n'y a pas ___ eau.",
+					"translation": "There is no water.",
+					"answer": [
+						"d'"
+					],
+					"explanation": "de becomes d' before a vowel.",
+					"id": "l_quantites_containers_5"
+				}
+			]
+		}
+	]
+}
