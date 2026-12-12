@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_sante",
+	"title": "Health and the Body",
+	"subtopics": [
+		{
+			"id": "body",
+			"title": "The body",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « la tête »?",
+					"choices": [
+						"head",
+						"hand",
+						"foot"
+					],
+					"answer": 0,
+					"explanation": "La tête = head.",
+					"id": "l_sante_body_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai mal ___ la tête.",
+					"translation": "I have a headache.",
+					"answer": [
+						"à"
+					],
+					"explanation": "Avoir mal à = to have pain in.",
+					"id": "l_sante_body_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: hand.",
+					"answer": [
+						"la main"
+					],
+					"explanation": "La main = hand.",
+					"id": "l_sante_body_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « knee »?",
+					"choices": [
+						"le genou",
+						"le cou",
+						"le doigt"
+					],
+					"answer": 0,
+					"explanation": "Le genou = knee.",
+					"id": "l_sante_body_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Le ___ est dans la poitrine.",
+					"translation": "The heart is in the chest.",
+					"answer": [
+						"cœur"
+					],
+					"explanation": "Le cœur = heart.",
+					"id": "l_sante_body_5"
+				}
+			]
+		},
+		{
+			"id": "symptoms",
+			"title": "Symptoms",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « J'ai de la fièvre » mean?",
+					"choices": [
+						"I have a fever",
+						"I have a cold",
+						"I have a cough"
+					],
+					"answer": 0,
+					"explanation": "La fièvre = fever.",
+					"id": "l_sante_symptoms_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je suis ___.",
+					"translation": "I am sick.",
+					"answer": [
+						"malade"
+					],
+					"explanation": "Malade = sick.",
+					"id": "l_sante_symptoms_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I have a cold.",
+					"answer": [
+						"J'ai un rhume"
+					],
+					"explanation": "Un rhume = a cold.",
+					"id": "l_sante_symptoms_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « It hurts »?",
+					"choices": [
+						"Ça fait mal",
+						"Ça va bien",
+						"Ça coûte cher"
+					],
+					"answer": 0,
+					"explanation": "Ça fait mal = it hurts.",
+					"id": "l_sante_symptoms_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je me sens ___.",
+					"translation": "I feel better.",
+					"answer": [
+						"mieux"
+					],
+					"explanation": "Mieux = better.",
+					"id": "l_sante_symptoms_5"
+				}
+			]
+		},
+		{
+			"id": "doctor",
+			"title": "At the doctor and emergencies",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Where do you buy medicine?",
+					"choices": [
+						"la pharmacie",
+						"la boulangerie",
+						"la librairie"
+					],
+					"answer": 0,
+					"explanation": "La pharmacie = pharmacy.",
+					"id": "l_sante_doctor_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai rendez-vous ___ le médecin.",
+					"translation": "I have a doctor's appointment.",
+					"answer": [
+						"chez"
+					],
+					"explanation": "Chez le médecin = at the doctor's.",
+					"id": "l_sante_doctor_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: Call a doctor!",
+					"answer": [
+						"Appelez un médecin !"
+					],
+					"explanation": "Appelez un médecin ! = Call a doctor!",
+					"id": "l_sante_doctor_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « emergency »?",
+					"choices": [
+						"l'urgence",
+						"l'ambulance",
+						"la douleur"
+					],
+					"answer": 0,
+					"explanation": "L'urgence = emergency.",
+					"id": "l_sante_doctor_4"
+				}
+			]
+		}
+	]
+}

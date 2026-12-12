@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_famille",
+	"title": "Family and Relationships",
+	"subtopics": [
+		{
+			"id": "immediate",
+			"title": "Immediate family",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « la mère »?",
+					"choices": [
+						"mother",
+						"father",
+						"sister"
+					],
+					"answer": 0,
+					"explanation": "La mère = mother.",
+					"id": "l_famille_immediate_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai deux ___ et une sœur.",
+					"translation": "I have two brothers and one sister.",
+					"answer": [
+						"frères"
+					],
+					"explanation": "Frère → frères in the plural.",
+					"id": "l_famille_immediate_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: daughter.",
+					"answer": [
+						"la fille"
+					],
+					"explanation": "La fille = daughter.",
+					"id": "l_famille_immediate_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « parents »?",
+					"choices": [
+						"les parents",
+						"les enfants",
+						"les grands-parents"
+					],
+					"answer": 0,
+					"explanation": "Les parents = parents.",
+					"id": "l_famille_immediate_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "C'est mon ___.",
+					"translation": "This is my father.",
+					"answer": [
+						"père"
+					],
+					"explanation": "Mon père = my father.",
+					"id": "l_famille_immediate_5"
+				}
+			]
+		},
+		{
+			"id": "extended",
+			"title": "Extended family",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « la grand-mère »?",
+					"choices": [
+						"grandmother",
+						"grandfather",
+						"aunt"
+					],
+					"answer": 0,
+					"explanation": "La grand-mère = grandmother.",
+					"id": "l_famille_extended_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Mon ___ est le frère de mon père.",
+					"translation": "My uncle is my father's brother.",
+					"answer": [
+						"oncle"
+					],
+					"explanation": "Un oncle = an uncle.",
+					"id": "l_famille_extended_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: cousin (female).",
+					"answer": [
+						"la cousine"
+					],
+					"explanation": "La cousine = female cousin.",
+					"id": "l_famille_extended_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « nephew »?",
+					"choices": [
+						"le neveu",
+						"la nièce",
+						"le cousin"
+					],
+					"answer": 0,
+					"explanation": "Le neveu = nephew.",
+					"id": "l_famille_extended_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "La ___ de mon père est ma tante.",
+					"translation": "My father's sister is my aunt.",
+					"answer": [
+						"sœur"
+					],
+					"explanation": "La sœur = sister.",
+					"id": "l_famille_extended_5"
+				}
+			]
+		},
+		{
+			"id": "relationships",
+			"title": "Relationships",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « le mari »?",
+					"choices": [
+						"husband",
+						"wife",
+						"boyfriend"
+					],
+					"answer": 0,
+					"explanation": "Le mari = husband.",
+					"id": "l_famille_relationships_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ma sœur est ___.",
+					"translation": "My sister is married.",
+					"answer": [
+						"mariée"
+					],
+					"explanation": "Mariée = married (feminine).",
+					"id": "l_famille_relationships_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: single.",
+					"answer": [
+						"célibataire"
+					],
+					"explanation": "Célibataire = single.",
+					"id": "l_famille_relationships_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « to get married »?",
+					"choices": [
+						"se marier",
+						"divorcer",
+						"naître"
+					],
+					"answer": 0,
+					"explanation": "Se marier = to get married.",
+					"id": "l_famille_relationships_4"
+				}
+			]
+		}
+	]
+}

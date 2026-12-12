@@ -1,0 +1,621 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_sante",
+	"name": {
+		"en": "Health and the Body",
+		"fr": "La santé et le corps"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_sante",
+	"curriculum": "en_fr",
+	"elements": {
+		"7a9d671208205399af1a82636af7b6a9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"health"
+			],
+			"fr": [
+				"la santé"
+			]
+		},
+		"2284411204365202a4a6dc96f3b66c9c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"body"
+			],
+			"fr": [
+				"le corps"
+			]
+		},
+		"452fd1ea9a2d5daf83d311ddb356870d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"head"
+			],
+			"fr": [
+				"la tête"
+			]
+		},
+		"a3d618812682535e8cfaebb7fc61ddb1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"hair"
+			],
+			"fr": [
+				"les cheveux"
+			]
+		},
+		"429b7915c5455b398d069b588026ea7d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"eye"
+			],
+			"fr": [
+				"l'œil"
+			]
+		},
+		"47f52af8db115ed98fe5fdc20242523b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"ear"
+			],
+			"fr": [
+				"l'oreille"
+			]
+		},
+		"3fce818e72df5760a86f35f357f58171": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"nose"
+			],
+			"fr": [
+				"le nez"
+			]
+		},
+		"ce5e5843ad5d5164b986e30324fc74d6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"mouth"
+			],
+			"fr": [
+				"la bouche"
+			]
+		},
+		"4bc467e79e9255468193782c076d2782": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"tooth"
+			],
+			"fr": [
+				"la dent"
+			]
+		},
+		"b3eb80420582510096a2255545978cec": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"throat"
+			],
+			"fr": [
+				"la gorge"
+			]
+		},
+		"6feb6d98543a5fd2aba4890884d8acdc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"neck"
+			],
+			"fr": [
+				"le cou"
+			]
+		},
+		"1dfe43cc2b7b5413a1ba1158e5b65ad2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"shoulder"
+			],
+			"fr": [
+				"l'épaule"
+			]
+		},
+		"048697ffa79b5116a338e2805506503f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"arm"
+			],
+			"fr": [
+				"le bras"
+			]
+		},
+		"234fa6b0600956bc9617c70ee77b01f9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"hand"
+			],
+			"fr": [
+				"la main"
+			]
+		},
+		"4c43ee3727f15991a067ae8d620384a8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"finger"
+			],
+			"fr": [
+				"le doigt"
+			]
+		},
+		"975ac83f012a50d39ad151a9fdf6ae8f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"chest"
+			],
+			"fr": [
+				"la poitrine"
+			]
+		},
+		"35e5de9606be51cfa81e6462e579f01b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"stomach"
+			],
+			"fr": [
+				"l'estomac"
+			]
+		},
+		"ca1e625a2095562884087a74bc5eb5ed": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"back"
+			],
+			"fr": [
+				"le dos"
+			]
+		},
+		"cdd12c20abb15e4c82c790496dff090b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"leg"
+			],
+			"fr": [
+				"la jambe"
+			]
+		},
+		"c7efe26ec5bf587bb1ecd45528e30617": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"knee"
+			],
+			"fr": [
+				"le genou"
+			]
+		},
+		"278c801e89ce57bcb852c2674451e8ee": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"foot"
+			],
+			"fr": [
+				"le pied"
+			]
+		},
+		"6c8688d146bd5f4888751b1e476c79d2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"heart"
+			],
+			"fr": [
+				"le cœur"
+			]
+		},
+		"697dc2f004365595ba5099fac70f7d21": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"blood"
+			],
+			"fr": [
+				"le sang"
+			]
+		},
+		"63189fc59e7f555996240ee1eba25a70": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"skin"
+			],
+			"fr": [
+				"la peau"
+			]
+		},
+		"d22c76f3ca075ed8b8166ccc5ddc4a94": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have a headache"
+			],
+			"fr": [
+				"J'ai mal à la tête"
+			]
+		},
+		"ddab5c461ee050aaa7de0213a3400a18": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have a stomachache"
+			],
+			"fr": [
+				"J'ai mal au ventre"
+			]
+		},
+		"ca309243dce4519b970272cbb4b5c3e5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have a fever"
+			],
+			"fr": [
+				"J'ai de la fièvre"
+			]
+		},
+		"77795e4da0e158339eb62c02ada03480": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have a cold"
+			],
+			"fr": [
+				"J'ai un rhume"
+			]
+		},
+		"0ca728d10ffb513596c9745265a656c1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have a cough"
+			],
+			"fr": [
+				"J'ai une toux"
+			]
+		},
+		"2446509021cd50a7bd680abfb402a33b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am sick"
+			],
+			"fr": [
+				"Je suis malade"
+			]
+		},
+		"65725987d9bf514fbf6656765323582e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I feel better"
+			],
+			"fr": [
+				"Je me sens mieux"
+			]
+		},
+		"99cf3931f6f0508590e2895431810d44": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"pain"
+			],
+			"fr": [
+				"la douleur"
+			]
+		},
+		"23a6702abae850cca20c8bd9d191cba5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"injury"
+			],
+			"fr": [
+				"la blessure"
+			]
+		},
+		"a7dbfa8df98c5a8ba635aaa91845eaf1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"allergy"
+			],
+			"fr": [
+				"l'allergie"
+			]
+		},
+		"c212bd5453ac577a9099499f3026a087": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It hurts"
+			],
+			"fr": [
+				"Ça fait mal"
+			]
+		},
+		"58f29cd46083598badc90ed38e675767": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"doctor"
+			],
+			"fr": [
+				"le médecin"
+			]
+		},
+		"4ec2d15b4b4f5e33abca0f459beba784": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"nurse"
+			],
+			"fr": [
+				"l'infirmier"
+			]
+		},
+		"d6dc9fdcd5915850b8c9e732a41ede48": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"hospital"
+			],
+			"fr": [
+				"l'hôpital"
+			]
+		},
+		"2a41eddcadeb59e5a89dca5272514e8d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"pharmacy"
+			],
+			"fr": [
+				"la pharmacie"
+			]
+		},
+		"66663e4d75735df292c8e1960c0cd7d4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"medicine"
+			],
+			"fr": [
+				"le médicament"
+			]
+		},
+		"aee2ae1dd6cb5cc691080069bb514509": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"prescription"
+			],
+			"fr": [
+				"l'ordonnance"
+			]
+		},
+		"083b743a6b9e51edb7ed253e22c50ae3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"pill"
+			],
+			"fr": [
+				"la pilule"
+			]
+		},
+		"2de0f9d808b35fb0b312b475a38ebb0c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"appointment"
+			],
+			"fr": [
+				"le rendez-vous"
+			]
+		},
+		"1a15d529a5a958f19f86dc8fbd51703d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"emergency"
+			],
+			"fr": [
+				"l'urgence"
+			]
+		},
+		"a104aa73c38b5a0386469b4dd6c07b94": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"ambulance"
+			],
+			"fr": [
+				"l'ambulance"
+			]
+		},
+		"02a643c31b2b52c894a9d62d913d6f59": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am allergic to peanuts"
+			],
+			"fr": [
+				"Je suis allergique aux cacahuètes"
+			]
+		},
+		"7c1d712f121754a8996206e13409869f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Call a doctor!"
+			],
+			"fr": [
+				"Appelez un médecin !"
+			]
+		},
+		"5421f8fb48325eb680dd8b5c9ba13264": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I need help"
+			],
+			"fr": [
+				"J'ai besoin d'aide"
+			]
+		},
+		"1ad64fb644b85276bf8a892c462f2d16": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is urgent"
+			],
+			"fr": [
+				"C'est urgent"
+			]
+		},
+		"73f5dc5c876f5b4891b0e1fbe70a1a84": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to rest"
+			],
+			"fr": [
+				"se reposer"
+			]
+		},
+		"04c27b4e3ff75fb7a12e6ef8f8cfb1e8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to heal"
+			],
+			"fr": [
+				"guérir"
+			]
+		},
+		"a3ccb9d4885b56c794f829d78f0e473a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"healthy"
+			],
+			"fr": [
+				"en bonne santé"
+			]
+		},
+		"a3f2a96343cb5d6088bc268596ba7c6e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have a doctor's appointment"
+			],
+			"fr": [
+				"J'ai rendez-vous chez le médecin"
+			]
+		},
+		"4b8130cc585859a0880b26ee08eaaa8b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I need this medicine"
+			],
+			"fr": [
+				"J'ai besoin de ce médicament"
+			]
+		},
+		"70351aea26f256d5bd3fc1699b0b3940": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have a sore throat and a fever"
+			],
+			"fr": [
+				"J'ai mal à la gorge et de la fièvre"
+			]
+		}
+	}
+}

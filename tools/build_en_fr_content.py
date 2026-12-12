@@ -25,10 +25,12 @@ try:
     from en_fr_phase3_lessons import EXTRA_LESSONS
     from en_fr_phase4_lessons import EXTRA_LESSONS as EXTRA_LESSONS_2
     from en_fr_phase5_lessons import EXTRA_LESSONS as EXTRA_LESSONS_3
+    from en_fr_phase6_lessons import EXTRA_LESSONS as EXTRA_LESSONS_4
 except ModuleNotFoundError:  # when run as ``python -m tools.build_en_fr_content``
     from tools.en_fr_phase3_lessons import EXTRA_LESSONS
     from tools.en_fr_phase4_lessons import EXTRA_LESSONS as EXTRA_LESSONS_2
     from tools.en_fr_phase5_lessons import EXTRA_LESSONS as EXTRA_LESSONS_3
+    from tools.en_fr_phase6_lessons import EXTRA_LESSONS as EXTRA_LESSONS_4
 
 ROOT = Path(__file__).resolve().parents[1]
 COURSES_DIR = ROOT / "data" / "cours" / "en_fr"
@@ -1421,7 +1423,7 @@ LESSONS = [
             ("don't get up! (tu)", "Ne te lève pas !"),
         ],
     },
-] + EXTRA_LESSONS + EXTRA_LESSONS_2 + EXTRA_LESSONS_3
+] + EXTRA_LESSONS + EXTRA_LESSONS_2 + EXTRA_LESSONS_3 + EXTRA_LESSONS_4
 
 
 UNITS = [
@@ -1572,6 +1574,40 @@ UNITS = [
         "description": "The gerund with en + -ant and the present participle.",
         "lessons": [
             "l_gerondif_participe",
+        ],
+    },
+    {
+        "id": "u15_vie_quotidienne",
+        "title": "Daily Life",
+        "description": "Food, meals, restaurants, shopping, clothes, sizes, colors, and payment.",
+        "lessons": [
+            "l_nourriture",
+            "l_achats",
+        ],
+    },
+    {
+        "id": "u16_voyages",
+        "title": "Travel",
+        "description": "Transport, tickets, hotels, and asking for directions.",
+        "lessons": [
+            "l_voyages",
+        ],
+    },
+    {
+        "id": "u17_travail_famille",
+        "title": "Work and Family",
+        "description": "Jobs, the workplace, job searches, family members, and relationships.",
+        "lessons": [
+            "l_travail",
+            "l_famille",
+        ],
+    },
+    {
+        "id": "u18_sante",
+        "title": "Health",
+        "description": "Body parts, symptoms, doctor visits, pharmacy vocabulary, and emergencies.",
+        "lessons": [
+            "l_sante",
         ],
     },
 ]

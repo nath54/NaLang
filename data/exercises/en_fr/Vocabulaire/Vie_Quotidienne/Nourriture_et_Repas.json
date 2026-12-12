@@ -1,0 +1,162 @@
+{
+	"schema": 1,
+	"lesson": "l_nourriture",
+	"title": "Food and Meals",
+	"subtopics": [
+		{
+			"id": "meals",
+			"title": "Meals",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « le petit-déjeuner »?",
+					"choices": [
+						"breakfast",
+						"lunch",
+						"dinner"
+					],
+					"answer": 0,
+					"explanation": "Le petit-déjeuner = breakfast.",
+					"id": "l_nourriture_meals_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Le ___ est le repas du midi.",
+					"translation": "Lunch is the midday meal.",
+					"answer": [
+						"déjeuner"
+					],
+					"explanation": "Le déjeuner is the midday meal.",
+					"id": "l_nourriture_meals_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: dinner.",
+					"answer": [
+						"le dîner"
+					],
+					"explanation": "Le dîner = dinner.",
+					"id": "l_nourriture_meals_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is an afternoon snack?",
+					"choices": [
+						"le goûter",
+						"le dîner",
+						"le petit-déjeuner"
+					],
+					"answer": 0,
+					"explanation": "Le goûter is the afternoon snack.",
+					"id": "l_nourriture_meals_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous ___ à huit heures.",
+					"translation": "We have dinner at eight o'clock.",
+					"answer": [
+						"dînons"
+					],
+					"explanation": "dîner → nous dînons.",
+					"id": "l_nourriture_meals_5"
+				}
+			]
+		},
+		{
+			"id": "foods",
+			"title": "Foods and drinks",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which word means « cheese »?",
+					"choices": [
+						"le fromage",
+						"le pain",
+						"le beurre"
+					],
+					"answer": 0,
+					"explanation": "Le fromage = cheese.",
+					"id": "l_nourriture_foods_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je voudrais ___ pain.",
+					"translation": "I would like some bread.",
+					"answer": [
+						"du"
+					],
+					"explanation": "The partitive article du is used with masculine pain.",
+					"id": "l_nourriture_foods_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: vegetables.",
+					"answer": [
+						"les légumes"
+					],
+					"explanation": "Les légumes = vegetables.",
+					"id": "l_nourriture_foods_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is a fruit?",
+					"choices": [
+						"une pomme",
+						"une carotte",
+						"une tomate"
+					],
+					"answer": 0,
+					"explanation": "Une pomme = an apple.",
+					"id": "l_nourriture_foods_4"
+				}
+			]
+		},
+		{
+			"id": "restaurant",
+			"title": "At the restaurant",
+			"exercises": [
+				{
+					"type": "cloze",
+					"prompt": "L'___, s'il vous plaît.",
+					"translation": "The bill, please.",
+					"answer": [
+						"addition"
+					],
+					"explanation": "L'addition = the bill.",
+					"id": "l_nourriture_restaurant_1"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I am hungry.",
+					"answer": [
+						"J'ai faim"
+					],
+					"explanation": "J'ai faim = I am hungry.",
+					"id": "l_nourriture_restaurant_2"
+				},
+				{
+					"type": "mcq",
+					"prompt": "How do you say « I would like »?",
+					"choices": [
+						"Je voudrais",
+						"Je veux",
+						"J'aime"
+					],
+					"answer": 0,
+					"explanation": "Je voudrais is the polite form.",
+					"id": "l_nourriture_restaurant_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "un kilo ___ pommes",
+					"translation": "a kilo of apples.",
+					"answer": [
+						"de"
+					],
+					"explanation": "Quantities use de: un kilo de pommes.",
+					"id": "l_nourriture_restaurant_4"
+				}
+			]
+		}
+	]
+}

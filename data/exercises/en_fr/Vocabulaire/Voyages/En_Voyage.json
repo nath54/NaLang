@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_voyages",
+	"title": "Travel and Transport",
+	"subtopics": [
+		{
+			"id": "transport",
+			"title": "Transport",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which means « train »?",
+					"choices": [
+						"le train",
+						"le bus",
+						"l'avion"
+					],
+					"answer": 0,
+					"explanation": "Le train = train.",
+					"id": "l_voyages_transport_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je voyage ___ train.",
+					"translation": "I travel by train.",
+					"answer": [
+						"en"
+					],
+					"explanation": "Use en for transport: en train.",
+					"id": "l_voyages_transport_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: plane.",
+					"answer": [
+						"l'avion"
+					],
+					"explanation": "L'avion = plane.",
+					"id": "l_voyages_transport_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which transport is underground?",
+					"choices": [
+						"le métro",
+						"le vélo",
+						"le bateau"
+					],
+					"answer": 0,
+					"explanation": "Le métro runs underground in many cities.",
+					"id": "l_voyages_transport_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous prenons ___ taxi.",
+					"translation": "We take a taxi.",
+					"answer": [
+						"un"
+					],
+					"explanation": "Prendre un taxi.",
+					"id": "l_voyages_transport_5"
+				}
+			]
+		},
+		{
+			"id": "tickets",
+			"title": "Tickets and hotels",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « un billet aller-retour »?",
+					"choices": [
+						"a return ticket",
+						"a one-way ticket",
+						"a platform"
+					],
+					"answer": 0,
+					"explanation": "Aller-retour = return ticket.",
+					"id": "l_voyages_tickets_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Un billet pour Lyon, s'il vous ___.",
+					"translation": "A ticket to Lyon, please.",
+					"answer": [
+						"plaît"
+					],
+					"explanation": "S'il vous plaît = please.",
+					"id": "l_voyages_tickets_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: platform.",
+					"answer": [
+						"le quai"
+					],
+					"explanation": "Le quai = platform.",
+					"id": "l_voyages_tickets_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Where do you catch a train?",
+					"choices": [
+						"la gare",
+						"l'aéroport",
+						"le quai"
+					],
+					"answer": 0,
+					"explanation": "La gare = train station.",
+					"id": "l_voyages_tickets_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai une ___ au nom de Martin.",
+					"translation": "I have a reservation under the name Martin.",
+					"answer": [
+						"réservation"
+					],
+					"explanation": "Une réservation = a reservation.",
+					"id": "l_voyages_tickets_5"
+				}
+			]
+		},
+		{
+			"id": "directions",
+			"title": "Directions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « à gauche » mean?",
+					"choices": [
+						"left",
+						"right",
+						"straight ahead"
+					],
+					"answer": 0,
+					"explanation": "À gauche = left.",
+					"id": "l_voyages_directions_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Tournez ___ droite.",
+					"translation": "Turn right.",
+					"answer": [
+						"à"
+					],
+					"explanation": "Tourner à droite = turn right.",
+					"id": "l_voyages_directions_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: straight ahead.",
+					"answer": [
+						"tout droit"
+					],
+					"explanation": "Tout droit = straight ahead.",
+					"id": "l_voyages_directions_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "How do you ask « Where is the station? »",
+					"choices": [
+						"Où est la gare ?",
+						"Comment est la gare ?",
+						"Quand est la gare ?"
+					],
+					"answer": 0,
+					"explanation": "Où est... ? = Where is...?",
+					"id": "l_voyages_directions_4"
+				}
+			]
+		}
+	]
+}

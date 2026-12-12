@@ -1,0 +1,555 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_famille",
+	"name": {
+		"en": "Family and Relationships",
+		"fr": "La famille et les relations"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_famille",
+	"curriculum": "en_fr",
+	"elements": {
+		"6249535b6d3d537ba21152ff418355e3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"family"
+			],
+			"fr": [
+				"la famille"
+			]
+		},
+		"ab277e0932205bdfa27595d46fdcd907": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"parents"
+			],
+			"fr": [
+				"les parents"
+			]
+		},
+		"f8cc6d3908b952ea9fa815a813dc336e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"mother"
+			],
+			"fr": [
+				"la mère"
+			]
+		},
+		"650425decd235172b441faca94c4015c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"father"
+			],
+			"fr": [
+				"le père"
+			]
+		},
+		"64515aac309557a5857fb0d7c936c89d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"mom"
+			],
+			"fr": [
+				"maman"
+			]
+		},
+		"5dcb94d4a36e55c8b286143d6ae114a5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"dad"
+			],
+			"fr": [
+				"papa"
+			]
+		},
+		"68fee651f8935523bbc88319612d4949": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"son"
+			],
+			"fr": [
+				"le fils"
+			]
+		},
+		"612b7cd14c575d54889b0a579c5694dd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"daughter"
+			],
+			"fr": [
+				"la fille"
+			]
+		},
+		"139ff0a893795dd7ac98f83d03c72e3b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"brother"
+			],
+			"fr": [
+				"le frère"
+			]
+		},
+		"d6cac2716d2f518c8efe1f79a70a546c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"sister"
+			],
+			"fr": [
+				"la sœur"
+			]
+		},
+		"8498f38f668d5ff9b3f56dee055546d5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"child"
+			],
+			"fr": [
+				"l'enfant"
+			]
+		},
+		"f1ace05178e25e53832b28cb43c0ee49": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"baby"
+			],
+			"fr": [
+				"le bébé"
+			]
+		},
+		"caf71820723155b7b25a298ab5d991d2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"grandmother"
+			],
+			"fr": [
+				"la grand-mère"
+			]
+		},
+		"00c2c47626f55e7fb532e64c9ed62ad4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"grandfather"
+			],
+			"fr": [
+				"le grand-père"
+			]
+		},
+		"deb0f5021519570e9fe0cc0b42f2b8b7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"grandson"
+			],
+			"fr": [
+				"le petit-fils"
+			]
+		},
+		"7276d898abac5bdb93cbe493470f9cc1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"granddaughter"
+			],
+			"fr": [
+				"la petite-fille"
+			]
+		},
+		"4bcdeffe538b5863817010953cce6ef7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"uncle"
+			],
+			"fr": [
+				"l'oncle"
+			]
+		},
+		"bd57e3b27e62565783ce2730984ca98a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"aunt"
+			],
+			"fr": [
+				"la tante"
+			]
+		},
+		"9ea266925d125fc5b902bea5e0d687dd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"male cousin"
+			],
+			"fr": [
+				"le cousin"
+			]
+		},
+		"48bab7a8f6c15fa186f975bb49f2c9e4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"female cousin"
+			],
+			"fr": [
+				"la cousine"
+			]
+		},
+		"1098e94b5d665a66a7484b464f636de9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"nephew"
+			],
+			"fr": [
+				"le neveu"
+			]
+		},
+		"a0275d1306bd5385a0f7def1bd4457fc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"niece"
+			],
+			"fr": [
+				"la nièce"
+			]
+		},
+		"32e5b46d1a2e59a28a2fe6a3b5d2f7bb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"parents-in-law"
+			],
+			"fr": [
+				"les beaux-parents"
+			]
+		},
+		"c672d0d73227562c94b891fa209b2a4a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"mother-in-law"
+			],
+			"fr": [
+				"la belle-mère"
+			]
+		},
+		"6da40341d92455b8ae1f1118ae363744": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"father-in-law"
+			],
+			"fr": [
+				"le beau-père"
+			]
+		},
+		"c4510269276653a8ae15486946be22d5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"brother-in-law"
+			],
+			"fr": [
+				"le beau-frère"
+			]
+		},
+		"038c66425c2d524ab8f71f279406a8f1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"sister-in-law"
+			],
+			"fr": [
+				"la belle-sœur"
+			]
+		},
+		"a7164b54c913536ebbf2d30945dfd905": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"husband"
+			],
+			"fr": [
+				"le mari"
+			]
+		},
+		"cc6a1a777bb05cfebc389135534ec165": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"wife"
+			],
+			"fr": [
+				"la femme"
+			]
+		},
+		"0a12c812cc1055819a73888d740a695d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"boyfriend"
+			],
+			"fr": [
+				"le petit ami"
+			]
+		},
+		"d2ca026ce7585a719c435c0be868225a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"girlfriend"
+			],
+			"fr": [
+				"la petite amie"
+			]
+		},
+		"a56f019d0cde536abe4000623c2274c0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"friend"
+			],
+			"fr": [
+				"l'ami"
+			]
+		},
+		"0f1e4863995c5ef995b1b9d67e35561c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"best friend"
+			],
+			"fr": [
+				"le meilleur ami"
+			]
+		},
+		"b93db3fc12ef58e6ad457ac1ff97831e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"single"
+			],
+			"fr": [
+				"célibataire"
+			]
+		},
+		"0aa01946b9da5e2194b89a44d0a660d5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"married"
+			],
+			"fr": [
+				"marié"
+			]
+		},
+		"54c55e8b4cfc5e839ce9a9baaf3fd950": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"divorced"
+			],
+			"fr": [
+				"divorcé"
+			]
+		},
+		"80c9e8d7812c571b9cd3dbbebba225fe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"engaged"
+			],
+			"fr": [
+				"fiancé"
+			]
+		},
+		"d9df8177de3e5d228e85d6e13843ff43": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"widowed"
+			],
+			"fr": [
+				"veuf"
+			]
+		},
+		"3c4d49841abe5d18b108ca4a34e0ff46": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to get married"
+			],
+			"fr": [
+				"se marier"
+			]
+		},
+		"9d7d165793385b779cc578e62090247c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to divorce"
+			],
+			"fr": [
+				"divorcer"
+			]
+		},
+		"3e408fb7a99e5ba1aa82657628f37c41": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to be born"
+			],
+			"fr": [
+				"naître"
+			]
+		},
+		"ab6efe142e0a515b9322d82bd5e8d4ec": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to grow up"
+			],
+			"fr": [
+				"grandir"
+			]
+		},
+		"27a8ded6e2395522a42ac383f78f7e81": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have two brothers and one sister"
+			],
+			"fr": [
+				"J'ai deux frères et une sœur"
+			]
+		},
+		"9e3ac554e83150749ff3d32ebebb015f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"This is my mother"
+			],
+			"fr": [
+				"C'est ma mère"
+			]
+		},
+		"8f13133ca5e450e292aabdbf3adcd28a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"My sister is married"
+			],
+			"fr": [
+				"Ma sœur est mariée"
+			]
+		},
+		"2255b466cae4566a835676cd66b29791": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"My parents live in Paris"
+			],
+			"fr": [
+				"Mes parents habitent à Paris"
+			]
+		},
+		"87d25b505a0b58fe900ce5e330dc2ffa": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He has two children"
+			],
+			"fr": [
+				"Il a deux enfants"
+			]
+		},
+		"b77597e36c845db7b2fdae8c820e0c87": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We are a family of four"
+			],
+			"fr": [
+				"Nous sommes une famille de quatre personnes"
+			]
+		},
+		"ef372688786f52408bfb2af3c4545029": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is my brother's daughter"
+			],
+			"fr": [
+				"Elle est la fille de mon frère"
+			]
+		}
+	}
+}

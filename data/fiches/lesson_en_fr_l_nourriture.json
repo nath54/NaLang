@@ -1,0 +1,588 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_nourriture",
+	"name": {
+		"en": "Food and Meals",
+		"fr": "La nourriture et les repas"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_nourriture",
+	"curriculum": "en_fr",
+	"elements": {
+		"bd7416ec2090595a823ab705374b9214": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"breakfast"
+			],
+			"fr": [
+				"le petit-déjeuner"
+			]
+		},
+		"d1ac15926bef52068c3e271c8c3122ba": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"lunch"
+			],
+			"fr": [
+				"le déjeuner"
+			]
+		},
+		"e1429ca024d057dd9314eabcf8adde99": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"dinner"
+			],
+			"fr": [
+				"le dîner"
+			]
+		},
+		"335aee022ce85485a4f0532bd00c7b3b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"afternoon snack"
+			],
+			"fr": [
+				"le goûter"
+			]
+		},
+		"881493442bb1581294393e0fcf2c76a7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"aperitif"
+			],
+			"fr": [
+				"l'apéritif"
+			]
+		},
+		"337b9dfcf1475cd39de7483d12669dd1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"bread"
+			],
+			"fr": [
+				"le pain"
+			]
+		},
+		"98b22712129e5d9282809981914e27be": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"cheese"
+			],
+			"fr": [
+				"le fromage"
+			]
+		},
+		"e50c5a8f787a57859bf34f8ffc20aaf5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"butter"
+			],
+			"fr": [
+				"le beurre"
+			]
+		},
+		"9edd04fd02405e51bbd7124ab29fb0e6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"egg"
+			],
+			"fr": [
+				"un œuf"
+			]
+		},
+		"753019c63463585bb0ada06831f1f4fe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"meat"
+			],
+			"fr": [
+				"la viande"
+			]
+		},
+		"930b677aa18c5be7b24c946be2aceb5d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"chicken"
+			],
+			"fr": [
+				"le poulet"
+			]
+		},
+		"2b7c6d6c180150c6910d5d13aaf37d2b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"fish"
+			],
+			"fr": [
+				"le poisson"
+			]
+		},
+		"ed76f9f7b1c554d2ae716f85cd72bf48": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"vegetables"
+			],
+			"fr": [
+				"les légumes"
+			]
+		},
+		"3fb99774821054fcbc807ecc7a19a204": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"fruit"
+			],
+			"fr": [
+				"les fruits"
+			]
+		},
+		"90188b7f1ce15889b363fe69652901aa": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"rice"
+			],
+			"fr": [
+				"le riz"
+			]
+		},
+		"dc1a5bbe8a195a6d9694fae8f85cf644": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"pasta"
+			],
+			"fr": [
+				"les pâtes"
+			]
+		},
+		"a80f10fa5a195741a75bed5b29af437b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"apple"
+			],
+			"fr": [
+				"une pomme"
+			]
+		},
+		"0d6a494789195e999b286da66d67dbc0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"banana"
+			],
+			"fr": [
+				"une banane"
+			]
+		},
+		"553f5003a7165ae2b8d014b361bc7370": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"orange"
+			],
+			"fr": [
+				"une orange"
+			]
+		},
+		"35fbe084b1025e18b1690ba1a0832a00": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"strawberry"
+			],
+			"fr": [
+				"une fraise"
+			]
+		},
+		"e8f2640c29d75932b281ae0f860aaf70": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"potato"
+			],
+			"fr": [
+				"une pomme de terre"
+			]
+		},
+		"b2eeb9d062dc5d0f8734470bae954791": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"tomato"
+			],
+			"fr": [
+				"une tomate"
+			]
+		},
+		"694ebc70c91e5c84afe05dc50cce3667": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"carrot"
+			],
+			"fr": [
+				"une carotte"
+			]
+		},
+		"eca4279953415fcb8568cba6dd7dead8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"salad"
+			],
+			"fr": [
+				"une salade"
+			]
+		},
+		"1815218627f8529199aba7cda7d330b5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"soup"
+			],
+			"fr": [
+				"la soupe"
+			]
+		},
+		"f23f37b6ee1151a28f22536b5bc094af": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"dessert"
+			],
+			"fr": [
+				"le dessert"
+			]
+		},
+		"e6e052c8664a52788cb99aba7dbf0fe4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"cake"
+			],
+			"fr": [
+				"le gâteau"
+			]
+		},
+		"9a9dbf2edc5e54989087748daa9a34a6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"ice cream"
+			],
+			"fr": [
+				"la glace"
+			]
+		},
+		"b6d6818f73cb5a8fae2b15c4d17cdbcd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"water"
+			],
+			"fr": [
+				"l'eau"
+			]
+		},
+		"0be0fc5a7ff65475b879aadd147dd4f5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"milk"
+			],
+			"fr": [
+				"le lait"
+			]
+		},
+		"67d2ce262fd9581bb728cfde0d4308cb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"coffee"
+			],
+			"fr": [
+				"le café"
+			]
+		},
+		"4007b900d93150849b71b081afa3746a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"tea"
+			],
+			"fr": [
+				"le thé"
+			]
+		},
+		"03776f5f0ea154a0925f2ca6bda2f247": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"juice"
+			],
+			"fr": [
+				"le jus"
+			]
+		},
+		"378dc4dc142e5827b8470a5c0e60b38f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"wine"
+			],
+			"fr": [
+				"le vin"
+			]
+		},
+		"83151ee959d457079bf5b9c1d4df901c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"beer"
+			],
+			"fr": [
+				"la bière"
+			]
+		},
+		"f96e3fbdfa705f638a65ac504c19bfae": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a table for two"
+			],
+			"fr": [
+				"une table pour deux"
+			]
+		},
+		"afa0e3e9c6035f148fd3f65b77dd9d06": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the menu"
+			],
+			"fr": [
+				"le menu"
+			]
+		},
+		"6c69a559f1fa597facc7211869144979": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the bill"
+			],
+			"fr": [
+				"l'addition"
+			]
+		},
+		"6f4061b081245f7c8f7d96eaead3f068": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I would like..."
+			],
+			"fr": [
+				"Je voudrais..."
+			]
+		},
+		"c159726076ec5b85bf25f5489eaf04fb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"What do you recommend?"
+			],
+			"fr": [
+				"Qu'est-ce que vous recommandez ?"
+			]
+		},
+		"de816737fc485a3f8b41c070b2250390": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It's delicious!"
+			],
+			"fr": [
+				"C'est délicieux !"
+			]
+		},
+		"5bb4ee9e2bf353899e91c525665e42b0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am vegetarian"
+			],
+			"fr": [
+				"Je suis végétarien"
+			]
+		},
+		"baebe38bc5845c61be36662d3813e322": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am allergic to..."
+			],
+			"fr": [
+				"Je suis allergique à..."
+			]
+		},
+		"6a3b9418229d52269f45ed9f20cdb576": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a kilo of"
+			],
+			"fr": [
+				"un kilo de"
+			]
+		},
+		"c83ecda8736f5a0f8db66c4473e7ad3f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a bottle of"
+			],
+			"fr": [
+				"une bouteille de"
+			]
+		},
+		"0f6d0dc6a736566db9fc7a961c706498": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a glass of"
+			],
+			"fr": [
+				"un verre de"
+			]
+		},
+		"93548c7d5aa35b40b2d01dbf85064e3e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a cup of"
+			],
+			"fr": [
+				"une tasse de"
+			]
+		},
+		"2c2a1df37dca5677b2e6db8db74078e8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a piece of"
+			],
+			"fr": [
+				"un morceau de"
+			]
+		},
+		"f12e61162792525984b9cb48911c7651": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a packet of"
+			],
+			"fr": [
+				"un paquet de"
+			]
+		},
+		"bf86c5cc3e3156cdafd4e457c737dae1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a box or can of"
+			],
+			"fr": [
+				"une boîte de"
+			]
+		},
+		"c2e0a8981d6e5dbeaec0c2a11341a230": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am hungry"
+			],
+			"fr": [
+				"J'ai faim"
+			]
+		},
+		"4c1ddf9beddc5e7db72e1ded7c63d21b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am thirsty"
+			],
+			"fr": [
+				"J'ai soif"
+			]
+		}
+	}
+}

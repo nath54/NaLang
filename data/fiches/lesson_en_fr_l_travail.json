@@ -1,0 +1,588 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_travail",
+	"name": {
+		"en": "Work and Jobs",
+		"fr": "Le travail et les métiers"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_travail",
+	"curriculum": "en_fr",
+	"elements": {
+		"36dd01c922365d8e9ad8c5d3d99b1a8a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"teacher"
+			],
+			"fr": [
+				"un professeur"
+			]
+		},
+		"406d47f1bcbb52658bfe828015d72ba3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"doctor"
+			],
+			"fr": [
+				"un médecin"
+			]
+		},
+		"57765c851b73591ab081b50b371d6553": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"nurse"
+			],
+			"fr": [
+				"un infirmier"
+			]
+		},
+		"0159ff0bfe5b5224934139afd776b3fe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"engineer"
+			],
+			"fr": [
+				"un ingénieur"
+			]
+		},
+		"e3008bf8cca8599dbd166df95f27b921": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"lawyer"
+			],
+			"fr": [
+				"un avocat"
+			]
+		},
+		"e63ea10a456151c89d09f6ff2f649dda": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"accountant"
+			],
+			"fr": [
+				"un comptable"
+			]
+		},
+		"0a909b39a8cb52878ad241f97b390714": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"salesperson"
+			],
+			"fr": [
+				"un vendeur"
+			]
+		},
+		"56d86b379deb561b95f1b9f8e53ec35d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"cook"
+			],
+			"fr": [
+				"un cuisinier"
+			]
+		},
+		"c30cd8615f4e5ee9bb541e6a293d5298": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"waiter"
+			],
+			"fr": [
+				"un serveur"
+			]
+		},
+		"5b7559ec3ebc5941af8e552387fc42f1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"police officer"
+			],
+			"fr": [
+				"un policier"
+			]
+		},
+		"51a037d2056352d19b5d57a97f3e0bd8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"firefighter"
+			],
+			"fr": [
+				"un pompier"
+			]
+		},
+		"03bfd6da2a1f50f888052fd435f6e5d8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"farmer"
+			],
+			"fr": [
+				"un agriculteur"
+			]
+		},
+		"b9d91891465c532cb607323730d2c5e6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"work"
+			],
+			"fr": [
+				"le travail"
+			]
+		},
+		"11d61b8be0125ad68d972ec180773c15": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a job"
+			],
+			"fr": [
+				"un emploi"
+			]
+		},
+		"6623e12215255f7683fccd1c41af2a65": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"office"
+			],
+			"fr": [
+				"le bureau"
+			]
+		},
+		"31dfd9a0042e5643b4775472e520b982": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"company"
+			],
+			"fr": [
+				"l'entreprise"
+			]
+		},
+		"a858483a24f05e3684d51ab494b880fb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"boss"
+			],
+			"fr": [
+				"le patron"
+			]
+		},
+		"ee5889aa35da5de29f9c91c821d189eb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"colleague"
+			],
+			"fr": [
+				"le collègue"
+			]
+		},
+		"a1e621c3186256d680caf853d6decb20": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"employee"
+			],
+			"fr": [
+				"l'employé"
+			]
+		},
+		"341a11ce611552fd964496c21e8f1404": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"employer"
+			],
+			"fr": [
+				"l'employeur"
+			]
+		},
+		"a3ca0edbde895d0fb8075a9d1d33247a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"meeting"
+			],
+			"fr": [
+				"la réunion"
+			]
+		},
+		"ddf64629c86c53d3944c15524c1fa593": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"appointment"
+			],
+			"fr": [
+				"le rendez-vous"
+			]
+		},
+		"c119799ce5c75177a4658d26490fa7b3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"schedule"
+			],
+			"fr": [
+				"l'emploi du temps"
+			]
+		},
+		"067d8d3cbfa359eaacd6b1094041766c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"deadline"
+			],
+			"fr": [
+				"la date limite"
+			]
+		},
+		"c55f0be283fa5d4e897b2099c3147e8c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"salary"
+			],
+			"fr": [
+				"le salaire"
+			]
+		},
+		"3469f4d33aca5814af0929ac56d43693": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"contract"
+			],
+			"fr": [
+				"le contrat"
+			]
+		},
+		"2752df9e3d1d5842b6508bbe9386c151": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"vacation"
+			],
+			"fr": [
+				"les vacances"
+			]
+		},
+		"c208cd4dd2f95620a2668334c7d0eaa3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"sick leave"
+			],
+			"fr": [
+				"le congé maladie"
+			]
+		},
+		"fc31c2dd6eb658018d2535fba3465dc4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"full-time"
+			],
+			"fr": [
+				"à temps plein"
+			]
+		},
+		"973044a23764592e81b97f522bf74481": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"part-time"
+			],
+			"fr": [
+				"à temps partiel"
+			]
+		},
+		"e24a2f7dff2b5a488f11582138300f82": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"overtime"
+			],
+			"fr": [
+				"les heures supplémentaires"
+			]
+		},
+		"b9488e0cd6ef5abb97d1537cf2f875dd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to work"
+			],
+			"fr": [
+				"travailler"
+			]
+		},
+		"b91bc4b41ed95635ad4746bdea807c3d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to hire"
+			],
+			"fr": [
+				"embaucher"
+			]
+		},
+		"b6ddaef408815db190b5c26848a578df": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to fire or lay off"
+			],
+			"fr": [
+				"licencier"
+			]
+		},
+		"4a060d8e47395549a4baa8a439af8c51": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to resign"
+			],
+			"fr": [
+				"démissionner"
+			]
+		},
+		"c8a030804c675948b7b53590778d9855": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to apply"
+			],
+			"fr": [
+				"postuler"
+			]
+		},
+		"708beac09b1e5ec1a727e2bfc05b5fda": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"application"
+			],
+			"fr": [
+				"une candidature"
+			]
+		},
+		"48c7c2c2a1e5585eaa5192a6d402b0dd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"resume"
+			],
+			"fr": [
+				"un CV"
+			]
+		},
+		"9ed0f9963e675b50b840fd1f165b1e91": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"interview"
+			],
+			"fr": [
+				"un entretien"
+			]
+		},
+		"e4c561e25ae35141823c5269d35ffca4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"experience"
+			],
+			"fr": [
+				"l'expérience"
+			]
+		},
+		"50655edddc205b268f8275580bf52cd0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"skills"
+			],
+			"fr": [
+				"les compétences"
+			]
+		},
+		"e27d9ff20e9e5a65a2b06b33f6fed475": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"training"
+			],
+			"fr": [
+				"la formation"
+			]
+		},
+		"512b66790b025d268d29747f32aa1e29": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"promotion"
+			],
+			"fr": [
+				"la promotion"
+			]
+		},
+		"5f3a9db751115c08b492c6c2b61ee00d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"unemployment"
+			],
+			"fr": [
+				"le chômage"
+			]
+		},
+		"4102a9a8b9115cb9b5883db64b228353": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I work as a teacher"
+			],
+			"fr": [
+				"Je travaille comme professeur"
+			]
+		},
+		"03a1cae58ff657a7911cfb8e15b59b7b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is a doctor at the hospital"
+			],
+			"fr": [
+				"Elle est médecin à l'hôpital"
+			]
+		},
+		"3a0ae405be345ab3ab543dd3e209e4bf": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I work in a French company"
+			],
+			"fr": [
+				"Je travaille dans une entreprise française"
+			]
+		},
+		"a12fe001a5b45becbf2fd058e32177fd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He applied for a salesperson position"
+			],
+			"fr": [
+				"Il a postulé pour un poste de vendeur"
+			]
+		},
+		"fc0003b6454c5abcb607407182bd451a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am looking for a job"
+			],
+			"fr": [
+				"Je cherche un emploi"
+			]
+		},
+		"fae31d8699ff53fa9597b0abacaba265": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have an interview tomorrow"
+			],
+			"fr": [
+				"J'ai un entretien demain"
+			]
+		},
+		"85cf58c2be635389ac8621aa5ce4d20d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have a meeting at ten o'clock"
+			],
+			"fr": [
+				"J'ai une réunion à dix heures"
+			]
+		},
+		"b290857223875cab8a636ac044fada71": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am on vacation this week"
+			],
+			"fr": [
+				"Je suis en vacances cette semaine"
+			]
+		}
+	}
+}

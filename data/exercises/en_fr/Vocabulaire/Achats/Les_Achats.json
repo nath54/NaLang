@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_achats",
+	"title": "Shopping and Clothes",
+	"subtopics": [
+		{
+			"id": "shops",
+			"title": "Shops",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « la boulangerie »?",
+					"choices": [
+						"bakery",
+						"butcher shop",
+						"bookstore"
+					],
+					"answer": 0,
+					"explanation": "La boulangerie = bakery.",
+					"id": "l_achats_shops_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je vais ___ marché.",
+					"translation": "I go to the market.",
+					"answer": [
+						"au"
+					],
+					"explanation": "Aller au marché = to go to the market.",
+					"id": "l_achats_shops_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: supermarket.",
+					"answer": [
+						"le supermarché"
+					],
+					"explanation": "Le supermarché = supermarket.",
+					"id": "l_achats_shops_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which shop sells clothes?",
+					"choices": [
+						"le magasin de vêtements",
+						"la librairie",
+						"la boucherie"
+					],
+					"answer": 0,
+					"explanation": "Le magasin de vêtements = clothing store.",
+					"id": "l_achats_shops_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "La pharmacie est ___ côté de la boulangerie.",
+					"translation": "The pharmacy is next to the bakery.",
+					"answer": [
+						"à"
+					],
+					"explanation": "À côté de = next to.",
+					"id": "l_achats_shops_5"
+				}
+			]
+		},
+		{
+			"id": "clothes",
+			"title": "Clothes, sizes, and colors",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « une robe »?",
+					"choices": [
+						"dress",
+						"skirt",
+						"coat"
+					],
+					"answer": 0,
+					"explanation": "Une robe = dress.",
+					"id": "l_achats_clothes_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "une chemise ___",
+					"translation": "a white shirt.",
+					"answer": [
+						"blanche"
+					],
+					"explanation": "Blanche is the feminine form of blanc.",
+					"id": "l_achats_clothes_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: shoes.",
+					"answer": [
+						"les chaussures"
+					],
+					"explanation": "Les chaussures = shoes.",
+					"id": "l_achats_clothes_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which color is « vert »?",
+					"choices": [
+						"green",
+						"blue",
+						"yellow"
+					],
+					"answer": 0,
+					"explanation": "Vert = green.",
+					"id": "l_achats_clothes_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "un pantalon ___",
+					"translation": "black pants.",
+					"answer": [
+						"noir"
+					],
+					"explanation": "Noir = black (masculine).",
+					"id": "l_achats_clothes_5"
+				}
+			]
+		},
+		{
+			"id": "payment",
+			"title": "Shopping phrases and payment",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "How do you ask the price?",
+					"choices": [
+						"Combien ça coûte ?",
+						"Où est la caisse ?",
+						"Quelle taille ?"
+					],
+					"answer": 0,
+					"explanation": "Combien ça coûte ? = How much does it cost?",
+					"id": "l_achats_payment_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je voudrais ___ cette chemise.",
+					"translation": "I would like to buy this shirt.",
+					"answer": [
+						"acheter"
+					],
+					"explanation": "Acheter = to buy.",
+					"id": "l_achats_payment_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I'll take it.",
+					"answer": [
+						"Je le prends"
+					],
+					"explanation": "Je le prends = I'll take it.",
+					"id": "l_achats_payment_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « credit card »?",
+					"choices": [
+						"la carte bancaire",
+						"l'argent liquide",
+						"le chèque"
+					],
+					"answer": 0,
+					"explanation": "La carte bancaire = credit card.",
+					"id": "l_achats_payment_4"
+				}
+			]
+		}
+	]
+}

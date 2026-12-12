@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_travail",
+	"title": "Work and Jobs",
+	"subtopics": [
+		{
+			"id": "jobs",
+			"title": "Jobs",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which means « teacher »?",
+					"choices": [
+						"un professeur",
+						"un médecin",
+						"un avocat"
+					],
+					"answer": 0,
+					"explanation": "Un professeur = teacher.",
+					"id": "l_travail_jobs_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je travaille ___ professeur.",
+					"translation": "I work as a teacher.",
+					"answer": [
+						"comme"
+					],
+					"explanation": "Travailler comme = to work as.",
+					"id": "l_travail_jobs_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: engineer.",
+					"answer": [
+						"un ingénieur"
+					],
+					"explanation": "Un ingénieur = engineer.",
+					"id": "l_travail_jobs_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is a medical job?",
+					"choices": [
+						"un infirmier",
+						"un comptable",
+						"un serveur"
+					],
+					"answer": 0,
+					"explanation": "Un infirmier = nurse.",
+					"id": "l_travail_jobs_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle est ___ à l'hôpital.",
+					"translation": "She is a doctor at the hospital.",
+					"answer": [
+						"médecin"
+					],
+					"explanation": "Elle est médecin = she is a doctor.",
+					"id": "l_travail_jobs_5"
+				}
+			]
+		},
+		{
+			"id": "workplace",
+			"title": "The workplace",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « le bureau »?",
+					"choices": [
+						"office",
+						"company",
+						"salary"
+					],
+					"answer": 0,
+					"explanation": "Le bureau = office.",
+					"id": "l_travail_workplace_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai une ___ à dix heures.",
+					"translation": "I have a meeting at ten o'clock.",
+					"answer": [
+						"réunion"
+					],
+					"explanation": "Une réunion = a meeting.",
+					"id": "l_travail_workplace_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: colleague.",
+					"answer": [
+						"le collègue"
+					],
+					"explanation": "Le collègue = colleague.",
+					"id": "l_travail_workplace_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « full-time »?",
+					"choices": [
+						"à temps plein",
+						"à temps partiel",
+						"les heures supplémentaires"
+					],
+					"answer": 0,
+					"explanation": "À temps plein = full-time.",
+					"id": "l_travail_workplace_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il travaille ___ temps partiel.",
+					"translation": "He works part-time.",
+					"answer": [
+						"à"
+					],
+					"explanation": "À temps partiel = part-time.",
+					"id": "l_travail_workplace_5"
+				}
+			]
+		},
+		{
+			"id": "job_search",
+			"title": "Looking for a job",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « un entretien »?",
+					"choices": [
+						"an interview",
+						"a contract",
+						"a salary"
+					],
+					"answer": 0,
+					"explanation": "Un entretien = an interview.",
+					"id": "l_travail_job_search_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je cherche un ___.",
+					"translation": "I am looking for a job.",
+					"answer": [
+						"emploi"
+					],
+					"explanation": "Un emploi = a job.",
+					"id": "l_travail_job_search_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: resume.",
+					"answer": [
+						"un CV"
+					],
+					"explanation": "Un CV = a resume.",
+					"id": "l_travail_job_search_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « to apply »?",
+					"choices": [
+						"postuler",
+						"embaucher",
+						"démissionner"
+					],
+					"answer": 0,
+					"explanation": "Postuler = to apply.",
+					"id": "l_travail_job_search_4"
+				}
+			]
+		}
+	]
+}

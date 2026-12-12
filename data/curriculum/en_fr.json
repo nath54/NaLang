@@ -545,6 +545,94 @@
 					"sheet": "lesson_en_fr_l_gerondif_participe.json"
 				}
 			]
+		},
+		{
+			"id": "u15_vie_quotidienne",
+			"title": "Daily Life",
+			"description": "Food, meals, restaurants, shopping, clothes, sizes, colors, and payment.",
+			"lessons": [
+				{
+					"id": "l_nourriture",
+					"title": "Food and Meals",
+					"course": "Vocabulaire/Vie_Quotidienne/Nourriture_et_Repas.txt",
+					"exercises": "Vocabulaire/Vie_Quotidienne/Nourriture_et_Repas.json",
+					"prerequisites": [
+						"l_gerondif_participe"
+					],
+					"sheet": "lesson_en_fr_l_nourriture.json"
+				},
+				{
+					"id": "l_achats",
+					"title": "Shopping and Clothes",
+					"course": "Vocabulaire/Achats/Les_Achats.txt",
+					"exercises": "Vocabulaire/Achats/Les_Achats.json",
+					"prerequisites": [
+						"l_nourriture"
+					],
+					"sheet": "lesson_en_fr_l_achats.json"
+				}
+			]
+		},
+		{
+			"id": "u16_voyages",
+			"title": "Travel",
+			"description": "Transport, tickets, hotels, and asking for directions.",
+			"lessons": [
+				{
+					"id": "l_voyages",
+					"title": "Travel and Transport",
+					"course": "Vocabulaire/Voyages/En_Voyage.txt",
+					"exercises": "Vocabulaire/Voyages/En_Voyage.json",
+					"prerequisites": [
+						"l_achats"
+					],
+					"sheet": "lesson_en_fr_l_voyages.json"
+				}
+			]
+		},
+		{
+			"id": "u17_travail_famille",
+			"title": "Work and Family",
+			"description": "Jobs, the workplace, job searches, family members, and relationships.",
+			"lessons": [
+				{
+					"id": "l_travail",
+					"title": "Work and Jobs",
+					"course": "Vocabulaire/Travail/Le_Travail.txt",
+					"exercises": "Vocabulaire/Travail/Le_Travail.json",
+					"prerequisites": [
+						"l_voyages"
+					],
+					"sheet": "lesson_en_fr_l_travail.json"
+				},
+				{
+					"id": "l_famille",
+					"title": "Family and Relationships",
+					"course": "Vocabulaire/Famille/La_Famille.txt",
+					"exercises": "Vocabulaire/Famille/La_Famille.json",
+					"prerequisites": [
+						"l_travail"
+					],
+					"sheet": "lesson_en_fr_l_famille.json"
+				}
+			]
+		},
+		{
+			"id": "u18_sante",
+			"title": "Health",
+			"description": "Body parts, symptoms, doctor visits, pharmacy vocabulary, and emergencies.",
+			"lessons": [
+				{
+					"id": "l_sante",
+					"title": "Health and the Body",
+					"course": "Vocabulaire/Sante/La_Sante.txt",
+					"exercises": "Vocabulaire/Sante/La_Sante.json",
+					"prerequisites": [
+						"l_famille"
+					],
+					"sheet": "lesson_en_fr_l_sante.json"
+				}
+			]
 		}
 	]
 }

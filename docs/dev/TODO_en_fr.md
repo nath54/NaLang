@@ -69,9 +69,9 @@ Target: six lessons that can be used immediately by an English-speaking beginner
 ## Phase 4 — parity and polish — P2
 
 - [ ] Reach a roadmap comparable to `fr → de` (roughly 60 French-relevant lessons across
-      10–15 units). Current: 44 lessons in 15 units.
-- [ ] Add thematic vocabulary lessons (food, travel, work, family, health, shopping, weather,
-      hobbies, technology).
+      10–15 units). Current: 50 lessons in 19 units.
+- [x] Add core thematic vocabulary lessons (food, travel, work, family, health, shopping).
+- [ ] Add additional thematic vocabulary lessons (weather, hobbies, technology).
 - [ ] Add remaining advanced grammar: indefinite pronouns, future antérieur, subjonctif passé,
       and advanced relative clauses.
 - [ ] Add early en/fr vocabulary sheets if the existing fr/de/en sheets are not sufficient.

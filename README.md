@@ -20,7 +20,8 @@ and tracks per-word knowledge so practice focuses where it matters.
   adjectives, pronouns, present-tense verbs, past tenses, the future, negation and questions,
   prepositions/conjunctions, the plus-que-parfait, conditional and subjunctive moods,
   expressions of quantity, idioms/proverbs, liaison and rhythm, adverbs, dates and time,
-  the passive voice, indirect speech, and the gerund/present participle. Every lesson has
+  the passive voice, indirect speech, and the gerund/present participle, plus thematic
+  vocabulary for food, shopping, travel, work, family, and health. Every lesson has
   matching exercises and a lesson sheet.
 - **Complete fr→de roadmap** — 68 lessons across 10 units, from beginner basics to advanced
   conjugation, grammar, quantities, proverbs, and pronunciation. Every lesson has exercises
@@ -60,7 +61,7 @@ source language requires:
 2. sheets containing both `<src>` and `<dst>`;
 3. optionally, UI translations for that source language in `res/i18n/ui.csv`.
 
-**en→fr roadmap:** `data/curriculum/en_fr.json` currently contains 44 lessons in fifteen units:
+**en→fr roadmap:** `data/curriculum/en_fr.json` currently contains 50 lessons in nineteen units:
 `u0_debutant` (alphabet, greetings, pronouns and essential verbs, numbers, simple sentences,
 gender), `u1_bases` (gender, plural, definite/indefinite/partitive articles),
 `u2_noms_adjectifs` (adjective agreement, placement, comparatives, superlatives),
@@ -73,8 +74,11 @@ plus-que-parfait), `u9_modes` (conditionnel and subjonctif),
 `u10_quantites_idiomes` (quantity expressions, idioms, and proverbs),
 `u11_prononciation` (liaison, elision, nasal vowels, and rhythm),
 `u12_adverbes_nombres` (adverbs, numbers, dates, and time),
-`u13_voix_discours` (passive voice and indirect speech), and
-`u14_formes_verbales` (gerund and present participle). Each lesson has exercises in
+`u13_voix_discours` (passive voice and indirect speech),
+`u14_formes_verbales` (gerund and present participle), `u15_vie_quotidienne` (food,
+shopping, clothes, and payment), `u16_voyages` (transport, tickets, hotels, and
+directions), `u17_travail_famille` (jobs, the workplace, family, and relationships), and
+`u18_sante` (the body, symptoms, doctor visits, and emergencies). Each lesson has exercises in
 `data/exercises/en_fr/` and a `lesson_en_fr_<lesson_id>.json` sheet with `en` and `fr`
 elements. The existing base sheets (greetings, numbers, essential verbs, everyday objects,
 food, adjectives, grammar words) already include English and French, so they are usable in
