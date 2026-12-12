@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_variantes_francophones",
+	"title": "Francophone Variants",
+	"subtopics": [
+		{
+			"id": "numbers",
+			"title": "Numbers",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "In Belgium and Switzerland, what is 70?",
+					"choices": [
+						"septante",
+						"soixante-dix",
+						"huitante"
+					],
+					"answer": 0,
+					"explanation": "Belgium and Switzerland use septante.",
+					"id": "l_variantes_francophones_numbers_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "En Belgique, 90 se dit ___.",
+					"translation": "In Belgium, 90 is nonante.",
+					"answer": [
+						"nonante"
+					],
+					"explanation": "Belgium uses nonante for 90.",
+					"id": "l_variantes_francophones_numbers_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: 80 (Swiss).",
+					"answer": [
+						"huitante"
+					],
+					"explanation": "Switzerland uses huitante for 80.",
+					"id": "l_variantes_francophones_numbers_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which country uses « quatre-vingts » for 80?",
+					"choices": [
+						"France",
+						"Switzerland",
+						"Belgium"
+					],
+					"answer": 0,
+					"explanation": "France uses quatre-vingts.",
+					"id": "l_variantes_francophones_numbers_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "En Suisse, 70 se dit ___.",
+					"translation": "In Switzerland, 70 is septante.",
+					"answer": [
+						"septante"
+					],
+					"explanation": "Switzerland uses septante for 70.",
+					"id": "l_variantes_francophones_numbers_5"
+				}
+			]
+		},
+		{
+			"id": "vocabulary",
+			"title": "Vocabulary differences",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « une chique » mean in Belgium?",
+					"choices": [
+						"chewing gum",
+						"a cigarette",
+						"a joke"
+					],
+					"answer": 0,
+					"explanation": "Une chique = chewing gum in Belgium.",
+					"id": "l_variantes_francophones_vocabulary_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Au Québec, on dit « ___ » pour « voiture ».",
+					"translation": "In Quebec, people say char for car.",
+					"answer": [
+						"char"
+					],
+					"explanation": "Quebec uses char for car.",
+					"id": "l_variantes_francophones_vocabulary_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate (Quebec): car.",
+					"answer": [
+						"un char"
+					],
+					"explanation": "Quebec uses un char for a car.",
+					"id": "l_variantes_francophones_vocabulary_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What does « septante » mean?",
+					"choices": [
+						"seventy",
+						"sixty",
+						"ninety"
+					],
+					"answer": 0,
+					"explanation": "Septante = seventy.",
+					"id": "l_variantes_francophones_vocabulary_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "En Belgique, on dit « ___ » pour « portable ».",
+					"translation": "In Belgium, people say GSM for mobile phone.",
+					"answer": [
+						"GSM"
+					],
+					"explanation": "Belgium uses GSM for mobile phone.",
+					"id": "l_variantes_francophones_vocabulary_5"
+				}
+			]
+		},
+		{
+			"id": "pronunciation",
+			"title": "Pronunciation and regions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which accent is associated with Quebec?",
+					"choices": [
+						"Quebec accent",
+						"Parisian accent",
+						"Belgian accent"
+					],
+					"answer": 0,
+					"explanation": "Quebec has its own accent.",
+					"id": "l_variantes_francophones_pronunciation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Au Québec, « tu » se prononce souvent ___.",
+					"translation": "In Quebec, tu is often pronounced tsu.",
+					"answer": [
+						"tsu"
+					],
+					"explanation": "Quebec French often pronounces tu as tsu.",
+					"id": "l_variantes_francophones_pronunciation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: In Canada, people speak French.",
+					"answer": [
+						"Au Canada, on parle français"
+					],
+					"explanation": "Au Canada = in Canada.",
+					"id": "l_variantes_francophones_pronunciation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is a Belgian number word?",
+					"choices": [
+						"septante",
+						"huitante",
+						"soixante-dix"
+					],
+					"answer": 0,
+					"explanation": "Septante is used in Belgium.",
+					"id": "l_variantes_francophones_pronunciation_4"
+				}
+			]
+		}
+	]
+}

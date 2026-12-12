@@ -32,6 +32,7 @@ try:
     from en_fr_phase10_lessons import EXTRA_LESSONS as EXTRA_LESSONS_8
     from en_fr_phase11_lessons import EXTRA_LESSONS as EXTRA_LESSONS_9
     from en_fr_phase12_lessons import EXTRA_LESSONS as EXTRA_LESSONS_10
+    from en_fr_phase13_lessons import EXTRA_LESSONS as EXTRA_LESSONS_11
 except ModuleNotFoundError:  # when run as ``python -m tools.build_en_fr_content``
     from tools.en_fr_phase3_lessons import EXTRA_LESSONS
     from tools.en_fr_phase4_lessons import EXTRA_LESSONS as EXTRA_LESSONS_2
@@ -43,6 +44,7 @@ except ModuleNotFoundError:  # when run as ``python -m tools.build_en_fr_content
     from tools.en_fr_phase10_lessons import EXTRA_LESSONS as EXTRA_LESSONS_8
     from tools.en_fr_phase11_lessons import EXTRA_LESSONS as EXTRA_LESSONS_9
     from tools.en_fr_phase12_lessons import EXTRA_LESSONS as EXTRA_LESSONS_10
+    from tools.en_fr_phase13_lessons import EXTRA_LESSONS as EXTRA_LESSONS_11
 
 ROOT = Path(__file__).resolve().parents[1]
 COURSES_DIR = ROOT / "data" / "cours" / "en_fr"
@@ -1435,7 +1437,7 @@ LESSONS = [
             ("don't get up! (tu)", "Ne te lève pas !"),
         ],
     },
-] + EXTRA_LESSONS + EXTRA_LESSONS_2 + EXTRA_LESSONS_3 + EXTRA_LESSONS_4 + EXTRA_LESSONS_5 + EXTRA_LESSONS_6 + EXTRA_LESSONS_7 + EXTRA_LESSONS_8 + EXTRA_LESSONS_9 + EXTRA_LESSONS_10
+] + EXTRA_LESSONS + EXTRA_LESSONS_2 + EXTRA_LESSONS_3 + EXTRA_LESSONS_4 + EXTRA_LESSONS_5 + EXTRA_LESSONS_6 + EXTRA_LESSONS_7 + EXTRA_LESSONS_8 + EXTRA_LESSONS_9 + EXTRA_LESSONS_10 + EXTRA_LESSONS_11
 
 
 UNITS = [
@@ -1785,6 +1787,46 @@ UNITS = [
         "description": "The literary subjunctive used after past main verbs in formal writing.",
         "lessons": [
             "l_imparfait_subjonctif",
+        ],
+    },
+    {
+        "id": "u39_faux_amis",
+        "title": "False Friends",
+        "description": "French and English words that look alike but mean different things.",
+        "lessons": [
+            "l_faux_amis",
+        ],
+    },
+    {
+        "id": "u40_francais_familier",
+        "title": "Informal and Spoken French",
+        "description": "Dropping ne, contractions, slang, and verlan.",
+        "lessons": [
+            "l_francais_familier",
+        ],
+    },
+    {
+        "id": "u41_conventions_ecriture",
+        "title": "French Writing Conventions",
+        "description": "Punctuation spacing, guillemets, accents, and correspondence formulas.",
+        "lessons": [
+            "l_conventions_ecriture",
+        ],
+    },
+    {
+        "id": "u42_variantes_francophones",
+        "title": "Francophone Variants",
+        "description": "Belgian, Swiss, Quebec, and African French vocabulary and pronunciation.",
+        "lessons": [
+            "l_variantes_francophones",
+        ],
+    },
+    {
+        "id": "u43_vocabulaire_specialise",
+        "title": "Specialized Vocabulary",
+        "description": "Education, housing, banking, environment, politics, and media.",
+        "lessons": [
+            "l_vocabulaire_specialise",
         ],
     },
 ]

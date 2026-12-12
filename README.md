@@ -25,10 +25,11 @@ and tracks per-word knowledge so practice focuses where it matters.
   relative clauses, infinitive constructions, possessive/demonstrative adjectives,
   time/place prepositions, the pronouns y/en, pronoun order, c'est vs il est, savoir vs
   connaître, temps/fois and duration nouns, bon vs bien, advanced negation,
-  interrogative words, and the literary tenses (passé simple, passé antérieur,
-  imparfait du subjonctif), plus thematic vocabulary for food, shopping, travel, work,
-  family, health, weather, hobbies, technology, and politeness/everyday expressions.
-  Every lesson has matching exercises and a lesson sheet.
+  interrogative words, the literary tenses (passé simple, passé antérieur,
+  imparfait du subjonctif), faux amis, informal/spoken French, writing conventions,
+  francophone variants, and specialized vocabulary, plus thematic vocabulary for food,
+  shopping, travel, work, family, health, weather, hobbies, technology, and
+  politeness/everyday expressions. Every lesson has matching exercises and a lesson sheet.
 - **Complete fr→de roadmap** — 68 lessons across 10 units, from beginner basics to advanced
   conjugation, grammar, quantities, proverbs, and pronunciation. Every lesson has exercises
   and a generated vocabulary sheet.
@@ -67,7 +68,7 @@ source language requires:
 2. sheets containing both `<src>` and `<dst>`;
 3. optionally, UI translations for that source language in `res/i18n/ui.csv`.
 
-**en→fr roadmap:** `data/curriculum/en_fr.json` currently contains 75 lessons in thirty-eight units:
+**en→fr roadmap:** `data/curriculum/en_fr.json` currently contains 80 lessons in forty-three units:
 `u0_debutant` (alphabet, greetings, pronouns and essential verbs, numbers, simple sentences,
 gender), `u1_bases` (gender, plural, definite/indefinite/partitive articles),
 `u2_noms_adjectifs` (adjective agreement, placement, comparatives, superlatives),
@@ -97,7 +98,11 @@ participle), `u32_pronoms_avances` (y/en and pronoun order), `u33_distinctions`
 (c'est vs il est, savoir vs connaître, bon vs bien), `u34_temps_negation` (temps/fois
 and advanced negation), `u35_interrogatifs` (quel, lequel, qu'est-ce qui/que, si),
 `u36_passe_simple` (the literary past tense), `u37_passe_anterieur` (the literary
-prior-past tense), and `u38_imparfait_subjonctif` (the literary imperfect subjunctive).
+prior-past tense), `u38_imparfait_subjonctif` (the literary imperfect subjunctive),
+`u39_faux_amis` (false friends), `u40_francais_familier` (informal and spoken French),
+`u41_conventions_ecriture` (punctuation, guillemets, and correspondence),
+`u42_variantes_francophones` (Belgian, Swiss, Quebec, and African French), and
+`u43_vocabulaire_specialise` (education, housing, banking, environment, politics, and media).
 Each lesson has exercises in
 `data/exercises/en_fr/` and a `lesson_en_fr_<lesson_id>.json` sheet with `en` and `fr`
 elements. The existing base sheets (greetings, numbers, essential verbs, everyday objects,

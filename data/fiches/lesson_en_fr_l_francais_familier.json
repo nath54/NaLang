@@ -1,0 +1,500 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_francais_familier",
+	"name": {
+		"en": "Informal and Spoken French",
+		"fr": "Le français familier"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_francais_familier",
+	"curriculum": "en_fr",
+	"elements": {
+		"9a4594d9d5645cc28f5e9a873b4b4c18": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to drop ne in spoken French"
+			],
+			"fr": [
+				"ne... (omis)"
+			]
+		},
+		"df85331e81755cd7a366492f7b1c4ea2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I don't know (informal)"
+			],
+			"fr": [
+				"Je sais pas"
+			]
+		},
+		"28ddf83cfbfb52b285f582e45972dbc5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Have you seen the movie? (informal)"
+			],
+			"fr": [
+				"T'as vu le film ?"
+			]
+		},
+		"3cd5daa8445a54d2815849dfa05320db": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I don't know (very informal)"
+			],
+			"fr": [
+				"J'sais pas"
+			]
+		},
+		"22dba49f817751d08594287c99b73431": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we (spoken)"
+			],
+			"fr": [
+				"on"
+			]
+		},
+		"823dc40243ed50b88f1bb189b5487674": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to work (slang)"
+			],
+			"fr": [
+				"bosser"
+			]
+		},
+		"362f4f5e131456788dd24c59c0d06147": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I work in a bank (informal)"
+			],
+			"fr": [
+				"Je bosse dans une banque"
+			]
+		},
+		"761df369661e50518afd076f093d4944": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"money (slang)"
+			],
+			"fr": [
+				"le fric"
+			]
+		},
+		"aff500f060dc549887acd79b0f5f2a22": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"nice (slang)"
+			],
+			"fr": [
+				"sympa"
+			]
+		},
+		"bfd0d54708b05f35921b29c8f6f8f984": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"guy (slang)"
+			],
+			"fr": [
+				"un mec"
+			]
+		},
+		"1ad2ea56f71b52f98d3dba20ba00ea2e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"woman (slang)"
+			],
+			"fr": [
+				"une nana"
+			]
+		},
+		"df5d6b68c96c5f99b4a2b81501efa6a6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"thing (slang)"
+			],
+			"fr": [
+				"un truc"
+			]
+		},
+		"3914b18429d25e4ba52ae00c1c39a146": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"thingy (slang)"
+			],
+			"fr": [
+				"un machin"
+			]
+		},
+		"1fb5ab403dd35b15a2c49638ad5dcd22": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a hassle (slang)"
+			],
+			"fr": [
+				"une galère"
+			]
+		},
+		"f00dbd1c07ba5becb39d010c63c0fb78": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"great (slang)"
+			],
+			"fr": [
+				"génial"
+			]
+		},
+		"3ef34b3ad2af5504a687c876bdaabe67": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"rubbish (slang)"
+			],
+			"fr": [
+				"nul"
+			]
+		},
+		"0dcadfb906db50c680a7cb314416bd5e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"super (slang)"
+			],
+			"fr": [
+				"super"
+			]
+		},
+		"2e159bfc3763531da16b822d0ab0a5e1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to eat (slang)"
+			],
+			"fr": [
+				"bouffer"
+			]
+		},
+		"b5fad2d2f757520daabe6c9b273c0fa3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to sleep (slang)"
+			],
+			"fr": [
+				"pioncer"
+			]
+		},
+		"53e4dd43496b53c5a0d31d2b6719f99a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to leave (slang)"
+			],
+			"fr": [
+				"se barrer"
+			]
+		},
+		"fecb32a147ab577da64227115ec15324": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to look (slang)"
+			],
+			"fr": [
+				"mater"
+			]
+		},
+		"f24790f5d2e05cf4a0abf09ac512a591": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"weird (verlan)"
+			],
+			"fr": [
+				"chelou"
+			]
+		},
+		"0a2f3f33fad95e3aa2e90862845b4733": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"crazy (verlan)"
+			],
+			"fr": [
+				"ouf"
+			]
+		},
+		"3cf026516c95554998dd33904e7cd33c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"woman (verlan)"
+			],
+			"fr": [
+				"meuf"
+			]
+		},
+		"5cebf8d0f38c543099fa23ee59e7f945": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"cop (verlan)"
+			],
+			"fr": [
+				"keuf"
+			]
+		},
+		"292a43da69b153c1b0e9c995dc10e064": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"party (verlan)"
+			],
+			"fr": [
+				"teuf"
+			]
+		},
+		"5d824d9ca4a95f1687d12dc92e2b0d14": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Your friend is nice"
+			],
+			"fr": [
+				"C'est sympa, ton ami"
+			]
+		},
+		"2b1bbd170d565e478e60123536957632": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is a nice woman"
+			],
+			"fr": [
+				"C'est une nana sympa"
+			]
+		},
+		"b5ed8da2b3585137a4054bb87488b4d1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We are going there (spoken)"
+			],
+			"fr": [
+				"On y va"
+			]
+		},
+		"38a2564989d5503b94e0c18f7a3473d8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am going to work (slang)"
+			],
+			"fr": [
+				"Je vais bosser"
+			]
+		},
+		"e2a9350027d35a57aef3ef974749009b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He is a nice guy"
+			],
+			"fr": [
+				"C'est un mec sympa"
+			]
+		},
+		"c8649357476a5f89ba36327efc3f35af": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"That's a hassle"
+			],
+			"fr": [
+				"C'est une galère"
+			]
+		},
+		"81f3a445a3e65502baef6b2678f37b97": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"That's great"
+			],
+			"fr": [
+				"C'est génial"
+			]
+		},
+		"c7b05d6546275824893d527f0eb54159": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"That's rubbish"
+			],
+			"fr": [
+				"C'est nul"
+			]
+		},
+		"69be6ec0cd4e51f6b94ed2f2c84270e0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I don't have money (slang)"
+			],
+			"fr": [
+				"Je n'ai pas de fric"
+			]
+		},
+		"7f5f04347aec5dd1b93925015ba60a03": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I eat (slang)"
+			],
+			"fr": [
+				"Je bouffe"
+			]
+		},
+		"e27260c0c55356848f686f996f1a3511": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I sleep (slang)"
+			],
+			"fr": [
+				"Je pionce"
+			]
+		},
+		"d8ff16d567af56b29fcaae33e01e0301": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He left (slang)"
+			],
+			"fr": [
+				"Il s'est barré"
+			]
+		},
+		"2d7c6fc6cf925e239da1bc0cfff1eef6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I looked at it (slang)"
+			],
+			"fr": [
+				"Je l'ai maté"
+			]
+		},
+		"6ee25a26abe7528ab127b21f2d65ff7b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"That's weird (verlan)"
+			],
+			"fr": [
+				"C'est chelou"
+			]
+		},
+		"2990efd101d75586a7db2ca4b47537ca": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"That's crazy (verlan)"
+			],
+			"fr": [
+				"C'est ouf"
+			]
+		},
+		"174e4bd331ef59eb8a5514daf81732b3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is a woman (verlan)"
+			],
+			"fr": [
+				"C'est une meuf"
+			]
+		},
+		"1ad1fd9227d957e99fa3a76ee21d0cea": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The cop (verlan)"
+			],
+			"fr": [
+				"Le keuf"
+			]
+		},
+		"ec1efcc042d95e4484dd04a78d0c5758": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The party (verlan)"
+			],
+			"fr": [
+				"La teuf"
+			]
+		}
+	}
+}

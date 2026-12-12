@@ -1,0 +1,175 @@
+{
+	"schema": 1,
+	"lesson": "l_francais_familier",
+	"title": "Informal and Spoken French",
+	"subtopics": [
+		{
+			"id": "grammar",
+			"title": "Spoken grammar",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "In spoken French, what is often dropped?",
+					"choices": [
+						"ne",
+						"pas",
+						"the subject"
+					],
+					"answer": 0,
+					"explanation": "Spoken French often drops ne.",
+					"id": "l_francais_familier_grammar_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "T'___ vu le film ?",
+					"translation": "Have you seen the movie?",
+					"answer": [
+						"as"
+					],
+					"explanation": "Tu as → t'as.",
+					"id": "l_francais_familier_grammar_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate (informal): I don't know.",
+					"answer": [
+						"J'sais pas",
+						"Je sais pas"
+					],
+					"explanation": "Spoken French often drops ne and contracts je sais.",
+					"id": "l_francais_familier_grammar_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What does « on » often replace in spoken French?",
+					"choices": [
+						"nous",
+						"ils",
+						"vous"
+					],
+					"answer": 0,
+					"explanation": "On often replaces nous.",
+					"id": "l_francais_familier_grammar_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ y va.",
+					"translation": "We are going there.",
+					"answer": [
+						"On"
+					],
+					"explanation": "On y va = we are going there.",
+					"id": "l_francais_familier_grammar_5"
+				}
+			]
+		},
+		{
+			"id": "slang",
+			"title": "Common slang",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « bosser » mean?",
+					"choices": [
+						"to work",
+						"to sleep",
+						"to eat"
+					],
+					"answer": 0,
+					"explanation": "Bosser = to work.",
+					"id": "l_francais_familier_slang_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ dans une banque.",
+					"translation": "I work in a bank.",
+					"answer": [
+						"bosse"
+					],
+					"explanation": "Bosser = to work.",
+					"id": "l_francais_familier_slang_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate (informal): money.",
+					"answer": [
+						"le fric"
+					],
+					"explanation": "Le fric = money.",
+					"id": "l_francais_familier_slang_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What does « sympa » mean?",
+					"choices": [
+						"nice",
+						"boring",
+						"angry"
+					],
+					"answer": 0,
+					"explanation": "Sympa = nice.",
+					"id": "l_francais_familier_slang_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "C'est ___ , ton ami.",
+					"translation": "Your friend is nice.",
+					"answer": [
+						"sympa"
+					],
+					"explanation": "Sympa = nice.",
+					"id": "l_francais_familier_slang_5"
+				}
+			]
+		},
+		{
+			"id": "register",
+			"title": "Register and verlan",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « un mec »?",
+					"choices": [
+						"a guy",
+						"a machine",
+						"a friend"
+					],
+					"answer": 0,
+					"explanation": "Un mec = a guy.",
+					"id": "l_francais_familier_register_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "C'est une ___ sympa.",
+					"translation": "She is a nice woman.",
+					"answer": [
+						"nana"
+					],
+					"explanation": "Une nana = a woman.",
+					"id": "l_francais_familier_register_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate (informal): thing.",
+					"answer": [
+						"un truc"
+					],
+					"explanation": "Un truc = a thing.",
+					"id": "l_francais_familier_register_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What does « galère » mean?",
+					"choices": [
+						"a hassle",
+						"a gallery",
+						"a boat"
+					],
+					"answer": 0,
+					"explanation": "Une galère = a hassle.",
+					"id": "l_francais_familier_register_4"
+				}
+			]
+		}
+	]
+}

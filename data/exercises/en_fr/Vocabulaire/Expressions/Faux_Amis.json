@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_faux_amis",
+	"title": "Faux Amis — False Friends",
+	"subtopics": [
+		{
+			"id": "nouns",
+			"title": "Common noun false friends",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « actuellement » mean?",
+					"choices": [
+						"currently",
+						"actually",
+						"finally"
+					],
+					"answer": 0,
+					"explanation": "Actuellement = currently.",
+					"id": "l_faux_amis_nouns_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ , je travaille à Paris.",
+					"translation": "Currently, I work in Paris.",
+					"answer": [
+						"Actuellement"
+					],
+					"explanation": "Actuellement = currently.",
+					"id": "l_faux_amis_nouns_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: a bookshop.",
+					"answer": [
+						"une librairie"
+					],
+					"explanation": "La librairie = bookshop, not library.",
+					"id": "l_faux_amis_nouns_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What does « éventuellement » mean?",
+					"choices": [
+						"possibly",
+						"eventually",
+						"immediately"
+					],
+					"answer": 0,
+					"explanation": "Éventuellement = possibly.",
+					"id": "l_faux_amis_nouns_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je viendrai ___.",
+					"translation": "I will possibly come.",
+					"answer": [
+						"éventuellement"
+					],
+					"explanation": "Éventuellement = possibly.",
+					"id": "l_faux_amis_nouns_5"
+				}
+			]
+		},
+		{
+			"id": "verbs",
+			"title": "Verb false friends",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « assister à » mean?",
+					"choices": [
+						"to attend",
+						"to assist",
+						"to insist"
+					],
+					"answer": 0,
+					"explanation": "Assister à = to attend.",
+					"id": "l_faux_amis_verbs_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai assisté ___ une conférence.",
+					"translation": "I attended a lecture.",
+					"answer": [
+						"à"
+					],
+					"explanation": "Assister à = to attend.",
+					"id": "l_faux_amis_verbs_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: to wait.",
+					"answer": [
+						"attendre"
+					],
+					"explanation": "Attendre = to wait, not to attend.",
+					"id": "l_faux_amis_verbs_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What does « demander » mean?",
+					"choices": [
+						"to ask",
+						"to demand",
+						"to command"
+					],
+					"answer": 0,
+					"explanation": "Demander = to ask.",
+					"id": "l_faux_amis_verbs_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il m'a ___ mon nom.",
+					"translation": "He asked me my name.",
+					"answer": [
+						"demandé"
+					],
+					"explanation": "Demander = to ask.",
+					"id": "l_faux_amis_verbs_5"
+				}
+			]
+		},
+		{
+			"id": "expressions",
+			"title": "Expressions and traps",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « une sale journée » mean?",
+					"choices": [
+						"a bad day",
+						"a dirty day",
+						"a sale day"
+					],
+					"answer": 0,
+					"explanation": "Sale = dirty/bad here.",
+					"id": "l_faux_amis_expressions_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "C'est un ___ homme.",
+					"translation": "He is a great man.",
+					"answer": [
+						"grand"
+					],
+					"explanation": "Un grand homme = a great man.",
+					"id": "l_faux_amis_expressions_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: clothes.",
+					"answer": [
+						"les habits"
+					],
+					"explanation": "Les habits = clothes; une habitude = a habit.",
+					"id": "l_faux_amis_expressions_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What does « le coin » mean?",
+					"choices": [
+						"corner",
+						"coin",
+						"room"
+					],
+					"answer": 0,
+					"explanation": "Le coin = corner.",
+					"id": "l_faux_amis_expressions_4"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,511 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_conventions_ecriture",
+	"name": {
+		"en": "French Writing Conventions",
+		"fr": "Les conventions d'écriture"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_conventions_ecriture",
+	"curriculum": "en_fr",
+	"elements": {
+		"8caa21487c8b58e8856e47eaeecd35e4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"space before exclamation mark"
+			],
+			"fr": [
+				"espace avant le point d'exclamation"
+			]
+		},
+		"51ff6f2f4e7e52efbff5e61281d3eefd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"space before question mark"
+			],
+			"fr": [
+				"espace avant le point d'interrogation"
+			]
+		},
+		"1e10b83c76355445a25dfd45969e98d8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"space before colon"
+			],
+			"fr": [
+				"espace avant les deux-points"
+			]
+		},
+		"19f71227be9255bf86ea50a19d1d75ba": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"French quotation marks"
+			],
+			"fr": [
+				"les guillemets « »"
+			]
+		},
+		"a07a4e7d47ec530cae1a562c3da5c6f4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Hello!"
+			],
+			"fr": [
+				"Bonjour !"
+			]
+		},
+		"5bb5fa7a07f55469973f6b42969a9ee1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"How are you?"
+			],
+			"fr": [
+				"Comment vas-tu ?"
+			]
+		},
+		"0e4eaeb0aa7a5bf2a715c36e7157d891": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"today"
+			],
+			"fr": [
+				"aujourd'hui"
+			]
+		},
+		"55e71c98d6a05c9c8f781653c7b17ff1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"How's it going?"
+			],
+			"fr": [
+				"Ça va ?"
+			]
+		},
+		"e9a4d6b2a91f5172a867e345018bd45a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Madame, Monsieur,"
+			],
+			"fr": [
+				"Madame, Monsieur,"
+			]
+		},
+		"83c499a7d61d5991aaf2787e5197d0d6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Yours sincerely"
+			],
+			"fr": [
+				"Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
+			]
+		},
+		"2913df6b4a9a5b228be8e9e7fbf7f412": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Best regards"
+			],
+			"fr": [
+				"Cordialement"
+			]
+		},
+		"a5ff6ffeeb54533dade363a2a6a7f20e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Kind regards"
+			],
+			"fr": [
+				"Bien à vous"
+			]
+		},
+		"a68df8189e2e5ad197f2ee374f7d5058": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"See you soon"
+			],
+			"fr": [
+				"À bientôt"
+			]
+		},
+		"12db244dcf9f5720852f3bfdbe487ea4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Dear Sir or Madam"
+			],
+			"fr": [
+				"Madame, Monsieur"
+			]
+		},
+		"7f09ab6340585a779ee24bf060b851f9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am writing to you"
+			],
+			"fr": [
+				"Je vous écris"
+			]
+		},
+		"a8f7b080b82a56859fff0fb60028888f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Thank you for your reply"
+			],
+			"fr": [
+				"Merci pour votre réponse"
+			]
+		},
+		"9926581ba0aa5881ba4804f220028bc9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I look forward to your reply"
+			],
+			"fr": [
+				"Dans l'attente de votre réponse"
+			]
+		},
+		"2ef9d094dc815150914eb00e3a7e5767": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Please find attached"
+			],
+			"fr": [
+				"Veuillez trouver ci-joint"
+			]
+		},
+		"a57580c1fdb6526fba9340a5e446be7e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"apostrophe"
+			],
+			"fr": [
+				"l'apostrophe"
+			]
+		},
+		"50f299dddcc6505098e09fe218896982": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"cedilla"
+			],
+			"fr": [
+				"la cédille"
+			]
+		},
+		"57c8070e524a5e5cba12eb5a99cfed13": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"acute accent"
+			],
+			"fr": [
+				"l'accent aigu"
+			]
+		},
+		"93530da6f387577baf68dee673066bd0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"grave accent"
+			],
+			"fr": [
+				"l'accent grave"
+			]
+		},
+		"9b061b4885745e698e5c45e9ced88d63": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"circumflex"
+			],
+			"fr": [
+				"l'accent circonflexe"
+			]
+		},
+		"53cbfe4ebe835a49a5cfdf9a2c8d748e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"hyphen"
+			],
+			"fr": [
+				"le trait d'union"
+			]
+		},
+		"69580811689058e79a8ef762c16b24e5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"dash"
+			],
+			"fr": [
+				"le tiret"
+			]
+		},
+		"96179ae8ff2b5ecb87eeadd55652e281": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"quotation marks"
+			],
+			"fr": [
+				"les guillemets"
+			]
+		},
+		"8b6baa4226f0516d90a65b224a50887a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"parentheses"
+			],
+			"fr": [
+				"les parenthèses"
+			]
+		},
+		"531aba231f0c5f56a57f6da92bfd1421": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"period"
+			],
+			"fr": [
+				"le point"
+			]
+		},
+		"7480506bf8685fe8a8b4a016981ac893": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"comma"
+			],
+			"fr": [
+				"la virgule"
+			]
+		},
+		"04e3ae5576f259688d644c293174f22e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"semicolon"
+			],
+			"fr": [
+				"le point-virgule"
+			]
+		},
+		"0e35f093984a5f51bd88e996816da1e5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"colon"
+			],
+			"fr": [
+				"les deux-points"
+			]
+		},
+		"07b84cb68c7f55fa8942621c477a5c2c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"exclamation mark"
+			],
+			"fr": [
+				"le point d'exclamation"
+			]
+		},
+		"ab9f3939a691580eac98b72c5504223e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"question mark"
+			],
+			"fr": [
+				"le point d'interrogation"
+			]
+		},
+		"d53a8785231552529d24e60973123fb1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"ellipsis"
+			],
+			"fr": [
+				"les points de suspension"
+			]
+		},
+		"f89cf310941a564da0e4eaad9b52ed89": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"capital letter"
+			],
+			"fr": [
+				"la majuscule"
+			]
+		},
+		"04f6fc246b0155ef939865ab23aae99c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"lowercase letter"
+			],
+			"fr": [
+				"la minuscule"
+			]
+		},
+		"7e1f96adbbca55609f81a866b5dc8346": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"spelling"
+			],
+			"fr": [
+				"l'orthographe"
+			]
+		},
+		"6cdd0bf39a035252b6d0a3ef3fc1d0cc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"punctuation"
+			],
+			"fr": [
+				"la ponctuation"
+			]
+		},
+		"0fafde110f6b52b59a9314df5f1562cd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"email"
+			],
+			"fr": [
+				"un e-mail"
+			]
+		},
+		"acc8900c1ea9591095e3db33ac34f431": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"letter"
+			],
+			"fr": [
+				"une lettre"
+			]
+		},
+		"008ce4bb1f8054dfbfff2348bc1a3ffb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"subject line"
+			],
+			"fr": [
+				"l'objet"
+			]
+		},
+		"5838e9a1d63f536db5adbde5236dba78": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"attachment"
+			],
+			"fr": [
+				"une pièce jointe"
+			]
+		},
+		"5303d5e79a9759558b49c13f94a1de7b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"signature"
+			],
+			"fr": [
+				"la signature"
+			]
+		},
+		"4ad16a829b045a68939166223677784d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"formal"
+			],
+			"fr": [
+				"formel"
+			]
+		},
+		"7b9bc15218555123ba46329e7aa1ad8d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"informal"
+			],
+			"fr": [
+				"informel"
+			]
+		}
+	}
+}

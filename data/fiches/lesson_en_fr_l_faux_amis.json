@@ -1,0 +1,500 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_faux_amis",
+	"name": {
+		"en": "Faux Amis — False Friends",
+		"fr": "Les faux amis"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_faux_amis",
+	"curriculum": "en_fr",
+	"elements": {
+		"cf4ba21fd90456eab96503da010b5ba6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"currently"
+			],
+			"fr": [
+				"actuellement"
+			]
+		},
+		"b5a019f450e858f59b1e64b6faf14e83": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"possibly"
+			],
+			"fr": [
+				"éventuellement"
+			]
+		},
+		"b452b3aee9f353e5ac7d942b20a33e1c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"bookshop"
+			],
+			"fr": [
+				"une librairie"
+			]
+		},
+		"639081252e9c595392f51de8bd2f4f9c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"library"
+			],
+			"fr": [
+				"une bibliothèque"
+			]
+		},
+		"76ab16472b095ae4b8fd1e5ae97a0dc4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"condom"
+			],
+			"fr": [
+				"un préservatif"
+			]
+		},
+		"91cf700d2a53551c82c0db25b90a52d7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"preservative"
+			],
+			"fr": [
+				"un conservateur"
+			]
+		},
+		"7065d87018165a5a905d6b8d8ff296a6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"dirty"
+			],
+			"fr": [
+				"sale"
+			]
+		},
+		"2f1c1ba561af571aad4e93d73365b8b8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"salty"
+			],
+			"fr": [
+				"salé"
+			]
+		},
+		"7f42efe8ffd05b4c97b267c51ad78a8a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"flesh"
+			],
+			"fr": [
+				"la chair"
+			]
+		},
+		"413ddc4124a3510d94b505dd308f4cda": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"meat"
+			],
+			"fr": [
+				"la viande"
+			]
+		},
+		"bd1264a9c43a502d95408d259de5136f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"chair"
+			],
+			"fr": [
+				"la chaise"
+			]
+		},
+		"3ed56b9745f65b9e80f097acf8a19b12": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"corner"
+			],
+			"fr": [
+				"le coin"
+			]
+		},
+		"ee63999dc7d35de086424c01bd3fe546": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"clothes"
+			],
+			"fr": [
+				"les habits"
+			]
+		},
+		"62bf2aa725a953c2aa048be700ef8a4f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"habit"
+			],
+			"fr": [
+				"une habitude"
+			]
+		},
+		"97676a961bde5979b28bd29d8c2c8a4e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to attend"
+			],
+			"fr": [
+				"assister à"
+			]
+		},
+		"027dee47058e5f83ba64bdb8c0112bbb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to wait"
+			],
+			"fr": [
+				"attendre"
+			]
+		},
+		"7efd48340084511f8b6a6a18a5b43a1c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to ask"
+			],
+			"fr": [
+				"demander"
+			]
+		},
+		"ddb9d9236f14502aa8c0f5cb0ee4be6c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to take an exam"
+			],
+			"fr": [
+				"passer un examen"
+			]
+		},
+		"5fd735c1c34c57929754d19504e7b0a1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to pass an exam"
+			],
+			"fr": [
+				"réussir un examen"
+			]
+		},
+		"ef644ae450c05c9891224327015aea82": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to stay"
+			],
+			"fr": [
+				"rester"
+			]
+		},
+		"2bf1907026095053bec21d6f2d906d67": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to go out"
+			],
+			"fr": [
+				"sortir"
+			]
+		},
+		"afba7bb8e70c5eb0811b68974799e19b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I attended a lecture"
+			],
+			"fr": [
+				"J'ai assisté à une conférence"
+			]
+		},
+		"f273ed72fafc5da1afbfb16698f5b2fe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He asked me my name"
+			],
+			"fr": [
+				"Il m'a demandé mon nom"
+			]
+		},
+		"33f7d79dae3351c6b5ad170c0757ee43": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am waiting"
+			],
+			"fr": [
+				"J'attends"
+			]
+		},
+		"e7c51607b0de5c56a35cbdc3fa917b0c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Currently, I work in Paris"
+			],
+			"fr": [
+				"Actuellement, je travaille à Paris"
+			]
+		},
+		"4b5dad294b9f5eb28a6f6ebb7a089466": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I will possibly come"
+			],
+			"fr": [
+				"Je viendrai éventuellement"
+			]
+		},
+		"606d95cf0c8657d8b339ca1caa772fdd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am going to the bookshop"
+			],
+			"fr": [
+				"Je vais à la librairie"
+			]
+		},
+		"5db95f7028ab5b09bd6f481d2f0a4dcc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am going to the library"
+			],
+			"fr": [
+				"Je vais à la bibliothèque"
+			]
+		},
+		"4adf7067037e57768b593a86bc4db3fd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"This is a bad day"
+			],
+			"fr": [
+				"C'est une sale journée"
+			]
+		},
+		"4c7903f6837255a6ae553ef0ecbef045": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He is a great man"
+			],
+			"fr": [
+				"C'est un grand homme"
+			]
+		},
+		"cd7a1ca0da3e52c4ada947954ee87fde": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He is a tall man"
+			],
+			"fr": [
+				"C'est un homme grand"
+			]
+		},
+		"155e0aeb0d225ca3848da2a3bbaff2fd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The corner of the street"
+			],
+			"fr": [
+				"Le coin de la rue"
+			]
+		},
+		"e288b5510146517dad300402952af8e7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The flesh"
+			],
+			"fr": [
+				"La chair"
+			]
+		},
+		"4f39b41b20355cd496f5833f6c8903f2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The meat"
+			],
+			"fr": [
+				"La viande"
+			]
+		},
+		"0eec2404dd0d562cb6b0d239465fcbde": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He passed the exam"
+			],
+			"fr": [
+				"Il a réussi l'examen"
+			]
+		},
+		"3d7bd3dd371b50a1a9b7c77cb1bac734": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He took the exam"
+			],
+			"fr": [
+				"Il a passé l'examen"
+			]
+		},
+		"b64cd9f217045ec291e458544c4e4c25": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She stays at home"
+			],
+			"fr": [
+				"Elle reste à la maison"
+			]
+		},
+		"4862ed4a14145d5497c5871c1a8ffed4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He goes out every evening"
+			],
+			"fr": [
+				"Il sort tous les soirs"
+			]
+		},
+		"f7f58813d6865eaaab39cc6901a59c0b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I attended the meeting"
+			],
+			"fr": [
+				"J'ai assisté à la réunion"
+			]
+		},
+		"0445d76ad1195f3db219f1691f12e5a5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I waited for an hour"
+			],
+			"fr": [
+				"J'ai attendu une heure"
+			]
+		},
+		"3f450a31333e5e32ba7c6518508e5bde": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He asked me a question"
+			],
+			"fr": [
+				"Il m'a posé une question"
+			]
+		},
+		"b2fcf27197e75f248786478174da9eae": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She asked for help"
+			],
+			"fr": [
+				"Elle a demandé de l'aide"
+			]
+		},
+		"e7ac081308935f9c8da5519d044ac168": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Actually, I don't know"
+			],
+			"fr": [
+				"Actuellement, je ne sais pas"
+			]
+		},
+		"b45c1ae28d3a56d4ba783a4d8b403d5d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Eventually, I will come"
+			],
+			"fr": [
+				"Éventuellement, je viendrai"
+			]
+		}
+	}
+}

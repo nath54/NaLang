@@ -1,0 +1,178 @@
+{
+	"schema": 1,
+	"lesson": "l_conventions_ecriture",
+	"title": "French Writing Conventions",
+	"subtopics": [
+		{
+			"id": "punctuation",
+			"title": "Punctuation spacing",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "In French, is there a space before « ! »?",
+					"choices": [
+						"Yes",
+						"No",
+						"Only in formal writing"
+					],
+					"answer": 0,
+					"explanation": "French uses a space before ! ? : and ;.",
+					"id": "l_conventions_ecriture_punctuation_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is correct?",
+					"choices": [
+						"Bonjour !",
+						"Bonjour!",
+						"Bonjour ! "
+					],
+					"answer": 0,
+					"explanation": "Use a space before the exclamation mark.",
+					"id": "l_conventions_ecriture_punctuation_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Comment vas-tu ___",
+					"translation": "How are you?",
+					"answer": [
+						"?"
+					],
+					"explanation": "Use a space before the question mark.",
+					"id": "l_conventions_ecriture_punctuation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which punctuation mark uses a space before it in French?",
+					"choices": [
+						":",
+						".",
+						","
+					],
+					"answer": 0,
+					"explanation": "French uses a space before : and ;.",
+					"id": "l_conventions_ecriture_punctuation_4"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate with French punctuation: Hello!",
+					"answer": [
+						"Bonjour !"
+					],
+					"explanation": "Use a space before the exclamation mark.",
+					"id": "l_conventions_ecriture_punctuation_5"
+				}
+			]
+		},
+		{
+			"id": "typography",
+			"title": "Typography",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which quotation marks are standard in French?",
+					"choices": [
+						"« »",
+						"\" \"",
+						"“ ”"
+					],
+					"answer": 0,
+					"explanation": "French uses guillemets « ».",
+					"id": "l_conventions_ecriture_typography_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ va ?",
+					"translation": "How's it going?",
+					"answer": [
+						"Ça"
+					],
+					"explanation": "Ça uses a cedilla.",
+					"id": "l_conventions_ecriture_typography_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: today.",
+					"answer": [
+						"aujourd'hui"
+					],
+					"explanation": "Use an apostrophe in aujourd'hui.",
+					"id": "l_conventions_ecriture_typography_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Should French accents be kept on capital letters?",
+					"choices": [
+						"Generally yes",
+						"Never",
+						"Only in handwriting"
+					],
+					"answer": 0,
+					"explanation": "Accents are generally kept on capital letters.",
+					"id": "l_conventions_ecriture_typography_4"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is correct?",
+					"choices": [
+						"« Bonjour ! »",
+						"«Bonjour!»",
+						"\"Bonjour !\""
+					],
+					"answer": 0,
+					"explanation": "Use guillemets with spaces inside.",
+					"id": "l_conventions_ecriture_typography_5"
+				}
+			]
+		},
+		{
+			"id": "correspondence",
+			"title": "Correspondence",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "How do you start a formal letter?",
+					"choices": [
+						"Madame, Monsieur,",
+						"Salut,",
+						"À bientôt,"
+					],
+					"answer": 0,
+					"explanation": "Formal letters start with Madame, Monsieur,.",
+					"id": "l_conventions_ecriture_correspondence_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations ___.",
+					"translation": "Yours sincerely.",
+					"answer": [
+						"distinguées"
+					],
+					"explanation": "This is a formal closing formula.",
+					"id": "l_conventions_ecriture_correspondence_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: Best regards.",
+					"answer": [
+						"Cordialement"
+					],
+					"explanation": "Cordialement = best regards.",
+					"id": "l_conventions_ecriture_correspondence_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "How do you end an informal email?",
+					"choices": [
+						"À bientôt",
+						"Madame, Monsieur",
+						"Je vous prie d'agréer"
+					],
+					"answer": 0,
+					"explanation": "À bientôt is informal.",
+					"id": "l_conventions_ecriture_correspondence_4"
+				}
+			]
+		}
+	]
+}

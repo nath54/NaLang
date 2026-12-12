@@ -1,0 +1,555 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_vocabulaire_specialise",
+	"name": {
+		"en": "Specialized Vocabulary",
+		"fr": "Le vocabulaire spécialisé"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_vocabulaire_specialise",
+	"curriculum": "en_fr",
+	"elements": {
+		"51276fa4c9755fd48b3ebcc755d34f73": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"school"
+			],
+			"fr": [
+				"l'école"
+			]
+		},
+		"968378f1190b5ea7a353e9508ef03384": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"high school"
+			],
+			"fr": [
+				"le lycée"
+			]
+		},
+		"78fd0d4f2219568baa405eee410b9c38": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"university"
+			],
+			"fr": [
+				"l'université"
+			]
+		},
+		"8860b3ce49fc54c38bd56ab115dff0fc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"student"
+			],
+			"fr": [
+				"l'étudiant"
+			]
+		},
+		"0e282199d9b156e39cfc669d82bdca2c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"teacher"
+			],
+			"fr": [
+				"le professeur"
+			]
+		},
+		"0bb5580155c25f32b1bea2dbbd3a50a2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"course / class"
+			],
+			"fr": [
+				"le cours"
+			]
+		},
+		"66af2c8d78c35584b43b16005e6225b6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"exam"
+			],
+			"fr": [
+				"l'examen"
+			]
+		},
+		"da59cc0bf4cf5b118bdea961723700d3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"degree / diploma"
+			],
+			"fr": [
+				"le diplôme"
+			]
+		},
+		"e435f582b4925a22951fa2cd2347a481": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"homework"
+			],
+			"fr": [
+				"les devoirs"
+			]
+		},
+		"6c7d2e39e3465231a289adbcdaab77e4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"apartment"
+			],
+			"fr": [
+				"un appartement"
+			]
+		},
+		"3354ffec54305102b266df186b9eeeb1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"house"
+			],
+			"fr": [
+				"une maison"
+			]
+		},
+		"773503ef3af05ec7bea24259fe20ed57": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"rent"
+			],
+			"fr": [
+				"le loyer"
+			]
+		},
+		"84229fb746bf5dc4b564842855323057": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"tenant"
+			],
+			"fr": [
+				"le locataire"
+			]
+		},
+		"aa107a6673345d7585ac3a0bf3350ccf": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"landlord / owner"
+			],
+			"fr": [
+				"le propriétaire"
+			]
+		},
+		"8abfe415f25657989e03c38d5bf6b4dd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"bank"
+			],
+			"fr": [
+				"la banque"
+			]
+		},
+		"df4f43f2d3f251269e23d1de30ede1b9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"bank account"
+			],
+			"fr": [
+				"un compte bancaire"
+			]
+		},
+		"9d0c69634e075a029ec0af979a0a2b4c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"money"
+			],
+			"fr": [
+				"l'argent"
+			]
+		},
+		"2bc0b754a01854f992083880ecf3bee4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"loan"
+			],
+			"fr": [
+				"un prêt"
+			]
+		},
+		"ff5984400f775e04a636ffbd51740257": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"interest"
+			],
+			"fr": [
+				"les intérêts"
+			]
+		},
+		"47fb72b0c2cc545da692af5ee56e32e5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"bank card"
+			],
+			"fr": [
+				"la carte bancaire"
+			]
+		},
+		"faaf9fefa69651ac96969102a69fe2ac": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the environment"
+			],
+			"fr": [
+				"l'environnement"
+			]
+		},
+		"6bd6a14d5875545b8040420d1407d9ac": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"climate"
+			],
+			"fr": [
+				"le climat"
+			]
+		},
+		"40a61d588d8151d089b586cc821fbdd9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"pollution"
+			],
+			"fr": [
+				"la pollution"
+			]
+		},
+		"6546d735b6ef56b28a0f01641ed48de5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"recycling"
+			],
+			"fr": [
+				"le recyclage"
+			]
+		},
+		"01d23806b64951cb9e686c03ef4278d7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"energy"
+			],
+			"fr": [
+				"l'énergie"
+			]
+		},
+		"f801ca88f40953fcbd5b15ebeaecb3a9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"election"
+			],
+			"fr": [
+				"une élection"
+			]
+		},
+		"b9c3b5d84fcc5e9eadc8168794197cf7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"vote"
+			],
+			"fr": [
+				"le vote"
+			]
+		},
+		"c8c671725c2d52db9d6f77703f0f3f2e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"government"
+			],
+			"fr": [
+				"le gouvernement"
+			]
+		},
+		"7b830913670a5383ba82ad444e58396e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"president"
+			],
+			"fr": [
+				"le président"
+			]
+		},
+		"3b33ddd5b1c05f1fbe56cea181da5a11": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the media"
+			],
+			"fr": [
+				"les médias"
+			]
+		},
+		"6df82e1ffccd5ba99a49139b8f635dfe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the news"
+			],
+			"fr": [
+				"les nouvelles"
+			]
+		},
+		"383fc93b0a195ee08b96e91d6e33b2c3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"newspaper"
+			],
+			"fr": [
+				"le journal"
+			]
+		},
+		"2461a117c39e5518b2ef16389c58b4c5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"television"
+			],
+			"fr": [
+				"la télévision"
+			]
+		},
+		"1ce4f854c20d5044abd8c22590c26076": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"internet"
+			],
+			"fr": [
+				"Internet"
+			]
+		},
+		"86ac3edbecec5af6b3fa9d07b822197c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I go to school"
+			],
+			"fr": [
+				"Je vais à l'école"
+			]
+		},
+		"7ab9a5c3d301556185b7101e6ecb94f8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She studies at university"
+			],
+			"fr": [
+				"Elle étudie à l'université"
+			]
+		},
+		"b5a6ebd48594597ca9aa003226bd1a9e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I rent an apartment"
+			],
+			"fr": [
+				"Je loue un appartement"
+			]
+		},
+		"c3dbb1269b2b51b783ad7ccf976bb47e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I opened a bank account"
+			],
+			"fr": [
+				"J'ai ouvert un compte bancaire"
+			]
+		},
+		"d2fee4ea30075874bb6e8bbc07a0938a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We must protect the environment"
+			],
+			"fr": [
+				"Il faut protéger l'environnement"
+			]
+		},
+		"42d71fe653ad5b6f8a598d8aa3023061": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The election is next week"
+			],
+			"fr": [
+				"L'élection est la semaine prochaine"
+			]
+		},
+		"4b01596fbb3851c982760f1259f4568b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The media are important"
+			],
+			"fr": [
+				"Les médias sont importants"
+			]
+		},
+		"1dfb41bd79575ef1b7092fb53913f5ab": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I read the newspaper"
+			],
+			"fr": [
+				"Je lis le journal"
+			]
+		},
+		"5aafe9e903515be7b057a3624adfe980": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He works at the bank"
+			],
+			"fr": [
+				"Il travaille à la banque"
+			]
+		},
+		"49be5decee1b52b6b6c4637933dcfe2d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She pays the rent"
+			],
+			"fr": [
+				"Elle paie le loyer"
+			]
+		},
+		"c19d5cfa0bf5529da741b6b9e63f24e5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The government announced a new law"
+			],
+			"fr": [
+				"Le gouvernement a annoncé une nouvelle loi"
+			]
+		},
+		"674d598add505ef5b368b9cd04edd2ad": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Climate change is a global issue"
+			],
+			"fr": [
+				"Le changement climatique est un problème mondial"
+			]
+		},
+		"c1cd50661b0d59eaad3bedc4f4c5d174": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Recycling is important"
+			],
+			"fr": [
+				"Le recyclage est important"
+			]
+		},
+		"701119c4e1ff5ba29913d3c38a503410": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I watch television"
+			],
+			"fr": [
+				"Je regarde la télévision"
+			]
+		},
+		"02aac64c2c90556d929ccd36c0ff0f45": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I read the news"
+			],
+			"fr": [
+				"Je lis les nouvelles"
+			]
+		}
+	}
+}

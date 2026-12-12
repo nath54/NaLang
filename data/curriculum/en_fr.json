@@ -1023,6 +1023,91 @@
 					"sheet": "lesson_en_fr_l_imparfait_subjonctif.json"
 				}
 			]
+		},
+		{
+			"id": "u39_faux_amis",
+			"title": "False Friends",
+			"description": "French and English words that look alike but mean different things.",
+			"lessons": [
+				{
+					"id": "l_faux_amis",
+					"title": "Faux Amis — False Friends",
+					"course": "Vocabulaire/Expressions/Faux_Amis.txt",
+					"exercises": "Vocabulaire/Expressions/Faux_Amis.json",
+					"prerequisites": [
+						"l_imparfait_subjonctif"
+					],
+					"sheet": "lesson_en_fr_l_faux_amis.json"
+				}
+			]
+		},
+		{
+			"id": "u40_francais_familier",
+			"title": "Informal and Spoken French",
+			"description": "Dropping ne, contractions, slang, and verlan.",
+			"lessons": [
+				{
+					"id": "l_francais_familier",
+					"title": "Informal and Spoken French",
+					"course": "Vocabulaire/Expressions/Francais_Familier.txt",
+					"exercises": "Vocabulaire/Expressions/Francais_Familier.json",
+					"prerequisites": [
+						"l_faux_amis"
+					],
+					"sheet": "lesson_en_fr_l_francais_familier.json"
+				}
+			]
+		},
+		{
+			"id": "u41_conventions_ecriture",
+			"title": "French Writing Conventions",
+			"description": "Punctuation spacing, guillemets, accents, and correspondence formulas.",
+			"lessons": [
+				{
+					"id": "l_conventions_ecriture",
+					"title": "French Writing Conventions",
+					"course": "Vocabulaire/Expressions/Conventions_Ecriture.txt",
+					"exercises": "Vocabulaire/Expressions/Conventions_Ecriture.json",
+					"prerequisites": [
+						"l_francais_familier"
+					],
+					"sheet": "lesson_en_fr_l_conventions_ecriture.json"
+				}
+			]
+		},
+		{
+			"id": "u42_variantes_francophones",
+			"title": "Francophone Variants",
+			"description": "Belgian, Swiss, Quebec, and African French vocabulary and pronunciation.",
+			"lessons": [
+				{
+					"id": "l_variantes_francophones",
+					"title": "Francophone Variants",
+					"course": "Vocabulaire/Francophonie/Variantes_Francophones.txt",
+					"exercises": "Vocabulaire/Francophonie/Variantes_Francophones.json",
+					"prerequisites": [
+						"l_conventions_ecriture"
+					],
+					"sheet": "lesson_en_fr_l_variantes_francophones.json"
+				}
+			]
+		},
+		{
+			"id": "u43_vocabulaire_specialise",
+			"title": "Specialized Vocabulary",
+			"description": "Education, housing, banking, environment, politics, and media.",
+			"lessons": [
+				{
+					"id": "l_vocabulaire_specialise",
+					"title": "Specialized Vocabulary",
+					"course": "Vocabulaire/Specialise/Vocabulaire_Specialise.txt",
+					"exercises": "Vocabulaire/Specialise/Vocabulaire_Specialise.json",
+					"prerequisites": [
+						"l_variantes_francophones"
+					],
+					"sheet": "lesson_en_fr_l_vocabulaire_specialise.json"
+				}
+			]
 		}
 	]
 }

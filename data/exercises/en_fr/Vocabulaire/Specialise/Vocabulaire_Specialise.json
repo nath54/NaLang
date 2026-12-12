@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_vocabulaire_specialise",
+	"title": "Specialized Vocabulary",
+	"subtopics": [
+		{
+			"id": "education",
+			"title": "Education",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « l'école »?",
+					"choices": [
+						"school",
+						"university",
+						"library"
+					],
+					"answer": 0,
+					"explanation": "L'école = school.",
+					"id": "l_vocabulaire_specialise_education_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je vais ___ école.",
+					"translation": "I go to school.",
+					"answer": [
+						"à l'"
+					],
+					"explanation": "À l'école = to school.",
+					"id": "l_vocabulaire_specialise_education_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: university.",
+					"answer": [
+						"l'université"
+					],
+					"explanation": "L'université = university.",
+					"id": "l_vocabulaire_specialise_education_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What is « un lycée »?",
+					"choices": [
+						"high school",
+						"primary school",
+						"university"
+					],
+					"answer": 0,
+					"explanation": "Un lycée = high school.",
+					"id": "l_vocabulaire_specialise_education_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle étudie ___ université.",
+					"translation": "She studies at university.",
+					"answer": [
+						"à l'"
+					],
+					"explanation": "À l'université = at university.",
+					"id": "l_vocabulaire_specialise_education_5"
+				}
+			]
+		},
+		{
+			"id": "housing_banking",
+			"title": "Housing and banking",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « un appartement »?",
+					"choices": [
+						"apartment",
+						"house",
+						"garage"
+					],
+					"answer": 0,
+					"explanation": "Un appartement = apartment.",
+					"id": "l_vocabulaire_specialise_housing_banking_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je loue ___ appartement.",
+					"translation": "I rent an apartment.",
+					"answer": [
+						"un"
+					],
+					"explanation": "Un appartement = an apartment.",
+					"id": "l_vocabulaire_specialise_housing_banking_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: bank.",
+					"answer": [
+						"la banque"
+					],
+					"explanation": "La banque = bank.",
+					"id": "l_vocabulaire_specialise_housing_banking_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What is « un compte bancaire »?",
+					"choices": [
+						"bank account",
+						"bank card",
+						"loan"
+					],
+					"answer": 0,
+					"explanation": "Un compte bancaire = bank account.",
+					"id": "l_vocabulaire_specialise_housing_banking_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai ouvert ___ compte bancaire.",
+					"translation": "I opened a bank account.",
+					"answer": [
+						"un"
+					],
+					"explanation": "Un compte bancaire = a bank account.",
+					"id": "l_vocabulaire_specialise_housing_banking_5"
+				}
+			]
+		},
+		{
+			"id": "environment",
+			"title": "Environment, politics, and media",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « l'environnement »?",
+					"choices": [
+						"the environment",
+						"the government",
+						"the media"
+					],
+					"answer": 0,
+					"explanation": "L'environnement = the environment.",
+					"id": "l_vocabulaire_specialise_environment_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il faut protéger ___ environnement.",
+					"translation": "We must protect the environment.",
+					"answer": [
+						"l'"
+					],
+					"explanation": "L'environnement = the environment.",
+					"id": "l_vocabulaire_specialise_environment_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: election.",
+					"answer": [
+						"une élection"
+					],
+					"explanation": "Une élection = election.",
+					"id": "l_vocabulaire_specialise_environment_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What is « les médias »?",
+					"choices": [
+						"the media",
+						"the news",
+						"the election"
+					],
+					"answer": 0,
+					"explanation": "Les médias = the media.",
+					"id": "l_vocabulaire_specialise_environment_4"
+				}
+			]
+		}
+	]
+}
