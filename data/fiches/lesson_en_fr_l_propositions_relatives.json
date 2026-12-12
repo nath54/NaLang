@@ -1,0 +1,456 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_propositions_relatives",
+	"name": {
+		"en": "Relative Clauses",
+		"fr": "Les propositions relatives"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_propositions_relatives",
+	"curriculum": "en_fr",
+	"elements": {
+		"16f23d80720f520a829b589455de5fd2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"who"
+			],
+			"fr": [
+				"qui"
+			]
+		},
+		"ef42e3d8b0575410965e3f2520fc22c1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"whom"
+			],
+			"fr": [
+				"que"
+			]
+		},
+		"78f98776e1e55b01b2433d54c768f6aa": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that"
+			],
+			"fr": [
+				"que"
+			]
+		},
+		"a10b85ad3b89586c93bb514f0d81d54c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"which"
+			],
+			"fr": [
+				"qui"
+			]
+		},
+		"ec5ac961a74a5ba38418057d99a2d2a4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"where"
+			],
+			"fr": [
+				"où"
+			]
+		},
+		"22a17a3f5f2d572dabfcf21f8f12402d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"of which"
+			],
+			"fr": [
+				"dont"
+			]
+		},
+		"b03f1633474b571e9dd2153ed4fb1c14": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"whose"
+			],
+			"fr": [
+				"dont"
+			]
+		},
+		"a618f92f548856af92c9d0f1cd5dbed8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the man who is speaking"
+			],
+			"fr": [
+				"l'homme qui parle"
+			]
+		},
+		"1a157a1b1874555eaed3bd1d306fb463": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the book that I am reading"
+			],
+			"fr": [
+				"le livre que je lis"
+			]
+		},
+		"82d5cb16057b524eb1e573b8f1f60726": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the woman whom I know"
+			],
+			"fr": [
+				"la femme que je connais"
+			]
+		},
+		"01e32d46e73b5b41922e9f4338e38c6b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the book I am talking about"
+			],
+			"fr": [
+				"le livre dont je parle"
+			]
+		},
+		"f420cdd7d7fb5f3daf847c5047c37bf6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the house where I live"
+			],
+			"fr": [
+				"la maison où j'habite"
+			]
+		},
+		"71f449bb2fc55b2f98752cd65661c525": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the day we arrived"
+			],
+			"fr": [
+				"le jour où nous sommes arrivés"
+			]
+		},
+		"9f78e2abf7bf59f6b7a4bcf1f410fdbe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the person I am thinking about"
+			],
+			"fr": [
+				"la personne à laquelle je pense"
+			]
+		},
+		"0d6650f6b8e059d48a811cde97a9ed1e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"what surprises me"
+			],
+			"fr": [
+				"ce qui me surprend"
+			]
+		},
+		"60e853037474527b937edc69839dc2f1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"what I want"
+			],
+			"fr": [
+				"ce que je veux"
+			]
+		},
+		"4ce763c9eb195563b844549c5871f6e8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"what I know"
+			],
+			"fr": [
+				"ce que je sais"
+			]
+		},
+		"f21933bf78ef55a0ac3b597a46d0384f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that which"
+			],
+			"fr": [
+				"ce qui"
+			]
+		},
+		"7c57ddd85c5154ed89ef1819052ac56b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the one which"
+			],
+			"fr": [
+				"celui qui"
+			]
+		},
+		"f486ff22b6225acabbf1316de4d6abb0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to which"
+			],
+			"fr": [
+				"auquel"
+			]
+		},
+		"ce866dbba90c5abcb286db7b7d43cfa8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to which (feminine)"
+			],
+			"fr": [
+				"à laquelle"
+			]
+		},
+		"70ec804190c35145bb9de465a3e95799": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"of which (plural)"
+			],
+			"fr": [
+				"desquels"
+			]
+		},
+		"aaa32f86605357b39a0e2472f427ff6b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"relative pronoun"
+			],
+			"fr": [
+				"le pronom relatif"
+			]
+		},
+		"0f65914fff7b5797bbbbb8ffe153bc7f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"relative clause"
+			],
+			"fr": [
+				"la proposition relative"
+			]
+		},
+		"e7bdd2dbe7f5575386f2923983a98484": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"subject"
+			],
+			"fr": [
+				"le sujet"
+			]
+		},
+		"511d97fbd57a56449941e7dc99cd008c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"direct object"
+			],
+			"fr": [
+				"le complément d'objet direct"
+			]
+		},
+		"73995107279d5cccaecd7ae79bf770ce": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"place"
+			],
+			"fr": [
+				"le lieu"
+			]
+		},
+		"f4f73387b21250f2a80f6d1eb1a7823f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"time"
+			],
+			"fr": [
+				"le temps"
+			]
+		},
+		"b10a5e81127e5b5586c3dc0fdb6bd790": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to speak about"
+			],
+			"fr": [
+				"parler de"
+			]
+		},
+		"e422bc49774f5a47a7f177c74a840d2f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to think about"
+			],
+			"fr": [
+				"penser à"
+			]
+		},
+		"2719d3105db352c088531b3763f8789e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The book that I am reading is interesting"
+			],
+			"fr": [
+				"Le livre que je lis est intéressant"
+			]
+		},
+		"7eb30ab6062652e799275fe97dc49b42": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The man who is speaking is my uncle"
+			],
+			"fr": [
+				"L'homme qui parle est mon oncle"
+			]
+		},
+		"9a613f511d9652dab0f8d062125a4853": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The woman whom I know is a doctor"
+			],
+			"fr": [
+				"La femme que je connais est médecin"
+			]
+		},
+		"6295f3b32b3d58d2a6157cb9d2074319": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The house where I live is small"
+			],
+			"fr": [
+				"La maison où j'habite est petite"
+			]
+		},
+		"7107f1004f3c56fc85714f722535204c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The person I am thinking about is my friend"
+			],
+			"fr": [
+				"La personne à laquelle je pense est mon amie"
+			]
+		},
+		"8d67ead3154c50738f7a341fc15e4e31": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"What surprises me is his calmness"
+			],
+			"fr": [
+				"Ce qui me surprend, c'est son calme"
+			]
+		},
+		"d04501dfa61e58f8aa8a087ab7cbd846": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"What I want is to learn"
+			],
+			"fr": [
+				"Ce que je veux, c'est apprendre"
+			]
+		},
+		"9f70f0aebc865436aabb8821de8719f7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"What I need is rest"
+			],
+			"fr": [
+				"Ce dont j'ai besoin, c'est de repos"
+			]
+		},
+		"45e8a2b9a7a05627b7b6a51478a5cd9d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The project I am working on is difficult"
+			],
+			"fr": [
+				"Le projet auquel je travaille est difficile"
+			]
+		},
+		"4a47e124edc25f1ebd7ac98a1f07917d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The book I am reading is the one I told you about"
+			],
+			"fr": [
+				"Le livre que je lis est celui dont je t'ai parlé"
+			]
+		}
+	}
+}

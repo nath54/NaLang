@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_propositions_relatives",
+	"title": "Relative Clauses",
+	"subtopics": [
+		{
+			"id": "qui_que",
+			"title": "Qui and que",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which relative pronoun is the subject?",
+					"choices": [
+						"qui",
+						"que",
+						"dont"
+					],
+					"answer": 0,
+					"explanation": "Qui is the subject of the relative clause.",
+					"id": "l_propositions_relatives_qui_que_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "L'homme ___ parle est mon oncle.",
+					"translation": "The man who is speaking is my uncle.",
+					"answer": [
+						"qui"
+					],
+					"explanation": "Qui is the subject of parle.",
+					"id": "l_propositions_relatives_qui_que_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the book that I am reading.",
+					"answer": [
+						"le livre que je lis"
+					],
+					"explanation": "Que is the direct object of lis.",
+					"id": "l_propositions_relatives_qui_que_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which relative pronoun is the direct object?",
+					"choices": [
+						"que",
+						"qui",
+						"où"
+					],
+					"answer": 0,
+					"explanation": "Que is the direct object.",
+					"id": "l_propositions_relatives_qui_que_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "La femme ___ je connais est médecin.",
+					"translation": "The woman whom I know is a doctor.",
+					"answer": [
+						"que"
+					],
+					"explanation": "Que is the direct object of connais.",
+					"id": "l_propositions_relatives_qui_que_5"
+				}
+			]
+		},
+		{
+			"id": "dont_ou",
+			"title": "Dont and où",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "When do you use « dont »?",
+					"choices": [
+						"To replace de + noun",
+						"To replace à + noun",
+						"To replace a subject"
+					],
+					"answer": 0,
+					"explanation": "Dont replaces de + noun.",
+					"id": "l_propositions_relatives_dont_ou_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Le livre ___ je parle est intéressant.",
+					"translation": "The book I am talking about is interesting.",
+					"answer": [
+						"dont"
+					],
+					"explanation": "Parler de → dont.",
+					"id": "l_propositions_relatives_dont_ou_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the house where I live.",
+					"answer": [
+						"la maison où j'habite"
+					],
+					"explanation": "Où expresses place.",
+					"id": "l_propositions_relatives_dont_ou_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which relative pronoun expresses place or time?",
+					"choices": [
+						"où",
+						"que",
+						"dont"
+					],
+					"answer": 0,
+					"explanation": "Où can express place or time.",
+					"id": "l_propositions_relatives_dont_ou_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Le jour ___ nous sommes arrivés était pluvieux.",
+					"translation": "The day we arrived was rainy.",
+					"answer": [
+						"où"
+					],
+					"explanation": "Où expresses time here.",
+					"id": "l_propositions_relatives_dont_ou_5"
+				}
+			]
+		},
+		{
+			"id": "lequel",
+			"title": "Lequel and ce qui",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which form replaces « à + lequel » for a masculine singular noun?",
+					"choices": [
+						"auquel",
+						"duquel",
+						"à laquelle"
+					],
+					"answer": 0,
+					"explanation": "À + lequel contracts to auquel.",
+					"id": "l_propositions_relatives_lequel_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "La personne ___ je pense est mon amie.",
+					"translation": "The person I am thinking about is my friend.",
+					"answer": [
+						"à laquelle"
+					],
+					"explanation": "Penser à → à laquelle (feminine).",
+					"id": "l_propositions_relatives_lequel_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: what surprises me.",
+					"answer": [
+						"ce qui me surprend"
+					],
+					"explanation": "Ce qui is the subject.",
+					"id": "l_propositions_relatives_lequel_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which form means « what » as an object?",
+					"choices": [
+						"ce que",
+						"ce qui",
+						"ce dont"
+					],
+					"answer": 0,
+					"explanation": "Ce que is the direct object.",
+					"id": "l_propositions_relatives_lequel_4"
+				}
+			]
+		}
+	]
+}

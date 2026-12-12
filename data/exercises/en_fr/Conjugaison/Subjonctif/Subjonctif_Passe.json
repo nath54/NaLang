@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_subjonctif_passe",
+	"title": "The Past Subjunctive",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "How is the subjonctif passé formed?",
+					"choices": [
+						"subjonctif présent of avoir/être + past participle",
+						"subjonctif présent of aller + infinitive",
+						"futur simple of avoir/être + past participle"
+					],
+					"answer": 0,
+					"explanation": "Subjonctif passé = subjonctif présent auxiliary + past participle.",
+					"id": "l_subjonctif_passe_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je suis content que tu ___ réussi.",
+					"translation": "I am happy that you succeeded.",
+					"answer": [
+						"aies"
+					],
+					"explanation": "Avoir in the subjonctif présent: tu aies.",
+					"id": "l_subjonctif_passe_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I am sorry that she left.",
+					"answer": [
+						"Je suis désolé qu'elle soit partie"
+					],
+					"explanation": "Partir uses être: qu'elle soit partie.",
+					"id": "l_subjonctif_passe_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which auxiliary does « partir » use in the subjonctif passé?",
+					"choices": [
+						"être",
+						"avoir",
+						"aller"
+					],
+					"answer": 0,
+					"explanation": "Partir uses être in compound tenses.",
+					"id": "l_subjonctif_passe_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il faut que nous ___ arrivés avant midi.",
+					"translation": "We must have arrived before noon.",
+					"answer": [
+						"soyons"
+					],
+					"explanation": "Être in the subjonctif présent: nous soyons.",
+					"id": "l_subjonctif_passe_formation_5"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does the subjonctif passé express?",
+					"choices": [
+						"A completed action viewed with emotion, doubt, or necessity",
+						"A future action",
+						"A habitual action"
+					],
+					"answer": 0,
+					"explanation": "It presents a completed action in a subordinate clause.",
+					"id": "l_subjonctif_passe_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je doute qu'il ___ fini.",
+					"translation": "I doubt that he has finished.",
+					"answer": [
+						"ait"
+					],
+					"explanation": "Avoir in the subjonctif présent: il ait.",
+					"id": "l_subjonctif_passe_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I am surprised that you did that.",
+					"answer": [
+						"Je suis surpris que tu aies fait ça"
+					],
+					"explanation": "Faire → fait.",
+					"id": "l_subjonctif_passe_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence uses the subjonctif passé?",
+					"choices": [
+						"Bien qu'elle ait travaillé, elle n'a pas réussi.",
+						"Bien qu'elle travaille, elle ne réussit pas.",
+						"Elle a travaillé et elle a réussi."
+					],
+					"answer": 0,
+					"explanation": "Ait travaillé is the subjonctif passé.",
+					"id": "l_subjonctif_passe_usage_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Bien qu'il ___ parti, on parle encore de lui.",
+					"translation": "Although he has left, we still talk about him.",
+					"answer": [
+						"soit"
+					],
+					"explanation": "Partir uses être: qu'il soit parti.",
+					"id": "l_subjonctif_passe_usage_5"
+				}
+			]
+		},
+		{
+			"id": "contrast",
+			"title": "Subjonctif présent vs passé",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which form shows a completed action?",
+					"choices": [
+						"subjonctif passé",
+						"subjonctif présent",
+						"Both show completion"
+					],
+					"answer": 0,
+					"explanation": "The subjonctif passé shows completion.",
+					"id": "l_subjonctif_passe_contrast_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il faut que tu ___ maintenant.",
+					"translation": "You must leave now.",
+					"answer": [
+						"partes"
+					],
+					"explanation": "Present subjunctive for a current necessity.",
+					"id": "l_subjonctif_passe_contrast_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I am happy that you are here.",
+					"answer": [
+						"Je suis content que tu sois là"
+					],
+					"explanation": "Present subjunctive for a current state.",
+					"id": "l_subjonctif_passe_contrast_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence uses the subjonctif présent?",
+					"choices": [
+						"Je veux que tu viennes.",
+						"Je suis content que tu sois venu.",
+						"Je doute qu'il ait fini."
+					],
+					"answer": 0,
+					"explanation": "Viennes is the subjonctif présent.",
+					"id": "l_subjonctif_passe_contrast_4"
+				}
+			]
+		}
+	]
+}

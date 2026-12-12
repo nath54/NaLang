@@ -27,12 +27,14 @@ try:
     from en_fr_phase5_lessons import EXTRA_LESSONS as EXTRA_LESSONS_3
     from en_fr_phase6_lessons import EXTRA_LESSONS as EXTRA_LESSONS_4
     from en_fr_phase7_lessons import EXTRA_LESSONS as EXTRA_LESSONS_5
+    from en_fr_phase8_lessons import EXTRA_LESSONS as EXTRA_LESSONS_6
 except ModuleNotFoundError:  # when run as ``python -m tools.build_en_fr_content``
     from tools.en_fr_phase3_lessons import EXTRA_LESSONS
     from tools.en_fr_phase4_lessons import EXTRA_LESSONS as EXTRA_LESSONS_2
     from tools.en_fr_phase5_lessons import EXTRA_LESSONS as EXTRA_LESSONS_3
     from tools.en_fr_phase6_lessons import EXTRA_LESSONS as EXTRA_LESSONS_4
     from tools.en_fr_phase7_lessons import EXTRA_LESSONS as EXTRA_LESSONS_5
+    from tools.en_fr_phase8_lessons import EXTRA_LESSONS as EXTRA_LESSONS_6
 
 ROOT = Path(__file__).resolve().parents[1]
 COURSES_DIR = ROOT / "data" / "cours" / "en_fr"
@@ -1425,7 +1427,7 @@ LESSONS = [
             ("don't get up! (tu)", "Ne te lève pas !"),
         ],
     },
-] + EXTRA_LESSONS + EXTRA_LESSONS_2 + EXTRA_LESSONS_3 + EXTRA_LESSONS_4 + EXTRA_LESSONS_5
+] + EXTRA_LESSONS + EXTRA_LESSONS_2 + EXTRA_LESSONS_3 + EXTRA_LESSONS_4 + EXTRA_LESSONS_5 + EXTRA_LESSONS_6
 
 
 UNITS = [
@@ -1634,6 +1636,38 @@ UNITS = [
         "description": "Devices, the internet, social media, and common digital actions.",
         "lessons": [
             "l_technologie",
+        ],
+    },
+    {
+        "id": "u22_pronoms_indefinis",
+        "title": "Indefinite Pronouns",
+        "description": "Someone, nobody, everything, several, and other indefinite pronouns.",
+        "lessons": [
+            "l_pronoms_indefinis",
+        ],
+    },
+    {
+        "id": "u23_futur_anterieur",
+        "title": "The Future Perfect",
+        "description": "Actions completed before a future moment, and suppositions about the past.",
+        "lessons": [
+            "l_futur_anterieur",
+        ],
+    },
+    {
+        "id": "u24_subjonctif_passe",
+        "title": "The Past Subjunctive",
+        "description": "Completed actions after emotion, doubt, necessity, and concession.",
+        "lessons": [
+            "l_subjonctif_passe",
+        ],
+    },
+    {
+        "id": "u25_propositions_relatives",
+        "title": "Relative Clauses",
+        "description": "Qui, que, dont, où, lequel, and ce qui/ce que.",
+        "lessons": [
+            "l_propositions_relatives",
         ],
     },
 ]

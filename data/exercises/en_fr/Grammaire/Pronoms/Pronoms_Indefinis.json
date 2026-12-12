@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_pronoms_indefinis",
+	"title": "Indefinite Pronouns",
+	"subtopics": [
+		{
+			"id": "people",
+			"title": "People",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « quelqu'un » mean?",
+					"choices": [
+						"someone",
+						"nobody",
+						"everyone"
+					],
+					"answer": 0,
+					"explanation": "Quelqu'un = someone.",
+					"id": "l_pronoms_indefinis_people_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ est à la porte.",
+					"translation": "Someone is at the door.",
+					"answer": [
+						"Quelqu'un"
+					],
+					"explanation": "Quelqu'un = someone.",
+					"id": "l_pronoms_indefinis_people_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: nobody.",
+					"answer": [
+						"personne"
+					],
+					"explanation": "Personne = nobody.",
+					"id": "l_pronoms_indefinis_people_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « each person »?",
+					"choices": [
+						"chacun",
+						"tout le monde",
+						"quelqu'un"
+					],
+					"answer": 0,
+					"explanation": "Chacun = each person.",
+					"id": "l_pronoms_indefinis_people_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ peut apprendre une langue.",
+					"translation": "Everyone can learn a language.",
+					"answer": [
+						"Tout le monde"
+					],
+					"explanation": "Tout le monde = everyone.",
+					"id": "l_pronoms_indefinis_people_5"
+				}
+			]
+		},
+		{
+			"id": "things",
+			"title": "Things",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « quelque chose » mean?",
+					"choices": [
+						"something",
+						"nothing",
+						"everything"
+					],
+					"answer": 0,
+					"explanation": "Quelque chose = something.",
+					"id": "l_pronoms_indefinis_things_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je veux ___ à boire.",
+					"translation": "I want something to drink.",
+					"answer": [
+						"quelque chose"
+					],
+					"explanation": "Quelque chose = something.",
+					"id": "l_pronoms_indefinis_things_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: nothing.",
+					"answer": [
+						"rien"
+					],
+					"explanation": "Rien = nothing.",
+					"id": "l_pronoms_indefinis_things_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « everything »?",
+					"choices": [
+						"tout",
+						"rien",
+						"quelque chose"
+					],
+					"answer": 0,
+					"explanation": "Tout = everything.",
+					"id": "l_pronoms_indefinis_things_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il n'y a ___ à faire.",
+					"translation": "There is nothing to do.",
+					"answer": [
+						"rien"
+					],
+					"explanation": "Rien is negative and needs ne.",
+					"id": "l_pronoms_indefinis_things_5"
+				}
+			]
+		},
+		{
+			"id": "quantity",
+			"title": "Quantity",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « aucun » mean?",
+					"choices": [
+						"none / not any",
+						"several",
+						"a few"
+					],
+					"answer": 0,
+					"explanation": "Aucun = none / not any.",
+					"id": "l_pronoms_indefinis_quantity_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ étudiant n'est venu.",
+					"translation": "No student came.",
+					"answer": [
+						"Aucun"
+					],
+					"explanation": "Aucun agrees with the masculine noun étudiant.",
+					"id": "l_pronoms_indefinis_quantity_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: several.",
+					"answer": [
+						"plusieurs"
+					],
+					"explanation": "Plusieurs = several.",
+					"id": "l_pronoms_indefinis_quantity_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « some people »?",
+					"choices": [
+						"certaines personnes",
+						"tout le monde",
+						"personne"
+					],
+					"answer": 0,
+					"explanation": "Certaines personnes = some people.",
+					"id": "l_pronoms_indefinis_quantity_4"
+				}
+			]
+		}
+	]
+}

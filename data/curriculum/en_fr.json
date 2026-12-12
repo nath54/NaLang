@@ -684,6 +684,74 @@
 					"sheet": "lesson_en_fr_l_technologie.json"
 				}
 			]
+		},
+		{
+			"id": "u22_pronoms_indefinis",
+			"title": "Indefinite Pronouns",
+			"description": "Someone, nobody, everything, several, and other indefinite pronouns.",
+			"lessons": [
+				{
+					"id": "l_pronoms_indefinis",
+					"title": "Indefinite Pronouns",
+					"course": "Grammaire/Pronoms/Pronoms_Indefinis.txt",
+					"exercises": "Grammaire/Pronoms/Pronoms_Indefinis.json",
+					"prerequisites": [
+						"l_technologie"
+					],
+					"sheet": "lesson_en_fr_l_pronoms_indefinis.json"
+				}
+			]
+		},
+		{
+			"id": "u23_futur_anterieur",
+			"title": "The Future Perfect",
+			"description": "Actions completed before a future moment, and suppositions about the past.",
+			"lessons": [
+				{
+					"id": "l_futur_anterieur",
+					"title": "The Future Perfect",
+					"course": "Conjugaison/Indicatif/Futur_Anterieur.txt",
+					"exercises": "Conjugaison/Indicatif/Futur_Anterieur.json",
+					"prerequisites": [
+						"l_pronoms_indefinis"
+					],
+					"sheet": "lesson_en_fr_l_futur_anterieur.json"
+				}
+			]
+		},
+		{
+			"id": "u24_subjonctif_passe",
+			"title": "The Past Subjunctive",
+			"description": "Completed actions after emotion, doubt, necessity, and concession.",
+			"lessons": [
+				{
+					"id": "l_subjonctif_passe",
+					"title": "The Past Subjunctive",
+					"course": "Conjugaison/Subjonctif/Subjonctif_Passe.txt",
+					"exercises": "Conjugaison/Subjonctif/Subjonctif_Passe.json",
+					"prerequisites": [
+						"l_futur_anterieur"
+					],
+					"sheet": "lesson_en_fr_l_subjonctif_passe.json"
+				}
+			]
+		},
+		{
+			"id": "u25_propositions_relatives",
+			"title": "Relative Clauses",
+			"description": "Qui, que, dont, où, lequel, and ce qui/ce que.",
+			"lessons": [
+				{
+					"id": "l_propositions_relatives",
+					"title": "Relative Clauses",
+					"course": "Grammaire/Phrases/Propositions_Relatives.txt",
+					"exercises": "Grammaire/Phrases/Propositions_Relatives.json",
+					"prerequisites": [
+						"l_subjonctif_passe"
+					],
+					"sheet": "lesson_en_fr_l_propositions_relatives.json"
+				}
+			]
 		}
 	]
 }

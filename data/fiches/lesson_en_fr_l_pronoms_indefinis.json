@@ -1,0 +1,368 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_pronoms_indefinis",
+	"name": {
+		"en": "Indefinite Pronouns",
+		"fr": "Les pronoms indéfinis"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_pronoms_indefinis",
+	"curriculum": "en_fr",
+	"elements": {
+		"77958624028254628b6bc7193fbd7cce": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"someone"
+			],
+			"fr": [
+				"quelqu'un"
+			]
+		},
+		"8e9bd1ec5cfc5d4fb71b8106c1d26f16": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"nobody"
+			],
+			"fr": [
+				"personne"
+			]
+		},
+		"ad8ef1f746d75d0da508d1160a605442": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"everyone"
+			],
+			"fr": [
+				"tout le monde"
+			]
+		},
+		"1a340e669f315566a16dbe1b7fe0e6fa": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"each person"
+			],
+			"fr": [
+				"chacun"
+			]
+		},
+		"6817cbedb1345594af1611fb1a16c684": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"anyone"
+			],
+			"fr": [
+				"n'importe qui"
+			]
+		},
+		"8aad827e82355811b93827e118dcd740": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"something"
+			],
+			"fr": [
+				"quelque chose"
+			]
+		},
+		"5118a5ba9b175c08afe55f1f1027c83b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"nothing"
+			],
+			"fr": [
+				"rien"
+			]
+		},
+		"7cdc285e9f7a56778751ba5354125175": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"everything"
+			],
+			"fr": [
+				"tout"
+			]
+		},
+		"63138ed6886956eaae5e6023fe8ae405": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"anything"
+			],
+			"fr": [
+				"n'importe quoi"
+			]
+		},
+		"d692dd2efd94517ab103b9ad539db1bb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"all"
+			],
+			"fr": [
+				"tous"
+			]
+		},
+		"0dc821886c4152ed9414e3f3e0624c58": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"none / not any"
+			],
+			"fr": [
+				"aucun"
+			]
+		},
+		"d32429bfa7df5591b1c25138bf57b32e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"several"
+			],
+			"fr": [
+				"plusieurs"
+			]
+		},
+		"65aaa42d58f55050b4b4ac2458f55173": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"some / certain"
+			],
+			"fr": [
+				"certains"
+			]
+		},
+		"c09e7a44300f5ea59685d5b1d2d100b0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a few"
+			],
+			"fr": [
+				"quelques-uns"
+			]
+		},
+		"c2eb02dab2ed58a89031e9501e88f533": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"some people"
+			],
+			"fr": [
+				"certaines personnes"
+			]
+		},
+		"38f83a33c1605e0aaae8c4580471899b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"some things"
+			],
+			"fr": [
+				"certaines choses"
+			]
+		},
+		"a9615fb5f69054d3bb028f9083cce8fe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Someone is at the door"
+			],
+			"fr": [
+				"Quelqu'un est à la porte"
+			]
+		},
+		"9b03b7dec8275e5a8339dabec47954a7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Nobody is here"
+			],
+			"fr": [
+				"Personne n'est là"
+			]
+		},
+		"f4b7e3170f05504da2d464ff868014e8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Nobody answered"
+			],
+			"fr": [
+				"Personne n'a répondu"
+			]
+		},
+		"73da874e94fc552eaebc4a1fe948025e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I want something to drink"
+			],
+			"fr": [
+				"Je veux quelque chose à boire"
+			]
+		},
+		"62cd4972559a5acb90c99ca7a707dc16": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"There is nothing to do"
+			],
+			"fr": [
+				"Il n'y a rien à faire"
+			]
+		},
+		"0217bf2bb7d954419b9277d512143bbe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Everyone can learn a language"
+			],
+			"fr": [
+				"Tout le monde peut apprendre une langue"
+			]
+		},
+		"1516d54d05ec5161a20575de9af7890a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"No student came"
+			],
+			"fr": [
+				"Aucun étudiant n'est venu"
+			]
+		},
+		"579b6c4ad1285a0aa7d0e3a20befef9d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Several people came"
+			],
+			"fr": [
+				"Plusieurs personnes sont venues"
+			]
+		},
+		"17ca7496bfc75435999c8ef03759c06b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Some people prefer tea"
+			],
+			"fr": [
+				"Certaines personnes préfèrent le thé"
+			]
+		},
+		"10670289ccaf51d6868aaebd14b44a3f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"A few have already answered"
+			],
+			"fr": [
+				"Quelques-uns ont déjà répondu"
+			]
+		},
+		"ce4a51e65edc59f18e5f718a11a820ae": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I know nothing"
+			],
+			"fr": [
+				"Je ne sais rien"
+			]
+		},
+		"cb3d27b3af995c6e8f2cfdf4b56c47ab": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Someone called"
+			],
+			"fr": [
+				"Quelqu'un a appelé"
+			]
+		},
+		"167352ffdf1558f091bb2b6e0f40355c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Everything is ready"
+			],
+			"fr": [
+				"Tout est prêt"
+			]
+		},
+		"2a63e7847d9752c69cfc3ff87211d82f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Nothing is impossible"
+			],
+			"fr": [
+				"Rien n'est impossible"
+			]
+		},
+		"f1b08b5f75165d73b09113a4c0cf0d39": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Each person has a role"
+			],
+			"fr": [
+				"Chacun a un rôle"
+			]
+		},
+		"52e1c7afe55c505a93a2ca8348533339": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Nobody knows what is going to happen"
+			],
+			"fr": [
+				"Personne ne sait ce qui va se passer"
+			]
+		}
+	}
+}

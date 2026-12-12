@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_futur_anterieur",
+	"title": "The Future Perfect",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "How is the futur antérieur formed?",
+					"choices": [
+						"futur simple of avoir/être + past participle",
+						"present of avoir/être + past participle",
+						"imparfait of avoir/être + past participle"
+					],
+					"answer": 0,
+					"explanation": "Futur antérieur = futur simple auxiliary + past participle.",
+					"id": "l_futur_anterieur_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'___ fini avant midi.",
+					"translation": "I will have finished before noon.",
+					"answer": [
+						"aurai"
+					],
+					"explanation": "Avoir in the futur simple: j'aurai.",
+					"id": "l_futur_anterieur_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: She will have left.",
+					"answer": [
+						"Elle sera partie"
+					],
+					"explanation": "Partir uses être: elle sera partie.",
+					"id": "l_futur_anterieur_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which auxiliary does « aller » use in the futur antérieur?",
+					"choices": [
+						"être",
+						"avoir",
+						"faire"
+					],
+					"answer": 0,
+					"explanation": "Aller uses être in compound tenses.",
+					"id": "l_futur_anterieur_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous ___ arrivés avant huit heures.",
+					"translation": "We will have arrived before eight o'clock.",
+					"answer": [
+						"serons"
+					],
+					"explanation": "Être in the futur simple: nous serons.",
+					"id": "l_futur_anterieur_formation_5"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does the futur antérieur express?",
+					"choices": [
+						"An action completed before a future moment",
+						"An action happening right now",
+						"A habitual past action"
+					],
+					"answer": 0,
+					"explanation": "It describes a completed future action.",
+					"id": "l_futur_anterieur_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Quand tu arriveras, j'___ déjà mangé.",
+					"translation": "When you arrive, I will have already eaten.",
+					"answer": [
+						"aurai"
+					],
+					"explanation": "J'aurai déjà mangé = I will have already eaten.",
+					"id": "l_futur_anterieur_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: By next year, he will have learned French.",
+					"answer": [
+						"L'année prochaine, il aura appris le français"
+					],
+					"explanation": "Apprendre → appris.",
+					"id": "l_futur_anterieur_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence uses the futur antérieur?",
+					"choices": [
+						"Ils auront terminé avant le dîner.",
+						"Ils terminent avant le dîner.",
+						"Ils ont terminé avant le dîner."
+					],
+					"answer": 0,
+					"explanation": "Auront terminé is the futur antérieur.",
+					"id": "l_futur_anterieur_usage_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle ___ partie quand tu appelleras.",
+					"translation": "She will have left when you call.",
+					"answer": [
+						"sera"
+					],
+					"explanation": "Partir uses être: elle sera partie.",
+					"id": "l_futur_anterieur_usage_5"
+				}
+			]
+		},
+		{
+			"id": "contrast",
+			"title": "Futur simple vs futur antérieur",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which action is completed first?",
+					"choices": [
+						"futur antérieur",
+						"futur simple",
+						"They happen at the same time"
+					],
+					"answer": 0,
+					"explanation": "The futur antérieur action is completed before the other future action.",
+					"id": "l_futur_anterieur_contrast_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ le livre demain.",
+					"translation": "I will read the book tomorrow.",
+					"answer": [
+						"lirai"
+					],
+					"explanation": "Futur simple: je lirai.",
+					"id": "l_futur_anterieur_contrast_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I will have read the book before tomorrow.",
+					"answer": [
+						"J'aurai lu le livre avant demain"
+					],
+					"explanation": "Lire → lu.",
+					"id": "l_futur_anterieur_contrast_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is a supposition about the past?",
+					"choices": [
+						"Il aura oublié ses clés.",
+						"Il oubliera ses clés.",
+						"Il oublie ses clés."
+					],
+					"answer": 0,
+					"explanation": "The futur antérieur can express « he must have... ».",
+					"id": "l_futur_anterieur_contrast_4"
+				}
+			]
+		}
+	]
+}
