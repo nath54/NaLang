@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_negation_avancee",
+	"title": "Advanced Negation",
+	"subtopics": [
+		{
+			"id": "ne_que",
+			"title": "Ne...que = only",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « ne...que » mean?",
+					"choices": [
+						"only",
+						"never",
+						"nothing"
+					],
+					"answer": 0,
+					"explanation": "Ne...que means only.",
+					"id": "l_negation_avancee_ne_que_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je n'ai ___ deux frères.",
+					"translation": "I only have two brothers.",
+					"answer": [
+						"que"
+					],
+					"explanation": "Que comes after the verb.",
+					"id": "l_negation_avancee_ne_que_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I only speak French.",
+					"answer": [
+						"Je ne parle que français"
+					],
+					"explanation": "Ne...que = only.",
+					"id": "l_negation_avancee_ne_que_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence means « only »?",
+					"choices": [
+						"Il ne boit que de l'eau.",
+						"Il ne boit pas d'eau.",
+						"Il ne boit jamais d'eau."
+					],
+					"answer": 0,
+					"explanation": "Ne...que means only.",
+					"id": "l_negation_avancee_ne_que_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle ne travaille ___ le matin.",
+					"translation": "She only works in the morning.",
+					"answer": [
+						"que"
+					],
+					"explanation": "Que comes after the verb.",
+					"id": "l_negation_avancee_ne_que_5"
+				}
+			]
+		},
+		{
+			"id": "ni_ni",
+			"title": "Ne...ni...ni = neither...nor",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « ne...ni...ni » mean?",
+					"choices": [
+						"neither...nor",
+						"only",
+						"not yet"
+					],
+					"answer": 0,
+					"explanation": "Ne...ni...ni means neither...nor.",
+					"id": "l_negation_avancee_ni_ni_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je n'aime ___ le café ni le thé.",
+					"translation": "I like neither coffee nor tea.",
+					"answer": [
+						"ni"
+					],
+					"explanation": "The first ni comes before the first option.",
+					"id": "l_negation_avancee_ni_ni_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: He neither smokes nor drinks.",
+					"answer": [
+						"Il ne fume ni ne boit"
+					],
+					"explanation": "Ni can be repeated before verbs.",
+					"id": "l_negation_avancee_ni_ni_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is correct?",
+					"choices": [
+						"Elle n'a ni frère ni sœur.",
+						"Elle n'a pas frère ni sœur.",
+						"Elle n'a ni frère ou sœur."
+					],
+					"answer": 0,
+					"explanation": "Ni replaces pas in this structure.",
+					"id": "l_negation_avancee_ni_ni_4"
+				}
+			]
+		},
+		{
+			"id": "compound",
+			"title": "Compound tenses and quantities",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Where does « pas » go in the passé composé?",
+					"choices": [
+						"After the auxiliary",
+						"Before the auxiliary",
+						"After the past participle"
+					],
+					"answer": 0,
+					"explanation": "Ne...pas surrounds the auxiliary.",
+					"id": "l_negation_avancee_compound_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je n'ai ___ mangé.",
+					"translation": "I have not eaten.",
+					"answer": [
+						"pas"
+					],
+					"explanation": "Pas comes after the auxiliary.",
+					"id": "l_negation_avancee_compound_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I did not go.",
+					"answer": [
+						"Je ne suis pas allé"
+					],
+					"explanation": "Ne...pas surrounds the auxiliary être.",
+					"id": "l_negation_avancee_compound_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What happens to « un/du/des » after a negation?",
+					"choices": [
+						"They usually become de/d'",
+						"They stay the same",
+						"They become le/la/les"
+					],
+					"answer": 0,
+					"explanation": "After a negation, un/du/des usually become de/d'.",
+					"id": "l_negation_avancee_compound_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je n'ai pas ___ pain.",
+					"translation": "I don't have any bread.",
+					"answer": [
+						"de"
+					],
+					"explanation": "Pas de replaces du pain.",
+					"id": "l_negation_avancee_compound_5"
+				}
+			]
+		}
+	]
+}

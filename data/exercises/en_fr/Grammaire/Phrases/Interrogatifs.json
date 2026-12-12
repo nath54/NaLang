@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_interrogatifs",
+	"title": "Interrogative Words",
+	"subtopics": [
+		{
+			"id": "quel",
+			"title": "Quel — which / what + noun",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which form goes with a feminine singular noun?",
+					"choices": [
+						"quelle",
+						"quel",
+						"quels"
+					],
+					"answer": 0,
+					"explanation": "Quelle is feminine singular.",
+					"id": "l_interrogatifs_quel_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ livre veux-tu ?",
+					"translation": "Which book do you want?",
+					"answer": [
+						"Quel"
+					],
+					"explanation": "Livre is masculine singular: quel livre.",
+					"id": "l_interrogatifs_quel_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: Which shoes?",
+					"answer": [
+						"Quelles chaussures ?"
+					],
+					"explanation": "Chaussures is feminine plural: quelles.",
+					"id": "l_interrogatifs_quel_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which form is plural masculine?",
+					"choices": [
+						"quels",
+						"quelles",
+						"quel"
+					],
+					"answer": 0,
+					"explanation": "Quels is masculine plural.",
+					"id": "l_interrogatifs_quel_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ est ton nom ?",
+					"translation": "What is your name?",
+					"answer": [
+						"Quel"
+					],
+					"explanation": "Quel est ton nom ? = What is your name?",
+					"id": "l_interrogatifs_quel_5"
+				}
+			]
+		},
+		{
+			"id": "lequel",
+			"title": "Lequel — which one",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « lequel » mean?",
+					"choices": [
+						"which one",
+						"which + noun",
+						"what"
+					],
+					"answer": 0,
+					"explanation": "Lequel = which one.",
+					"id": "l_interrogatifs_lequel_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ préfères-tu ?",
+					"translation": "Which one do you prefer?",
+					"answer": [
+						"Lequel"
+					],
+					"explanation": "Lequel is masculine singular.",
+					"id": "l_interrogatifs_lequel_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: Which ones? (feminine plural)",
+					"answer": [
+						"Lesquelles ?"
+					],
+					"explanation": "Lesquelles is feminine plural.",
+					"id": "l_interrogatifs_lequel_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is correct?",
+					"choices": [
+						"Laquelle veux-tu ?",
+						"Lequel veux-tu ?",
+						"Lesquelles veux-tu ?"
+					],
+					"answer": 0,
+					"explanation": "Laquelle is feminine singular.",
+					"id": "l_interrogatifs_lequel_4"
+				}
+			]
+		},
+		{
+			"id": "quest_ce",
+			"title": "Qu'est-ce qui, qu'est-ce que, si",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which asks « what » as a subject?",
+					"choices": [
+						"Qu'est-ce qui",
+						"Qu'est-ce que",
+						"Quel"
+					],
+					"answer": 0,
+					"explanation": "Qu'est-ce qui is the subject.",
+					"id": "l_interrogatifs_quest_ce_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ tu veux ?",
+					"translation": "What do you want?",
+					"answer": [
+						"Qu'est-ce que"
+					],
+					"explanation": "Qu'est-ce que is the object.",
+					"id": "l_interrogatifs_quest_ce_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: What is it?",
+					"answer": [
+						"Qu'est-ce que c'est ?"
+					],
+					"explanation": "Qu'est-ce que c'est ? = What is it?",
+					"id": "l_interrogatifs_quest_ce_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "How do you answer « Tu ne viens pas ? » affirmatively?",
+					"choices": [
+						"Si",
+						"Oui",
+						"Non"
+					],
+					"answer": 0,
+					"explanation": "Use si to contradict a negative question.",
+					"id": "l_interrogatifs_quest_ce_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Moi ___.",
+					"translation": "Me too.",
+					"answer": [
+						"aussi"
+					],
+					"explanation": "Moi aussi = me too.",
+					"id": "l_interrogatifs_quest_ce_5"
+				}
+			]
+		}
+	]
+}

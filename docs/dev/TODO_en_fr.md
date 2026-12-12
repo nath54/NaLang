@@ -68,12 +68,19 @@ Target: six lessons that can be used immediately by an English-speaking beginner
 
 ## Phase 4 — parity and polish — P2
 
-- [x] Reach a roadmap comparable to `fr → de` in lesson count: 64 French-relevant lessons
-      in 32 units (units are smaller and thematic compared with `fr_de`).
+- [x] Reach a roadmap comparable to `fr → de` in lesson count: 72 French-relevant lessons
+      in 35 units (units are smaller and thematic compared with `fr_de`).
 - [x] Add core thematic vocabulary lessons (food, travel, work, family, health, shopping).
 - [x] Add additional thematic vocabulary lessons (weather, hobbies, technology).
 - [x] Add remaining advanced grammar: indefinite pronouns, future antérieur, subjonctif passé,
       advanced relative clauses, conditionnel passé, and participe passé.
+- [x] Add French-specific distinctions: y/en, pronoun order, c'est vs il est,
+      savoir vs connaître, temps/fois and duration nouns, bon vs bien, advanced negation,
+      and interrogative words.
+- [ ] Add literary tenses: passé simple, passé antérieur, and imparfait du subjonctif.
+- [ ] Add faux amis, informal/spoken register, and French writing conventions.
+- [ ] Add francophone variants and specialized vocabulary (education, housing, banking,
+      environment, politics, media).
 - [x] Confirm early en/fr vocabulary sheets: the existing base sheets already include
       English and French, and every lesson now has its own generated sheet.
 - [x] Update `README.md` with the en→fr course.

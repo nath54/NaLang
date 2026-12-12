@@ -1,0 +1,500 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_interrogatifs",
+	"name": {
+		"en": "Interrogative Words",
+		"fr": "Les mots interrogatifs"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_interrogatifs",
+	"curriculum": "en_fr",
+	"elements": {
+		"8760bf00c5175d95bd997eed768ce55f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"which"
+			],
+			"fr": [
+				"quel"
+			]
+		},
+		"30cf8050365c53a5a01859171158adf3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"which (feminine)"
+			],
+			"fr": [
+				"quelle"
+			]
+		},
+		"f013ea0ccb015f2ead2d84ba6d7bef72": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"which (masculine plural)"
+			],
+			"fr": [
+				"quels"
+			]
+		},
+		"4b6130dbcc1a5073bab52bc04a807e09": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"which (feminine plural)"
+			],
+			"fr": [
+				"quelles"
+			]
+		},
+		"b9da0bcf30e756e4afbb789f382776bd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"which one"
+			],
+			"fr": [
+				"lequel"
+			]
+		},
+		"f350d1fc3a0a5de3ab7ee80debb9af26": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"which one (feminine)"
+			],
+			"fr": [
+				"laquelle"
+			]
+		},
+		"e792c36a3bad5ddfb8c573584b8c81af": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"which ones (masculine)"
+			],
+			"fr": [
+				"lesquels"
+			]
+		},
+		"17a5510e143754f190efe7e912544bf4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"which ones (feminine)"
+			],
+			"fr": [
+				"lesquelles"
+			]
+		},
+		"73b2d5bfd29e5406a7b4477dd972e5d0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"what"
+			],
+			"fr": [
+				"qu'est-ce que"
+			]
+		},
+		"0f662bf269ee59188d3012f07be516f1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"what (subject)"
+			],
+			"fr": [
+				"qu'est-ce qui"
+			]
+		},
+		"2827f35be1f75470b35732eb96b5e893": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"what is it"
+			],
+			"fr": [
+				"qu'est-ce que c'est"
+			]
+		},
+		"382d4792e5805fbda5fab4b6e7a2aa8c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"yes (in reply to a negative question)"
+			],
+			"fr": [
+				"si"
+			]
+		},
+		"d49dd2f2c89059dbbd76a3dd95de7977": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"me too"
+			],
+			"fr": [
+				"moi aussi"
+			]
+		},
+		"4b7d5f5e9a195b1ea26f3e66e7ea5839": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"me neither"
+			],
+			"fr": [
+				"moi non plus"
+			]
+		},
+		"d39106dc2e565ddab30191cb4b5c17ab": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Which book do you want?"
+			],
+			"fr": [
+				"Quel livre veux-tu ?"
+			]
+		},
+		"993b75dbd0a954249bc2d1bc704afa97": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Which shoes?"
+			],
+			"fr": [
+				"Quelles chaussures ?"
+			]
+		},
+		"52f517c29d5b52d1bc69710be881d46b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"What is your name?"
+			],
+			"fr": [
+				"Quel est ton nom ?"
+			]
+		},
+		"889eb1c798e35940b2a855beffad9571": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Which one do you prefer?"
+			],
+			"fr": [
+				"Lequel préfères-tu ?"
+			]
+		},
+		"6987b15c0a875cd0a94c8c9884f13a00": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Which ones (feminine plural)?"
+			],
+			"fr": [
+				"Lesquelles ?"
+			]
+		},
+		"becebca6e40a54819c9423de8db827dd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"What do you want?"
+			],
+			"fr": [
+				"Qu'est-ce que tu veux ?"
+			]
+		},
+		"233272e9a13e5ad2975a1930ebd7712e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"What is this?"
+			],
+			"fr": [
+				"Qu'est-ce que c'est que ça ?"
+			]
+		},
+		"ff2b967358705e048586ee82ebcaf5b3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"What is happening?"
+			],
+			"fr": [
+				"Qu'est-ce qui se passe ?"
+			]
+		},
+		"32cf4bd0649759d182ca0bb6ccd8631d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Which one is yours?"
+			],
+			"fr": [
+				"Lequel est le tien ?"
+			]
+		},
+		"c89cac30261e55cc9f77905483692f01": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Which ones are yours?"
+			],
+			"fr": [
+				"Lesquels sont les tiens ?"
+			]
+		},
+		"b4c3805d1a095ca8b37c10750866f1ea": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I don't know which one"
+			],
+			"fr": [
+				"Je ne sais pas lequel"
+			]
+		},
+		"4785f47091c0549abc27010f7930351d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I don't know which ones"
+			],
+			"fr": [
+				"Je ne sais pas lesquels"
+			]
+		},
+		"8e160e59c6c95ecc883d13eda1565204": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Which color do you like?"
+			],
+			"fr": [
+				"Quelle couleur aimes-tu ?"
+			]
+		},
+		"06e3a7a1d7f3545a95f1dcc61e991958": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Which day is it?"
+			],
+			"fr": [
+				"Quel jour est-ce ?"
+			]
+		},
+		"1a69648ddb8b5ae2b2c8db60f636c8a8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"You don't come? Yes, I come."
+			],
+			"fr": [
+				"Tu ne viens pas ? Si, je viens."
+			]
+		},
+		"f98672107cf651c5a1bc43cbe0a4e52e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I like it too"
+			],
+			"fr": [
+				"Moi aussi, j'aime ça."
+			]
+		},
+		"1ee57089108e506ba560d41503143df7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I don't like it either"
+			],
+			"fr": [
+				"Moi non plus, je n'aime pas ça."
+			]
+		},
+		"b0b735a667495aae98d61dada85c08e3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He is coming too"
+			],
+			"fr": [
+				"Lui aussi."
+			]
+		},
+		"e31146e95de057cea1d9d2f10fe61955": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is not coming either"
+			],
+			"fr": [
+				"Elle non plus."
+			]
+		},
+		"6ae6cfd2bad655ff98c0b873345baae8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"What do you prefer?"
+			],
+			"fr": [
+				"Qu'est-ce que tu préfères ?"
+			]
+		},
+		"a6fee9df77ce5dd6a1f94a81409e46eb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Which one do you want?"
+			],
+			"fr": [
+				"Lequel veux-tu ?"
+			]
+		},
+		"3b3507a7aedb5b6b9bba34a82844cec1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Which ones do you want?"
+			],
+			"fr": [
+				"Lesquels veux-tu ?"
+			]
+		},
+		"b3c12128a52755d3ac5427711424a2bd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Which book is yours?"
+			],
+			"fr": [
+				"Quel livre est le tien ?"
+			]
+		},
+		"9f1f0d2893cd52af8907aed6a97111ce": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Which is your house?"
+			],
+			"fr": [
+				"Quelle est ta maison ?"
+			]
+		},
+		"a5d9616f17495e52b09ef1fd6fc82e42": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"What is your favorite color?"
+			],
+			"fr": [
+				"Quelle est ta couleur préférée ?"
+			]
+		},
+		"ebaffba38c57566e9db7055f6e93300a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"What time is it?"
+			],
+			"fr": [
+				"Quelle heure est-il ?"
+			]
+		},
+		"6cacf840abab5b579ed5d97494248414": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Which one is better?"
+			],
+			"fr": [
+				"Lequel est meilleur ?"
+			]
+		},
+		"cbd2149e3af2565b971730615e041ece": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Which ones are better?"
+			],
+			"fr": [
+				"Lesquels sont meilleurs ?"
+			]
+		},
+		"ca212a90b75e58d9bf9ab1654da08bf1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I don't know what he wants"
+			],
+			"fr": [
+				"Je ne sais pas ce qu'il veut"
+			]
+		},
+		"4f43ea35ebf157c29eab4e1d49304c3c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I don't know what is happening"
+			],
+			"fr": [
+				"Je ne sais pas ce qui se passe"
+			]
+		}
+	}
+}

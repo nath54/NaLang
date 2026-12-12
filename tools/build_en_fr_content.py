@@ -30,6 +30,7 @@ try:
     from en_fr_phase8_lessons import EXTRA_LESSONS as EXTRA_LESSONS_6
     from en_fr_phase9_lessons import EXTRA_LESSONS as EXTRA_LESSONS_7
     from en_fr_phase10_lessons import EXTRA_LESSONS as EXTRA_LESSONS_8
+    from en_fr_phase11_lessons import EXTRA_LESSONS as EXTRA_LESSONS_9
 except ModuleNotFoundError:  # when run as ``python -m tools.build_en_fr_content``
     from tools.en_fr_phase3_lessons import EXTRA_LESSONS
     from tools.en_fr_phase4_lessons import EXTRA_LESSONS as EXTRA_LESSONS_2
@@ -39,6 +40,7 @@ except ModuleNotFoundError:  # when run as ``python -m tools.build_en_fr_content
     from tools.en_fr_phase8_lessons import EXTRA_LESSONS as EXTRA_LESSONS_6
     from tools.en_fr_phase9_lessons import EXTRA_LESSONS as EXTRA_LESSONS_7
     from tools.en_fr_phase10_lessons import EXTRA_LESSONS as EXTRA_LESSONS_8
+    from tools.en_fr_phase11_lessons import EXTRA_LESSONS as EXTRA_LESSONS_9
 
 ROOT = Path(__file__).resolve().parents[1]
 COURSES_DIR = ROOT / "data" / "cours" / "en_fr"
@@ -1431,7 +1433,7 @@ LESSONS = [
             ("don't get up! (tu)", "Ne te lève pas !"),
         ],
     },
-] + EXTRA_LESSONS + EXTRA_LESSONS_2 + EXTRA_LESSONS_3 + EXTRA_LESSONS_4 + EXTRA_LESSONS_5 + EXTRA_LESSONS_6 + EXTRA_LESSONS_7 + EXTRA_LESSONS_8
+] + EXTRA_LESSONS + EXTRA_LESSONS_2 + EXTRA_LESSONS_3 + EXTRA_LESSONS_4 + EXTRA_LESSONS_5 + EXTRA_LESSONS_6 + EXTRA_LESSONS_7 + EXTRA_LESSONS_8 + EXTRA_LESSONS_9
 
 
 UNITS = [
@@ -1721,6 +1723,42 @@ UNITS = [
         "description": "Regular and irregular past participles, agreement, and usage.",
         "lessons": [
             "l_participe_passe",
+        ],
+    },
+    {
+        "id": "u32_pronoms_avances",
+        "title": "Advanced Pronouns",
+        "description": "The pronouns y and en, pronoun order, and imperative pronouns.",
+        "lessons": [
+            "l_pronoms_y_en",
+            "l_ordre_pronoms",
+        ],
+    },
+    {
+        "id": "u33_distinctions",
+        "title": "French Distinctions",
+        "description": "C'est vs il est, savoir vs connaître, and bon vs bien.",
+        "lessons": [
+            "l_cest_il_est",
+            "l_savoir_connaitre",
+            "l_bon_bien",
+        ],
+    },
+    {
+        "id": "u34_temps_negation",
+        "title": "Time and Advanced Negation",
+        "description": "Temps/fois and duration nouns, plus advanced negative structures.",
+        "lessons": [
+            "l_temps_fois_journee",
+            "l_negation_avancee",
+        ],
+    },
+    {
+        "id": "u35_interrogatifs",
+        "title": "Interrogative Words",
+        "description": "Quel, lequel, qu'est-ce qui/que, si, aussi, and non plus.",
+        "lessons": [
+            "l_interrogatifs",
         ],
     },
 ]

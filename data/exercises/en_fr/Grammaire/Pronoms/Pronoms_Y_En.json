@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_pronoms_y_en",
+	"title": "The Pronouns « y » and « en »",
+	"subtopics": [
+		{
+			"id": "y",
+			"title": "The pronoun y",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « y » usually replace?",
+					"choices": [
+						"à + a place or thing",
+						"de + a noun",
+						"a subject pronoun"
+					],
+					"answer": 0,
+					"explanation": "Y replaces à + a place or thing.",
+					"id": "l_pronoms_y_en_y_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je vais à Paris. J'___ vais.",
+					"translation": "I am going to Paris. I am going there.",
+					"answer": [
+						"y"
+					],
+					"explanation": "Y replaces à Paris.",
+					"id": "l_pronoms_y_en_y_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I am thinking about it.",
+					"answer": [
+						"J'y pense"
+					],
+					"explanation": "Penser à → y.",
+					"id": "l_pronoms_y_en_y_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence uses « y » correctly?",
+					"choices": [
+						"Il y répond.",
+						"Il en répond.",
+						"Il le répond."
+					],
+					"answer": 0,
+					"explanation": "Répondre à → y.",
+					"id": "l_pronoms_y_en_y_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous ___ allons.",
+					"translation": "We are going there.",
+					"answer": [
+						"y"
+					],
+					"explanation": "Y replaces the place introduced by à.",
+					"id": "l_pronoms_y_en_y_5"
+				}
+			]
+		},
+		{
+			"id": "en",
+			"title": "The pronoun en",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « en » usually replace?",
+					"choices": [
+						"de + a noun or quantity",
+						"à + a place",
+						"a subject pronoun"
+					],
+					"answer": 0,
+					"explanation": "En replaces de + a noun or quantity.",
+					"id": "l_pronoms_y_en_en_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je veux du café. J'___ veux.",
+					"translation": "I want some coffee. I want some.",
+					"answer": [
+						"en"
+					],
+					"explanation": "En replaces du café.",
+					"id": "l_pronoms_y_en_en_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I have two brothers. I have two of them.",
+					"answer": [
+						"J'ai deux frères. J'en ai deux"
+					],
+					"explanation": "En replaces the noun but keeps the number.",
+					"id": "l_pronoms_y_en_en_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence uses « en » correctly?",
+					"choices": [
+						"Elle en parle.",
+						"Elle y parle.",
+						"Elle le parle."
+					],
+					"answer": 0,
+					"explanation": "Parler de → en.",
+					"id": "l_pronoms_y_en_en_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Tu as des livres ? Oui, j'___ ai.",
+					"translation": "Do you have books? Yes, I have some.",
+					"answer": [
+						"en"
+					],
+					"explanation": "En replaces des livres.",
+					"id": "l_pronoms_y_en_en_5"
+				}
+			]
+		},
+		{
+			"id": "placement",
+			"title": "Placement",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Where do « y » and « en » go with a conjugated verb?",
+					"choices": [
+						"Before the verb",
+						"After the verb",
+						"After the object"
+					],
+					"answer": 0,
+					"explanation": "They go before the conjugated verb.",
+					"id": "l_pronoms_y_en_placement_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ne ___ pense pas.",
+					"translation": "I am not thinking about it.",
+					"answer": [
+						"y"
+					],
+					"explanation": "Y goes before the conjugated verb.",
+					"id": "l_pronoms_y_en_placement_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I am going to go there.",
+					"answer": [
+						"Je vais y aller"
+					],
+					"explanation": "Y goes before the infinitive.",
+					"id": "l_pronoms_y_en_placement_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Where do « y » and « en » go in the passé composé?",
+					"choices": [
+						"Before the auxiliary",
+						"After the past participle",
+						"After the subject"
+					],
+					"answer": 0,
+					"explanation": "They go before the auxiliary.",
+					"id": "l_pronoms_y_en_placement_4"
+				}
+			]
+		}
+	]
+}

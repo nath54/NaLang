@@ -864,6 +864,114 @@
 					"sheet": "lesson_en_fr_l_participe_passe.json"
 				}
 			]
+		},
+		{
+			"id": "u32_pronoms_avances",
+			"title": "Advanced Pronouns",
+			"description": "The pronouns y and en, pronoun order, and imperative pronouns.",
+			"lessons": [
+				{
+					"id": "l_pronoms_y_en",
+					"title": "The Pronouns « y » and « en »",
+					"course": "Grammaire/Pronoms/Pronoms_Y_En.txt",
+					"exercises": "Grammaire/Pronoms/Pronoms_Y_En.json",
+					"prerequisites": [
+						"l_participe_passe"
+					],
+					"sheet": "lesson_en_fr_l_pronoms_y_en.json"
+				},
+				{
+					"id": "l_ordre_pronoms",
+					"title": "Pronoun Order and Imperative Pronouns",
+					"course": "Grammaire/Pronoms/Ordre_des_Pronoms.txt",
+					"exercises": "Grammaire/Pronoms/Ordre_des_Pronoms.json",
+					"prerequisites": [
+						"l_pronoms_y_en"
+					],
+					"sheet": "lesson_en_fr_l_ordre_pronoms.json"
+				}
+			]
+		},
+		{
+			"id": "u33_distinctions",
+			"title": "French Distinctions",
+			"description": "C'est vs il est, savoir vs connaître, and bon vs bien.",
+			"lessons": [
+				{
+					"id": "l_cest_il_est",
+					"title": "« C'est » vs « Il est »",
+					"course": "Grammaire/Phrases/Cest_vs_Il_Est.txt",
+					"exercises": "Grammaire/Phrases/Cest_vs_Il_Est.json",
+					"prerequisites": [
+						"l_ordre_pronoms"
+					],
+					"sheet": "lesson_en_fr_l_cest_il_est.json"
+				},
+				{
+					"id": "l_savoir_connaitre",
+					"title": "« Savoir » vs « Connaître »",
+					"course": "Conjugaison/Types_de_Verbes/Savoir_Connaitre.txt",
+					"exercises": "Conjugaison/Types_de_Verbes/Savoir_Connaitre.json",
+					"prerequisites": [
+						"l_cest_il_est"
+					],
+					"sheet": "lesson_en_fr_l_savoir_connaitre.json"
+				},
+				{
+					"id": "l_bon_bien",
+					"title": "« Bon » vs « Bien »",
+					"course": "Grammaire/Adjectifs/Bon_vs_Bien.txt",
+					"exercises": "Grammaire/Adjectifs/Bon_vs_Bien.json",
+					"prerequisites": [
+						"l_savoir_connaitre"
+					],
+					"sheet": "lesson_en_fr_l_bon_bien.json"
+				}
+			]
+		},
+		{
+			"id": "u34_temps_negation",
+			"title": "Time and Advanced Negation",
+			"description": "Temps/fois and duration nouns, plus advanced negative structures.",
+			"lessons": [
+				{
+					"id": "l_temps_fois_journee",
+					"title": "« Temps », « Fois », and Duration Nouns",
+					"course": "Grammaire/Noms/Temps_Fois_Journee.txt",
+					"exercises": "Grammaire/Noms/Temps_Fois_Journee.json",
+					"prerequisites": [
+						"l_bon_bien"
+					],
+					"sheet": "lesson_en_fr_l_temps_fois_journee.json"
+				},
+				{
+					"id": "l_negation_avancee",
+					"title": "Advanced Negation",
+					"course": "Grammaire/Phrases/Negation_Avancee.txt",
+					"exercises": "Grammaire/Phrases/Negation_Avancee.json",
+					"prerequisites": [
+						"l_temps_fois_journee"
+					],
+					"sheet": "lesson_en_fr_l_negation_avancee.json"
+				}
+			]
+		},
+		{
+			"id": "u35_interrogatifs",
+			"title": "Interrogative Words",
+			"description": "Quel, lequel, qu'est-ce qui/que, si, aussi, and non plus.",
+			"lessons": [
+				{
+					"id": "l_interrogatifs",
+					"title": "Interrogative Words",
+					"course": "Grammaire/Phrases/Interrogatifs.txt",
+					"exercises": "Grammaire/Phrases/Interrogatifs.json",
+					"prerequisites": [
+						"l_negation_avancee"
+					],
+					"sheet": "lesson_en_fr_l_interrogatifs.json"
+				}
+			]
 		}
 	]
 }

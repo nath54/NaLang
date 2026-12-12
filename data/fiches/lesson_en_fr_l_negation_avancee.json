@@ -1,0 +1,467 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_negation_avancee",
+	"name": {
+		"en": "Advanced Negation",
+		"fr": "La négation avancée"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_negation_avancee",
+	"curriculum": "en_fr",
+	"elements": {
+		"dec536abf48f59ebaac5c06bc48ead4d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"only"
+			],
+			"fr": [
+				"ne...que"
+			]
+		},
+		"0973aedf3553588cb5e5b67aa25143d2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"neither...nor"
+			],
+			"fr": [
+				"ne...ni...ni"
+			]
+		},
+		"c9842d452ba6546bbb32f87389a39988": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"not"
+			],
+			"fr": [
+				"ne...pas"
+			]
+		},
+		"908533f7ef2b529a944480b4773cfa32": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"never"
+			],
+			"fr": [
+				"ne...jamais"
+			]
+		},
+		"d21ac7c6737f5edc8dffb2cdfd28ae15": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"no longer"
+			],
+			"fr": [
+				"ne...plus"
+			]
+		},
+		"d3359309208358de989b318b0fc2f4d8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"nothing"
+			],
+			"fr": [
+				"ne...rien"
+			]
+		},
+		"bcadac6637d559b5ab623f797e1ab21f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"nobody"
+			],
+			"fr": [
+				"ne...personne"
+			]
+		},
+		"da017213462f5f60abd6bfce240bb855": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"not any"
+			],
+			"fr": [
+				"ne...aucun"
+			]
+		},
+		"c5ea2850993f5feb823a3839af719b49": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"not much"
+			],
+			"fr": [
+				"ne...guère"
+			]
+		},
+		"40a2d7077929535e95d4baf007f56824": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"not at all"
+			],
+			"fr": [
+				"ne...point"
+			]
+		},
+		"3b73a61483695df8a186e5105599feaf": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I only have two brothers"
+			],
+			"fr": [
+				"Je n'ai que deux frères"
+			]
+		},
+		"cc939362e0995bb5a4646bdc20b72ce7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I only speak French"
+			],
+			"fr": [
+				"Je ne parle que français"
+			]
+		},
+		"e5c35b8e75b35ca8a0d39f3eb7e5b822": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He only drinks water"
+			],
+			"fr": [
+				"Il ne boit que de l'eau"
+			]
+		},
+		"83d219a25c6454a6827d473b41c4d796": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She only works in the morning"
+			],
+			"fr": [
+				"Elle ne travaille que le matin"
+			]
+		},
+		"1495489e99655cafb693d2fcde0b73b5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I like neither coffee nor tea"
+			],
+			"fr": [
+				"Je n'aime ni le café ni le thé"
+			]
+		},
+		"fb2c7959fbe15bd8ab62b41cd8856f30": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He neither smokes nor drinks"
+			],
+			"fr": [
+				"Il ne fume ni ne boit"
+			]
+		},
+		"e89ca93dca135d3b976df9e6881b81b3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She has neither brother nor sister"
+			],
+			"fr": [
+				"Elle n'a ni frère ni sœur"
+			]
+		},
+		"fb621f419d58523fab53b7ed1dee4bd4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have not eaten"
+			],
+			"fr": [
+				"Je n'ai pas mangé"
+			]
+		},
+		"a154063af32f5671836811f28945b293": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I did not go"
+			],
+			"fr": [
+				"Je ne suis pas allé"
+			]
+		},
+		"aa36326639105fc79352412fc154effd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I don't have any bread"
+			],
+			"fr": [
+				"Je n'ai pas de pain"
+			]
+		},
+		"0e8faca1d9b35700ac502aad9a7df0f8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I don't have any friends"
+			],
+			"fr": [
+				"Je n'ai pas d'amis"
+			]
+		},
+		"292370e28ecf5a5b8d5a261e5de30da4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have no money"
+			],
+			"fr": [
+				"Je n'ai pas d'argent"
+			]
+		},
+		"fdd446ba339050c18952443db09df7e7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"There is no bread"
+			],
+			"fr": [
+				"Il n'y a pas de pain"
+			]
+		},
+		"d6aa8bf1138c530da946dd6d55160ed8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I only want water"
+			],
+			"fr": [
+				"Je ne veux que de l'eau"
+			]
+		},
+		"3f710ce233ab53438bbf7b252b69ed6e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He only arrived yesterday"
+			],
+			"fr": [
+				"Il n'est arrivé qu'hier"
+			]
+		},
+		"1c4cfb94d7a857acb68a6d69c210aa9b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I neither know nor understand"
+			],
+			"fr": [
+				"Je ne sais ni ne comprends"
+			]
+		},
+		"3715ce9199215602ae3538dc6c5096dc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Neither he nor she came"
+			],
+			"fr": [
+				"Ni lui ni elle ne sont venus"
+			]
+		},
+		"9cc54f85677a5a1eaec259b801b45e21": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have never been to Paris"
+			],
+			"fr": [
+				"Je ne suis jamais allé à Paris"
+			]
+		},
+		"306d626a276d5810b4e1260a9ce5740c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She no longer works here"
+			],
+			"fr": [
+				"Elle ne travaille plus ici"
+			]
+		},
+		"be72817d40f451e2ad35bb14cfa43402": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I see nothing"
+			],
+			"fr": [
+				"Je ne vois rien"
+			]
+		},
+		"f96291d95d3b57a286c6a19d59f37483": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Nobody came"
+			],
+			"fr": [
+				"Personne n'est venu"
+			]
+		},
+		"555b106fae925248aeed284d57d63ded": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I don't know anyone"
+			],
+			"fr": [
+				"Je ne connais personne"
+			]
+		},
+		"20d15d0c3e3852f5b7113f582df6f44b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have no idea"
+			],
+			"fr": [
+				"Je n'ai aucune idée"
+			]
+		},
+		"19a3dd8d1aa3573299df14a95fccdd8f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He hardly speaks French"
+			],
+			"fr": [
+				"Il ne parle guère français"
+			]
+		},
+		"3d564daf6b5c5ed482bcbe0a1a6aebd9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I don't understand at all"
+			],
+			"fr": [
+				"Je ne comprends point"
+			]
+		},
+		"64ba422e06da51628e99ce3d50e6bbc9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I only have one question"
+			],
+			"fr": [
+				"Je n'ai qu'une question"
+			]
+		},
+		"5d39c8842d6257768caa99d1d8bec5f5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is only five o'clock"
+			],
+			"fr": [
+				"Il n'est que cinq heures"
+			]
+		},
+		"d968ee2b50905b20b455743a62214ad3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I only ate an apple"
+			],
+			"fr": [
+				"Je n'ai mangé qu'une pomme"
+			]
+		},
+		"cd13d32dea0153bfb2d0c04e5942e660": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I didn't buy anything"
+			],
+			"fr": [
+				"Je n'ai rien acheté"
+			]
+		},
+		"36c333839a0a582090c9e9ddd54435f7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I didn't see anyone"
+			],
+			"fr": [
+				"Je n'ai vu personne"
+			]
+		},
+		"19b81efcffb65cf69d5fd5555a864822": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I no longer have time"
+			],
+			"fr": [
+				"Je n'ai plus de temps"
+			]
+		}
+	}
+}

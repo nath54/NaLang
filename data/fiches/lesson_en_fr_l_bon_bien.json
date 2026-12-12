@@ -1,0 +1,489 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_bon_bien",
+	"name": {
+		"en": "« Bon » vs « Bien »",
+		"fr": "« Bon » et « bien »"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_bon_bien",
+	"curriculum": "en_fr",
+	"elements": {
+		"80b6748343bd59b59c64a063a60b41bd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"good"
+			],
+			"fr": [
+				"bon"
+			]
+		},
+		"df0ed6ba7ae35034aecda3764686a803": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"good (feminine)"
+			],
+			"fr": [
+				"bonne"
+			]
+		},
+		"c074eeff6efb571cbe6e2a48dd8eb67c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"good (plural)"
+			],
+			"fr": [
+				"bons"
+			]
+		},
+		"e1fce581a8bc5ea18f2ca793ce7b0235": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"good (feminine plural)"
+			],
+			"fr": [
+				"bonnes"
+			]
+		},
+		"db1b573a078a5428b77cce3a6a629865": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"well"
+			],
+			"fr": [
+				"bien"
+			]
+		},
+		"74c126bc722557518de8382be876e147": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a good restaurant"
+			],
+			"fr": [
+				"un bon restaurant"
+			]
+		},
+		"70c0b15d468a55428a696c8ee2084e1a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a good idea"
+			],
+			"fr": [
+				"une bonne idée"
+			]
+		},
+		"2e49a966f72e5ac78f2b5a10091e65cb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"These cakes are good"
+			],
+			"fr": [
+				"Ces gâteaux sont bons"
+			]
+		},
+		"dbad98f4052059ecb7d8826e02ea1775": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She works well"
+			],
+			"fr": [
+				"Elle travaille bien"
+			]
+		},
+		"0851891febaf588f821bcda6052a40a4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I feel well"
+			],
+			"fr": [
+				"Je me sens bien"
+			]
+		},
+		"002518a2e652525ebaf68e828a8d7b6d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He speaks French well"
+			],
+			"fr": [
+				"Il parle bien français"
+			]
+		},
+		"60643357280d5e50bd9ef494229e647c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"This movie is good"
+			],
+			"fr": [
+				"Ce film est bien"
+			]
+		},
+		"7faa50aaf340523ea778f707b73f27ab": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is good"
+			],
+			"fr": [
+				"C'est bon"
+			]
+		},
+		"f988c3e7e1325802a86b6261cc5c24aa": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is good (general)"
+			],
+			"fr": [
+				"C'est bien"
+			]
+		},
+		"9bf22db1e7d250368416f37216cc184c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is nice weather"
+			],
+			"fr": [
+				"Il fait bon"
+			]
+		},
+		"3c03800df98551e89310ccef547f3a59": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"good luck"
+			],
+			"fr": [
+				"bonne chance"
+			]
+		},
+		"d37b8ca3036c579f8cd28375979fc2f7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"have a good day"
+			],
+			"fr": [
+				"bonne journée"
+			]
+		},
+		"65c7dd066fd15e229eb0285bb1d6a90e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"have a good evening"
+			],
+			"fr": [
+				"bonne soirée"
+			]
+		},
+		"b15124e823ab5ea5bff18696296ecb9a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"good morning"
+			],
+			"fr": [
+				"bonjour"
+			]
+		},
+		"d65bdbf7ded859d99a0bf4e1c7e24518": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"good evening"
+			],
+			"fr": [
+				"bonsoir"
+			]
+		},
+		"46d8a69cffe35e30bc29a49ea26bb5a8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"good night"
+			],
+			"fr": [
+				"bonne nuit"
+			]
+		},
+		"cbb2d5b9d0f652cea4b66636374422c7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"well done"
+			],
+			"fr": [
+				"bien joué"
+			]
+		},
+		"25f23d5dab425a6293429f2ea61f9a25": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"of course"
+			],
+			"fr": [
+				"bien sûr"
+			]
+		},
+		"aae06f290b945b6a971ed0df19565344": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"quite well"
+			],
+			"fr": [
+				"assez bien"
+			]
+		},
+		"f05e8f926517558bb953242478378fb4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"very well"
+			],
+			"fr": [
+				"très bien"
+			]
+		},
+		"13b3a2b83bd05d8ba4cf1a599526592b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"better (adjective)"
+			],
+			"fr": [
+				"meilleur"
+			]
+		},
+		"200d33c460fd571bb6975a95bc235f59": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"better (adverb)"
+			],
+			"fr": [
+				"mieux"
+			]
+		},
+		"930b58a426155d2584550df07531177f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the best"
+			],
+			"fr": [
+				"le meilleur"
+			]
+		},
+		"25fd4b7cac9c5f3399cd81eb760d745d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the best (adverb)"
+			],
+			"fr": [
+				"le mieux"
+			]
+		},
+		"5b64b32cafd05d369a616c7d015a52ba": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a good friend"
+			],
+			"fr": [
+				"un bon ami"
+			]
+		},
+		"464805c5bd0e5b548a0e9c8c77f6ae5f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a good student"
+			],
+			"fr": [
+				"un bon élève"
+			]
+		},
+		"1433bc380b0e5e5fa8ee05eb72e54413": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a good meal"
+			],
+			"fr": [
+				"un bon repas"
+			]
+		},
+		"17fb0619dce855d7a2082852e83ac095": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a good book"
+			],
+			"fr": [
+				"un bon livre"
+			]
+		},
+		"5cef938a8d2e5d8097de2bf425ccb148": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"This book is good"
+			],
+			"fr": [
+				"Ce livre est bon"
+			]
+		},
+		"065e21017e635f528acb2aa3a5f89f4e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"This book is well written"
+			],
+			"fr": [
+				"Ce livre est bien écrit"
+			]
+		},
+		"089e3a7bff285632b18e82e08d51ddf7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He is a good teacher"
+			],
+			"fr": [
+				"C'est un bon professeur"
+			]
+		},
+		"5abeeabc69f45af1a2550d1890fae207": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He teaches well"
+			],
+			"fr": [
+				"Il enseigne bien"
+			]
+		},
+		"d7c769fa1f9e56dfac777f7fe9f677a2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It smells good"
+			],
+			"fr": [
+				"Ça sent bon"
+			]
+		},
+		"060ff405ac6258f28fe5d3f9444b5975": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It works well"
+			],
+			"fr": [
+				"Ça marche bien"
+			]
+		},
+		"26dc67ade8d0509797d94b0f49bcfd30": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am good at math"
+			],
+			"fr": [
+				"Je suis bon en maths"
+			]
+		},
+		"f91b9f13afff531881e249ab677c6089": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am doing well"
+			],
+			"fr": [
+				"Je vais bien"
+			]
+		},
+		"dd8afcf8ddf35d3baa4a24133089e101": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It's better"
+			],
+			"fr": [
+				"C'est mieux"
+			]
+		},
+		"846139e7f3785cab8c1ac2d8c237ef01": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It's better (quality)"
+			],
+			"fr": [
+				"C'est meilleur"
+			]
+		}
+	}
+}

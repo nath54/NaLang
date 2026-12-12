@@ -22,10 +22,12 @@ and tracks per-word knowledge so practice focuses where it matters.
   expressions of quantity, idioms/proverbs, liaison and rhythm, adverbs, dates and time,
   the passive voice, indirect speech, the gerund/present participle, indefinite pronouns,
   the future perfect, the past conditional, the past subjunctive, past participles,
-  relative clauses, infinitive constructions, possessive/demonstrative adjectives, and
-  time/place prepositions, plus thematic vocabulary for food, shopping, travel, work,
-  family, health, weather, hobbies, technology, and politeness/everyday expressions.
-  Every lesson has matching exercises and a lesson sheet.
+  relative clauses, infinitive constructions, possessive/demonstrative adjectives,
+  time/place prepositions, the pronouns y/en, pronoun order, c'est vs il est, savoir vs
+  connaître, temps/fois and duration nouns, bon vs bien, advanced negation, and
+  interrogative words, plus thematic vocabulary for food, shopping, travel, work, family,
+  health, weather, hobbies, technology, and politeness/everyday expressions. Every lesson
+  has matching exercises and a lesson sheet.
 - **Complete fr→de roadmap** — 68 lessons across 10 units, from beginner basics to advanced
   conjugation, grammar, quantities, proverbs, and pronunciation. Every lesson has exercises
   and a generated vocabulary sheet.
@@ -64,7 +66,7 @@ source language requires:
 2. sheets containing both `<src>` and `<dst>`;
 3. optionally, UI translations for that source language in `res/i18n/ui.csv`.
 
-**en→fr roadmap:** `data/curriculum/en_fr.json` currently contains 64 lessons in thirty-two units:
+**en→fr roadmap:** `data/curriculum/en_fr.json` currently contains 72 lessons in thirty-five units:
 `u0_debutant` (alphabet, greetings, pronouns and essential verbs, numbers, simple sentences,
 gender), `u1_bases` (gender, plural, definite/indefinite/partitive articles),
 `u2_noms_adjectifs` (adjective agreement, placement, comparatives, superlatives),
@@ -89,8 +91,11 @@ seasons, and forecasts), `u20_loisirs` (sports, arts, and outdoor activities), a
 `u26_politesse` (polite basics, requests, and everyday expressions), `u27_infinitif`
 (infinitive constructions), `u28_determinants` (possessive and demonstrative adjectives),
 `u29_temps_lieux` (duration/time prepositions and countries/cities),
-`u30_conditionnel_passe` (the past conditional), and `u31_participe_passe` (the past
-participle). Each lesson has exercises in
+`u30_conditionnel_passe` (the past conditional), `u31_participe_passe` (the past
+participle), `u32_pronoms_avances` (y/en and pronoun order), `u33_distinctions`
+(c'est vs il est, savoir vs connaître, bon vs bien), `u34_temps_negation` (temps/fois
+and advanced negation), and `u35_interrogatifs` (quel, lequel, qu'est-ce qui/que, si).
+Each lesson has exercises in
 `data/exercises/en_fr/` and a `lesson_en_fr_<lesson_id>.json` sheet with `en` and `fr`
 elements. The existing base sheets (greetings, numbers, essential verbs, everyday objects,
 food, adjectives, grammar words) already include English and French, so they are usable in

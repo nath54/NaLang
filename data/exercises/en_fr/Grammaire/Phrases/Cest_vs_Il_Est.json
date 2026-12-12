@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_cest_il_est",
+	"title": "« C'est » vs « Il est »",
+	"subtopics": [
+		{
+			"id": "cest",
+			"title": "C'est",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is correct before a noun with an article?",
+					"choices": [
+						"C'est un médecin.",
+						"Il est un médecin.",
+						"C'est médecin."
+					],
+					"answer": 0,
+					"explanation": "C'est is used before a noun with an article.",
+					"id": "l_cest_il_est_cest_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ mon frère.",
+					"translation": "This is my brother.",
+					"answer": [
+						"C'est"
+					],
+					"explanation": "C'est + possessive + noun.",
+					"id": "l_cest_il_est_cest_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: It is a beautiful house.",
+					"answer": [
+						"C'est une belle maison"
+					],
+					"explanation": "C'est + article + noun.",
+					"id": "l_cest_il_est_cest_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is correct for plural?",
+					"choices": [
+						"Ce sont mes amis.",
+						"C'est mes amis.",
+						"Il est mes amis."
+					],
+					"answer": 0,
+					"explanation": "The plural of c'est is ce sont.",
+					"id": "l_cest_il_est_cest_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ des livres.",
+					"translation": "These are books.",
+					"answer": [
+						"Ce sont"
+					],
+					"explanation": "Ce sont + plural noun.",
+					"id": "l_cest_il_est_cest_5"
+				}
+			]
+		},
+		{
+			"id": "ilest",
+			"title": "Il est",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is correct for a profession?",
+					"choices": [
+						"Il est médecin.",
+						"Il est un médecin.",
+						"C'est médecin."
+					],
+					"answer": 0,
+					"explanation": "Il est + profession without an article.",
+					"id": "l_cest_il_est_ilest_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ français.",
+					"translation": "He is French.",
+					"answer": [
+						"Il est"
+					],
+					"explanation": "Il est + nationality without an article.",
+					"id": "l_cest_il_est_ilest_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: She is intelligent.",
+					"answer": [
+						"Elle est intelligente"
+					],
+					"explanation": "Il/elle est + adjective.",
+					"id": "l_cest_il_est_ilest_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is correct for time?",
+					"choices": [
+						"Il est trois heures.",
+						"C'est trois heures.",
+						"Il a trois heures."
+					],
+					"answer": 0,
+					"explanation": "Time uses il est.",
+					"id": "l_cest_il_est_ilest_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ important de pratiquer.",
+					"translation": "It is important to practice.",
+					"answer": [
+						"Il est"
+					],
+					"explanation": "Impersonal expressions use il est.",
+					"id": "l_cest_il_est_ilest_5"
+				}
+			]
+		},
+		{
+			"id": "contrast",
+			"title": "Contrast",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is correct for a general comment?",
+					"choices": [
+						"C'est difficile.",
+						"Il est difficile.",
+						"Ce sont difficile."
+					],
+					"answer": 0,
+					"explanation": "C'est + adjective gives a general comment.",
+					"id": "l_cest_il_est_contrast_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ professeur.",
+					"translation": "He is a teacher.",
+					"answer": [
+						"Il est"
+					],
+					"explanation": "Il est + profession.",
+					"id": "l_cest_il_est_contrast_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: This is my friend. He is nice.",
+					"answer": [
+						"C'est mon ami. Il est gentil"
+					],
+					"explanation": "C'est before a noun; il est before an adjective.",
+					"id": "l_cest_il_est_contrast_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is correct?",
+					"choices": [
+						"C'est une bonne idée.",
+						"Il est une bonne idée.",
+						"Ce sont une bonne idée."
+					],
+					"answer": 0,
+					"explanation": "C'est + article + noun.",
+					"id": "l_cest_il_est_contrast_4"
+				}
+			]
+		}
+	]
+}

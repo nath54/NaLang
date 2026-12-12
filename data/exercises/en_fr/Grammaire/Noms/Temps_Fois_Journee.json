@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_temps_fois_journee",
+	"title": "« Temps », « Fois », and Duration Nouns",
+	"subtopics": [
+		{
+			"id": "temps_fois",
+			"title": "Temps and fois",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which word means « occurrence »?",
+					"choices": [
+						"fois",
+						"temps",
+						"jour"
+					],
+					"answer": 0,
+					"explanation": "La fois = occurrence.",
+					"id": "l_temps_fois_journee_temps_fois_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je suis allé en France trois ___.",
+					"translation": "I went to France three times.",
+					"answer": [
+						"fois"
+					],
+					"explanation": "Trois fois = three times.",
+					"id": "l_temps_fois_journee_temps_fois_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I don't have time.",
+					"answer": [
+						"Je n'ai pas le temps"
+					],
+					"explanation": "Le temps = time as duration.",
+					"id": "l_temps_fois_journee_temps_fois_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « weather »?",
+					"choices": [
+						"le temps",
+						"la fois",
+						"la journée"
+					],
+					"answer": 0,
+					"explanation": "Le temps can mean weather.",
+					"id": "l_temps_fois_journee_temps_fois_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous avons passé une bonne ___.",
+					"translation": "We had a good day.",
+					"answer": [
+						"journée"
+					],
+					"explanation": "Une journée = a day experienced as a duration.",
+					"id": "l_temps_fois_journee_temps_fois_5"
+				}
+			]
+		},
+		{
+			"id": "pairs",
+			"title": "Jour/journée, an/année, soir/soirée",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is used for counting years?",
+					"choices": [
+						"an",
+						"année",
+						"jour"
+					],
+					"answer": 0,
+					"explanation": "An is used for counting.",
+					"id": "l_temps_fois_journee_pairs_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai vingt ___.",
+					"translation": "I am twenty years old.",
+					"answer": [
+						"ans"
+					],
+					"explanation": "Vingt ans = twenty years old.",
+					"id": "l_temps_fois_journee_pairs_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the whole day.",
+					"answer": [
+						"toute la journée"
+					],
+					"explanation": "Journée expresses a duration.",
+					"id": "l_temps_fois_journee_pairs_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is used for a duration or experience?",
+					"choices": [
+						"soirée",
+						"soir",
+						"fois"
+					],
+					"answer": 0,
+					"explanation": "Soirée expresses a duration.",
+					"id": "l_temps_fois_journee_pairs_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Bonne ___ !",
+					"translation": "Have a good evening!",
+					"answer": [
+						"soirée"
+					],
+					"explanation": "Bonne soirée = have a good evening.",
+					"id": "l_temps_fois_journee_pairs_5"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is correct?",
+					"choices": [
+						"Il y a longtemps que je ne l'ai pas vu.",
+						"Il y a long temps que je ne l'ai pas vu.",
+						"Il y a longue fois que je ne l'ai pas vu."
+					],
+					"answer": 0,
+					"explanation": "Longtemps is an adverb meaning a long time.",
+					"id": "l_temps_fois_journee_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "La première ___ que je l'ai vu...",
+					"translation": "The first time I saw him...",
+					"answer": [
+						"fois"
+					],
+					"explanation": "La première fois = the first time.",
+					"id": "l_temps_fois_journee_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: last year.",
+					"answer": [
+						"l'année dernière"
+					],
+					"explanation": "Année is used for a year as an experience.",
+					"id": "l_temps_fois_journee_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is correct?",
+					"choices": [
+						"Je travaille toute la journée.",
+						"Je travaille tout le jour.",
+						"Je travaille toute le jour."
+					],
+					"answer": 0,
+					"explanation": "Toute la journée = all day.",
+					"id": "l_temps_fois_journee_usage_4"
+				}
+			]
+		}
+	]
+}

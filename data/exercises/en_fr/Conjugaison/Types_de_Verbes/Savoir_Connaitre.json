@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_savoir_connaitre",
+	"title": "« Savoir » vs « Connaître »",
+	"subtopics": [
+		{
+			"id": "savoir",
+			"title": "Savoir",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « savoir » + infinitive mean?",
+					"choices": [
+						"to know how to",
+						"to know a person",
+						"to know a place"
+					],
+					"answer": 0,
+					"explanation": "Savoir + infinitive = to know how to.",
+					"id": "l_savoir_connaitre_savoir_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ nager.",
+					"translation": "I know how to swim.",
+					"answer": [
+						"sais"
+					],
+					"explanation": "Savoir in the present: je sais.",
+					"id": "l_savoir_connaitre_savoir_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I know the answer.",
+					"answer": [
+						"Je sais la réponse"
+					],
+					"explanation": "Savoir is used for facts.",
+					"id": "l_savoir_connaitre_savoir_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is correct for a fact?",
+					"choices": [
+						"Je sais qu'il est là.",
+						"Je connais qu'il est là.",
+						"Je sais il est là."
+					],
+					"answer": 0,
+					"explanation": "Savoir que + clause.",
+					"id": "l_savoir_connaitre_savoir_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle ___ où il habite.",
+					"translation": "She knows where he lives.",
+					"answer": [
+						"sait"
+					],
+					"explanation": "Savoir in the present: elle sait.",
+					"id": "l_savoir_connaitre_savoir_5"
+				}
+			]
+		},
+		{
+			"id": "connaitre",
+			"title": "Connaître",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « connaître » usually mean?",
+					"choices": [
+						"to know / be familiar with a person or place",
+						"to know how to",
+						"to know a fact"
+					],
+					"answer": 0,
+					"explanation": "Connaître is used for people, places, and things.",
+					"id": "l_savoir_connaitre_connaitre_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ Paris.",
+					"translation": "I know Paris.",
+					"answer": [
+						"connais"
+					],
+					"explanation": "Connaître in the present: je connais.",
+					"id": "l_savoir_connaitre_connaitre_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: Do you know Marie?",
+					"answer": [
+						"Tu connais Marie ?"
+					],
+					"explanation": "Connaître is used for people.",
+					"id": "l_savoir_connaitre_connaitre_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is correct for a person?",
+					"choices": [
+						"Je connais ton frère.",
+						"Je sais ton frère.",
+						"Je connais que ton frère."
+					],
+					"answer": 0,
+					"explanation": "Connaître is used for people.",
+					"id": "l_savoir_connaitre_connaitre_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous ___ ce restaurant.",
+					"translation": "We know this restaurant.",
+					"answer": [
+						"connaissons"
+					],
+					"explanation": "Connaître in the present: nous connaissons.",
+					"id": "l_savoir_connaitre_connaitre_5"
+				}
+			]
+		},
+		{
+			"id": "contrast",
+			"title": "Contrast",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which verb is used for a skill?",
+					"choices": [
+						"savoir",
+						"connaître",
+						"avoir"
+					],
+					"answer": 0,
+					"explanation": "Savoir + infinitive expresses a skill.",
+					"id": "l_savoir_connaitre_contrast_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il ___ jouer du piano.",
+					"translation": "He knows how to play piano.",
+					"answer": [
+						"sait"
+					],
+					"explanation": "Savoir + infinitive.",
+					"id": "l_savoir_connaitre_contrast_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I know this book.",
+					"answer": [
+						"Je connais ce livre"
+					],
+					"explanation": "Connaître is used for works and things.",
+					"id": "l_savoir_connaitre_contrast_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is correct?",
+					"choices": [
+						"Je sais que tu es là.",
+						"Je connais que tu es là.",
+						"Je sais tu es là."
+					],
+					"answer": 0,
+					"explanation": "Savoir que + clause.",
+					"id": "l_savoir_connaitre_contrast_4"
+				}
+			]
+		}
+	]
+}

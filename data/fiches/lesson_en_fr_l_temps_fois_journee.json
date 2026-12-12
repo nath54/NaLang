@@ -1,0 +1,511 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_temps_fois_journee",
+	"name": {
+		"en": "« Temps », « Fois », and Duration Nouns",
+		"fr": "« Temps », « fois » et les noms de durée"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_temps_fois_journee",
+	"curriculum": "en_fr",
+	"elements": {
+		"b2bf738d5b2c59638b125646cef9f33d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"time"
+			],
+			"fr": [
+				"le temps"
+			]
+		},
+		"ed4ef7f4509e57d7b190bdfb1b57d7ca": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"occurrence"
+			],
+			"fr": [
+				"la fois"
+			]
+		},
+		"489f46d3eb2f59cf994d17cfcc3691ee": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"weather"
+			],
+			"fr": [
+				"le temps"
+			]
+		},
+		"60ea6c9718575ff7b2e8e3471ae55295": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"year"
+			],
+			"fr": [
+				"l'an"
+			]
+		},
+		"fa9bf6b43bd35ed9a7716001dc3f2188": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"year (duration)"
+			],
+			"fr": [
+				"l'année"
+			]
+		},
+		"d5513084d0b658e695d8fd2df4055bd5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"day"
+			],
+			"fr": [
+				"le jour"
+			]
+		},
+		"ea37131d005f546ca60aa8508a467f11": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"day (duration)"
+			],
+			"fr": [
+				"la journée"
+			]
+		},
+		"b54edd0c3cca57e9b684e4fe8e2a96e8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"evening"
+			],
+			"fr": [
+				"le soir"
+			]
+		},
+		"1475ea5c2f8053ac88831e36c0068be5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"evening (duration)"
+			],
+			"fr": [
+				"la soirée"
+			]
+		},
+		"d56be67afee45654a258eb37765c7c21": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"morning"
+			],
+			"fr": [
+				"le matin"
+			]
+		},
+		"9b8c8e155e6e5aefa4eb2c0559b35713": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"morning (duration)"
+			],
+			"fr": [
+				"la matinée"
+			]
+		},
+		"bda055375c8351aa9ce2a228647e803c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"three times"
+			],
+			"fr": [
+				"trois fois"
+			]
+		},
+		"5379dd5e1b3956e0bf139b2ebe7394e9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the first time"
+			],
+			"fr": [
+				"la première fois"
+			]
+		},
+		"62e6b7060ce05aa3b737c1f4d5dda693": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the last time"
+			],
+			"fr": [
+				"la dernière fois"
+			]
+		},
+		"3dc2e5d2969b5344b06c621567177acf": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"next time"
+			],
+			"fr": [
+				"la prochaine fois"
+			]
+		},
+		"7551b132aa165bb0af267e48b970ff29": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"this time"
+			],
+			"fr": [
+				"cette fois"
+			]
+		},
+		"3777bf820bd253f1824d635c913b42b4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"sometimes"
+			],
+			"fr": [
+				"parfois"
+			]
+		},
+		"255993ab070956c9939be0d4632c2e08": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I don't have time"
+			],
+			"fr": [
+				"Je n'ai pas le temps"
+			]
+		},
+		"295685ed29ee518f87e97e9ccf46174d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I went to France three times"
+			],
+			"fr": [
+				"Je suis allé en France trois fois"
+			]
+		},
+		"c7a72e8f18d157d3845f3709850402f9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We had a good day"
+			],
+			"fr": [
+				"Nous avons passé une bonne journée"
+			]
+		},
+		"3ed3eb67761c55e78c70b6ad60150379": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am twenty years old"
+			],
+			"fr": [
+				"J'ai vingt ans"
+			]
+		},
+		"95fed86533b55e51859f6af882822a55": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the whole day"
+			],
+			"fr": [
+				"toute la journée"
+			]
+		},
+		"ed22ab220d815160a9b93ff177f77add": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Have a good evening!"
+			],
+			"fr": [
+				"Bonne soirée !"
+			]
+		},
+		"3ad99ecf2d135d699f84c3bd4772fbe4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"last year"
+			],
+			"fr": [
+				"l'année dernière"
+			]
+		},
+		"4d159664b278537899722ee154ad58d4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"next year"
+			],
+			"fr": [
+				"l'année prochaine"
+			]
+		},
+		"9ecd53223c82528fb4ef1b46bab674e6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"every day"
+			],
+			"fr": [
+				"tous les jours"
+			]
+		},
+		"7f135c9c4d2c5dfe9f2bc82b5711ac52": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"all day"
+			],
+			"fr": [
+				"toute la journée"
+			]
+		},
+		"9e73e270dae35c8d9b7b356edc1216d7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"this morning"
+			],
+			"fr": [
+				"ce matin"
+			]
+		},
+		"31cee33325c35f7db8b2cb58e1d0088c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"this evening"
+			],
+			"fr": [
+				"ce soir"
+			]
+		},
+		"33f8c7e3b92f519ba0390aa65e5f736d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"tomorrow morning"
+			],
+			"fr": [
+				"demain matin"
+			]
+		},
+		"c3346e0651b15512bfa814133f467028": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"yesterday evening"
+			],
+			"fr": [
+				"hier soir"
+			]
+		},
+		"e3f791a5cb8a59a8b58b28de0a790355": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"in the morning"
+			],
+			"fr": [
+				"le matin"
+			]
+		},
+		"dd3e5d3c168c5c34af57c86b30747c53": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"in the evening"
+			],
+			"fr": [
+				"le soir"
+			]
+		},
+		"22e4cd38eb425fc59ae53dfc757308f1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a long time"
+			],
+			"fr": [
+				"longtemps"
+			]
+		},
+		"2e5da0ca7584505cb45915b3d4ef5491": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"how much time"
+			],
+			"fr": [
+				"combien de temps"
+			]
+		},
+		"ebbee0f6c602587d97b24e67f7286e75": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"how many times"
+			],
+			"fr": [
+				"combien de fois"
+			]
+		},
+		"bd4205aaa0205560b5386d97e808a0fb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It's the first time"
+			],
+			"fr": [
+				"C'est la première fois"
+			]
+		},
+		"bb8b17c94bf452ee99a09bcf2c0d6b56": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I work all day"
+			],
+			"fr": [
+				"Je travaille toute la journée"
+			]
+		},
+		"7590b2c467165ae7a59196d88f63e8e6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I saw him for the first time"
+			],
+			"fr": [
+				"Je l'ai vu pour la première fois"
+			]
+		},
+		"f5896c0cd6915268bac7fde28605af44": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have lived here for two years"
+			],
+			"fr": [
+				"J'habite ici depuis deux ans"
+			]
+		},
+		"f90da0b61b785634a2112a64d253c058": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I spent the whole evening reading"
+			],
+			"fr": [
+				"J'ai passé toute la soirée à lire"
+			]
+		},
+		"017bc57f94bd5a0cbac164a0f3c00016": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We spent the whole morning walking"
+			],
+			"fr": [
+				"Nous avons passé toute la matinée à marcher"
+			]
+		},
+		"b4517f6b69595b5ab244580b9832ecba": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He works every day"
+			],
+			"fr": [
+				"Il travaille tous les jours"
+			]
+		},
+		"d84a155764fa5e658c979e3b98ad1fc7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She arrived this morning"
+			],
+			"fr": [
+				"Elle est arrivée ce matin"
+			]
+		},
+		"9d2bac3cef6254f586b6c4210d13b6df": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I will call you this evening"
+			],
+			"fr": [
+				"Je t'appelle ce soir"
+			]
+		}
+	}
+}

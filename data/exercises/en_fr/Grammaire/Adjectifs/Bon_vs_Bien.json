@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_bon_bien",
+	"title": "« Bon » vs « Bien »",
+	"subtopics": [
+		{
+			"id": "bon",
+			"title": "Bon — adjective",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which word is an adjective?",
+					"choices": [
+						"bon",
+						"bien",
+						"mieux"
+					],
+					"answer": 0,
+					"explanation": "Bon is an adjective.",
+					"id": "l_bon_bien_bon_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "C'est un ___ restaurant.",
+					"translation": "It is a good restaurant.",
+					"answer": [
+						"bon"
+					],
+					"explanation": "Bon agrees with the masculine noun restaurant.",
+					"id": "l_bon_bien_bon_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: a good idea.",
+					"answer": [
+						"une bonne idée"
+					],
+					"explanation": "Bonne is the feminine form.",
+					"id": "l_bon_bien_bon_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which agrees with a feminine noun?",
+					"choices": [
+						"bonne",
+						"bon",
+						"bons"
+					],
+					"answer": 0,
+					"explanation": "Bonne is feminine singular.",
+					"id": "l_bon_bien_bon_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ces gâteaux sont ___.",
+					"translation": "These cakes are good.",
+					"answer": [
+						"bons"
+					],
+					"explanation": "Bons is masculine plural.",
+					"id": "l_bon_bien_bon_5"
+				}
+			]
+		},
+		{
+			"id": "bien",
+			"title": "Bien — adverb",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which word is an adverb?",
+					"choices": [
+						"bien",
+						"bon",
+						"bonne"
+					],
+					"answer": 0,
+					"explanation": "Bien is an adverb.",
+					"id": "l_bon_bien_bien_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle travaille ___.",
+					"translation": "She works well.",
+					"answer": [
+						"bien"
+					],
+					"explanation": "Bien describes how she works.",
+					"id": "l_bon_bien_bien_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I feel well.",
+					"answer": [
+						"Je me sens bien"
+					],
+					"explanation": "Bien is used with se sentir.",
+					"id": "l_bon_bien_bien_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which word is invariable?",
+					"choices": [
+						"bien",
+						"bon",
+						"bonne"
+					],
+					"answer": 0,
+					"explanation": "Bien never changes.",
+					"id": "l_bon_bien_bien_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il parle ___ français.",
+					"translation": "He speaks French well.",
+					"answer": [
+						"bien"
+					],
+					"explanation": "Bien describes how he speaks.",
+					"id": "l_bon_bien_bien_5"
+				}
+			]
+		},
+		{
+			"id": "contrast",
+			"title": "Contrast and expressions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is correct?",
+					"choices": [
+						"C'est une bonne idée.",
+						"C'est un bon idée.",
+						"C'est une bien idée."
+					],
+					"answer": 0,
+					"explanation": "Idée is feminine: bonne idée.",
+					"id": "l_bon_bien_contrast_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ce film est ___.",
+					"translation": "This movie is good.",
+					"answer": [
+						"bien"
+					],
+					"explanation": "Bien is natural for evaluating a work.",
+					"id": "l_bon_bien_contrast_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: It is good.",
+					"answer": [
+						"C'est bon"
+					],
+					"explanation": "C'est bon often refers to taste or a pleasant experience.",
+					"id": "l_bon_bien_contrast_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is correct?",
+					"choices": [
+						"Il fait bon aujourd'hui.",
+						"Il fait bien aujourd'hui.",
+						"Il est bon aujourd'hui."
+					],
+					"answer": 0,
+					"explanation": "Il fait bon = the weather is nice.",
+					"id": "l_bon_bien_contrast_4"
+				}
+			]
+		}
+	]
+}

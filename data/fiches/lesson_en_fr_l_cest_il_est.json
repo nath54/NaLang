@@ -1,0 +1,445 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_cest_il_est",
+	"name": {
+		"en": "« C'est » vs « Il est »",
+		"fr": "« C'est » et « il est »"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_cest_il_est",
+	"curriculum": "en_fr",
+	"elements": {
+		"e947471ec9335433888ccbd9370f4dce": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"this is / it is"
+			],
+			"fr": [
+				"c'est"
+			]
+		},
+		"09af1abb6f8d5d33816e15a5fc1d9742": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"these are / those are"
+			],
+			"fr": [
+				"ce sont"
+			]
+		},
+		"f63ff3adaef653a7bd2fe094e0b20e19": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"he is"
+			],
+			"fr": [
+				"il est"
+			]
+		},
+		"59d0b33e3bf75c34a30cdf0f6a7689f0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"she is"
+			],
+			"fr": [
+				"elle est"
+			]
+		},
+		"9ee4e94703055a20975474d65681d81a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"it is"
+			],
+			"fr": [
+				"il est"
+			]
+		},
+		"4dc5e877d04e5365988218a1de11a155": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"This is my brother"
+			],
+			"fr": [
+				"C'est mon frère"
+			]
+		},
+		"b4525bfb7c6a5c1aa9656e84ebc97a85": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"This is my sister"
+			],
+			"fr": [
+				"C'est ma sœur"
+			]
+		},
+		"b6c907dc48775a639bf0f09feccf8bdc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"These are my friends"
+			],
+			"fr": [
+				"Ce sont mes amis"
+			]
+		},
+		"2e8a6465f4305be5a07142bb0a3113fb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is a beautiful house"
+			],
+			"fr": [
+				"C'est une belle maison"
+			]
+		},
+		"79a154ca50b85007a82375ffa982f930": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is a good idea"
+			],
+			"fr": [
+				"C'est une bonne idée"
+			]
+		},
+		"89968262949250e3aad2c3e320157cd7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He is a doctor"
+			],
+			"fr": [
+				"Il est médecin"
+			]
+		},
+		"9dccce14938753319feb80765a71c557": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is a teacher"
+			],
+			"fr": [
+				"Elle est professeure"
+			]
+		},
+		"d3730b1123495e7fb9c88412ff628dff": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He is French"
+			],
+			"fr": [
+				"Il est français"
+			]
+		},
+		"0542c7f1d66f5158a3e1f3825e03a535": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is intelligent"
+			],
+			"fr": [
+				"Elle est intelligente"
+			]
+		},
+		"99738988aa3d5f47ad3a9a810f1d8cfe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is important to practice"
+			],
+			"fr": [
+				"Il est important de pratiquer"
+			]
+		},
+		"d28aa76f51995bdbbc849571fbfd44d4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is three o'clock"
+			],
+			"fr": [
+				"Il est trois heures"
+			]
+		},
+		"ae48fe8c92215729962e7ac2159708ea": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is difficult"
+			],
+			"fr": [
+				"C'est difficile"
+			]
+		},
+		"3fc642fcede059988c1bfa0b9ddd744d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is easy"
+			],
+			"fr": [
+				"C'est facile"
+			]
+		},
+		"4b3970d1af445cd2a85a5e367ea736b9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"This is my friend"
+			],
+			"fr": [
+				"C'est mon ami"
+			]
+		},
+		"8dbb791a481d57cdb9118218d2ad7d21": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He is nice"
+			],
+			"fr": [
+				"Il est gentil"
+			]
+		},
+		"4722ca4406a55afdb755fe3449962557": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"This is my house"
+			],
+			"fr": [
+				"C'est ma maison"
+			]
+		},
+		"3097ad3ba0405a6dbf747dffb760af63": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is my book"
+			],
+			"fr": [
+				"C'est mon livre"
+			]
+		},
+		"7dd9b18ffe8554c69fb960dea9f39952": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is mine"
+			],
+			"fr": [
+				"C'est le mien"
+			]
+		},
+		"dcd2a899b7005d10bb9d3857684f479b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"That's it"
+			],
+			"fr": [
+				"C'est ça"
+			]
+		},
+		"ac6d227a6fa355ab9e978116210f2ced": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It's me"
+			],
+			"fr": [
+				"C'est moi"
+			]
+		},
+		"1ef340f1ba5759f5ad590561109b2b39": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It's him"
+			],
+			"fr": [
+				"C'est lui"
+			]
+		},
+		"5dc125594cb155ada483b771e2dc7e2c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It's her"
+			],
+			"fr": [
+				"C'est elle"
+			]
+		},
+		"6fc4bdc204d25e10af0e49efa82c7bf4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It's us"
+			],
+			"fr": [
+				"C'est nous"
+			]
+		},
+		"02f51d580257588393950935f0ec8c58": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It's them"
+			],
+			"fr": [
+				"Ce sont eux"
+			]
+		},
+		"b82a822916de5d298595723530377be7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He is at home"
+			],
+			"fr": [
+				"Il est à la maison"
+			]
+		},
+		"56ecc695b85355d3b4b3a1d89c1c9768": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is at home"
+			],
+			"fr": [
+				"C'est à la maison"
+			]
+		},
+		"532f0bdc206051e6a709cc9b10237046": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He is in Paris"
+			],
+			"fr": [
+				"Il est à Paris"
+			]
+		},
+		"ca581abc98a45899a6c6247f513d59f4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is in Paris"
+			],
+			"fr": [
+				"C'est à Paris"
+			]
+		},
+		"5fe705d7467459f48ef563e7e636c2a1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is happy"
+			],
+			"fr": [
+				"Elle est heureuse"
+			]
+		},
+		"9364b8fb15425b778ccc76b15448f4ed": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is a happy day"
+			],
+			"fr": [
+				"C'est un jour heureux"
+			]
+		},
+		"752cce2c503f52758fe6212f04d59cb6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He is tall"
+			],
+			"fr": [
+				"Il est grand"
+			]
+		},
+		"86d3245f1aeb5228b096b43dc45e03bc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is a tall building"
+			],
+			"fr": [
+				"C'est un grand bâtiment"
+			]
+		},
+		"6a920418b5155038a85797208d174e5d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"This is not easy"
+			],
+			"fr": [
+				"Ce n'est pas facile"
+			]
+		},
+		"c135bc2c725650f9908dcd439d05cc0b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He is not a doctor"
+			],
+			"fr": [
+				"Il n'est pas médecin"
+			]
+		}
+	}
+}
