@@ -972,6 +972,57 @@
 					"sheet": "lesson_en_fr_l_interrogatifs.json"
 				}
 			]
+		},
+		{
+			"id": "u36_passe_simple",
+			"title": "The Passé Simple",
+			"description": "The literary past tense used in written narratives.",
+			"lessons": [
+				{
+					"id": "l_passe_simple",
+					"title": "The Passé Simple",
+					"course": "Conjugaison/Indicatif/Passe_Simple.txt",
+					"exercises": "Conjugaison/Indicatif/Passe_Simple.json",
+					"prerequisites": [
+						"l_interrogatifs"
+					],
+					"sheet": "lesson_en_fr_l_passe_simple.json"
+				}
+			]
+		},
+		{
+			"id": "u37_passe_anterieur",
+			"title": "The Passé Antérieur",
+			"description": "The literary tense for an action completed before another past action.",
+			"lessons": [
+				{
+					"id": "l_passe_anterieur",
+					"title": "The Passé Antérieur",
+					"course": "Conjugaison/Indicatif/Passe_Anterieur.txt",
+					"exercises": "Conjugaison/Indicatif/Passe_Anterieur.json",
+					"prerequisites": [
+						"l_passe_simple"
+					],
+					"sheet": "lesson_en_fr_l_passe_anterieur.json"
+				}
+			]
+		},
+		{
+			"id": "u38_imparfait_subjonctif",
+			"title": "The Imperfect Subjunctive",
+			"description": "The literary subjunctive used after past main verbs in formal writing.",
+			"lessons": [
+				{
+					"id": "l_imparfait_subjonctif",
+					"title": "The Imperfect Subjunctive",
+					"course": "Conjugaison/Subjonctif/Imparfait_Subjonctif.txt",
+					"exercises": "Conjugaison/Subjonctif/Imparfait_Subjonctif.json",
+					"prerequisites": [
+						"l_passe_anterieur"
+					],
+					"sheet": "lesson_en_fr_l_imparfait_subjonctif.json"
+				}
+			]
 		}
 	]
 }

@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_passe_anterieur",
+	"title": "The Passé Antérieur",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "How is the passé antérieur formed?",
+					"choices": [
+						"passé simple of avoir/être + past participle",
+						"imparfait of avoir/être + past participle",
+						"futur simple of avoir/être + past participle"
+					],
+					"answer": 0,
+					"explanation": "Passé antérieur = passé simple auxiliary + past participle.",
+					"id": "l_passe_anterieur_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il ___ (finir) avant midi.",
+					"translation": "He had finished before noon.",
+					"answer": [
+						"eut fini"
+					],
+					"explanation": "Avoir in the passé simple: il eut.",
+					"id": "l_passe_anterieur_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: She had left.",
+					"answer": [
+						"Elle fut partie"
+					],
+					"explanation": "Partir uses être: elle fut partie.",
+					"id": "l_passe_anterieur_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which auxiliary does « aller » use in the passé antérieur?",
+					"choices": [
+						"être",
+						"avoir",
+						"faire"
+					],
+					"answer": 0,
+					"explanation": "Aller uses être in compound tenses.",
+					"id": "l_passe_anterieur_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous ___ (arriver) avant la nuit.",
+					"translation": "We had arrived before nightfall.",
+					"answer": [
+						"fûmes arrivés"
+					],
+					"explanation": "Être in the passé simple: nous fûmes.",
+					"id": "l_passe_anterieur_formation_5"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does the passé antérieur express?",
+					"choices": [
+						"An action completed before another past action",
+						"A future action",
+						"A habitual action"
+					],
+					"answer": 0,
+					"explanation": "It expresses a completed prior action.",
+					"id": "l_passe_anterieur_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Quand il ___ (finir), il partit.",
+					"translation": "When he had finished, he left.",
+					"answer": [
+						"eut fini"
+					],
+					"explanation": "The prior action uses the passé antérieur.",
+					"id": "l_passe_anterieur_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: After she had eaten, she left.",
+					"answer": [
+						"Après qu'elle eut mangé, elle partit"
+					],
+					"explanation": "Eut mangé is the passé antérieur.",
+					"id": "l_passe_anterieur_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence uses the passé antérieur?",
+					"choices": [
+						"Dès qu'il fut parti, elle pleura.",
+						"Dès qu'il partit, elle pleura.",
+						"Dès qu'il était parti, elle pleura."
+					],
+					"answer": 0,
+					"explanation": "Fut parti is the passé antérieur.",
+					"id": "l_passe_anterieur_usage_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Dès qu'elle ___ (arriver), elle appela.",
+					"translation": "As soon as she had arrived, she called.",
+					"answer": [
+						"fut arrivée"
+					],
+					"explanation": "Arriver uses être: elle fut arrivée.",
+					"id": "l_passe_anterieur_usage_5"
+				}
+			]
+		},
+		{
+			"id": "contrast",
+			"title": "Passé antérieur vs plus-que-parfait",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which tense is more common in spoken French?",
+					"choices": [
+						"plus-que-parfait",
+						"passé antérieur",
+						"passé simple"
+					],
+					"answer": 0,
+					"explanation": "Spoken French uses the plus-que-parfait.",
+					"id": "l_passe_anterieur_contrast_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il ___ déjà mangé quand je suis arrivé.",
+					"translation": "He had already eaten when I arrived.",
+					"answer": [
+						"avait"
+					],
+					"explanation": "Plus-que-parfait: il avait mangé.",
+					"id": "l_passe_anterieur_contrast_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: She had already left.",
+					"answer": [
+						"Elle était déjà partie"
+					],
+					"explanation": "Plus-que-parfait: elle était partie.",
+					"id": "l_passe_anterieur_contrast_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence uses the plus-que-parfait?",
+					"choices": [
+						"Il avait fini.",
+						"Il eut fini.",
+						"Il finit."
+					],
+					"answer": 0,
+					"explanation": "Avait fini is the plus-que-parfait.",
+					"id": "l_passe_anterieur_contrast_4"
+				}
+			]
+		}
+	]
+}

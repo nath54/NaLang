@@ -1,0 +1,731 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_passe_simple",
+	"name": {
+		"en": "The Passé Simple",
+		"fr": "Le passé simple"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_passe_simple",
+	"curriculum": "en_fr",
+	"elements": {
+		"911369cc8fb15c9ebafb8659a2816cbd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to speak (passé simple)"
+			],
+			"fr": [
+				"il parla"
+			]
+		},
+		"4d0301dcfa8c53679a672294872c227c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to finish (passé simple)"
+			],
+			"fr": [
+				"elle finit"
+			]
+		},
+		"8f5449c1faaa5ef7a77ce57c4dd6dc91": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to go (passé simple)"
+			],
+			"fr": [
+				"il alla"
+			]
+		},
+		"eb4f74edbaee5ce2a3ccfd4c10737dfb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to be (passé simple)"
+			],
+			"fr": [
+				"il fut"
+			]
+		},
+		"f2450581eeae5d97b57f5b459a582141": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to have (passé simple)"
+			],
+			"fr": [
+				"elle eut"
+			]
+		},
+		"d95f7e35572f5aad83aeef76f6def8a0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to do (passé simple)"
+			],
+			"fr": [
+				"il fit"
+			]
+		},
+		"bdc67cd993a55f84b38e29f41b740b59": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to come (passé simple)"
+			],
+			"fr": [
+				"ils vinrent"
+			]
+		},
+		"06da2e8b247b5b66a948ffef85fb0588": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to see (passé simple)"
+			],
+			"fr": [
+				"je vis"
+			]
+		},
+		"c1ebcc76c3495a0687310f42f40c1078": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to take (passé simple)"
+			],
+			"fr": [
+				"il prit"
+			]
+		},
+		"85c9af14b04c50c2b863e86c9ebd0ff6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to die (passé simple)"
+			],
+			"fr": [
+				"il mourut"
+			]
+		},
+		"d82abd6656e15973b78b2b8351d5c3c4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He spoke for a long time"
+			],
+			"fr": [
+				"Il parla longtemps"
+			]
+		},
+		"f9f960dbd8dd5241a9e2ba3f24a77733": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She finished"
+			],
+			"fr": [
+				"Elle finit"
+			]
+		},
+		"812bd2c5c928578a8ff1e6b8222737e8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They finished their work"
+			],
+			"fr": [
+				"Ils finirent leur travail"
+			]
+		},
+		"ec33d669d3645534b777213284fe150f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She was afraid"
+			],
+			"fr": [
+				"Elle eut peur"
+			]
+		},
+		"fa07e9fbbef95bfda473acde9753af5c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He did"
+			],
+			"fr": [
+				"Il fit"
+			]
+		},
+		"ca23b49c6be358da9b1798acb44de5f3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They came"
+			],
+			"fr": [
+				"Ils vinrent"
+			]
+		},
+		"8f65c9022caa5972b29201d31b485deb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I saw the light"
+			],
+			"fr": [
+				"Je vis la lumière"
+			]
+		},
+		"2e9749096e7158b88846288a8c500efe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He entered and went out"
+			],
+			"fr": [
+				"Il entra et sortit"
+			]
+		},
+		"18c29003dfb85525aae1a2879bf53655": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The king died"
+			],
+			"fr": [
+				"Le roi mourut"
+			]
+		},
+		"a35dbc21540254758b512673e2efd5e0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She sang"
+			],
+			"fr": [
+				"Elle chanta"
+			]
+		},
+		"4c3e4327bf4e5f019be049771a5b97ac": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Once upon a time there was a king"
+			],
+			"fr": [
+				"Il était une fois un roi"
+			]
+		},
+		"4a39e38941a35e469ba0290394da3c22": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He lived happily"
+			],
+			"fr": [
+				"Il vécut heureusement"
+			]
+		},
+		"8cb68654b20259308fd7e3a4ab76bcd0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She wrote a letter"
+			],
+			"fr": [
+				"Elle écrivit une lettre"
+			]
+		},
+		"4af06b2a88f25d5ca82e77f71b87aa21": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They left"
+			],
+			"fr": [
+				"Ils partirent"
+			]
+		},
+		"e051bdb5b0305a708d5dc703530c3b94": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He was born"
+			],
+			"fr": [
+				"Il naquit"
+			]
+		},
+		"0e15ea3e140b5b2a8e5c6999fc2d3d82": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We arrived"
+			],
+			"fr": [
+				"Nous arrivâmes"
+			]
+		},
+		"6e9263ec5fc05357af02e735ba0cb4a5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"You said"
+			],
+			"fr": [
+				"Tu dis"
+			]
+		},
+		"ab936893fbfc5acc99e55622b531ac25": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He said"
+			],
+			"fr": [
+				"Il dit"
+			]
+		},
+		"fec6fc4002b758b1af8e2f71a07288a9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They did"
+			],
+			"fr": [
+				"Ils firent"
+			]
+		},
+		"34d9510bac475b268349c2e74647bc45": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She came"
+			],
+			"fr": [
+				"Elle vint"
+			]
+		},
+		"2708308b44e750c9aac57e0686cc3ff1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I was"
+			],
+			"fr": [
+				"Je fus"
+			]
+		},
+		"cdbfd433bad552579a5e5a12b5f4cc08": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He had"
+			],
+			"fr": [
+				"Il eut"
+			]
+		},
+		"764b5138a2365289a55f728c6d5ddb21": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We had"
+			],
+			"fr": [
+				"Nous eûmes"
+			]
+		},
+		"49743b7900805526a6f3a7cb78793dae": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"You were"
+			],
+			"fr": [
+				"Vous fûtes"
+			]
+		},
+		"cda2293abfe55001950914551a855d80": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They were"
+			],
+			"fr": [
+				"Ils furent"
+			]
+		},
+		"e1d1b7357488532f98310d49259f311f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He went"
+			],
+			"fr": [
+				"Il alla"
+			]
+		},
+		"9d35b2def4f15fe782212cc23b857750": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She went"
+			],
+			"fr": [
+				"Elle alla"
+			]
+		},
+		"127f13da55855031b956072eea255665": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We went"
+			],
+			"fr": [
+				"Nous allâmes"
+			]
+		},
+		"97840db322135e6385a5ebe388704c0f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They went"
+			],
+			"fr": [
+				"Ils allèrent"
+			]
+		},
+		"a1603656a59a5af281167972feec2b07": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He chose"
+			],
+			"fr": [
+				"Il choisit"
+			]
+		},
+		"d4a76e65da305d29a9033c9bbf78c7e9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She chose"
+			],
+			"fr": [
+				"Elle choisit"
+			]
+		},
+		"1cd7e42dbf3a54a58e38bf7d88beb615": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We chose"
+			],
+			"fr": [
+				"Nous choisîmes"
+			]
+		},
+		"e0308e675a3f5945aa7b55586d0570cd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They chose"
+			],
+			"fr": [
+				"Ils choisirent"
+			]
+		},
+		"71cc4f4c94fa559cbf8a35c6630b8074": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He sold"
+			],
+			"fr": [
+				"Il vendit"
+			]
+		},
+		"d42add71e39a5834b6a673b4f187ca29": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She sold"
+			],
+			"fr": [
+				"Elle vendit"
+			]
+		},
+		"7e118de0c7d05017ab39e2e6cd132931": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We sold"
+			],
+			"fr": [
+				"Nous vendîmes"
+			]
+		},
+		"81d569d2da6c5ff9a8316dfa5bd21c50": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They sold"
+			],
+			"fr": [
+				"Ils vendirent"
+			]
+		},
+		"55e0a5dccb6a5120a7b6ba3f1a11e0ba": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He read"
+			],
+			"fr": [
+				"Il lut"
+			]
+		},
+		"c5793f0af2c4581b9fa55c91c7590c63": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She read"
+			],
+			"fr": [
+				"Elle lut"
+			]
+		},
+		"3e715a48bd9255e99379afd4f73bdb98": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We read"
+			],
+			"fr": [
+				"Nous lûmes"
+			]
+		},
+		"2f37a30aa24e577c8cfc78b90260dfb6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They read"
+			],
+			"fr": [
+				"Ils lurent"
+			]
+		},
+		"c826fc84883450b7805a7d879dc0af7d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He wrote"
+			],
+			"fr": [
+				"Il écrivit"
+			]
+		},
+		"545d3abe73f55dd2a57e643a7fddf8e7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She wrote"
+			],
+			"fr": [
+				"Elle écrivit"
+			]
+		},
+		"54e0786c80635bd689324e892fec0bb7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We wrote"
+			],
+			"fr": [
+				"Nous écrivîmes"
+			]
+		},
+		"fecae76bd6185b00af12752b58f11e68": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They wrote"
+			],
+			"fr": [
+				"Ils écrivirent"
+			]
+		},
+		"0271c25890215fbb9ead74efa5b4b6fd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He took"
+			],
+			"fr": [
+				"Il prit"
+			]
+		},
+		"1b136d7adc8f5d9d86c12632493972e2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She took"
+			],
+			"fr": [
+				"Elle prit"
+			]
+		},
+		"42403abc9474575f913c479314fffb74": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We took"
+			],
+			"fr": [
+				"Nous prîmes"
+			]
+		},
+		"8e3fb13194295e80b7b4239839f7e8c7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They took"
+			],
+			"fr": [
+				"Ils prirent"
+			]
+		},
+		"9cf41a4b251e5770a5230715ab67ed09": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He came"
+			],
+			"fr": [
+				"Il vint"
+			]
+		},
+		"14e95ca31ff65ab3acdec370118e5392": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We came"
+			],
+			"fr": [
+				"Nous vînmes"
+			]
+		},
+		"c827270ad74a53a1938806e026758630": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He saw"
+			],
+			"fr": [
+				"Il vit"
+			]
+		},
+		"88704e9384d75e0b895c303c076bd46a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She saw"
+			],
+			"fr": [
+				"Elle vit"
+			]
+		},
+		"369a5acb794f54129471580ca754633a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We saw"
+			],
+			"fr": [
+				"Nous vîmes"
+			]
+		},
+		"e7e9cce57ab1539f8a1eec95a730bbb3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They saw"
+			],
+			"fr": [
+				"Ils virent"
+			]
+		}
+	}
+}

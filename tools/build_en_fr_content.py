@@ -31,6 +31,7 @@ try:
     from en_fr_phase9_lessons import EXTRA_LESSONS as EXTRA_LESSONS_7
     from en_fr_phase10_lessons import EXTRA_LESSONS as EXTRA_LESSONS_8
     from en_fr_phase11_lessons import EXTRA_LESSONS as EXTRA_LESSONS_9
+    from en_fr_phase12_lessons import EXTRA_LESSONS as EXTRA_LESSONS_10
 except ModuleNotFoundError:  # when run as ``python -m tools.build_en_fr_content``
     from tools.en_fr_phase3_lessons import EXTRA_LESSONS
     from tools.en_fr_phase4_lessons import EXTRA_LESSONS as EXTRA_LESSONS_2
@@ -41,6 +42,7 @@ except ModuleNotFoundError:  # when run as ``python -m tools.build_en_fr_content
     from tools.en_fr_phase9_lessons import EXTRA_LESSONS as EXTRA_LESSONS_7
     from tools.en_fr_phase10_lessons import EXTRA_LESSONS as EXTRA_LESSONS_8
     from tools.en_fr_phase11_lessons import EXTRA_LESSONS as EXTRA_LESSONS_9
+    from tools.en_fr_phase12_lessons import EXTRA_LESSONS as EXTRA_LESSONS_10
 
 ROOT = Path(__file__).resolve().parents[1]
 COURSES_DIR = ROOT / "data" / "cours" / "en_fr"
@@ -1433,7 +1435,7 @@ LESSONS = [
             ("don't get up! (tu)", "Ne te lève pas !"),
         ],
     },
-] + EXTRA_LESSONS + EXTRA_LESSONS_2 + EXTRA_LESSONS_3 + EXTRA_LESSONS_4 + EXTRA_LESSONS_5 + EXTRA_LESSONS_6 + EXTRA_LESSONS_7 + EXTRA_LESSONS_8 + EXTRA_LESSONS_9
+] + EXTRA_LESSONS + EXTRA_LESSONS_2 + EXTRA_LESSONS_3 + EXTRA_LESSONS_4 + EXTRA_LESSONS_5 + EXTRA_LESSONS_6 + EXTRA_LESSONS_7 + EXTRA_LESSONS_8 + EXTRA_LESSONS_9 + EXTRA_LESSONS_10
 
 
 UNITS = [
@@ -1759,6 +1761,30 @@ UNITS = [
         "description": "Quel, lequel, qu'est-ce qui/que, si, aussi, and non plus.",
         "lessons": [
             "l_interrogatifs",
+        ],
+    },
+    {
+        "id": "u36_passe_simple",
+        "title": "The Passé Simple",
+        "description": "The literary past tense used in written narratives.",
+        "lessons": [
+            "l_passe_simple",
+        ],
+    },
+    {
+        "id": "u37_passe_anterieur",
+        "title": "The Passé Antérieur",
+        "description": "The literary tense for an action completed before another past action.",
+        "lessons": [
+            "l_passe_anterieur",
+        ],
+    },
+    {
+        "id": "u38_imparfait_subjonctif",
+        "title": "The Imperfect Subjunctive",
+        "description": "The literary subjunctive used after past main verbs in formal writing.",
+        "lessons": [
+            "l_imparfait_subjonctif",
         ],
     },
 ]

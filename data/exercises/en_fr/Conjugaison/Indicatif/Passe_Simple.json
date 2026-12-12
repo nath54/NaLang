@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_passe_simple",
+	"title": "The Passé Simple",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is the passé simple mainly used for?",
+					"choices": [
+						"Written literary narrative",
+						"Spoken conversation",
+						"Future plans"
+					],
+					"answer": 0,
+					"explanation": "The passé simple is a literary past tense.",
+					"id": "l_passe_simple_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il ___ (parler) longtemps.",
+					"translation": "He spoke for a long time.",
+					"answer": [
+						"parla"
+					],
+					"explanation": "Parler in the passé simple: il parla.",
+					"id": "l_passe_simple_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: She finished.",
+					"answer": [
+						"Elle finit"
+					],
+					"explanation": "Finir in the passé simple: elle finit.",
+					"id": "l_passe_simple_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is the passé simple of « aller » (il)?",
+					"choices": [
+						"il alla",
+						"il allait",
+						"il est allé"
+					],
+					"answer": 0,
+					"explanation": "Aller → il alla.",
+					"id": "l_passe_simple_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ils ___ (finir) leur travail.",
+					"translation": "They finished their work.",
+					"answer": [
+						"finirent"
+					],
+					"explanation": "Finir in the passé simple: ils finirent.",
+					"id": "l_passe_simple_formation_5"
+				}
+			]
+		},
+		{
+			"id": "irregular",
+			"title": "Common irregular forms",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is the passé simple of « être » (il)?",
+					"choices": [
+						"il fut",
+						"il était",
+						"il a été"
+					],
+					"answer": 0,
+					"explanation": "Être → il fut.",
+					"id": "l_passe_simple_irregular_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle ___ (avoir) peur.",
+					"translation": "She was afraid.",
+					"answer": [
+						"eut"
+					],
+					"explanation": "Avoir in the passé simple: elle eut.",
+					"id": "l_passe_simple_irregular_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: He did.",
+					"answer": [
+						"Il fit"
+					],
+					"explanation": "Faire in the passé simple: il fit.",
+					"id": "l_passe_simple_irregular_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is the passé simple of « venir » (ils)?",
+					"choices": [
+						"ils vinrent",
+						"ils venaient",
+						"ils sont venus"
+					],
+					"answer": 0,
+					"explanation": "Venir → ils vinrent.",
+					"id": "l_passe_simple_irregular_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ (voir) la lumière.",
+					"translation": "I saw the light.",
+					"answer": [
+						"vis"
+					],
+					"explanation": "Voir in the passé simple: je vis.",
+					"id": "l_passe_simple_irregular_5"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which tense is more common in spoken French?",
+					"choices": [
+						"passé composé",
+						"passé simple",
+						"passé antérieur"
+					],
+					"answer": 0,
+					"explanation": "Spoken French uses the passé composé.",
+					"id": "l_passe_simple_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il ___ et sortit.",
+					"translation": "He entered and went out.",
+					"answer": [
+						"entra"
+					],
+					"explanation": "Entrer in the passé simple: il entra.",
+					"id": "l_passe_simple_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: The king died.",
+					"answer": [
+						"Le roi mourut"
+					],
+					"explanation": "Mourir in the passé simple: il mourut.",
+					"id": "l_passe_simple_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence uses the passé simple?",
+					"choices": [
+						"Elle chanta.",
+						"Elle chantait.",
+						"Elle a chanté."
+					],
+					"answer": 0,
+					"explanation": "Chanta is the passé simple.",
+					"id": "l_passe_simple_usage_4"
+				}
+			]
+		}
+	]
+}

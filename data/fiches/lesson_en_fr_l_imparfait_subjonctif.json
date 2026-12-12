@@ -1,0 +1,423 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_imparfait_subjonctif",
+	"name": {
+		"en": "The Imperfect Subjunctive",
+		"fr": "L'imparfait du subjonctif"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_imparfait_subjonctif",
+	"curriculum": "en_fr",
+	"elements": {
+		"aa92087653455cbf8275149e97060ef5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to be (imperfect subjunctive)"
+			],
+			"fr": [
+				"qu'il fût"
+			]
+		},
+		"6f2749bcfb2752fc8fd164abb2128db9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to have (imperfect subjunctive)"
+			],
+			"fr": [
+				"qu'il eût"
+			]
+		},
+		"2fb60d6f0968582a8782a204cb9b9e37": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to do (imperfect subjunctive)"
+			],
+			"fr": [
+				"qu'il fît"
+			]
+		},
+		"3055b2a1e8d8520e974b402a6f3fdd86": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to be able to (imperfect subjunctive)"
+			],
+			"fr": [
+				"qu'il pût"
+			]
+		},
+		"8f2caa22fa6a5700bb3455d3c9286ece": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to know (imperfect subjunctive)"
+			],
+			"fr": [
+				"qu'il sût"
+			]
+		},
+		"1e43a9221b7259c68fa7d66205477395": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to go (imperfect subjunctive)"
+			],
+			"fr": [
+				"qu'il allât"
+			]
+		},
+		"de8cfe4159fa5ca6ba90a3c82f334ad6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to come (imperfect subjunctive)"
+			],
+			"fr": [
+				"qu'il vînt"
+			]
+		},
+		"b58934e783b35dfd8b4ed6f237af2eab": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to finish (imperfect subjunctive)"
+			],
+			"fr": [
+				"que nous finissions"
+			]
+		},
+		"051618b15d9e5cf98193bca7608fdbde": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to leave (imperfect subjunctive)"
+			],
+			"fr": [
+				"qu'elle partît"
+			]
+		},
+		"763b34e55a195b4bb163ba49be262154": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He had to be there"
+			],
+			"fr": [
+				"Il fallait qu'il fût là"
+			]
+		},
+		"6dcfe76bf90e5ba7bbada7ea1a70beac": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I wanted him to come"
+			],
+			"fr": [
+				"Je voulais qu'il vînt"
+			]
+		},
+		"428559b167355623966b55c742cb9ddc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She wanted us to finish"
+			],
+			"fr": [
+				"Elle voulait que nous finissions"
+			]
+		},
+		"79616435a35e5f1d81cf25af3ecaa83e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She had to be able to leave"
+			],
+			"fr": [
+				"Il fallait qu'elle pût partir"
+			]
+		},
+		"5aeb162fb88e5255b73c3d263143f2bd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I wanted him to know"
+			],
+			"fr": [
+				"Je voulais qu'il sût"
+			]
+		},
+		"548350db8d8759a68e127de49a20b33a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Although he was tired, he continued"
+			],
+			"fr": [
+				"Bien qu'il fût fatigué, il continua"
+			]
+		},
+		"d9ea85333f695134979b4694a385f8fa": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She wanted him to do it"
+			],
+			"fr": [
+				"Elle voulait qu'il le fît"
+			]
+		},
+		"d213a49dc5bf5fbdad446d6c2d42e8ec": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"imperfect subjunctive"
+			],
+			"fr": [
+				"l'imparfait du subjonctif"
+			]
+		},
+		"323f2758053659deb369d0849a6075aa": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"subjonctif présent"
+			],
+			"fr": [
+				"le subjonctif présent"
+			]
+		},
+		"ab7c70cfb66a5fd19f83fdf3ae60fc0a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"subjonctif passé"
+			],
+			"fr": [
+				"le subjonctif passé"
+			]
+		},
+		"5233fc6b36a25c54aee312573aa53388": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"literary register"
+			],
+			"fr": [
+				"le registre littéraire"
+			]
+		},
+		"7e2700846b0b53f8ac3f4b3ce05bb321": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"past context"
+			],
+			"fr": [
+				"le contexte passé"
+			]
+		},
+		"9d6ce014622c569ba52ef9e64ad598b1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"third person"
+			],
+			"fr": [
+				"la troisième personne"
+			]
+		},
+		"b084f5563d39543bb45c63e706013797": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It was necessary that she leave"
+			],
+			"fr": [
+				"Il fallait qu'elle partît"
+			]
+		},
+		"06110c1fdcf05fe9bf5be10e62f1ef7e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I wanted you to know"
+			],
+			"fr": [
+				"Je voulais que tu susses"
+			]
+		},
+		"877044605e4950048a68906003f081a1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We wanted them to come"
+			],
+			"fr": [
+				"Nous voulions qu'ils vinssent"
+			]
+		},
+		"4437e51584175cb6a012e13d59d4693f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She wanted me to do it"
+			],
+			"fr": [
+				"Elle voulait que je le fisse"
+			]
+		},
+		"b35a6198da895c5c96b8cc7a9e8a2aff": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Although she was tired, she continued"
+			],
+			"fr": [
+				"Bien qu'elle fût fatiguée, elle continua"
+			]
+		},
+		"8ab2862390d65017882191f3283e9a44": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Although they were late, they arrived"
+			],
+			"fr": [
+				"Bien qu'ils fussent en retard, ils arrivèrent"
+			]
+		},
+		"2672466b735b51a2b16b58d08bcbf444": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He wanted us to be there"
+			],
+			"fr": [
+				"Il voulait que nous fussions là"
+			]
+		},
+		"6390f6c938745c0ca79865108e715517": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I wanted him to have finished"
+			],
+			"fr": [
+				"Je voulais qu'il eût fini"
+			]
+		},
+		"d2abb0e3979e56198b08d5882e300e43": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She wanted him to have left"
+			],
+			"fr": [
+				"Elle voulait qu'il fût parti"
+			]
+		},
+		"59323d314f6e519a8669e218e3f33e35": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It was necessary that we finish"
+			],
+			"fr": [
+				"Il fallait que nous finissions"
+			]
+		},
+		"4a0a50de701f5c5b85828dedc55554dd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It was necessary that they leave"
+			],
+			"fr": [
+				"Il fallait qu'ils partissent"
+			]
+		},
+		"e3d8ce7d5ea95eceb7d5f0e795283c8f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I wanted her to come"
+			],
+			"fr": [
+				"Je voulais qu'elle vînt"
+			]
+		},
+		"f8ac0762be8452349929643e7240a1ae": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He wanted me to know"
+			],
+			"fr": [
+				"Il voulait que je susse"
+			]
+		},
+		"b1f8d2302288597e98cfaacf63cf3a1b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We wanted you to do it"
+			],
+			"fr": [
+				"Nous voulions que vous le fissiez"
+			]
+		},
+		"60ca695232c1537083f229b0b9dfa857": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They wanted us to be there"
+			],
+			"fr": [
+				"Ils voulaient que nous fussions là"
+			]
+		}
+	}
+}

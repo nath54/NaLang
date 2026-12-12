@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_imparfait_subjonctif",
+	"title": "The Imperfect Subjunctive",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is the imparfait du subjonctif mainly used for?",
+					"choices": [
+						"Literary subjunctive in a past context",
+						"Everyday spoken French",
+						"Future plans"
+					],
+					"answer": 0,
+					"explanation": "It is a literary subjunctive tense.",
+					"id": "l_imparfait_subjonctif_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il fallait qu'il ___ (être) là.",
+					"translation": "He had to be there.",
+					"answer": [
+						"fût"
+					],
+					"explanation": "Être in the imparfait du subjonctif: qu'il fût.",
+					"id": "l_imparfait_subjonctif_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I wanted him to come.",
+					"answer": [
+						"Je voulais qu'il vînt"
+					],
+					"explanation": "Venir in the imparfait du subjonctif: qu'il vînt.",
+					"id": "l_imparfait_subjonctif_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is the imparfait du subjonctif of « avoir » (il)?",
+					"choices": [
+						"il eût",
+						"il eut",
+						"il avait"
+					],
+					"answer": 0,
+					"explanation": "Avoir → qu'il eût.",
+					"id": "l_imparfait_subjonctif_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle voulait que nous ___ (finir).",
+					"translation": "She wanted us to finish.",
+					"answer": [
+						"finissions"
+					],
+					"explanation": "Finir in the imparfait du subjonctif: que nous finissions.",
+					"id": "l_imparfait_subjonctif_formation_5"
+				}
+			]
+		},
+		{
+			"id": "irregular",
+			"title": "Common irregular forms",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is the imparfait du subjonctif of « faire » (il)?",
+					"choices": [
+						"il fît",
+						"il fit",
+						"il faisait"
+					],
+					"answer": 0,
+					"explanation": "Faire → qu'il fît.",
+					"id": "l_imparfait_subjonctif_irregular_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il fallait qu'elle ___ (pouvoir) partir.",
+					"translation": "She had to be able to leave.",
+					"answer": [
+						"pût"
+					],
+					"explanation": "Pouvoir in the imparfait du subjonctif: qu'elle pût.",
+					"id": "l_imparfait_subjonctif_irregular_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I wanted him to know.",
+					"answer": [
+						"Je voulais qu'il sût"
+					],
+					"explanation": "Savoir in the imparfait du subjonctif: qu'il sût.",
+					"id": "l_imparfait_subjonctif_irregular_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is the imparfait du subjonctif of « aller » (il)?",
+					"choices": [
+						"il allât",
+						"il alla",
+						"il allait"
+					],
+					"answer": 0,
+					"explanation": "Aller → qu'il allât.",
+					"id": "l_imparfait_subjonctif_irregular_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Bien qu'il ___ (être) fatigué, il continua.",
+					"translation": "Although he was tired, he continued.",
+					"answer": [
+						"fût"
+					],
+					"explanation": "Être in the imparfait du subjonctif: qu'il fût.",
+					"id": "l_imparfait_subjonctif_irregular_5"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which form is literary?",
+					"choices": [
+						"imparfait du subjonctif",
+						"subjonctif présent",
+						"indicatif présent"
+					],
+					"answer": 0,
+					"explanation": "The imparfait du subjonctif is literary.",
+					"id": "l_imparfait_subjonctif_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je voulais qu'il ___ (venir).",
+					"translation": "I wanted him to come.",
+					"answer": [
+						"vînt"
+					],
+					"explanation": "Venir in the imparfait du subjonctif: qu'il vînt.",
+					"id": "l_imparfait_subjonctif_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: She wanted him to do it.",
+					"answer": [
+						"Elle voulait qu'il le fît"
+					],
+					"explanation": "Faire in the imparfait du subjonctif: qu'il le fît.",
+					"id": "l_imparfait_subjonctif_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence uses the imparfait du subjonctif?",
+					"choices": [
+						"Il fallait qu'il fût là.",
+						"Il fallait qu'il soit là.",
+						"Il fallait qu'il était là."
+					],
+					"answer": 0,
+					"explanation": "Fût is the imparfait du subjonctif.",
+					"id": "l_imparfait_subjonctif_usage_4"
+				}
+			]
+		}
+	]
+}
