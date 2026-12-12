@@ -1,0 +1,175 @@
+{
+	"schema": 1,
+	"lesson": "l_negation_questions",
+	"title": "Negation, Questions, and Word Order",
+	"subtopics": [
+		{
+			"id": "negation",
+			"title": "Negation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is the basic negative pattern?",
+					"choices": [
+						"ne ... pas",
+						"pas ... ne",
+						"ne ... jamais ... pas"
+					],
+					"answer": 0,
+					"explanation": "Basic negation is ne ... pas.",
+					"id": "l_negation_questions_negation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ comprends pas.",
+					"translation": "I do not understand.",
+					"answer": [
+						"ne"
+					],
+					"explanation": "ne ... pas surrounds the verb.",
+					"id": "l_negation_questions_negation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: she never eats meat.",
+					"answer": [
+						"Elle ne mange jamais de viande"
+					],
+					"explanation": "jamais replaces pas in negative expressions.",
+					"id": "l_negation_questions_negation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence means « I no longer work here »?",
+					"choices": [
+						"Je ne travaille plus ici.",
+						"Je ne travaille jamais ici.",
+						"Je ne travaille pas ici."
+					],
+					"answer": 0,
+					"explanation": "ne ... plus = no longer.",
+					"id": "l_negation_questions_negation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il n'y a ___ dans la salle.",
+					"translation": "There is nobody in the room.",
+					"answer": [
+						"personne"
+					],
+					"explanation": "ne ... personne = nobody.",
+					"id": "l_negation_questions_negation_5"
+				}
+			]
+		},
+		{
+			"id": "questions",
+			"title": "Questions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is an informal way to ask a question?",
+					"choices": [
+						"Intonation",
+						"Inversion",
+						"Est-ce que"
+					],
+					"answer": 0,
+					"explanation": "Rising intonation is common in informal speech.",
+					"id": "l_negation_questions_questions_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___-tu français ?",
+					"translation": "Do you speak French?",
+					"answer": [
+						"Parles"
+					],
+					"explanation": "Inversion: Parles-tu français ?",
+					"id": "l_negation_questions_questions_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: where do you live? (informal)",
+					"answer": [
+						"Où habites-tu ?",
+						"Où est-ce que tu habites ?"
+					],
+					"explanation": "Both inversion and est-ce que are correct.",
+					"id": "l_negation_questions_questions_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which question word means « why »?",
+					"choices": [
+						"pourquoi",
+						"quand",
+						"comment"
+					],
+					"answer": 0,
+					"explanation": "pourquoi = why.",
+					"id": "l_negation_questions_questions_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ est-ce que tu arrives ?",
+					"translation": "When are you arriving?",
+					"answer": [
+						"Quand"
+					],
+					"explanation": "Quand = when.",
+					"id": "l_negation_questions_questions_5"
+				}
+			]
+		},
+		{
+			"id": "order",
+			"title": "Word order",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Where do object pronouns normally go?",
+					"choices": [
+						"Before the conjugated verb",
+						"After the past participle",
+						"At the end of the sentence"
+					],
+					"answer": 0,
+					"explanation": "Object pronouns go before the conjugated verb.",
+					"id": "l_negation_questions_order_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ vois.",
+					"translation": "I see him/it.",
+					"answer": [
+						"le"
+					],
+					"explanation": "le = him/it; it goes before the verb.",
+					"id": "l_negation_questions_order_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I do not see her.",
+					"answer": [
+						"Je ne la vois pas"
+					],
+					"explanation": "The object pronoun stays before the verb inside the negation.",
+					"id": "l_negation_questions_order_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is correct?",
+					"choices": [
+						"Il me le donne.",
+						"Il donne me le.",
+						"Il le me donne."
+					],
+					"answer": 0,
+					"explanation": "The order is me/te/nous/vous + le/la/les + lui/leur.",
+					"id": "l_negation_questions_order_4"
+				}
+			]
+		}
+	]
+}

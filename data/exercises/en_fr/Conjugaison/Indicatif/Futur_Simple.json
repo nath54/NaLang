@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_futur_simple",
+	"title": "The Futur Simple",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Regular formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is the futur simple ending for « je »?",
+					"choices": [
+						"-ai",
+						"-ais",
+						"-a"
+					],
+					"answer": 0,
+					"explanation": "Je + infinitive + -ai.",
+					"id": "l_futur_simple_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ (parler) demain.",
+					"translation": "I will speak tomorrow.",
+					"answer": [
+						"parlerai"
+					],
+					"explanation": "parler + -ai.",
+					"id": "l_futur_simple_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: they will finish.",
+					"answer": [
+						"Ils finiront"
+					],
+					"explanation": "finir + -ont.",
+					"id": "l_futur_simple_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "For -re verbs, what happens to the final -e before adding endings?",
+					"choices": [
+						"It is dropped",
+						"It is doubled",
+						"It becomes -é"
+					],
+					"answer": 0,
+					"explanation": "Vendre → vendr-.",
+					"id": "l_futur_simple_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle ___ (vendre) sa voiture.",
+					"translation": "She will sell her car.",
+					"answer": [
+						"vendra"
+					],
+					"explanation": "vendre → vendr- + -a.",
+					"id": "l_futur_simple_formation_5"
+				}
+			]
+		},
+		{
+			"id": "irregular",
+			"title": "Irregular stems",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is the futur simple stem of « être »?",
+					"choices": [
+						"ser-",
+						"ét-",
+						"s-"
+					],
+					"answer": 0,
+					"explanation": "Être → ser-.",
+					"id": "l_futur_simple_irregular_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous ___ (être) en retard.",
+					"translation": "We will be late.",
+					"answer": [
+						"serons"
+					],
+					"explanation": "être → ser- + -ons.",
+					"id": "l_futur_simple_irregular_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I will have.",
+					"answer": [
+						"J'aurai"
+					],
+					"explanation": "avoir → aur- + -ai.",
+					"id": "l_futur_simple_irregular_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What is the futur simple stem of « aller »?",
+					"choices": [
+						"ir-",
+						"all-",
+						"va-"
+					],
+					"answer": 0,
+					"explanation": "Aller → ir-.",
+					"id": "l_futur_simple_irregular_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ils ___ (aller) à Paris.",
+					"translation": "They will go to Paris.",
+					"answer": [
+						"iront"
+					],
+					"explanation": "aller → ir- + -ont.",
+					"id": "l_futur_simple_irregular_5"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Use and negation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which tense is more formal and often used for distant future?",
+					"choices": [
+						"futur simple",
+						"futur proche",
+						"imparfait"
+					],
+					"answer": 0,
+					"explanation": "The futur simple is often used for more distant or formal future events.",
+					"id": "l_futur_simple_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ pas oublier.",
+					"translation": "I will not forget.",
+					"answer": [
+						"n'oublierai"
+					],
+					"explanation": "Negation: je n'oublierai pas.",
+					"id": "l_futur_simple_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: she will not come.",
+					"answer": [
+						"Elle ne viendra pas"
+					],
+					"explanation": "venir → viendr- + -a.",
+					"id": "l_futur_simple_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is in the futur simple?",
+					"choices": [
+						"Je parlerai.",
+						"Je vais parler.",
+						"J'ai parlé."
+					],
+					"answer": 0,
+					"explanation": "The futur simple uses the infinitive stem + future endings.",
+					"id": "l_futur_simple_usage_4"
+				}
+			]
+		}
+	]
+}

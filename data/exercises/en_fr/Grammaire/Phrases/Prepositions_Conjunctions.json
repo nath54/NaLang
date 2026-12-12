@@ -1,0 +1,184 @@
+{
+	"schema": 1,
+	"lesson": "l_prepositions_conjonctions",
+	"title": "Prepositions and Conjunctions",
+	"subtopics": [
+		{
+			"id": "place",
+			"title": "Prepositions of place",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which preposition is used before a feminine country?",
+					"choices": [
+						"en",
+						"à",
+						"au"
+					],
+					"answer": 0,
+					"explanation": "en France, en Italie.",
+					"id": "l_prepositions_conjonctions_place_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je vais ___ Paris.",
+					"translation": "I am going to Paris.",
+					"answer": [
+						"à"
+					],
+					"explanation": "à + city.",
+					"id": "l_prepositions_conjonctions_place_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I am going to the cinema.",
+					"answer": [
+						"Je vais au cinéma"
+					],
+					"explanation": "à + le = au.",
+					"id": "l_prepositions_conjonctions_place_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which form means « from the United States »?",
+					"choices": [
+						"des États-Unis",
+						"du États-Unis",
+						"de les États-Unis"
+					],
+					"answer": 0,
+					"explanation": "de + les = des.",
+					"id": "l_prepositions_conjonctions_place_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle vient ___ Canada.",
+					"translation": "She comes from Canada.",
+					"answer": [
+						"du"
+					],
+					"explanation": "de + le = du.",
+					"id": "l_prepositions_conjonctions_place_5"
+				}
+			]
+		},
+		{
+			"id": "other",
+			"title": "Other common prepositions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « chez » mean?",
+					"choices": [
+						"at someone's place",
+						"with",
+						"without"
+					],
+					"answer": 0,
+					"explanation": "chez = at the home/place of.",
+					"id": "l_prepositions_conjonctions_other_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il est ___ lui.",
+					"translation": "He is at his place.",
+					"answer": [
+						"chez"
+					],
+					"explanation": "chez lui = at his place.",
+					"id": "l_prepositions_conjonctions_other_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: with my friend.",
+					"answer": [
+						"avec mon ami"
+					],
+					"explanation": "avec = with.",
+					"id": "l_prepositions_conjonctions_other_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which preposition means « without »?",
+					"choices": [
+						"sans",
+						"sous",
+						"sur"
+					],
+					"answer": 0,
+					"explanation": "sans = without.",
+					"id": "l_prepositions_conjonctions_other_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous partons ___ train.",
+					"translation": "We are leaving by train.",
+					"answer": [
+						"en"
+					],
+					"explanation": "en train = by train.",
+					"id": "l_prepositions_conjonctions_other_5"
+				}
+			]
+		},
+		{
+			"id": "conjunctions",
+			"title": "Conjunctions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which conjunction means « but »?",
+					"choices": [
+						"mais",
+						"et",
+						"ou"
+					],
+					"answer": 0,
+					"explanation": "mais = but.",
+					"id": "l_prepositions_conjonctions_conjunctions_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il est fatigué ___ il continue.",
+					"translation": "He is tired but he continues.",
+					"answer": [
+						"mais"
+					],
+					"explanation": "mais contrasts two ideas.",
+					"id": "l_prepositions_conjonctions_conjunctions_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I am leaving because it is raining.",
+					"answer": [
+						"Je pars parce qu'il pleut"
+					],
+					"explanation": "parce que = because.",
+					"id": "l_prepositions_conjonctions_conjunctions_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which conjunction means « because »?",
+					"choices": [
+						"parce que",
+						"pourquoi",
+						"quand"
+					],
+					"answer": 0,
+					"explanation": "parce que = because.",
+					"id": "l_prepositions_conjonctions_conjunctions_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle est intelligente ___ paresseuse.",
+					"translation": "She is intelligent but lazy.",
+					"answer": [
+						"mais"
+					],
+					"explanation": "mais = but.",
+					"id": "l_prepositions_conjonctions_conjunctions_5"
+				}
+			]
+		}
+	]
+}

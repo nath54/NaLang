@@ -1,0 +1,164 @@
+{
+	"schema": 1,
+	"lesson": "l_futur_proche",
+	"title": "The Futur Proche",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "aller + infinitive",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which verb is used as the auxiliary in the futur proche?",
+					"choices": [
+						"aller",
+						"avoir",
+						"être"
+					],
+					"answer": 0,
+					"explanation": "Futur proche = aller + infinitive.",
+					"id": "l_futur_proche_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ partir demain.",
+					"translation": "I am going to leave tomorrow.",
+					"answer": [
+						"vais"
+					],
+					"explanation": "aller: je vais.",
+					"id": "l_futur_proche_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: we are going to eat.",
+					"answer": [
+						"Nous allons manger"
+					],
+					"explanation": "aller + infinitive.",
+					"id": "l_futur_proche_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is in the futur proche?",
+					"choices": [
+						"Je vais parler.",
+						"Je parlerai.",
+						"J'ai parlé."
+					],
+					"answer": 0,
+					"explanation": "aller + infinitive is the futur proche.",
+					"id": "l_futur_proche_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ils ___ arriver bientôt.",
+					"translation": "They are going to arrive soon.",
+					"answer": [
+						"vont"
+					],
+					"explanation": "aller: ils vont.",
+					"id": "l_futur_proche_formation_5"
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Negation and questions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Where does « pas » go in the futur proche?",
+					"choices": [
+						"After the conjugated form of aller",
+						"After the infinitive",
+						"Before aller"
+					],
+					"answer": 0,
+					"explanation": "ne ... pas surrounds the conjugated verb aller.",
+					"id": "l_futur_proche_negation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ pas venir.",
+					"translation": "I am not going to come.",
+					"answer": [
+						"ne vais"
+					],
+					"explanation": "Negation: je ne vais pas venir.",
+					"id": "l_futur_proche_negation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: she is not going to work.",
+					"answer": [
+						"Elle ne va pas travailler"
+					],
+					"explanation": "Negation surrounds aller.",
+					"id": "l_futur_proche_negation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is a correct question in the futur proche?",
+					"choices": [
+						"Vas-tu venir ?",
+						"Tu vas venir ?",
+						"Les deux"
+					],
+					"answer": 2,
+					"explanation": "Both intonation and inversion are possible.",
+					"id": "l_futur_proche_negation_4"
+				}
+			]
+		},
+		{
+			"id": "time",
+			"title": "Time expressions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which expression suggests the near future?",
+					"choices": [
+						"demain",
+						"hier",
+						"la semaine dernière"
+					],
+					"answer": 0,
+					"explanation": "Demain = tomorrow.",
+					"id": "l_futur_proche_time_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous allons partir ___ soir.",
+					"translation": "We are going to leave this evening.",
+					"answer": [
+						"ce"
+					],
+					"explanation": "ce soir = this evening.",
+					"id": "l_futur_proche_time_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I am going to call you next week.",
+					"answer": [
+						"Je vais t'appeler la semaine prochaine"
+					],
+					"explanation": "Futur proche with a time expression.",
+					"id": "l_futur_proche_time_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence refers to the near future?",
+					"choices": [
+						"Je vais téléphoner.",
+						"J'ai téléphoné.",
+						"Je téléphonais."
+					],
+					"answer": 0,
+					"explanation": "aller + infinitive expresses the near future.",
+					"id": "l_futur_proche_time_4"
+				}
+			]
+		}
+	]
+}

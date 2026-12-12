@@ -1,0 +1,164 @@
+{
+	"schema": 1,
+	"lesson": "l_imparfait",
+	"title": "The Imparfait",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "To form the imparfait, which present-tense form do you use as the stem?",
+					"choices": [
+						"nous",
+						"je",
+						"ils"
+					],
+					"answer": 0,
+					"explanation": "Use the nous form minus -ons.",
+					"id": "l_imparfait_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ (parler) tous les jours.",
+					"translation": "I spoke every day.",
+					"answer": [
+						"parlais"
+					],
+					"explanation": "parler → nous parlons → parl- + -ais.",
+					"id": "l_imparfait_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: we were finishing.",
+					"answer": [
+						"Nous finissions"
+					],
+					"explanation": "finir → nous finissons → finiss- + -ions.",
+					"id": "l_imparfait_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What is the imparfait stem of « être »?",
+					"choices": [
+						"ét-",
+						"êt-",
+						"ser-"
+					],
+					"answer": 0,
+					"explanation": "Être has an irregular stem ét-.",
+					"id": "l_imparfait_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il ___ (être) malade.",
+					"translation": "He was sick.",
+					"answer": [
+						"était"
+					],
+					"explanation": "être → ét- + -ait.",
+					"id": "l_imparfait_formation_5"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Uses",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which sentence describes a habit in the past?",
+					"choices": [
+						"Je jouais au football chaque samedi.",
+						"J'ai joué au football hier.",
+						"Je vais jouer au football."
+					],
+					"answer": 0,
+					"explanation": "The imparfait describes repeated or habitual actions.",
+					"id": "l_imparfait_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Quand j'étais petit, je ___ (jouer) dehors.",
+					"translation": "When I was little, I played outside.",
+					"answer": [
+						"jouais"
+					],
+					"explanation": "The imparfait sets the scene.",
+					"id": "l_imparfait_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the weather was nice.",
+					"answer": [
+						"Il faisait beau"
+					],
+					"explanation": "Faire in the imparfait: il faisait.",
+					"id": "l_imparfait_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence describes the background of a story?",
+					"choices": [
+						"Il pleuvait quand elle est arrivée.",
+						"Elle est arrivée hier.",
+						"Elle arrivera demain."
+					],
+					"answer": 0,
+					"explanation": "The imparfait describes the background; the passé composé marks the event.",
+					"id": "l_imparfait_usage_4"
+				}
+			]
+		},
+		{
+			"id": "contrast",
+			"title": "Imparfait vs passé composé",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which tense is used for a completed action?",
+					"choices": [
+						"passé composé",
+						"imparfait",
+						"futur simple"
+					],
+					"answer": 0,
+					"explanation": "The passé composé presents a completed event.",
+					"id": "l_imparfait_contrast_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ (lire) quand il est entré.",
+					"translation": "I was reading when he came in.",
+					"answer": [
+						"lisais"
+					],
+					"explanation": "The ongoing action is in the imparfait.",
+					"id": "l_imparfait_contrast_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I read every evening.",
+					"answer": [
+						"Je lisais tous les soirs"
+					],
+					"explanation": "A repeated action uses the imparfait.",
+					"id": "l_imparfait_contrast_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is correct?",
+					"choices": [
+						"Je ne parlais pas.",
+						"Je n'ai pas parlais.",
+						"Je ne pas parlais."
+					],
+					"answer": 0,
+					"explanation": "Negation surrounds the conjugated verb: je ne parlais pas.",
+					"id": "l_imparfait_contrast_4"
+				}
+			]
+		}
+	]
+}

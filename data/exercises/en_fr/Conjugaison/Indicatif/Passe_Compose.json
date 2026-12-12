@@ -1,0 +1,184 @@
+{
+	"schema": 1,
+	"lesson": "l_passe_compose",
+	"title": "The Passé Composé",
+	"subtopics": [
+		{
+			"id": "avoir",
+			"title": "Auxiliary avoir",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which auxiliary do most French verbs use in the passé composé?",
+					"choices": [
+						"avoir",
+						"être",
+						"aller"
+					],
+					"answer": 0,
+					"explanation": "Most verbs use avoir.",
+					"id": "l_passe_compose_avoir_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'___ mangé une pomme.",
+					"translation": "I ate an apple.",
+					"answer": [
+						"ai"
+					],
+					"explanation": "The auxiliary is avoir: j'ai.",
+					"id": "l_passe_compose_avoir_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I spoke.",
+					"answer": [
+						"J'ai parlé"
+					],
+					"explanation": "parler → parlé with avoir.",
+					"id": "l_passe_compose_avoir_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What is the past participle of « finir »?",
+					"choices": [
+						"fini",
+						"finé",
+						"finu"
+					],
+					"answer": 0,
+					"explanation": "-ir verbs usually end in -i.",
+					"id": "l_passe_compose_avoir_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle ___ fini le travail.",
+					"translation": "She finished the work.",
+					"answer": [
+						"a"
+					],
+					"explanation": "Elle + avoir: elle a.",
+					"id": "l_passe_compose_avoir_5"
+				}
+			]
+		},
+		{
+			"id": "etre",
+			"title": "Auxiliary être",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which verb uses être in the passé composé?",
+					"choices": [
+						"aller",
+						"parler",
+						"manger"
+					],
+					"answer": 0,
+					"explanation": "Aller is a movement verb and uses être.",
+					"id": "l_passe_compose_etre_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ allé au marché.",
+					"translation": "I went to the market.",
+					"answer": [
+						"suis"
+					],
+					"explanation": "Aller uses être: je suis allé.",
+					"id": "l_passe_compose_etre_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: she went.",
+					"answer": [
+						"Elle est allée"
+					],
+					"explanation": "With être, the participle agrees with the feminine subject.",
+					"id": "l_passe_compose_etre_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is correct?",
+					"choices": [
+						"Ils sont partis.",
+						"Ils ont partis.",
+						"Ils sont parti."
+					],
+					"answer": 0,
+					"explanation": "Partir uses être and the participle agrees with the plural subject.",
+					"id": "l_passe_compose_etre_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous ___ arrivés hier.",
+					"translation": "We arrived yesterday.",
+					"answer": [
+						"sommes"
+					],
+					"explanation": "Arriver uses être: nous sommes arrivés.",
+					"id": "l_passe_compose_etre_5"
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Negation and agreement",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Where does « pas » go in the passé composé?",
+					"choices": [
+						"After the auxiliary",
+						"Before the auxiliary",
+						"After the past participle"
+					],
+					"answer": 0,
+					"explanation": "ne ... pas surrounds the auxiliary.",
+					"id": "l_passe_compose_negation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ pas parlé.",
+					"translation": "I did not speak.",
+					"answer": [
+						"n'ai"
+					],
+					"explanation": "Negation: je n'ai pas parlé.",
+					"id": "l_passe_compose_negation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: she did not go.",
+					"answer": [
+						"Elle n'est pas allée"
+					],
+					"explanation": "The negation surrounds the auxiliary être.",
+					"id": "l_passe_compose_negation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "With avoir, the past participle normally agrees with...",
+					"choices": [
+						"the subject",
+						"nothing",
+						"the object"
+					],
+					"answer": 0,
+					"explanation": "With avoir, there is normally no agreement with the subject.",
+					"id": "l_passe_compose_negation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elles ___ allées à Paris.",
+					"translation": "They went to Paris.",
+					"answer": [
+						"sont"
+					],
+					"explanation": "With être, the participle agrees: elles sont allées.",
+					"id": "l_passe_compose_negation_5"
+				}
+			]
+		}
+	]
+}

@@ -21,6 +21,11 @@ import json
 import uuid
 from pathlib import Path
 
+try:
+    from en_fr_phase3_lessons import EXTRA_LESSONS
+except ModuleNotFoundError:  # when run as ``python -m tools.build_en_fr_content``
+    from tools.en_fr_phase3_lessons import EXTRA_LESSONS
+
 ROOT = Path(__file__).resolve().parents[1]
 COURSES_DIR = ROOT / "data" / "cours" / "en_fr"
 EXERCISES_DIR = ROOT / "data" / "exercises" / "en_fr"
@@ -1412,7 +1417,7 @@ LESSONS = [
             ("don't get up! (tu)", "Ne te lève pas !"),
         ],
     },
-]
+] + EXTRA_LESSONS
 
 
 UNITS = [
@@ -1475,6 +1480,33 @@ UNITS = [
             "l_present_irreguliers",
             "l_imperatif",
             "l_verbes_pronominautes",
+        ],
+    },
+    {
+        "id": "u5_temps_passes",
+        "title": "Past Tenses",
+        "description": "The passé composé and the imparfait, with auxiliary verbs, agreement, and past-time narration.",
+        "lessons": [
+            "l_passe_compose",
+            "l_imparfait",
+        ],
+    },
+    {
+        "id": "u6_futur",
+        "title": "The Future",
+        "description": "The near future with aller + infinitive and the futur simple, including irregular future stems.",
+        "lessons": [
+            "l_futur_proche",
+            "l_futur_simple",
+        ],
+    },
+    {
+        "id": "u7_phrases",
+        "title": "Sentence Building",
+        "description": "Negation, questions, word order, prepositions, and conjunctions for more precise sentences.",
+        "lessons": [
+            "l_negation_questions",
+            "l_prepositions_conjonctions",
         ],
     },
 ]

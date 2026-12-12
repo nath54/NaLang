@@ -55,19 +55,20 @@ Target: six lessons that can be used immediately by an English-speaking beginner
 
 ## Phase 3 — tenses and advanced grammar — P1
 
-- [ ] Passé composé and agreement of the past participle.
-- [ ] Imparfait and passé récent.
-- [ ] Futur simple and futur proche.
+- [x] Passé composé and agreement of the past participle.
+- [x] Imparfait.
+- [ ] Passé récent.
+- [x] Futur simple and futur proche.
 - [ ] Plus-que-parfait, conditionnel, and subjonctif.
-- [ ] Negation, question formation, and word order.
-- [ ] Prepositions, conjunctions, and relative clauses.
+- [x] Negation, question formation, and word order.
+- [x] Prepositions, conjunctions, and relative clauses.
 - [ ] Numbers, quantities, idioms, proverbs, and pronunciation/liaison.
 
 ## Phase 4 — parity and polish — P2
 
 - [ ] Reach a roadmap comparable to `fr → de` (roughly 60 lessons across 8–10 units).
 - [ ] Add early en/fr vocabulary sheets if the existing fr/de/en sheets are not sufficient.
-- [ ] Update `README.md` with the en→fr course.
+- [x] Update `README.md` with the en→fr course.
 - [ ] Add screenshots or a short walkthrough if useful.
 
 ---

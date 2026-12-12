@@ -295,6 +295,87 @@
 					"sheet": "lesson_en_fr_l_verbes_pronominautes.json"
 				}
 			]
+		},
+		{
+			"id": "u5_temps_passes",
+			"title": "Past Tenses",
+			"description": "The passé composé and the imparfait, with auxiliary verbs, agreement, and past-time narration.",
+			"lessons": [
+				{
+					"id": "l_passe_compose",
+					"title": "The Passé Composé",
+					"course": "Conjugaison/Indicatif/Passe_Compose.txt",
+					"exercises": "Conjugaison/Indicatif/Passe_Compose.json",
+					"prerequisites": [
+						"l_verbes_pronominautes"
+					],
+					"sheet": "lesson_en_fr_l_passe_compose.json"
+				},
+				{
+					"id": "l_imparfait",
+					"title": "The Imparfait",
+					"course": "Conjugaison/Indicatif/Imparfait.txt",
+					"exercises": "Conjugaison/Indicatif/Imparfait.json",
+					"prerequisites": [
+						"l_passe_compose"
+					],
+					"sheet": "lesson_en_fr_l_imparfait.json"
+				}
+			]
+		},
+		{
+			"id": "u6_futur",
+			"title": "The Future",
+			"description": "The near future with aller + infinitive and the futur simple, including irregular future stems.",
+			"lessons": [
+				{
+					"id": "l_futur_proche",
+					"title": "The Futur Proche",
+					"course": "Conjugaison/Indicatif/Futur_Proche.txt",
+					"exercises": "Conjugaison/Indicatif/Futur_Proche.json",
+					"prerequisites": [
+						"l_imparfait"
+					],
+					"sheet": "lesson_en_fr_l_futur_proche.json"
+				},
+				{
+					"id": "l_futur_simple",
+					"title": "The Futur Simple",
+					"course": "Conjugaison/Indicatif/Futur_Simple.txt",
+					"exercises": "Conjugaison/Indicatif/Futur_Simple.json",
+					"prerequisites": [
+						"l_futur_proche"
+					],
+					"sheet": "lesson_en_fr_l_futur_simple.json"
+				}
+			]
+		},
+		{
+			"id": "u7_phrases",
+			"title": "Sentence Building",
+			"description": "Negation, questions, word order, prepositions, and conjunctions for more precise sentences.",
+			"lessons": [
+				{
+					"id": "l_negation_questions",
+					"title": "Negation, Questions, and Word Order",
+					"course": "Grammaire/Phrases/Negation_Questions_Word_Order.txt",
+					"exercises": "Grammaire/Phrases/Negation_Questions_Word_Order.json",
+					"prerequisites": [
+						"l_futur_simple"
+					],
+					"sheet": "lesson_en_fr_l_negation_questions.json"
+				},
+				{
+					"id": "l_prepositions_conjonctions",
+					"title": "Prepositions and Conjunctions",
+					"course": "Grammaire/Phrases/Prepositions_Conjunctions.txt",
+					"exercises": "Grammaire/Phrases/Prepositions_Conjunctions.json",
+					"prerequisites": [
+						"l_negation_questions"
+					],
+					"sheet": "lesson_en_fr_l_prepositions_conjonctions.json"
+				}
+			]
 		}
 	]
 }
