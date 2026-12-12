@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_discours_indirect",
+	"title": "Indirect Speech",
+	"subtopics": [
+		{
+			"id": "statements",
+			"title": "Reported statements",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which conjunction introduces reported statements?",
+					"choices": [
+						"que",
+						"si",
+						"de"
+					],
+					"answer": 0,
+					"explanation": "Reported statements use « que ».",
+					"id": "l_discours_indirect_statements_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il dit qu'il ___ fatigué.",
+					"translation": "He says that he is tired.",
+					"answer": [
+						"est"
+					],
+					"explanation": "The reporting verb is present, so the tense does not shift.",
+					"id": "l_discours_indirect_statements_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: He said that he was speaking French.",
+					"answer": [
+						"Il a dit qu'il parlait français"
+					],
+					"explanation": "Présent becomes imparfait after a past reporting verb.",
+					"id": "l_discours_indirect_statements_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "After a past reporting verb, « présent » usually becomes...",
+					"choices": [
+						"imparfait",
+						"plus-que-parfait",
+						"conditionnel"
+					],
+					"answer": 0,
+					"explanation": "Présent → imparfait.",
+					"id": "l_discours_indirect_statements_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il a dit qu'il ___ fini.",
+					"translation": "He said that he had finished.",
+					"answer": [
+						"avait"
+					],
+					"explanation": "Passé composé → plus-que-parfait.",
+					"id": "l_discours_indirect_statements_5"
+				}
+			]
+		},
+		{
+			"id": "questions",
+			"title": "Reported questions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which word introduces a reported yes/no question?",
+					"choices": [
+						"si",
+						"que",
+						"de"
+					],
+					"answer": 0,
+					"explanation": "Yes/no questions use « si ».",
+					"id": "l_discours_indirect_questions_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il demande ___ tu viens.",
+					"translation": "He asks if you are coming.",
+					"answer": [
+						"si"
+					],
+					"explanation": "Il demande si tu viens.",
+					"id": "l_discours_indirect_questions_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: He asks where you live.",
+					"answer": [
+						"Il demande où tu habites"
+					],
+					"explanation": "No inversion in the reported question.",
+					"id": "l_discours_indirect_questions_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is a correct reported question?",
+					"choices": [
+						"Il demande quand tu arrives.",
+						"Il demande quand arrives-tu.",
+						"Il demande quand est-ce que tu arrives."
+					],
+					"answer": 0,
+					"explanation": "Reported questions do not use inversion.",
+					"id": "l_discours_indirect_questions_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il demande ___ tu veux.",
+					"translation": "He asks what you want.",
+					"answer": [
+						"ce que"
+					],
+					"explanation": "Qu'est-ce que becomes ce que.",
+					"id": "l_discours_indirect_questions_5"
+				}
+			]
+		},
+		{
+			"id": "commands",
+			"title": "Commands and time changes",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "How do you report a command?",
+					"choices": [
+						"dire de + infinitive",
+						"dire que + infinitive",
+						"dire si + infinitive"
+					],
+					"answer": 0,
+					"explanation": "Use dire à quelqu'un de + infinitive.",
+					"id": "l_discours_indirect_commands_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il me dit de ___ la porte.",
+					"translation": "He tells me to close the door.",
+					"answer": [
+						"fermer"
+					],
+					"explanation": "The command becomes de + infinitive.",
+					"id": "l_discours_indirect_commands_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: He told me not to leave.",
+					"answer": [
+						"Il m'a dit de ne pas partir"
+					],
+					"explanation": "Negative commands use de ne pas + infinitive.",
+					"id": "l_discours_indirect_commands_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What does « demain » become in indirect speech?",
+					"choices": [
+						"le lendemain",
+						"la veille",
+						"ce jour-là"
+					],
+					"answer": 0,
+					"explanation": "demain → le lendemain.",
+					"id": "l_discours_indirect_commands_4"
+				}
+			]
+		}
+	]
+}

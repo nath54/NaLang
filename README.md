@@ -19,8 +19,9 @@ and tracks per-word knowledge so practice focuses where it matters.
   gender and articles), plus a grammar core covering gender, plural forms, articles,
   adjectives, pronouns, present-tense verbs, past tenses, the future, negation and questions,
   prepositions/conjunctions, the plus-que-parfait, conditional and subjunctive moods,
-  expressions of quantity, and common idioms/proverbs. Every lesson has matching exercises
-  and a lesson sheet.
+  expressions of quantity, idioms/proverbs, liaison and rhythm, adverbs, dates and time,
+  the passive voice, indirect speech, and the gerund/present participle. Every lesson has
+  matching exercises and a lesson sheet.
 - **Complete fr→de roadmap** — 68 lessons across 10 units, from beginner basics to advanced
   conjugation, grammar, quantities, proverbs, and pronunciation. Every lesson has exercises
   and a generated vocabulary sheet.
@@ -59,7 +60,7 @@ source language requires:
 2. sheets containing both `<src>` and `<dst>`;
 3. optionally, UI translations for that source language in `res/i18n/ui.csv`.
 
-**en→fr roadmap:** `data/curriculum/en_fr.json` currently contains 38 lessons in eleven units:
+**en→fr roadmap:** `data/curriculum/en_fr.json` currently contains 44 lessons in fifteen units:
 `u0_debutant` (alphabet, greetings, pronouns and essential verbs, numbers, simple sentences,
 gender), `u1_bases` (gender, plural, definite/indefinite/partitive articles),
 `u2_noms_adjectifs` (adjective agreement, placement, comparatives, superlatives),
@@ -68,13 +69,17 @@ pronouns), `u4_verbes_present` (regular -er/-ir/-re verbs, irregular verbs, impe
 and pronominal verbs), `u5_temps_passes` (passé composé and imparfait),
 `u6_futur` (futur proche and futur simple), `u7_phrases` (negation, questions, word
 order, prepositions, and conjunctions), `u8_temps_avances` (passé récent and
-plus-que-parfait), `u9_modes` (conditionnel and subjonctif), and
-`u10_quantites_idiomes` (quantity expressions, idioms, and proverbs). Each lesson has
-exercises in `data/exercises/en_fr/` and a `lesson_en_fr_<lesson_id>.json` sheet with `en`
-and `fr` elements. The existing base sheets (greetings, numbers, essential verbs, everyday
-objects, food, adjectives, grammar words) already include English and French, so they are
-usable in en→fr quizzes. See `docs/dev/TODO_en_fr.md` for the planned extension toward full
-parity with the fr→de roadmap.
+plus-que-parfait), `u9_modes` (conditionnel and subjonctif),
+`u10_quantites_idiomes` (quantity expressions, idioms, and proverbs),
+`u11_prononciation` (liaison, elision, nasal vowels, and rhythm),
+`u12_adverbes_nombres` (adverbs, numbers, dates, and time),
+`u13_voix_discours` (passive voice and indirect speech), and
+`u14_formes_verbales` (gerund and present participle). Each lesson has exercises in
+`data/exercises/en_fr/` and a `lesson_en_fr_<lesson_id>.json` sheet with `en` and `fr`
+elements. The existing base sheets (greetings, numbers, essential verbs, everyday objects,
+food, adjectives, grammar words) already include English and French, so they are usable in
+en→fr quizzes. See `docs/dev/TODO_en_fr.md` for the planned extension toward full parity
+with the fr→de roadmap.
 
 **fr→de roadmap:** `data/curriculum/fr_de.json` now contains 68 lessons in 10 units, starting
 with `u0_debutant` in `data/cours/fr_de/Debutant/`. The beginner unit introduces noun gender

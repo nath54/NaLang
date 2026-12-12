@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_voix_passive",
+	"title": "The Passive Voice",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "How is the passive voice formed?",
+					"choices": [
+						"être + past participle",
+						"avoir + past participle",
+						"aller + infinitive"
+					],
+					"answer": 0,
+					"explanation": "Passive = être + past participle.",
+					"id": "l_voix_passive_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Le repas ___ préparé par le chef.",
+					"translation": "The meal is prepared by the chef.",
+					"answer": [
+						"est"
+					],
+					"explanation": "The present tense of être.",
+					"id": "l_voix_passive_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: The book is written by the author.",
+					"answer": [
+						"Le livre est écrit par l'auteur"
+					],
+					"explanation": "être + past participle + par.",
+					"id": "l_voix_passive_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is passive?",
+					"choices": [
+						"La maison a été construite par mon père.",
+						"Mon père a construit la maison.",
+						"Mon père construit la maison."
+					],
+					"answer": 0,
+					"explanation": "The passive focuses on the house receiving the action.",
+					"id": "l_voix_passive_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "La maison a ___ construite en 1900.",
+					"translation": "The house was built in 1900.",
+					"answer": [
+						"été"
+					],
+					"explanation": "Passé composé passive: a été + past participle.",
+					"id": "l_voix_passive_formation_5"
+				}
+			]
+		},
+		{
+			"id": "agreement",
+			"title": "Agreement and the agent",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is correct?",
+					"choices": [
+						"Les lettres sont écrites.",
+						"Les lettres sont écrit.",
+						"Les lettres sont écrits."
+					],
+					"answer": 0,
+					"explanation": "The participle agrees with the feminine plural subject.",
+					"id": "l_voix_passive_agreement_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "La lettre est ___.",
+					"translation": "The letter is written.",
+					"answer": [
+						"écrite"
+					],
+					"explanation": "The participle agrees with the feminine subject.",
+					"id": "l_voix_passive_agreement_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: The children are loved by their parents.",
+					"answer": [
+						"Les enfants sont aimés de leurs parents"
+					],
+					"explanation": "Verbs of feeling often use de.",
+					"id": "l_voix_passive_agreement_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which preposition usually introduces the agent?",
+					"choices": [
+						"par",
+						"de",
+						"à"
+					],
+					"answer": 0,
+					"explanation": "The agent is usually introduced by par.",
+					"id": "l_voix_passive_agreement_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Le vase est rempli ___ eau.",
+					"translation": "The vase is filled with water.",
+					"answer": [
+						"d'"
+					],
+					"explanation": "de becomes d' before a vowel.",
+					"id": "l_voix_passive_agreement_5"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is more natural in spoken French?",
+					"choices": [
+						"On parle français ici.",
+						"Le français est parlé ici.",
+						"Le français parle ici."
+					],
+					"answer": 0,
+					"explanation": "Spoken French often prefers « on ».",
+					"id": "l_voix_passive_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Le français ___ parlé ici.",
+					"translation": "French is spoken here.",
+					"answer": [
+						"est"
+					],
+					"explanation": "Passive: être + past participle.",
+					"id": "l_voix_passive_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: We were invited to the party.",
+					"answer": [
+						"Nous avons été invités à la fête"
+					],
+					"explanation": "Passé composé passive: avons été + past participle.",
+					"id": "l_voix_passive_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence uses de correctly?",
+					"choices": [
+						"La montagne est couverte de neige.",
+						"La montagne est couverte par neige.",
+						"La montagne couvre de neige."
+					],
+					"answer": 0,
+					"explanation": "Couverte de neige is a fixed passive construction.",
+					"id": "l_voix_passive_usage_4"
+				}
+			]
+		}
+	]
+}

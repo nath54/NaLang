@@ -1,0 +1,500 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_nombres_dates_heures",
+	"name": {
+		"en": "Numbers, Dates, and Telling Time",
+		"fr": "Les nombres, les dates et l'heure"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_nombres_dates_heures",
+	"curriculum": "en_fr",
+	"elements": {
+		"99c545b7973057ba87c5b63afe57f761": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"one thousand"
+			],
+			"fr": [
+				"mille"
+			]
+		},
+		"5a4443f5fde355529a1c684dd47a3d50": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"two thousand"
+			],
+			"fr": [
+				"deux mille"
+			]
+		},
+		"799ac54400f552c59261f16e311a5e8f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"one million"
+			],
+			"fr": [
+				"un million"
+			]
+		},
+		"39ffdcc617cf587f8433ea71a7fdb5b4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"two million"
+			],
+			"fr": [
+				"deux millions"
+			]
+		},
+		"cb103fb03ba454b093e50fb0d872e436": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"one billion"
+			],
+			"fr": [
+				"un milliard"
+			]
+		},
+		"c563990e017056a098ebdd928297a89a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"two hundred"
+			],
+			"fr": [
+				"deux cents"
+			]
+		},
+		"71ae61f3b4bd54c6b5c140214a330220": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"two hundred one"
+			],
+			"fr": [
+				"deux cent un"
+			]
+		},
+		"cb0a3f4c80725377896528e2be721210": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"first"
+			],
+			"fr": [
+				"premier"
+			]
+		},
+		"4879917261e35d80b3413e292b06aac7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"second"
+			],
+			"fr": [
+				"deuxième"
+			]
+		},
+		"832260bcb1b15fbca6a0bf83d0faf552": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"third"
+			],
+			"fr": [
+				"troisième"
+			]
+		},
+		"0788127fc827503b8e047c93490a0a49": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"fourth"
+			],
+			"fr": [
+				"quatrième"
+			]
+		},
+		"9cb8ef3f84385e2aae4b026ad923505c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"fifth"
+			],
+			"fr": [
+				"cinquième"
+			]
+		},
+		"43e29b047ae2564caa2252b5943d55d0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"ninth"
+			],
+			"fr": [
+				"neuvième"
+			]
+		},
+		"39bfa6319d59547e95b728f7539bc7d8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"tenth"
+			],
+			"fr": [
+				"dixième"
+			]
+		},
+		"ad9608a8c814520fb042d2d2412d08e4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Monday"
+			],
+			"fr": [
+				"lundi"
+			]
+		},
+		"af33de81b3a656f39fa5490e95439518": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Tuesday"
+			],
+			"fr": [
+				"mardi"
+			]
+		},
+		"82872f0e6c0e5410957bf68fe02e4504": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Wednesday"
+			],
+			"fr": [
+				"mercredi"
+			]
+		},
+		"2453d254b7f652188deec949e12899f5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Thursday"
+			],
+			"fr": [
+				"jeudi"
+			]
+		},
+		"1f36cddb16975ffca78a7bcb94e69d72": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Friday"
+			],
+			"fr": [
+				"vendredi"
+			]
+		},
+		"9c20aa6e6e9354d1ad32c5c1fb2f3de5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Saturday"
+			],
+			"fr": [
+				"samedi"
+			]
+		},
+		"4c876cbb86fd5abcb759a4643f0499c5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Sunday"
+			],
+			"fr": [
+				"dimanche"
+			]
+		},
+		"1088a4ea802d5de0bec4aad4f01dab82": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"January"
+			],
+			"fr": [
+				"janvier"
+			]
+		},
+		"7c3b83006de95635bfb5287c6ed0d9d0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"February"
+			],
+			"fr": [
+				"février"
+			]
+		},
+		"18bc746243155ed9a6eb0767ffd31df5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"March"
+			],
+			"fr": [
+				"mars"
+			]
+		},
+		"ca2134e0cac45d6a82b4ca0141b40f62": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"April"
+			],
+			"fr": [
+				"avril"
+			]
+		},
+		"6491a85403615174b31151cae057c8e7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"May"
+			],
+			"fr": [
+				"mai"
+			]
+		},
+		"40dd621f1ff55f00bc31017971f64c9a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"June"
+			],
+			"fr": [
+				"juin"
+			]
+		},
+		"eb158632474b5e80ae6fb1cdac9cc0ae": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"July"
+			],
+			"fr": [
+				"juillet"
+			]
+		},
+		"da7289708f885040bf90d397b2110c33": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"August"
+			],
+			"fr": [
+				"août"
+			]
+		},
+		"89808ef384765b74b5538f2a68cdcccd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"September"
+			],
+			"fr": [
+				"septembre"
+			]
+		},
+		"d8ce36691c335b5d84f6610390c9b448": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"October"
+			],
+			"fr": [
+				"octobre"
+			]
+		},
+		"f9f2be6e6a875604b88b4b9f87005136": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"November"
+			],
+			"fr": [
+				"novembre"
+			]
+		},
+		"b111e1058ee354078af829cbe1f20bb0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"December"
+			],
+			"fr": [
+				"décembre"
+			]
+		},
+		"bff1d795b465596385afef14f8054ade": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"January 1st"
+			],
+			"fr": [
+				"le premier janvier"
+			]
+		},
+		"38ad828708d15ddd9d6a5a508029ece2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"May 5th"
+			],
+			"fr": [
+				"le cinq mai"
+			]
+		},
+		"66ed166bf9f8543ba79068502d950c82": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"What time is it?"
+			],
+			"fr": [
+				"Quelle heure est-il ?"
+			]
+		},
+		"34aa5bf5252456aa92436059fd160729": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is noon"
+			],
+			"fr": [
+				"Il est midi"
+			]
+		},
+		"43b7a9fe5f4f5fcdaf94332856bc3a9d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is midnight"
+			],
+			"fr": [
+				"Il est minuit"
+			]
+		},
+		"73fcc3d2957b53fc9d1d6e273b1f7858": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a quarter past three"
+			],
+			"fr": [
+				"trois heures et quart"
+			]
+		},
+		"2aca8aeb87a751bdb69f64b10c4f448e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"half past four"
+			],
+			"fr": [
+				"quatre heures et demie"
+			]
+		},
+		"6c4eec2cd08c54b881e414352de8a56a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a quarter to five"
+			],
+			"fr": [
+				"cinq heures moins le quart"
+			]
+		},
+		"2c0148cfd8b85dd9a31c4f59457d27f4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"at three o'clock"
+			],
+			"fr": [
+				"à trois heures"
+			]
+		},
+		"1f326e7365a5533b81cf85ea7b510ee1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"in two hours"
+			],
+			"fr": [
+				"dans deux heures"
+			]
+		},
+		"949d79341b765c66b34aab5cac742022": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"two hours ago"
+			],
+			"fr": [
+				"il y a deux heures"
+			]
+		}
+	}
+}

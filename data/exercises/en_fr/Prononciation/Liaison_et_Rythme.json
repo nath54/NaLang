@@ -1,0 +1,168 @@
+{
+	"schema": 1,
+	"lesson": "l_prononciation_liaison",
+	"title": "Liaison, Elision, and Rhythm",
+	"subtopics": [
+		{
+			"id": "liaison",
+			"title": "Liaison",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is a liaison?",
+					"choices": [
+						"Pronouncing a normally silent consonant before a vowel",
+						"Dropping a final vowel",
+						"Adding an accent to a vowel"
+					],
+					"answer": 0,
+					"explanation": "A liaison links a silent consonant to the next vowel.",
+					"id": "l_prononciation_liaison_liaison_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "In « les amis », the final s sounds like ___.",
+					"translation": "In « les amis », the final s sounds like z.",
+					"answer": [
+						"z"
+					],
+					"explanation": "The liaison turns the silent s into a z sound.",
+					"id": "l_prononciation_liaison_liaison_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "How is « vous avez » pronounced?",
+					"answer": [
+						"vou-zavé",
+						"vouzavé"
+					],
+					"explanation": "The final s of vous links to avez.",
+					"id": "l_prononciation_liaison_liaison_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which liaison is forbidden?",
+					"choices": [
+						"et un",
+						"les amis",
+						"vous avez"
+					],
+					"answer": 0,
+					"explanation": "There is no liaison after « et ».",
+					"id": "l_prononciation_liaison_liaison_4"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which liaison is obligatory?",
+					"choices": [
+						"les amis",
+						"et un",
+						"un héros"
+					],
+					"answer": 0,
+					"explanation": "Determiner + noun usually requires a liaison.",
+					"id": "l_prononciation_liaison_liaison_5"
+				}
+			]
+		},
+		{
+			"id": "elision",
+			"title": "Elision",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is correct?",
+					"choices": [
+						"l'école",
+						"la école",
+						"le école"
+					],
+					"answer": 0,
+					"explanation": "la + école becomes l'école.",
+					"id": "l_prononciation_liaison_elision_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je + aime = ___",
+					"translation": "je + aime = j'aime.",
+					"answer": [
+						"j'aime"
+					],
+					"explanation": "je becomes j' before a vowel.",
+					"id": "l_prononciation_liaison_elision_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the friend (masculine).",
+					"answer": [
+						"l'ami"
+					],
+					"explanation": "le + ami becomes l'ami.",
+					"id": "l_prononciation_liaison_elision_3"
+				},
+				{
+					"type": "cloze",
+					"prompt": "de + eau = ___",
+					"translation": "de + eau = d'eau.",
+					"answer": [
+						"d'eau"
+					],
+					"explanation": "de becomes d' before a vowel.",
+					"id": "l_prononciation_liaison_elision_4"
+				}
+			]
+		},
+		{
+			"id": "nasal",
+			"title": "Nasal vowels and rhythm",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which word contains a nasal vowel?",
+					"choices": [
+						"bon",
+						"belle",
+						"table"
+					],
+					"answer": 0,
+					"explanation": "The « on » in bon is nasal.",
+					"id": "l_prononciation_liaison_nasal_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "In « enfant », the letters « an » form a ___ vowel.",
+					"translation": "In « enfant », the letters « an » form a nasal vowel.",
+					"answer": [
+						"nasal"
+					],
+					"explanation": "The vowel is nasalized.",
+					"id": "l_prononciation_liaison_nasal_2"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Where does French stress usually fall?",
+					"choices": [
+						"On the last syllable of a rhythm group",
+						"On the first syllable",
+						"On every syllable"
+					],
+					"answer": 0,
+					"explanation": "French stress falls on the final syllable of a group.",
+					"id": "l_prononciation_liaison_nasal_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which intonation is used for a yes/no question?",
+					"choices": [
+						"Rising",
+						"Falling",
+						"Flat"
+					],
+					"answer": 0,
+					"explanation": "Yes/no questions usually rise at the end.",
+					"id": "l_prononciation_liaison_nasal_4"
+				}
+			]
+		}
+	]
+}

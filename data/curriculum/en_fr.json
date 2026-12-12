@@ -457,6 +457,94 @@
 					"sheet": "lesson_en_fr_l_idiomes_proverbes.json"
 				}
 			]
+		},
+		{
+			"id": "u11_prononciation",
+			"title": "Pronunciation and Rhythm",
+			"description": "Liaison, elision, nasal vowels, silent letters, rhythm, and intonation.",
+			"lessons": [
+				{
+					"id": "l_prononciation_liaison",
+					"title": "Liaison, Elision, and Rhythm",
+					"course": "Prononciation/Liaison_et_Rythme.txt",
+					"exercises": "Prononciation/Liaison_et_Rythme.json",
+					"prerequisites": [
+						"l_idiomes_proverbes"
+					],
+					"sheet": "lesson_en_fr_l_prononciation_liaison.json"
+				}
+			]
+		},
+		{
+			"id": "u12_adverbes_nombres",
+			"title": "Adverbs, Numbers, and Time",
+			"description": "Forming and placing adverbs, large numbers, ordinal numbers, dates, and telling time.",
+			"lessons": [
+				{
+					"id": "l_adverbes",
+					"title": "Adverbs",
+					"course": "Grammaire/Adverbes/Les_Adverbes.txt",
+					"exercises": "Grammaire/Adverbes/Les_Adverbes.json",
+					"prerequisites": [
+						"l_prononciation_liaison"
+					],
+					"sheet": "lesson_en_fr_l_adverbes.json"
+				},
+				{
+					"id": "l_nombres_dates_heures",
+					"title": "Numbers, Dates, and Telling Time",
+					"course": "Nombres/Nombres_Dates_Heures.txt",
+					"exercises": "Nombres/Nombres_Dates_Heures.json",
+					"prerequisites": [
+						"l_adverbes"
+					],
+					"sheet": "lesson_en_fr_l_nombres_dates_heures.json"
+				}
+			]
+		},
+		{
+			"id": "u13_voix_discours",
+			"title": "Passive Voice and Indirect Speech",
+			"description": "The passive voice with être + past participle, and reported statements, questions, and commands.",
+			"lessons": [
+				{
+					"id": "l_voix_passive",
+					"title": "The Passive Voice",
+					"course": "Grammaire/Phrases/Voix_Passive.txt",
+					"exercises": "Grammaire/Phrases/Voix_Passive.json",
+					"prerequisites": [
+						"l_nombres_dates_heures"
+					],
+					"sheet": "lesson_en_fr_l_voix_passive.json"
+				},
+				{
+					"id": "l_discours_indirect",
+					"title": "Indirect Speech",
+					"course": "Grammaire/Phrases/Discours_Indirect.txt",
+					"exercises": "Grammaire/Phrases/Discours_Indirect.json",
+					"prerequisites": [
+						"l_voix_passive"
+					],
+					"sheet": "lesson_en_fr_l_discours_indirect.json"
+				}
+			]
+		},
+		{
+			"id": "u14_formes_verbales",
+			"title": "Verb Forms",
+			"description": "The gerund with en + -ant and the present participle.",
+			"lessons": [
+				{
+					"id": "l_gerondif_participe",
+					"title": "The Gerund and the Present Participle",
+					"course": "Conjugaison/Formes/Gerondif_Participe_Present.txt",
+					"exercises": "Conjugaison/Formes/Gerondif_Participe_Present.json",
+					"prerequisites": [
+						"l_discours_indirect"
+					],
+					"sheet": "lesson_en_fr_l_gerondif_participe.json"
+				}
+			]
 		}
 	]
 }

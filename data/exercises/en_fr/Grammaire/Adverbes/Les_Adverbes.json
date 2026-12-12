@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_adverbes",
+	"title": "Adverbs",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "How are most French adverbs formed?",
+					"choices": [
+						"Feminine adjective + -ment",
+						"Masculine adjective + -ment",
+						"Infinitive + -ment"
+					],
+					"answer": 0,
+					"explanation": "Most adverbs use the feminine adjective + -ment.",
+					"id": "l_adverbes_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "lent (feminine: lente) → ___",
+					"translation": "lent (feminine: lente) → lentement.",
+					"answer": [
+						"lentement"
+					],
+					"explanation": "lente + -ment = lentement.",
+					"id": "l_adverbes_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: happily.",
+					"answer": [
+						"heureusement"
+					],
+					"explanation": "heureuse + -ment = heureusement.",
+					"id": "l_adverbes_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Adjectives ending in -ent form adverbs ending in...",
+					"choices": [
+						"-emment",
+						"-amment",
+						"-ment"
+					],
+					"answer": 0,
+					"explanation": "récent → récemment.",
+					"id": "l_adverbes_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "récent → ___",
+					"translation": "récent → récemment.",
+					"answer": [
+						"récemment"
+					],
+					"explanation": "The ending -ent becomes -emment.",
+					"id": "l_adverbes_formation_5"
+				}
+			]
+		},
+		{
+			"id": "types",
+			"title": "Types and placement",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which adverb means « often »?",
+					"choices": [
+						"souvent",
+						"toujours",
+						"jamais"
+					],
+					"answer": 0,
+					"explanation": "souvent = often.",
+					"id": "l_adverbes_types_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il arrive ___ en retard.",
+					"translation": "He always arrives late.",
+					"answer": [
+						"toujours"
+					],
+					"explanation": "toujours = always.",
+					"id": "l_adverbes_types_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: here.",
+					"answer": [
+						"ici"
+					],
+					"explanation": "ici = here.",
+					"id": "l_adverbes_types_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Where do short adverbs usually go?",
+					"choices": [
+						"After the conjugated verb",
+						"Before the subject",
+						"After the past participle"
+					],
+					"answer": 0,
+					"explanation": "Short adverbs usually follow the conjugated verb.",
+					"id": "l_adverbes_types_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai ___ mangé.",
+					"translation": "I have already eaten.",
+					"answer": [
+						"déjà"
+					],
+					"explanation": "déjà = already.",
+					"id": "l_adverbes_types_5"
+				}
+			]
+		},
+		{
+			"id": "irregular",
+			"title": "Irregular adverbs",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which adverb means « well »?",
+					"choices": [
+						"bien",
+						"mal",
+						"vite"
+					],
+					"answer": 0,
+					"explanation": "bien = well.",
+					"id": "l_adverbes_irregular_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle parle ___ français.",
+					"translation": "She speaks French well.",
+					"answer": [
+						"bien"
+					],
+					"explanation": "bien = well.",
+					"id": "l_adverbes_irregular_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: quickly.",
+					"answer": [
+						"vite"
+					],
+					"explanation": "vite = quickly.",
+					"id": "l_adverbes_irregular_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which adverb means « better »?",
+					"choices": [
+						"mieux",
+						"plus",
+						"moins"
+					],
+					"answer": 0,
+					"explanation": "mieux = better.",
+					"id": "l_adverbes_irregular_4"
+				}
+			]
+		}
+	]
+}

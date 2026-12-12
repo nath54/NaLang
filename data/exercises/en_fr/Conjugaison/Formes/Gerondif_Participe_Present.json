@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_gerondif_participe",
+	"title": "The Gerund and the Present Participle",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "How is the -ant form formed?",
+					"choices": [
+						"nous present minus -ons + -ant",
+						"infinitive + -ant",
+						"ils present + -ant"
+					],
+					"answer": 0,
+					"explanation": "Use the nous form minus -ons.",
+					"id": "l_gerondif_participe_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "parler → ___",
+					"translation": "parler → parlant.",
+					"answer": [
+						"parlant"
+					],
+					"explanation": "nous parlons → parl- + -ant.",
+					"id": "l_gerondif_participe_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: finishing.",
+					"answer": [
+						"finissant"
+					],
+					"explanation": "nous finissons → finiss- + -ant.",
+					"id": "l_gerondif_participe_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What is the -ant form of « être »?",
+					"choices": [
+						"étant",
+						"être",
+						"soyant"
+					],
+					"answer": 0,
+					"explanation": "Être → étant.",
+					"id": "l_gerondif_participe_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "avoir → ___",
+					"translation": "avoir → ayant.",
+					"answer": [
+						"ayant"
+					],
+					"explanation": "Avoir → ayant.",
+					"id": "l_gerondif_participe_formation_5"
+				}
+			]
+		},
+		{
+			"id": "gerund",
+			"title": "The gerund",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "How is the gerund formed?",
+					"choices": [
+						"en + present participle",
+						"de + present participle",
+						"à + present participle"
+					],
+					"answer": 0,
+					"explanation": "The gerund uses en + -ant.",
+					"id": "l_gerondif_participe_gerund_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ parlant, il gesticule.",
+					"translation": "While speaking, he gestures.",
+					"answer": [
+						"En"
+					],
+					"explanation": "En parlant = while speaking.",
+					"id": "l_gerondif_participe_gerund_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: by watching films.",
+					"answer": [
+						"en regardant des films"
+					],
+					"explanation": "en + present participle.",
+					"id": "l_gerondif_participe_gerund_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What does the gerund often express?",
+					"choices": [
+						"Simultaneity, manner, or cause",
+						"A completed past action",
+						"A future plan"
+					],
+					"answer": 0,
+					"explanation": "The gerund often expresses simultaneity, manner, or cause.",
+					"id": "l_gerondif_participe_gerund_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle apprend le français ___ regardant des films.",
+					"translation": "She learns French by watching films.",
+					"answer": [
+						"en"
+					],
+					"explanation": "en regardant = by watching.",
+					"id": "l_gerondif_participe_gerund_5"
+				}
+			]
+		},
+		{
+			"id": "participle",
+			"title": "The present participle",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is a present participle used as an adjective?",
+					"choices": [
+						"une histoire intéressante",
+						"une histoire en intéressant",
+						"une histoire intéresser"
+					],
+					"answer": 0,
+					"explanation": "Intéressant functions as an adjective.",
+					"id": "l_gerondif_participe_participle_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "une personne ___",
+					"translation": "a smiling person.",
+					"answer": [
+						"souriante"
+					],
+					"explanation": "Souriant → souriante as an adjective.",
+					"id": "l_gerondif_participe_participle_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: The students working here are serious.",
+					"answer": [
+						"Les étudiants travaillant ici sont sérieux"
+					],
+					"explanation": "Travaillant is a present participle.",
+					"id": "l_gerondif_participe_participle_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which form is the gerund?",
+					"choices": [
+						"en lisant",
+						"lisant",
+						"lire"
+					],
+					"answer": 0,
+					"explanation": "The gerund includes en.",
+					"id": "l_gerondif_participe_participle_4"
+				}
+			]
+		}
+	]
+}

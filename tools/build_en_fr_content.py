@@ -24,9 +24,11 @@ from pathlib import Path
 try:
     from en_fr_phase3_lessons import EXTRA_LESSONS
     from en_fr_phase4_lessons import EXTRA_LESSONS as EXTRA_LESSONS_2
+    from en_fr_phase5_lessons import EXTRA_LESSONS as EXTRA_LESSONS_3
 except ModuleNotFoundError:  # when run as ``python -m tools.build_en_fr_content``
     from tools.en_fr_phase3_lessons import EXTRA_LESSONS
     from tools.en_fr_phase4_lessons import EXTRA_LESSONS as EXTRA_LESSONS_2
+    from tools.en_fr_phase5_lessons import EXTRA_LESSONS as EXTRA_LESSONS_3
 
 ROOT = Path(__file__).resolve().parents[1]
 COURSES_DIR = ROOT / "data" / "cours" / "en_fr"
@@ -1419,7 +1421,7 @@ LESSONS = [
             ("don't get up! (tu)", "Ne te lève pas !"),
         ],
     },
-] + EXTRA_LESSONS + EXTRA_LESSONS_2
+] + EXTRA_LESSONS + EXTRA_LESSONS_2 + EXTRA_LESSONS_3
 
 
 UNITS = [
@@ -1536,6 +1538,40 @@ UNITS = [
         "lessons": [
             "l_quantites",
             "l_idiomes_proverbes",
+        ],
+    },
+    {
+        "id": "u11_prononciation",
+        "title": "Pronunciation and Rhythm",
+        "description": "Liaison, elision, nasal vowels, silent letters, rhythm, and intonation.",
+        "lessons": [
+            "l_prononciation_liaison",
+        ],
+    },
+    {
+        "id": "u12_adverbes_nombres",
+        "title": "Adverbs, Numbers, and Time",
+        "description": "Forming and placing adverbs, large numbers, ordinal numbers, dates, and telling time.",
+        "lessons": [
+            "l_adverbes",
+            "l_nombres_dates_heures",
+        ],
+    },
+    {
+        "id": "u13_voix_discours",
+        "title": "Passive Voice and Indirect Speech",
+        "description": "The passive voice with être + past participle, and reported statements, questions, and commands.",
+        "lessons": [
+            "l_voix_passive",
+            "l_discours_indirect",
+        ],
+    },
+    {
+        "id": "u14_formes_verbales",
+        "title": "Verb Forms",
+        "description": "The gerund with en + -ant and the present participle.",
+        "lessons": [
+            "l_gerondif_participe",
         ],
     },
 ]

@@ -1,0 +1,223 @@
+{
+	"schema": 1,
+	"lesson": "l_nombres_dates_heures",
+	"title": "Numbers, Dates, and Telling Time",
+	"subtopics": [
+		{
+			"id": "numbers",
+			"title": "Large numbers and ordinals",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "How do you say 1,000?",
+					"choices": [
+						"mille",
+						"cent",
+						"million"
+					],
+					"answer": 0,
+					"explanation": "1,000 = mille.",
+					"id": "l_nombres_dates_heures_numbers_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "2,000 = deux ___",
+					"translation": "2,000 = deux mille.",
+					"answer": [
+						"mille"
+					],
+					"explanation": "mille is invariable.",
+					"id": "l_nombres_dates_heures_numbers_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: 1,000,000.",
+					"answer": [
+						"un million"
+					],
+					"explanation": "1,000,000 = un million.",
+					"id": "l_nombres_dates_heures_numbers_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is correct for 200?",
+					"choices": [
+						"deux cents",
+						"deux cent",
+						"deux cents cents"
+					],
+					"answer": 0,
+					"explanation": "Cent takes an s when multiplied and final.",
+					"id": "l_nombres_dates_heures_numbers_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "201 = deux cent ___",
+					"translation": "201 = deux cent un.",
+					"answer": [
+						"un"
+					],
+					"explanation": "When followed by another number, cent stays singular.",
+					"id": "l_nombres_dates_heures_numbers_5"
+				}
+			]
+		},
+		{
+			"id": "ordinals",
+			"title": "Ordinal numbers",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is the ordinal for « five »?",
+					"choices": [
+						"cinquième",
+						"cinquème",
+						"cinqième"
+					],
+					"answer": 0,
+					"explanation": "Cinq adds a u: cinquième.",
+					"id": "l_nombres_dates_heures_ordinals_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "first (masculine) = ___",
+					"translation": "first (masculine) = premier.",
+					"answer": [
+						"premier"
+					],
+					"explanation": "The first ordinal is irregular.",
+					"id": "l_nombres_dates_heures_ordinals_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: ninth.",
+					"answer": [
+						"neuvième"
+					],
+					"explanation": "Neuf → neuvième.",
+					"id": "l_nombres_dates_heures_ordinals_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which ordinal is correct for « four »?",
+					"choices": [
+						"quatrième",
+						"quatrème",
+						"quatrieme"
+					],
+					"answer": 0,
+					"explanation": "Quatre drops the final e: quatrième.",
+					"id": "l_nombres_dates_heures_ordinals_4"
+				}
+			]
+		},
+		{
+			"id": "dates",
+			"title": "Dates",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which date is correct?",
+					"choices": [
+						"le premier janvier",
+						"le un janvier",
+						"le première janvier"
+					],
+					"answer": 0,
+					"explanation": "The first day uses premier.",
+					"id": "l_nombres_dates_heures_dates_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le ___ mai = May 1st",
+					"translation": "le premier mai = May 1st.",
+					"answer": [
+						"premier"
+					],
+					"explanation": "Only the first day uses premier.",
+					"id": "l_nombres_dates_heures_dates_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: May 5th.",
+					"answer": [
+						"le cinq mai"
+					],
+					"explanation": "Other days use cardinal numbers.",
+					"id": "l_nombres_dates_heures_dates_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which month is « août »?",
+					"choices": [
+						"August",
+						"April",
+						"October"
+					],
+					"answer": 0,
+					"explanation": "août = August.",
+					"id": "l_nombres_dates_heures_dates_4"
+				}
+			]
+		},
+		{
+			"id": "time",
+			"title": "Telling time",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "How do you ask « What time is it? »",
+					"choices": [
+						"Quelle heure est-il ?",
+						"Quel jour est-il ?",
+						"Quelle date est-il ?"
+					],
+					"answer": 0,
+					"explanation": "Quelle heure est-il ? = What time is it?",
+					"id": "l_nombres_dates_heures_time_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il est trois heures et ___.",
+					"translation": "It is a quarter past three.",
+					"answer": [
+						"quart"
+					],
+					"explanation": "et quart = a quarter past.",
+					"id": "l_nombres_dates_heures_time_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: It is noon.",
+					"answer": [
+						"Il est midi"
+					],
+					"explanation": "midi = noon.",
+					"id": "l_nombres_dates_heures_time_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which expression means « at three o'clock »?",
+					"choices": [
+						"à trois heures",
+						"dans trois heures",
+						"il y a trois heures"
+					],
+					"answer": 0,
+					"explanation": "à + time = at a specific time.",
+					"id": "l_nombres_dates_heures_time_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il est cinq heures moins le ___.",
+					"translation": "It is a quarter to five.",
+					"answer": [
+						"quart"
+					],
+					"explanation": "moins le quart = a quarter to.",
+					"id": "l_nombres_dates_heures_time_5"
+				}
+			]
+		}
+	]
+}

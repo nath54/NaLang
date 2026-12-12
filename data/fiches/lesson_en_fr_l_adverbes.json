@@ -1,0 +1,445 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_adverbes",
+	"name": {
+		"en": "Adverbs",
+		"fr": "Les adverbes"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_adverbes",
+	"curriculum": "en_fr",
+	"elements": {
+		"8d25c37934045b08abafcad5c4a9da72": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"slowly"
+			],
+			"fr": [
+				"lentement"
+			]
+		},
+		"611ceef3b6e35b688d414752d34a70c4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"happily"
+			],
+			"fr": [
+				"heureusement"
+			]
+		},
+		"b219a8d9abea51e9b9716cebff2253f6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"politely"
+			],
+			"fr": [
+				"poliment"
+			]
+		},
+		"ee87d64405865d31a2cc2609e30c7c38": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"really / truly"
+			],
+			"fr": [
+				"vraiment"
+			]
+		},
+		"0f7250dd9718579d9e83bc4e138408df": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"recently"
+			],
+			"fr": [
+				"récemment"
+			]
+		},
+		"065ef59547bc503aa771a258dfde6101": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"fluently"
+			],
+			"fr": [
+				"couramment"
+			]
+		},
+		"f03aeb1e17f8526e99c241bbc80f5581": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"well"
+			],
+			"fr": [
+				"bien"
+			]
+		},
+		"df6ef0e7bb8d5006a03b1316b1cad3ba": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"badly"
+			],
+			"fr": [
+				"mal"
+			]
+		},
+		"935176b3a66051f3a62df13aaf777fd2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"quickly"
+			],
+			"fr": [
+				"vite"
+			]
+		},
+		"89e2253997745f57aaeaa951e5dda785": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"better"
+			],
+			"fr": [
+				"mieux"
+			]
+		},
+		"9115d2b837135847b2e559425af7aece": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a lot"
+			],
+			"fr": [
+				"beaucoup"
+			]
+		},
+		"61955130de285dfc83b2127befbf27f0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"little"
+			],
+			"fr": [
+				"peu"
+			]
+		},
+		"627daf0a74565b4b9c37f5aee108c8cc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"very"
+			],
+			"fr": [
+				"très"
+			]
+		},
+		"0cf54d33e458576e95f48c715145c3d1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"today"
+			],
+			"fr": [
+				"aujourd'hui"
+			]
+		},
+		"3e562dd4acfa5711a7b3da41f52fac4f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"yesterday"
+			],
+			"fr": [
+				"hier"
+			]
+		},
+		"7a45c79779c65a7eaa7cc53dbcc7ca5d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"tomorrow"
+			],
+			"fr": [
+				"demain"
+			]
+		},
+		"520024dded005b59bb4b206cf597c1fc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"now"
+			],
+			"fr": [
+				"maintenant"
+			]
+		},
+		"aa5444f63059597185272ed96b95025d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"often"
+			],
+			"fr": [
+				"souvent"
+			]
+		},
+		"a0d69ccee5a75444bb755dae58b72db3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"always"
+			],
+			"fr": [
+				"toujours"
+			]
+		},
+		"fcf3ce3fd51b5957b69a994e4243e7f9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"never"
+			],
+			"fr": [
+				"jamais"
+			]
+		},
+		"46b3b12e25625af88e72ed1f2f51b982": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"already"
+			],
+			"fr": [
+				"déjà"
+			]
+		},
+		"d59dba446803521080d2041929cd58c5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"still / again"
+			],
+			"fr": [
+				"encore"
+			]
+		},
+		"de842c2619e9548183eb10f1b7608ab1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"soon"
+			],
+			"fr": [
+				"bientôt"
+			]
+		},
+		"e6732808bd635bdfba33dc194360375c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"late"
+			],
+			"fr": [
+				"tard"
+			]
+		},
+		"83654f771f715539976be8d3ea5c454a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"early"
+			],
+			"fr": [
+				"tôt"
+			]
+		},
+		"053508af57fd58f3a386ec3b197e9f59": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"here"
+			],
+			"fr": [
+				"ici"
+			]
+		},
+		"0411894f24d55adebc08a9c218e78780": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"there"
+			],
+			"fr": [
+				"là"
+			]
+		},
+		"5e922cbe3700526c8b0f7036d04ac2e7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"everywhere"
+			],
+			"fr": [
+				"partout"
+			]
+		},
+		"54f2a8287a0e59f884df35fde1504951": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"outside"
+			],
+			"fr": [
+				"dehors"
+			]
+		},
+		"bb023b5a93de54cd869016642a15f1cd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"inside"
+			],
+			"fr": [
+				"dedans"
+			]
+		},
+		"d80e4ceb01a75221bdade3c0901fdcc2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"in front"
+			],
+			"fr": [
+				"devant"
+			]
+		},
+		"8987dda1b20a5055845de682aaf0307e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"behind"
+			],
+			"fr": [
+				"derrière"
+			]
+		},
+		"a4cbe3ad45a25293bc03ed3eedaede9c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"near"
+			],
+			"fr": [
+				"près"
+			]
+		},
+		"4fa6775fcf335cf8a1b9f624dfe96a35": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"far"
+			],
+			"fr": [
+				"loin"
+			]
+		},
+		"597a53c786815114b47ca5ea1bcae79e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"together"
+			],
+			"fr": [
+				"ensemble"
+			]
+		},
+		"ca271e9c2a535e8293ae0c3b776bdc79": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"slowly / gently"
+			],
+			"fr": [
+				"doucement"
+			]
+		},
+		"38c01762fdd35ee797f36a97ebac1975": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"too"
+			],
+			"fr": [
+				"trop"
+			]
+		},
+		"212fcc0141e8556c8255938adee09b3d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"enough / quite"
+			],
+			"fr": [
+				"assez"
+			]
+		},
+		"edd3ee8551bb5eec891b91e5b948d072": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"almost"
+			],
+			"fr": [
+				"presque"
+			]
+		}
+	}
+}

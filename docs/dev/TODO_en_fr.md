@@ -64,11 +64,16 @@ Target: six lessons that can be used immediately by an English-speaking beginner
 - [x] Prepositions, conjunctions, and relative clauses.
 - [x] Numbers and quantities.
 - [x] Idioms and proverbs.
-- [ ] Pronunciation and liaison.
+- [x] Pronunciation and liaison.
 
 ## Phase 4 — parity and polish — P2
 
-- [ ] Reach a roadmap comparable to `fr → de` (roughly 60 lessons across 8–10 units).
+- [ ] Reach a roadmap comparable to `fr → de` (roughly 60 French-relevant lessons across
+      10–15 units). Current: 44 lessons in 15 units.
+- [ ] Add thematic vocabulary lessons (food, travel, work, family, health, shopping, weather,
+      hobbies, technology).
+- [ ] Add remaining advanced grammar: indefinite pronouns, future antérieur, subjonctif passé,
+      and advanced relative clauses.
 - [ ] Add early en/fr vocabulary sheets if the existing fr/de/en sheets are not sufficient.
 - [x] Update `README.md` with the en→fr course.
 - [ ] Add screenshots or a short walkthrough if useful.
