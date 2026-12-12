@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_adjectifs_accord",
+	"title": "Adjective Agreement",
+	"subtopics": [
+		{
+			"id": "regular",
+			"title": "The regular pattern",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is correct: a small girl?",
+					"choices": [
+						"une petite fille",
+						"une petit fille",
+						"un petite fille"
+					],
+					"answer": 0,
+					"explanation": "petit → petite for feminine.",
+					"id": "l_adjectifs_accord_regular_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "A small boy = un ___ garçon.",
+					"translation": "A small boy = un petit garçon.",
+					"answer": [
+						"petit"
+					],
+					"explanation": "garçon is masculine.",
+					"id": "l_adjectifs_accord_regular_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: a beautiful woman",
+					"answer": [
+						"une belle femme"
+					],
+					"explanation": "beau → belle for feminine.",
+					"id": "l_adjectifs_accord_regular_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Adjectives usually agree with...",
+					"choices": [
+						"the noun",
+						"the verb",
+						"the subject pronoun"
+					],
+					"answer": 0,
+					"explanation": "Adjectives agree with the noun they describe.",
+					"id": "l_adjectifs_accord_regular_4"
+				}
+			]
+		},
+		{
+			"id": "irregular",
+			"title": "Irregular forms",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Feminine of « beau »?",
+					"choices": [
+						"belle",
+						"beau",
+						"beaux"
+					],
+					"answer": 0,
+					"explanation": "beau → belle.",
+					"id": "l_adjectifs_accord_irregular_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "A happy man = un homme ___.",
+					"translation": "A happy man = un homme heureux.",
+					"answer": [
+						"heureux"
+					],
+					"explanation": "heureux is masculine singular.",
+					"id": "l_adjectifs_accord_irregular_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: a happy woman",
+					"answer": [
+						"une femme heureuse"
+					],
+					"explanation": "heureux → heureuse.",
+					"id": "l_adjectifs_accord_irregular_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Feminine of « vieux »?",
+					"choices": [
+						"vieille",
+						"vieux",
+						"vieilles"
+					],
+					"answer": 0,
+					"explanation": "vieux → vieille.",
+					"id": "l_adjectifs_accord_irregular_4"
+				}
+			]
+		},
+		{
+			"id": "plural",
+			"title": "Plural and colors",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Plural feminine of « petit »?",
+					"choices": [
+						"petites",
+						"petits",
+						"petite"
+					],
+					"answer": 0,
+					"explanation": "petit → petites.",
+					"id": "l_adjectifs_accord_plural_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "The girls are happy. = Les filles sont ___.",
+					"translation": "The girls are happy. = Les filles sont heureuses.",
+					"answer": [
+						"heureuses"
+					],
+					"explanation": "heureux → heureuses.",
+					"id": "l_adjectifs_accord_plural_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the small boys",
+					"answer": [
+						"les petits garçons"
+					],
+					"explanation": "petits agrees with masculine plural.",
+					"id": "l_adjectifs_accord_plural_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Colors derived from nouns are usually...",
+					"choices": [
+						"invariable",
+						"always feminine",
+						"always plural"
+					],
+					"answer": 0,
+					"explanation": "des yeux marron, des robes orange.",
+					"id": "l_adjectifs_accord_plural_4"
+				}
+			]
+		}
+	]
+}

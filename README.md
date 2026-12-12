@@ -14,6 +14,12 @@ and tracks per-word knowledge so practice focuses where it matters.
 - **Beginner fr→de path** — six foundational lessons (alphabet, greetings, pronouns, essential
   verbs, numbers, simple sentences, noun gender) placed before the grammar roadmap, with
   matching exercises and early-vocabulary sheets.
+- **Beginner en→fr path** — six foundational lessons in English (French alphabet and
+  pronunciation, greetings, pronouns and essential verbs, numbers and age, simple sentences
+  and questions, gender and articles), plus a grammar core covering gender, plural forms,
+  definite/indefinite/partitive articles, adjective agreement, placement, comparatives,
+  superlatives, pronouns, and present-tense verbs (including the imperative and pronominal
+  verbs). Every lesson has matching exercises and a lesson sheet.
 - **Complete fr→de roadmap** — 68 lessons across 10 units, from beginner basics to advanced
   conjugation, grammar, quantities, proverbs, and pronunciation. Every lesson has exercises
   and a generated vocabulary sheet.
@@ -42,14 +48,27 @@ Russian course data exists (`data/cours/fr_ru/`, `ru` fields in sheets) but is n
 the language selector yet.
 
 **Source language:** the app is built around a source/target pair
-(`current_lang_src` → `current_lang_dst`). The source selector is enabled, but shipped course
-content currently targets French speakers (`data/cours/fr_<target>/`). Sheets already support
-arbitrary language pairs, so quizzes work for other source languages as soon as matching sheets
-exist. Adding a new source language requires:
+(`current_lang_src` → `current_lang_dst`). Most shipped course content targets French speakers
+(`data/cours/fr_<target>/`), but an English → French beginner path now exists
+(`data/cours/en_fr/`, `data/curriculum/en_fr.json`). Sheets support arbitrary language pairs,
+so quizzes work for other source languages as soon as matching sheets exist. Adding a new
+source language requires:
 
 1. course content under `data/cours/<src>_<dst>/`;
 2. sheets containing both `<src>` and `<dst>`;
 3. optionally, UI translations for that source language in `res/i18n/ui.csv`.
+
+**en→fr roadmap:** `data/curriculum/en_fr.json` currently contains 26 lessons in five units:
+`u0_debutant` (alphabet, greetings, pronouns and essential verbs, numbers, simple sentences,
+gender), `u1_bases` (gender, plural, definite/indefinite/partitive articles),
+`u2_noms_adjectifs` (adjective agreement, placement, comparatives, superlatives),
+`u3_pronoms` (subject/stress, object, possessive, reflexive, relative, and demonstrative
+pronouns), and `u4_verbes_present` (regular -er/-ir/-re verbs, irregular verbs, imperative,
+and pronominal verbs). Each lesson has exercises in `data/exercises/en_fr/` and a
+`lesson_en_fr_<lesson_id>.json` sheet with `en` and `fr` elements. The existing base sheets
+(greetings, numbers, essential verbs, everyday objects, food, adjectives, grammar words)
+already include English and French, so they are usable in en→fr quizzes. See
+`docs/dev/TODO_en_fr.md` for the planned extension toward full parity with the fr→de roadmap.
 
 **fr→de roadmap:** `data/curriculum/fr_de.json` now contains 68 lessons in 10 units, starting
 with `u0_debutant` in `data/cours/fr_de/Debutant/`. The beginner unit introduces noun gender

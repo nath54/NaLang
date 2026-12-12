@@ -1,0 +1,203 @@
+{
+	"schema": 1,
+	"lesson": "l_debutant_pronouns_verbs",
+	"title": "Pronouns and Essential Verbs",
+	"subtopics": [
+		{
+			"id": "pronouns",
+			"title": "Subject pronouns",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which pronoun means « they » (feminine)?",
+					"choices": [
+						"elles",
+						"ils",
+						"nous"
+					],
+					"answer": 0,
+					"explanation": "elles = they (feminine).",
+					"id": "l_debutant_pronouns_verbs_pronouns_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« je » means ___.",
+					"translation": "« je » means I.",
+					"answer": [
+						"I"
+					],
+					"explanation": "je = I.",
+					"id": "l_debutant_pronouns_verbs_pronouns_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: we",
+					"answer": [
+						"nous"
+					],
+					"explanation": "nous = we.",
+					"id": "l_debutant_pronouns_verbs_pronouns_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which pronoun is informal for « we »?",
+					"choices": [
+						"on",
+						"nous",
+						"vous"
+					],
+					"answer": 0,
+					"explanation": "on often means we in spoken French.",
+					"id": "l_debutant_pronouns_verbs_pronouns_4"
+				}
+			]
+		},
+		{
+			"id": "etre",
+			"title": "être — to be",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Choose the correct form: Je ___ étudiant.",
+					"choices": [
+						"suis",
+						"es",
+						"est"
+					],
+					"answer": 0,
+					"explanation": "je suis = I am.",
+					"id": "l_debutant_pronouns_verbs_etre_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "She is kind. = Elle ___ gentille.",
+					"translation": "She is kind. = Elle est gentille.",
+					"answer": [
+						"est"
+					],
+					"explanation": "elle est = she is.",
+					"id": "l_debutant_pronouns_verbs_etre_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: We are from France.",
+					"answer": [
+						"Nous sommes de France."
+					],
+					"explanation": "nous sommes = we are.",
+					"id": "l_debutant_pronouns_verbs_etre_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which form of « être » goes with « vous »?",
+					"choices": [
+						"êtes",
+						"sommes",
+						"sont"
+					],
+					"answer": 0,
+					"explanation": "vous êtes = you are.",
+					"id": "l_debutant_pronouns_verbs_etre_4"
+				}
+			]
+		},
+		{
+			"id": "avoir_aller_faire",
+			"title": "avoir, aller, faire",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Choose: J'___ un livre.",
+					"choices": [
+						"ai",
+						"as",
+						"a"
+					],
+					"answer": 0,
+					"explanation": "j'ai = I have.",
+					"id": "l_debutant_pronouns_verbs_avoir_aller_faire_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "We are going to the cinema. = Nous ___ au cinéma.",
+					"translation": "We are going to the cinema. = Nous allons au cinéma.",
+					"answer": [
+						"allons"
+					],
+					"explanation": "nous allons = we go.",
+					"id": "l_debutant_pronouns_verbs_avoir_aller_faire_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: She makes a cake.",
+					"answer": [
+						"Elle fait un gâteau."
+					],
+					"explanation": "faire = to make.",
+					"id": "l_debutant_pronouns_verbs_avoir_aller_faire_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which form of « faire » goes with « nous »?",
+					"choices": [
+						"faisons",
+						"faites",
+						"font"
+					],
+					"answer": 0,
+					"explanation": "nous faisons = we do/make.",
+					"id": "l_debutant_pronouns_verbs_avoir_aller_faire_4"
+				}
+			]
+		},
+		{
+			"id": "er_verbs",
+			"title": "Regular -er verbs",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Choose: Nous ___ français.",
+					"choices": [
+						"parlons",
+						"parlez",
+						"parlent"
+					],
+					"answer": 0,
+					"explanation": "nous parlons = we speak.",
+					"id": "l_debutant_pronouns_verbs_er_verbs_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "They live in Paris. = Ils ___ à Paris.",
+					"translation": "They live in Paris. = Ils habitent à Paris.",
+					"answer": [
+						"habitent"
+					],
+					"explanation": "ils habitent = they live.",
+					"id": "l_debutant_pronouns_verbs_er_verbs_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I speak French.",
+					"answer": [
+						"Je parle français."
+					],
+					"explanation": "je parle = I speak.",
+					"id": "l_debutant_pronouns_verbs_er_verbs_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What is the ending for « tu » with regular -er verbs?",
+					"choices": [
+						"-es",
+						"-e",
+						"-ons"
+					],
+					"answer": 0,
+					"explanation": "tu parles, tu habites.",
+					"id": "l_debutant_pronouns_verbs_er_verbs_4"
+				}
+			]
+		}
+	]
+}

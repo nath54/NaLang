@@ -1,0 +1,313 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_present_irreguliers",
+	"name": {
+		"en": "Common Irregular Verbs in the Present Tense",
+		"fr": "Les verbes irréguliers courants au présent"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_present_irreguliers",
+	"curriculum": "en_fr",
+	"elements": {
+		"3444d473f2e2543ea2d35228f5b481da": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to be"
+			],
+			"fr": [
+				"être"
+			]
+		},
+		"0d832176a19d5af8bcd64cbb578ff1c1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to have"
+			],
+			"fr": [
+				"avoir"
+			]
+		},
+		"5c22b6f52e4c53c29c7df2d8bda022bb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to go"
+			],
+			"fr": [
+				"aller"
+			]
+		},
+		"86fb43bb563750ee82642b297bb393e3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to do / to make"
+			],
+			"fr": [
+				"faire"
+			]
+		},
+		"406ddbaa364a538798f744753948a184": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to take"
+			],
+			"fr": [
+				"prendre"
+			]
+		},
+		"c1231f98457356c89dff30059ac153fa": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to come"
+			],
+			"fr": [
+				"venir"
+			]
+		},
+		"c9dc53694bb25f8d9ded87794bd4b71a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"can / to be able"
+			],
+			"fr": [
+				"pouvoir"
+			]
+		},
+		"d02af5f144975c618fffbdd670aa3f5a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to want"
+			],
+			"fr": [
+				"vouloir"
+			]
+		},
+		"b97363c276fb52f0a8318f9737b2b6f9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"must / to have to"
+			],
+			"fr": [
+				"devoir"
+			]
+		},
+		"1395d072c3d05b06817cccd1f8d785e9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to know (facts)"
+			],
+			"fr": [
+				"savoir"
+			]
+		},
+		"b89914fa1b1c5d279719d6e6d15edbb0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to see"
+			],
+			"fr": [
+				"voir"
+			]
+		},
+		"857ddb2ba9fc5b6e82a8adb01698c33a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to say"
+			],
+			"fr": [
+				"dire"
+			]
+		},
+		"fc28471bafa459a7ba3e175bb312bb76": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to put"
+			],
+			"fr": [
+				"mettre"
+			]
+		},
+		"fe98931a32fb5a39bb9f9570899740dd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to leave"
+			],
+			"fr": [
+				"partir"
+			]
+		},
+		"1bf3dc8390a75dc6b19801ef1c16087e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to go out"
+			],
+			"fr": [
+				"sortir"
+			]
+		},
+		"68b6b82a3b335ce6b155f57120da9905": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to sleep"
+			],
+			"fr": [
+				"dormir"
+			]
+		},
+		"a215b85b898e5e5094848ae403b84279": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I go"
+			],
+			"fr": [
+				"je vais"
+			]
+		},
+		"bdcb3b592e7c5b72aec0c94f033b02db": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we can"
+			],
+			"fr": [
+				"nous pouvons"
+			]
+		},
+		"b8dc960597fd52dbadd9716ef3ca706e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they want"
+			],
+			"fr": [
+				"ils veulent"
+			]
+		},
+		"1dc108355e1c501fb75b75e1d06f9e48": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they take the train"
+			],
+			"fr": [
+				"Ils prennent le train"
+			]
+		},
+		"0691b6adbcf6592aa276cd37400e1e64": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"she comes"
+			],
+			"fr": [
+				"elle vient"
+			]
+		},
+		"98a1990242a45bd6acaedded4e0121b6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I take"
+			],
+			"fr": [
+				"je prends"
+			]
+		},
+		"cf71fb3ba552569f9f1af4281ab5a3ce": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"he says the truth"
+			],
+			"fr": [
+				"Il dit la vérité"
+			]
+		},
+		"c12adb68682354cc8f4875163b716ebe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we see the film"
+			],
+			"fr": [
+				"Nous voyons le film"
+			]
+		},
+		"09d08e5eb04058de851592c1f780008d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I do my homework"
+			],
+			"fr": [
+				"Je fais mes devoirs"
+			]
+		},
+		"8a0e58b851cd5248b57c3a80364b218d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you must leave"
+			],
+			"fr": [
+				"Tu dois partir"
+			]
+		},
+		"5d0ce2ef0f9f532fbacd9c48844de0b8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they want to learn"
+			],
+			"fr": [
+				"Ils veulent apprendre"
+			]
+		}
+	}
+}

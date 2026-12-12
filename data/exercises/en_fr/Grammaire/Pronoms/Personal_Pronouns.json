@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_pronoms_personnels",
+	"title": "Subject Pronouns and Stress Pronouns",
+	"subtopics": [
+		{
+			"id": "subject",
+			"title": "Subject pronouns",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which pronoun replaces « Marie et Paul »?",
+					"choices": [
+						"ils",
+						"elles",
+						"nous"
+					],
+					"answer": 0,
+					"explanation": "A mixed group uses ils.",
+					"id": "l_pronoms_personnels_subject_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« nous » means ___.",
+					"translation": "« nous » means we.",
+					"answer": [
+						"we"
+					],
+					"explanation": "nous = we.",
+					"id": "l_pronoms_personnels_subject_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: they (feminine)",
+					"answer": [
+						"elles"
+					],
+					"explanation": "elles = they (feminine).",
+					"id": "l_pronoms_personnels_subject_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which pronoun is used for a mixed group?",
+					"choices": [
+						"ils",
+						"elles",
+						"on"
+					],
+					"answer": 0,
+					"explanation": "ils is used for a mixed or masculine group.",
+					"id": "l_pronoms_personnels_subject_4"
+				}
+			]
+		},
+		{
+			"id": "stress",
+			"title": "Stress pronouns",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which stress pronoun corresponds to « je »?",
+					"choices": [
+						"moi",
+						"toi",
+						"lui"
+					],
+					"answer": 0,
+					"explanation": "je → moi.",
+					"id": "l_pronoms_personnels_stress_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "It's me. = C'est ___.",
+					"translation": "It's me. = C'est moi.",
+					"answer": [
+						"moi"
+					],
+					"explanation": "moi = me.",
+					"id": "l_pronoms_personnels_stress_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: with you (informal)",
+					"answer": [
+						"avec toi"
+					],
+					"explanation": "toi is the stress pronoun for tu.",
+					"id": "l_pronoms_personnels_stress_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which stress pronoun corresponds to « ils »?",
+					"choices": [
+						"eux",
+						"elles",
+						"nous"
+					],
+					"answer": 0,
+					"explanation": "ils → eux.",
+					"id": "l_pronoms_personnels_stress_4"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is correct?",
+					"choices": [
+						"Lui, il travaille.",
+						"Il lui travaille.",
+						"Lui travaille il."
+					],
+					"answer": 0,
+					"explanation": "Use the stress pronoun for emphasis.",
+					"id": "l_pronoms_personnels_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "She is taller than me. = Elle est plus grande que ___.",
+					"translation": "She is taller than me. = Elle est plus grande que moi.",
+					"answer": [
+						"moi"
+					],
+					"explanation": "moi is used after a comparison.",
+					"id": "l_pronoms_personnels_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: according to them (m.)",
+					"answer": [
+						"selon eux"
+					],
+					"explanation": "eux = them (masculine).",
+					"id": "l_pronoms_personnels_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Stress pronouns are used after...",
+					"choices": [
+						"prepositions",
+						"verbs only",
+						"articles"
+					],
+					"answer": 0,
+					"explanation": "avec moi, chez lui, pour eux.",
+					"id": "l_pronoms_personnels_usage_4"
+				}
+			]
+		}
+	]
+}

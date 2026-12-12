@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_present_irreguliers",
+	"title": "Common Irregular Verbs in the Present Tense",
+	"subtopics": [
+		{
+			"id": "core",
+			"title": "Essential irregular verbs",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Choose: Je ___ (aller).",
+					"choices": [
+						"vais",
+						"vas",
+						"va"
+					],
+					"answer": 0,
+					"explanation": "je vais.",
+					"id": "l_present_irreguliers_core_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "We can. = Nous ___.",
+					"translation": "We can. = Nous pouvons.",
+					"answer": [
+						"pouvons"
+					],
+					"explanation": "pouvoir → nous pouvons.",
+					"id": "l_present_irreguliers_core_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: They want.",
+					"answer": [
+						"Ils veulent."
+					],
+					"explanation": "vouloir → ils veulent.",
+					"id": "l_present_irreguliers_core_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which verb means « to know (facts) »?",
+					"choices": [
+						"savoir",
+						"connaître",
+						"pouvoir"
+					],
+					"answer": 0,
+					"explanation": "savoir = to know facts.",
+					"id": "l_present_irreguliers_core_4"
+				}
+			]
+		},
+		{
+			"id": "prendre_venir",
+			"title": "prendre and venir",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Choose: Ils ___ le train.",
+					"choices": [
+						"prennent",
+						"prend",
+						"prenez"
+					],
+					"answer": 0,
+					"explanation": "prendre → ils prennent.",
+					"id": "l_present_irreguliers_prendre_venir_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "She comes. = Elle ___.",
+					"translation": "She comes. = Elle vient.",
+					"answer": [
+						"vient"
+					],
+					"explanation": "venir → elle vient.",
+					"id": "l_present_irreguliers_prendre_venir_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I take.",
+					"answer": [
+						"Je prends."
+					],
+					"explanation": "prendre → je prends.",
+					"id": "l_present_irreguliers_prendre_venir_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which verb means « to go out »?",
+					"choices": [
+						"sortir",
+						"partir",
+						"dormir"
+					],
+					"answer": 0,
+					"explanation": "sortir = to go out.",
+					"id": "l_present_irreguliers_prendre_venir_4"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is correct?",
+					"choices": [
+						"Je fais mes devoirs.",
+						"Je fait mes devoirs.",
+						"Je faisons mes devoirs."
+					],
+					"answer": 0,
+					"explanation": "je fais.",
+					"id": "l_present_irreguliers_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "He says the truth. = Il ___ la vérité.",
+					"translation": "He says the truth. = Il dit la vérité.",
+					"answer": [
+						"dit"
+					],
+					"explanation": "dire → il dit.",
+					"id": "l_present_irreguliers_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: We see the film.",
+					"answer": [
+						"Nous voyons le film."
+					],
+					"explanation": "voir → nous voyons.",
+					"id": "l_present_irreguliers_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which verb means « must / have to »?",
+					"choices": [
+						"devoir",
+						"pouvoir",
+						"vouloir"
+					],
+					"answer": 0,
+					"explanation": "devoir = must.",
+					"id": "l_present_irreguliers_usage_4"
+				}
+			]
+		}
+	]
+}

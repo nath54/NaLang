@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_pronoms_reflechis",
+	"title": "Reflexive Pronouns and Verbs",
+	"subtopics": [
+		{
+			"id": "forms",
+			"title": "Reflexive pronouns",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which reflexive pronoun goes with « je »?",
+					"choices": [
+						"me",
+						"te",
+						"se"
+					],
+					"answer": 0,
+					"explanation": "je me lave.",
+					"id": "l_pronoms_reflechis_forms_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "She washes herself. = Elle ___ lave.",
+					"translation": "She washes herself. = Elle se lave.",
+					"answer": [
+						"se"
+					],
+					"explanation": "elle se lave.",
+					"id": "l_pronoms_reflechis_forms_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: we get up",
+					"answer": [
+						"nous nous levons"
+					],
+					"explanation": "nous nous levons.",
+					"id": "l_pronoms_reflechis_forms_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which reflexive pronoun goes with « vous »?",
+					"choices": [
+						"vous",
+						"nous",
+						"se"
+					],
+					"answer": 0,
+					"explanation": "vous vous levez.",
+					"id": "l_pronoms_reflechis_forms_4"
+				}
+			]
+		},
+		{
+			"id": "conjugation",
+			"title": "Conjugation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Choose: Je ___ lève.",
+					"choices": [
+						"me",
+						"te",
+						"se"
+					],
+					"answer": 0,
+					"explanation": "je me lève.",
+					"id": "l_pronoms_reflechis_conjugation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "They go to bed. = Ils ___ couchent.",
+					"translation": "They go to bed. = Ils se couchent.",
+					"answer": [
+						"se"
+					],
+					"explanation": "ils se couchent.",
+					"id": "l_pronoms_reflechis_conjugation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: My name is Anna.",
+					"answer": [
+						"Je m'appelle Anna."
+					],
+					"explanation": "s'appeler → je m'appelle.",
+					"id": "l_pronoms_reflechis_conjugation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Reflexive pronouns usually go...",
+					"choices": [
+						"before the verb",
+						"after the verb",
+						"at the end"
+					],
+					"answer": 0,
+					"explanation": "Je me lève.",
+					"id": "l_pronoms_reflechis_conjugation_4"
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Negation and past tense",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is correct?",
+					"choices": [
+						"Je ne me lève pas.",
+						"Je ne lève me pas.",
+						"Je me ne lève pas."
+					],
+					"answer": 0,
+					"explanation": "ne + pronoun + verb + pas.",
+					"id": "l_pronoms_reflechis_negation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "He does not shave. = Il ne ___ rase pas.",
+					"translation": "He does not shave. = Il ne se rase pas.",
+					"answer": [
+						"se"
+					],
+					"explanation": "il ne se rase pas.",
+					"id": "l_pronoms_reflechis_negation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: We do not get up early.",
+					"answer": [
+						"Nous ne nous levons pas tôt."
+					],
+					"explanation": "ne + nous + levons + pas.",
+					"id": "l_pronoms_reflechis_negation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "In the passé composé, reflexive verbs use...",
+					"choices": [
+						"être",
+						"avoir",
+						"faire"
+					],
+					"answer": 0,
+					"explanation": "Je me suis levé(e).",
+					"id": "l_pronoms_reflechis_negation_4"
+				}
+			]
+		}
+	]
+}

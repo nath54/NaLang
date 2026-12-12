@@ -115,6 +115,9 @@ func _show_roadmap() -> void:
 	current_file = "";
 	roadmap_course = false;
 	_set_navigation_visible(true);
+	# The roadmap has its own title; only the explorer needs a path breadcrumb.
+	%Path.visible = false;
+	%HSeparator2.visible = false;
 	%FileExplorerScroll.visible = false;
 	%RoadmapScroll.visible = true;
 	%BottomBar.visible = false;

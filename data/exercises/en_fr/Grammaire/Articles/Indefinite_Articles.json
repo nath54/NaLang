@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_articles_indefinis",
+	"title": "Indefinite Articles — un, une, des",
+	"subtopics": [
+		{
+			"id": "forms",
+			"title": "The three forms",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which indefinite article is feminine?",
+					"choices": [
+						"une",
+						"un",
+						"des"
+					],
+					"answer": 0,
+					"explanation": "une = a (feminine).",
+					"id": "l_articles_indefinis_forms_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "A book = ___ livre.",
+					"translation": "A book = un livre.",
+					"answer": [
+						"un"
+					],
+					"explanation": "livre is masculine.",
+					"id": "l_articles_indefinis_forms_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: a table",
+					"answer": [
+						"une table"
+					],
+					"explanation": "table is feminine.",
+					"id": "l_articles_indefinis_forms_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which indefinite article is plural?",
+					"choices": [
+						"des",
+						"un",
+						"une"
+					],
+					"answer": 0,
+					"explanation": "des = some (plural).",
+					"id": "l_articles_indefinis_forms_4"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage and negation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which sentence means « I have a dog »?",
+					"choices": [
+						"J'ai un chien.",
+						"J'ai une chien.",
+						"J'ai des chien."
+					],
+					"answer": 0,
+					"explanation": "chien is masculine singular.",
+					"id": "l_articles_indefinis_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "She has ___ friends.",
+					"translation": "She has des friends.",
+					"answer": [
+						"des"
+					],
+					"explanation": "amis is plural.",
+					"id": "l_articles_indefinis_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I see a woman.",
+					"answer": [
+						"Je vois une femme."
+					],
+					"explanation": "femme is feminine.",
+					"id": "l_articles_indefinis_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "In negative sentences, « un/une/des » often becomes...",
+					"choices": [
+						"de",
+						"le",
+						"la"
+					],
+					"answer": 0,
+					"explanation": "Je n'ai pas de chien.",
+					"id": "l_articles_indefinis_usage_4"
+				}
+			]
+		},
+		{
+			"id": "omission",
+			"title": "Professions and nationalities",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is correct: « I am a student »?",
+					"choices": [
+						"Je suis étudiant.",
+						"Je suis un étudiant.",
+						"Je suis une étudiant."
+					],
+					"answer": 0,
+					"explanation": "No article after être for professions.",
+					"id": "l_articles_indefinis_omission_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "He is a teacher. = Il est ___.",
+					"translation": "He is a teacher. = Il est professeur.",
+					"answer": [
+						"professeur"
+					],
+					"explanation": "No article before professions after être.",
+					"id": "l_articles_indefinis_omission_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: She is French.",
+					"answer": [
+						"Elle est française."
+					],
+					"explanation": "française agrees with elle.",
+					"id": "l_articles_indefinis_omission_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Professions after « être » usually take...",
+					"choices": [
+						"no article",
+						"un",
+						"une"
+					],
+					"answer": 0,
+					"explanation": "Je suis professeur.",
+					"id": "l_articles_indefinis_omission_4"
+				}
+			]
+		}
+	]
+}

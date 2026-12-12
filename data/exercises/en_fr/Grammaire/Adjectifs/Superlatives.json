@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_adjectifs_superlatifs",
+	"title": "Superlatives",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation and position",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Superlative of « grand » (m.)?",
+					"choices": [
+						"le plus grand",
+						"plus grand",
+						"le grand"
+					],
+					"answer": 0,
+					"explanation": "le plus grand = the tallest.",
+					"id": "l_adjectifs_superlatifs_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "She is the tallest. = Elle est la ___ grande.",
+					"translation": "She is the tallest. = Elle est la plus grande.",
+					"answer": [
+						"plus"
+					],
+					"explanation": "la plus grande = the tallest.",
+					"id": "l_adjectifs_superlatifs_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the most interesting",
+					"answer": [
+						"le plus intéressant"
+					],
+					"explanation": "le plus + adjective.",
+					"id": "l_adjectifs_superlatifs_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which article is used in the superlative?",
+					"choices": [
+						"definite article",
+						"indefinite article",
+						"partitive article"
+					],
+					"answer": 0,
+					"explanation": "le/la/les + plus/moins.",
+					"id": "l_adjectifs_superlatifs_formation_4"
+				}
+			]
+		},
+		{
+			"id": "irregular",
+			"title": "Irregular superlatives",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Superlative of « bon »?",
+					"choices": [
+						"le meilleur",
+						"le plus bon",
+						"le mieux"
+					],
+					"answer": 0,
+					"explanation": "bon → le meilleur.",
+					"id": "l_adjectifs_superlatifs_irregular_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "This is the best book. = C'est le ___ livre.",
+					"translation": "This is the best book. = C'est le meilleur livre.",
+					"answer": [
+						"meilleur"
+					],
+					"explanation": "meilleur = best (adjective).",
+					"id": "l_adjectifs_superlatifs_irregular_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the worst",
+					"answer": [
+						"le pire"
+					],
+					"explanation": "mauvais → le pire.",
+					"id": "l_adjectifs_superlatifs_irregular_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Superlative of « bien »?",
+					"choices": [
+						"le mieux",
+						"le meilleur",
+						"le plus bien"
+					],
+					"answer": 0,
+					"explanation": "bien → le mieux.",
+					"id": "l_adjectifs_superlatifs_irregular_4"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Where does the superlative adjective usually go?",
+					"choices": [
+						"after the noun",
+						"before the noun",
+						"before the verb"
+					],
+					"answer": 0,
+					"explanation": "It keeps the adjective's usual position.",
+					"id": "l_adjectifs_superlatifs_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "The most beautiful city = la ville la plus ___.",
+					"translation": "The most beautiful city = la ville la plus belle.",
+					"answer": [
+						"belle"
+					],
+					"explanation": "belle agrees with ville.",
+					"id": "l_adjectifs_superlatifs_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the smallest boy",
+					"answer": [
+						"le plus petit garçon"
+					],
+					"explanation": "petit comes before the noun.",
+					"id": "l_adjectifs_superlatifs_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "« le moins » means...",
+					"choices": [
+						"the least",
+						"the most",
+						"the best"
+					],
+					"answer": 0,
+					"explanation": "le moins = the least.",
+					"id": "l_adjectifs_superlatifs_usage_4"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,379 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_debutant_numbers",
+	"name": {
+		"en": "Numbers and Age",
+		"fr": "Les nombres et l'âge"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_debutant_numbers",
+	"curriculum": "en_fr",
+	"elements": {
+		"2503065ba30956cf8048c001083e38c5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"zero"
+			],
+			"fr": [
+				"zéro"
+			]
+		},
+		"a3e58fd2d80153d0938e53eda2f65088": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"one"
+			],
+			"fr": [
+				"un"
+			]
+		},
+		"169ebce2813e5d42a7da9d4af6c0cc73": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"two"
+			],
+			"fr": [
+				"deux"
+			]
+		},
+		"f2d76d261b6056338cf619fcd305c512": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"three"
+			],
+			"fr": [
+				"trois"
+			]
+		},
+		"55a32441d2205066a0523a7898d836ff": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"four"
+			],
+			"fr": [
+				"quatre"
+			]
+		},
+		"a8d443bac2ea544180b766cd45cb2b95": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"five"
+			],
+			"fr": [
+				"cinq"
+			]
+		},
+		"d58966f7f3ec526aae04881a161c32fa": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"six"
+			],
+			"fr": [
+				"six"
+			]
+		},
+		"b1730bbb2534512891007b12618050b8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"seven"
+			],
+			"fr": [
+				"sept"
+			]
+		},
+		"a01a42eb2f9c56848e6c6d5ebecdf7b7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"eight"
+			],
+			"fr": [
+				"huit"
+			]
+		},
+		"942e4f88d10d53f597042fccbcae01ce": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"nine"
+			],
+			"fr": [
+				"neuf"
+			]
+		},
+		"00d963ab250b5de1b48c05b84972e2ac": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"ten"
+			],
+			"fr": [
+				"dix"
+			]
+		},
+		"adb3d300b70f5670a2bf965d5603c5df": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"eleven"
+			],
+			"fr": [
+				"onze"
+			]
+		},
+		"c34ba475468b5e168ad9acd1b1ddba84": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"twelve"
+			],
+			"fr": [
+				"douze"
+			]
+		},
+		"1cf44620622f545a9747e9a8f3a08a70": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"thirteen"
+			],
+			"fr": [
+				"treize"
+			]
+		},
+		"8fc5a3be6a535d9e9fa020d3213b310a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"fourteen"
+			],
+			"fr": [
+				"quatorze"
+			]
+		},
+		"84945ef896f555d8a6d71c60d7745aeb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"fifteen"
+			],
+			"fr": [
+				"quinze"
+			]
+		},
+		"29ddea0ec90559e6a2519123c4e231b7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"sixteen"
+			],
+			"fr": [
+				"seize"
+			]
+		},
+		"8c1d8e566f60594a9e7cf2816fd1c145": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"seventeen"
+			],
+			"fr": [
+				"dix-sept"
+			]
+		},
+		"b8136dbbeaaf54799cf3963436da0033": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"eighteen"
+			],
+			"fr": [
+				"dix-huit"
+			]
+		},
+		"975a1aec0e2b50d3850b00df0452424b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"nineteen"
+			],
+			"fr": [
+				"dix-neuf"
+			]
+		},
+		"71185e5faf19595e96dd1abb2521fbe9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"twenty"
+			],
+			"fr": [
+				"vingt"
+			]
+		},
+		"7de40f9ac04d5adebcbf9bdb555eb7fa": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"twenty-one"
+			],
+			"fr": [
+				"vingt et un"
+			]
+		},
+		"146ff1cfd4465ec0a9821a404ceb7953": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"thirty"
+			],
+			"fr": [
+				"trente"
+			]
+		},
+		"03a8b710fe495fae979f9592bc79295e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"forty"
+			],
+			"fr": [
+				"quarante"
+			]
+		},
+		"2d24acc5f4155af5b75934bd873f46a6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"fifty"
+			],
+			"fr": [
+				"cinquante"
+			]
+		},
+		"4ee8a8ffd74051d387431734df9f60fe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"sixty"
+			],
+			"fr": [
+				"soixante"
+			]
+		},
+		"c84cdd3013535cb39455d6dbcd6274ce": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"seventy"
+			],
+			"fr": [
+				"soixante-dix"
+			]
+		},
+		"71661d4994fa54018f59153fb27acce2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"eighty"
+			],
+			"fr": [
+				"quatre-vingts"
+			]
+		},
+		"d3d50f07881c5f04b8b9926415dad293": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"ninety"
+			],
+			"fr": [
+				"quatre-vingt-dix"
+			]
+		},
+		"a17552080e5c5ba98ddf1f765c4d8be4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"one hundred"
+			],
+			"fr": [
+				"cent"
+			]
+		},
+		"e612578a0f2a567980d821c1f41e4593": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"one thousand"
+			],
+			"fr": [
+				"mille"
+			]
+		},
+		"84610127f4a15bf0a6d56697661d050e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am twenty-five years old"
+			],
+			"fr": [
+				"J'ai vingt-cinq ans"
+			]
+		},
+		"cb69f10b9a0f5c92936d888395aba4f8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"how old are you? (informal)"
+			],
+			"fr": [
+				"Quel âge as-tu ?"
+			]
+		}
+	}
+}

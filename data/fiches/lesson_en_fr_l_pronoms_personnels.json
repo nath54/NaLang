@@ -1,0 +1,258 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_pronoms_personnels",
+	"name": {
+		"en": "Subject Pronouns and Stress Pronouns",
+		"fr": "Les pronoms sujets et les pronoms toniques"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_pronoms_personnels",
+	"curriculum": "en_fr",
+	"elements": {
+		"b1c9a4b22d165e5eb47fa7880821933f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I"
+			],
+			"fr": [
+				"je"
+			]
+		},
+		"a5eaea6316325660bb18083601d7835d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you (informal)"
+			],
+			"fr": [
+				"tu"
+			]
+		},
+		"27b546c40da25731a88ced66bfcb220a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"he"
+			],
+			"fr": [
+				"il"
+			]
+		},
+		"19eef62de05a5591a77b4b25d9b549a1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"she"
+			],
+			"fr": [
+				"elle"
+			]
+		},
+		"b80ab8e17ac05b1fa3b757a05137a9cc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"one / we"
+			],
+			"fr": [
+				"on"
+			]
+		},
+		"2167e113b60c57c39dcbbb98afa93685": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we"
+			],
+			"fr": [
+				"nous"
+			]
+		},
+		"69c58a676a4c5555ba2a8bb3d81fc0d4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you (formal/plural)"
+			],
+			"fr": [
+				"vous"
+			]
+		},
+		"b2df400cfae559bf99db9edd4f327e0d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they (masculine/mixed)"
+			],
+			"fr": [
+				"ils"
+			]
+		},
+		"2ec3c80144eb5069a1bfc7566194ee3e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they (feminine)"
+			],
+			"fr": [
+				"elles"
+			]
+		},
+		"f128e4c25e985d4a91141821b69dbca1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"me (stress)"
+			],
+			"fr": [
+				"moi"
+			]
+		},
+		"fc3661435fee58b0a58828b225d1681c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you (stress, informal)"
+			],
+			"fr": [
+				"toi"
+			]
+		},
+		"81b1a11bd9a9527bb2f8f4b47bf8c774": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"him (stress)"
+			],
+			"fr": [
+				"lui"
+			]
+		},
+		"f5178191e58055caa54eac6a395f2285": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"her (stress)"
+			],
+			"fr": [
+				"elle"
+			]
+		},
+		"d549f743f6cb5ab2bc16c1ce4f665b9d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"us (stress)"
+			],
+			"fr": [
+				"nous"
+			]
+		},
+		"d90c7aa09604552f9b9efe414da70bff": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"them (stress, m.)"
+			],
+			"fr": [
+				"eux"
+			]
+		},
+		"f48cd3a9ad525e9f85b48fbfd00a8a58": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"them (stress, f.)"
+			],
+			"fr": [
+				"elles"
+			]
+		},
+		"6a5e5c78fa285feb8db18c35bd3c329c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"with me"
+			],
+			"fr": [
+				"avec moi"
+			]
+		},
+		"b79a59961185549d90f636813d66fa58": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"at his place"
+			],
+			"fr": [
+				"chez lui"
+			]
+		},
+		"e5d4742cdc9258738ab089ae5241d44a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"for them"
+			],
+			"fr": [
+				"pour eux"
+			]
+		},
+		"418e51caf8055b249bb1b67738dd3982": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"according to her"
+			],
+			"fr": [
+				"selon elle"
+			]
+		},
+		"11631e754017555cae0d406772b883a0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"as for me"
+			],
+			"fr": [
+				"moi"
+			]
+		},
+		"5ff889a54c2b5e0c8f07199bbe24de82": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"taller than me"
+			],
+			"fr": [
+				"plus grande que moi"
+			]
+		}
+	}
+}

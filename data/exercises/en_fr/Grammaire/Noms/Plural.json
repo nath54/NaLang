@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_pluriel",
+	"title": "The Plural of French Nouns",
+	"subtopics": [
+		{
+			"id": "regular",
+			"title": "The regular plural",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is the plural of « le livre »?",
+					"choices": [
+						"les livres",
+						"les livre",
+						"le livres"
+					],
+					"answer": 0,
+					"explanation": "Add -s and change the article.",
+					"id": "l_pluriel_regular_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "The tables = ___ tables.",
+					"translation": "The tables = les tables.",
+					"answer": [
+						"les"
+					],
+					"explanation": "les = the (plural).",
+					"id": "l_pluriel_regular_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the girls",
+					"answer": [
+						"les filles"
+					],
+					"explanation": "fille adds -s in the plural.",
+					"id": "l_pluriel_regular_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What letter is usually added for plural?",
+					"choices": [
+						"-s",
+						"-x",
+						"-e"
+					],
+					"answer": 0,
+					"explanation": "Most nouns add -s.",
+					"id": "l_pluriel_regular_4"
+				}
+			]
+		},
+		{
+			"id": "irregular",
+			"title": "Irregular plurals",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is the plural of « le journal »?",
+					"choices": [
+						"les journaux",
+						"les journals",
+						"les journal"
+					],
+					"answer": 0,
+					"explanation": "-al often becomes -aux.",
+					"id": "l_pluriel_irregular_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "The animals = les ___.",
+					"translation": "The animals = les animaux.",
+					"answer": [
+						"animaux"
+					],
+					"explanation": "animal → animaux.",
+					"id": "l_pluriel_irregular_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the hotels",
+					"answer": [
+						"les hôtels"
+					],
+					"explanation": "hôtel adds -s.",
+					"id": "l_pluriel_irregular_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Nouns ending in -al often form the plural with...",
+					"choices": [
+						"-aux",
+						"-als",
+						"-es"
+					],
+					"answer": 0,
+					"explanation": "journal → journaux.",
+					"id": "l_pluriel_irregular_4"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Plural articles and agreement",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which article is plural?",
+					"choices": [
+						"les",
+						"le",
+						"la"
+					],
+					"answer": 0,
+					"explanation": "les = the (plural).",
+					"id": "l_pluriel_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "The children play outside. = Les enfants ___ dehors.",
+					"translation": "The children play outside. = Les enfants jouent dehors.",
+					"answer": [
+						"jouent"
+					],
+					"explanation": "jouer → ils jouent.",
+					"id": "l_pluriel_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the flowers are beautiful",
+					"answer": [
+						"Les fleurs sont belles."
+					],
+					"explanation": "fleur is feminine plural.",
+					"id": "l_pluriel_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "The plural -s is usually...",
+					"choices": [
+						"silent",
+						"pronounced",
+						"doubled"
+					],
+					"answer": 0,
+					"explanation": "The plural -s is usually silent.",
+					"id": "l_pluriel_usage_4"
+				}
+			]
+		}
+	]
+}

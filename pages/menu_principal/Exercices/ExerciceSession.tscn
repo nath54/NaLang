@@ -190,8 +190,7 @@ vertical_alignment = 1
 
 [node name="Bt_Next" type="Button" parent="CenterContainer/Container/HBoxContainer2" unique_id=447638702]
 unique_name_in_owner = true
-visible = false
-custom_minimum_size = Vector2(120, 40)
+custom_minimum_size = Vector2(250, 40)
 layout_mode = 2
 
 [node name="MarginContainer" type="MarginContainer" parent="CenterContainer/Container/HBoxContainer2/Bt_Next" unique_id=1882123621]
@@ -209,6 +208,7 @@ theme_override_constants/margin_bottom = 10
 [node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/Container/HBoxContainer2/Bt_Next/MarginContainer" unique_id=1156404356]
 layout_mode = 2
 theme_override_constants/separation = 10
+alignment = 1
 
 [node name="TextureRect" type="TextureRect" parent="CenterContainer/Container/HBoxContainer2/Bt_Next/MarginContainer/VBoxContainer" unique_id=29663206]
 custom_minimum_size = Vector2(30, 30)

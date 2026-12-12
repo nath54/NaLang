@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_present_er",
+	"title": "Regular -er Verbs in the Present Tense",
+	"subtopics": [
+		{
+			"id": "conjugation",
+			"title": "Conjugation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Choose: Nous ___ français.",
+					"choices": [
+						"parlons",
+						"parlez",
+						"parlent"
+					],
+					"answer": 0,
+					"explanation": "nous parlons.",
+					"id": "l_present_er_conjugation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "I live in Paris. = J'___ à Paris.",
+					"translation": "I live in Paris. = J'habite à Paris.",
+					"answer": [
+						"habite"
+					],
+					"explanation": "habiter → j'habite.",
+					"id": "l_present_er_conjugation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: She works here.",
+					"answer": [
+						"Elle travaille ici."
+					],
+					"explanation": "travailler → elle travaille.",
+					"id": "l_present_er_conjugation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What is the ending for « ils »?",
+					"choices": [
+						"-ent",
+						"-ont",
+						"-ez"
+					],
+					"answer": 0,
+					"explanation": "ils parlent.",
+					"id": "l_present_er_conjugation_4"
+				}
+			]
+		},
+		{
+			"id": "spelling",
+			"title": "Spelling changes",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Nous ___ (manger) = we eat.",
+					"choices": [
+						"mangeons",
+						"mangons",
+						"mangez"
+					],
+					"answer": 0,
+					"explanation": "manger → nous mangeons.",
+					"id": "l_present_er_spelling_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "We begin. = Nous ___.",
+					"translation": "We begin. = Nous commençons.",
+					"answer": [
+						"commençons"
+					],
+					"explanation": "commencer → nous commençons.",
+					"id": "l_present_er_spelling_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I like music.",
+					"answer": [
+						"J'aime la musique."
+					],
+					"explanation": "aimer → j'aime.",
+					"id": "l_present_er_spelling_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which verb means « to study »?",
+					"choices": [
+						"étudier",
+						"habiter",
+						"travailler"
+					],
+					"answer": 0,
+					"explanation": "étudier = to study.",
+					"id": "l_present_er_spelling_4"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is correct?",
+					"choices": [
+						"Elle parle français.",
+						"Elle parles français.",
+						"Elle parlent français."
+					],
+					"answer": 0,
+					"explanation": "elle parle.",
+					"id": "l_present_er_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "They live in Lyon. = Ils ___ à Lyon.",
+					"translation": "They live in Lyon. = Ils habitent à Lyon.",
+					"answer": [
+						"habitent"
+					],
+					"explanation": "habiter → ils habitent.",
+					"id": "l_present_er_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: We work together.",
+					"answer": [
+						"Nous travaillons ensemble."
+					],
+					"explanation": "travailler → nous travaillons.",
+					"id": "l_present_er_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Most French verbs end in...",
+					"choices": [
+						"-er",
+						"-ir",
+						"-re"
+					],
+					"answer": 0,
+					"explanation": "Most verbs belong to the -er group.",
+					"id": "l_present_er_usage_4"
+				}
+			]
+		}
+	]
+}

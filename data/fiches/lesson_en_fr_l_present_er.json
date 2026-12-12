@@ -1,0 +1,280 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_present_er",
+	"name": {
+		"en": "Regular -er Verbs in the Present Tense",
+		"fr": "Les verbes réguliers en -er au présent"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_present_er",
+	"curriculum": "en_fr",
+	"elements": {
+		"a4d8fa962380595ea3ef40fa0024adaf": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to speak"
+			],
+			"fr": [
+				"parler"
+			]
+		},
+		"c090753c3d6b539b96522a59449d8ea7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to live"
+			],
+			"fr": [
+				"habiter"
+			]
+		},
+		"3c639516b38b57d18724fd96ba198a01": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to like / to love"
+			],
+			"fr": [
+				"aimer"
+			]
+		},
+		"928c392a0b1f5fe2b86db5f17300b3f8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to work"
+			],
+			"fr": [
+				"travailler"
+			]
+		},
+		"9b7da7788ed35d6aa38dd97d4daeecfd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to study"
+			],
+			"fr": [
+				"étudier"
+			]
+		},
+		"28cba340350758b1afbf6fb634ef3d2b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to eat"
+			],
+			"fr": [
+				"manger"
+			]
+		},
+		"486103e437a654ebb8ce3b805269ed7e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to begin"
+			],
+			"fr": [
+				"commencer"
+			]
+		},
+		"54ea8a13040957c18eff329b793e0ae0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to watch"
+			],
+			"fr": [
+				"regarder"
+			]
+		},
+		"90eafcb3c0a45504b1439cfac36307ce": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to listen"
+			],
+			"fr": [
+				"écouter"
+			]
+		},
+		"91c568af53f9561694345675d2b79c17": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I speak"
+			],
+			"fr": [
+				"je parle"
+			]
+		},
+		"1a19a0f1bf355af788f02c459f61b47b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you speak"
+			],
+			"fr": [
+				"tu parles"
+			]
+		},
+		"4f355fb5fb2c55a3b5272eceae4f82ae": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"he speaks"
+			],
+			"fr": [
+				"il parle"
+			]
+		},
+		"ff34437378fe5cb981b172bf81e2746a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we speak"
+			],
+			"fr": [
+				"nous parlons"
+			]
+		},
+		"163abe869bd150508ae0850b1f23cbbc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you speak (formal/plural)"
+			],
+			"fr": [
+				"vous parlez"
+			]
+		},
+		"cfdee6cec4635ae7913226964c5eee60": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they speak"
+			],
+			"fr": [
+				"ils parlent"
+			]
+		},
+		"b91f4cc68399589f8ae4b11956d93b10": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I live in Paris"
+			],
+			"fr": [
+				"J'habite à Paris"
+			]
+		},
+		"3d273a5c135f5b72ad47e5cea5a34835": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you like music"
+			],
+			"fr": [
+				"Tu aimes la musique"
+			]
+		},
+		"4349df4dcef5565cb45c5ed3215fd1f1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"she works here"
+			],
+			"fr": [
+				"Elle travaille ici"
+			]
+		},
+		"3b9977fd03ff55a9a58e524498db48cd": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we study French"
+			],
+			"fr": [
+				"Nous étudions le français"
+			]
+		},
+		"210d100d231e5eba874c561d597d7310": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we eat"
+			],
+			"fr": [
+				"nous mangeons"
+			]
+		},
+		"395ebb9a66a05616acccbb459f4a5d1b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we begin"
+			],
+			"fr": [
+				"nous commençons"
+			]
+		},
+		"7fc3191a6fa051cfb381facd0f13837b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I like music"
+			],
+			"fr": [
+				"J'aime la musique"
+			]
+		},
+		"998e1992ae965543ad9b698b81ee6cfe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they live in Lyon"
+			],
+			"fr": [
+				"Ils habitent à Lyon"
+			]
+		},
+		"241f4e06606d54608ed0d4840b4e5a75": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we work together"
+			],
+			"fr": [
+				"Nous travaillons ensemble"
+			]
+		}
+	}
+}

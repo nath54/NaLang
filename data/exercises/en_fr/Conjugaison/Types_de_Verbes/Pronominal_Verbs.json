@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_verbes_pronominautes",
+	"title": "Pronominal Verbs",
+	"subtopics": [
+		{
+			"id": "conjugation",
+			"title": "Conjugation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Choose: Je ___ lève.",
+					"choices": [
+						"me",
+						"te",
+						"se"
+					],
+					"answer": 0,
+					"explanation": "je me lève.",
+					"id": "l_verbes_pronominautes_conjugation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "We get up. = Nous ___ levons.",
+					"translation": "We get up. = Nous nous levons.",
+					"answer": [
+						"nous"
+					],
+					"explanation": "nous nous levons.",
+					"id": "l_verbes_pronominautes_conjugation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: They go to bed.",
+					"answer": [
+						"Ils se couchent."
+					],
+					"explanation": "se coucher → ils se couchent.",
+					"id": "l_verbes_pronominautes_conjugation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which reflexive pronoun goes with « tu »?",
+					"choices": [
+						"te",
+						"me",
+						"se"
+					],
+					"answer": 0,
+					"explanation": "tu te lèves.",
+					"id": "l_verbes_pronominautes_conjugation_4"
+				}
+			]
+		},
+		{
+			"id": "meaning",
+			"title": "Meaning",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which verb means « to get up »?",
+					"choices": [
+						"se lever",
+						"se coucher",
+						"s'habiller"
+					],
+					"answer": 0,
+					"explanation": "se lever = to get up.",
+					"id": "l_verbes_pronominautes_meaning_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "My name is Anna. = Je ___ Anna.",
+					"translation": "My name is Anna. = Je m'appelle Anna.",
+					"answer": [
+						"m'appelle"
+					],
+					"explanation": "s'appeler → je m'appelle.",
+					"id": "l_verbes_pronominautes_meaning_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: She gets dressed.",
+					"answer": [
+						"Elle s'habille."
+					],
+					"explanation": "s'habiller → elle s'habille.",
+					"id": "l_verbes_pronominautes_meaning_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which verb means « to wake up »?",
+					"choices": [
+						"se réveiller",
+						"se lever",
+						"se coucher"
+					],
+					"answer": 0,
+					"explanation": "se réveiller = to wake up.",
+					"id": "l_verbes_pronominautes_meaning_4"
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Negation and past tense",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is correct?",
+					"choices": [
+						"Je ne me couche pas.",
+						"Je ne couche me pas.",
+						"Je me ne couche pas."
+					],
+					"answer": 0,
+					"explanation": "ne + pronoun + verb + pas.",
+					"id": "l_verbes_pronominautes_negation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "He did not get up. = Il ne ___ est pas levé.",
+					"translation": "He did not get up. = Il ne s'est pas levé.",
+					"answer": [
+						"s'"
+					],
+					"explanation": "se becomes s' before a vowel.",
+					"id": "l_verbes_pronominautes_negation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: We did not go to bed early.",
+					"answer": [
+						"Nous ne nous sommes pas couchés tôt."
+					],
+					"explanation": "Pronominal verbs use être in the passé composé.",
+					"id": "l_verbes_pronominautes_negation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "In the passé composé, pronominal verbs use...",
+					"choices": [
+						"être",
+						"avoir",
+						"faire"
+					],
+					"answer": 0,
+					"explanation": "Je me suis levé(e).",
+					"id": "l_verbes_pronominautes_negation_4"
+				}
+			]
+		}
+	]
+}

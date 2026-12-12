@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_pronoms_relatifs",
+	"title": "Relative Pronouns — qui, que, où, dont",
+	"subtopics": [
+		{
+			"id": "qui_que",
+			"title": "qui and que",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which pronoun is the subject of the relative clause?",
+					"choices": [
+						"qui",
+						"que",
+						"où"
+					],
+					"answer": 0,
+					"explanation": "qui is the subject.",
+					"id": "l_pronoms_relatifs_qui_que_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "The man ___ speaks is my father.",
+					"translation": "The man qui speaks is my father.",
+					"answer": [
+						"qui"
+					],
+					"explanation": "qui is the subject of the clause.",
+					"id": "l_pronoms_relatifs_qui_que_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the book that I am reading",
+					"answer": [
+						"le livre que je lis"
+					],
+					"explanation": "que is the direct object.",
+					"id": "l_pronoms_relatifs_qui_que_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which pronoun is the direct object?",
+					"choices": [
+						"que",
+						"qui",
+						"dont"
+					],
+					"answer": 0,
+					"explanation": "que is the direct object.",
+					"id": "l_pronoms_relatifs_qui_que_4"
+				}
+			]
+		},
+		{
+			"id": "ou_dont",
+			"title": "où and dont",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which means « where »?",
+					"choices": [
+						"où",
+						"que",
+						"dont"
+					],
+					"answer": 0,
+					"explanation": "où refers to a place.",
+					"id": "l_pronoms_relatifs_ou_dont_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "The house ___ I live is small.",
+					"translation": "The house où I live is small.",
+					"answer": [
+						"où"
+					],
+					"explanation": "où refers to a place.",
+					"id": "l_pronoms_relatifs_ou_dont_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the book I am talking about",
+					"answer": [
+						"le livre dont je parle"
+					],
+					"explanation": "dont replaces de + noun.",
+					"id": "l_pronoms_relatifs_ou_dont_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "« dont » often replaces...",
+					"choices": [
+						"de + noun",
+						"à + noun",
+						"le + noun"
+					],
+					"answer": 0,
+					"explanation": "dont replaces a noun introduced by de.",
+					"id": "l_pronoms_relatifs_ou_dont_4"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Choosing the right pronoun",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Choose: The film ___ I saw.",
+					"choices": [
+						"que",
+						"qui",
+						"dont"
+					],
+					"answer": 0,
+					"explanation": "que is the direct object.",
+					"id": "l_pronoms_relatifs_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "The woman ___ arrives is my aunt.",
+					"translation": "The woman qui arrives is my aunt.",
+					"answer": [
+						"qui"
+					],
+					"explanation": "qui is the subject.",
+					"id": "l_pronoms_relatifs_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the day when I arrived",
+					"answer": [
+						"le jour où je suis arrivé"
+					],
+					"explanation": "où can refer to a time.",
+					"id": "l_pronoms_relatifs_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "« que » becomes...",
+					"choices": [
+						"qu' before a vowel",
+						"qui before a vowel",
+						"que always"
+					],
+					"answer": 0,
+					"explanation": "le film qu'il regarde.",
+					"id": "l_pronoms_relatifs_usage_4"
+				}
+			]
+		}
+	]
+}

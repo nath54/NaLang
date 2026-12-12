@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_pronoms_possessifs",
+	"title": "Possessive Adjectives and Pronouns",
+	"subtopics": [
+		{
+			"id": "adjectives",
+			"title": "Possessive adjectives",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Choose: ___ livre (my book, m.)",
+					"choices": [
+						"mon",
+						"ma",
+						"mes"
+					],
+					"answer": 0,
+					"explanation": "livre is masculine singular.",
+					"id": "l_pronoms_possessifs_adjectives_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "My sister = ___ sœur.",
+					"translation": "My sister = ma sœur.",
+					"answer": [
+						"ma"
+					],
+					"explanation": "sœur is feminine singular.",
+					"id": "l_pronoms_possessifs_adjectives_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: their house",
+					"answer": [
+						"leur maison"
+					],
+					"explanation": "maison is feminine singular.",
+					"id": "l_pronoms_possessifs_adjectives_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Possessive adjectives agree with...",
+					"choices": [
+						"the noun possessed",
+						"the owner",
+						"the verb"
+					],
+					"answer": 0,
+					"explanation": "They agree with the thing possessed.",
+					"id": "l_pronoms_possessifs_adjectives_4"
+				}
+			]
+		},
+		{
+			"id": "pronouns",
+			"title": "Possessive pronouns",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which means « mine » (m. sing.)?",
+					"choices": [
+						"le mien",
+						"le tien",
+						"le sien"
+					],
+					"answer": 0,
+					"explanation": "le mien = mine (m.).",
+					"id": "l_pronoms_possessifs_pronouns_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "This book is mine. = Ce livre est le ___.",
+					"translation": "This book is mine. = Ce livre est le mien.",
+					"answer": [
+						"mien"
+					],
+					"explanation": "le mien = mine.",
+					"id": "l_pronoms_possessifs_pronouns_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: ours (f. sing.)",
+					"answer": [
+						"la nôtre"
+					],
+					"explanation": "la nôtre = ours (f.).",
+					"id": "l_pronoms_possessifs_pronouns_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « theirs » (m. pl.)?",
+					"choices": [
+						"les leurs",
+						"les leur",
+						"les nôtres"
+					],
+					"answer": 0,
+					"explanation": "les leurs = theirs (m. pl.).",
+					"id": "l_pronoms_possessifs_pronouns_4"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Choose: ___ parents (my parents)",
+					"choices": [
+						"mes",
+						"mon",
+						"ma"
+					],
+					"answer": 0,
+					"explanation": "parents is plural.",
+					"id": "l_pronoms_possessifs_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Her brother = ___ frère.",
+					"translation": "Her brother = son frère.",
+					"answer": [
+						"son"
+					],
+					"explanation": "frère is masculine singular.",
+					"id": "l_pronoms_possessifs_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: your (formal) car",
+					"answer": [
+						"votre voiture"
+					],
+					"explanation": "voiture is feminine singular.",
+					"id": "l_pronoms_possessifs_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Before a feminine vowel-initial noun, use...",
+					"choices": [
+						"mon/ton/son",
+						"ma/ta/sa",
+						"mes/tes/ses"
+					],
+					"answer": 0,
+					"explanation": "mon amie, ton école, son histoire.",
+					"id": "l_pronoms_possessifs_usage_4"
+				}
+			]
+		}
+	]
+}

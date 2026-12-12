@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_present_ir",
+	"title": "Regular -ir and -re Verbs in the Present Tense",
+	"subtopics": [
+		{
+			"id": "ir",
+			"title": "Regular -ir verbs",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Choose: Je ___ (finir).",
+					"choices": [
+						"finis",
+						"finit",
+						"finissons"
+					],
+					"answer": 0,
+					"explanation": "je finis.",
+					"id": "l_present_ir_ir_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "We finish. = Nous ___.",
+					"translation": "We finish. = Nous finissons.",
+					"answer": [
+						"finissons"
+					],
+					"explanation": "finir → nous finissons.",
+					"id": "l_present_ir_ir_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: They choose.",
+					"answer": [
+						"Ils choisissent."
+					],
+					"explanation": "choisir → ils choisissent.",
+					"id": "l_present_ir_ir_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which ending goes with « nous » for -ir verbs?",
+					"choices": [
+						"-issons",
+						"-ons",
+						"-ez"
+					],
+					"answer": 0,
+					"explanation": "nous finissons.",
+					"id": "l_present_ir_ir_4"
+				}
+			]
+		},
+		{
+			"id": "re",
+			"title": "Regular -re verbs",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Choose: Je ___ (vendre).",
+					"choices": [
+						"vends",
+						"vend",
+						"vendez"
+					],
+					"answer": 0,
+					"explanation": "je vends.",
+					"id": "l_present_ir_re_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "He answers. = Il ___.",
+					"translation": "He answers. = Il répond.",
+					"answer": [
+						"répond"
+					],
+					"explanation": "répondre → il répond.",
+					"id": "l_present_ir_re_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: We wait.",
+					"answer": [
+						"Nous attendons."
+					],
+					"explanation": "attendre → nous attendons.",
+					"id": "l_present_ir_re_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which verb means « to sell »?",
+					"choices": [
+						"vendre",
+						"attendre",
+						"répondre"
+					],
+					"answer": 0,
+					"explanation": "vendre = to sell.",
+					"id": "l_present_ir_re_4"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is correct?",
+					"choices": [
+						"Elle finit le travail.",
+						"Elle finis le travail.",
+						"Elle finissent le travail."
+					],
+					"answer": 0,
+					"explanation": "elle finit.",
+					"id": "l_present_ir_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "They sell books. = Ils ___ des livres.",
+					"translation": "They sell books. = Ils vendent des livres.",
+					"answer": [
+						"vendent"
+					],
+					"explanation": "vendre → ils vendent.",
+					"id": "l_present_ir_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I succeed.",
+					"answer": [
+						"Je réussis."
+					],
+					"explanation": "réussir → je réussis.",
+					"id": "l_present_ir_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which group is the second conjugation?",
+					"choices": [
+						"-ir verbs",
+						"-er verbs",
+						"-re verbs"
+					],
+					"answer": 0,
+					"explanation": "-ir verbs are the second group.",
+					"id": "l_present_ir_usage_4"
+				}
+			]
+		}
+	]
+}

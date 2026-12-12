@@ -1,0 +1,155 @@
+{
+	"schema": 1,
+	"lesson": "l_debutant_numbers",
+	"title": "Numbers and Age",
+	"subtopics": [
+		{
+			"id": "zero_twenty",
+			"title": "From 0 to 20",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is 5 in French?",
+					"choices": [
+						"cinq",
+						"six",
+						"sept"
+					],
+					"answer": 0,
+					"explanation": "5 = cinq.",
+					"id": "l_debutant_numbers_zero_twenty_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "12 = ___.",
+					"translation": "12 = douze.",
+					"answer": [
+						"douze"
+					],
+					"explanation": "12 = douze.",
+					"id": "l_debutant_numbers_zero_twenty_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Write 17 in French.",
+					"answer": [
+						"dix-sept"
+					],
+					"explanation": "17 = dix-sept.",
+					"id": "l_debutant_numbers_zero_twenty_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What is « huit »?",
+					"choices": [
+						"8",
+						"9",
+						"7"
+					],
+					"answer": 0,
+					"explanation": "huit = 8.",
+					"id": "l_debutant_numbers_zero_twenty_4"
+				}
+			]
+		},
+		{
+			"id": "tens",
+			"title": "Tens and numbers in between",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is 70 in French?",
+					"choices": [
+						"soixante-dix",
+						"septante",
+						"quatre-vingts"
+					],
+					"answer": 0,
+					"explanation": "70 = soixante-dix.",
+					"id": "l_debutant_numbers_tens_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "80 = ___.",
+					"translation": "80 = quatre-vingts.",
+					"answer": [
+						"quatre-vingts"
+					],
+					"explanation": "80 = quatre-vingts.",
+					"id": "l_debutant_numbers_tens_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Write 21 in French.",
+					"answer": [
+						"vingt et un",
+						"vingt-et-un"
+					],
+					"explanation": "21 = vingt et un.",
+					"id": "l_debutant_numbers_tens_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What is « quatre-vingt-dix »?",
+					"choices": [
+						"90",
+						"80",
+						"99"
+					],
+					"answer": 0,
+					"explanation": "quatre-vingt-dix = 90.",
+					"id": "l_debutant_numbers_tens_4"
+				}
+			]
+		},
+		{
+			"id": "age",
+			"title": "Larger numbers and age",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "How do you say « I am twenty »?",
+					"choices": [
+						"J'ai vingt ans.",
+						"Je suis vingt ans.",
+						"Je vais vingt ans."
+					],
+					"answer": 0,
+					"explanation": "French uses avoir for age.",
+					"id": "l_debutant_numbers_age_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "How old are you? (informal) = Quel âge ___ ?",
+					"translation": "How old are you? (informal) = Quel âge as-tu ?",
+					"answer": [
+						"as-tu"
+					],
+					"explanation": "Quel âge as-tu ?",
+					"id": "l_debutant_numbers_age_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: She is eighteen.",
+					"answer": [
+						"Elle a dix-huit ans."
+					],
+					"explanation": "Elle a dix-huit ans = she is eighteen.",
+					"id": "l_debutant_numbers_age_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What is 200 in French?",
+					"choices": [
+						"deux cents",
+						"deux cent",
+						"deux cent un"
+					],
+					"answer": 0,
+					"explanation": "200 = deux cents.",
+					"id": "l_debutant_numbers_age_4"
+				}
+			]
+		}
+	]
+}

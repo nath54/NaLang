@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_adjectifs_comparatifs",
+	"title": "Comparatives",
+	"subtopics": [
+		{
+			"id": "superiority",
+			"title": "Superiority",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "« plus grand que » means...",
+					"choices": [
+						"taller than",
+						"less tall than",
+						"as tall as"
+					],
+					"answer": 0,
+					"explanation": "plus ... que = more ... than.",
+					"id": "l_adjectifs_comparatifs_superiority_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "She is taller than me. = Elle est plus grande ___ moi.",
+					"translation": "She is taller than me. = Elle est plus grande que moi.",
+					"answer": [
+						"que"
+					],
+					"explanation": "plus ... que.",
+					"id": "l_adjectifs_comparatifs_superiority_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: faster than",
+					"answer": [
+						"plus rapide que"
+					],
+					"explanation": "plus ... que = more ... than.",
+					"id": "l_adjectifs_comparatifs_superiority_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which word means « more »?",
+					"choices": [
+						"plus",
+						"moins",
+						"aussi"
+					],
+					"answer": 0,
+					"explanation": "plus = more.",
+					"id": "l_adjectifs_comparatifs_superiority_4"
+				}
+			]
+		},
+		{
+			"id": "inferiority",
+			"title": "Inferiority and equality",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "« moins » means...",
+					"choices": [
+						"less",
+						"more",
+						"as"
+					],
+					"answer": 0,
+					"explanation": "moins = less.",
+					"id": "l_adjectifs_comparatifs_inferiority_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "He is as tall as you. = Il est ___ grand que toi.",
+					"translation": "He is as tall as you. = Il est aussi grand que toi.",
+					"answer": [
+						"aussi"
+					],
+					"explanation": "aussi ... que = as ... as.",
+					"id": "l_adjectifs_comparatifs_inferiority_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: less expensive than",
+					"answer": [
+						"moins cher que"
+					],
+					"explanation": "moins ... que = less ... than.",
+					"id": "l_adjectifs_comparatifs_inferiority_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "« aussi ... que » means...",
+					"choices": [
+						"as ... as",
+						"more ... than",
+						"less ... than"
+					],
+					"answer": 0,
+					"explanation": "aussi ... que = as ... as.",
+					"id": "l_adjectifs_comparatifs_inferiority_4"
+				}
+			]
+		},
+		{
+			"id": "irregular",
+			"title": "Irregular comparatives",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comparative of « bon »?",
+					"choices": [
+						"meilleur",
+						"plus bon",
+						"bonnus"
+					],
+					"answer": 0,
+					"explanation": "bon → meilleur.",
+					"id": "l_adjectifs_comparatifs_irregular_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "This book is better. = Ce livre est ___.",
+					"translation": "This book is better. = Ce livre est meilleur.",
+					"answer": [
+						"meilleur"
+					],
+					"explanation": "meilleur = better (adjective).",
+					"id": "l_adjectifs_comparatifs_irregular_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: better than",
+					"answer": [
+						"meilleur que"
+					],
+					"explanation": "meilleur que = better than.",
+					"id": "l_adjectifs_comparatifs_irregular_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Comparative of « bien » (adverb)?",
+					"choices": [
+						"mieux",
+						"plus bien",
+						"meilleur"
+					],
+					"answer": 0,
+					"explanation": "bien → mieux.",
+					"id": "l_adjectifs_comparatifs_irregular_4"
+				}
+			]
+		}
+	]
+}

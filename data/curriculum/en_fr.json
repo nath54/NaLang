@@ -1,0 +1,300 @@
+{
+	"schema": 1,
+	"src": "en",
+	"dst": "fr",
+	"units": [
+		{
+			"id": "u0_debutant",
+			"title": "Beginner — the real basics",
+			"description": "Alphabet, greetings, pronouns, essential verbs, numbers, simple sentences, and gender.",
+			"lessons": [
+				{
+					"id": "l_debutant_alphabet",
+					"title": "The French Alphabet and Pronunciation",
+					"course": "Debutant/Alphabet_and_Pronunciation.txt",
+					"exercises": "Debutant/Alphabet_and_Pronunciation.json",
+					"prerequisites": [],
+					"sheet": "lesson_en_fr_l_debutant_alphabet.json"
+				},
+				{
+					"id": "l_debutant_greetings",
+					"title": "Greetings and Introductions",
+					"course": "Debutant/Greetings_and_Introductions.txt",
+					"exercises": "Debutant/Greetings_and_Introductions.json",
+					"prerequisites": [
+						"l_debutant_alphabet"
+					],
+					"sheet": "lesson_en_fr_l_debutant_greetings.json"
+				},
+				{
+					"id": "l_debutant_pronouns_verbs",
+					"title": "Pronouns and Essential Verbs",
+					"course": "Debutant/Pronouns_and_Essential_Verbs.txt",
+					"exercises": "Debutant/Pronouns_and_Essential_Verbs.json",
+					"prerequisites": [
+						"l_debutant_greetings"
+					],
+					"sheet": "lesson_en_fr_l_debutant_pronouns_verbs.json"
+				},
+				{
+					"id": "l_debutant_numbers",
+					"title": "Numbers and Age",
+					"course": "Debutant/Numbers_and_Age.txt",
+					"exercises": "Debutant/Numbers_and_Age.json",
+					"prerequisites": [
+						"l_debutant_pronouns_verbs"
+					],
+					"sheet": "lesson_en_fr_l_debutant_numbers.json"
+				},
+				{
+					"id": "l_debutant_sentences",
+					"title": "Simple Sentences and Questions",
+					"course": "Debutant/Simple_Sentences_and_Questions.txt",
+					"exercises": "Debutant/Simple_Sentences_and_Questions.json",
+					"prerequisites": [
+						"l_debutant_numbers"
+					],
+					"sheet": "lesson_en_fr_l_debutant_sentences.json"
+				},
+				{
+					"id": "l_debutant_gender_articles",
+					"title": "Gender and Articles for Beginners",
+					"course": "Debutant/Gender_and_Articles_Beginner.txt",
+					"exercises": "Debutant/Gender_and_Articles_Beginner.json",
+					"prerequisites": [
+						"l_debutant_sentences"
+					],
+					"sheet": "lesson_en_fr_l_debutant_gender_articles.json"
+				}
+			]
+		},
+		{
+			"id": "u1_bases",
+			"title": "The Basics — Gender, Number, and Articles",
+			"description": "Gender, plural forms, definite and indefinite articles, partitive and contracted articles.",
+			"lessons": [
+				{
+					"id": "l_genres",
+					"title": "The Gender of French Nouns",
+					"course": "Grammaire/Bases/Gender.txt",
+					"exercises": "Grammaire/Bases/Gender.json",
+					"prerequisites": [
+						"l_debutant_gender_articles"
+					],
+					"sheet": "lesson_en_fr_l_genres.json"
+				},
+				{
+					"id": "l_pluriel",
+					"title": "The Plural of French Nouns",
+					"course": "Grammaire/Noms/Plural.txt",
+					"exercises": "Grammaire/Noms/Plural.json",
+					"prerequisites": [
+						"l_genres"
+					],
+					"sheet": "lesson_en_fr_l_pluriel.json"
+				},
+				{
+					"id": "l_articles_definis",
+					"title": "Definite Articles — le, la, l', les",
+					"course": "Grammaire/Articles/Definite_Articles.txt",
+					"exercises": "Grammaire/Articles/Definite_Articles.json",
+					"prerequisites": [
+						"l_pluriel"
+					],
+					"sheet": "lesson_en_fr_l_articles_definis.json"
+				},
+				{
+					"id": "l_articles_indefinis",
+					"title": "Indefinite Articles — un, une, des",
+					"course": "Grammaire/Articles/Indefinite_Articles.txt",
+					"exercises": "Grammaire/Articles/Indefinite_Articles.json",
+					"prerequisites": [
+						"l_articles_definis"
+					],
+					"sheet": "lesson_en_fr_l_articles_indefinis.json"
+				},
+				{
+					"id": "l_articles_partitifs_contractes",
+					"title": "Partitive and Contracted Articles",
+					"course": "Grammaire/Articles/Partitive_and_Contracted_Articles.txt",
+					"exercises": "Grammaire/Articles/Partitive_and_Contracted_Articles.json",
+					"prerequisites": [
+						"l_articles_indefinis"
+					],
+					"sheet": "lesson_en_fr_l_articles_partitifs_contractes.json"
+				}
+			]
+		},
+		{
+			"id": "u2_noms_adjectifs",
+			"title": "Nouns and Adjectives",
+			"description": "Adjective agreement, placement, comparatives, and superlatives.",
+			"lessons": [
+				{
+					"id": "l_adjectifs_accord",
+					"title": "Adjective Agreement",
+					"course": "Grammaire/Adjectifs/Agreement.txt",
+					"exercises": "Grammaire/Adjectifs/Agreement.json",
+					"prerequisites": [
+						"l_articles_partitifs_contractes"
+					],
+					"sheet": "lesson_en_fr_l_adjectifs_accord.json"
+				},
+				{
+					"id": "l_adjectifs_placement",
+					"title": "Adjective Placement",
+					"course": "Grammaire/Adjectifs/Placement.txt",
+					"exercises": "Grammaire/Adjectifs/Placement.json",
+					"prerequisites": [
+						"l_adjectifs_accord"
+					],
+					"sheet": "lesson_en_fr_l_adjectifs_placement.json"
+				},
+				{
+					"id": "l_adjectifs_comparatifs",
+					"title": "Comparatives",
+					"course": "Grammaire/Adjectifs/Comparatives.txt",
+					"exercises": "Grammaire/Adjectifs/Comparatives.json",
+					"prerequisites": [
+						"l_adjectifs_placement"
+					],
+					"sheet": "lesson_en_fr_l_adjectifs_comparatifs.json"
+				},
+				{
+					"id": "l_adjectifs_superlatifs",
+					"title": "Superlatives",
+					"course": "Grammaire/Adjectifs/Superlatives.txt",
+					"exercises": "Grammaire/Adjectifs/Superlatives.json",
+					"prerequisites": [
+						"l_adjectifs_comparatifs"
+					],
+					"sheet": "lesson_en_fr_l_adjectifs_superlatifs.json"
+				}
+			]
+		},
+		{
+			"id": "u3_pronoms",
+			"title": "Pronouns",
+			"description": "Subject and stress pronouns, object pronouns, possessives, reflexives, relatives, and demonstratives.",
+			"lessons": [
+				{
+					"id": "l_pronoms_personnels",
+					"title": "Subject Pronouns and Stress Pronouns",
+					"course": "Grammaire/Pronoms/Personal_Pronouns.txt",
+					"exercises": "Grammaire/Pronoms/Personal_Pronouns.json",
+					"prerequisites": [
+						"l_adjectifs_superlatifs"
+					],
+					"sheet": "lesson_en_fr_l_pronoms_personnels.json"
+				},
+				{
+					"id": "l_pronoms_objets",
+					"title": "Direct and Indirect Object Pronouns",
+					"course": "Grammaire/Pronoms/Object_Pronouns.txt",
+					"exercises": "Grammaire/Pronoms/Object_Pronouns.json",
+					"prerequisites": [
+						"l_pronoms_personnels"
+					],
+					"sheet": "lesson_en_fr_l_pronoms_objets.json"
+				},
+				{
+					"id": "l_pronoms_possessifs",
+					"title": "Possessive Adjectives and Pronouns",
+					"course": "Grammaire/Pronoms/Possessive_Pronouns.txt",
+					"exercises": "Grammaire/Pronoms/Possessive_Pronouns.json",
+					"prerequisites": [
+						"l_pronoms_objets"
+					],
+					"sheet": "lesson_en_fr_l_pronoms_possessifs.json"
+				},
+				{
+					"id": "l_pronoms_reflechis",
+					"title": "Reflexive Pronouns and Verbs",
+					"course": "Grammaire/Pronoms/Reflexive_Pronouns.txt",
+					"exercises": "Grammaire/Pronoms/Reflexive_Pronouns.json",
+					"prerequisites": [
+						"l_pronoms_possessifs"
+					],
+					"sheet": "lesson_en_fr_l_pronoms_reflechis.json"
+				},
+				{
+					"id": "l_pronoms_relatifs",
+					"title": "Relative Pronouns — qui, que, où, dont",
+					"course": "Grammaire/Pronoms/Relative_Pronouns.txt",
+					"exercises": "Grammaire/Pronoms/Relative_Pronouns.json",
+					"prerequisites": [
+						"l_pronoms_reflechis"
+					],
+					"sheet": "lesson_en_fr_l_pronoms_relatifs.json"
+				},
+				{
+					"id": "l_pronoms_demonstratifs",
+					"title": "Demonstrative Adjectives and Pronouns",
+					"course": "Grammaire/Pronoms/Demonstrative_Pronouns.txt",
+					"exercises": "Grammaire/Pronoms/Demonstrative_Pronouns.json",
+					"prerequisites": [
+						"l_pronoms_relatifs"
+					],
+					"sheet": "lesson_en_fr_l_pronoms_demonstratifs.json"
+				}
+			]
+		},
+		{
+			"id": "u4_verbes_present",
+			"title": "Verbs in the Present Tense",
+			"description": "Regular -er, -ir, and -re verbs, common irregular verbs, the imperative, and pronominal verbs.",
+			"lessons": [
+				{
+					"id": "l_present_er",
+					"title": "Regular -er Verbs in the Present Tense",
+					"course": "Conjugaison/Indicatif/Present_ER_Verbs.txt",
+					"exercises": "Conjugaison/Indicatif/Present_ER_Verbs.json",
+					"prerequisites": [
+						"l_pronoms_demonstratifs"
+					],
+					"sheet": "lesson_en_fr_l_present_er.json"
+				},
+				{
+					"id": "l_present_ir",
+					"title": "Regular -ir and -re Verbs in the Present Tense",
+					"course": "Conjugaison/Indicatif/Present_IR_RE_Verbs.txt",
+					"exercises": "Conjugaison/Indicatif/Present_IR_RE_Verbs.json",
+					"prerequisites": [
+						"l_present_er"
+					],
+					"sheet": "lesson_en_fr_l_present_ir.json"
+				},
+				{
+					"id": "l_present_irreguliers",
+					"title": "Common Irregular Verbs in the Present Tense",
+					"course": "Conjugaison/Indicatif/Present_Irregular_Verbs.txt",
+					"exercises": "Conjugaison/Indicatif/Present_Irregular_Verbs.json",
+					"prerequisites": [
+						"l_present_ir"
+					],
+					"sheet": "lesson_en_fr_l_present_irreguliers.json"
+				},
+				{
+					"id": "l_imperatif",
+					"title": "The Imperative",
+					"course": "Conjugaison/Imperatif/Imperative.txt",
+					"exercises": "Conjugaison/Imperatif/Imperative.json",
+					"prerequisites": [
+						"l_present_irreguliers"
+					],
+					"sheet": "lesson_en_fr_l_imperatif.json"
+				},
+				{
+					"id": "l_verbes_pronominautes",
+					"title": "Pronominal Verbs",
+					"course": "Conjugaison/Types_de_Verbes/Pronominal_Verbs.txt",
+					"exercises": "Conjugaison/Types_de_Verbes/Pronominal_Verbs.json",
+					"prerequisites": [
+						"l_imperatif"
+					],
+					"sheet": "lesson_en_fr_l_verbes_pronominautes.json"
+				}
+			]
+		}
+	]
+}

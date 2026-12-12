@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_adjectifs_placement",
+	"title": "Adjective Placement",
+	"subtopics": [
+		{
+			"id": "after",
+			"title": "After the noun",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Where do most French adjectives go?",
+					"choices": [
+						"after the noun",
+						"before the noun",
+						"before the verb"
+					],
+					"answer": 0,
+					"explanation": "Most adjectives follow the noun.",
+					"id": "l_adjectifs_placement_after_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "A red car = une voiture ___.",
+					"translation": "A red car = une voiture rouge.",
+					"answer": [
+						"rouge"
+					],
+					"explanation": "rouge follows the noun.",
+					"id": "l_adjectifs_placement_after_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: a French book",
+					"answer": [
+						"un livre français"
+					],
+					"explanation": "français follows the noun.",
+					"id": "l_adjectifs_placement_after_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is correct?",
+					"choices": [
+						"une voiture rouge",
+						"une rouge voiture",
+						"un rouge voiture"
+					],
+					"answer": 0,
+					"explanation": "rouge follows the noun.",
+					"id": "l_adjectifs_placement_after_4"
+				}
+			]
+		},
+		{
+			"id": "before",
+			"title": "Before the noun",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which adjective usually comes before the noun?",
+					"choices": [
+						"grand",
+						"rouge",
+						"français"
+					],
+					"answer": 0,
+					"explanation": "Size adjectives usually come before the noun.",
+					"id": "l_adjectifs_placement_before_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "A big house = une ___ maison.",
+					"translation": "A big house = une grande maison.",
+					"answer": [
+						"grande"
+					],
+					"explanation": "grande agrees with maison.",
+					"id": "l_adjectifs_placement_before_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: a good friend (m.)",
+					"answer": [
+						"un bon ami"
+					],
+					"explanation": "bon comes before the noun.",
+					"id": "l_adjectifs_placement_before_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which group of adjectives often comes before the noun?",
+					"choices": [
+						"beauty, age, goodness, size",
+						"colors, nationalities, shapes",
+						"materials, religions"
+					],
+					"answer": 0,
+					"explanation": "BAGS adjectives usually come before.",
+					"id": "l_adjectifs_placement_before_4"
+				}
+			]
+		},
+		{
+			"id": "meaning",
+			"title": "Meaning and multiple adjectives",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "« un ancien professeur » means...",
+					"choices": [
+						"a former teacher",
+						"an old teacher",
+						"a young teacher"
+					],
+					"answer": 0,
+					"explanation": "ancien before the noun = former.",
+					"id": "l_adjectifs_placement_meaning_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "A beautiful white house = une belle maison ___.",
+					"translation": "A beautiful white house = une belle maison blanche.",
+					"answer": [
+						"blanche"
+					],
+					"explanation": "blanche agrees with maison.",
+					"id": "l_adjectifs_placement_meaning_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: a tall man",
+					"answer": [
+						"un homme grand"
+					],
+					"explanation": "grand after the noun = tall.",
+					"id": "l_adjectifs_placement_meaning_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Placement can change...",
+					"choices": [
+						"meaning",
+						"gender",
+						"plural"
+					],
+					"answer": 0,
+					"explanation": "un grand homme = a great man; un homme grand = a tall man.",
+					"id": "l_adjectifs_placement_meaning_4"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,203 @@
+{
+	"schema": 1,
+	"lesson": "l_debutant_alphabet",
+	"title": "The French Alphabet and Pronunciation",
+	"subtopics": [
+		{
+			"id": "letters",
+			"title": "Letters",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "How many letters are in the French alphabet?",
+					"choices": [
+						"26",
+						"24",
+						"28"
+					],
+					"answer": 0,
+					"explanation": "French uses the 26 letters of the Latin alphabet.",
+					"id": "l_debutant_alphabet_letters_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which letter is called « double vé » in French?",
+					"choices": [
+						"W",
+						"V",
+						"Y"
+					],
+					"answer": 0,
+					"explanation": "W is « double vé » (double V).",
+					"id": "l_debutant_alphabet_letters_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "The French letter « G » is pronounced ___.",
+					"translation": "The French letter « G » is pronounced gé.",
+					"answer": [
+						"gé"
+					],
+					"explanation": "French letter names use French pronunciation.",
+					"id": "l_debutant_alphabet_letters_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Write the French name of the letter H.",
+					"answer": [
+						"ache"
+					],
+					"explanation": "H is « ache » in French.",
+					"id": "l_debutant_alphabet_letters_4"
+				}
+			]
+		},
+		{
+			"id": "accents",
+			"title": "Accents",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which accent is used in « café »?",
+					"choices": [
+						"accent aigu",
+						"accent grave",
+						"circumflex"
+					],
+					"answer": 0,
+					"explanation": "é uses the accent aigu.",
+					"id": "l_debutant_alphabet_accents_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What does the cedilla do in « français »?",
+					"choices": [
+						"It keeps a soft c sound",
+						"It makes the c hard",
+						"It marks a plural"
+					],
+					"answer": 0,
+					"explanation": "ç keeps the soft « s » sound before a, o, or u.",
+					"id": "l_debutant_alphabet_accents_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "In « père », the accent on the e is the ___.",
+					"translation": "In « père », the accent on the e is the accent grave.",
+					"answer": [
+						"accent grave"
+					],
+					"explanation": "è uses the accent grave.",
+					"id": "l_debutant_alphabet_accents_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Add the correct accent to make the French word for « where »: ou → ___.",
+					"answer": [
+						"où"
+					],
+					"explanation": "où means where; ou means or.",
+					"id": "l_debutant_alphabet_accents_4"
+				}
+			]
+		},
+		{
+			"id": "sounds",
+			"title": "Sounds",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which French sound is closest to « oo » in « food »?",
+					"choices": [
+						"ou",
+						"u",
+						"on"
+					],
+					"answer": 0,
+					"explanation": "ou sounds like « oo » in food.",
+					"id": "l_debutant_alphabet_sounds_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "How is « ch » usually pronounced in French?",
+					"choices": [
+						"like sh in shoe",
+						"like ch in church",
+						"like k"
+					],
+					"answer": 0,
+					"explanation": "French ch is like English sh.",
+					"id": "l_debutant_alphabet_sounds_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "The French word « chat » means ___.",
+					"translation": "The French word « chat » means cat.",
+					"answer": [
+						"cat"
+					],
+					"explanation": "chat = cat.",
+					"id": "l_debutant_alphabet_sounds_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: street",
+					"answer": [
+						"rue"
+					],
+					"explanation": "rue = street.",
+					"id": "l_debutant_alphabet_sounds_4"
+				}
+			]
+		},
+		{
+			"id": "silent",
+			"title": "Silent letters and liaisons",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "In « petit », which letter is silent?",
+					"choices": [
+						"t",
+						"p",
+						"e"
+					],
+					"answer": 0,
+					"explanation": "The final t of petit is silent.",
+					"id": "l_debutant_alphabet_silent_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "In « vous », the final ___ is silent.",
+					"translation": "In « vous », the final s is silent.",
+					"answer": [
+						"s"
+					],
+					"explanation": "The final s of vous is silent.",
+					"id": "l_debutant_alphabet_silent_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: you (formal/plural)",
+					"answer": [
+						"vous"
+					],
+					"explanation": "vous = you (formal or plural).",
+					"id": "l_debutant_alphabet_silent_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What is a liaison?",
+					"choices": [
+						"Pronouncing a normally silent consonant before a vowel",
+						"Dropping a vowel at the end of a word",
+						"Adding an accent to a vowel"
+					],
+					"answer": 0,
+					"explanation": "A liaison links a silent consonant to the next vowel.",
+					"id": "l_debutant_alphabet_silent_4"
+				}
+			]
+		}
+	]
+}

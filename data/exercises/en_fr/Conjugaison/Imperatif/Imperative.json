@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_imperatif",
+	"title": "The Imperative",
+	"subtopics": [
+		{
+			"id": "forms",
+			"title": "Regular imperative forms",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is the imperative for « tu » with « parler »?",
+					"choices": [
+						"parle",
+						"parles",
+						"parlez"
+					],
+					"answer": 0,
+					"explanation": "-er verbs drop the -s.",
+					"id": "l_imperatif_forms_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Let's go! = ___ !",
+					"translation": "Let's go! = Allons !",
+					"answer": [
+						"Allons"
+					],
+					"explanation": "aller → allons.",
+					"id": "l_imperatif_forms_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: Listen! (vous)",
+					"answer": [
+						"Écoutez !"
+					],
+					"explanation": "écouter → écoutez.",
+					"id": "l_imperatif_forms_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is the imperative for « nous » with « aller »?",
+					"choices": [
+						"allons",
+						"allez",
+						"va"
+					],
+					"answer": 0,
+					"explanation": "aller → allons.",
+					"id": "l_imperatif_forms_4"
+				}
+			]
+		},
+		{
+			"id": "irregular",
+			"title": "Irregular imperatives",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is the imperative for « tu » with « être »?",
+					"choices": [
+						"sois",
+						"es",
+						"soyez"
+					],
+					"answer": 0,
+					"explanation": "être → sois.",
+					"id": "l_imperatif_irregular_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Be nice! (vous) = ___ gentils !",
+					"translation": "Be nice! (vous) = Soyez gentils !",
+					"answer": [
+						"Soyez"
+					],
+					"explanation": "être → soyez.",
+					"id": "l_imperatif_irregular_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: Have courage! (tu)",
+					"answer": [
+						"Aie du courage !"
+					],
+					"explanation": "avoir → aie.",
+					"id": "l_imperatif_irregular_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is the imperative for « vous » with « faire »?",
+					"choices": [
+						"faites",
+						"fait",
+						"fais"
+					],
+					"answer": 0,
+					"explanation": "faire → faites.",
+					"id": "l_imperatif_irregular_4"
+				}
+			]
+		},
+		{
+			"id": "reflexive",
+			"title": "Reflexive and negative imperatives",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is correct for « get up » (tu)?",
+					"choices": [
+						"lève-toi",
+						"te lève",
+						"lèves-toi"
+					],
+					"answer": 0,
+					"explanation": "The pronoun follows with a hyphen.",
+					"id": "l_imperatif_reflexive_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Don't speak! = Ne ___ pas !",
+					"translation": "Don't speak! = Ne parle pas !",
+					"answer": [
+						"parle"
+					],
+					"explanation": "parler → parle.",
+					"id": "l_imperatif_reflexive_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: Let's sit down.",
+					"answer": [
+						"Asseyons-nous."
+					],
+					"explanation": "s'asseoir → asseyons-nous.",
+					"id": "l_imperatif_reflexive_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "In the negative imperative, the pronoun goes...",
+					"choices": [
+						"after the verb with a hyphen",
+						"before the verb",
+						"after pas"
+					],
+					"answer": 0,
+					"explanation": "Affirmative: lève-toi; negative: ne te lève pas.",
+					"id": "l_imperatif_reflexive_4"
+				}
+			]
+		}
+	]
+}

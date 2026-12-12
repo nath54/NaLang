@@ -1,0 +1,155 @@
+{
+	"schema": 1,
+	"lesson": "l_debutant_greetings",
+	"title": "Greetings and Introductions",
+	"subtopics": [
+		{
+			"id": "greetings",
+			"title": "Greetings",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which greeting is used in the evening?",
+					"choices": [
+						"Bonsoir",
+						"Bonjour",
+						"Bonne nuit"
+					],
+					"answer": 0,
+					"explanation": "Bonsoir = good evening.",
+					"id": "l_debutant_greetings_greetings_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Good morning / hello = ___.",
+					"translation": "Good morning / hello = Bonjour.",
+					"answer": [
+						"Bonjour"
+					],
+					"explanation": "Bonjour is the standard daytime greeting.",
+					"id": "l_debutant_greetings_greetings_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: goodbye",
+					"answer": [
+						"Au revoir"
+					],
+					"explanation": "Au revoir = goodbye.",
+					"id": "l_debutant_greetings_greetings_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which greeting is informal?",
+					"choices": [
+						"Salut",
+						"Bonjour",
+						"Bonsoir"
+					],
+					"answer": 0,
+					"explanation": "Salut is used with friends and family.",
+					"id": "l_debutant_greetings_greetings_4"
+				}
+			]
+		},
+		{
+			"id": "introductions",
+			"title": "Introductions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "How do you say « My name is Anna »?",
+					"choices": [
+						"Je m'appelle Anna.",
+						"Je suis Anna.",
+						"J'ai Anna."
+					],
+					"answer": 0,
+					"explanation": "Je m'appelle = my name is.",
+					"id": "l_debutant_greetings_introductions_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nice to meet you (said by a woman) = ___.",
+					"translation": "Nice to meet you (said by a woman) = Enchantée.",
+					"answer": [
+						"Enchantée"
+					],
+					"explanation": "A female speaker says enchantée.",
+					"id": "l_debutant_greetings_introductions_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: What is your name? (informal)",
+					"answer": [
+						"Comment tu t'appelles ?",
+						"Comment tu t'appelles?"
+					],
+					"explanation": "Use tu for informal situations.",
+					"id": "l_debutant_greetings_introductions_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which phrase asks « Where are you from? » (informal)?",
+					"choices": [
+						"D'où viens-tu ?",
+						"Où habites-tu ?",
+						"Comment tu t'appelles ?"
+					],
+					"answer": 0,
+					"explanation": "D'où viens-tu ? = where are you from?",
+					"id": "l_debutant_greetings_introductions_4"
+				}
+			]
+		},
+		{
+			"id": "politeness",
+			"title": "Politeness and tu/vous",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which form do you use with a stranger in a formal situation?",
+					"choices": [
+						"vous",
+						"tu",
+						"on"
+					],
+					"answer": 0,
+					"explanation": "Use vous with strangers and in formal situations.",
+					"id": "l_debutant_greetings_politeness_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Please (formal) = ___.",
+					"translation": "Please (formal) = S'il vous plaît.",
+					"answer": [
+						"S'il vous plaît"
+					],
+					"explanation": "S'il vous plaît is the formal/plural form.",
+					"id": "l_debutant_greetings_politeness_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: thank you",
+					"answer": [
+						"Merci"
+					],
+					"explanation": "Merci = thank you.",
+					"id": "l_debutant_greetings_politeness_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which pronoun means « we »?",
+					"choices": [
+						"nous",
+						"vous",
+						"ils"
+					],
+					"answer": 0,
+					"explanation": "nous = we.",
+					"id": "l_debutant_greetings_politeness_4"
+				}
+			]
+		}
+	]
+}

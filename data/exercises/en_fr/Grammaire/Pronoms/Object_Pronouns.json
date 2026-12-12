@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_pronoms_objets",
+	"title": "Direct and Indirect Object Pronouns",
+	"subtopics": [
+		{
+			"id": "direct",
+			"title": "Direct object pronouns",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which pronoun replaces « le livre »?",
+					"choices": [
+						"le",
+						"la",
+						"les"
+					],
+					"answer": 0,
+					"explanation": "le replaces a masculine singular noun.",
+					"id": "l_pronoms_objets_direct_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "I see her. = Je ___ vois.",
+					"translation": "I see her. = Je la vois.",
+					"answer": [
+						"la"
+					],
+					"explanation": "la replaces a feminine singular noun.",
+					"id": "l_pronoms_objets_direct_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I see them (m.)",
+					"answer": [
+						"Je les vois."
+					],
+					"explanation": "les replaces a plural noun.",
+					"id": "l_pronoms_objets_direct_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which pronoun replaces « les fleurs »?",
+					"choices": [
+						"les",
+						"le",
+						"la"
+					],
+					"answer": 0,
+					"explanation": "les replaces a plural noun.",
+					"id": "l_pronoms_objets_direct_4"
+				}
+			]
+		},
+		{
+			"id": "indirect",
+			"title": "Indirect object pronouns",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which pronoun replaces « à Marie »?",
+					"choices": [
+						"lui",
+						"leur",
+						"la"
+					],
+					"answer": 0,
+					"explanation": "lui replaces à + a singular person.",
+					"id": "l_pronoms_objets_indirect_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "I speak to them. = Je ___ parle.",
+					"translation": "I speak to them. = Je leur parle.",
+					"answer": [
+						"leur"
+					],
+					"explanation": "leur replaces à + plural people.",
+					"id": "l_pronoms_objets_indirect_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: He gives me a book.",
+					"answer": [
+						"Il me donne un livre."
+					],
+					"explanation": "me = to me.",
+					"id": "l_pronoms_objets_indirect_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which pronoun replaces « à mes parents »?",
+					"choices": [
+						"leur",
+						"lui",
+						"les"
+					],
+					"answer": 0,
+					"explanation": "leur replaces à + plural people.",
+					"id": "l_pronoms_objets_indirect_4"
+				}
+			]
+		},
+		{
+			"id": "placement",
+			"title": "Placement and negation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Where does the object pronoun go in « Je vois le film »?",
+					"choices": [
+						"before the verb",
+						"after the verb",
+						"at the end"
+					],
+					"answer": 0,
+					"explanation": "Je le vois.",
+					"id": "l_pronoms_objets_placement_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "I don't see him. = Je ne ___ vois pas.",
+					"translation": "I don't see him. = Je ne le vois pas.",
+					"answer": [
+						"le"
+					],
+					"explanation": "le goes before the verb.",
+					"id": "l_pronoms_objets_placement_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: She does not call them.",
+					"answer": [
+						"Elle ne les appelle pas."
+					],
+					"explanation": "les goes before the verb.",
+					"id": "l_pronoms_objets_placement_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "In a negative sentence, « ne ... pas » goes...",
+					"choices": [
+						"around the verb and pronoun",
+						"before the pronoun",
+						"after pas"
+					],
+					"answer": 0,
+					"explanation": "Je ne le vois pas.",
+					"id": "l_pronoms_objets_placement_4"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,204 @@
+{
+	"schema": 1,
+	"lesson": "l_debutant_sentences",
+	"title": "Simple Sentences and Questions",
+	"subtopics": [
+		{
+			"id": "affirmative",
+			"title": "Affirmative sentences",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which sentence means « She likes music »?",
+					"choices": [
+						"Elle aime la musique.",
+						"Elle aime le musique.",
+						"Elle aimes la musique."
+					],
+					"answer": 0,
+					"explanation": "aime is the correct form for elle.",
+					"id": "l_debutant_sentences_affirmative_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "We work here. = Nous ___ ici.",
+					"translation": "We work here. = Nous travaillons ici.",
+					"answer": [
+						"travaillons"
+					],
+					"explanation": "nous travaillons = we work.",
+					"id": "l_debutant_sentences_affirmative_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: They study French.",
+					"answer": [
+						"Ils étudient le français."
+					],
+					"explanation": "ils étudient = they study.",
+					"id": "l_debutant_sentences_affirmative_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What is the usual order in a French sentence?",
+					"choices": [
+						"subject + verb + object",
+						"verb + subject + object",
+						"object + verb + subject"
+					],
+					"answer": 0,
+					"explanation": "French usually follows subject + verb + object.",
+					"id": "l_debutant_sentences_affirmative_4"
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Negation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which sentence means « I do not speak English »?",
+					"choices": [
+						"Je ne parle pas anglais.",
+						"Je parle ne anglais pas.",
+						"Je ne pas parle anglais."
+					],
+					"answer": 0,
+					"explanation": "ne ... pas surrounds the verb.",
+					"id": "l_debutant_sentences_negation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "She does not like coffee. = Elle ___ aime pas le café.",
+					"translation": "She does not like coffee. = Elle n'aime pas le café.",
+					"answer": [
+						"n'"
+					],
+					"explanation": "n' replaces ne before a vowel.",
+					"id": "l_debutant_sentences_negation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: We do not work.",
+					"answer": [
+						"Nous ne travaillons pas."
+					],
+					"explanation": "ne ... pas = not.",
+					"id": "l_debutant_sentences_negation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Where does « pas » go in a negative sentence?",
+					"choices": [
+						"after the verb",
+						"before the subject",
+						"before « ne »"
+					],
+					"answer": 0,
+					"explanation": "ne + verb + pas.",
+					"id": "l_debutant_sentences_negation_4"
+				}
+			]
+		},
+		{
+			"id": "questions",
+			"title": "Questions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is a correct way to ask « Do you speak French? »?",
+					"choices": [
+						"Tu parles français ?",
+						"Tu parles français.",
+						"Tu ne parles pas français."
+					],
+					"answer": 0,
+					"explanation": "Intonation can turn a statement into a question.",
+					"id": "l_debutant_sentences_questions_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Where do you live? (informal) = Où ___ ?",
+					"translation": "Where do you live? (informal) = Où habites-tu ?",
+					"answer": [
+						"habites-tu"
+					],
+					"explanation": "Où habites-tu ?",
+					"id": "l_debutant_sentences_questions_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: When do you arrive? (informal)",
+					"answer": [
+						"Quand arrives-tu ?"
+					],
+					"explanation": "Quand arrives-tu ? = when do you arrive?",
+					"id": "l_debutant_sentences_questions_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What does « pourquoi » mean?",
+					"choices": [
+						"why",
+						"where",
+						"when"
+					],
+					"answer": 0,
+					"explanation": "pourquoi = why.",
+					"id": "l_debutant_sentences_questions_4"
+				}
+			]
+		},
+		{
+			"id": "question_words",
+			"title": "Question words",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « combien » mean?",
+					"choices": [
+						"how much / how many",
+						"who",
+						"what"
+					],
+					"answer": 0,
+					"explanation": "combien = how much/how many.",
+					"id": "l_debutant_sentences_question_words_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« Qui » means ___.",
+					"translation": "« Qui » means who.",
+					"answer": [
+						"who"
+					],
+					"explanation": "qui = who.",
+					"id": "l_debutant_sentences_question_words_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: How are you?",
+					"answer": [
+						"Comment ça va ?",
+						"Comment ça va?"
+					],
+					"explanation": "Comment ça va ? = how are you?",
+					"id": "l_debutant_sentences_question_words_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which question word means « where »?",
+					"choices": [
+						"où",
+						"quand",
+						"comment"
+					],
+					"answer": 0,
+					"explanation": "où = where.",
+					"id": "l_debutant_sentences_question_words_4"
+				}
+			]
+		}
+	]
+}

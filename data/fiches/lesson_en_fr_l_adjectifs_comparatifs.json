@@ -1,0 +1,247 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_adjectifs_comparatifs",
+	"name": {
+		"en": "Comparatives",
+		"fr": "Les comparatifs"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_adjectifs_comparatifs",
+	"curriculum": "en_fr",
+	"elements": {
+		"de6cdbb4ffec5abab032aa630921eee4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"taller than"
+			],
+			"fr": [
+				"plus grand que"
+			]
+		},
+		"1cde1e5e1dc153f0b4918fd7727a932e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"more interesting than"
+			],
+			"fr": [
+				"plus intéressant que"
+			]
+		},
+		"7fe495cb6106545d87f9e83ebe133583": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"less tall than"
+			],
+			"fr": [
+				"moins grand que"
+			]
+		},
+		"390f5bd1bbd052c09906af5ab256bb7d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"less expensive"
+			],
+			"fr": [
+				"moins cher"
+			]
+		},
+		"a7dc297a807b5ff58deda028bdd62e37": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"as intelligent as"
+			],
+			"fr": [
+				"aussi intelligent que"
+			]
+		},
+		"294fdfe828a55a96bb7963ee1d265114": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"as interesting"
+			],
+			"fr": [
+				"aussi intéressant"
+			]
+		},
+		"af7da1a778c755fa916c87c68b91d7ba": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"better (adj.)"
+			],
+			"fr": [
+				"meilleur"
+			]
+		},
+		"fada79381c225373863f93f5f4f84f0b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"worse"
+			],
+			"fr": [
+				"pire"
+			]
+		},
+		"324923062aed5bb88e118ac699dd23ed": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"better (adv.)"
+			],
+			"fr": [
+				"mieux"
+			]
+		},
+		"8fdfd81f775a50bf8790cb84ddce21c1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"more books than"
+			],
+			"fr": [
+				"plus de livres que"
+			]
+		},
+		"8cdaa7ae084559119ab618faef180d73": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"less time than"
+			],
+			"fr": [
+				"moins de temps que"
+			]
+		},
+		"f979cd7436f053bf871cfccb00927a89": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"as many friends as"
+			],
+			"fr": [
+				"autant d'amis que"
+			]
+		},
+		"cea61adf82e555b28b073d0ed2925bf2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is taller than me"
+			],
+			"fr": [
+				"Elle est plus grande que moi"
+			]
+		},
+		"02ba1900d5235961bd8d346144b6bf09": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"This book is more interesting than the other one"
+			],
+			"fr": [
+				"Ce livre est plus intéressant que l'autre"
+			]
+		},
+		"8a8a4a723648535a95f95452ac7fbc2c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He is less tall than you"
+			],
+			"fr": [
+				"Il est moins grand que toi"
+			]
+		},
+		"505ede5adeb752f89803a4f58e6f1e05": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is as intelligent as him"
+			],
+			"fr": [
+				"Elle est aussi intelligente que lui"
+			]
+		},
+		"c7db07ff74e75895b55eb152c080c507": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"This restaurant is better than the other one"
+			],
+			"fr": [
+				"Ce restaurant est meilleur que l'autre"
+			]
+		},
+		"6a6a1118d1355b5a9e8d0da24f84a1c7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She works better than me"
+			],
+			"fr": [
+				"Elle travaille mieux que moi"
+			]
+		},
+		"ccba33d86d65586e9e8b8cdea0b36fc7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have more books than you"
+			],
+			"fr": [
+				"J'ai plus de livres que toi"
+			]
+		},
+		"0a3daaed020e59b8b729faca5ffc5628": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She has less time than me"
+			],
+			"fr": [
+				"Elle a moins de temps que moi"
+			]
+		},
+		"f76a218ca8a75380b37b0ad29de31b9b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We have as many friends as you"
+			],
+			"fr": [
+				"Nous avons autant d'amis que vous"
+			]
+		}
+	}
+}

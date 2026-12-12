@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_pronoms_demonstratifs",
+	"title": "Demonstrative Adjectives and Pronouns",
+	"subtopics": [
+		{
+			"id": "adjectives",
+			"title": "Demonstrative adjectives",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Choose: ___ livre (this book, m.)",
+					"choices": [
+						"ce",
+						"cet",
+						"cette"
+					],
+					"answer": 0,
+					"explanation": "livre is masculine singular.",
+					"id": "l_pronoms_demonstratifs_adjectives_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "This woman = ___ femme.",
+					"translation": "This woman = cette femme.",
+					"answer": [
+						"cette"
+					],
+					"explanation": "femme is feminine singular.",
+					"id": "l_pronoms_demonstratifs_adjectives_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: these books",
+					"answer": [
+						"ces livres"
+					],
+					"explanation": "ces is plural.",
+					"id": "l_pronoms_demonstratifs_adjectives_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Before a masculine vowel-initial noun, use...",
+					"choices": [
+						"cet",
+						"ce",
+						"cette"
+					],
+					"answer": 0,
+					"explanation": "cet homme, cet ami.",
+					"id": "l_pronoms_demonstratifs_adjectives_4"
+				}
+			]
+		},
+		{
+			"id": "pronouns",
+			"title": "Demonstrative pronouns",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which means « the one (m. sing.) »?",
+					"choices": [
+						"celui",
+						"celle",
+						"ceux"
+					],
+					"answer": 0,
+					"explanation": "celui = the one (m.).",
+					"id": "l_pronoms_demonstratifs_pronouns_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "I prefer this one (f.). = Je préfère ___.",
+					"translation": "I prefer this one (f.). = Je préfère celle.",
+					"answer": [
+						"celle"
+					],
+					"explanation": "celle = the one (f.).",
+					"id": "l_pronoms_demonstratifs_pronouns_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: those (m. pl.)",
+					"answer": [
+						"ceux"
+					],
+					"explanation": "ceux = the ones (m.).",
+					"id": "l_pronoms_demonstratifs_pronouns_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « those (f. pl.) »?",
+					"choices": [
+						"celles",
+						"ceux",
+						"celles-ci"
+					],
+					"answer": 0,
+					"explanation": "celles = the ones (f.).",
+					"id": "l_pronoms_demonstratifs_pronouns_4"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « celui-ci » mean?",
+					"choices": [
+						"this one",
+						"that one",
+						"the ones"
+					],
+					"answer": 0,
+					"explanation": "-ci indicates this one.",
+					"id": "l_pronoms_demonstratifs_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "This one here = ___ -ci.",
+					"translation": "This one here = celui -ci.",
+					"answer": [
+						"celui"
+					],
+					"explanation": "celui-ci = this one.",
+					"id": "l_pronoms_demonstratifs_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the one that I like (f.)",
+					"answer": [
+						"celle que j'aime"
+					],
+					"explanation": "celle que j'aime = the one I like.",
+					"id": "l_pronoms_demonstratifs_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "« -là » indicates...",
+					"choices": [
+						"that one / further away",
+						"this one / closer",
+						"a plural"
+					],
+					"answer": 0,
+					"explanation": "-là indicates that one.",
+					"id": "l_pronoms_demonstratifs_usage_4"
+				}
+			]
+		}
+	]
+}

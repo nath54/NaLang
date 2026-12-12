@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_genres",
+	"title": "The Gender of French Nouns",
+	"subtopics": [
+		{
+			"id": "gender_basics",
+			"title": "Masculine and feminine",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which article is masculine singular?",
+					"choices": [
+						"le",
+						"la",
+						"les"
+					],
+					"answer": 0,
+					"explanation": "le = the (masculine singular).",
+					"id": "l_genres_gender_basics_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "The woman = ___ femme.",
+					"translation": "The woman = la femme.",
+					"answer": [
+						"la"
+					],
+					"explanation": "femme is feminine.",
+					"id": "l_genres_gender_basics_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the book",
+					"answer": [
+						"le livre"
+					],
+					"explanation": "livre is masculine.",
+					"id": "l_genres_gender_basics_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which noun is feminine?",
+					"choices": [
+						"la maison",
+						"le livre",
+						"le garçon"
+					],
+					"answer": 0,
+					"explanation": "la maison is feminine.",
+					"id": "l_genres_gender_basics_4"
+				}
+			]
+		},
+		{
+			"id": "endings",
+			"title": "Common endings",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Nouns ending in -tion are usually...",
+					"choices": [
+						"feminine",
+						"masculine",
+						"plural"
+					],
+					"answer": 0,
+					"explanation": "-tion is a common feminine ending.",
+					"id": "l_genres_endings_1"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Nouns ending in -ment are usually...",
+					"choices": [
+						"masculine",
+						"feminine",
+						"plural"
+					],
+					"answer": 0,
+					"explanation": "-ment is a common masculine ending.",
+					"id": "l_genres_endings_2"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« la nation » means ___.",
+					"translation": "« la nation » means nation.",
+					"answer": [
+						"nation"
+					],
+					"explanation": "nation is feminine.",
+					"id": "l_genres_endings_3"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: cheese",
+					"answer": [
+						"le fromage"
+					],
+					"explanation": "fromage is masculine.",
+					"id": "l_genres_endings_4"
+				}
+			]
+		},
+		{
+			"id": "exceptions",
+			"title": "Exceptions and strategy",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which noun is masculine despite ending in -e?",
+					"choices": [
+						"le problème",
+						"la problème",
+						"les problème"
+					],
+					"answer": 0,
+					"explanation": "problème is masculine.",
+					"id": "l_genres_exceptions_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« le père » means ___.",
+					"translation": "« le père » means father.",
+					"answer": [
+						"father"
+					],
+					"explanation": "père is masculine.",
+					"id": "l_genres_exceptions_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the mother",
+					"answer": [
+						"la mère"
+					],
+					"explanation": "mère is feminine.",
+					"id": "l_genres_exceptions_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What should you learn with each noun?",
+					"choices": [
+						"its article",
+						"its plural only",
+						"its pronunciation only"
+					],
+					"answer": 0,
+					"explanation": "Learn nouns with their article to remember gender.",
+					"id": "l_genres_exceptions_4"
+				}
+			]
+		}
+	]
+}

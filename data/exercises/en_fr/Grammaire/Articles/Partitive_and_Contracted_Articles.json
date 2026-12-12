@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_articles_partitifs_contractes",
+	"title": "Partitive and Contracted Articles",
+	"subtopics": [
+		{
+			"id": "partitive",
+			"title": "The partitive article",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which partitive article goes with « pain » (bread, m.)?",
+					"choices": [
+						"du",
+						"de la",
+						"des"
+					],
+					"answer": 0,
+					"explanation": "pain is masculine: du pain.",
+					"id": "l_articles_partitifs_contractes_partitive_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "I drink ___ water.",
+					"translation": "I drink de l' water.",
+					"answer": [
+						"de l'"
+					],
+					"explanation": "eau starts with a vowel.",
+					"id": "l_articles_partitifs_contractes_partitive_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I eat some cheese.",
+					"answer": [
+						"Je mange du fromage."
+					],
+					"explanation": "fromage is masculine.",
+					"id": "l_articles_partitifs_contractes_partitive_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which partitive article is feminine?",
+					"choices": [
+						"de la",
+						"du",
+						"des"
+					],
+					"answer": 0,
+					"explanation": "de la soupe = some soup.",
+					"id": "l_articles_partitifs_contractes_partitive_4"
+				}
+			]
+		},
+		{
+			"id": "contracted",
+			"title": "Contracted articles",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "à + le =",
+					"choices": [
+						"au",
+						"à le",
+						"aux"
+					],
+					"answer": 0,
+					"explanation": "à + le = au.",
+					"id": "l_articles_partitifs_contractes_contracted_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "I go ___ cinema.",
+					"translation": "I go au cinema.",
+					"answer": [
+						"au"
+					],
+					"explanation": "à + le = au.",
+					"id": "l_articles_partitifs_contractes_contracted_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I come from the school.",
+					"answer": [
+						"Je viens de l'école."
+					],
+					"explanation": "de + l' = de l'.",
+					"id": "l_articles_partitifs_contractes_contracted_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "de + les =",
+					"choices": [
+						"des",
+						"de les",
+						"du"
+					],
+					"answer": 0,
+					"explanation": "de + les = des.",
+					"id": "l_articles_partitifs_contractes_contracted_4"
+				}
+			]
+		},
+		{
+			"id": "quantity",
+			"title": "Quantities and negation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "After « beaucoup », use...",
+					"choices": [
+						"de",
+						"du",
+						"des"
+					],
+					"answer": 0,
+					"explanation": "beaucoup de travail.",
+					"id": "l_articles_partitifs_contractes_quantity_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "I have a lot ___ work.",
+					"translation": "I have a lot de work.",
+					"answer": [
+						"de"
+					],
+					"explanation": "beaucoup de + noun.",
+					"id": "l_articles_partitifs_contractes_quantity_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: a lot of friends",
+					"answer": [
+						"beaucoup d'amis"
+					],
+					"explanation": "de becomes d' before a vowel.",
+					"id": "l_articles_partitifs_contractes_quantity_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence means « I don't have any bread »?",
+					"choices": [
+						"Je n'ai pas de pain.",
+						"Je n'ai pas du pain.",
+						"Je n'ai pas le pain."
+					],
+					"answer": 0,
+					"explanation": "Negation uses de.",
+					"id": "l_articles_partitifs_contractes_quantity_4"
+				}
+			]
+		}
+	]
+}

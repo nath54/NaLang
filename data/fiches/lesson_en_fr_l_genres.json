@@ -1,0 +1,280 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_genres",
+	"name": {
+		"en": "The Gender of French Nouns",
+		"fr": "Le genre des noms français"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_genres",
+	"curriculum": "en_fr",
+	"elements": {
+		"23bbd495419a52759e13d2ddbc7ff4ef": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the boy"
+			],
+			"fr": [
+				"le garçon"
+			]
+		},
+		"182dce104cf65d9aa053aa12dc60f3e8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the girl"
+			],
+			"fr": [
+				"la fille"
+			]
+		},
+		"d67e342ea8945e069a884adde66edad4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the book"
+			],
+			"fr": [
+				"le livre"
+			]
+		},
+		"68ee7c3fac5c5178ac4fcfd696a47485": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the table"
+			],
+			"fr": [
+				"la table"
+			]
+		},
+		"1ada3fc83bc955aa84fe26df59891732": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the man"
+			],
+			"fr": [
+				"l'homme"
+			]
+		},
+		"09afcbb4814e567aa4f9880ff3082d93": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the woman"
+			],
+			"fr": [
+				"la femme"
+			]
+		},
+		"ca3c5533da125362be8811fc61cd48b7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"cheese"
+			],
+			"fr": [
+				"le fromage"
+			]
+		},
+		"de62ad444a3f5b7da3bb31ab86c3fd56": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"movement"
+			],
+			"fr": [
+				"le mouvement"
+			]
+		},
+		"d4a720501ab05c19a7966841cfb7a963": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"desk"
+			],
+			"fr": [
+				"le bureau"
+			]
+		},
+		"2e4b8869381450a4b3b86d8e91158676": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"tourism"
+			],
+			"fr": [
+				"le tourisme"
+			]
+		},
+		"aeb3489331dd5362b0cdb047ba7c7218": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"mirror"
+			],
+			"fr": [
+				"le miroir"
+			]
+		},
+		"ccd621847d2651a8bcc206b08f47d16c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"nation"
+			],
+			"fr": [
+				"la nation"
+			]
+		},
+		"e3a0df065ca250c9865bde19d337f8f3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"decision"
+			],
+			"fr": [
+				"la décision"
+			]
+		},
+		"388e134aa1f6588ea94739b1b4e7edd1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"beauty"
+			],
+			"fr": [
+				"la beauté"
+			]
+		},
+		"914ca169502f5298b5264253941854e3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"baguette"
+			],
+			"fr": [
+				"la baguette"
+			]
+		},
+		"8618678c1d1f5da59e07afaad0c601a1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"luck"
+			],
+			"fr": [
+				"la chance"
+			]
+		},
+		"a6d38484a6f757b6895017b14ef1f073": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"patience"
+			],
+			"fr": [
+				"la patience"
+			]
+		},
+		"d6d9568ee7d15122b53a0851eb4d2d2c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the problem"
+			],
+			"fr": [
+				"le problème"
+			]
+		},
+		"046b58d526e159c883cb608ddcc5e27c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"an actor"
+			],
+			"fr": [
+				"un acteur"
+			]
+		},
+		"7c64a811581656afb52b352649ed8726": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"an actress"
+			],
+			"fr": [
+				"une actrice"
+			]
+		},
+		"67765710fe065193bcfa3fee05a649ef": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a student (m.)"
+			],
+			"fr": [
+				"un étudiant"
+			]
+		},
+		"4dcd0c72bdb455b89640cad13e123deb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a student (f.)"
+			],
+			"fr": [
+				"une étudiante"
+			]
+		},
+		"c259781f47d857ad89af2baa749d4482": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a friend (m.)"
+			],
+			"fr": [
+				"un ami"
+			]
+		},
+		"4f998794b16753d68e2ada2ca79aa55a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a friend (f.)"
+			],
+			"fr": [
+				"une amie"
+			]
+		}
+	}
+}

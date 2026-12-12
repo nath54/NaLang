@@ -11,9 +11,14 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
+PAIRS = [("fr", "de"), ("en", "fr")]
 FICHE_FILES = sorted((DATA / "fiches").glob("*.json"))
-LESSON_SHEET_FILES = sorted((DATA / "fiches").glob("lesson_fr_de_*.json"))
-COURSE_FILES = sorted((DATA / "cours" / "fr_de").rglob("*.txt"))
+LESSON_SHEET_FILES = sorted((DATA / "fiches").glob("lesson_*.json"))
+COURSE_FILES = sorted(
+    path
+    for src, dst in PAIRS
+    for path in (DATA / "cours" / f"{src}_{dst}").rglob("*.txt")
+)
 DISCUSSION_FILES = sorted((DATA / "discussions").glob("*.json"))
 CURRICULUM_FILES = sorted((DATA / "curriculum").glob("*.json"))
 EXERCISE_FILES = sorted((DATA / "exercises").rglob("*.json"))
@@ -97,34 +102,38 @@ def test_lesson_sheet_schema(path: Path) -> None:
 
     lesson = fiche.get("lesson")
     assert isinstance(lesson, str) and lesson, f"{path.name}: missing lesson id"
-    assert path.name == f"lesson_fr_de_{lesson}.json", f"{path.name}: filename/lesson mismatch"
-    assert fiche.get("curriculum") == "fr_de", f"{path.name}: wrong curriculum"
+    pair = fiche.get("curriculum")
+    assert pair in {f"{src}_{dst}" for src, dst in PAIRS}, f"{path.name}: wrong curriculum"
+    src, dst = pair.split("_")
+    assert path.name == f"lesson_{pair}_{lesson}.json", f"{path.name}: filename/lesson mismatch"
     assert len(fiche["elements"]) >= 8, f"{path.name}: fewer than 8 elements"
     for element_id, element in fiche["elements"].items():
-        assert element.get("fr"), f"{path.name}/{element_id}: missing fr"
-        assert element.get("de"), f"{path.name}/{element_id}: missing de"
+        assert element.get(src), f"{path.name}/{element_id}: missing {src}"
+        assert element.get(dst), f"{path.name}/{element_id}: missing {dst}"
 
 
 @pytest.mark.parametrize("path", LESSON_SHEET_FILES, ids=lambda p: p.name)
-def test_lesson_sheet_german_name(path: Path) -> None:
+def test_lesson_sheet_target_name(path: Path) -> None:
     fiche = _load(path)
+    src, dst = fiche["curriculum"].split("_")
     names = fiche["name"]
-    assert names.get("fr"), f"{path.name}: missing French name"
-    assert names.get("de"), f"{path.name}: missing German name"
-    assert names["de"] != names["fr"], f"{path.name}: German name is still French"
+    assert names.get(src), f"{path.name}: missing source name"
+    assert names.get(dst), f"{path.name}: missing target name"
+    assert names[dst] != names[src], f"{path.name}: target name is still the source title"
 
 
 @pytest.mark.parametrize("path", LESSON_SHEET_FILES, ids=lambda p: p.name)
 def test_lesson_sheet_prompts_are_unambiguous(path: Path) -> None:
     fiche = _load(path)
-    by_french: dict[str, set[str]] = {}
+    src, dst = fiche["curriculum"].split("_")
+    by_source: dict[str, set[str]] = {}
     for element in fiche["elements"].values():
-        for french, german in zip(element.get("fr", []), element.get("de", [])):
-            by_french.setdefault(french, set()).add(german)
+        for source_word, target_word in zip(element.get(src, []), element.get(dst, [])):
+            by_source.setdefault(source_word, set()).add(target_word)
     ambiguous = {
-        french: sorted(german)
-        for french, german in by_french.items()
-        if len(german) > 1
+        source_word: sorted(target_word)
+        for source_word, target_word in by_source.items()
+        if len(target_word) > 1
     }
     assert not ambiguous, f"{path.name}: ambiguous prompts {ambiguous}"
 
@@ -165,27 +174,31 @@ def test_discussion_schema(path: Path) -> None:
 @pytest.mark.parametrize(
     "path",
     COURSE_FILES,
-    ids=lambda p: p.relative_to(DATA / "cours" / "fr_de").as_posix(),
+    ids=lambda p: p.relative_to(DATA / "cours").as_posix(),
 )
 def test_every_course_has_matching_exercise(path: Path) -> None:
-    relative = path.relative_to(DATA / "cours" / "fr_de").with_suffix(".json")
-    exercise = DATA / "exercises" / "fr_de" / relative
+    pair = path.relative_to(DATA / "cours").parts[0]
+    relative = path.relative_to(DATA / "cours" / pair).with_suffix(".json")
+    exercise = DATA / "exercises" / pair / relative
     assert exercise.exists(), f"{path.relative_to(DATA)}: missing {exercise.relative_to(DATA)}"
 
 
-def test_all_courses_are_referenced_by_curriculum() -> None:
-    curriculum = _load(DATA / "curriculum" / "fr_de.json")
+@pytest.mark.parametrize("pair", PAIRS, ids=lambda p: f"{p[0]}_{p[1]}")
+def test_all_courses_are_referenced_by_curriculum(pair: tuple[str, str]) -> None:
+    src, dst = pair
+    curriculum = _load(DATA / "curriculum" / f"{src}_{dst}.json")
     referenced = {
         lesson["course"]
         for unit in curriculum["units"]
         for lesson in unit["lessons"]
     }
+    course_root = DATA / "cours" / f"{src}_{dst}"
     missing = [
-        path.relative_to(DATA / "cours" / "fr_de").as_posix()
-        for path in COURSE_FILES
-        if path.relative_to(DATA / "cours" / "fr_de").as_posix() not in referenced
+        path.relative_to(course_root).as_posix()
+        for path in course_root.rglob("*.txt")
+        if path.relative_to(course_root).as_posix() not in referenced
     ]
-    assert not missing, f"courses missing from curriculum: {missing}"
+    assert not missing, f"courses missing from {src}_{dst} curriculum: {missing}"
 
 
 @pytest.mark.parametrize("path", CURRICULUM_FILES, ids=lambda p: p.name)

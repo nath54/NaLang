@@ -1,0 +1,203 @@
+{
+	"schema": 1,
+	"lesson": "l_debutant_gender_articles",
+	"title": "Gender and Articles for Beginners",
+	"subtopics": [
+		{
+			"id": "gender",
+			"title": "Masculine and feminine",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which noun is feminine?",
+					"choices": [
+						"la table",
+						"le livre",
+						"le garçon"
+					],
+					"answer": 0,
+					"explanation": "la table is feminine.",
+					"id": "l_debutant_gender_articles_gender_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "The woman = ___ femme.",
+					"translation": "The woman = la femme.",
+					"answer": [
+						"la"
+					],
+					"explanation": "femme is feminine.",
+					"id": "l_debutant_gender_articles_gender_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the boy",
+					"answer": [
+						"le garçon"
+					],
+					"explanation": "le garçon = the boy.",
+					"id": "l_debutant_gender_articles_gender_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which noun is masculine?",
+					"choices": [
+						"le livre",
+						"la table",
+						"la fille"
+					],
+					"answer": 0,
+					"explanation": "le livre is masculine.",
+					"id": "l_debutant_gender_articles_gender_4"
+				}
+			]
+		},
+		{
+			"id": "definite",
+			"title": "Definite articles",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Choose the correct article: ___ école (school).",
+					"choices": [
+						"l'",
+						"le",
+						"la"
+					],
+					"answer": 0,
+					"explanation": "école starts with a vowel, so use l'.",
+					"id": "l_debutant_gender_articles_definite_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "The books = ___ livres.",
+					"translation": "The books = les livres.",
+					"answer": [
+						"les"
+					],
+					"explanation": "les = the (plural).",
+					"id": "l_debutant_gender_articles_definite_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the school",
+					"answer": [
+						"l'école"
+					],
+					"explanation": "l'école = the school.",
+					"id": "l_debutant_gender_articles_definite_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which article is used before a singular vowel-initial noun?",
+					"choices": [
+						"l'",
+						"le",
+						"la"
+					],
+					"answer": 0,
+					"explanation": "l' replaces le/la before a vowel or silent h.",
+					"id": "l_debutant_gender_articles_definite_4"
+				}
+			]
+		},
+		{
+			"id": "indefinite",
+			"title": "Indefinite articles",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Choose: ___ livre (a book).",
+					"choices": [
+						"un",
+						"une",
+						"des"
+					],
+					"answer": 0,
+					"explanation": "livre is masculine: un livre.",
+					"id": "l_debutant_gender_articles_indefinite_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "A table = ___ table.",
+					"translation": "A table = une table.",
+					"answer": [
+						"une"
+					],
+					"explanation": "table is feminine.",
+					"id": "l_debutant_gender_articles_indefinite_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: some friends",
+					"answer": [
+						"des amis"
+					],
+					"explanation": "des = some (plural).",
+					"id": "l_debutant_gender_articles_indefinite_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which indefinite article is plural?",
+					"choices": [
+						"des",
+						"un",
+						"une"
+					],
+					"answer": 0,
+					"explanation": "des = some (plural).",
+					"id": "l_debutant_gender_articles_indefinite_4"
+				}
+			]
+		},
+		{
+			"id": "plural",
+			"title": "Plural and adjective agreement",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is the plural of « le livre »?",
+					"choices": [
+						"les livres",
+						"les livre",
+						"le livres"
+					],
+					"answer": 0,
+					"explanation": "Add -s and change the article.",
+					"id": "l_debutant_gender_articles_plural_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "A small girl = une ___ fille.",
+					"translation": "A small girl = une petite fille.",
+					"answer": [
+						"petite"
+					],
+					"explanation": "The adjective agrees with the feminine noun.",
+					"id": "l_debutant_gender_articles_plural_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: a small boy",
+					"answer": [
+						"un petit garçon"
+					],
+					"explanation": "petit agrees with the masculine noun.",
+					"id": "l_debutant_gender_articles_plural_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which ending is common for feminine nouns?",
+					"choices": [
+						"-tion",
+						"-ment",
+						"-eau"
+					],
+					"answer": 0,
+					"explanation": "Nouns ending in -tion are usually feminine.",
+					"id": "l_debutant_gender_articles_plural_4"
+				}
+			]
+		}
+	]
+}

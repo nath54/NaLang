@@ -1,0 +1,280 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_debutant_sentences",
+	"name": {
+		"en": "Simple Sentences and Questions",
+		"fr": "Les phrases simples et les questions"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_debutant_sentences",
+	"curriculum": "en_fr",
+	"elements": {
+		"3da517c37910554e82fd564517019c6b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I speak French"
+			],
+			"fr": [
+				"Je parle français"
+			]
+		},
+		"727ab7c7098f5cd59eb98af7072bee8c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you live in Paris"
+			],
+			"fr": [
+				"Tu habites à Paris"
+			]
+		},
+		"a3d0e72c4660516dbf784c6df6b27e10": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"she likes music"
+			],
+			"fr": [
+				"Elle aime la musique"
+			]
+		},
+		"619c984c1a9653c89ce2add596df4a4e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we work here"
+			],
+			"fr": [
+				"Nous travaillons ici"
+			]
+		},
+		"73bccce6fe3c52bb94f86ce912db9b3b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they study French"
+			],
+			"fr": [
+				"Ils étudient le français"
+			]
+		},
+		"9a6ad419c9d5538383b88cf88ea023f6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I do not speak English"
+			],
+			"fr": [
+				"Je ne parle pas anglais"
+			]
+		},
+		"d356145589b25522ae7afb4fa6eb004c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you do not live here"
+			],
+			"fr": [
+				"Tu n'habites pas ici"
+			]
+		},
+		"0d29f126f52f5053845aee07d07bd245": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"she does not like coffee"
+			],
+			"fr": [
+				"Elle n'aime pas le café"
+			]
+		},
+		"060b9bb842015c4a9d01f2aa4d62067d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we do not work"
+			],
+			"fr": [
+				"Nous ne travaillons pas"
+			]
+		},
+		"8915d5bc0f3c5e11b14d5b663ae0240b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"do you speak French?"
+			],
+			"fr": [
+				"Tu parles français ?"
+			]
+		},
+		"2ff397870a9b594b97722b94f38d33e3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"do you speak French? (est-ce que)"
+			],
+			"fr": [
+				"Est-ce que tu parles français ?"
+			]
+		},
+		"b181d553d0e45719be4e465690268a5c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"do you speak French? (inversion)"
+			],
+			"fr": [
+				"Parles-tu français ?"
+			]
+		},
+		"d96a4d2438ec5dbcab6beef9d89c4d96": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"who"
+			],
+			"fr": [
+				"qui"
+			]
+		},
+		"6b8bebf428025f768e1dbc4a8f2896de": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"what"
+			],
+			"fr": [
+				"que / quoi"
+			]
+		},
+		"d9ee73bb1b285e6c8ad734513cde6685": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"where"
+			],
+			"fr": [
+				"où"
+			]
+		},
+		"692a2c4d9167516ba255856a97658500": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"when"
+			],
+			"fr": [
+				"quand"
+			]
+		},
+		"e4f49b6b2891537d974a56a20d426dfc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"how"
+			],
+			"fr": [
+				"comment"
+			]
+		},
+		"15ffb5c8877553c68033b7148f00ac57": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"why"
+			],
+			"fr": [
+				"pourquoi"
+			]
+		},
+		"fb526102806b5f50af19d8e85bbb8ce3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"how much / how many"
+			],
+			"fr": [
+				"combien"
+			]
+		},
+		"a3c7379086df57b88a73503a71038c90": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"yes"
+			],
+			"fr": [
+				"oui"
+			]
+		},
+		"61e95a586afb52c3a25fe0ab6c094bd7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"no"
+			],
+			"fr": [
+				"non"
+			]
+		},
+		"4955f90fecaa562b91bf4d682772bce6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"where do you live? (informal)"
+			],
+			"fr": [
+				"Où habites-tu ?"
+			]
+		},
+		"77c23258645154e3b09ab284ca321d10": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"when do you arrive? (informal)"
+			],
+			"fr": [
+				"Quand arrives-tu ?"
+			]
+		},
+		"56f841c36079569ea377067014e34e7b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"how are you?"
+			],
+			"fr": [
+				"Comment ça va ?"
+			]
+		}
+	}
+}

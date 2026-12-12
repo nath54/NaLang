@@ -1,0 +1,302 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_debutant_pronouns_verbs",
+	"name": {
+		"en": "Pronouns and Essential Verbs",
+		"fr": "Les pronoms et les verbes essentiels"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_debutant_pronouns_verbs",
+	"curriculum": "en_fr",
+	"elements": {
+		"7f1a3b199daa513dbbb72beae658a68d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I"
+			],
+			"fr": [
+				"je"
+			]
+		},
+		"89ce6505aaf75ea498cb88ec995f59ff": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you (informal)"
+			],
+			"fr": [
+				"tu"
+			]
+		},
+		"094dcaf855d65590a2d78e7ea34faf43": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"he"
+			],
+			"fr": [
+				"il"
+			]
+		},
+		"0a93da6f6ced5bcf99c388e23b30db38": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"she"
+			],
+			"fr": [
+				"elle"
+			]
+		},
+		"5807a0f9881a55268b1be3414e789c2b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we"
+			],
+			"fr": [
+				"nous"
+			]
+		},
+		"510d91ce50905c6f8f6d2b65b3383359": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you (formal/plural)"
+			],
+			"fr": [
+				"vous"
+			]
+		},
+		"5e9770f96b3d51d2a7ab5ebbffc683a5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they (masculine/mixed)"
+			],
+			"fr": [
+				"ils"
+			]
+		},
+		"010af5f4496e58d5aa274b9d6e924e6b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they (feminine)"
+			],
+			"fr": [
+				"elles"
+			]
+		},
+		"2f4b3f51fdff53a392cf07d886f1a49f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to be"
+			],
+			"fr": [
+				"être"
+			]
+		},
+		"2c51ff7265e55a3aaa7b9906acf80f9f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to have"
+			],
+			"fr": [
+				"avoir"
+			]
+		},
+		"6e1d2bec5f26564da188a72420f081fe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to go"
+			],
+			"fr": [
+				"aller"
+			]
+		},
+		"6e0e4d98755751d49b9a55861f9dd262": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to do / to make"
+			],
+			"fr": [
+				"faire"
+			]
+		},
+		"b93aaefd43b6586d9482ff589ca29cee": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am"
+			],
+			"fr": [
+				"je suis"
+			]
+		},
+		"9eb763bd8e3c5183bade37b723c948ea": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you are"
+			],
+			"fr": [
+				"tu es"
+			]
+		},
+		"26dc9c755f7e5cc9a9cd43e764480da3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"he is"
+			],
+			"fr": [
+				"il est"
+			]
+		},
+		"93c2a84172805c1e9742dbc66a3e6323": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we are"
+			],
+			"fr": [
+				"nous sommes"
+			]
+		},
+		"268f825c1aff57fd9e2fdc22cda8e670": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have"
+			],
+			"fr": [
+				"j'ai"
+			]
+		},
+		"6a2a12f25552577183b1fd5f0067f481": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you have"
+			],
+			"fr": [
+				"tu as"
+			]
+		},
+		"4c1aaab659165e51aeedec13b59ce289": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I go"
+			],
+			"fr": [
+				"je vais"
+			]
+		},
+		"d9bef421809e5e4792e44293af1c3d0e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we go"
+			],
+			"fr": [
+				"nous allons"
+			]
+		},
+		"1e4958c99dbf5e008d7c9b9833cdd527": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I do"
+			],
+			"fr": [
+				"je fais"
+			]
+		},
+		"6f4c3971176e5bb383dfc0b7a7840ac8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to speak"
+			],
+			"fr": [
+				"parler"
+			]
+		},
+		"e7945f43c6e352bb9c741f4f0cff6f5b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to live"
+			],
+			"fr": [
+				"habiter"
+			]
+		},
+		"ce487e3c13ad59cb908feec27b36afe0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to like"
+			],
+			"fr": [
+				"aimer"
+			]
+		},
+		"b40bcc3f74c15d9681013d94ba9fb347": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to work"
+			],
+			"fr": [
+				"travailler"
+			]
+		},
+		"9aecb678808955e997e0c9f4805b4d7b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to study"
+			],
+			"fr": [
+				"étudier"
+			]
+		}
+	}
+}

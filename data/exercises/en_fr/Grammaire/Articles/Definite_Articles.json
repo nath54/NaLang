@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_articles_definis",
+	"title": "Definite Articles — le, la, l', les",
+	"subtopics": [
+		{
+			"id": "forms",
+			"title": "The four forms",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which definite article goes with « école »?",
+					"choices": [
+						"l'",
+						"le",
+						"la"
+					],
+					"answer": 0,
+					"explanation": "école starts with a vowel, so use l'.",
+					"id": "l_articles_definis_forms_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "The books = ___ livres.",
+					"translation": "The books = les livres.",
+					"answer": [
+						"les"
+					],
+					"explanation": "les = the (plural).",
+					"id": "l_articles_definis_forms_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the school",
+					"answer": [
+						"l'école"
+					],
+					"explanation": "école starts with a vowel.",
+					"id": "l_articles_definis_forms_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which article is feminine singular?",
+					"choices": [
+						"la",
+						"le",
+						"les"
+					],
+					"answer": 0,
+					"explanation": "la = the (feminine singular).",
+					"id": "l_articles_definis_forms_4"
+				}
+			]
+		},
+		{
+			"id": "elision",
+			"title": "Elision",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Before a vowel, « le » becomes...",
+					"choices": [
+						"l'",
+						"la",
+						"les"
+					],
+					"answer": 0,
+					"explanation": "le becomes l' before a vowel.",
+					"id": "l_articles_definis_elision_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "The friend (m.) = ___ ami.",
+					"translation": "The friend (m.) = l'ami.",
+					"answer": [
+						"l'"
+					],
+					"explanation": "ami starts with a vowel.",
+					"id": "l_articles_definis_elision_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: the hotel",
+					"answer": [
+						"l'hôtel"
+					],
+					"explanation": "hôtel starts with a silent h.",
+					"id": "l_articles_definis_elision_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Before a silent h, use...",
+					"choices": [
+						"l'",
+						"le",
+						"la"
+					],
+					"answer": 0,
+					"explanation": "Use l' before a silent h.",
+					"id": "l_articles_definis_elision_4"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage and contractions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which sentence means « The book is interesting »?",
+					"choices": [
+						"Le livre est intéressant.",
+						"La livre est intéressant.",
+						"Les livre est intéressant."
+					],
+					"answer": 0,
+					"explanation": "livre is masculine singular.",
+					"id": "l_articles_definis_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "The woman is kind. = ___ femme est gentille.",
+					"translation": "The woman is kind. = La femme est gentille.",
+					"answer": [
+						"La"
+					],
+					"explanation": "femme is feminine.",
+					"id": "l_articles_definis_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: The tables are new.",
+					"answer": [
+						"Les tables sont neuves."
+					],
+					"explanation": "tables is feminine plural.",
+					"id": "l_articles_definis_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Definite articles correspond to...",
+					"choices": [
+						"the",
+						"a/an",
+						"some"
+					],
+					"answer": 0,
+					"explanation": "le, la, l', les = the.",
+					"id": "l_articles_definis_usage_4"
+				}
+			]
+		}
+	]
+}
