@@ -1,0 +1,176 @@
+{
+	"schema": 1,
+	"lesson": "l_technologie",
+	"title": "Technology and the Internet",
+	"subtopics": [
+		{
+			"id": "devices",
+			"title": "Devices",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « un ordinateur »?",
+					"choices": [
+						"computer",
+						"tablet",
+						"printer"
+					],
+					"answer": 0,
+					"explanation": "Un ordinateur = computer.",
+					"id": "l_technologie_devices_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'utilise mon ___ pour travailler.",
+					"translation": "I use my computer to work.",
+					"answer": [
+						"ordinateur"
+					],
+					"explanation": "Un ordinateur = a computer.",
+					"id": "l_technologie_devices_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: mobile phone.",
+					"answer": [
+						"un téléphone portable",
+						"un portable"
+					],
+					"explanation": "Un téléphone portable = a mobile phone.",
+					"id": "l_technologie_devices_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « screen »?",
+					"choices": [
+						"l'écran",
+						"le clavier",
+						"la souris"
+					],
+					"answer": 0,
+					"explanation": "L'écran = screen.",
+					"id": "l_technologie_devices_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je charge mon ___.",
+					"translation": "I charge my phone.",
+					"answer": [
+						"téléphone"
+					],
+					"explanation": "Un téléphone = a phone.",
+					"id": "l_technologie_devices_5"
+				}
+			]
+		},
+		{
+			"id": "internet",
+			"title": "The internet",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « Internet »?",
+					"choices": [
+						"the internet",
+						"a website",
+						"an email"
+					],
+					"answer": 0,
+					"explanation": "Internet = the internet.",
+					"id": "l_technologie_internet_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je cherche ___ Internet.",
+					"translation": "I search on the internet.",
+					"answer": [
+						"sur"
+					],
+					"explanation": "Chercher sur Internet = to search on the internet.",
+					"id": "l_technologie_internet_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: email.",
+					"answer": [
+						"un e-mail",
+						"un courriel"
+					],
+					"explanation": "Un e-mail = an email.",
+					"id": "l_technologie_internet_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « password »?",
+					"choices": [
+						"le mot de passe",
+						"le nom d'utilisateur",
+						"le lien"
+					],
+					"answer": 0,
+					"explanation": "Le mot de passe = password.",
+					"id": "l_technologie_internet_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai oublié mon ___.",
+					"translation": "I forgot my password.",
+					"answer": [
+						"mot de passe"
+					],
+					"explanation": "Le mot de passe = password.",
+					"id": "l_technologie_internet_5"
+				}
+			]
+		},
+		{
+			"id": "social",
+			"title": "Social media",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « les réseaux sociaux »?",
+					"choices": [
+						"social media",
+						"the internet",
+						"notifications"
+					],
+					"answer": 0,
+					"explanation": "Les réseaux sociaux = social media.",
+					"id": "l_technologie_social_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je publie une ___ sur les réseaux sociaux.",
+					"translation": "I post a photo on social media.",
+					"answer": [
+						"photo"
+					],
+					"explanation": "Une photo = a photo.",
+					"id": "l_technologie_social_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: to download.",
+					"answer": [
+						"télécharger"
+					],
+					"explanation": "Télécharger = to download.",
+					"id": "l_technologie_social_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « to share »?",
+					"choices": [
+						"partager",
+						"aimer",
+						"suivre"
+					],
+					"answer": 0,
+					"explanation": "Partager = to share.",
+					"id": "l_technologie_social_4"
+				}
+			]
+		}
+	]
+}

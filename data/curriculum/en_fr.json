@@ -633,6 +633,57 @@
 					"sheet": "lesson_en_fr_l_sante.json"
 				}
 			]
+		},
+		{
+			"id": "u19_meteo",
+			"title": "Weather",
+			"description": "Weather conditions, seasons, forecasts, and useful items.",
+			"lessons": [
+				{
+					"id": "l_meteo",
+					"title": "Weather and Seasons",
+					"course": "Vocabulaire/Meteo/La_Meteo.txt",
+					"exercises": "Vocabulaire/Meteo/La_Meteo.json",
+					"prerequisites": [
+						"l_sante"
+					],
+					"sheet": "lesson_en_fr_l_meteo.json"
+				}
+			]
+		},
+		{
+			"id": "u20_loisirs",
+			"title": "Hobbies and Leisure",
+			"description": "Sports, arts, culture, games, and outdoor activities.",
+			"lessons": [
+				{
+					"id": "l_loisirs",
+					"title": "Hobbies and Leisure",
+					"course": "Vocabulaire/Loisirs/Les_Loisirs.txt",
+					"exercises": "Vocabulaire/Loisirs/Les_Loisirs.json",
+					"prerequisites": [
+						"l_meteo"
+					],
+					"sheet": "lesson_en_fr_l_loisirs.json"
+				}
+			]
+		},
+		{
+			"id": "u21_technologie",
+			"title": "Technology",
+			"description": "Devices, the internet, social media, and common digital actions.",
+			"lessons": [
+				{
+					"id": "l_technologie",
+					"title": "Technology and the Internet",
+					"course": "Vocabulaire/Technologie/La_Technologie.txt",
+					"exercises": "Vocabulaire/Technologie/La_Technologie.json",
+					"prerequisites": [
+						"l_loisirs"
+					],
+					"sheet": "lesson_en_fr_l_technologie.json"
+				}
+			]
 		}
 	]
 }

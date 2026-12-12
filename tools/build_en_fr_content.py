@@ -26,11 +26,13 @@ try:
     from en_fr_phase4_lessons import EXTRA_LESSONS as EXTRA_LESSONS_2
     from en_fr_phase5_lessons import EXTRA_LESSONS as EXTRA_LESSONS_3
     from en_fr_phase6_lessons import EXTRA_LESSONS as EXTRA_LESSONS_4
+    from en_fr_phase7_lessons import EXTRA_LESSONS as EXTRA_LESSONS_5
 except ModuleNotFoundError:  # when run as ``python -m tools.build_en_fr_content``
     from tools.en_fr_phase3_lessons import EXTRA_LESSONS
     from tools.en_fr_phase4_lessons import EXTRA_LESSONS as EXTRA_LESSONS_2
     from tools.en_fr_phase5_lessons import EXTRA_LESSONS as EXTRA_LESSONS_3
     from tools.en_fr_phase6_lessons import EXTRA_LESSONS as EXTRA_LESSONS_4
+    from tools.en_fr_phase7_lessons import EXTRA_LESSONS as EXTRA_LESSONS_5
 
 ROOT = Path(__file__).resolve().parents[1]
 COURSES_DIR = ROOT / "data" / "cours" / "en_fr"
@@ -1423,7 +1425,7 @@ LESSONS = [
             ("don't get up! (tu)", "Ne te lève pas !"),
         ],
     },
-] + EXTRA_LESSONS + EXTRA_LESSONS_2 + EXTRA_LESSONS_3 + EXTRA_LESSONS_4
+] + EXTRA_LESSONS + EXTRA_LESSONS_2 + EXTRA_LESSONS_3 + EXTRA_LESSONS_4 + EXTRA_LESSONS_5
 
 
 UNITS = [
@@ -1608,6 +1610,30 @@ UNITS = [
         "description": "Body parts, symptoms, doctor visits, pharmacy vocabulary, and emergencies.",
         "lessons": [
             "l_sante",
+        ],
+    },
+    {
+        "id": "u19_meteo",
+        "title": "Weather",
+        "description": "Weather conditions, seasons, forecasts, and useful items.",
+        "lessons": [
+            "l_meteo",
+        ],
+    },
+    {
+        "id": "u20_loisirs",
+        "title": "Hobbies and Leisure",
+        "description": "Sports, arts, culture, games, and outdoor activities.",
+        "lessons": [
+            "l_loisirs",
+        ],
+    },
+    {
+        "id": "u21_technologie",
+        "title": "Technology",
+        "description": "Devices, the internet, social media, and common digital actions.",
+        "lessons": [
+            "l_technologie",
         ],
     },
 ]

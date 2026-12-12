@@ -1,0 +1,164 @@
+{
+	"schema": 1,
+	"lesson": "l_loisirs",
+	"title": "Hobbies and Leisure",
+	"subtopics": [
+		{
+			"id": "sports",
+			"title": "Sports",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « le football »?",
+					"choices": [
+						"soccer",
+						"tennis",
+						"basketball"
+					],
+					"answer": 0,
+					"explanation": "Le football = soccer.",
+					"id": "l_loisirs_sports_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je joue ___ tennis.",
+					"translation": "I play tennis.",
+					"answer": [
+						"au"
+					],
+					"explanation": "Jouer au tennis = to play tennis.",
+					"id": "l_loisirs_sports_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: swimming.",
+					"answer": [
+						"la natation"
+					],
+					"explanation": "La natation = swimming.",
+					"id": "l_loisirs_sports_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « to run »?",
+					"choices": [
+						"courir",
+						"nager",
+						"danser"
+					],
+					"answer": 0,
+					"explanation": "Courir = to run.",
+					"id": "l_loisirs_sports_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle fait ___ vélo.",
+					"translation": "She rides a bike.",
+					"answer": [
+						"du"
+					],
+					"explanation": "Faire du vélo = to ride a bike.",
+					"id": "l_loisirs_sports_5"
+				}
+			]
+		},
+		{
+			"id": "arts",
+			"title": "Arts and culture",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « la lecture »?",
+					"choices": [
+						"reading",
+						"painting",
+						"music"
+					],
+					"answer": 0,
+					"explanation": "La lecture = reading.",
+					"id": "l_loisirs_arts_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'aime ___ de la guitare.",
+					"translation": "I like playing guitar.",
+					"answer": [
+						"jouer"
+					],
+					"explanation": "Jouer de la guitare = to play guitar.",
+					"id": "l_loisirs_arts_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: painting.",
+					"answer": [
+						"la peinture"
+					],
+					"explanation": "La peinture = painting.",
+					"id": "l_loisirs_arts_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « movie theater »?",
+					"choices": [
+						"le cinéma",
+						"le musée",
+						"le théâtre"
+					],
+					"answer": 0,
+					"explanation": "Le cinéma = movie theater.",
+					"id": "l_loisirs_arts_4"
+				}
+			]
+		},
+		{
+			"id": "leisure",
+			"title": "Other leisure activities",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « le jeu »?",
+					"choices": [
+						"game",
+						"park",
+						"garden"
+					],
+					"answer": 0,
+					"explanation": "Le jeu = game.",
+					"id": "l_loisirs_leisure_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous allons ___ la plage.",
+					"translation": "We go to the beach.",
+					"answer": [
+						"à"
+					],
+					"explanation": "Aller à la plage = to go to the beach.",
+					"id": "l_loisirs_leisure_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: hiking.",
+					"answer": [
+						"la randonnée"
+					],
+					"explanation": "La randonnée = hiking.",
+					"id": "l_loisirs_leisure_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « to collect »?",
+					"choices": [
+						"collectionner",
+						"cuisiner",
+						"dessiner"
+					],
+					"answer": 0,
+					"explanation": "Collectionner = to collect.",
+					"id": "l_loisirs_leisure_4"
+				}
+			]
+		}
+	]
+}

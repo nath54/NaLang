@@ -1,0 +1,164 @@
+{
+	"schema": 1,
+	"lesson": "l_meteo",
+	"title": "Weather and Seasons",
+	"subtopics": [
+		{
+			"id": "weather",
+			"title": "Weather",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « le temps »?",
+					"choices": [
+						"weather",
+						"time",
+						"season"
+					],
+					"answer": 0,
+					"explanation": "Le temps = weather (or time, depending on context).",
+					"id": "l_meteo_weather_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il ___ beau aujourd'hui.",
+					"translation": "The weather is nice today.",
+					"answer": [
+						"fait"
+					],
+					"explanation": "Il fait beau = the weather is nice.",
+					"id": "l_meteo_weather_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: It is raining.",
+					"answer": [
+						"Il pleut"
+					],
+					"explanation": "Il pleut = it is raining.",
+					"id": "l_meteo_weather_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « It is snowing »?",
+					"choices": [
+						"Il neige",
+						"Il pleut",
+						"Il y a du vent"
+					],
+					"answer": 0,
+					"explanation": "Il neige = it is snowing.",
+					"id": "l_meteo_weather_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il fait ___ degrés.",
+					"translation": "It is twenty degrees.",
+					"answer": [
+						"vingt"
+					],
+					"explanation": "Vingt = twenty.",
+					"id": "l_meteo_weather_5"
+				}
+			]
+		},
+		{
+			"id": "seasons",
+			"title": "Seasons",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is « l'été »?",
+					"choices": [
+						"summer",
+						"winter",
+						"spring"
+					],
+					"answer": 0,
+					"explanation": "L'été = summer.",
+					"id": "l_meteo_seasons_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "En ___, il fait froid.",
+					"translation": "In winter, it is cold.",
+					"answer": [
+						"hiver"
+					],
+					"explanation": "L'hiver = winter.",
+					"id": "l_meteo_seasons_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: spring.",
+					"answer": [
+						"le printemps"
+					],
+					"explanation": "Le printemps = spring.",
+					"id": "l_meteo_seasons_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which season comes after summer?",
+					"choices": [
+						"l'automne",
+						"l'hiver",
+						"le printemps"
+					],
+					"answer": 0,
+					"explanation": "Autumn follows summer.",
+					"id": "l_meteo_seasons_4"
+				}
+			]
+		},
+		{
+			"id": "forecast",
+			"title": "Forecasts",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « la prévision » mean?",
+					"choices": [
+						"forecast",
+						"temperature",
+						"storm"
+					],
+					"answer": 0,
+					"explanation": "La prévision = forecast.",
+					"id": "l_meteo_forecast_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Demain, il y aura du ___.",
+					"translation": "Tomorrow, there will be sun.",
+					"answer": [
+						"soleil"
+					],
+					"explanation": "Du soleil = some sun.",
+					"id": "l_meteo_forecast_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: It is windy.",
+					"answer": [
+						"Il y a du vent"
+					],
+					"explanation": "Il y a du vent = it is windy.",
+					"id": "l_meteo_forecast_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « cloudy »?",
+					"choices": [
+						"nuageux",
+						"ensoleillé",
+						"pluvieux"
+					],
+					"answer": 0,
+					"explanation": "Nuageux = cloudy.",
+					"id": "l_meteo_forecast_4"
+				}
+			]
+		}
+	]
+}
