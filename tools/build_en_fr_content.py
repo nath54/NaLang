@@ -29,6 +29,7 @@ try:
     from en_fr_phase7_lessons import EXTRA_LESSONS as EXTRA_LESSONS_5
     from en_fr_phase8_lessons import EXTRA_LESSONS as EXTRA_LESSONS_6
     from en_fr_phase9_lessons import EXTRA_LESSONS as EXTRA_LESSONS_7
+    from en_fr_phase10_lessons import EXTRA_LESSONS as EXTRA_LESSONS_8
 except ModuleNotFoundError:  # when run as ``python -m tools.build_en_fr_content``
     from tools.en_fr_phase3_lessons import EXTRA_LESSONS
     from tools.en_fr_phase4_lessons import EXTRA_LESSONS as EXTRA_LESSONS_2
@@ -37,6 +38,7 @@ except ModuleNotFoundError:  # when run as ``python -m tools.build_en_fr_content
     from tools.en_fr_phase7_lessons import EXTRA_LESSONS as EXTRA_LESSONS_5
     from tools.en_fr_phase8_lessons import EXTRA_LESSONS as EXTRA_LESSONS_6
     from tools.en_fr_phase9_lessons import EXTRA_LESSONS as EXTRA_LESSONS_7
+    from tools.en_fr_phase10_lessons import EXTRA_LESSONS as EXTRA_LESSONS_8
 
 ROOT = Path(__file__).resolve().parents[1]
 COURSES_DIR = ROOT / "data" / "cours" / "en_fr"
@@ -1429,7 +1431,7 @@ LESSONS = [
             ("don't get up! (tu)", "Ne te lève pas !"),
         ],
     },
-] + EXTRA_LESSONS + EXTRA_LESSONS_2 + EXTRA_LESSONS_3 + EXTRA_LESSONS_4 + EXTRA_LESSONS_5 + EXTRA_LESSONS_6 + EXTRA_LESSONS_7
+] + EXTRA_LESSONS + EXTRA_LESSONS_2 + EXTRA_LESSONS_3 + EXTRA_LESSONS_4 + EXTRA_LESSONS_5 + EXTRA_LESSONS_6 + EXTRA_LESSONS_7 + EXTRA_LESSONS_8
 
 
 UNITS = [
@@ -1703,6 +1705,22 @@ UNITS = [
         "lessons": [
             "l_duree_temps",
             "l_pays_villes",
+        ],
+    },
+    {
+        "id": "u30_conditionnel_passe",
+        "title": "The Past Conditional",
+        "description": "Unreal past actions, regrets, reproaches, and past suppositions.",
+        "lessons": [
+            "l_conditionnel_passe",
+        ],
+    },
+    {
+        "id": "u31_participe_passe",
+        "title": "The Past Participle",
+        "description": "Regular and irregular past participles, agreement, and usage.",
+        "lessons": [
+            "l_participe_passe",
         ],
     },
 ]

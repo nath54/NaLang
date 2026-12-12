@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_participe_passe",
+	"title": "The Past Participle",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What is the past participle of « parler »?",
+					"choices": [
+						"parlé",
+						"parli",
+						"parlu"
+					],
+					"answer": 0,
+					"explanation": "-er verbs form -é.",
+					"id": "l_participe_passe_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "finir → ___",
+					"translation": "finir → fini.",
+					"answer": [
+						"fini"
+					],
+					"explanation": "-ir verbs form -i.",
+					"id": "l_participe_passe_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: sold (past participle of vendre).",
+					"answer": [
+						"vendu"
+					],
+					"explanation": "-re verbs often form -u.",
+					"id": "l_participe_passe_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "What is the past participle of « prendre »?",
+					"choices": [
+						"pris",
+						"prendu",
+						"préndé"
+					],
+					"answer": 0,
+					"explanation": "Prendre → pris.",
+					"id": "l_participe_passe_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "avoir → ___",
+					"translation": "avoir → eu.",
+					"answer": [
+						"eu"
+					],
+					"explanation": "Avoir → eu.",
+					"id": "l_participe_passe_formation_5"
+				}
+			]
+		},
+		{
+			"id": "agreement",
+			"title": "Agreement",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "With être, the past participle agrees with...",
+					"choices": [
+						"the subject",
+						"the direct object",
+						"the verb"
+					],
+					"answer": 0,
+					"explanation": "With être, it agrees with the subject.",
+					"id": "l_participe_passe_agreement_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle est ___.",
+					"translation": "She has left.",
+					"answer": [
+						"partie"
+					],
+					"explanation": "The participle agrees with the feminine subject.",
+					"id": "l_participe_passe_agreement_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: The letters are written.",
+					"answer": [
+						"Les lettres sont écrites"
+					],
+					"explanation": "The participle agrees with the feminine plural subject.",
+					"id": "l_participe_passe_agreement_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "With avoir, the past participle agrees with...",
+					"choices": [
+						"the preceding direct object",
+						"the subject",
+						"the indirect object"
+					],
+					"answer": 0,
+					"explanation": "With avoir, it agrees with a preceding direct object.",
+					"id": "l_participe_passe_agreement_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Les fleurs que j'ai ___.",
+					"translation": "The flowers that I bought.",
+					"answer": [
+						"achetées"
+					],
+					"explanation": "The preceding direct object fleurs is feminine plural.",
+					"id": "l_participe_passe_agreement_5"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which tense uses the past participle?",
+					"choices": [
+						"passé composé",
+						"futur simple",
+						"présent"
+					],
+					"answer": 0,
+					"explanation": "The passé composé uses the past participle.",
+					"id": "l_participe_passe_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai ___ le livre.",
+					"translation": "I have read the book.",
+					"answer": [
+						"lu"
+					],
+					"explanation": "Lire → lu.",
+					"id": "l_participe_passe_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: The house was built in 1900.",
+					"answer": [
+						"La maison a été construite en 1900"
+					],
+					"explanation": "Passive voice uses été + past participle.",
+					"id": "l_participe_passe_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence uses the past participle as an adjective?",
+					"choices": [
+						"La porte est fermée.",
+						"La porte ferme.",
+						"La porte fermera."
+					],
+					"answer": 0,
+					"explanation": "Fermée functions as an adjective.",
+					"id": "l_participe_passe_usage_4"
+				}
+			]
+		}
+	]
+}

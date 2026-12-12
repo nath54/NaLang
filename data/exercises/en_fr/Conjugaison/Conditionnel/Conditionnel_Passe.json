@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_conditionnel_passe",
+	"title": "The Past Conditional",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "How is the conditionnel passé formed?",
+					"choices": [
+						"conditionnel présent of avoir/être + past participle",
+						"futur simple of avoir/être + past participle",
+						"imparfait of avoir/être + past participle"
+					],
+					"answer": 0,
+					"explanation": "Conditionnel passé = conditionnel présent auxiliary + past participle.",
+					"id": "l_conditionnel_passe_formation_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'___ fini.",
+					"translation": "I would have finished.",
+					"answer": [
+						"aurais"
+					],
+					"explanation": "Avoir in the conditionnel présent: j'aurais.",
+					"id": "l_conditionnel_passe_formation_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: She would have left.",
+					"answer": [
+						"Elle serait partie"
+					],
+					"explanation": "Partir uses être: elle serait partie.",
+					"id": "l_conditionnel_passe_formation_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which auxiliary does « aller » use in the conditionnel passé?",
+					"choices": [
+						"être",
+						"avoir",
+						"faire"
+					],
+					"answer": 0,
+					"explanation": "Aller uses être in compound tenses.",
+					"id": "l_conditionnel_passe_formation_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous ___ arrivés plus tôt.",
+					"translation": "We would have arrived earlier.",
+					"answer": [
+						"serions"
+					],
+					"explanation": "Être in the conditionnel présent: nous serions.",
+					"id": "l_conditionnel_passe_formation_5"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does the conditionnel passé express?",
+					"choices": [
+						"An unreal or hypothetical past action",
+						"A future plan",
+						"A habitual action"
+					],
+					"answer": 0,
+					"explanation": "It describes what would have happened.",
+					"id": "l_conditionnel_passe_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Si j'avais su, je ___ venu.",
+					"translation": "If I had known, I would have come.",
+					"answer": [
+						"serais"
+					],
+					"explanation": "Venir uses être: je serais venu.",
+					"id": "l_conditionnel_passe_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I would have helped you.",
+					"answer": [
+						"Je t'aurais aidé"
+					],
+					"explanation": "Avoir in the conditionnel présent: j'aurais.",
+					"id": "l_conditionnel_passe_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence expresses regret?",
+					"choices": [
+						"J'aurais dû étudier.",
+						"J'étudie.",
+						"J'étudierai."
+					],
+					"answer": 0,
+					"explanation": "J'aurais dû = I should have.",
+					"id": "l_conditionnel_passe_usage_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle ___ pu venir.",
+					"translation": "She could have come.",
+					"answer": [
+						"aurait"
+					],
+					"explanation": "Avoir in the conditionnel présent: elle aurait.",
+					"id": "l_conditionnel_passe_usage_5"
+				}
+			]
+		},
+		{
+			"id": "contrast",
+			"title": "Conditionnel présent vs passé",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which form refers to the past?",
+					"choices": [
+						"conditionnel passé",
+						"conditionnel présent",
+						"Both refer to the past"
+					],
+					"answer": 0,
+					"explanation": "The conditionnel passé refers to a hypothetical past.",
+					"id": "l_conditionnel_passe_contrast_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ venir demain.",
+					"translation": "I could come tomorrow.",
+					"answer": [
+						"pourrais"
+					],
+					"explanation": "Conditionnel présent: je pourrais.",
+					"id": "l_conditionnel_passe_contrast_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I would have liked to come.",
+					"answer": [
+						"J'aurais aimé venir"
+					],
+					"explanation": "Aimer in the conditionnel passé: j'aurais aimé.",
+					"id": "l_conditionnel_passe_contrast_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence uses the conditionnel passé?",
+					"choices": [
+						"Ils auraient gagné.",
+						"Ils gagneraient.",
+						"Ils ont gagné."
+					],
+					"answer": 0,
+					"explanation": "Auraient gagné is the conditionnel passé.",
+					"id": "l_conditionnel_passe_contrast_4"
+				}
+			]
+		}
+	]
+}

@@ -830,6 +830,40 @@
 					"sheet": "lesson_en_fr_l_pays_villes.json"
 				}
 			]
+		},
+		{
+			"id": "u30_conditionnel_passe",
+			"title": "The Past Conditional",
+			"description": "Unreal past actions, regrets, reproaches, and past suppositions.",
+			"lessons": [
+				{
+					"id": "l_conditionnel_passe",
+					"title": "The Past Conditional",
+					"course": "Conjugaison/Conditionnel/Conditionnel_Passe.txt",
+					"exercises": "Conjugaison/Conditionnel/Conditionnel_Passe.json",
+					"prerequisites": [
+						"l_pays_villes"
+					],
+					"sheet": "lesson_en_fr_l_conditionnel_passe.json"
+				}
+			]
+		},
+		{
+			"id": "u31_participe_passe",
+			"title": "The Past Participle",
+			"description": "Regular and irregular past participles, agreement, and usage.",
+			"lessons": [
+				{
+					"id": "l_participe_passe",
+					"title": "The Past Participle",
+					"course": "Conjugaison/Formes/Participe_Passe.txt",
+					"exercises": "Conjugaison/Formes/Participe_Passe.json",
+					"prerequisites": [
+						"l_conditionnel_passe"
+					],
+					"sheet": "lesson_en_fr_l_participe_passe.json"
+				}
+			]
 		}
 	]
 }
