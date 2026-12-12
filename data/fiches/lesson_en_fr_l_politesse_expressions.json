@@ -1,0 +1,434 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_politesse_expressions",
+	"name": {
+		"en": "Politeness and Everyday Expressions",
+		"fr": "La politesse et les expressions courantes"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_politesse_expressions",
+	"curriculum": "en_fr",
+	"elements": {
+		"f294c8ca01a955b985538687fb3b49ed": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"please"
+			],
+			"fr": [
+				"s'il vous plaît"
+			]
+		},
+		"986e0a712b735580a3277ee7e4454303": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"thank you"
+			],
+			"fr": [
+				"merci"
+			]
+		},
+		"aa353388972955f88ca175aa7dd02bd4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"thank you very much"
+			],
+			"fr": [
+				"merci beaucoup"
+			]
+		},
+		"a6605f65d398583bab6a5ffbcc9b0670": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you're welcome"
+			],
+			"fr": [
+				"de rien"
+			]
+		},
+		"16690a5ebb785292ba1e2a0dea956033": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"excuse me"
+			],
+			"fr": [
+				"excusez-moi"
+			]
+		},
+		"c6082df86d3358f6a1050ea60f24e206": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"sorry"
+			],
+			"fr": [
+				"pardon"
+			]
+		},
+		"957e871e8eaa52a99c3cb25911e916a0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"hello"
+			],
+			"fr": [
+				"bonjour"
+			]
+		},
+		"1ee79e1f6ce65d9d99c7b4c4e1bf1164": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"good evening"
+			],
+			"fr": [
+				"bonsoir"
+			]
+		},
+		"998de73f71825d73bafafb0d3dab336b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"goodbye"
+			],
+			"fr": [
+				"au revoir"
+			]
+		},
+		"cc2f511849855971ac0f344e21ee2772": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"good night"
+			],
+			"fr": [
+				"bonne nuit"
+			]
+		},
+		"e23852227e6650dabfa380eaf6719f48": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"How are you?"
+			],
+			"fr": [
+				"Ça va ?"
+			]
+		},
+		"23b1cf7a600f5992bf035a365dd4ee79": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I'm fine, thank you"
+			],
+			"fr": [
+				"Ça va, merci"
+			]
+		},
+		"caced4feff8e5d08b05e7ac4f1e36887": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"of course"
+			],
+			"fr": [
+				"bien sûr"
+			]
+		},
+		"35845ade98355fc1b65760af333d7468": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"no problem"
+			],
+			"fr": [
+				"pas de problème"
+			]
+		},
+		"89b6d8fb652c5321a73ee223fb0b821f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"too bad"
+			],
+			"fr": [
+				"tant pis"
+			]
+		},
+		"9b744a46f73e576283089d90b85f9917": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"so much the better"
+			],
+			"fr": [
+				"tant mieux"
+			]
+		},
+		"68a992f3f1d759efbbe2e5ea28ebcd1c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"indeed"
+			],
+			"fr": [
+				"en effet"
+			]
+		},
+		"1b1508d7144a514c905d22df00ace34e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that works"
+			],
+			"fr": [
+				"ça marche"
+			]
+		},
+		"b19b87b1be56563aae5b33ff04d00171": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"okay"
+			],
+			"fr": [
+				"d'accord"
+			]
+		},
+		"65304af2385159869684b58bd6755bf2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Could you...?"
+			],
+			"fr": [
+				"Pourriez-vous... ?"
+			]
+		},
+		"9686bd7c01135527945ccf33eba2b090": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Would you like...?"
+			],
+			"fr": [
+				"Voudriez-vous... ?"
+			]
+		},
+		"c146df18b54f55958e64285c1a2f0248": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I would like..."
+			],
+			"fr": [
+				"Je voudrais..."
+			]
+		},
+		"ae52cdb63f515b359f1f596dbeb4832e": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Can you help me?"
+			],
+			"fr": [
+				"Pouvez-vous m'aider ?"
+			]
+		},
+		"d7c09432183a56a081431201b64519bb": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Excuse me, where is the station?"
+			],
+			"fr": [
+				"Excusez-moi, où est la gare ?"
+			]
+		},
+		"896f2b40e2635595b11d98059f09aa30": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"A coffee, please"
+			],
+			"fr": [
+				"Un café, s'il vous plaît"
+			]
+		},
+		"15ed07b4e5925d64a6bc2692ec902f84": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Thank you for your help"
+			],
+			"fr": [
+				"Merci pour votre aide"
+			]
+		},
+		"b868b03f38c85a9e802d000ba35f1e6f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am sorry"
+			],
+			"fr": [
+				"Je suis désolé"
+			]
+		},
+		"96b93a167a9755e6be3b52f7eb4c6d90": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Don't worry"
+			],
+			"fr": [
+				"Ne vous inquiétez pas"
+			]
+		},
+		"468a9cac084054ba9128785f50d8621a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"See you soon"
+			],
+			"fr": [
+				"À bientôt"
+			]
+		},
+		"d6a45371e4a85f82b7e791d867667da7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"See you tomorrow"
+			],
+			"fr": [
+				"À demain"
+			]
+		},
+		"5c5afc02710f562f8a0c158e79279bc4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Welcome!"
+			],
+			"fr": [
+				"Bienvenue !"
+			]
+		},
+		"3b3e5a4ad2f55a6ca5a0d0197b3e3e34": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Nice to meet you"
+			],
+			"fr": [
+				"Enchanté"
+			]
+		},
+		"9b3f435d6869590d9c667ffa60c45744": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Have a good day!"
+			],
+			"fr": [
+				"Bonne journée !"
+			]
+		},
+		"9c2391e95c9d588bbcb591b2fa8dce1a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Good luck!"
+			],
+			"fr": [
+				"Bonne chance !"
+			]
+		},
+		"f3a02edd7eaf525b9ab4e2f9383529c6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Congratulations!"
+			],
+			"fr": [
+				"Félicitations !"
+			]
+		},
+		"f6fd2d02ee9558698d47f89aabdf4503": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Happy birthday!"
+			],
+			"fr": [
+				"Joyeux anniversaire !"
+			]
+		},
+		"2c625baa69f953019a537c57c2935f18": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Happy New Year!"
+			],
+			"fr": [
+				"Bonne année !"
+			]
+		},
+		"c8ff3f9b042b59a198eadf38984c9084": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Merry Christmas!"
+			],
+			"fr": [
+				"Joyeux Noël !"
+			]
+		}
+	}
+}

@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_pays_villes",
+	"title": "Countries, Cities, and Prepositions",
+	"subtopics": [
+		{
+			"id": "countries",
+			"title": "Countries",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which preposition is used with feminine countries?",
+					"choices": [
+						"en",
+						"au",
+						"aux"
+					],
+					"answer": 0,
+					"explanation": "Feminine countries use en.",
+					"id": "l_pays_villes_countries_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je vais ___ France.",
+					"translation": "I am going to France.",
+					"answer": [
+						"en"
+					],
+					"explanation": "La France is feminine: en France.",
+					"id": "l_pays_villes_countries_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: to Canada.",
+					"answer": [
+						"au Canada"
+					],
+					"explanation": "Le Canada is masculine: au Canada.",
+					"id": "l_pays_villes_countries_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which preposition is used with masculine countries?",
+					"choices": [
+						"au",
+						"en",
+						"à"
+					],
+					"answer": 0,
+					"explanation": "Masculine countries use au.",
+					"id": "l_pays_villes_countries_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle habite ___ États-Unis.",
+					"translation": "She lives in the United States.",
+					"answer": [
+						"aux"
+					],
+					"explanation": "Les États-Unis is plural: aux États-Unis.",
+					"id": "l_pays_villes_countries_5"
+				}
+			]
+		},
+		{
+			"id": "cities",
+			"title": "Cities",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which preposition is used with cities?",
+					"choices": [
+						"à",
+						"en",
+						"au"
+					],
+					"answer": 0,
+					"explanation": "Cities use à.",
+					"id": "l_pays_villes_cities_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je vais ___ Paris.",
+					"translation": "I am going to Paris.",
+					"answer": [
+						"à"
+					],
+					"explanation": "Paris is a city: à Paris.",
+					"id": "l_pays_villes_cities_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: in Lyon.",
+					"answer": [
+						"à Lyon"
+					],
+					"explanation": "Cities use à.",
+					"id": "l_pays_villes_cities_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is correct?",
+					"choices": [
+						"à Marseille",
+						"en Marseille",
+						"au Marseille"
+					],
+					"answer": 0,
+					"explanation": "Cities use à.",
+					"id": "l_pays_villes_cities_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous sommes ___ Bordeaux.",
+					"translation": "We are in Bordeaux.",
+					"answer": [
+						"à"
+					],
+					"explanation": "Bordeaux is a city: à Bordeaux.",
+					"id": "l_pays_villes_cities_5"
+				}
+			]
+		},
+		{
+			"id": "origin",
+			"title": "Origin",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which preposition means « from » for feminine countries?",
+					"choices": [
+						"de",
+						"du",
+						"des"
+					],
+					"answer": 0,
+					"explanation": "Feminine countries use de/d'.",
+					"id": "l_pays_villes_origin_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il vient ___ Italie.",
+					"translation": "He comes from Italy.",
+					"answer": [
+						"d'"
+					],
+					"explanation": "Italie starts with a vowel: d'Italie.",
+					"id": "l_pays_villes_origin_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: from Canada.",
+					"answer": [
+						"du Canada"
+					],
+					"explanation": "Masculine countries use du.",
+					"id": "l_pays_villes_origin_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which is correct for « from the United States »?",
+					"choices": [
+						"des États-Unis",
+						"du États-Unis",
+						"de États-Unis"
+					],
+					"answer": 0,
+					"explanation": "Plural countries use des.",
+					"id": "l_pays_villes_origin_4"
+				}
+			]
+		}
+	]
+}

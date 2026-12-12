@@ -1,0 +1,423 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_duree_temps",
+	"name": {
+		"en": "Duration and Time Prepositions",
+		"fr": "La durée et les prépositions de temps"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_duree_temps",
+	"curriculum": "en_fr",
+	"elements": {
+		"a37929c13a4f5668927f0c6734b84235": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"since"
+			],
+			"fr": [
+				"depuis"
+			]
+		},
+		"295c2a13df325b7686dfe79e3698897f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"for five years"
+			],
+			"fr": [
+				"depuis cinq ans"
+			]
+		},
+		"47c67138c60b50adafa074e0c16786b7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"during"
+			],
+			"fr": [
+				"pendant"
+			]
+		},
+		"8d4b2d30d2d9560c97f9f8461669a037": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"during the holidays"
+			],
+			"fr": [
+				"pendant les vacances"
+			]
+		},
+		"e7a95ca7b2c9507e878f44f49d50cf00": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"ago"
+			],
+			"fr": [
+				"il y a"
+			]
+		},
+		"1623443f0f83523ba6afd69cdee801ad": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"two days ago"
+			],
+			"fr": [
+				"il y a deux jours"
+			]
+		},
+		"ba84f5ac714f548481fe8c3a3b18f9c2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"in two hours"
+			],
+			"fr": [
+				"dans deux heures"
+			]
+		},
+		"05ef7f186c7e5c349510ed759ab673b6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"in ten minutes"
+			],
+			"fr": [
+				"dans dix minutes"
+			]
+		},
+		"b810536d51ac5cbb95779c89cdcd2cd5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"in one hour"
+			],
+			"fr": [
+				"en une heure"
+			]
+		},
+		"df4c63041fa45e579e6a30b84bece59b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"for a week"
+			],
+			"fr": [
+				"pour une semaine"
+			]
+		},
+		"654c3f1f38c25823bff06a9c5b117900": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have lived here for five years"
+			],
+			"fr": [
+				"J'habite ici depuis cinq ans"
+			]
+		},
+		"bdc706b6c9e75c40890d1dfa24a35252": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I worked for two hours"
+			],
+			"fr": [
+				"J'ai travaillé pendant deux heures"
+			]
+		},
+		"76c9cb05014957b2a391d50a7168fa17": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I arrived two days ago"
+			],
+			"fr": [
+				"Je suis arrivé il y a deux jours"
+			]
+		},
+		"12cbe31207f452408b2e06c019149d1a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The movie starts in ten minutes"
+			],
+			"fr": [
+				"Le film commence dans dix minutes"
+			]
+		},
+		"527139955cad5adbae72ca0c81cb6206": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I finished in one hour"
+			],
+			"fr": [
+				"J'ai fini en une heure"
+			]
+		},
+		"5914c819f02c5af8b42027379bc0b237": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am leaving for a week"
+			],
+			"fr": [
+				"Je pars pour une semaine"
+			]
+		},
+		"0d977e713b7a5bc5a135e53c8932246c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"since Monday"
+			],
+			"fr": [
+				"depuis lundi"
+			]
+		},
+		"4760d362163e5c31aa74d603c60b9403": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"during the summer"
+			],
+			"fr": [
+				"pendant l'été"
+			]
+		},
+		"0d18c3c20c13589fac6741c9f5bab868": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a long time ago"
+			],
+			"fr": [
+				"il y a longtemps"
+			]
+		},
+		"fcbadd72d1bb5838997ff682280461c9": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"in a week"
+			],
+			"fr": [
+				"dans une semaine"
+			]
+		},
+		"f3798c67372951ca9875a901ddf50a15": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"in three days"
+			],
+			"fr": [
+				"dans trois jours"
+			]
+		},
+		"5b899d33439353b6b71001fc755950ed": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"for two months"
+			],
+			"fr": [
+				"pendant deux mois"
+			]
+		},
+		"9bb26460203c586c964761b702acd71d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"for life"
+			],
+			"fr": [
+				"pour la vie"
+			]
+		},
+		"0bc6867bfa2c5398aba9a967b207b11a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"from... to..."
+			],
+			"fr": [
+				"de... à..."
+			]
+		},
+		"def3a7d25fb45502ad861bbe25f56a6c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"until"
+			],
+			"fr": [
+				"jusqu'à"
+			]
+		},
+		"2b46aca62af853d6b4a36f7877e1f0f3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"before"
+			],
+			"fr": [
+				"avant"
+			]
+		},
+		"0da80448ff135bc3b72ac566e6e64e33": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"after"
+			],
+			"fr": [
+				"après"
+			]
+		},
+		"31eb5972bd525e66a776efc46668f49a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"already"
+			],
+			"fr": [
+				"déjà"
+			]
+		},
+		"6bcfd25ae2f658a88bfa5d2005881746": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"still"
+			],
+			"fr": [
+				"encore"
+			]
+		},
+		"dcb066e0296e5eff95bac199632a3b87": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"not yet"
+			],
+			"fr": [
+				"pas encore"
+			]
+		},
+		"96cab3bbd6515482826d6b08a808b7f5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"recently"
+			],
+			"fr": [
+				"récemment"
+			]
+		},
+		"c9438cc07b615ac28bd84ac4130ce309": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"soon"
+			],
+			"fr": [
+				"bientôt"
+			]
+		},
+		"288a6a6c790652558ec2b6c3e169fbf2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"now"
+			],
+			"fr": [
+				"maintenant"
+			]
+		},
+		"2ca610d86e8a5306b088245280ebc3b7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"then"
+			],
+			"fr": [
+				"ensuite"
+			]
+		},
+		"1eee049f85d056fea514008d17a75e3c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I work from nine to five"
+			],
+			"fr": [
+				"Je travaille de neuf heures à cinq heures"
+			]
+		},
+		"2aa6818955365f9a837aabf2bf2567f2": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Wait until tomorrow"
+			],
+			"fr": [
+				"Attends jusqu'à demain"
+			]
+		},
+		"9187b06a49ae582e8c3e9491ef0c94a3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He has not arrived yet"
+			],
+			"fr": [
+				"Il n'est pas encore arrivé"
+			]
+		}
+	}
+}

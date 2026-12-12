@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_adjectifs_possessifs_demonstratifs",
+	"title": "Possessive and Demonstrative Adjectives",
+	"subtopics": [
+		{
+			"id": "possessive",
+			"title": "Possessive adjectives",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which possessive adjective goes with « mère »?",
+					"choices": [
+						"ma",
+						"mon",
+						"mes"
+					],
+					"answer": 0,
+					"explanation": "Mère is feminine singular: ma mère.",
+					"id": "l_adjectifs_possessifs_demonstratifs_possessive_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ père est médecin.",
+					"translation": "My father is a doctor.",
+					"answer": [
+						"Mon"
+					],
+					"explanation": "Père is masculine singular: mon père.",
+					"id": "l_adjectifs_possessifs_demonstratifs_possessive_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: my parents.",
+					"answer": [
+						"mes parents"
+					],
+					"explanation": "Parents is plural: mes parents.",
+					"id": "l_adjectifs_possessifs_demonstratifs_possessive_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which form means « their » before a singular feminine noun?",
+					"choices": [
+						"leur",
+						"leurs",
+						"son"
+					],
+					"answer": 0,
+					"explanation": "Leur is used for singular nouns.",
+					"id": "l_adjectifs_possessifs_demonstratifs_possessive_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ enfants jouent dehors.",
+					"translation": "Their children are playing outside.",
+					"answer": [
+						"Leurs"
+					],
+					"explanation": "Enfants is plural: leurs enfants.",
+					"id": "l_adjectifs_possessifs_demonstratifs_possessive_5"
+				}
+			]
+		},
+		{
+			"id": "demonstrative",
+			"title": "Demonstrative adjectives",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which demonstrative adjective goes with « livre »?",
+					"choices": [
+						"ce",
+						"cet",
+						"cette"
+					],
+					"answer": 0,
+					"explanation": "Livre is masculine singular: ce livre.",
+					"id": "l_adjectifs_possessifs_demonstratifs_demonstrative_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ homme est mon voisin.",
+					"translation": "This man is my neighbor.",
+					"answer": [
+						"Cet"
+					],
+					"explanation": "Homme starts with a vowel sound: cet homme.",
+					"id": "l_adjectifs_possessifs_demonstratifs_demonstrative_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: this house.",
+					"answer": [
+						"cette maison"
+					],
+					"explanation": "Maison is feminine: cette maison.",
+					"id": "l_adjectifs_possessifs_demonstratifs_demonstrative_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which form is used before a plural noun?",
+					"choices": [
+						"ces",
+						"ce",
+						"cette"
+					],
+					"answer": 0,
+					"explanation": "Ces is used with plural nouns.",
+					"id": "l_adjectifs_possessifs_demonstratifs_demonstrative_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ chaussures sont belles.",
+					"translation": "These shoes are beautiful.",
+					"answer": [
+						"Ces"
+					],
+					"explanation": "Chaussures is plural: ces chaussures.",
+					"id": "l_adjectifs_possessifs_demonstratifs_demonstrative_5"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Usage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is correct?",
+					"choices": [
+						"mon amie",
+						"ma amie",
+						"mes amie"
+					],
+					"answer": 0,
+					"explanation": "Use mon before a feminine noun starting with a vowel.",
+					"id": "l_adjectifs_possessifs_demonstratifs_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ école est grande.",
+					"translation": "My school is big.",
+					"answer": [
+						"Mon"
+					],
+					"explanation": "École is feminine but starts with a vowel: mon école.",
+					"id": "l_adjectifs_possessifs_demonstratifs_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: their house.",
+					"answer": [
+						"leur maison"
+					],
+					"explanation": "Maison is singular: leur maison.",
+					"id": "l_adjectifs_possessifs_demonstratifs_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which sentence is correct?",
+					"choices": [
+						"Ce journal est intéressant.",
+						"Cet journal est intéressant.",
+						"Cette journal est intéressant."
+					],
+					"answer": 0,
+					"explanation": "Journal is masculine singular: ce journal.",
+					"id": "l_adjectifs_possessifs_demonstratifs_usage_4"
+				}
+			]
+		}
+	]
+}

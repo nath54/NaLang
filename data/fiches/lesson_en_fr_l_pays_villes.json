@@ -1,0 +1,500 @@
+{
+	"schema": 2,
+	"id": "lesson_en_fr_l_pays_villes",
+	"name": {
+		"en": "Countries, Cities, and Prepositions",
+		"fr": "Les pays, les villes et les prépositions"
+	},
+	"langs": [
+		"en",
+		"fr"
+	],
+	"lesson": "l_pays_villes",
+	"curriculum": "en_fr",
+	"elements": {
+		"94d67ed229c4520d84223de16d6098c3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"France"
+			],
+			"fr": [
+				"la France"
+			]
+		},
+		"0aefa0917cd25aaabd26d7ed9d3f3eb3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Canada"
+			],
+			"fr": [
+				"le Canada"
+			]
+		},
+		"33fcc07ec8225646bb47b71708559c3f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Italy"
+			],
+			"fr": [
+				"l'Italie"
+			]
+		},
+		"646c0ed11f2951f79c740ecf6eaa89a4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Spain"
+			],
+			"fr": [
+				"l'Espagne"
+			]
+		},
+		"05e863240bc259f8b88912b2be210d0a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Germany"
+			],
+			"fr": [
+				"l'Allemagne"
+			]
+		},
+		"d44554c53ac05cedb45d70caba0b2487": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"United States"
+			],
+			"fr": [
+				"les États-Unis"
+			]
+		},
+		"58c6f73f09ee520aa0b8d9321d880bb0": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Japan"
+			],
+			"fr": [
+				"le Japon"
+			]
+		},
+		"05189675f7045e55b76cceda1d49bff3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"China"
+			],
+			"fr": [
+				"la Chine"
+			]
+		},
+		"cdff00f9a9e05b4694057796023386c5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Brazil"
+			],
+			"fr": [
+				"le Brésil"
+			]
+		},
+		"b4b802c2abf9564aaf42cbfd3d0f89a4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Mexico"
+			],
+			"fr": [
+				"le Mexique"
+			]
+		},
+		"5854da068353510e8896c087dc184e27": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Paris"
+			],
+			"fr": [
+				"Paris"
+			]
+		},
+		"d9504a36feb75098bbb99ef2f2cd8db4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Lyon"
+			],
+			"fr": [
+				"Lyon"
+			]
+		},
+		"b99b6fa137085ba986d2e86f0e554909": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Marseille"
+			],
+			"fr": [
+				"Marseille"
+			]
+		},
+		"4800e9c7d59751ae972c8833a2c4f3ea": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Bordeaux"
+			],
+			"fr": [
+				"Bordeaux"
+			]
+		},
+		"be5fdf66bcb45f2fac450fa626d9ad42": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to France"
+			],
+			"fr": [
+				"en France"
+			]
+		},
+		"0785c9d2e3cc5d958738400572151568": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to Canada"
+			],
+			"fr": [
+				"au Canada"
+			]
+		},
+		"a4bfe137609e5fc9be5bf53b900b98a5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to the United States"
+			],
+			"fr": [
+				"aux États-Unis"
+			]
+		},
+		"2c2f1aef2e32500a819134e4bd7b1372": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to Paris"
+			],
+			"fr": [
+				"à Paris"
+			]
+		},
+		"37e416ee2fd054c2bfb8414d2fcf84e5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"in Lyon"
+			],
+			"fr": [
+				"à Lyon"
+			]
+		},
+		"363dd949117e5e25b7c1c70f40ca57ab": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"from Italy"
+			],
+			"fr": [
+				"d'Italie"
+			]
+		},
+		"431d88c5a7805c88aec92fdf34ed1ede": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"from Canada"
+			],
+			"fr": [
+				"du Canada"
+			]
+		},
+		"222eceb4893955728a52787ee70cb06c": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"from the United States"
+			],
+			"fr": [
+				"des États-Unis"
+			]
+		},
+		"65b7309e115655dda2e4dd15208b310d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"from Paris"
+			],
+			"fr": [
+				"de Paris"
+			]
+		},
+		"46b7f5cb72755acd9e1b1864c085cd63": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am going to France"
+			],
+			"fr": [
+				"Je vais en France"
+			]
+		},
+		"b815b7c5133b58769db8ba3d6c829622": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She lives in the United States"
+			],
+			"fr": [
+				"Elle habite aux États-Unis"
+			]
+		},
+		"d944641d6e63559cad176c39cbe0920b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am going to Paris"
+			],
+			"fr": [
+				"Je vais à Paris"
+			]
+		},
+		"3a3a6a8482d3516da0f3c5de142fb9b1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We are in Bordeaux"
+			],
+			"fr": [
+				"Nous sommes à Bordeaux"
+			]
+		},
+		"5af064dfd2a454b6b018719daa195815": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He comes from Italy"
+			],
+			"fr": [
+				"Il vient d'Italie"
+			]
+		},
+		"debb9773484b502d8bc9934535da891a": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I come from Canada"
+			],
+			"fr": [
+				"Je viens du Canada"
+			]
+		},
+		"f1e5e2b9b4725da0b2b58bde36727960": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They come from the United States"
+			],
+			"fr": [
+				"Ils viennent des États-Unis"
+			]
+		},
+		"23e58eb962f459b8bfe850ae276d91f4": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I live in France"
+			],
+			"fr": [
+				"J'habite en France"
+			]
+		},
+		"76f6473d0bfa54b7a43e2df66a716f6d": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He works in Canada"
+			],
+			"fr": [
+				"Il travaille au Canada"
+			]
+		},
+		"dde82e9264145284b4c5f31538ab7026": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We are going to Japan"
+			],
+			"fr": [
+				"Nous allons au Japon"
+			]
+		},
+		"b53a87a4f4175a848624bcf12228d793": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is from Spain"
+			],
+			"fr": [
+				"Elle est d'Espagne"
+			]
+		},
+		"1e7356ac259c5a0c9f0c15fab15a672f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am from Paris"
+			],
+			"fr": [
+				"Je suis de Paris"
+			]
+		},
+		"b7160cfe2602593a86afa2269147f367": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"country"
+			],
+			"fr": [
+				"le pays"
+			]
+		},
+		"72566561b928586fa93705eb1a16f4c6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"city"
+			],
+			"fr": [
+				"la ville"
+			]
+		},
+		"e2574c1e645b5d12aa5822967f6bbded": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"capital"
+			],
+			"fr": [
+				"la capitale"
+			]
+		},
+		"eed302fd669c59c5829f26548faae049": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"continent"
+			],
+			"fr": [
+				"le continent"
+			]
+		},
+		"5cafba0a36565ddd827126d1893b8d61": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Europe"
+			],
+			"fr": [
+				"l'Europe"
+			]
+		},
+		"bcb9c1ac564d54beb0efa2b63097da85": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Africa"
+			],
+			"fr": [
+				"l'Afrique"
+			]
+		},
+		"8b37e9fae70150629dde719114768f7b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Asia"
+			],
+			"fr": [
+				"l'Asie"
+			]
+		},
+		"536fe8894bd05299a825505a0c8baf0b": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"North America"
+			],
+			"fr": [
+				"l'Amérique du Nord"
+			]
+		},
+		"57b32f1a88b95c4db68305dad5dcdcde": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"South America"
+			],
+			"fr": [
+				"l'Amérique du Sud"
+			]
+		}
+	}
+}

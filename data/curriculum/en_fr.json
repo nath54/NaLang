@@ -752,6 +752,84 @@
 					"sheet": "lesson_en_fr_l_propositions_relatives.json"
 				}
 			]
+		},
+		{
+			"id": "u26_politesse",
+			"title": "Politeness",
+			"description": "Polite basics, requests, and everyday expressions.",
+			"lessons": [
+				{
+					"id": "l_politesse_expressions",
+					"title": "Politeness and Everyday Expressions",
+					"course": "Vocabulaire/Expressions/Politesse_et_Expressions.txt",
+					"exercises": "Vocabulaire/Expressions/Politesse_et_Expressions.json",
+					"prerequisites": [
+						"l_propositions_relatives"
+					],
+					"sheet": "lesson_en_fr_l_politesse_expressions.json"
+				}
+			]
+		},
+		{
+			"id": "u27_infinitif",
+			"title": "Infinitive Constructions",
+			"description": "Preposition + infinitive, verbal periphrases, and infinitive subjects.",
+			"lessons": [
+				{
+					"id": "l_infinitif",
+					"title": "Infinitive Constructions",
+					"course": "Conjugaison/Formes/Constructions_Infinitives.txt",
+					"exercises": "Conjugaison/Formes/Constructions_Infinitives.json",
+					"prerequisites": [
+						"l_politesse_expressions"
+					],
+					"sheet": "lesson_en_fr_l_infinitif.json"
+				}
+			]
+		},
+		{
+			"id": "u28_determinants",
+			"title": "Determiners",
+			"description": "Possessive and demonstrative adjectives.",
+			"lessons": [
+				{
+					"id": "l_adjectifs_possessifs_demonstratifs",
+					"title": "Possessive and Demonstrative Adjectives",
+					"course": "Grammaire/Adjectifs/Possessifs_Demonstratifs.txt",
+					"exercises": "Grammaire/Adjectifs/Possessifs_Demonstratifs.json",
+					"prerequisites": [
+						"l_infinitif"
+					],
+					"sheet": "lesson_en_fr_l_adjectifs_possessifs_demonstratifs.json"
+				}
+			]
+		},
+		{
+			"id": "u29_temps_lieux",
+			"title": "Time and Places",
+			"description": "Duration and time prepositions, plus prepositions with countries and cities.",
+			"lessons": [
+				{
+					"id": "l_duree_temps",
+					"title": "Duration and Time Prepositions",
+					"course": "Grammaire/Phrases/Duree_et_Temps.txt",
+					"exercises": "Grammaire/Phrases/Duree_et_Temps.json",
+					"prerequisites": [
+						"l_adjectifs_possessifs_demonstratifs"
+					],
+					"sheet": "lesson_en_fr_l_duree_temps.json"
+				},
+				{
+					"id": "l_pays_villes",
+					"title": "Countries, Cities, and Prepositions",
+					"course": "Grammaire/Phrases/Pays_Villes_Prepositions.txt",
+					"exercises": "Grammaire/Phrases/Pays_Villes_Prepositions.json",
+					"prerequisites": [
+						"l_duree_temps"
+					],
+					"sheet": "lesson_en_fr_l_pays_villes.json"
+				}
+			]
 		}
 	]
 }

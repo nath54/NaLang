@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_politesse_expressions",
+	"title": "Politeness and Everyday Expressions",
+	"subtopics": [
+		{
+			"id": "basics",
+			"title": "Polite basics",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « s'il vous plaît » mean?",
+					"choices": [
+						"please",
+						"thank you",
+						"sorry"
+					],
+					"answer": 0,
+					"explanation": "S'il vous plaît = please.",
+					"id": "l_politesse_expressions_basics_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Un café, s'il vous ___.",
+					"translation": "A coffee, please.",
+					"answer": [
+						"plaît"
+					],
+					"explanation": "S'il vous plaît = please.",
+					"id": "l_politesse_expressions_basics_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: Thank you very much.",
+					"answer": [
+						"Merci beaucoup"
+					],
+					"explanation": "Merci beaucoup = thank you very much.",
+					"id": "l_politesse_expressions_basics_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "How do you reply to « merci »?",
+					"choices": [
+						"De rien",
+						"S'il vous plaît",
+						"Pardon"
+					],
+					"answer": 0,
+					"explanation": "De rien = you're welcome.",
+					"id": "l_politesse_expressions_basics_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ -moi, où est la gare ?",
+					"translation": "Excuse me, where is the train station?",
+					"answer": [
+						"Excusez"
+					],
+					"explanation": "Excusez-moi = excuse me (formal).",
+					"id": "l_politesse_expressions_basics_5"
+				}
+			]
+		},
+		{
+			"id": "requests",
+			"title": "Polite requests",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which is the most polite request?",
+					"choices": [
+						"Pourriez-vous m'aider ?",
+						"Pouvez-vous m'aider ?",
+						"Aide-moi !"
+					],
+					"answer": 0,
+					"explanation": "Pourriez-vous is more polite than pouvez-vous.",
+					"id": "l_politesse_expressions_requests_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ -vous m'aider ?",
+					"translation": "Could you help me?",
+					"answer": [
+						"Pourriez"
+					],
+					"explanation": "Pourriez-vous = could you.",
+					"id": "l_politesse_expressions_requests_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I would like...",
+					"answer": [
+						"Je voudrais..."
+					],
+					"explanation": "Je voudrais = I would like.",
+					"id": "l_politesse_expressions_requests_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « Would you like...? »",
+					"choices": [
+						"Voudriez-vous... ?",
+						"Voulez-vous... ?",
+						"Pouvez-vous... ?"
+					],
+					"answer": 0,
+					"explanation": "Voudriez-vous is the polite conditional form.",
+					"id": "l_politesse_expressions_requests_4"
+				}
+			]
+		},
+		{
+			"id": "expressions",
+			"title": "Everyday expressions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « Ça va ? » mean?",
+					"choices": [
+						"How are you?",
+						"Where are you?",
+						"What time is it?"
+					],
+					"answer": 0,
+					"explanation": "Ça va ? = How are you?",
+					"id": "l_politesse_expressions_expressions_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ça ___ , merci.",
+					"translation": "I'm fine, thank you.",
+					"answer": [
+						"va"
+					],
+					"explanation": "Ça va, merci = I'm fine, thank you.",
+					"id": "l_politesse_expressions_expressions_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: Of course.",
+					"answer": [
+						"Bien sûr"
+					],
+					"explanation": "Bien sûr = of course.",
+					"id": "l_politesse_expressions_expressions_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « No problem »?",
+					"choices": [
+						"Pas de problème",
+						"Tant pis",
+						"En effet"
+					],
+					"answer": 0,
+					"explanation": "Pas de problème = no problem.",
+					"id": "l_politesse_expressions_expressions_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "___ pis, on verra demain.",
+					"translation": "Too bad, we'll see tomorrow.",
+					"answer": [
+						"Tant"
+					],
+					"explanation": "Tant pis = too bad.",
+					"id": "l_politesse_expressions_expressions_5"
+				}
+			]
+		}
+	]
+}

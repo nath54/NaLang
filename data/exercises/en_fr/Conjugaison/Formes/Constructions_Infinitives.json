@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_infinitif",
+	"title": "Infinitive Constructions",
+	"subtopics": [
+		{
+			"id": "prepositions",
+			"title": "Preposition + infinitive",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which preposition follows « commencer »?",
+					"choices": [
+						"à",
+						"de",
+						"pour"
+					],
+					"answer": 0,
+					"explanation": "Commencer à + infinitive.",
+					"id": "l_infinitif_prepositions_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je commence ___ apprendre le français.",
+					"translation": "I am starting to learn French.",
+					"answer": [
+						"à"
+					],
+					"explanation": "Commencer à = to start to.",
+					"id": "l_infinitif_prepositions_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: without speaking.",
+					"answer": [
+						"sans parler"
+					],
+					"explanation": "Sans + infinitive.",
+					"id": "l_infinitif_prepositions_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « before leaving »?",
+					"choices": [
+						"avant de partir",
+						"après partir",
+						"pour partir"
+					],
+					"answer": 0,
+					"explanation": "Avant de + infinitive.",
+					"id": "l_infinitif_prepositions_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il est parti ___ dire au revoir.",
+					"translation": "He left without saying goodbye.",
+					"answer": [
+						"sans"
+					],
+					"explanation": "Sans + infinitive = without doing.",
+					"id": "l_infinitif_prepositions_5"
+				}
+			]
+		},
+		{
+			"id": "periphrases",
+			"title": "Verbal periphrases",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "What does « aller + infinitive » express?",
+					"choices": [
+						"near future",
+						"past action",
+						"habitual action"
+					],
+					"answer": 0,
+					"explanation": "Aller + infinitive expresses the near future.",
+					"id": "l_infinitif_periphrases_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je ___ partir.",
+					"translation": "I am going to leave.",
+					"answer": [
+						"vais"
+					],
+					"explanation": "Aller in the present: je vais.",
+					"id": "l_infinitif_periphrases_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I have just arrived.",
+					"answer": [
+						"Je viens d'arriver"
+					],
+					"explanation": "Venir de + infinitive = to have just.",
+					"id": "l_infinitif_periphrases_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « to be in the middle of doing »?",
+					"choices": [
+						"être en train de",
+						"venir de",
+						"aller de"
+					],
+					"answer": 0,
+					"explanation": "Être en train de + infinitive.",
+					"id": "l_infinitif_periphrases_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle est ___ de travailler.",
+					"translation": "She is working right now.",
+					"answer": [
+						"en train"
+					],
+					"explanation": "Être en train de = to be doing right now.",
+					"id": "l_infinitif_periphrases_5"
+				}
+			]
+		},
+		{
+			"id": "usage",
+			"title": "Infinitive as subject or object",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which sentence uses an infinitive as a subject?",
+					"choices": [
+						"Apprendre une langue prend du temps.",
+						"J'apprends une langue.",
+						"Il apprend une langue."
+					],
+					"answer": 0,
+					"explanation": "Apprendre is the subject of the sentence.",
+					"id": "l_infinitif_usage_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il veut ___ médecin.",
+					"translation": "He wants to become a doctor.",
+					"answer": [
+						"devenir"
+					],
+					"explanation": "Vouloir + infinitive.",
+					"id": "l_infinitif_usage_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: I can swim.",
+					"answer": [
+						"Je sais nager"
+					],
+					"explanation": "Savoir + infinitive = to know how to.",
+					"id": "l_infinitif_usage_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which verb means « must » before an infinitive?",
+					"choices": [
+						"devoir",
+						"pouvoir",
+						"vouloir"
+					],
+					"answer": 0,
+					"explanation": "Devoir + infinitive expresses obligation.",
+					"id": "l_infinitif_usage_4"
+				}
+			]
+		}
+	]
+}

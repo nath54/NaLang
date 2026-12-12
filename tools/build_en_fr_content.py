@@ -28,6 +28,7 @@ try:
     from en_fr_phase6_lessons import EXTRA_LESSONS as EXTRA_LESSONS_4
     from en_fr_phase7_lessons import EXTRA_LESSONS as EXTRA_LESSONS_5
     from en_fr_phase8_lessons import EXTRA_LESSONS as EXTRA_LESSONS_6
+    from en_fr_phase9_lessons import EXTRA_LESSONS as EXTRA_LESSONS_7
 except ModuleNotFoundError:  # when run as ``python -m tools.build_en_fr_content``
     from tools.en_fr_phase3_lessons import EXTRA_LESSONS
     from tools.en_fr_phase4_lessons import EXTRA_LESSONS as EXTRA_LESSONS_2
@@ -35,6 +36,7 @@ except ModuleNotFoundError:  # when run as ``python -m tools.build_en_fr_content
     from tools.en_fr_phase6_lessons import EXTRA_LESSONS as EXTRA_LESSONS_4
     from tools.en_fr_phase7_lessons import EXTRA_LESSONS as EXTRA_LESSONS_5
     from tools.en_fr_phase8_lessons import EXTRA_LESSONS as EXTRA_LESSONS_6
+    from tools.en_fr_phase9_lessons import EXTRA_LESSONS as EXTRA_LESSONS_7
 
 ROOT = Path(__file__).resolve().parents[1]
 COURSES_DIR = ROOT / "data" / "cours" / "en_fr"
@@ -1427,7 +1429,7 @@ LESSONS = [
             ("don't get up! (tu)", "Ne te lève pas !"),
         ],
     },
-] + EXTRA_LESSONS + EXTRA_LESSONS_2 + EXTRA_LESSONS_3 + EXTRA_LESSONS_4 + EXTRA_LESSONS_5 + EXTRA_LESSONS_6
+] + EXTRA_LESSONS + EXTRA_LESSONS_2 + EXTRA_LESSONS_3 + EXTRA_LESSONS_4 + EXTRA_LESSONS_5 + EXTRA_LESSONS_6 + EXTRA_LESSONS_7
 
 
 UNITS = [
@@ -1668,6 +1670,39 @@ UNITS = [
         "description": "Qui, que, dont, où, lequel, and ce qui/ce que.",
         "lessons": [
             "l_propositions_relatives",
+        ],
+    },
+    {
+        "id": "u26_politesse",
+        "title": "Politeness",
+        "description": "Polite basics, requests, and everyday expressions.",
+        "lessons": [
+            "l_politesse_expressions",
+        ],
+    },
+    {
+        "id": "u27_infinitif",
+        "title": "Infinitive Constructions",
+        "description": "Preposition + infinitive, verbal periphrases, and infinitive subjects.",
+        "lessons": [
+            "l_infinitif",
+        ],
+    },
+    {
+        "id": "u28_determinants",
+        "title": "Determiners",
+        "description": "Possessive and demonstrative adjectives.",
+        "lessons": [
+            "l_adjectifs_possessifs_demonstratifs",
+        ],
+    },
+    {
+        "id": "u29_temps_lieux",
+        "title": "Time and Places",
+        "description": "Duration and time prepositions, plus prepositions with countries and cities.",
+        "lessons": [
+            "l_duree_temps",
+            "l_pays_villes",
         ],
     },
 ]

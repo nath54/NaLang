@@ -1,0 +1,174 @@
+{
+	"schema": 1,
+	"lesson": "l_duree_temps",
+	"title": "Duration and Time Prepositions",
+	"subtopics": [
+		{
+			"id": "depuis_pendant",
+			"title": "Depuis and pendant",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which preposition is used for an action that started in the past and continues?",
+					"choices": [
+						"depuis",
+						"pendant",
+						"pour"
+					],
+					"answer": 0,
+					"explanation": "Depuis expresses an ongoing duration.",
+					"id": "l_duree_temps_depuis_pendant_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'habite ici ___ cinq ans.",
+					"translation": "I have lived here for five years.",
+					"answer": [
+						"depuis"
+					],
+					"explanation": "Depuis + duration with the present tense.",
+					"id": "l_duree_temps_depuis_pendant_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: during the holidays.",
+					"answer": [
+						"pendant les vacances"
+					],
+					"explanation": "Pendant = during.",
+					"id": "l_duree_temps_depuis_pendant_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « during »?",
+					"choices": [
+						"pendant",
+						"depuis",
+						"dans"
+					],
+					"answer": 0,
+					"explanation": "Pendant = during.",
+					"id": "l_duree_temps_depuis_pendant_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai travaillé ___ deux heures.",
+					"translation": "I worked for two hours.",
+					"answer": [
+						"pendant"
+					],
+					"explanation": "Pendant + completed duration.",
+					"id": "l_duree_temps_depuis_pendant_5"
+				}
+			]
+		},
+		{
+			"id": "il_y_a_dans",
+			"title": "Il y a and dans",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which expression means « ago »?",
+					"choices": [
+						"il y a",
+						"dans",
+						"depuis"
+					],
+					"answer": 0,
+					"explanation": "Il y a = ago.",
+					"id": "l_duree_temps_il_y_a_dans_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je suis arrivé ___ deux jours.",
+					"translation": "I arrived two days ago.",
+					"answer": [
+						"il y a"
+					],
+					"explanation": "Il y a deux jours = two days ago.",
+					"id": "l_duree_temps_il_y_a_dans_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: in two hours.",
+					"answer": [
+						"dans deux heures"
+					],
+					"explanation": "Dans = in (future).",
+					"id": "l_duree_temps_il_y_a_dans_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « in » for future time?",
+					"choices": [
+						"dans",
+						"il y a",
+						"pendant"
+					],
+					"answer": 0,
+					"explanation": "Dans refers to future time.",
+					"id": "l_duree_temps_il_y_a_dans_4"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Le film commence ___ dix minutes.",
+					"translation": "The movie starts in ten minutes.",
+					"answer": [
+						"dans"
+					],
+					"explanation": "Dans dix minutes = in ten minutes.",
+					"id": "l_duree_temps_il_y_a_dans_5"
+				}
+			]
+		},
+		{
+			"id": "en_pour",
+			"title": "En and pour",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Which preposition means « in » for the time needed to complete something?",
+					"choices": [
+						"en",
+						"pour",
+						"pendant"
+					],
+					"answer": 0,
+					"explanation": "En = time needed.",
+					"id": "l_duree_temps_en_pour_1"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai fini ___ une heure.",
+					"translation": "I finished in one hour.",
+					"answer": [
+						"en"
+					],
+					"explanation": "En une heure = in one hour.",
+					"id": "l_duree_temps_en_pour_2"
+				},
+				{
+					"type": "typing",
+					"prompt": "Translate: for a week.",
+					"answer": [
+						"pour une semaine"
+					],
+					"explanation": "Pour = planned duration.",
+					"id": "l_duree_temps_en_pour_3"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Which means « for » with a planned duration?",
+					"choices": [
+						"pour",
+						"en",
+						"depuis"
+					],
+					"answer": 0,
+					"explanation": "Pour = for a planned duration.",
+					"id": "l_duree_temps_en_pour_4"
+				}
+			]
+		}
+	]
+}

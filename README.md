@@ -21,10 +21,11 @@ and tracks per-word knowledge so practice focuses where it matters.
   prepositions/conjunctions, the plus-que-parfait, conditional and subjunctive moods,
   expressions of quantity, idioms/proverbs, liaison and rhythm, adverbs, dates and time,
   the passive voice, indirect speech, the gerund/present participle, indefinite pronouns,
-  the future perfect, the past subjunctive, and relative clauses, plus thematic vocabulary
-  for food, shopping, travel, work, family, health, weather, hobbies, and technology.
-  Every lesson has
-  matching exercises and a lesson sheet.
+  the future perfect, the past subjunctive, relative clauses, infinitive constructions,
+  possessive/demonstrative adjectives, and time/place prepositions, plus thematic
+  vocabulary for food, shopping, travel, work, family, health, weather, hobbies,
+  technology, and politeness/everyday expressions. Every lesson has matching exercises
+  and a lesson sheet.
 - **Complete fr→de roadmap** — 68 lessons across 10 units, from beginner basics to advanced
   conjugation, grammar, quantities, proverbs, and pronunciation. Every lesson has exercises
   and a generated vocabulary sheet.
@@ -63,7 +64,7 @@ source language requires:
 2. sheets containing both `<src>` and `<dst>`;
 3. optionally, UI translations for that source language in `res/i18n/ui.csv`.
 
-**en→fr roadmap:** `data/curriculum/en_fr.json` currently contains 57 lessons in twenty-six units:
+**en→fr roadmap:** `data/curriculum/en_fr.json` currently contains 62 lessons in thirty units:
 `u0_debutant` (alphabet, greetings, pronouns and essential verbs, numbers, simple sentences,
 gender), `u1_bases` (gender, plural, definite/indefinite/partitive articles),
 `u2_noms_adjectifs` (adjective agreement, placement, comparatives, superlatives),
@@ -84,7 +85,10 @@ directions), `u17_travail_famille` (jobs, the workplace, family, and relationshi
 seasons, and forecasts), `u20_loisirs` (sports, arts, and outdoor activities), and
 `u21_technologie` (devices, the internet, and social media), `u22_pronoms_indefinis`
 (indefinite pronouns), `u23_futur_anterieur` (the future perfect), `u24_subjonctif_passe`
-(the past subjunctive), and `u25_propositions_relatives` (relative clauses). Each lesson has
+(the past subjunctive), `u25_propositions_relatives` (relative clauses),
+`u26_politesse` (polite basics, requests, and everyday expressions), `u27_infinitif`
+(infinitive constructions), `u28_determinants` (possessive and demonstrative adjectives),
+and `u29_temps_lieux` (duration/time prepositions and countries/cities). Each lesson has
 exercises in
 `data/exercises/en_fr/` and a `lesson_en_fr_<lesson_id>.json` sheet with `en` and `fr`
 elements. The existing base sheets (greetings, numbers, essential verbs, everyday objects,
