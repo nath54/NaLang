@@ -107,10 +107,21 @@ Attribution: “Leipzig Corpora Collection, Universität Leipzig, CC BY 4.0.”
 
 	var app_license: String = "\n\n[center][b]NaLang — MIT License[/b][/center]\n\n" + NALANG_MIT_LICENSE
 
-	if license_text.is_empty():
-		return intro + app_license + "\n\n" + tr("The full license text could not be loaded.")
+	var full_licenses: String = ""
+	if wikdict_license_text.is_empty():
+		full_licenses += "\n\n" + tr("The full license text could not be loaded.")
+	else:
+		full_licenses += (
+			"\n\n[center][b]CC BY-SA 4.0 — full license text[/b][/center]\n\n"
+			+ wikdict_license_text
+		)
+	if not leipzig_license_text.is_empty():
+		full_licenses += (
+			"\n\n[center][b]CC BY 4.0 — full license text[/b][/center]\n\n"
+			+ leipzig_license_text
+		)
 
-	return intro + app_license + "\n\n[center][b]CC BY-SA 4.0 — full license text[/b][/center]\n\n" + license_text
+	return intro + app_license + full_licenses
 
 
 func _on_meta_clicked(meta: Variant) -> void:

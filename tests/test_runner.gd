@@ -16,6 +16,7 @@ const MAIN_MENU_SCENE: PackedScene = preload("res://pages/menu_principal/MainMen
 const EXERCISE_SESSION_SCENE: PackedScene = preload("res://pages/menu_principal/Exercices/ExerciceSession.tscn")
 const COURSE_SCENE: PackedScene = preload("res://pages/menu_principal/NotionsImportantes/Cours.tscn")
 const FICHE_SCENE: PackedScene = preload("res://pages/menu_principal/FichesCustom/Fiche.tscn")
+const LICENSE_SCENE: PackedScene = preload("res://pages/menu_principal/Parametres/LicensePage.tscn")
 
 
 func _ready() -> void:
@@ -49,6 +50,7 @@ func _ready() -> void:
 	_run("theme variations", _test_theme_variations)
 	_run("backup export/import", _test_backup_lib)
 	_run("settings page", _test_settings_page)
+	_run("license page", _test_license_page)
 	_run("static translations", _test_static_translations)
 
 	Tracking.flush()
@@ -1056,6 +1058,17 @@ func _test_settings_page() -> void:
 # ---------------------------------------------------------------------------
 # Static UI translations
 # ---------------------------------------------------------------------------
+
+func _test_license_page() -> void:
+	var node: Control = LICENSE_SCENE.instantiate()
+	add_child(node)
+	var text: RichTextLabel = node.get_node("%LicenseText")
+	_check(text.text.contains("NaLang — MIT License"), "license page shows MIT license")
+	_check(text.text.contains("CC BY-SA 4.0"), "license page shows WikDict license")
+	_check(text.text.contains("CC BY 4.0"), "license page shows Leipzig license")
+	remove_child(node)
+	node.free()
+
 
 func _test_static_translations() -> void:
 	var original_locale: String = TranslationServer.get_locale();
