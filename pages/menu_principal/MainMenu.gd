@@ -40,5 +40,5 @@ func _on_bt_change_lang_pressed():
 	get_tree().change_scene_to_file("res://pages/menu_principal/Parametres/Change_Languages_To_Learn.tscn");
 
 
-func _on_bt_discussions_pressed():
-	get_tree().change_scene_to_file("res://pages/menu_principal/Discussions/ListeDiscussions.tscn");
+func _on_bt_more_data_and_tools_pressed() -> void:
+	get_tree().change_scene_to_file("res://pages/menu_principal/MoreDataAndTools/MoreDataAndTools.tscn");

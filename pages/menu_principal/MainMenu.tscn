@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://bughjxo6wga5s" path="res://res/Flags/es.svg" id="4_625v4"]
 [ext_resource type="Texture2D" uid="uid://5h37bbapcb7u" path="res://res/icons/language_change.svg" id="6_5vp33"]
 [ext_resource type="Texture2D" uid="uid://c7meyldu3ontw" path="res://res/icons/main_bt_lessons.svg" id="6_cn1g1"]
-[ext_resource type="Texture2D" uid="uid://01q6t10kc3h" path="res://res/icons/main_bt_discussions.svg" id="7_7jvhe"]
+[ext_resource type="Texture2D" uid="uid://dckslg8l1mi3h" path="res://res/icons/tools.svg" id="8_3totg"]
 [ext_resource type="Texture2D" uid="uid://d204v33q8ah2u" path="res://res/icons/main_bt_sheets.svg" id="8_xnmgo"]
 [ext_resource type="Texture2D" uid="uid://dhiwninf4nwek" path="res://res/icons/main_bt_quiz.svg" id="9_lmcfw"]
 [ext_resource type="Texture2D" uid="uid://bd3otepu7oeau" path="res://res/icons/leave.svg" id="11_8ds7s"]
@@ -208,11 +208,11 @@ text = "Lessons"
 vertical_alignment = 1
 autowrap_mode = 3
 
-[node name="Bt_Discussions" type="Button" parent="CenterContainer/VBoxContainer/GridContainer" unique_id=676597810]
+[node name="Bt_MoreDataAndTools" type="Button" parent="CenterContainer/VBoxContainer/GridContainer" unique_id=676597810]
 custom_minimum_size = Vector2(200, 100)
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Discussions" unique_id=1015821875]
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_MoreDataAndTools" unique_id=1015821875]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -224,22 +224,22 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Discussions/MarginContainer" unique_id=1838745358]
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/GridContainer/Bt_MoreDataAndTools/MarginContainer" unique_id=1838745358]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Discussions/MarginContainer/HBoxContainer" unique_id=1937650144]
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer/GridContainer/Bt_MoreDataAndTools/MarginContainer/HBoxContainer" unique_id=1937650144]
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
-texture = ExtResource("7_7jvhe")
+texture = ExtResource("8_3totg")
 expand_mode = 4
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/GridContainer/Bt_Discussions/MarginContainer/HBoxContainer" unique_id=1921159007]
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer/GridContainer/Bt_MoreDataAndTools/MarginContainer/HBoxContainer" unique_id=1921159007]
 custom_minimum_size = Vector2(50, 0)
 layout_mode = 2
 size_flags_horizontal = 3
-text = "Sample discussions"
+text = "More Data & Tools"
 vertical_alignment = 1
 autowrap_mode = 3
 
@@ -407,7 +407,7 @@ vertical_alignment = 1
 
 [connection signal="pressed" from="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/CenterContainer/Bt_Change_Lang" to="." method="_on_bt_change_lang_pressed"]
 [connection signal="pressed" from="CenterContainer/VBoxContainer/GridContainer/Bt_NotionsImportantes" to="." method="_on_bt_notions_importantes_pressed"]
-[connection signal="pressed" from="CenterContainer/VBoxContainer/GridContainer/Bt_Discussions" to="." method="_on_bt_discussions_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/GridContainer/Bt_MoreDataAndTools" to="." method="_on_bt_more_data_and_tools_pressed"]
 [connection signal="pressed" from="CenterContainer/VBoxContainer/GridContainer/Bt_FichesCustoms" to="." method="_on_bt_fiches_customs_pressed"]
 [connection signal="pressed" from="CenterContainer/VBoxContainer/GridContainer/Bt_Quiz" to="." method="_on_bt_quiz_pressed"]
 [connection signal="pressed" from="CenterContainer/VBoxContainer/HBoxContainer/Bt_Parametres" to="." method="_on_bt_parametres_pressed"]

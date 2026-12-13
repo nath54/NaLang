@@ -1065,8 +1065,8 @@ func _test_static_translations() -> void:
 	Global.translate_ui(node);
 	var labels: Dictionary = {
 		"CenterContainer/VBoxContainer/GridContainer/Bt_NotionsImportantes/MarginContainer/HBoxContainer/Label": "Lessons",
-		"CenterContainer/VBoxContainer/GridContainer/Bt_Discussions/MarginContainer/HBoxContainer/Label":
-			"Sample discussions",
+		"CenterContainer/VBoxContainer/GridContainer/Bt_MoreDataAndTools/MarginContainer/HBoxContainer/Label":
+			"More Data & Tools",
 		"CenterContainer/VBoxContainer/GridContainer/Bt_FichesCustoms/MarginContainer/HBoxContainer/Label": "Sheets",
 		"CenterContainer/VBoxContainer/HBoxContainer/Bt_Parametres/MarginContainer/VBoxContainer/Label":
 			"Settings",
