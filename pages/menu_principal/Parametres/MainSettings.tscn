@@ -116,6 +116,7 @@ unique_name_in_owner = true
 custom_minimum_size = Vector2(250, 40)
 layout_mode = 2
 size_flags_horizontal = 4
+alignment = 1
 
 [node name="LabelTheme" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm" unique_id=1032978502]
 unique_name_in_owner = true
@@ -127,6 +128,7 @@ unique_name_in_owner = true
 custom_minimum_size = Vector2(250, 40)
 layout_mode = 2
 size_flags_horizontal = 4
+alignment = 1
 
 [node name="HSeparatorData" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm" unique_id=1725354879]
 custom_minimum_size = Vector2(500, 0)
@@ -158,21 +160,21 @@ text = "Import data"
 
 [node name="Bt_Reset" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm" unique_id=1016318649]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(220, 40)
+custom_minimum_size = Vector2(350, 40)
 layout_mode = 2
 size_flags_horizontal = 4
 text = "Reset data"
 
 [node name="Bt_Privacy" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm" unique_id=415286372]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(220, 40)
+custom_minimum_size = Vector2(350, 40)
 layout_mode = 2
 size_flags_horizontal = 4
 text = "Privacy policy"
 
 [node name="Bt_Licenses" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm" unique_id=415286373]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(220, 40)
+custom_minimum_size = Vector2(350, 40)
 layout_mode = 2
 size_flags_horizontal = 4
 text = "Licenses"
@@ -188,7 +190,7 @@ autowrap_mode = 2
 layout_mode = 2
 
 [node name="Bt_Save" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/CenterContainer" unique_id=936693493]
-custom_minimum_size = Vector2(180, 40)
+custom_minimum_size = Vector2(250, 40)
 layout_mode = 2
 
 [node name="MarginContainer" type="MarginContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/CenterContainer/Bt_Save" unique_id=2016721551]
@@ -206,6 +208,7 @@ theme_override_constants/margin_bottom = 10
 [node name="VBoxContainer" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/CenterContainer/Bt_Save/MarginContainer" unique_id=586294465]
 layout_mode = 2
 theme_override_constants/separation = 10
+alignment = 1
 
 [node name="TextureRect" type="TextureRect" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/CenterContainer/Bt_Save/MarginContainer/VBoxContainer" unique_id=302960314]
 custom_minimum_size = Vector2(30, 30)
