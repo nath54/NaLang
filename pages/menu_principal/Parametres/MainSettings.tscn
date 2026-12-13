@@ -170,6 +170,13 @@ layout_mode = 2
 size_flags_horizontal = 4
 text = "Privacy policy"
 
+[node name="Bt_Licenses" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm" unique_id=415286373]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(220, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Licenses"
+
 [node name="StatusLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm" unique_id=282309903]
 unique_name_in_owner = true
 visible = false
@@ -255,4 +262,5 @@ filters = PackedStringArray("*.zip ; Fichier ZIP")
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/DataButtons/Bt_Import" to="." method="_on_bt_import_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/Bt_Reset" to="." method="_on_bt_reset_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/Bt_Privacy" to="." method="_on_bt_privacy_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/Bt_Licenses" to="." method="_on_bt_licenses_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/CenterContainer/Bt_Save" to="." method="_on_bt_save_pressed"]

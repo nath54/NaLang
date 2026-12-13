@@ -62,6 +62,7 @@ func _refresh_texts() -> void:
 	%Bt_Import.text = tr("Import data");
 	%Bt_Reset.text = tr("Reset data");
 	%Bt_Privacy.text = tr("Privacy policy");
+	%Bt_Licenses.text = tr("Licenses");
 	#
 	%ConfirmReset.title = tr("Reset data");
 	%ConfirmReset.dialog_text = tr("Reset all user data? This cannot be undone.");
@@ -127,6 +128,10 @@ func _on_bt_reset_pressed() -> void:
 
 func _on_bt_privacy_pressed() -> void:
 	OS.shell_open(PRIVACY_URL);
+
+
+func _on_bt_licenses_pressed() -> void:
+	get_tree().change_scene_to_file("res://pages/menu_principal/Parametres/LicensePage.tscn");
 
 
 func _on_confirm_reset_confirmed() -> void:

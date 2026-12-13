@@ -46,6 +46,12 @@ and tracks per-word knowledge so practice focuses where it matters.
 - **Bilingual conversations** — side-by-side dialogue examples with alternating alignment.
 - **Localized UI** — French and English out of the box, with a CSV-based translation system
   designed for adding more locales.
+- **Offline dictionary source data** — WikDict SQLite dictionaries for English↔French,
+  French↔German, and English↔German are bundled as source data for the future dictionary
+  and translation features. They are licensed CC BY-SA 4.0 and attributed in the in-app
+  licenses page.
+- **In-app licenses page** — accessible from Settings, with third-party attribution,
+  the CC BY-SA 4.0 notice, and the full license text.
 - **Persistent preferences** — learning language pair, UI locale, and quiz settings are stored
   in `user://settings.json`.
 
@@ -187,13 +193,15 @@ pages/                  UI scenes and scripts
     Quiz/               Quiz setup, cards, typed answers, results
     Discussions/        Bilingual dialogue viewer
     NotionsImportantes/ Course browser
-    Parametres/         Language pair and UI locale selection
+    Parametres/         Settings, language pair and UI locale selection,
+                        licenses page
 data/
   fiches/               Vocabulary sheets and lesson sheets (JSON, schema v2)
   cours/                BBCode courses, one directory per language pair
   curriculum/           Lesson roadmaps (JSON, one per language pair)
   exercises/            Exercise banks (JSON, aligned with the curriculum)
   discussions/          Bilingual dialogues (JSON)
+  dictionary/           Third-party dictionary source data (WikDict SQLite)
   templates/            Authoring templates (not loaded by the game)
   prompt_cours.txt      Prompt used to generate course content
   prompt_discussion.txt Prompt used to generate dialogues
@@ -204,6 +212,7 @@ res/
   DarkAppTheme.tres     Dark theme with the same variation names
   Theme/                Shared StyleBox resources
   i18n/ui.csv           UI translations (English source strings → locales)
+  licenses/             Third-party license texts bundled with the app
   Flags/, icons/        Language flags and icons
   Merriweather/         UI font (SIL OFL)
 tools/                  Python maintenance scripts (incl. ascii_paths.py)
@@ -212,6 +221,15 @@ tests/                  Headless GDScript tests + pytest suite
 Makefile                Local check targets
 docs/dev/TODO.md        Technical roadmap
 ```
+
+### Dictionary data
+
+The `data/dictionary/wikdict/` directory contains WikDict SQLite dictionaries for
+`en-fr`, `fr-en`, `fr-de`, `de-fr`, `en-de`, and `de-en`. They come from the WikDict
+`2_2026-11` release and are licensed CC BY-SA 4.0. See
+`data/dictionary/wikdict/README.md` for attribution, source links, checksums, and the
+full license text. The raw SQLite files are source data for a future preprocessing step;
+the current app does not query them at runtime.
 
 ## Theme variations
 
