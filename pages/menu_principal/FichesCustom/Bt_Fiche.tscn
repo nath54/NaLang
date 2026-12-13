@@ -1,15 +1,15 @@
-[gd_scene load_steps=3 format=3 uid="uid://bpoi6dfbwqqeb"]
+[gd_scene format=3 uid="uid://bpoi6dfbwqqeb"]
 
-[ext_resource type="Script" path="res://pages/menu_principal/FichesCustom/Bt_Fiche.gd" id="1_slse0"]
+[ext_resource type="Script" uid="uid://bjaybmdeqoxrh" path="res://pages/menu_principal/FichesCustom/Bt_Fiche.gd" id="1_slse0"]
 [ext_resource type="PackedScene" path="res://res/KnowledgeDot.tscn" id="5_dot"]
 
-[node name="Bt_Fiche" type="Button"]
+[node name="Bt_Fiche" type="Button" unique_id=146356358]
 custom_minimum_size = Vector2(300, 55)
 mouse_filter = 1
 theme_type_variation = &"CardButton"
 script = ExtResource("1_slse0")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="."]
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=860314786]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -18,19 +18,20 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 15
 
-[node name="Vide" type="Control" parent="HBoxContainer"]
+[node name="Vide" type="Control" parent="HBoxContainer" unique_id=688757273]
 layout_mode = 2
 
-[node name="KnowledgeDot" parent="HBoxContainer" instance=ExtResource("5_dot")]
+[node name="KnowledgeDot" parent="HBoxContainer" unique_id=739138843 instance=ExtResource("5_dot")]
 unique_name_in_owner = true
 
-[node name="Label" type="Label" parent="HBoxContainer"]
+[node name="Label" type="Label" parent="HBoxContainer" unique_id=273272817]
 layout_mode = 2
+size_flags_horizontal = 3
 text = "Built-in sheet"
-horizontal_alignment = 1
 vertical_alignment = 1
+autowrap_mode = 3
 
-[node name="Vide2" type="Control" parent="HBoxContainer"]
+[node name="Vide2" type="Control" parent="HBoxContainer" unique_id=530386850]
 layout_mode = 2
 
 [connection signal="ready" from="HBoxContainer/Label" to="." method="_on_label_ready"]
