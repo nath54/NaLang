@@ -166,8 +166,41 @@ unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 10
 
+[node name="PageControls" type="HBoxContainer" parent="CenterContainer/Container"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 15
+
+[node name="Bt_prev" type="Button" parent="CenterContainer/Container/PageControls"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 40)
+layout_mode = 2
+text = "Previous"
+
+[node name="PageSpinBox" type="SpinBox" parent="CenterContainer/Container/PageControls"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(140, 40)
+layout_mode = 2
+min_value = 1.0
+max_value = 1.0
+step = 1.0
+value = 1.0
+allow_greater = false
+allow_lesser = false
+
+[node name="Bt_next" type="Button" parent="CenterContainer/Container/PageControls"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 40)
+layout_mode = 2
+text = "Next"
+
 [node name="HSeparator4" type="HSeparator" parent="CenterContainer/Container"]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
 [connection signal="pressed" from="CenterContainer/Container/HBoxContainer/Bt_Retour" to="." method="_on_bt_retour_pressed"]
+[connection signal="pressed" from="CenterContainer/Container/PageControls/Bt_prev" to="." method="_on_bt_prev_pressed"]
+[connection signal="value_changed" from="CenterContainer/Container/PageControls/PageSpinBox" to="." method="_on_page_spinbox_value_changed"]
+[connection signal="pressed" from="CenterContainer/Container/PageControls/Bt_next" to="." method="_on_bt_next_pressed"]

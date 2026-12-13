@@ -15,6 +15,7 @@ const SETTINGS_SCENE: PackedScene = preload("res://pages/menu_principal/Parametr
 const MAIN_MENU_SCENE: PackedScene = preload("res://pages/menu_principal/MainMenu.tscn")
 const EXERCISE_SESSION_SCENE: PackedScene = preload("res://pages/menu_principal/Exercices/ExerciceSession.tscn")
 const COURSE_SCENE: PackedScene = preload("res://pages/menu_principal/NotionsImportantes/Cours.tscn")
+const FICHE_SCENE: PackedScene = preload("res://pages/menu_principal/FichesCustom/Fiche.tscn")
 
 
 func _ready() -> void:
@@ -25,6 +26,7 @@ func _ready() -> void:
 	_run("fiche accessors", _test_fiche_accessors)
 	_run("dictionary sheets", _test_dictionary_sheets)
 	_run("sheet search", _test_sheet_search)
+	_run("sheet pagination", _test_sheet_pagination)
 	_run("element importance", _test_importance)
 	_run("tracking: record_answer", _test_tracking_record)
 	_run("tracking: rebuild_state", _test_tracking_rebuild)
@@ -203,33 +205,24 @@ func _test_fiche_accessors() -> void:
 
 
 func _test_dictionary_sheets() -> void:
-	var paths: Array[String] = DictionarySheetLib.get_sheet_paths()
-	_check(paths.size() == 120, "six pairs x 20 dictionary levels")
-
-	var path: String = DictionarySheetLib.make_sheet_path("en_fr", 1)
-	_check(Lib.is_dictionary_sheet_path(path), "dictionary sheet path detected")
-	var parsed: Dictionary = DictionarySheetLib.parse_sheet_path(path)
-	_eq(int(parsed.get("level", 0)), 1, "dictionary sheet level parsed")
-	_eq(Lib.get_fiche_id(path), "dictionary_en_fr_level_1", "dictionary sheet id")
-	var langs: Array[String] = Lib.get_fiche_langs(path)
+	var paths: Array[String] = []
+	for pair in ["en_fr", "fr_en", "fr_de", "de_fr"]:
+		for chunk in range(1, 11):
+			var path: String = "res://data/fiches/dictionary_%s_%02d.json" % [pair, chunk]
+			_check(FileAccess.file_exists(path), "dictionary sheet exists: " + path.get_file())
+			paths.append(path)
+	_eq(paths.size(), 40, "four directions x ten chunks")
+	#
+	var first: String = paths[0]
+	_check(Lib.charge_fiche(first), "dictionary sheet loads")
+	var elements: Dictionary = Lib.get_fiche_elements(first)
+	_check(elements.size() > 0 and elements.size() <= 1000, "dictionary sheet has at most 1000 elements")
+	_eq(Lib.get_fiche_id(first), "dictionary_en_fr_01", "dictionary sheet id")
+	var langs: Array[String] = Lib.get_fiche_langs(first)
 	_check(langs.size() == 2 and langs[0] == "en" and langs[1] == "fr",
 			"dictionary sheet languages")
-	_check(not Lib.get_fiche_nom(path).is_empty(), "dictionary sheet label")
-
-	var expected_total: int = DictionarySheetLib.get_level_entry_count(path)
-	_check(expected_total > 0, "dictionary level has entries")
-	_check(Lib.charge_fiche(path), "dictionary sheet loads")
-	var elements: Dictionary = Lib.get_fiche_elements(path)
-	_eq(elements.size(), expected_total, "dictionary sheet element count")
-	var first_element: Dictionary = elements.values()[0]
-	_check(first_element.has("en") and first_element.has("fr"),
-			"dictionary element has both languages")
-	_check(not first_element.get("en", []).is_empty(), "dictionary element source word")
-	_check(not first_element.get("fr", []).is_empty(), "dictionary element translations")
-
-	var mastery: Dictionary = Lib.get_sheet_mastery(path, "en", "fr")
-	_eq(int(mastery.get("total", 0)), expected_total, "dictionary sheet mastery total")
-	Lib.forget_fiche(path)
+	_check(not Lib.get_fiche_nom(first).is_empty(), "dictionary sheet label")
+	Lib.forget_fiche(first)
 
 
 func _test_sheet_search() -> void:
@@ -244,23 +237,23 @@ func _test_sheet_search() -> void:
 	var list: VBoxContainer = scene.get_node("%ListeFiches")
 	var dictionary_count: int = 0
 	for child in list.get_children():
-		if child is ButtonFiche and Lib.is_dictionary_sheet_path(
-				str(child.get_meta("sheet_path", ""))
+		if child is ButtonFiche and str(child.get_meta("sheet_path", "")).get_file().begins_with(
+				"dictionary_"
 			):
 			dictionary_count += 1
-	_check(dictionary_count >= 20, "dictionary sheets visible for en -> fr")
+	_check(dictionary_count >= 10, "dictionary sheets visible for en -> fr")
 	#
 	var search: LineEdit = scene.get_node("%SearchBar")
-	search.text = "dictionary level 20"
+	search.text = "dictionary en fr part 1"
 	scene.call("_on_search_text_changed", search.text)
 	var visible_dictionary_count: int = 0
 	for child in list.get_children():
 		if child is ButtonFiche and child.visible:
 			var path: String = str(child.get_meta("sheet_path", ""))
-			if Lib.is_dictionary_sheet_path(path):
+			if path.get_file().begins_with("dictionary_"):
 				visible_dictionary_count += 1
-				_check(path.ends_with("/20"), "search keeps only dictionary level 20")
-	_check(visible_dictionary_count >= 1, "search keeps dictionary level 20 visible")
+				_eq(path.get_file(), "dictionary_en_fr_01.json", "search keeps en_fr part 1")
+	_eq(visible_dictionary_count, 1, "search keeps one dictionary sheet visible")
 	#
 	search.text = "zzzz-no-match"
 	scene.call("_on_search_text_changed", search.text)
@@ -272,6 +265,41 @@ func _test_sheet_search() -> void:
 	#
 	remove_child(scene)
 	scene.queue_free()
+	Global.current_lang_src = old_src
+	Global.current_lang_dst = old_dst
+
+
+func _test_sheet_pagination() -> void:
+	var old_src: String = Global.current_lang_src
+	var old_dst: String = Global.current_lang_dst
+	Global.current_lang_src = "en"
+	Global.current_lang_dst = "fr"
+	#
+	var path: String = "res://data/fiches/dictionary_en_fr_01.json"
+	Global.ouverture_fiche = path
+	Global.ouverture_fiche_readonly = true
+	var scene: Control = FICHE_SCENE.instantiate()
+	add_child(scene)
+	#
+	var list: VBoxContainer = scene.get_node("%Elts_Container")
+	_eq(list.get_child_count(), 100, "first page renders 100 elements")
+	var controls: HBoxContainer = scene.get_node("%PageControls")
+	_check(controls.visible, "pagination controls are visible")
+	var spin: SpinBox = scene.get_node("%PageSpinBox")
+	_eq(int(spin.max_value), 10, "dictionary sheet has 10 pages")
+	_eq(int(spin.value), 1, "pagination starts on page 1")
+	#
+	scene.call("_on_bt_next_pressed")
+	_eq(int(spin.value), 2, "next page updates the spinbox")
+	_eq(list.get_child_count(), 100, "next page renders 100 elements")
+	#
+	scene.call("_on_page_spinbox_value_changed", 10.0)
+	_eq(int(spin.value), 10, "page jump updates the spinbox")
+	_eq(list.get_child_count(), 100, "last page renders the remaining elements")
+	#
+	remove_child(scene)
+	scene.queue_free()
+	Lib.forget_fiche(path)
 	Global.current_lang_src = old_src
 	Global.current_lang_dst = old_dst
 

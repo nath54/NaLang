@@ -10,10 +10,23 @@ var _default_hint: String = "";
 func _on_bt_retour_pressed() -> void:
 	get_tree().change_scene_to_file("res://pages/menu_principal/MainMenu.tscn");
 
+func _make_search_key(text: String) -> String:
+	var parts: Array[String] = [];
+	for word in text.split(" ", false):
+		var part: String = Lib.traite_txt(word);
+		part = part.replace("→", "").replace("←", "");
+		part = part.replace("—", "").replace("–", "").replace("−", "");
+		if not part.is_empty():
+			parts.append(part);
+	if parts.is_empty():
+		return "";
+	return " " + " ".join(parts) + " ";
+
+
 func add_fiche_button(f_name: String, f_path: String, readonly: bool) -> ButtonFiche:
 	var mbt: ButtonFiche = bt_node.instantiate();
 	mbt.texte = f_name;
-	mbt.set_meta("search_key", Lib.traite_txt(f_name));
+	mbt.set_meta("search_key", _make_search_key(f_name));
 	mbt.set_meta("sheet_path", f_path);
 	ListeFiches.add_child(mbt);
 	_sheet_buttons.append(mbt);
@@ -28,7 +41,7 @@ func _on_search_text_changed(_new_text: String) -> void:
 
 
 func _apply_search_filter() -> void:
-	var query: String = Lib.traite_txt(%SearchBar.text.strip_edges());
+	var query: String = _make_search_key(%SearchBar.text.strip_edges());
 	var visible_count: int = 0;
 	for button in _sheet_buttons:
 		var search_key: String = str(button.get_meta("search_key", ""));
@@ -55,7 +68,7 @@ func _ready() -> void:
 	#
 	var sheet_count: int = 0;
 	for fp in Lib.get_fiches():
-		if not fp.ends_with(".json") and not Lib.is_dictionary_sheet_path(fp):
+		if not fp.ends_with(".json"):
 			continue;
 		#
 		var langs: Array[String] = Lib.get_fiche_langs(fp);
