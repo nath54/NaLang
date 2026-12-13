@@ -43,6 +43,12 @@ the license notice, and a link to the license. Modified dictionary databases
 must be shared under CC BY-SA 4.0. The NaLang application code remains under its
 own MIT license; the dictionary data is a separate work.
 
+## Processed output
+
+The frequency-ranked runtime dictionaries generated from these sources live in
+[`../processed/`](../processed/). See that directory's `README.md` for the
+schema, corpus method, and rebuild instructions.
+
 ## Notes
 
 - These files are raw source data for the dictionary build pipeline. They are

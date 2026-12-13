@@ -50,6 +50,9 @@ and tracks per-word knowledge so practice focuses where it matters.
   French↔German, and English↔German are bundled as source data for the future dictionary
   and translation features. They are licensed CC BY-SA 4.0 and attributed in the in-app
   licenses page.
+- **Frequency-ranked dictionary packs** — processed JSONL dictionaries for all six
+  directions, sorted into 20 frequency levels plus a level 21 for unseen words. Levels
+  are computed from 1M-sentence Leipzig news corpora per language.
 - **In-app licenses page** — accessible from Settings, with third-party attribution,
   the CC BY-SA 4.0 notice, and the full license text.
 - **Persistent preferences** — learning language pair, UI locale, and quiz settings are stored
@@ -202,6 +205,7 @@ data/
   exercises/            Exercise banks (JSON, aligned with the curriculum)
   discussions/          Bilingual dialogues (JSON)
   dictionary/           Third-party dictionary source data (WikDict SQLite)
+                        and processed frequency-ranked dictionary packs
   templates/            Authoring templates (not loaded by the game)
   prompt_cours.txt      Prompt used to generate course content
   prompt_discussion.txt Prompt used to generate dialogues
@@ -228,8 +232,17 @@ The `data/dictionary/wikdict/` directory contains WikDict SQLite dictionaries fo
 `en-fr`, `fr-en`, `fr-de`, `de-fr`, `en-de`, and `de-en`. They come from the WikDict
 `2_2026-11` release and are licensed CC BY-SA 4.0. See
 `data/dictionary/wikdict/README.md` for attribution, source links, checksums, and the
-full license text. The raw SQLite files are source data for a future preprocessing step;
-the current app does not query them at runtime.
+full license text.
+
+The `data/dictionary/processed/` directory contains the generated frequency-ranked
+dictionary packs: six `.jsonl.gz` pair dictionaries, three per-language frequency
+tables, and an `index.json` manifest. Each source-language headword is assigned to
+level 1 (most frequent) through level 20 (least frequent seen), or level 21 when it
+never occurs in the corpus. Equal frequencies are ordered by shorter word first, then
+a deterministic pseudo-random SHA-256 tie-break. Frequency counts come from 1M-sentence
+Leipzig news corpora per language (CC BY 4.0). See
+`data/dictionary/processed/README.md` for the schema and rebuild instructions.
+The raw SQLite files are build inputs; the current app does not query them at runtime.
 
 ## Theme variations
 

@@ -1,6 +1,7 @@
 extends Control
 
 const WIKDICT_LICENSE_PATH: String = "res://res/licenses/CC-BY-SA-4.0.txt"
+const LEIPZIG_LICENSE_PATH: String = "res://res/licenses/CC-BY-4.0.txt"
 const NALANG_MIT_LICENSE: String = """MIT License
 
 Copyright (c) 2026 Nathan Cerisara
@@ -33,9 +34,12 @@ func _ready() -> void:
 
 
 func _build_license_text() -> String:
-	var license_text: String = ""
+	var wikdict_license_text: String = ""
 	if FileAccess.file_exists(WIKDICT_LICENSE_PATH):
-		license_text = FileAccess.get_file_as_string(WIKDICT_LICENSE_PATH)
+		wikdict_license_text = FileAccess.get_file_as_string(WIKDICT_LICENSE_PATH)
+	var leipzig_license_text: String = ""
+	if FileAccess.file_exists(LEIPZIG_LICENSE_PATH):
+		leipzig_license_text = FileAccess.get_file_as_string(LEIPZIG_LICENSE_PATH)
 
 	var intro: String = ""
 	if Global.ui_locale == "fr":
@@ -59,6 +63,15 @@ Toute version modifiée de la base lexicale doit rester sous CC BY-SA 4.0.
 Le code de NaLang reste sous licence MIT.
 
 Source : [url=https://www.wikdict.com/]wikdict.com[/url]
+
+[center][b]Données de fréquence Leipzig[/b][/center]
+
+Les niveaux de fréquence des dictionnaires sont calculés à partir de la
+Leipzig Corpora Collection (Universität Leipzig), distribuée sous licence
+[url=https://creativecommons.org/licenses/by/4.0/]Creative Commons
+Attribution 4.0 International (CC BY 4.0)[/url].
+
+Attribution : « Leipzig Corpora Collection, Universität Leipzig, CC BY 4.0. »
 """
 	else:
 		intro = """[center][b]Licenses and attribution[/b][/center]
@@ -81,6 +94,15 @@ Any modified version of the lexical database must remain under CC BY-SA 4.0.
 The NaLang application code remains under the MIT License.
 
 Source: [url=https://www.wikdict.com/]wikdict.com[/url]
+
+[center][b]Leipzig frequency data[/b][/center]
+
+The dictionary frequency levels are computed from the Leipzig Corpora
+Collection (Universität Leipzig), distributed under the
+[url=https://creativecommons.org/licenses/by/4.0/]Creative Commons
+Attribution 4.0 International License (CC BY 4.0)[/url].
+
+Attribution: “Leipzig Corpora Collection, Universität Leipzig, CC BY 4.0.”
 """
 
 	var app_license: String = "\n\n[center][b]NaLang — MIT License[/b][/center]\n\n" + NALANG_MIT_LICENSE
