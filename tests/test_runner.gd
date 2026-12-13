@@ -911,7 +911,7 @@ func _test_discussions() -> void:
 	_check(Lib.get_discussion_discussions(path, "fr").size() > 0, "discussion lines")
 	_check(path in Lib.get_discussions_availables_for_theses_langs(), "discussion available for current pair")
 	var label: String = Lib.get_quiz_source_label(path)
-	_check(label.begins_with("Discussion"), "discussion quiz label")
+	_check(label.contains(Lib.get_discussion_nom(path)), "discussion quiz label")
 
 
 # ---------------------------------------------------------------------------
