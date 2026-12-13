@@ -7,16 +7,17 @@ static func charge_fiche(path: String) -> bool:
 	if path in Global.loaded_fiches:
 		return true;
 	#
-	if not FileAccess.file_exists(path):
-		return false;
-	#
 	var fiche: Dictionary
-	if DiscussionLib.is_discussion_path(path):
-		fiche = FicheLib._discussion_to_fiche(path)
+	if DictionarySheetLib.is_dictionary_sheet_path(path):
+		fiche = DictionarySheetLib.build_fiche(path);
+	elif DiscussionLib.is_discussion_path(path):
+		fiche = FicheLib._discussion_to_fiche(path);
 	else:
-		fiche = FileLib.load_file(path)
+		if not FileAccess.file_exists(path):
+			return false;
+		fiche = FileLib.load_file(path);
 		if not fiche.is_empty():
-			FicheLib._normalize_fiche(fiche)
+			FicheLib._normalize_fiche(fiche);
 	#
 	if fiche.is_empty():
 		push_error("Fiche invalide : " + path);
@@ -97,6 +98,10 @@ static func get_fiches() -> Array[String]:
 	for path in official + custom:
 		if path.ends_with(".json"):
 			result.append(path);
+	#
+	# Virtual sheets backed by the processed dictionary packs. They are not
+	# stored as JSON files; their elements are built when the sheet is loaded.
+	result.append_array(DictionarySheetLib.get_sheet_paths());
 	return result;
 
 static func get_fiches_availables_for_theses_langs() -> Array[String]:
@@ -122,6 +127,8 @@ static func get_quiz_source_label(path: String) -> String:
 	return name;
 
 static func get_fiche_nom(fiche_path: String) -> String:
+	if DictionarySheetLib.is_dictionary_sheet_path(fiche_path):
+		return DictionarySheetLib.get_sheet_label(fiche_path);
 	# On s'assure que la fiche soit bien chargée
 	if not FicheLib.charge_fiche(fiche_path):
 		return fiche_path.get_file().get_basename();
@@ -135,6 +142,9 @@ static func get_fiche_nom(fiche_path: String) -> String:
 	return str(names.values()[0]);
 
 static func get_fiche_langs(fiche_path: String) -> Array[String]:
+	if DictionarySheetLib.is_dictionary_sheet_path(fiche_path):
+		return DictionarySheetLib.get_sheet_langs(fiche_path);
+	#
 	var langs: Array[String] = [];
 	# On s'assure que la fiche soit bien chargée
 	if not FicheLib.charge_fiche(fiche_path):
@@ -157,6 +167,9 @@ static func get_fiche_elements(fiche_path: String) -> Dictionary:
 	return elements;
 
 static func get_fiche_id(fiche_path: String) -> String:
+	if DictionarySheetLib.is_dictionary_sheet_path(fiche_path):
+		return DictionarySheetLib.get_sheet_id(fiche_path);
+	#
 	if not FicheLib.charge_fiche(fiche_path):
 		return fiche_path;
 	#

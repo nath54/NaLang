@@ -23,6 +23,7 @@ func _ready() -> void:
 	_run("uuid / sheet id", _test_uuid_and_sheet_id)
 	_run("load_file", _test_load_file)
 	_run("fiche accessors", _test_fiche_accessors)
+	_run("dictionary sheets", _test_dictionary_sheets)
 	_run("element importance", _test_importance)
 	_run("tracking: record_answer", _test_tracking_record)
 	_run("tracking: rebuild_state", _test_tracking_rebuild)
@@ -198,6 +199,36 @@ func _test_fiche_accessors() -> void:
 	_check(Lib.get_fiche_langs(missing).is_empty(), "missing fiche langs")
 	_check(Lib.get_fiche_elements(missing).is_empty(), "missing fiche elements")
 	_eq(Lib.get_fiche_nom(missing), "__missing__", "missing fiche name falls back to file name")
+
+
+func _test_dictionary_sheets() -> void:
+	var paths: Array[String] = DictionarySheetLib.get_sheet_paths()
+	_check(paths.size() == 120, "six pairs x 20 dictionary levels")
+
+	var path: String = DictionarySheetLib.make_sheet_path("en_fr", 1)
+	_check(Lib.is_dictionary_sheet_path(path), "dictionary sheet path detected")
+	var parsed: Dictionary = DictionarySheetLib.parse_sheet_path(path)
+	_eq(int(parsed.get("level", 0)), 1, "dictionary sheet level parsed")
+	_eq(Lib.get_fiche_id(path), "dictionary_en_fr_level_1", "dictionary sheet id")
+	var langs: Array[String] = Lib.get_fiche_langs(path)
+	_check(langs.size() == 2 and langs[0] == "en" and langs[1] == "fr",
+			"dictionary sheet languages")
+	_check(not Lib.get_fiche_nom(path).is_empty(), "dictionary sheet label")
+
+	var expected_total: int = DictionarySheetLib.get_level_entry_count(path)
+	_check(expected_total > 0, "dictionary level has entries")
+	_check(Lib.charge_fiche(path), "dictionary sheet loads")
+	var elements: Dictionary = Lib.get_fiche_elements(path)
+	_eq(elements.size(), expected_total, "dictionary sheet element count")
+	var first_element: Dictionary = elements.values()[0]
+	_check(first_element.has("en") and first_element.has("fr"),
+			"dictionary element has both languages")
+	_check(not first_element.get("en", []).is_empty(), "dictionary element source word")
+	_check(not first_element.get("fr", []).is_empty(), "dictionary element translations")
+
+	var mastery: Dictionary = Lib.get_sheet_mastery(path, "en", "fr")
+	_eq(int(mastery.get("total", 0)), expected_total, "dictionary sheet mastery total")
+	Lib.forget_fiche(path)
 
 
 func _test_importance() -> void:

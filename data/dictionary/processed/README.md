@@ -110,6 +110,44 @@ unrelated common words.
 - The processed files are derived data. Keep the attribution and license
   notices when redistributing them.
 
+## Virtual dictionary sheets
+
+The app exposes levels 1–20 as virtual sheets, without creating a JSON file per
+level. The path format is:
+
+```text
+dictionary://<pair_id>/<level>
+```
+
+Examples:
+
+```text
+dictionary://en_fr/1
+dictionary://fr_de/20
+```
+
+`FicheLib` detects these paths and `DictionarySheetLib` builds the sheet on
+demand by reading the requested level from the pair's `.jsonl.gz` file. The
+sheet ID is stable, e.g. `dictionary_en_fr_level_1`, so quiz mastery tracking
+works across sessions. Level 21 is not exposed as a sheet: it contains words
+that never appeared in the frequency corpus.
+
+The sheet elements use the pair's real language codes:
+
+```json
+{
+  "entry_…": {
+    "importance": {"default": 0.5},
+    "en": ["house"],
+    "fr": ["maison", "chambre"]
+  }
+}
+```
+
+Loading a level decompresses the whole pair file once, then parses only the
+requested level. Loaded sheets are cached in `Global.loaded_fiches` like normal
+sheets.
+
 ## Rebuilding
 
 The corpora are kept outside the repository, on the D: drive by default:

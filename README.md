@@ -53,6 +53,10 @@ and tracks per-word knowledge so practice focuses where it matters.
 - **Frequency-ranked dictionary packs** — processed JSONL dictionaries for all six
   directions, sorted into 20 frequency levels plus a level 21 for unseen words. Levels
   are computed from 1M-sentence Leipzig news corpora per language.
+- **Virtual dictionary sheets** — levels 1–20 of each dictionary pair appear as
+  sheets without extra JSON files. Loading `dictionary://en_fr/1` builds the sheet
+  directly from the processed dictionary, and quiz mastery is tracked under a
+  stable virtual sheet ID.
 - **In-app licenses page** — accessible from Settings, with third-party attribution,
   the CC BY-SA 4.0 notice, and the full license text.
 - **Persistent preferences** — learning language pair, UI locale, and quiz settings are stored

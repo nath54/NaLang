@@ -65,6 +65,15 @@ func delete_custom_fiche(path: String) -> bool:
 func get_element_key(fiche_id: String, element_id: String) -> String:
 	return FicheLib.get_element_key(fiche_id, element_id);
 
+func is_dictionary_sheet_path(path: String) -> bool:
+	return DictionarySheetLib.is_dictionary_sheet_path(path);
+
+func get_dictionary_sheet_paths() -> Array[String]:
+	return DictionarySheetLib.get_sheet_paths();
+
+func get_dictionary_sheet_label(path: String) -> String:
+	return DictionarySheetLib.get_sheet_label(path);
+
 # ---------------------------------------------------------------------------
 # Discussions
 # ---------------------------------------------------------------------------

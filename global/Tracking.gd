@@ -273,6 +273,14 @@ func get_item_state(sheet_id: String, element_id: String, src: String, dst: Stri
 	return {}
 
 
+func get_sheet_items(sheet_id: String, src: String, dst: String) -> Dictionary:
+	var state: Dictionary = _load_state(sheet_id, src, dst)
+	var items: Variant = state.get("items", {});
+	if typeof(items) != TYPE_DICTIONARY:
+		return {};
+	return items;
+
+
 # ---------------------------------------------------------------------------
 # Écriture
 # ---------------------------------------------------------------------------

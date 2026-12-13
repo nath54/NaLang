@@ -21,8 +21,15 @@ static func get_element_importance(element: Dictionary, lang: String) -> float:
 	return Global.DEFAULT_IMPORTANCE;
 
 static func get_sheet_mastery(fiche_path: String, src: String, dst: String) -> Dictionary:
-	var elements: Dictionary = FicheLib.get_fiche_elements(fiche_path);
 	var sheet_id: String = FicheLib.get_fiche_id(fiche_path);
+	#
+	# Dictionary sheets are virtual: their total element count comes from the
+	# dictionary manifest, and their attempts come from the tracking state.
+	# This avoids decompressing the whole level just to display its mastery.
+	if DictionarySheetLib.is_dictionary_sheet_path(fiche_path):
+		return MasteryLib._dictionary_sheet_mastery(fiche_path, sheet_id, src, dst);
+	#
+	var elements: Dictionary = FicheLib.get_fiche_elements(fiche_path);
 	#
 	var total: int = 0;
 	var attempted: int = 0;
@@ -45,6 +52,44 @@ static func get_sheet_mastery(fiche_path: String, src: String, dst: String) -> D
 			score_sum += item_score;
 			attempted_score_sum += item_score;
 	#
+	return MasteryLib._mastery_result(total, attempted, score_sum, attempted_score_sum);
+
+
+static func _dictionary_sheet_mastery(
+	fiche_path: String,
+	sheet_id: String,
+	src: String,
+	dst: String
+) -> Dictionary:
+	var total: int = DictionarySheetLib.get_level_entry_count(fiche_path);
+	if total <= 0:
+		return MasteryLib._empty_mastery();
+	#
+	var items: Dictionary = Tracking.get_sheet_items(sheet_id, src, dst);
+	var attempted: int = 0;
+	var score_sum: float = 0.0;
+	var attempted_score_sum: float = 0.0;
+	#
+	for item in items.values():
+		if typeof(item) != TYPE_DICTIONARY:
+			continue;
+		var tries: int = int(item.get("tries", 0));
+		if tries <= 0:
+			continue;
+		var item_score: float = float(item.get("score", 0.0));
+		attempted += 1;
+		score_sum += item_score;
+		attempted_score_sum += item_score;
+	#
+	return MasteryLib._mastery_result(total, attempted, score_sum, attempted_score_sum);
+
+
+static func _mastery_result(
+	total: int,
+	attempted: int,
+	score_sum: float,
+	attempted_score_sum: float
+) -> Dictionary:
 	var mastery: float = 0.0;
 	var coverage: float = 0.0;
 	var average_attempted: float = 0.0;
