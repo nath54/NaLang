@@ -65,3 +65,30 @@ def test_dictionary_sheets_are_complete() -> None:
         total += len(sheet["elements"])
 
     assert total == 40_000
+
+
+@pytest.mark.parametrize("pair", PAIRS)
+def test_dictionary_source_words_are_unique(pair: str) -> None:
+    src = pair.split("_")[0]
+    seen: set[str] = set()
+    for chunk in CHUNKS:
+        sheet = _load(_path(pair, chunk))
+        for element in sheet["elements"].values():
+            word = element[src][0]
+            assert word not in seen, f"{pair}: duplicate source word {word!r}"
+            seen.add(word)
+    assert len(seen) == 10_000
+
+
+def test_duplicate_lemmas_have_pos_precision() -> None:
+    en_fr = _load(_path("en_fr", 1))
+    en_words = {element["en"][0] for element in en_fr["elements"].values()}
+    assert "the (Adverb)" in en_words
+    assert "the (Article)" in en_words
+
+    fr_en = _load(_path("fr_en", 1))
+    fr_words = {element["fr"][0] for element in fr_en["elements"].values()}
+    assert "de (article partitif)" in fr_words
+    assert "de (préposition)" in fr_words
+    assert "la (nom)" in fr_words
+    assert "la (pronom personnel)" in fr_words

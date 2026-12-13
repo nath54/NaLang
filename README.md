@@ -55,7 +55,9 @@ and tracks per-word knowledge so practice focuses where it matters.
   are computed from 1M-sentence Leipzig news corpora per language.
 - **Dictionary sheets** — the 10,000 most frequent entries of en→fr, fr→en,
   fr→de and de→fr are shipped as ordinary sheet files, split into parts of at
-  most 1,000 elements. No runtime virtual-sheet layer is needed.
+  most 1,000 elements. Duplicate lemmas are disambiguated with their part of
+  speech in parentheses, e.g. `de (préposition)`. No runtime virtual-sheet layer
+  is needed.
 - **In-app licenses page** — accessible from Settings, with third-party attribution,
   the CC BY-SA 4.0 notice, and the full license text.
 - **Persistent preferences** — learning language pair, UI locale, and quiz settings are stored

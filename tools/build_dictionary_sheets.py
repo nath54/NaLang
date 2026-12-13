@@ -3,14 +3,16 @@
 
 Only four directions are exposed as sheets: en->fr, fr->en, fr->de and
 de->fr. For each direction we keep the 10,000 most frequent entries and split
-them into sheets of at most 1,000 elements. The result is written as ordinary
-NaLang sheet JSON files under data/fiches/, so no runtime virtual-sheet logic
-is needed.
+them into sheets of at most 1,000 elements. Lemmas with several parts of speech
+are suffixed with the POS in parentheses so every source word is unique. The
+result is written as ordinary NaLang sheet JSON files under data/fiches/, so no
+runtime virtual-sheet logic is needed.
 """
 
 from __future__ import annotations
 
 import argparse
+import collections
 import gzip
 import hashlib
 import json
@@ -32,6 +34,21 @@ LABELS = {
     "de": "Wörterbuch {src} → {dst} — Teil {chunk} ({start}–{end})",
 }
 
+UNKNOWN_POS = {
+    "en": "unknown",
+    "fr": "inconnu",
+    "de": "unbekannt",
+}
+
+# WikDict stores POS values in the source language. A few French values are
+# abbreviated; expand the common ones so the parentheses stay readable.
+FRENCH_POS = {
+    "adj": "adjectif",
+    "adv": "adverbe",
+    "nompr": "nom propre",
+    "verb": "verbe",
+}
+
 
 def load_index() -> dict:
     with INDEX_PATH.open(encoding="utf-8") as f:
@@ -50,10 +67,14 @@ def element_id(lemma: str, pos: str) -> str:
     return "entry_" + digest[:20]
 
 
-def collect_elements(pair: dict) -> list[tuple[str, dict]]:
-    """Return up to MAX_ENTRIES unique elements in frequency order."""
+def collect_elements(pair: dict) -> list[tuple[str, str, str, list[str]]]:
+    """Return up to MAX_ENTRIES unique entries in frequency order.
+
+    Each tuple is (element_id, lemma, pos, translations). Translations are
+    merged when the same lemma/POS pair appears more than once.
+    """
     path = PROCESSED / pair["file"]
-    elements: dict[str, dict] = {}
+    elements: dict[str, tuple[str, str, list[str]]] = {}
     order: list[str] = []
 
     for entry in iter_entries(path):
@@ -76,22 +97,34 @@ def collect_elements(pair: dict) -> list[tuple[str, dict]]:
         key = element_id(lemma, pos)
         if key in elements:
             existing = elements[key]
-            dst_values = existing.setdefault("dst", [])
             for value in translations:
-                if value not in dst_values:
-                    dst_values.append(value)
+                if value not in existing[2]:
+                    existing[2].append(value)
             continue
 
-        elements[key] = {
-            "importance": {"default": DEFAULT_IMPORTANCE},
-            "src": [lemma],
-            "dst": translations,
-        }
+        elements[key] = (lemma, pos, translations)
         order.append(key)
         if len(order) >= MAX_ENTRIES:
             break
 
-    return [(key, elements[key]) for key in order]
+    return [(key, *elements[key]) for key in order]
+
+
+def pos_label(pos: str, lang: str) -> str:
+    if not pos:
+        return UNKNOWN_POS.get(lang, "unknown")
+    if pos == "unknown":
+        return UNKNOWN_POS.get(lang, "unknown")
+    if lang == "fr":
+        pos = FRENCH_POS.get(pos, pos)
+    return pos.replace("_", " ").strip()
+
+
+def source_word(lemma: str, pos: str, lang: str, count: int) -> str:
+    if count <= 1:
+        return lemma
+    label = pos_label(pos, lang)
+    return f"{lemma} ({label})"
 
 
 def sheet_name(src: str, dst: str, chunk: int, start: int, end: int) -> dict:
@@ -114,19 +147,19 @@ def build_sheet(
     src: str,
     dst: str,
     chunk: int,
-    chunk_elements: list[tuple[str, dict]],
+    chunk_elements: list[tuple[str, str, str, list[str]]],
+    lemma_counts: collections.Counter,
     start: int,
     end: int,
 ) -> dict:
     elements = {}
-    for key, element in chunk_elements:
-        copied = dict(element)
-        copied["src"] = list(element["src"])
-        copied["dst"] = list(element["dst"])
-        copied["importance"] = dict(element["importance"])
-        copied[src] = copied.pop("src")
-        copied[dst] = copied.pop("dst")
-        elements[key] = copied
+    for key, lemma, pos, translations in chunk_elements:
+        element = {
+            "importance": {"default": DEFAULT_IMPORTANCE},
+            src: [source_word(lemma, pos, src, lemma_counts[lemma])],
+            dst: list(translations),
+        }
+        elements[key] = element
 
     return {
         "schema": 2,
@@ -167,13 +200,23 @@ def main() -> None:
         dst = pair["target_lang"]
         elements = collect_elements(pair)
         total_elements += len(elements)
+        lemma_counts = collections.Counter(lemma for _, lemma, _, _ in elements)
 
         for offset in range(0, len(elements), CHUNK_SIZE):
             chunk_elements = elements[offset : offset + CHUNK_SIZE]
             chunk = offset // CHUNK_SIZE + 1
             start = offset + 1
             end = offset + len(chunk_elements)
-            sheet = build_sheet(pair_id, src, dst, chunk, chunk_elements, start, end)
+            sheet = build_sheet(
+                pair_id,
+                src,
+                dst,
+                chunk,
+                chunk_elements,
+                lemma_counts,
+                start,
+                end,
+            )
             path = FICHES_DIR / f"{sheet['id']}.json"
             print(
                 f"{path.name}: {len(chunk_elements)} elements "
