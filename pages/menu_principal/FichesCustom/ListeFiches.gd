@@ -4,6 +4,8 @@ const DATA_PATH: String = "res://data/fiches/";
 @onready var ListeFiches = %ListeFiches;
 
 var bt_node = preload("res://pages/menu_principal/FichesCustom/Bt_Fiche.tscn");
+var _sheet_buttons: Array[ButtonFiche] = [];
+var _default_hint: String = "";
 
 func _on_bt_retour_pressed() -> void:
 	get_tree().change_scene_to_file("res://pages/menu_principal/MainMenu.tscn");
@@ -11,11 +13,36 @@ func _on_bt_retour_pressed() -> void:
 func add_fiche_button(f_name: String, f_path: String, readonly: bool) -> ButtonFiche:
 	var mbt: ButtonFiche = bt_node.instantiate();
 	mbt.texte = f_name;
+	mbt.set_meta("search_key", Lib.traite_txt(f_name));
+	mbt.set_meta("sheet_path", f_path);
 	ListeFiches.add_child(mbt);
+	_sheet_buttons.append(mbt);
 	#
 	mbt.pressed.connect(click_fiche_bt.bind(f_path, readonly));
 	#
 	return mbt;
+
+
+func _on_search_text_changed(_new_text: String) -> void:
+	_apply_search_filter();
+
+
+func _apply_search_filter() -> void:
+	var query: String = Lib.traite_txt(%SearchBar.text.strip_edges());
+	var visible_count: int = 0;
+	for button in _sheet_buttons:
+		var search_key: String = str(button.get_meta("search_key", ""));
+		var matches: bool = query.is_empty() or search_key.contains(query);
+		button.visible = matches;
+		if matches:
+			visible_count += 1;
+	#
+	if query.is_empty():
+		%HintLabel.text = _default_hint;
+	elif visible_count == 0:
+		%HintLabel.text = tr("No sheets match your search.");
+	else:
+		%HintLabel.text = tr("Search results: %d") % visible_count;
 
 
 func click_fiche_bt(fp: String, readonly: bool) -> void:
@@ -28,7 +55,7 @@ func _ready() -> void:
 	#
 	var sheet_count: int = 0;
 	for fp in Lib.get_fiches():
-		if not fp.ends_with(".json"):
+		if not fp.ends_with(".json") and not Lib.is_dictionary_sheet_path(fp):
 			continue;
 		#
 		var langs: Array[String] = Lib.get_fiche_langs(fp);
@@ -57,9 +84,13 @@ func _ready() -> void:
 			sheet_count += 1;
 	#
 	if sheet_count == 0:
-		%HintLabel.text = tr("No sheets for this language pair yet. Create one with +.");
+		_default_hint = tr("No sheets for this language pair yet. Create one with +.");
 	elif Global.ui_locale != "fr":
-		%HintLabel.text = tr("Practice a sheet in Quiz to improve its mastery.");
+		_default_hint = tr("Practice a sheet in Quiz to improve its mastery.");
+	else:
+		_default_hint = %HintLabel.text;
+	%HintLabel.text = _default_hint;
+	_apply_search_filter();
 
 func _on_bt_nouvelle_fiche_pressed() -> void:
 	Global.ouverture_fiche = "";

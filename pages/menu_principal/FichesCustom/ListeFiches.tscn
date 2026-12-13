@@ -100,6 +100,14 @@ vertical_alignment = 1
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
+[node name="SearchBar" type="LineEdit" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(360, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+placeholder_text = "Search sheets..."
+clear_button_enabled = true
+
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 3
@@ -167,4 +175,5 @@ size_flags_vertical = 3
 theme_override_constants/separation = 25
 
 [connection signal="pressed" from="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour" to="." method="_on_bt_retour_pressed"]
+[connection signal="text_changed" from="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/SearchBar" to="." method="_on_search_text_changed"]
 [connection signal="pressed" from="CenterContainer/ScrollContainer/CenterContainer/VBoxContainer/VBoxContainer/Fiche+/Button" to="." method="_on_bt_nouvelle_fiche_pressed"]

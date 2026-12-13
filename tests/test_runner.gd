@@ -24,6 +24,7 @@ func _ready() -> void:
 	_run("load_file", _test_load_file)
 	_run("fiche accessors", _test_fiche_accessors)
 	_run("dictionary sheets", _test_dictionary_sheets)
+	_run("sheet search", _test_sheet_search)
 	_run("element importance", _test_importance)
 	_run("tracking: record_answer", _test_tracking_record)
 	_run("tracking: rebuild_state", _test_tracking_rebuild)
@@ -229,6 +230,50 @@ func _test_dictionary_sheets() -> void:
 	var mastery: Dictionary = Lib.get_sheet_mastery(path, "en", "fr")
 	_eq(int(mastery.get("total", 0)), expected_total, "dictionary sheet mastery total")
 	Lib.forget_fiche(path)
+
+
+func _test_sheet_search() -> void:
+	var old_src: String = Global.current_lang_src
+	var old_dst: String = Global.current_lang_dst
+	Global.current_lang_src = "en"
+	Global.current_lang_dst = "fr"
+	#
+	var scene: Control = load("res://pages/menu_principal/FichesCustom/ListeFiches.tscn").instantiate()
+	add_child(scene)
+	#
+	var list: VBoxContainer = scene.get_node("%ListeFiches")
+	var dictionary_count: int = 0
+	for child in list.get_children():
+		if child is ButtonFiche and Lib.is_dictionary_sheet_path(
+				str(child.get_meta("sheet_path", ""))
+			):
+			dictionary_count += 1
+	_check(dictionary_count >= 20, "dictionary sheets visible for en -> fr")
+	#
+	var search: LineEdit = scene.get_node("%SearchBar")
+	search.text = "dictionary level 20"
+	scene.call("_on_search_text_changed", search.text)
+	var visible_dictionary_count: int = 0
+	for child in list.get_children():
+		if child is ButtonFiche and child.visible:
+			var path: String = str(child.get_meta("sheet_path", ""))
+			if Lib.is_dictionary_sheet_path(path):
+				visible_dictionary_count += 1
+				_check(path.ends_with("/20"), "search keeps only dictionary level 20")
+	_check(visible_dictionary_count >= 1, "search keeps dictionary level 20 visible")
+	#
+	search.text = "zzzz-no-match"
+	scene.call("_on_search_text_changed", search.text)
+	var visible_after: int = 0
+	for child in list.get_children():
+		if child is ButtonFiche and child.visible:
+			visible_after += 1
+	_eq(visible_after, 0, "search hides all sheets when nothing matches")
+	#
+	remove_child(scene)
+	scene.queue_free()
+	Global.current_lang_src = old_src
+	Global.current_lang_dst = old_dst
 
 
 func _test_importance() -> void:
