@@ -1,6 +1,5 @@
 extends Control
 
-const DATA_PATH: String = "res://data/fiches/";
 @onready var ListeFiches = %ListeFiches;
 
 var bt_node = preload("res://pages/menu_principal/FichesCustom/Bt_Fiche.tscn");
@@ -98,10 +97,8 @@ func _ready() -> void:
 	#
 	if sheet_count == 0:
 		_default_hint = tr("No sheets for this language pair yet. Create one with +.");
-	elif Global.ui_locale != "fr":
-		_default_hint = tr("Practice a sheet in Quiz to improve its mastery.");
 	else:
-		_default_hint = %HintLabel.text;
+		_default_hint = tr("Practice a sheet in Quiz to improve its mastery.");
 	%HintLabel.text = _default_hint;
 	_apply_search_filter();
 

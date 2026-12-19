@@ -111,7 +111,9 @@ func _on_node_added(node: Node) -> void:
 	if node.get_parent() == get_tree().root:
 		translate_ui.call_deferred(node);
 
-# Traduit récursivement les Label et Button d'une scène.
+# Traduit récursivement les textes statiques d'une scène.
+# Les nouveaux écrans doivent déclarer des clés traduisibles dans leurs scènes
+# (ou utiliser tr()) ; ce passage reste le filet de sécurité pour l'existant.
 func translate_ui(root: Node = null) -> void:
 	if root == null:
 		root = get_tree().current_scene;
@@ -125,7 +127,14 @@ func translate_current_scene() -> void:
 func _translate_node(node: Node) -> void:
 	if node is Label:
 		var label: Label = node;
-		label.text = tr(label.text);
+		if not label.text.is_empty():
+			label.text = tr(label.text);
+	elif node is OptionButton:
+		var option: OptionButton = node;
+		for i in range(option.item_count):
+			var item_text: String = option.get_item_text(i);
+			if not item_text.is_empty():
+				option.set_item_text(i, tr(item_text));
 	elif node is Button:
 		var button: Button = node;
 		if not button.text.is_empty():
