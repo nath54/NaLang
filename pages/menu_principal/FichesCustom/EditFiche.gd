@@ -156,36 +156,17 @@ func _load_existing(path: String) -> void:
 
 
 func _add_row(element_id: String, element: Dictionary) -> void:
-	var row: HBoxContainer = HBoxContainer.new();
-	row.add_theme_constant_override("separation", 10);
-
-	var src_edit: LineEdit = LineEdit.new();
-	src_edit.size_flags_horizontal = Control.SIZE_EXPAND_FILL;
-	src_edit.placeholder_text = tr("word / expression (separated by ;)");
-
-	var dst_edit: LineEdit = LineEdit.new();
-	dst_edit.size_flags_horizontal = Control.SIZE_EXPAND_FILL;
-	dst_edit.placeholder_text = tr("translation (separated by ;)");
-
-	var remove: Button = Button.new();
-	remove.text = "X";
-	remove.custom_minimum_size = Vector2(40, 0);
-	remove.pressed.connect(_remove_row.bind(row));
-
-	row.add_child(src_edit);
-	row.add_child(dst_edit);
-	row.add_child(remove);
-
-	row.set_meta("src_edit", src_edit);
-	row.set_meta("dst_edit", dst_edit);
-	row.set_meta("element_id", element_id);
-	row.set_meta("element", element.duplicate(true));
-
+	var row: EditFicheRow = EditFicheRow.create(
+		element_id,
+		element,
+		col_lang_src,
+		col_lang_dst
+	);
+	row.remove_requested.connect(_remove_row);
 	%Rows.add_child(row);
-	_refresh_row(row);
 
 
-func _remove_row(row: Node) -> void:
+func _remove_row(row: EditFicheRow) -> void:
 	row.queue_free();
 
 
@@ -193,57 +174,23 @@ func _on_bt_add_row_pressed() -> void:
 	_add_row(Lib.generate_uuid(), {});
 
 
-func _join_words(words: Array) -> String:
-	return "; ".join(PackedStringArray(words));
+func _refresh_row(row: EditFicheRow) -> void:
+	row.refresh(col_lang_src, col_lang_dst);
 
 
-func _split_words(text: String) -> Array[String]:
-	var result: Array[String] = [];
-	for part in text.split(";", true):
-		var word: String = part.strip_edges();
-		if not word.is_empty():
-			result.append(word);
-	return result;
-
-
-func _refresh_row(row: Node) -> void:
-	var element: Dictionary = row.get_meta("element", {});
-	var src_edit: LineEdit = row.get_meta("src_edit");
-	var dst_edit: LineEdit = row.get_meta("dst_edit");
-	src_edit.text = _join_words(element.get(col_lang_src, []));
-	dst_edit.text = _join_words(element.get(col_lang_dst, []));
-
-
-func _commit_row(row: Node) -> void:
-	var element: Dictionary = row.get_meta("element", {}).duplicate(true);
-	var src_edit: LineEdit = row.get_meta("src_edit");
-	var dst_edit: LineEdit = row.get_meta("dst_edit");
-
-	var src_words: Array[String] = _split_words(src_edit.text);
-	var dst_words: Array[String] = _split_words(dst_edit.text);
-
-	if src_words.is_empty():
-		element.erase(col_lang_src);
-	else:
-		element[col_lang_src] = src_words;
-
-	if dst_words.is_empty():
-		element.erase(col_lang_dst);
-	else:
-		element[col_lang_dst] = dst_words;
-
-	row.set_meta("element", element);
+func _commit_row(row: EditFicheRow) -> void:
+	row.commit(col_lang_src, col_lang_dst);
 
 
 func _commit_rows() -> void:
 	for row in %Rows.get_children():
-		if row is HBoxContainer and not row.is_queued_for_deletion():
+		if row is EditFicheRow and not row.is_queued_for_deletion():
 			_commit_row(row);
 
 
 func _refresh_rows() -> void:
 	for row in %Rows.get_children():
-		if row is HBoxContainer and not row.is_queued_for_deletion():
+		if row is EditFicheRow and not row.is_queued_for_deletion():
 			_refresh_row(row);
 
 
@@ -260,14 +207,14 @@ func _build_sheet_data() -> Dictionary:
 
 	var elements: Dictionary = {};
 	for row in %Rows.get_children():
-		if not row is HBoxContainer or row.is_queued_for_deletion():
+		if not row is EditFicheRow or row.is_queued_for_deletion():
 			continue;
 
-		var element_id: String = str(row.get_meta("element_id", ""));
+		var element_id: String = row.get_element_id();
 		if element_id.is_empty():
 			element_id = Lib.generate_uuid();
 
-		var element: Dictionary = row.get_meta("element", {}).duplicate(true);
+		var element: Dictionary = row.get_element();
 
 		# Nettoie les langues vides.
 		for key in element.keys():

@@ -72,10 +72,10 @@ static func create(
 
 	# Instantiate the scene
 	var row: EditFicheRow = scene.instantiate();
-	
+
 	# Give it its initial data.
 	row.setup(element_id_value, element_value, lang_src_value, lang_dst_value);
-	
+
 	# Return the final constructed node
 	return row;
 
@@ -103,7 +103,7 @@ func setup(
 
 # Updates the displayed languages and refreshes both LineEdits from element.
 func refresh(lang_src_value: String, lang_dst_value: String) -> void:
-	
+
 	# Update the nodes attributes
 	lang_src = lang_src_value;
 	lang_dst = lang_dst_value;
