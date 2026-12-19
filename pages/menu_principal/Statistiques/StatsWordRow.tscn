@@ -1,53 +1,53 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene format=3 uid="uid://yhdsiyyxsrfh"]
 
-[ext_resource type="Script" path="res://pages/menu_principal/Statistiques/StatsWordRow.gd" id="1_row"]
+[ext_resource type="Script" uid="uid://boibg8jj3rw26" path="res://pages/menu_principal/Statistiques/StatsWordRow.gd" id="1_row"]
 [ext_resource type="PackedScene" path="res://res/KnowledgeDot.tscn" id="2_dot"]
 
-[node name="StatsWordRow" type="PanelContainer"]
+[node name="StatsWordRow" type="PanelContainer" unique_id=387824649]
 size_flags_horizontal = 3
 theme_type_variation = &"ListRow"
 script = ExtResource("1_row")
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1823689919]
 layout_mode = 2
 theme_override_constants/margin_left = 12
 theme_override_constants/margin_top = 8
 theme_override_constants/margin_right = 12
 theme_override_constants/margin_bottom = 8
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=216890845]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="KnowledgeDot" parent="MarginContainer/HBoxContainer" instance=ExtResource("2_dot")]
+[node name="KnowledgeDot" parent="MarginContainer/HBoxContainer" unique_id=1284146205 instance=ExtResource("2_dot")]
 unique_name_in_owner = true
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=7234775]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 2
 
-[node name="WordLabel" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer"]
+[node name="WordLabel" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=1875401007]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Word"
 autowrap_mode = 3
 
-[node name="DetailLabel" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer"]
+[node name="DetailLabel" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=994695494]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
-theme_override_colors/font_color = Color(0.65, 0.65, 0.65, 1)
+theme_override_colors/font_color = Color(0.17785355, 0.17785347, 0.17785335, 1)
 theme_override_font_sizes/font_size = 12
 autowrap_mode = 3
 
-[node name="ProgressBar" type="ProgressBar" parent="MarginContainer/HBoxContainer/VBoxContainer"]
+[node name="ProgressBar" type="ProgressBar" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=1337161590]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 8)
 layout_mode = 2
 show_percentage = false
 
-[node name="ScoreLabel" type="Label" parent="MarginContainer/HBoxContainer"]
+[node name="ScoreLabel" type="Label" parent="MarginContainer/HBoxContainer" unique_id=1564480477]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(80, 0)
 layout_mode = 2

@@ -1,7 +1,7 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene format=3 uid="uid://clelwm7lx3dm3"]
 
-[ext_resource type="Script" path="res://pages/menu_principal/Statistiques/StatsCurve.gd" id="1_curve"]
-[ext_resource type="Script" path="res://pages/menu_principal/Statistiques/StatsCurvePlot.gd" id="2_plot"]
+[ext_resource type="Script" uid="uid://d1j5gqoi8lovy" path="res://pages/menu_principal/Statistiques/StatsCurve.gd" id="1_curve"]
+[ext_resource type="Script" uid="uid://yifoo5cm0w4r" path="res://pages/menu_principal/Statistiques/StatsCurvePlot.gd" id="2_plot"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_swatch_mastered"]
 bg_color = Color(0.3, 0.78, 0.45, 1)
@@ -24,87 +24,87 @@ corner_radius_top_right = 2
 corner_radius_bottom_right = 2
 corner_radius_bottom_left = 2
 
-[node name="StatsCurve" type="PanelContainer"]
+[node name="StatsCurve" type="PanelContainer" unique_id=198628316]
 custom_minimum_size = Vector2(0, 300)
 size_flags_horizontal = 3
 theme_type_variation = &"ListRow"
 script = ExtResource("1_curve")
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1972992611]
 layout_mode = 2
 theme_override_constants/margin_left = 12
 theme_override_constants/margin_top = 12
 theme_override_constants/margin_right = 12
 theme_override_constants/margin_bottom = 12
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=981366809]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Legend" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+[node name="Legend" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=858145381]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 18
 
-[node name="MasteredItem" type="HBoxContainer" parent="MarginContainer/VBoxContainer/Legend"]
+[node name="MasteredItem" type="HBoxContainer" parent="MarginContainer/VBoxContainer/Legend" unique_id=1063607401]
 layout_mode = 2
 theme_override_constants/separation = 6
 
-[node name="Swatch" type="Panel" parent="MarginContainer/VBoxContainer/Legend/MasteredItem"]
+[node name="Swatch" type="Panel" parent="MarginContainer/VBoxContainer/Legend/MasteredItem" unique_id=1745866386]
 custom_minimum_size = Vector2(12, 12)
 layout_mode = 2
 size_flags_vertical = 4
 theme_override_styles/panel = SubResource("StyleBoxFlat_swatch_mastered")
 
-[node name="LegendMasteredLabel" type="Label" parent="MarginContainer/VBoxContainer/Legend/MasteredItem"]
+[node name="LegendMasteredLabel" type="Label" parent="MarginContainer/VBoxContainer/Legend/MasteredItem" unique_id=1334086463]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 13
 text = "Mastered: 0"
 
-[node name="MasteryItem" type="HBoxContainer" parent="MarginContainer/VBoxContainer/Legend"]
+[node name="MasteryItem" type="HBoxContainer" parent="MarginContainer/VBoxContainer/Legend" unique_id=204505173]
 layout_mode = 2
 theme_override_constants/separation = 6
 
-[node name="Swatch" type="Panel" parent="MarginContainer/VBoxContainer/Legend/MasteryItem"]
+[node name="Swatch" type="Panel" parent="MarginContainer/VBoxContainer/Legend/MasteryItem" unique_id=990810054]
 custom_minimum_size = Vector2(12, 12)
 layout_mode = 2
 size_flags_vertical = 4
 theme_override_styles/panel = SubResource("StyleBoxFlat_swatch_mastery")
 
-[node name="LegendMasteryLabel" type="Label" parent="MarginContainer/VBoxContainer/Legend/MasteryItem"]
+[node name="LegendMasteryLabel" type="Label" parent="MarginContainer/VBoxContainer/Legend/MasteryItem" unique_id=549652245]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 13
 text = "Average mastery: 0 %"
 
-[node name="SuccessItem" type="HBoxContainer" parent="MarginContainer/VBoxContainer/Legend"]
+[node name="SuccessItem" type="HBoxContainer" parent="MarginContainer/VBoxContainer/Legend" unique_id=84502395]
 layout_mode = 2
 theme_override_constants/separation = 6
 
-[node name="Swatch" type="Panel" parent="MarginContainer/VBoxContainer/Legend/SuccessItem"]
+[node name="Swatch" type="Panel" parent="MarginContainer/VBoxContainer/Legend/SuccessItem" unique_id=814895905]
 custom_minimum_size = Vector2(12, 12)
 layout_mode = 2
 size_flags_vertical = 4
 theme_override_styles/panel = SubResource("StyleBoxFlat_swatch_success")
 
-[node name="LegendSuccessLabel" type="Label" parent="MarginContainer/VBoxContainer/Legend/SuccessItem"]
+[node name="LegendSuccessLabel" type="Label" parent="MarginContainer/VBoxContainer/Legend/SuccessItem" unique_id=1633521577]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 13
 text = "Success rate: 0 %"
 
-[node name="EmptyLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+[node name="EmptyLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=660978315]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_colors/font_color = Color(0.65, 0.65, 0.65, 1)
+theme_override_colors/font_color = Color(0.24405202, 0.24405205, 0.24405202, 1)
 text = "No answers yet. Complete a quiz to see your progression."
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
 
-[node name="Plot" type="Control" parent="MarginContainer/VBoxContainer"]
+[node name="Plot" type="Control" parent="MarginContainer/VBoxContainer" unique_id=1278757473]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 230)
 layout_mode = 2

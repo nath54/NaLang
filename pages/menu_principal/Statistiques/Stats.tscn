@@ -1,11 +1,11 @@
-[gd_scene load_steps=5 format=3]
+[gd_scene format=3 uid="uid://ckpcxb6rqtv2v"]
 
-[ext_resource type="Script" path="res://pages/menu_principal/Statistiques/Stats.gd" id="1_stats"]
-[ext_resource type="PackedScene" path="res://pages/menu_principal/Statistiques/StatsCard.tscn" id="2_card"]
+[ext_resource type="Script" uid="uid://efpa2gg0m7wo" path="res://pages/menu_principal/Statistiques/Stats.gd" id="1_stats"]
+[ext_resource type="PackedScene" uid="uid://drybm8dcnrgvc" path="res://pages/menu_principal/Statistiques/StatsCard.tscn" id="2_card"]
 [ext_resource type="PackedScene" path="res://pages/menu_principal/Statistiques/StatsCurve.tscn" id="3_curve"]
-[ext_resource type="Texture2D" path="res://res/icons/back.svg" id="4_back"]
+[ext_resource type="Texture2D" uid="uid://dx8ler07liq0p" path="res://res/icons/back.svg" id="4_back"]
 
-[node name="Stats" type="Control"]
+[node name="Stats" type="Control" unique_id=1731092916]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -14,7 +14,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_stats")
 
-[node name="Panel" type="Panel" parent="."]
+[node name="Panel" type="Panel" parent="." unique_id=450335053]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -22,7 +22,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1359311473]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -34,27 +34,28 @@ theme_override_constants/margin_top = 15
 theme_override_constants/margin_right = 15
 theme_override_constants/margin_bottom = 15
 
-[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer"]
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer" unique_id=1626158898]
 layout_mode = 2
 follow_focus = true
+scroll_vertical = 100
 
-[node name="CenterContainer" type="CenterContainer" parent="MarginContainer/ScrollContainer"]
+[node name="CenterContainer" type="CenterContainer" parent="MarginContainer/ScrollContainer" unique_id=568202370]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer" unique_id=982647177]
 custom_minimum_size = Vector2(560, 0)
 layout_mode = 2
 theme_override_constants/separation = 12
 
-[node name="Header" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="Header" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=488305318]
 layout_mode = 2
 
-[node name="BtRetour" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Header"]
+[node name="BtRetour" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Header" unique_id=205238517]
 custom_minimum_size = Vector2(130, 40)
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Header/BtRetour"]
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Header/BtRetour" unique_id=519478879]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -66,18 +67,18 @@ theme_override_constants/margin_top = 8
 theme_override_constants/margin_right = 8
 theme_override_constants/margin_bottom = 8
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Header/BtRetour/MarginContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Header/BtRetour/MarginContainer" unique_id=451012862]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="TextureRect" type="TextureRect" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Header/BtRetour/MarginContainer/HBoxContainer"]
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Header/BtRetour/MarginContainer/HBoxContainer" unique_id=486405719]
 custom_minimum_size = Vector2(24, 24)
 layout_mode = 2
 texture = ExtResource("4_back")
 expand_mode = 5
 stretch_mode = 5
 
-[node name="BackButtonLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Header/BtRetour/MarginContainer/HBoxContainer"]
+[node name="BackButtonLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Header/BtRetour/MarginContainer/HBoxContainer" unique_id=920409486]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 4
@@ -86,7 +87,7 @@ text = "Back"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="PageTitle" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="PageTitle" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1014223402]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
@@ -94,10 +95,10 @@ text = "Statistics"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="HSeparator" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1719245510]
 layout_mode = 2
 
-[node name="NoDataHint" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="NoDataHint" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=399125563]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
@@ -107,27 +108,28 @@ text = "No quiz answers yet. Complete a quiz to see your statistics."
 horizontal_alignment = 1
 autowrap_mode = 3
 
-[node name="FiltersGrid" type="GridContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="FiltersGrid" type="GridContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=61075573]
 layout_mode = 2
 theme_override_constants/h_separation = 10
 theme_override_constants/v_separation = 8
 columns = 2
 
-[node name="PairFilter" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid"]
+[node name="PairFilter" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid" unique_id=687970775]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 4
 
-[node name="FilterLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid/PairFilter"]
+[node name="FilterLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid/PairFilter" unique_id=719671950]
 layout_mode = 2
 theme_override_font_sizes/font_size = 13
 text = "Language pair"
 
-[node name="OptPair" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid/PairFilter"]
+[node name="OptPair" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid/PairFilter" unique_id=1377868497]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 36)
 layout_mode = 2
 size_flags_horizontal = 3
+autowrap_mode = 3
 selected = 0
 item_count = 2
 popup/item_0/text = "Current language pair"
@@ -135,21 +137,22 @@ popup/item_0/id = 0
 popup/item_1/text = "All language pairs"
 popup/item_1/id = 1
 
-[node name="PeriodFilter" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid"]
+[node name="PeriodFilter" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid" unique_id=1568498081]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 4
 
-[node name="FilterLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid/PeriodFilter"]
+[node name="FilterLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid/PeriodFilter" unique_id=2103440986]
 layout_mode = 2
 theme_override_font_sizes/font_size = 13
 text = "Period"
 
-[node name="OptPeriod" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid/PeriodFilter"]
+[node name="OptPeriod" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid/PeriodFilter" unique_id=2047644479]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 36)
 layout_mode = 2
 size_flags_horizontal = 3
+autowrap_mode = 3
 selected = 0
 item_count = 3
 popup/item_0/text = "All time"
@@ -159,21 +162,22 @@ popup/item_1/id = 1
 popup/item_2/text = "Last 30 days"
 popup/item_2/id = 2
 
-[node name="QuizTypeFilter" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid"]
+[node name="QuizTypeFilter" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid" unique_id=1833980787]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 4
 
-[node name="FilterLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid/QuizTypeFilter"]
+[node name="FilterLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid/QuizTypeFilter" unique_id=1489007621]
 layout_mode = 2
 theme_override_font_sizes/font_size = 13
 text = "Quiz type"
 
-[node name="OptQuizType" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid/QuizTypeFilter"]
+[node name="OptQuizType" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid/QuizTypeFilter" unique_id=474376218]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 36)
 layout_mode = 2
 size_flags_horizontal = 3
+autowrap_mode = 3
 selected = 0
 item_count = 3
 popup/item_0/text = "All quiz types"
@@ -183,21 +187,22 @@ popup/item_1/id = 1
 popup/item_2/text = "Cards"
 popup/item_2/id = 2
 
-[node name="DirectionFilter" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid"]
+[node name="DirectionFilter" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid" unique_id=1210298982]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 4
 
-[node name="FilterLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid/DirectionFilter"]
+[node name="FilterLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid/DirectionFilter" unique_id=1621590557]
 layout_mode = 2
 theme_override_font_sizes/font_size = 13
 text = "Direction"
 
-[node name="OptDirection" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid/DirectionFilter"]
+[node name="OptDirection" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FiltersGrid/DirectionFilter" unique_id=86433292]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 36)
 layout_mode = 2
 size_flags_horizontal = 3
+autowrap_mode = 3
 selected = 0
 item_count = 3
 popup/item_0/text = "Both directions"
@@ -207,13 +212,13 @@ popup/item_1/id = 1
 popup/item_2/text = "Recognition (dst -> src)"
 popup/item_2/id = 2
 
-[node name="OverviewTitle" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="OverviewTitle" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=476934057]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Overview"
 
-[node name="OverviewGrid" type="GridContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="OverviewGrid" type="GridContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1664968553]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
@@ -221,104 +226,104 @@ theme_override_constants/h_separation = 10
 theme_override_constants/v_separation = 10
 columns = 2
 
-[node name="CardMastered" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" instance=ExtResource("2_card")]
+[node name="CardMastered" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" unique_id=474844955 instance=ExtResource("2_card")]
 unique_name_in_owner = true
 layout_mode = 2
 card_title = "Mastered"
 
-[node name="CardInProgress" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" instance=ExtResource("2_card")]
+[node name="CardInProgress" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" unique_id=105346558 instance=ExtResource("2_card")]
 unique_name_in_owner = true
 layout_mode = 2
 card_title = "In progress"
 
-[node name="CardToReview" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" instance=ExtResource("2_card")]
+[node name="CardToReview" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" unique_id=1775865834 instance=ExtResource("2_card")]
 unique_name_in_owner = true
 layout_mode = 2
 card_title = "To review"
 
-[node name="CardNeverWorked" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" instance=ExtResource("2_card")]
+[node name="CardNeverWorked" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" unique_id=1887701450 instance=ExtResource("2_card")]
 unique_name_in_owner = true
 layout_mode = 2
 card_title = "Never worked"
 
-[node name="CardAverageMastery" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" instance=ExtResource("2_card")]
+[node name="CardAverageMastery" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" unique_id=986012757 instance=ExtResource("2_card")]
 unique_name_in_owner = true
 layout_mode = 2
 card_title = "Average mastery"
 
-[node name="CardSuccessRate" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" instance=ExtResource("2_card")]
+[node name="CardSuccessRate" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" unique_id=1754565585 instance=ExtResource("2_card")]
 unique_name_in_owner = true
 layout_mode = 2
 card_title = "Success rate"
 
-[node name="CardAnswers" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" instance=ExtResource("2_card")]
+[node name="CardAnswers" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" unique_id=1286725317 instance=ExtResource("2_card")]
 unique_name_in_owner = true
 layout_mode = 2
 card_title = "Answers"
 
-[node name="CardStudyTime" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" instance=ExtResource("2_card")]
+[node name="CardStudyTime" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" unique_id=741090488 instance=ExtResource("2_card")]
 unique_name_in_owner = true
 layout_mode = 2
 card_title = "Study time"
 
-[node name="CardActiveDays" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" instance=ExtResource("2_card")]
+[node name="CardActiveDays" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" unique_id=1648004347 instance=ExtResource("2_card")]
 unique_name_in_owner = true
 layout_mode = 2
 card_title = "Active days"
 
-[node name="CardCurrentStreak" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" instance=ExtResource("2_card")]
+[node name="CardCurrentStreak" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" unique_id=1994534552 instance=ExtResource("2_card")]
 unique_name_in_owner = true
 layout_mode = 2
 card_title = "Current streak"
 
-[node name="CardCustomSheets" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" instance=ExtResource("2_card")]
+[node name="CardCustomSheets" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" unique_id=1181135921 instance=ExtResource("2_card")]
 unique_name_in_owner = true
 layout_mode = 2
 card_title = "Custom sheets"
 
-[node name="CardMasteredWeek" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" instance=ExtResource("2_card")]
+[node name="CardMasteredWeek" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OverviewGrid" unique_id=675100651 instance=ExtResource("2_card")]
 unique_name_in_owner = true
 layout_mode = 2
 card_title = "Mastered this week"
 
-[node name="DirectionTitle" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="DirectionTitle" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1135245509]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Direction breakdown"
 
-[node name="DirectionRow" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="DirectionRow" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=2059480580]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 10
 
-[node name="CardRecall" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/DirectionRow" instance=ExtResource("2_card")]
+[node name="CardRecall" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/DirectionRow" unique_id=251464344 instance=ExtResource("2_card")]
 unique_name_in_owner = true
 layout_mode = 2
 card_title = "Recall (src -> dst)"
 
-[node name="CardRecognition" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/DirectionRow" instance=ExtResource("2_card")]
+[node name="CardRecognition" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/DirectionRow" unique_id=580703009 instance=ExtResource("2_card")]
 unique_name_in_owner = true
 layout_mode = 2
 card_title = "Recognition (dst -> src)"
 
-[node name="ProgressionTitle" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="ProgressionTitle" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1372918733]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Progression"
 
-[node name="StatsCurve" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" instance=ExtResource("3_curve")]
+[node name="StatsCurve" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=917665575 instance=ExtResource("3_curve")]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="HalfMasteredTitle" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HalfMasteredTitle" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=393719650]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Half-mastered words"
 
-[node name="HalfMasteredHint" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HalfMasteredHint" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=2140524028]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.65, 0.65, 0.65, 1)
@@ -326,12 +331,12 @@ theme_override_font_sizes/font_size = 13
 text = "Practice a sheet in Quiz to improve its mastery."
 autowrap_mode = 3
 
-[node name="HalfMasteredList" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HalfMasteredList" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=433958656]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 6
 
-[node name="HalfMasteredEmpty" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HalfMasteredEmpty" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=808021547]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.65, 0.65, 0.65, 1)
@@ -339,18 +344,18 @@ theme_override_font_sizes/font_size = 14
 text = "No half-mastered words yet."
 autowrap_mode = 3
 
-[node name="HardestTitle" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HardestTitle" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1490307385]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Words to review"
 
-[node name="HardestList" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HardestList" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=35325481]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 6
 
-[node name="HardestEmpty" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="HardestEmpty" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=998488883]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.65, 0.65, 0.65, 1)
@@ -358,18 +363,18 @@ theme_override_font_sizes/font_size = 14
 text = "No words to review yet."
 autowrap_mode = 3
 
-[node name="MasteredTitle" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="MasteredTitle" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1065889600]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Mastered words"
 
-[node name="MasteredList" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="MasteredList" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=88777141]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 6
 
-[node name="MasteredEmpty" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="MasteredEmpty" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=954794551]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.65, 0.65, 0.65, 1)
@@ -377,31 +382,31 @@ theme_override_font_sizes/font_size = 14
 text = "No mastered words yet."
 autowrap_mode = 3
 
-[node name="FunFactsTitle" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="FunFactsTitle" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=890293830]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Fun facts"
 
-[node name="FunFactPair" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="FunFactPair" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1580975917]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Most practiced pair: no activity yet"
 autowrap_mode = 3
 
-[node name="FunFactBestDay" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="FunFactBestDay" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=2096819258]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Best day: no activity yet"
 autowrap_mode = 3
 
-[node name="FunFactWeekProgress" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="FunFactWeekProgress" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1570527035]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Mastered this week: +0"
 autowrap_mode = 3
 
-[node name="FunFactLastActivity" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+[node name="FunFactLastActivity" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1118434585]
 unique_name_in_owner = true
 layout_mode = 2
 text = "No activity yet"
