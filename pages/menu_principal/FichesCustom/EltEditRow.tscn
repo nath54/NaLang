@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://c6rkdtjteffbk"]
+
+[ext_resource type="Script" uid="uid://cnqx442vd6heh" path="res://pages/menu_principal/FichesCustom/elt_edit_row.gd" id="1_hdybl"]
+
+[node name="EltEditRow" type="HBoxContainer" unique_id=1899885328]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 30.0
+grow_horizontal = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+script = ExtResource("1_hdybl")
+
+[node name="SrcEdit" type="LineEdit" parent="." unique_id=451842435]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "word / expression (separated by ;)"
+
+[node name="DstEdit" type="LineEdit" parent="." unique_id=1718204233]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "translation (separated by ;)"
+
+[node name="RemoveButton" type="Button" parent="." unique_id=1393354200]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "×"
