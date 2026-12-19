@@ -3,6 +3,10 @@ extends Control
 # Session d'exercices pour une leçon de cours.
 # Types supportés pour l'instant : mcq, cloze, typing.
 
+const CHOICE_BUTTON_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/Exercices/ChoiceButton.tscn"
+);
+
 var exercises: Array[Dictionary] = []
 var current_index: int = -1
 var current_exercise: Dictionary = {}
@@ -183,9 +187,8 @@ func _build_choices() -> void:
 	%Choices.visible = true;
 	for display_index in range(displayed_choice_indices.size()):
 		var original_index: int = displayed_choice_indices[display_index];
-		var bt: Button = Button.new();
+		var bt: Button = CHOICE_BUTTON_SCENE.instantiate();
 		bt.text = str(choices[original_index]);
-		bt.custom_minimum_size = Vector2(0, 44);
 		bt.pressed.connect(_on_choice_pressed.bind(display_index));
 		%Choices.add_child(bt);
 
