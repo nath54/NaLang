@@ -31,68 +31,27 @@ func _ready() -> void:
 
 
 func _load_session() -> void:
-
 	var lesson_id: String = Global.exercise_lesson_id;
-
 	if lesson_id.is_empty():
 		_show_empty(tr("No exercises available."));
 		return;
-
 	#
-	var curriculum: Dictionary = Lib.load_curriculum(
+	exercises = Lib.load_exercises(
+		lesson_id,
 		Global.current_lang_src,
 		Global.current_lang_dst
 	);
-
-	var lesson: Dictionary = Lib.find_lesson(curriculum, lesson_id);
-
-	if lesson.is_empty():
-		_show_empty(tr("No exercises available."));
-		return;
-
-	#
-	var exercise_data: Dictionary = Lib.load_exercise_data(
-		lesson,
-		Global.current_lang_src,
-		Global.current_lang_dst
-	);
-
-	if exercise_data.is_empty():
-		_show_empty(tr("No exercises available."));
-		return;
-
-	#
-	var subtopics: Variant = exercise_data.get("subtopics", []);
-	if typeof(subtopics) != TYPE_ARRAY:
-		_show_empty(tr("No exercises available."));
-		return;
-
-	#
-	for raw_subtopic in subtopics:
-		if typeof(raw_subtopic) != TYPE_DICTIONARY:
-			continue;
-		var subtopic: Dictionary = raw_subtopic;
-		var subtopic_id: String = str(subtopic.get("id", ""));
-		var subtopic_title: String = str(subtopic.get("title", ""));
-		var raw_exercises: Variant = subtopic.get("exercises", []);
-		if typeof(raw_exercises) != TYPE_ARRAY:
-			continue;
-		#
-		for raw_exercise in raw_exercises:
-			if typeof(raw_exercise) != TYPE_DICTIONARY:
-				continue;
-			var exercise: Dictionary = raw_exercise.duplicate(true);
-			exercise["_subtopic_id"] = subtopic_id;
-			exercise["_subtopic_title"] = subtopic_title;
-			exercises.append(exercise);
-	#
 	if exercises.is_empty():
 		_show_empty(tr("No exercises available."));
 		return;
 	#
 	_shuffle_exercises();
 	current_index = 0;
-	%TitleLabel.text = Global.exercise_title if not Global.exercise_title.is_empty() else tr("Exercises");
+	%TitleLabel.text = (
+		Global.exercise_title
+		if not Global.exercise_title.is_empty()
+		else tr("Exercises")
+	);
 	_start_question();
 
 
@@ -113,11 +72,7 @@ func _show_empty(message: String) -> void:
 
 
 func _shuffle_exercises() -> void:
-	for i in range(exercises.size() - 1, 0, -1):
-		var j: int = Global.rng.randi_range(0, i);
-		var tmp: Dictionary = exercises[i];
-		exercises[i] = exercises[j];
-		exercises[j] = tmp;
+	Lib.shuffle_exercises(exercises);
 
 
 func _start_question() -> void:
@@ -166,15 +121,7 @@ func _clear_choices() -> void:
 
 
 func _shuffled_indices(size: int) -> Array[int]:
-	var indices: Array[int] = [];
-	for i in range(size):
-		indices.append(i);
-	for i in range(indices.size() - 1, 0, -1):
-		var j: int = Global.rng.randi_range(0, i);
-		var tmp: int = indices[i];
-		indices[i] = indices[j];
-		indices[j] = tmp;
-	return indices;
+	return Lib.shuffled_indices(size);
 
 
 func _build_choices() -> void:
@@ -219,35 +166,16 @@ func _on_input_submitted(_text: String) -> void:
 
 
 func _score_mcq(index: int) -> float:
-	var answer: int = int(current_exercise.get("answer", -1));
-	return 1.0 if index == answer else 0.0;
+	return Lib.score_exercise_mcq(current_exercise, index);
 
 
 func _score_text(user_input: String) -> float:
-	var score: float = 0.0;
-	var normalized_input: String = Lib.traite_txt(user_input);
-	var answers: Variant = current_exercise.get("answer", []);
-	#
-	if typeof(answers) == TYPE_ARRAY:
-		for solution in answers:
-			var candidate: float = 1.0 - Lib.normalized_levenshtein_distance(
-				normalized_input,
-				Lib.traite_txt(str(solution))
-			);
-			if candidate > score:
-				score = candidate;
-	elif typeof(answers) == TYPE_STRING:
-		score = 1.0 - Lib.normalized_levenshtein_distance(
-			normalized_input,
-			Lib.traite_txt(str(answers))
-		);
-	#
-	return clampf(score, 0.0, 1.0);
+	return Lib.score_exercise_text(current_exercise, user_input);
 
 
 func _submit_answer(score: float) -> void:
 	var elapsed_ms: int = maxi(Time.get_ticks_msec() - question_start_ms, 0);
-	CourseProgress.record_exercise(
+	Lib.record_exercise_answer(
 		Global.exercise_lesson_id,
 		current_subtopic_id,
 		str(current_exercise.get("id", "")),
@@ -282,21 +210,7 @@ func _submit_answer(score: float) -> void:
 
 
 func _correct_answer_text() -> String:
-	var exercise_type: String = str(current_exercise.get("type", ""));
-	if exercise_type == "mcq":
-		var choices: Variant = current_exercise.get("choices", []);
-		var answer: int = int(current_exercise.get("answer", -1));
-		if typeof(choices) == TYPE_ARRAY and answer >= 0 and answer < choices.size():
-			return str(choices[answer]);
-		return "";
-	#
-	var answers: Variant = current_exercise.get("answer", []);
-	if typeof(answers) == TYPE_ARRAY:
-		var parts: PackedStringArray = [];
-		for solution in answers:
-			parts.append(str(solution));
-		return " / ".join(parts);
-	return str(answers);
+	return Lib.get_exercise_correct_answer(current_exercise);
 
 
 func _on_bt_next_pressed() -> void:
@@ -312,12 +226,7 @@ func _on_bt_next_pressed() -> void:
 
 func _finish_session() -> void:
 	current_state = 2;
-	var score_sum: float = 0.0;
-	for score in session_scores:
-		score_sum += score;
-	var average: float = 0.0;
-	if session_scores.size() > 0:
-		average = score_sum / float(session_scores.size());
+	var average: float = Lib.average_exercise_score(session_scores);
 	#
 	%ProgressLabel.text = tr("Session complete");
 	%PromptLabel.text = tr("Average score: %.0f %%") % (average * 100.0);

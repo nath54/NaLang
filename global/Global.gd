@@ -60,12 +60,10 @@ var course_view: Dictionary = DEFAULT_COURSE_VIEW.duplicate(true);
 # Charger ici les fiches
 const MAX_LOADED_FICHES: int = 100;
 var loaded_fiches: Dictionary = {}; # "path" -> fiche dict
-var fiches_uses: Dictionary = {}; # "path" -> Nb access
 
 # Charger ici les discussions
 const MAX_LOADED_DISCUSSIONS: int = 100;
 var loaded_discussions: Dictionary = {}; # "path" -> fiche dict
-var discussions_uses: Dictionary = {}; # "path" -> Nb access
 
 
 # Langues actuelles

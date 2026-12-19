@@ -8,7 +8,9 @@ const OPTS_QUIZ_NB_QTS: Dictionary = {
 };
 
 #
-var resbt = preload("res://pages/menu_principal/Quiz/BoutonAjoutFicheQuiz.tscn");
+const BOUTON_AJOUT_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/Quiz/BoutonAjoutFicheQuiz.tscn"
+);
 
 #
 func _ready() -> void:
@@ -33,8 +35,9 @@ func _ready() -> void:
 		Global.quiz_tot_questions = OPTS_QUIZ_NB_QTS[idx_opt_nb_qts];
 	#
 	%OptNbQts.select(idx_opt_nb_qts);
-	if Global.ui_locale != "fr":
-		%HintLabel.text = tr("Questions are weighted toward words you know less. Perfect answers earn a mastery bonus.");
+	%HintLabel.text = tr(
+		"Questions are weighted toward words you know less. Perfect answers earn a mastery bonus."
+	);
 
 #
 func _refresh_option_texts() -> void:
@@ -58,7 +61,7 @@ func ajout_fiche_selection(fiche_path: String) -> void:
 	if not fiche_path in Global.loaded_fiches:
 		Lib.charge_fiche(fiche_path);
 	#
-	var btf: BoutonAjoutFicheQuiz = resbt.instantiate();
+	var btf: BoutonAjoutFicheQuiz = BOUTON_AJOUT_SCENE.instantiate();
 	btf.setup(Lib.get_quiz_source_label(fiche_path), fiche_path, "remove");
 	btf.connect("on_ajout", _on_bouton_fiche_deselectionne);
 	%FicheBtSelecContainer.add_child(btf);
@@ -69,17 +72,17 @@ func enleve_fiche_selection(fiche_path: String, node: BoutonAjoutFicheQuiz) -> v
 	node.queue_free();
 
 #
-func _on_opt_sens_item_selected(index) -> void:
+func _on_opt_sens_item_selected(index: int) -> void:
 	Global.quiz_sens = index;
 	Global.save_settings();
 
 #
-func _on_opt_type_item_selected(index) -> void:
+func _on_opt_type_item_selected(index: int) -> void:
 	Global.quiz_type = index;
 	Global.save_settings();
 
 #
-func _on_bt_plus_pressed():
+func _on_bt_plus_pressed() -> void:
 	%AjoutFicheMenu.visible = true;
 
 #
@@ -97,13 +100,16 @@ func _on_attempted_lessons_selected(fiche_paths: Array[String]) -> void:
 		Global.quiz_selected_fiches.append(fiche_path);
 
 #
-func _on_bouton_fiche_deselectionne(fiche_path: String, bt_node: BoutonAjoutFicheQuiz):
+func _on_bouton_fiche_deselectionne(
+	fiche_path: String,
+	bt_node: BoutonAjoutFicheQuiz
+) -> void:
 	bt_node.queue_free();
 	%AjoutFicheMenu.on_deselected_fiche(fiche_path);
 	Global.quiz_selected_fiches.erase(fiche_path);
 
 #
-func _on_bt_start_quiz_pressed():
+func _on_bt_start_quiz_pressed() -> void:
 	# On ne garde que les fiches qui contiennent les deux langues actuelles.
 	var availables: Array[String] = Lib.get_fiches_availables_for_theses_langs();
 	var usable: Array[String] = [];
@@ -124,10 +130,10 @@ func _on_bt_start_quiz_pressed():
 		get_tree().change_scene_to_file("res://pages/menu_principal/Quiz/Quiz_ecrire.tscn");
 
 #
-func _on_bt_ok_pressed():
+func _on_bt_ok_pressed() -> void:
 	%PopUpNoFicheSelected.visible = false;
 
 #
-func _on_opt_nb_qts_item_selected(index):
+func _on_opt_nb_qts_item_selected(index: int) -> void:
 	Global.quiz_tot_questions = OPTS_QUIZ_NB_QTS[index];
 	Global.save_settings();

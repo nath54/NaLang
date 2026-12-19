@@ -303,3 +303,19 @@ static func traite_txt(str: String) -> String:
 		str = str.replace(l, "");
 	#
 	return str;
+
+
+static func make_search_key(text: String) -> String:
+	# Builds a normalized search key padded with spaces so callers can match
+	# whole normalized words. Arrows and dashes are removed because they are
+	# common in sheet titles but not typed by users when searching.
+	var parts: Array[String] = [];
+	for word in text.split(" ", false):
+		var part: String = TextLib.traite_txt(word);
+		part = part.replace("→", "").replace("←", "");
+		part = part.replace("—", "").replace("–", "").replace("−", "");
+		if not part.is_empty():
+			parts.append(part);
+	if parts.is_empty():
+		return "";
+	return " " + " ".join(parts) + " ";

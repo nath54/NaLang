@@ -249,23 +249,6 @@ func _mastery_detail(mastery: Dictionary) -> String:
 	var coverage: float = float(mastery.get("coverage", 0.0));
 	return tr("Coverage: %d %%") % int(round(coverage * 100.0));
 
-func _green_threshold() -> float:
-	var mastery_cfg: Dictionary = Tracking.get_config().get("mastery", {});
-	return float(mastery_cfg.get("green_threshold", Tracking.DEFAULT_MASTERY_GREEN));
-
-func _lesson_mastery(lesson: Dictionary) -> Dictionary:
-	var course: String = str(lesson.get("course", ""));
-	var course_path: String = "res://data/cours/%s_%s/%s" % [
-		Global.current_lang_src,
-		Global.current_lang_dst,
-		course
-	];
-	return Lib.get_course_mastery(
-		course_path,
-		Global.current_lang_src,
-		Global.current_lang_dst
-	);
-
 func _build_roadmap() -> void:
 	# Cleaning of the current roadmap
 	for child in %Roadmap_Container.get_children():
@@ -307,7 +290,11 @@ func _build_roadmap() -> void:
 			if typeof(raw_lesson) != TYPE_DICTIONARY:
 				continue;
 			var lesson: Dictionary = raw_lesson;
-			var mastery: Dictionary = _lesson_mastery(lesson);
+			var mastery: Dictionary = Lib.get_curriculum_lesson_mastery(
+				lesson,
+				Global.current_lang_src,
+				Global.current_lang_dst
+			);
 			var course: String = str(lesson.get("course", ""));
 			var course_path: String = "res://data/cours/%s_%s/%s" % [
 				Global.current_lang_src,
@@ -327,26 +314,26 @@ func _build_roadmap() -> void:
 			%Roadmap_Container.add_child(row);
 
 func _lesson_tooltip(mastery: Dictionary) -> String:
-	var threshold_pct: int = int(round(_green_threshold() * 100.0));
+	var threshold_pct: int = int(round(Lib.get_green_threshold() * 100.0));
 	var score_pct: int = int(round(float(mastery.get("score", 0.0)) * 100.0));
 	if not bool(mastery.get("has_data", false)):
 		return tr("Practice this lesson to build mastery.");
-	if float(mastery.get("score", 0.0)) >= _green_threshold():
+	if float(mastery.get("score", 0.0)) >= Lib.get_green_threshold():
 		return tr("Mastered with %d %%.") % score_pct;
 	return tr("Current score: %d %%. Reach %d %% for mastery.") % [score_pct, threshold_pct];
 
 func _roadmap_status_text(mastery: Dictionary) -> String:
-	var threshold_pct: int = int(round(_green_threshold() * 100.0));
+	var threshold_pct: int = int(round(Lib.get_green_threshold() * 100.0));
 	var score_pct: int = int(round(float(mastery.get("score", 0.0)) * 100.0));
 	var has_data: bool = bool(mastery.get("has_data", false));
 	if not has_data:
 		return tr("Not practiced yet");
-	if float(mastery.get("score", 0.0)) >= _green_threshold():
+	if float(mastery.get("score", 0.0)) >= Lib.get_green_threshold():
 		return tr("Mastered %d %%") % score_pct;
 	return tr("Score %d %% / %d %%") % [score_pct, threshold_pct];
 
 func _lesson_guidance(lesson: Dictionary, curriculum: Dictionary, mastery: Dictionary) -> String:
-	var threshold: float = _green_threshold();
+	var threshold: float = Lib.get_green_threshold();
 	var threshold_pct: int = int(round(threshold * 100.0));
 	var score: float = float(mastery.get("score", 0.0));
 	var score_pct: int = int(round(score * 100.0));
@@ -494,7 +481,11 @@ func _update_train_button(course_path: String) -> void:
 		return;
 	#
 	var lesson_id: String = str(lesson.get("id", ""));
-	var mastery: Dictionary = _lesson_mastery(lesson);
+	var mastery: Dictionary = Lib.get_curriculum_lesson_mastery(
+		lesson,
+		Global.current_lang_src,
+		Global.current_lang_dst
+	);
 	#
 	%Bt_Entrainer.visible = true;
 	%Bt_Entrainer.disabled = false;

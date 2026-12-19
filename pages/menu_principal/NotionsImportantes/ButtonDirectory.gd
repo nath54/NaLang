@@ -16,7 +16,6 @@ var _mastery_detail: String = "";
 signal bt_pressed(content: String);
 
 func _on_pressed():
-	print("bt dir pressed -> ", content_return_on_pressed);
 	emit_signal("bt_pressed", content_return_on_pressed);
 
 #

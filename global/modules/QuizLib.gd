@@ -5,6 +5,24 @@ extends RefCounted
 
 const QUIZ_WEIGHT_EPSILON: float = 0.0001;
 
+static func roll_question_direction() -> int:
+	if Global.quiz_sens == Global.QUIZ_SENS_DST_SRC:
+		return Global.QUIZ_SENS_DST_SRC;
+	if Global.quiz_sens == Global.QUIZ_SENS_SRC_DST:
+		return Global.QUIZ_SENS_SRC_DST;
+	return Global.rng.randi_range(0, 1);
+
+static func start_quiz_turn() -> bool:
+	if Global.quiz_nb_current_questions >= Global.quiz_tot_questions:
+		return false;
+	Global.current_quiz_question_sens = QuizLib.roll_question_direction();
+	var element_key: String = QuizLib.select_quiz_next_question();
+	if element_key.is_empty():
+		return false;
+	Global.current_quiz_element = element_key;
+	Global.quiz_nb_current_questions += 1;
+	return true;
+
 static func get_current_quiz_pair() -> Array[String]:
 	var pair: Array[String] = [];
 	if Global.current_quiz_question_sens == Global.QUIZ_SENS_DST_SRC:
@@ -35,6 +53,54 @@ static func record_current_quiz_answer(score_value: float, quiz_type: String) ->
 		clampf(score_value, 0.0, 1.0),
 		elapsed_ms
 	);
+
+static func submit_quiz_answer(score_value: float, quiz_type: String) -> void:
+	var clamped_score: float = clampf(score_value, 0.0, 1.0);
+	Global.current_quiz_done_elements[Global.current_quiz_element] = clamped_score;
+	Global.quiz_score += clamped_score;
+	QuizLib.record_current_quiz_answer(clamped_score, quiz_type);
+
+static func get_quiz_result_ratio() -> float:
+	if Global.quiz_nb_answers <= 0:
+		return 0.0;
+	return Global.quiz_score / float(Global.quiz_nb_answers);
+
+static func get_quiz_result_comment_key() -> String:
+	if Global.quiz_nb_answers == 0:
+		return "No question was answered.";
+	var ratio: float = QuizLib.get_quiz_result_ratio();
+	if ratio >= 1.0:
+		return "Perfect score, well done!";
+	if ratio >= 0.8:
+		return "Almost perfect, just a little more effort!";
+	if ratio >= 0.6:
+		return "Good score, keep it up!";
+	if ratio >= 0.5:
+		return "More than half, keep going!";
+	if ratio >= 0.3:
+		return "Bad score, you need to practice!";
+	return "Very bad score, you need to start practicing!";
+
+static func score_input_answer(
+	user_input: String,
+	element: Dictionary,
+	ask_src: bool
+) -> float:
+	var score: float = 0.0;
+	var user_input_traited: String = TextLib.traite_txt(user_input);
+	var words_src: Variant = element.get(Global.current_lang_src, []);
+	var words_dst: Variant = element.get(Global.current_lang_dst, []);
+	var solutions: Variant = words_dst if ask_src else words_src;
+	if typeof(solutions) != TYPE_ARRAY:
+		return score;
+	for solution in solutions:
+		var sol_score: float = 1.0 - TextLib.normalized_levenshtein_distance(
+			user_input_traited,
+			TextLib.traite_txt(str(solution))
+		);
+		if sol_score > score:
+			score = sol_score;
+	return clampf(score, 0.0, 1.0);
 
 static func get_quiz_weight(element_key: String) -> float:
 	var ref: Dictionary = Global.quiz_all_element_refs.get(element_key, {});

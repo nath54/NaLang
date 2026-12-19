@@ -15,28 +15,10 @@ func _ready() -> void:
 
 #
 func init_quiz_turn() -> bool:
-	# On ne lance pas plus de questions que demandé.
-	if Global.quiz_nb_current_questions >= Global.quiz_tot_questions:
+	if not Lib.start_quiz_turn():
 		get_tree().change_scene_to_file("res://pages/menu_principal/Quiz/Quiz_result.tscn");
 		return false;
-	#
-	if Global.quiz_sens == Global.QUIZ_SENS_DST_SRC:
-		Global.current_quiz_question_sens = Global.QUIZ_SENS_DST_SRC;
-	elif Global.quiz_sens == Global.QUIZ_SENS_SRC_DST:
-		Global.current_quiz_question_sens = Global.QUIZ_SENS_SRC_DST;
-	else:
-		Global.current_quiz_question_sens = Global.rng.randi_range(0, 1);
-	#
-	var element_key: String = Lib.select_quiz_next_question();
-	if element_key == "":
-		# Plus aucun élément disponible : le quiz est terminé.
-		get_tree().change_scene_to_file("res://pages/menu_principal/Quiz/Quiz_result.tscn");
-		return false;
-	#
-	Global.current_quiz_element = element_key;
-	Global.quiz_nb_current_questions += 1;
 	current_quiz_state = 1;
-	#
 	return true;
 
 #
@@ -49,8 +31,6 @@ func next_stage_quiz() -> void:
 		current_quiz_state = 2;
 		#
 		var user_input: String = %LineEdit.text;
-		var user_input_traited: String = Lib.traite_txt(user_input);
-		var score: float = 0.0;
 		# Affichage de votre réponse
 		%Label_Votre_Reponse.text = tr("Your answer was: %s") % [user_input];
 		#
@@ -61,15 +41,7 @@ func next_stage_quiz() -> void:
 		var txt_dst: String = "; ".join(PackedStringArray(words_dst));
 		#
 		var ask_src: bool = Global.current_quiz_question_sens == Global.QUIZ_SENS_SRC_DST;
-		var solutions: Array = words_dst if ask_src else words_src;
-		# Calcul du score
-		for sol in solutions:
-			var sol_score: float = 1.0 - Lib.normalized_levenshtein_distance(
-				user_input_traited,
-				Lib.traite_txt(sol)
-			);
-			if sol_score > score:
-				score = sol_score;
+		var score: float = Lib.score_input_answer(user_input, element, ask_src);
 		# Affichage de la bonne réponse
 		var from_lang: String = Global.current_lang_src if ask_src else Global.current_lang_dst;
 		var to_lang: String = Global.current_lang_dst if ask_src else Global.current_lang_src;
@@ -80,9 +52,7 @@ func next_stage_quiz() -> void:
 		];
 		# Affichage du score
 		%Label_Score.text = tr("Score: %.1f") % [score];
-		Global.quiz_score += score;
-		Global.current_quiz_done_elements[Global.current_quiz_element] = score;
-		Lib.record_current_quiz_answer(score, "input");
+		Lib.submit_quiz_answer(score, "input");
 	#
 	elif current_quiz_state == 2:
 		if init_quiz_turn():
@@ -131,22 +101,22 @@ func _on_bt_stop_quiz_pressed() -> void:
 	get_tree().change_scene_to_file("res://pages/menu_principal/Quiz/Quiz_result.tscn");
 
 #
-func _on_bt_start_quiz_pressed():
+func _on_bt_start_quiz_pressed() -> void:
 	#
 	Lib.init_quiz_variables();
 	#
 	next_stage_quiz();
 
 
-func _on_bt_validate_pressed():
+func _on_bt_validate_pressed() -> void:
 	next_stage_quiz();
 
 
-func _on_bt_next_question_pressed():
+func _on_bt_next_question_pressed() -> void:
 	next_stage_quiz();
 
 
-func _input(_event):
+func _input(_event: InputEvent) -> void:
 	if Input.is_action_just_pressed("Quiz_Input_Validate") and current_quiz_state in [1, 2]:
 		next_stage_quiz();
 

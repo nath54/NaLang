@@ -2,7 +2,6 @@
 
 [ext_resource type="PackedScene" uid="uid://fn4oy0g4eyja" path="res://pages/menu_principal/Quiz/AjoutsFichesQuiz.tscn" id="1_5wikr"]
 [ext_resource type="Script" uid="uid://b4k4yivvx3khi" path="res://pages/menu_principal/Quiz/PrepareQuiz.gd" id="1_78kla"]
-[ext_resource type="PackedScene" uid="uid://b8loywylao3cp" path="res://pages/menu_principal/Quiz/PrepareFicheSelect.tscn" id="2_3jg8t"]
 [ext_resource type="Texture2D" uid="uid://dx8ler07liq0p" path="res://res/icons/back.svg" id="2_ulhog"]
 
 [node name="PrepareQuiz" type="Control" unique_id=1867449816]
@@ -125,10 +124,6 @@ custom_minimum_size = Vector2(40, 40)
 layout_mode = 2
 size_flags_horizontal = 0
 text = "+"
-
-[node name="PanelContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FicheBtSelecContainer" unique_id=618850025 instance=ExtResource("2_3jg8t")]
-visible = false
-layout_mode = 2
 
 [node name="HSeparator3" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1947337180]
 custom_minimum_size = Vector2(500, 0)

@@ -138,8 +138,6 @@ static func _reload_after_import() -> void:
 	SettingsLib.apply_ui_theme();
 	Global.loaded_fiches.clear();
 	Global.loaded_discussions.clear();
-	Global.fiches_uses.clear();
-	Global.discussions_uses.clear();
 
 
 static func _backup_relative_path(file_path: String) -> String:

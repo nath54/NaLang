@@ -20,6 +20,32 @@ static func get_element_importance(element: Dictionary, lang: String) -> float:
 	#
 	return Global.DEFAULT_IMPORTANCE;
 
+static func get_green_threshold() -> float:
+	var mastery_cfg: Variant = Tracking.get_config().get("mastery", {});
+	if typeof(mastery_cfg) != TYPE_DICTIONARY:
+		return Tracking.DEFAULT_MASTERY_GREEN;
+	return float(mastery_cfg.get("green_threshold", Tracking.DEFAULT_MASTERY_GREEN));
+
+static func get_orange_threshold() -> float:
+	var mastery_cfg: Variant = Tracking.get_config().get("mastery", {});
+	if typeof(mastery_cfg) != TYPE_DICTIONARY:
+		return Tracking.DEFAULT_MASTERY_ORANGE;
+	return float(mastery_cfg.get("orange_threshold", Tracking.DEFAULT_MASTERY_ORANGE));
+
+static func is_mastered(score: float, has_data: bool) -> bool:
+	return has_data and score >= MasteryLib.get_green_threshold();
+
+static func get_curriculum_lesson_mastery(
+	lesson: Dictionary,
+	src: String,
+	dst: String
+) -> Dictionary:
+	var course: String = str(lesson.get("course", ""));
+	if course.is_empty():
+		return MasteryLib._empty_mastery();
+	var course_path: String = "res://data/cours/%s_%s/%s" % [src, dst, course];
+	return MasteryLib.get_course_mastery(course_path, src, dst);
+
 static func get_sheet_mastery(fiche_path: String, src: String, dst: String) -> Dictionary:
 	var sheet_id: String = FicheLib.get_fiche_id(fiche_path);
 	var elements: Dictionary = FicheLib.get_fiche_elements(fiche_path);

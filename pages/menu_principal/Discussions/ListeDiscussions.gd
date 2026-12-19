@@ -2,13 +2,15 @@ extends Control
 
 @onready var ListeDiscussions = %ListeDiscussions;
 
-var bt_node = preload("res://pages/menu_principal/Discussions/Bt_Discussion.tscn");
+const BT_DISCUSSION_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/Discussions/Bt_Discussion.tscn"
+);
 
 func _on_bt_retour_pressed() -> void:
 	get_tree().change_scene_to_file("res://pages/menu_principal/MoreDataAndTools/MoreDataAndTools.tscn");
 
 func add_discussion_button(d_name: String, d_path: String, readonly: bool) -> ButtonDiscussion:
-	var mbt: ButtonDiscussion = bt_node.instantiate();
+	var mbt: ButtonDiscussion = BT_DISCUSSION_SCENE.instantiate();
 	mbt.set_title(d_name);
 	ListeDiscussions.add_child(mbt);
 	#

@@ -10,10 +10,11 @@ var _path_follows: Array[PathFollow3D] = []
 var _labels: Array[Label3D] = []
 var _tween: Tween
 
+@onready var _path: Path3D = %Path3D;
+
 
 func _ready() -> void:
-	var path: Path3D = $Path3D
-	for child in path.get_children():
+	for child in _path.get_children():
 		if child is PathFollow3D:
 			_path_follows.append(child)
 			var label: Label3D = _find_label(child)

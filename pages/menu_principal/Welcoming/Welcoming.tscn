@@ -279,6 +279,7 @@ layout_mode = 2
 alignment = 1
 
 [node name="Bt_Valider" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/WelcomePage2/HBoxContainer" unique_id=1506786428]
+unique_name_in_owner = true
 visible = false
 custom_minimum_size = Vector2(140, 40)
 layout_mode = 2

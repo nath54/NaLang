@@ -1,7 +1,5 @@
 extends Control
 
-const UI_LOCALES: Array[String] = ["fr", "en", "cn", "jp", "es", "de", "kr"];
-const THEME_NAMES: Array[String] = ["light", "dark"];
 const PRIVACY_URL: String = "https://nath54.github.io/NaLang/privacy.html";
 
 var _pending_import_path: String = "";
@@ -31,14 +29,14 @@ func _capture_option_keys(option: OptionButton, target: Array[String]) -> void:
 
 
 func _sync_ui_locale() -> void:
-	var index: int = UI_LOCALES.find(Global.ui_locale);
+	var index: int = SettingsLib.SUPPORTED_UI_LOCALES.find(Global.ui_locale);
 	if index < 0:
 		index = 0;
 	%OptUiLocale.select(index);
 
 
 func _sync_theme() -> void:
-	var index: int = THEME_NAMES.find(Global.ui_theme);
+	var index: int = SettingsLib.SUPPORTED_UI_THEMES.find(Global.ui_theme);
 	if index < 0:
 		index = 0;
 	%OptTheme.select(index);
@@ -88,10 +86,10 @@ func _update_status(message: String, is_error: bool = false) -> void:
 
 
 func _on_ui_locale_selected(index: int) -> void:
-	if index < 0 or index >= UI_LOCALES.size():
+	if index < 0 or index >= SettingsLib.SUPPORTED_UI_LOCALES.size():
 		return;
 	#
-	var locale: String = UI_LOCALES[index];
+	var locale: String = SettingsLib.SUPPORTED_UI_LOCALES[index];
 	if SettingsLib.set_app_lang(locale):
 		_refresh_texts();
 		_update_status(tr("Application language updated."));
@@ -100,10 +98,10 @@ func _on_ui_locale_selected(index: int) -> void:
 
 
 func _on_theme_selected(index: int) -> void:
-	if index < 0 or index >= THEME_NAMES.size():
+	if index < 0 or index >= SettingsLib.SUPPORTED_UI_THEMES.size():
 		return;
 	#
-	var theme_name: String = THEME_NAMES[index];
+	var theme_name: String = SettingsLib.SUPPORTED_UI_THEMES[index];
 	if SettingsLib.set_ui_theme(theme_name):
 		_update_status(tr("Theme applied."));
 	else:

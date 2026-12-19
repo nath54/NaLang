@@ -23,6 +23,7 @@ wait_time = 2.0
 autostart = true
 
 [node name="Path3D" type="Path3D" parent="." unique_id=704736911]
+unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03860402, -2)
 curve = SubResource("Curve3D_epl3m")
 

@@ -38,7 +38,7 @@ func _setup_dst_selector() -> void:
 func _show_page(page: int) -> void:
 	%WelcomePage1.visible = page == 0
 	%WelcomePage2.visible = page == 1
-	%WelcomePage2.get_node("HBoxContainer/Bt_Valider").visible = page == 1
+	%Bt_Valider.visible = page == 1
 
 
 func _update_dst_disabled_items() -> void:
@@ -78,7 +78,7 @@ func _on_dst_language_item_selected(index: int) -> void:
 		return
 	Global.current_lang_dst = lang
 	SettingsLib.save_settings()
-	%WelcomePage2.get_node("HBoxContainer/Bt_Valider").visible = true
+	%Bt_Valider.visible = true
 
 
 func _on_bt_valider_pressed() -> void:

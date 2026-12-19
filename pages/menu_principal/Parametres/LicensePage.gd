@@ -41,69 +41,7 @@ func _build_license_text() -> String:
 	if FileAccess.file_exists(LEIPZIG_LICENSE_PATH):
 		leipzig_license_text = FileAccess.get_file_as_string(LEIPZIG_LICENSE_PATH)
 
-	var intro: String = ""
-	if Global.ui_locale == "fr":
-		intro = """[center][b]Licences et attributions[/b][/center]
-
-NaLang est distribué sous licence MIT. Le code de l'application et les données
-lexicales tierces sont des œuvres séparées. NaLang utilise Godot Engine, également
-distribué sous licence MIT.
-
-[center][b]Données du dictionnaire WikDict[/b][/center]
-
-Les fichiers de dictionnaire WikDict utilisés par NaLang proviennent de
-Wiktionary, via DBnary et WikDict. Ils sont distribués sous licence
-[url=https://creativecommons.org/licenses/by-sa/4.0/]Creative Commons
-Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)[/url].
-
-Attribution : « Données du dictionnaire issues des contributeurs de Wiktionary,
-extraites via DBnary et distribuées par WikDict, sous licence CC BY-SA 4.0. »
-
-Toute version modifiée de la base lexicale doit rester sous CC BY-SA 4.0.
-Le code de NaLang reste sous licence MIT.
-
-Source : [url=https://www.wikdict.com/]wikdict.com[/url]
-
-[center][b]Données de fréquence Leipzig[/b][/center]
-
-Les niveaux de fréquence des dictionnaires sont calculés à partir de la
-Leipzig Corpora Collection (Universität Leipzig), distribuée sous licence
-[url=https://creativecommons.org/licenses/by/4.0/]Creative Commons
-Attribution 4.0 International (CC BY 4.0)[/url].
-
-Attribution : « Leipzig Corpora Collection, Universität Leipzig, CC BY 4.0. »
-"""
-	else:
-		intro = """[center][b]Licenses and attribution[/b][/center]
-
-NaLang is distributed under the MIT License. The application code and the
-third-party lexical data are separate works. NaLang uses Godot Engine, which is
-also distributed under the MIT License.
-
-[center][b]WikDict dictionary data[/b][/center]
-
-The WikDict dictionary files used by NaLang are derived from Wiktionary,
-via DBnary and WikDict. They are distributed under the
-[url=https://creativecommons.org/licenses/by-sa/4.0/]Creative Commons
-Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)[/url].
-
-Attribution: “Dictionary data from Wiktionary contributors, extracted via
-DBnary and distributed by WikDict, is licensed under CC BY-SA 4.0.”
-
-Any modified version of the lexical database must remain under CC BY-SA 4.0.
-The NaLang application code remains under the MIT License.
-
-Source: [url=https://www.wikdict.com/]wikdict.com[/url]
-
-[center][b]Leipzig frequency data[/b][/center]
-
-The dictionary frequency levels are computed from the Leipzig Corpora
-Collection (Universität Leipzig), distributed under the
-[url=https://creativecommons.org/licenses/by/4.0/]Creative Commons
-Attribution 4.0 International License (CC BY 4.0)[/url].
-
-Attribution: “Leipzig Corpora Collection, Universität Leipzig, CC BY 4.0.”
-"""
+	var intro: String = tr("license_intro").replace("\\n", "\n");
 
 	var app_license: String = "\n\n[center][b]NaLang — MIT License[/b][/center]\n\n" + NALANG_MIT_LICENSE
 

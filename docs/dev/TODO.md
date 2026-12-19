@@ -181,14 +181,22 @@ Inventaire des créations dynamiques actuelles à traiter :
 
 #### 2.0.2 Nettoyer le projet et reprendre le contrôle du code source
 
-- [ ] Faire un inventaire des scripts `pages/` et `global/` : lister pour chacun son rôle, ses dépendances et les éventuels doublons avec `global/modules/`.
-- [ ] Supprimer les `print()` de debug restants (ex. `ButtonDirectory.gd` et `ButtonFile.gd` affichent encore `bt dir pressed` / `bt file pressed`).
-- [ ] Supprimer le code mort : `MainMenu._on_bt_parametres_pressed()` inutilisé, `Global.fiches_uses` / `discussions_uses` s'ils ne servent pas, `PrepareFicheSelect.gd` s'il est vide/inutilisé, anciens champs de `Global` remplacés par les modules.
-- [ ] Déplacer la logique métier restante hors des scripts de scène vers `global/modules/` (ex. calculs de maîtrise, sélection de quiz, statistiques) et garder les scripts d'écran comme simples contrôleurs d'interface.
-- [ ] Remplacer les vérifications `Global.ui_locale != "fr"` et les conditions de langue codées en dur par `tr()` et/ou des clés de traduction, sans `if` de locale.
-- [ ] Éviter les accès directs par chemins de nœuds (`$A/B/C`, `get_node("MarginContainer/...")`) dans les scripts : passer par `%UniqueNames` ou des méthodes typées sur les templates.
-- [ ] Relire chaque script modifié pour uniformiser : types explicites, `class_name`, `snake_case` pour les fichiers, `PascalCase` pour les classes, une fonction = une responsabilité (s'inspirer de 2.7).
-- [ ] Ajouter les nouveaux comportements en priorité sous forme de modules + tests avant de toucher aux scènes.
+- [x] Faire un inventaire des scripts `pages/` et `global/` : lister pour chacun son rôle, ses dépendances et les éventuels doublons avec `global/modules/`.
+      → Réalisé : `docs/dev/CODEBASE_INVENTORY.md` couvre tous les scripts `global/` et `pages/`, leurs rôles, dépendances, doublons/façades et points restants.
+- [x] Supprimer les `print()` de debug restants (ex. `ButtonDirectory.gd` et `ButtonFile.gd` affichent encore `bt dir pressed` / `bt file pressed`).
+      → Réalisé : les deux `print()` de `ButtonDirectory.gd` et `ButtonFile.gd` ont été supprimés ; plus aucun `print()` de debug dans `global/` et `pages/`.
+- [x] Supprimer le code mort : `MainMenu._on_bt_parametres_pressed()` inutilisé, `Global.fiches_uses` / `discussions_uses` s'ils ne servent pas, `PrepareFicheSelect.gd` s'il est vide/inutilisé, anciens champs de `Global` remplacés par les modules.
+      → Réalisé : `_on_bt_parametres_pressed()` est en réalité relié dans `MainMenu.tscn` et a été conservé ; `Global.fiches_uses` / `discussions_uses` et leurs clears ont été supprimés ; `PrepareFicheSelect.gd/.tscn/.uid` supprimés ainsi que leur instance cachée dans `PrepareQuiz.tscn` ; `Change_Languages_To_Learn.UI_LOCALE_LABELS` inutilisé retiré.
+- [x] Déplacer la logique métier restante hors des scripts de scène vers `global/modules/` (ex. calculs de maîtrise, sélection de quiz, statistiques) et garder les scripts d'écran comme simples contrôleurs d'interface.
+      → Réalisé : ajout d'`ExerciseLib` ; extensions de `MasteryLib` (seuils, maîtrise de leçon), `QuizLib` (tour, scoring de saisie, soumission, résultat), `FicheLib` (`build_sheet_data`) et `TextLib` (`make_search_key`), exposés par `Lib` ; `ExerciceSession`, `EditFiche`, `Quiz_cartes`, `Quiz_ecrire`, `Quiz_result`, `Cours` et `ListeFiches` délèguent ces règles aux modules.
+- [x] Remplacer les vérifications `Global.ui_locale != "fr"` et les conditions de langue codées en dur par `tr()` et/ou des clés de traduction, sans `if` de locale.
+      → Réalisé : conditions de locale retirées de `MainMenu`, `Discussion`, `Fiche`, `PrepareQuiz` et `Quiz_result` ; l'introduction de `LicensePage` passe par la clé `license_intro` de `res/i18n/ui.csv` avec `tr()`, sans `if` de locale.
+- [x] Éviter les accès directs par chemins de nœuds (`$A/B/C`, `get_node("MarginContainer/...")`) dans les scripts : passer par `%UniqueNames` ou des méthodes typées sur les templates.
+      → Réalisé : `Bt_Valider` et `Path3D` déclarés en `%UniqueNames` dans leurs scènes ; `welcoming.gd` et `welcoming_animation.gd` n'utilisent plus `get_node()` ni `$Path3D` ; plus aucun accès direct par chemin trouvé dans `pages/` et `global/`.
+- [x] Relire chaque script modifié pour uniformiser : types explicites, `class_name`, `snake_case` pour les fichiers, `PascalCase` pour les classes, une fonction = une responsabilité (s'inspirer de 2.7).
+      → Réalisé sur les scripts touchés : types explicites et responsabilités clarifiées, constantes de scènes typées, modules en `class_name`/`PascalCase`, commentaires de rôle. Le renommage global des fichiers de scène historiques (`Quiz_cartes.gd`, `MainSettings.gd`, etc.) reste à mener dans le refactor de conventions 2.7.
+- [x] Ajouter les nouveaux comportements en priorité sous forme de modules + tests avant de toucher aux scènes.
+      → Réalisé : modules `ExerciseLib`, règles `MasteryLib`/`QuizLib`/`FicheLib`/`TextLib`, puis intégration aux contrôleurs ; tests headless ajoutés pour les règles de maîtrise, le module d'exercices, le module quiz et la construction de fiche.
 
 **Objectif: Avoir une page de statistique détaillée qui aident l'utilisateur à suivre sa progression, comprendre ses forces et ses faiblesses, s'amuser avec des petites informations par ci par là et lui donner envie de continuer à utiliser cette application et à apprendre des langues.**
 

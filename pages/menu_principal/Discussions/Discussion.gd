@@ -8,8 +8,7 @@ const ELT_DISCUSSION_SCENE: PackedScene = preload(
 #
 func _ready() -> void:
 	display_discussion();
-	if Global.ui_locale != "fr":
-		%HintLabel.text = tr("Read both languages side by side. Use Quiz to practice vocabulary.");
+	%HintLabel.text = tr("Read both languages side by side. Use Quiz to practice vocabulary.");
 
 #
 func display_discussion() -> void:

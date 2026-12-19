@@ -1,10 +1,12 @@
 extends Control
 
 const PAGE_SIZE: int = 100;
+const ELT_FICHE_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/FichesCustom/EltFiche.tscn"
+);
 
 var fiche_path: String = "";
 var readonly: bool = false;
-var elt_node := preload("res://pages/menu_principal/FichesCustom/EltFiche.tscn");
 var _elements: Dictionary = {};
 var _element_ids: Array[String] = [];
 var _page_index: int = 0;
@@ -40,8 +42,7 @@ func _ready() -> void:
 			%Bt_modif.visible = false;
 		else:
 			%Bt_modif.pressed.connect(_on_bt_modif_pressed);
-		if Global.ui_locale != "fr":
-			%HintLabel.text = tr("Tap a word to see its details. Use Quiz to practice this sheet.");
+		%HintLabel.text = tr("Tap a word to see its details. Use Quiz to practice this sheet.");
 
 
 func _render_page(page_index: int) -> void:
@@ -59,7 +60,7 @@ func _render_page(page_index: int) -> void:
 		var wds1: Array = elt.get(Global.current_lang_src, []);
 		var wds2: Array = elt.get(Global.current_lang_dst, []);
 		#
-		var eltfiche: EltFiche = elt_node.instantiate();
+		var eltfiche: EltFiche = ELT_FICHE_SCENE.instantiate();
 		eltfiche.setup(
 			wds1,
 			wds2,

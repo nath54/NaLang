@@ -12,16 +12,6 @@ const UI_LOCALES: Array[String] = [
 	"cn",
 	"kr"
 ];
-const UI_LOCALE_LABELS: Array[String] = [
-	"English",
-	"French",
-	"Deutsch",
-	"Español",
-	"中文（普通话）",
-	"日本語",
-	"한국어"
-];
-
 var lang_selection: int = LANG_SELECTION_DST;
 
 # Called when the node enters the scene tree for the first time.
@@ -79,5 +69,5 @@ func _on_opt_ui_locale_item_selected(index: int) -> void:
 	get_tree().reload_current_scene();
 
 
-func _on_bt_cancel_pressed():
+func _on_bt_cancel_pressed() -> void:
 	%PopUp_Select_Language.hide();

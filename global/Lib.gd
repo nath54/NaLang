@@ -65,6 +65,29 @@ func delete_custom_fiche(path: String) -> bool:
 func get_element_key(fiche_id: String, element_id: String) -> String:
 	return FicheLib.get_element_key(fiche_id, element_id);
 
+func build_sheet_data(
+	title: String,
+	raw_elements: Dictionary,
+	original_langs: Array[String],
+	original_names: Dictionary,
+	editing_path: String,
+	editing_sheet_id: String,
+	title_lang: String,
+	col_lang_src: String,
+	col_lang_dst: String
+) -> Dictionary:
+	return FicheLib.build_sheet_data(
+		title,
+		raw_elements,
+		original_langs,
+		original_names,
+		editing_path,
+		editing_sheet_id,
+		title_lang,
+		col_lang_src,
+		col_lang_dst
+	);
+
 # ---------------------------------------------------------------------------
 # Discussions
 # ---------------------------------------------------------------------------
@@ -106,6 +129,22 @@ func get_course_mastery(course_path: String, src: String, dst: String) -> Dictio
 func get_directory_mastery(dir_path: String, src: String, dst: String) -> Dictionary:
 	return MasteryLib.get_directory_mastery(dir_path, src, dst);
 
+func get_green_threshold() -> float:
+	return MasteryLib.get_green_threshold();
+
+func get_orange_threshold() -> float:
+	return MasteryLib.get_orange_threshold();
+
+func is_mastered(score: float, has_data: bool) -> bool:
+	return MasteryLib.is_mastered(score, has_data);
+
+func get_curriculum_lesson_mastery(
+	lesson: Dictionary,
+	src: String,
+	dst: String
+) -> Dictionary:
+	return MasteryLib.get_curriculum_lesson_mastery(lesson, src, dst);
+
 # ---------------------------------------------------------------------------
 # Curriculum and exercises
 # ---------------------------------------------------------------------------
@@ -133,6 +172,50 @@ func get_next_lesson(curriculum: Dictionary, lesson_id: String) -> Dictionary:
 func load_exercise_data(lesson: Dictionary, src: String, dst: String) -> Dictionary:
 	return CurriculumLib.load_exercise_data(lesson, src, dst);
 
+func load_exercises(
+	lesson_id: String,
+	src: String,
+	dst: String
+) -> Array[Dictionary]:
+	return ExerciseLib.load_exercises(lesson_id, src, dst);
+
+func shuffle_exercises(exercises: Array[Dictionary]) -> void:
+	ExerciseLib.shuffle_exercises(exercises);
+
+func shuffled_indices(size: int) -> Array[int]:
+	return ExerciseLib.shuffled_indices(size);
+
+func score_exercise_mcq(exercise: Dictionary, index: int) -> float:
+	return ExerciseLib.score_mcq(exercise, index);
+
+func score_exercise_text(exercise: Dictionary, user_input: String) -> float:
+	return ExerciseLib.score_text(exercise, user_input);
+
+func get_exercise_correct_answer(exercise: Dictionary) -> String:
+	return ExerciseLib.correct_answer_text(exercise);
+
+func average_exercise_score(scores: Array[float]) -> float:
+	return ExerciseLib.average_score(scores);
+
+func record_exercise_answer(
+	lesson_id: String,
+	subtopic_id: String,
+	exercise_id: String,
+	src: String,
+	dst: String,
+	score: float,
+	elapsed_ms: int
+) -> void:
+	ExerciseLib.record_answer(
+		lesson_id,
+		subtopic_id,
+		exercise_id,
+		src,
+		dst,
+		score,
+		elapsed_ms
+	);
+
 # ---------------------------------------------------------------------------
 # Quiz
 # ---------------------------------------------------------------------------
@@ -152,6 +235,24 @@ func select_quiz_next_question() -> String:
 func init_quiz_variables() -> void:
 	QuizLib.init_quiz_variables();
 
+func roll_question_direction() -> int:
+	return QuizLib.roll_question_direction();
+
+func start_quiz_turn() -> bool:
+	return QuizLib.start_quiz_turn();
+
+func submit_quiz_answer(score_value: float, quiz_type: String) -> void:
+	QuizLib.submit_quiz_answer(score_value, quiz_type);
+
+func get_quiz_result_ratio() -> float:
+	return QuizLib.get_quiz_result_ratio();
+
+func get_quiz_result_comment_key() -> String:
+	return QuizLib.get_quiz_result_comment_key();
+
+func score_input_answer(user_input: String, element: Dictionary, ask_src: bool) -> float:
+	return QuizLib.score_input_answer(user_input, element, ask_src);
+
 # ---------------------------------------------------------------------------
 # Text
 # ---------------------------------------------------------------------------
@@ -167,3 +268,6 @@ func strip_parentheses(str: String) -> String:
 
 func traite_txt(str: String) -> String:
 	return TextLib.traite_txt(str);
+
+func make_search_key(text: String) -> String:
+	return TextLib.make_search_key(text);

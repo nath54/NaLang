@@ -2,30 +2,19 @@ extends Control
 
 @onready var ListeFiches = %ListeFiches;
 
-var bt_node = preload("res://pages/menu_principal/FichesCustom/Bt_Fiche.tscn");
+const BT_FICHE_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/FichesCustom/Bt_Fiche.tscn"
+);
 var _sheet_buttons: Array[ButtonFiche] = [];
 var _default_hint: String = "";
 
 func _on_bt_retour_pressed() -> void:
 	get_tree().change_scene_to_file("res://pages/menu_principal/MainMenu.tscn");
 
-func _make_search_key(text: String) -> String:
-	var parts: Array[String] = [];
-	for word in text.split(" ", false):
-		var part: String = Lib.traite_txt(word);
-		part = part.replace("→", "").replace("←", "");
-		part = part.replace("—", "").replace("–", "").replace("−", "");
-		if not part.is_empty():
-			parts.append(part);
-	if parts.is_empty():
-		return "";
-	return " " + " ".join(parts) + " ";
-
-
 func add_fiche_button(f_name: String, f_path: String, readonly: bool) -> ButtonFiche:
-	var mbt: ButtonFiche = bt_node.instantiate();
+	var mbt: ButtonFiche = BT_FICHE_SCENE.instantiate();
 	mbt.set_title(f_name);
-	mbt.set_meta("search_key", _make_search_key(f_name));
+	mbt.set_meta("search_key", Lib.make_search_key(f_name));
 	mbt.set_meta("sheet_path", f_path);
 	ListeFiches.add_child(mbt);
 	_sheet_buttons.append(mbt);
@@ -40,7 +29,7 @@ func _on_search_text_changed(_new_text: String) -> void:
 
 
 func _apply_search_filter() -> void:
-	var query: String = _make_search_key(%SearchBar.text.strip_edges());
+	var query: String = Lib.make_search_key(%SearchBar.text.strip_edges());
 	var visible_count: int = 0;
 	for button in _sheet_buttons:
 		var search_key: String = str(button.get_meta("search_key", ""));

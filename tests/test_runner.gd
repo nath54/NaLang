@@ -37,6 +37,10 @@ func _ready() -> void:
 	_run("quiz: selection", _test_quiz_selection)
 	_run("quiz: init variables", _test_init_quiz_variables)
 	_run("quiz: sheet mastery", _test_sheet_mastery)
+	_run("mastery rules module", _test_mastery_rules)
+	_run("exercise module", _test_exercise_module)
+	_run("quiz module", _test_quiz_module)
+	_run("sheet builder module", _test_sheet_builder)
 	_run("course progress", _test_course_progress)
 	_run("mcq choice order", _test_mcq_choice_order)
 	_run("cloze translation", _test_cloze_translation)
@@ -264,6 +268,12 @@ func _test_sheet_search() -> void:
 		if child is ButtonFiche and child.visible:
 			visible_after += 1
 	_eq(visible_after, 0, "search hides all sheets when nothing matches")
+	_eq(
+		TextLib.make_search_key("Dictionnaire → EN"),
+		" dictionnaire en ",
+		"search key normalizes and pads words"
+	);
+	_eq(TextLib.make_search_key("   "), "", "empty search key");
 	#
 	remove_child(scene)
 	scene.queue_free()
@@ -1099,3 +1109,241 @@ func _test_static_translations() -> void:
 	remove_child(node);
 	node.free();
 	TranslationServer.set_locale(original_locale);
+
+
+# ---------------------------------------------------------------------------
+# Domain modules
+# ---------------------------------------------------------------------------
+
+func _test_mastery_rules() -> void:
+	var green: float = Lib.get_green_threshold();
+	var orange: float = Lib.get_orange_threshold();
+	_check(green >= orange, "green threshold is above orange threshold");
+	_check(Lib.is_mastered(green, true), "score at green threshold is mastered");
+	_check(not Lib.is_mastered(green, false), "unattempted score is not mastered");
+	#
+	var curriculum: Dictionary = Lib.load_curriculum("fr", "de");
+	var lessons: Array[Dictionary] = Lib.get_curriculum_lessons(curriculum);
+	_check(not lessons.is_empty(), "curriculum has lessons for mastery");
+	if not lessons.is_empty():
+		var mastery: Dictionary = Lib.get_curriculum_lesson_mastery(lessons[0], "fr", "de");
+		_check(mastery.has("score"), "lesson mastery exposes score");
+		_check(mastery.has("coverage"), "lesson mastery exposes coverage");
+		_check(mastery.has("has_data"), "lesson mastery exposes has_data");
+
+
+func _test_exercise_module() -> void:
+	var curriculum: Dictionary = Lib.load_curriculum("fr", "de");
+	var lessons: Array[Dictionary] = Lib.get_curriculum_lessons(curriculum);
+	var exercises: Array[Dictionary] = [];
+	for lesson in lessons:
+		exercises = ExerciseLib.load_exercises(str(lesson.get("id", "")), "fr", "de");
+		if not exercises.is_empty():
+			break;
+	_check(not exercises.is_empty(), "exercise module loads a real lesson");
+	if not exercises.is_empty():
+		_check(exercises[0].has("_subtopic_id"), "loaded exercise keeps subtopic id");
+		_check(exercises[0].has("_subtopic_title"), "loaded exercise keeps subtopic title");
+	#
+	var mcq: Dictionary = {"type": "mcq", "choices": ["A", "B"], "answer": 1};
+	_approx(ExerciseLib.score_mcq(mcq, 1), 1.0, "correct mcq index scores 1");
+	_approx(ExerciseLib.score_mcq(mcq, 0), 0.0, "wrong mcq index scores 0");
+	_eq(ExerciseLib.correct_answer_text(mcq), "B", "mcq correct answer text");
+	#
+	var typed: Dictionary = {"type": "typing", "answer": ["Hallo", "Guten Tag"]};
+	_approx(ExerciseLib.score_text(typed, "hallo"), 1.0, "typing score matches solution");
+	_approx(
+		ExerciseLib.average_score([1.0, 0.5, 0.0]),
+		0.5,
+		"exercise average score"
+	);
+	_eq(ExerciseLib.average_score([]), 0.0, "empty exercise average is zero");
+	#
+	var indices: Array[int] = ExerciseLib.shuffled_indices(4);
+	var sorted_indices: Array[int] = indices.duplicate();
+	sorted_indices.sort();
+	_eq(sorted_indices, [0, 1, 2, 3], "shuffled indices remain a permutation");
+
+
+func _test_quiz_module() -> void:
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	var old_score: float = Global.quiz_score;
+	var old_answers: int = Global.quiz_nb_answers;
+	var old_tot: int = Global.quiz_tot_questions;
+	var old_current_questions: int = Global.quiz_nb_current_questions;
+	var old_sens: int = Global.quiz_sens;
+	var old_question_sens: int = Global.current_quiz_question_sens;
+	var old_element: String = Global.current_quiz_element;
+	var old_all_elements: Dictionary = Global.quiz_all_elements;
+	var old_refs: Dictionary = Global.quiz_all_element_refs;
+	var old_availables: Array[String] = Global.current_quiz_availables_elements;
+	var old_allow_repetitions: bool = Global.current_quiz_allow_repetitions;
+	var old_done: Dictionary = Global.current_quiz_done_elements;
+	#
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	var element: Dictionary = {"fr": ["bonjour"], "de": ["hallo", "guten tag"]};
+	_approx(
+		QuizLib.score_input_answer("hallo", element, true),
+		1.0,
+		"quiz input score asks src -> dst"
+	);
+	_approx(
+		QuizLib.score_input_answer("bonjour", element, false),
+		1.0,
+		"quiz input score asks dst -> src"
+	);
+	#
+	Global.quiz_nb_answers = 0;
+	Global.quiz_score = 0.0;
+	_eq(
+		QuizLib.get_quiz_result_comment_key(),
+		"No question was answered.",
+		"quiz result no answer key"
+	);
+	Global.quiz_nb_answers = 10;
+	Global.quiz_score = 10.0;
+	_eq(QuizLib.get_quiz_result_comment_key(), "Perfect score, well done!", "quiz perfect key");
+	Global.quiz_score = 8.0;
+	_eq(
+		QuizLib.get_quiz_result_comment_key(),
+		"Almost perfect, just a little more effort!",
+		"quiz almost perfect key"
+	);
+	Global.quiz_score = 5.0;
+	_eq(
+		QuizLib.get_quiz_result_comment_key(),
+		"More than half, keep going!",
+		"quiz half key"
+	);
+	Global.quiz_score = 2.0;
+	_eq(
+		QuizLib.get_quiz_result_comment_key(),
+		"Very bad score, you need to start practicing!",
+		"quiz low key"
+	);
+	#
+	Global.quiz_score = 0.0;
+	Global.quiz_nb_answers = 0;
+	Global.current_quiz_element = "__test_key";
+	Global.current_quiz_done_elements = {};
+	Global.quiz_all_element_refs = {};
+	QuizLib.submit_quiz_answer(0.5, "cards");
+	_approx(Global.quiz_score, 0.5, "submit updates quiz score");
+	_eq(
+		float(Global.current_quiz_done_elements.get("__test_key", 0.0)),
+		0.5,
+		"submit stores current quiz element score"
+	);
+	#
+	Global.quiz_tot_questions = 1;
+	Global.quiz_nb_current_questions = 0;
+	Global.quiz_sens = Global.QUIZ_SENS_BOTH;
+	Global.quiz_all_elements = {"__test_key": element};
+	Global.quiz_all_element_refs = {};
+	Global.current_quiz_allow_repetitions = false;
+	Global.current_quiz_availables_elements = ["__test_key"];
+	_check(QuizLib.start_quiz_turn(), "start_quiz_turn selects an element");
+	_eq(Global.quiz_nb_current_questions, 1, "start_quiz_turn increments question count");
+	_eq(Global.current_quiz_element, "__test_key", "start_quiz_turn stores element key");
+	_check(not QuizLib.start_quiz_turn(), "start_quiz_turn stops at question limit");
+	#
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
+	Global.quiz_score = old_score;
+	Global.quiz_nb_answers = old_answers;
+	Global.quiz_tot_questions = old_tot;
+	Global.quiz_nb_current_questions = old_current_questions;
+	Global.quiz_sens = old_sens;
+	Global.current_quiz_question_sens = old_question_sens;
+	Global.current_quiz_element = old_element;
+	Global.quiz_all_elements = old_all_elements;
+	Global.quiz_all_element_refs = old_refs;
+	Global.current_quiz_availables_elements = old_availables;
+	Global.current_quiz_allow_repetitions = old_allow_repetitions;
+	Global.current_quiz_done_elements = old_done;
+
+
+func _test_sheet_builder() -> void:
+	var raw: Dictionary = {
+		"e1": {"fr": ["bonjour"], "de": [], "importance": {}},
+		"e2": {"fr": [], "de": []},
+		"e3": {"de": ["hallo"]},
+	};
+	var original_langs: Array[String] = ["fr"];
+	var original_names: Dictionary = {};
+	var result: Dictionary = FicheLib.build_sheet_data(
+		"Ma fiche",
+		raw,
+		original_langs,
+		original_names,
+		"",
+		"",
+		"",
+		"fr",
+		"de"
+	);
+	_check(bool(result.get("ok", false)), "sheet builder accepts valid rows");
+	var data: Dictionary = result.get("data", {});
+	var elements: Dictionary = data.get("elements", {});
+	_check(elements.has("e1"), "sheet builder keeps non-empty row");
+	_check(not elements.has("e2"), "sheet builder drops empty row");
+	_check(elements.has("e3"), "sheet builder keeps destination-only row");
+	if elements.has("e1"):
+		var e1: Dictionary = elements["e1"];
+		_check(not e1.has("de"), "sheet builder removes empty language");
+		_check(e1.has("importance"), "sheet builder adds importance");
+	var langs: Array = data.get("langs", []);
+	_check("fr" in langs and "de" in langs, "sheet builder includes displayed languages");
+	var names: Dictionary = data.get("name", {});
+	_check(str(names.get("fr", "")) == "Ma fiche", "sheet builder names fr");
+	_check(str(names.get("de", "")) == "Ma fiche", "sheet builder names de");
+	_check(str(result.get("path", "")).begins_with(Global.dir_custom_fiches), "new sheet path is custom");
+	#
+	var existing_names: Dictionary = {"fr": "Titre fr", "de": "Titel de"};
+	var existing: Dictionary = FicheLib.build_sheet_data(
+		"Nouveau",
+		{"e1": {"fr": ["bonjour"], "de": ["hallo"]}},
+		original_langs,
+		existing_names,
+		"res://custom/test.json",
+		"sheet_1",
+		"fr",
+		"fr",
+		"de"
+	);
+	_check(bool(existing.get("ok", false)), "sheet builder updates existing sheet");
+	var existing_data: Dictionary = existing.get("data", {});
+	_eq(str(existing.get("path", "")), "res://custom/test.json", "existing sheet path kept");
+	_eq(str(existing_data.get("id", "")), "sheet_1", "existing sheet id kept");
+	var updated_names: Dictionary = existing_data.get("name", {});
+	_eq(str(updated_names.get("fr", "")), "Nouveau", "existing title language updated");
+	_eq(str(updated_names.get("de", "")), "Titel de", "other title language preserved");
+	#
+	var no_title: Dictionary = FicheLib.build_sheet_data(
+		"", raw, original_langs, original_names, "", "", "", "fr", "de"
+	);
+	_check(not bool(no_title.get("ok", true)), "sheet builder rejects empty title");
+	_eq(
+		str(no_title.get("error_key", "")),
+		"The sheet name is required.",
+		"sheet builder title error key"
+	);
+	var no_words: Dictionary = FicheLib.build_sheet_data(
+		"Vide",
+		{"e1": {"fr": [], "de": []}},
+		original_langs,
+		original_names,
+		"",
+		"",
+		"",
+		"fr",
+		"de"
+	);
+	_check(not bool(no_words.get("ok", true)), "sheet builder rejects empty sheet");
+	_eq(
+		str(no_words.get("error_key", "")),
+		"Add at least one word.",
+		"sheet builder empty error key"
+	);

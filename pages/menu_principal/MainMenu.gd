@@ -1,18 +1,19 @@
 extends Control
 
 
-func _ready():
+func _ready() -> void:
 	# Premier lancement : aucune sauvegarde utilisateur -> page de bienvenue.
 	if not FileAccess.file_exists(SettingsLib.SETTINGS_PATH):
 		get_tree().change_scene_to_file("res://pages/menu_principal/Welcoming/Welcoming.tscn");
 		return;
 	#
-	var text_path_src = "res://res/Flags/"+Global.current_lang_src+".svg";
-	var text_path_dst = "res://res/Flags/"+Global.current_lang_dst+".svg";
+	var text_path_src: String = "res://res/Flags/" + Global.current_lang_src + ".svg";
+	var text_path_dst: String = "res://res/Flags/" + Global.current_lang_dst + ".svg";
 	%Lang1.texture = load(text_path_src);
 	%Lang2.texture = load(text_path_dst);
-	if Global.ui_locale != "fr":
-		%HintLabel.text = tr("Tip: practice a sheet in Quiz, then explore the Roadmap at your own pace.");
+	%HintLabel.text = tr(
+		"Tip: practice a sheet in Quiz, then explore the Roadmap at your own pace."
+	);
 
 
 func _on_bt_quitter_pressed() -> void:
@@ -36,7 +37,7 @@ func _on_bt_quiz_pressed() -> void:
 	get_tree().change_scene_to_file("res://pages/menu_principal/Quiz/PrepareQuiz.tscn");
 
 
-func _on_bt_change_lang_pressed():
+func _on_bt_change_lang_pressed() -> void:
 	get_tree().change_scene_to_file("res://pages/menu_principal/Parametres/Change_Languages_To_Learn.tscn");
 
 

@@ -202,94 +202,32 @@ func _build_sheet_data() -> Dictionary:
 	var title: String = %Nom.text.strip_edges();
 	if title.is_empty():
 		return {"ok": false, "error": tr("The sheet name is required.")};
-
+	#
 	_commit_rows();
-
-	var elements: Dictionary = {};
+	#
+	var raw_elements: Dictionary = {};
 	for row in %Rows.get_children():
 		if not row is EditFicheRow or row.is_queued_for_deletion():
 			continue;
-
 		var element_id: String = row.get_element_id();
 		if element_id.is_empty():
 			element_id = Lib.generate_uuid();
-
-		var element: Dictionary = row.get_element();
-
-		# Nettoie les langues vides.
-		for key in element.keys():
-			if key == "importance":
-				continue;
-			var value: Variant = element[key];
-			if typeof(value) == TYPE_ARRAY and value.is_empty():
-				element.erase(key);
-
-		# Ignore les lignes totalement vides.
-		var has_words: bool = false;
-		for key in element.keys():
-			if key == "importance":
-				continue;
-			if typeof(element[key]) == TYPE_ARRAY and not element[key].is_empty():
-				has_words = true;
-				break;
-		if not has_words:
-			continue;
-
-		if not element.has("importance"):
-			element["importance"] = {"default": Global.DEFAULT_IMPORTANCE};
-		elements[element_id] = element;
-
-	if elements.is_empty():
-		return {"ok": false, "error": tr("Add at least one word.")};
-
-	# Langues : toutes celles présentes dans les éléments + les colonnes affichées.
-	var langs: Array[String] = [];
-	langs.assign(original_langs);
-	for element_id in elements.keys():
-		var element: Dictionary = elements[element_id];
-		for key in element.keys():
-			if key == "importance":
-				continue;
-			if typeof(element[key]) == TYPE_ARRAY and not element[key].is_empty():
-				if not str(key) in langs:
-					langs.append(str(key));
-	if not col_lang_src in langs:
-		langs.append(col_lang_src);
-	if not col_lang_dst in langs:
-		langs.append(col_lang_dst);
-
-	var names: Dictionary = {};
-	if editing_path.is_empty():
-		# Nouvelle fiche : le titre saisi s'applique à toutes les langues.
-		for lang in langs:
-			names[lang] = title;
-	else:
-		# Fiche existante : on conserve les noms déjà définis par langue
-		# et on ne met à jour que la langue dont le titre est affiché.
-		names = original_names.duplicate(true);
-		var name_lang: String = title_lang;
-		if name_lang.is_empty() or not name_lang in langs:
-			name_lang = col_lang_src;
-		names[name_lang] = title;
-		for lang in langs:
-			if not names.has(lang):
-				names[lang] = title;
-
-	var sheet_id: String = editing_sheet_id;
-	var path: String = editing_path;
-	if sheet_id.is_empty():
-		sheet_id = Lib.make_sheet_id(title);
-		path = Global.dir_custom_fiches + sheet_id + ".json";
-
-	var data: Dictionary = {
-		"schema": 2,
-		"id": sheet_id,
-		"name": names,
-		"langs": langs,
-		"elements": elements,
-	};
-
-	return {"ok": true, "error": "", "path": path, "data": data};
+		raw_elements[element_id] = row.get_element();
+	#
+	var result: Dictionary = Lib.build_sheet_data(
+		title,
+		raw_elements,
+		original_langs,
+		original_names,
+		editing_path,
+		editing_sheet_id,
+		title_lang,
+		col_lang_src,
+		col_lang_dst
+	);
+	if not bool(result.get("ok", false)):
+		return {"ok": false, "error": tr(str(result.get("error_key", "")))};
+	return result;
 
 
 func _on_bt_save_pressed() -> void:

@@ -8,7 +8,7 @@ extends RefCounted
 const SETTINGS_PATH: String = "user://settings.json";
 
 const VALID_QUIZ_TOT_QUESTIONS = [5, 10, 20];
-const SUPPORTED_UI_LOCALES = ["fr", "en", "cn", "jp", "es", "de", "kr"];
+const SUPPORTED_UI_LOCALES: Array[String] = ["fr", "en", "cn", "jp", "es", "de", "kr"];
 const SUPPORTED_UI_THEMES: Array[String] = ["light", "dark"];
 const THEME_PATHS: Dictionary = {
 	"light": "res://res/AppTheme.tres",
@@ -202,8 +202,6 @@ static func reset_user_data_and_quit() -> void:
 	SettingsLib.apply_ui_theme();
 	Global.loaded_fiches.clear();
 	Global.loaded_discussions.clear();
-	Global.fiches_uses.clear();
-	Global.discussions_uses.clear();
 	#
 	Global.get_tree().quit();
 
