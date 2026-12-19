@@ -2350,6 +2350,33 @@ func _test_stats_page_and_templates() -> void:
 	remove_child(curve);
 	curve.free();
 	#
+	var rates_template: StatsCurve = STATS_CURVE_SCENE.instantiate() as StatsCurve;
+	rates_template.show_mastered = false;
+	rates_template.show_mastery = true;
+	rates_template.show_success = true;
+	rates_template.set_curve([{
+		"ts": 1,
+		"answers": 1,
+		"mastered": 3,
+		"mastery": 0.5,
+		"success_rate": 1.0,
+	}], 0);
+	add_child(rates_template);
+	_check(
+		not (rates_template.get_node("%MasteredItem") as HBoxContainer).visible,
+		"curve hides disabled mastered legend item"
+	);
+	_check(
+		(rates_template.get_node("%MasteryItem") as HBoxContainer).visible,
+		"curve shows enabled mastery legend item"
+	);
+	_check(
+		(rates_template.get_node("%SuccessItem") as HBoxContainer).visible,
+		"curve shows enabled success legend item"
+	);
+	remove_child(rates_template);
+	rates_template.free();
+	#
 	var page: Control = STATS_SCENE.instantiate();
 	add_child(page);
 	_eq(
@@ -2366,12 +2393,28 @@ func _test_stats_page_and_templates() -> void:
 		page.get_node("%StatsCurve") is StatsCurve,
 		"stats page uses curve template"
 	);
+	_check(
+		page.get_node("%RatesCurve") is StatsCurve,
+		"stats page uses separate rates curve template"
+	);
+	var scroll: ScrollContainer = page.get_node(
+		"MarginContainer/ScrollContainer"
+	) as ScrollContainer;
+	_eq(
+		scroll.horizontal_scroll_mode,
+		ScrollContainer.SCROLL_MODE_DISABLED,
+		"stats page disables horizontal scroll"
+	);
 	var pair_option: OptionButton = page.get_node("%OptPair") as OptionButton;
 	_eq(pair_option.item_count, 2, "stats page pair filter item count");
 	_eq(
 		pair_option.get_item_text(0),
 		"Current language pair",
 		"stats page pair filter translated"
+	);
+	_check(
+		not pair_option.fit_to_longest_item,
+		"stats page option buttons do not grow to longest item"
 	);
 	pair_option.selected = 1;
 	page._on_opt_pair_item_selected(1);
@@ -2399,6 +2442,9 @@ func _test_stats_page_and_templates() -> void:
 	var page_curve: StatsCurve = page.get_node("%StatsCurve") as StatsCurve;
 	var page_empty_label: Label = page_curve.get_node("%EmptyLabel") as Label;
 	_check(page_empty_label.visible, "stats page curve shows empty state");
+	var page_rates_curve: StatsCurve = page.get_node("%RatesCurve") as StatsCurve;
+	var rates_empty_label: Label = page_rates_curve.get_node("%EmptyLabel") as Label;
+	_check(rates_empty_label.visible, "stats page rates curve shows empty state");
 	remove_child(page);
 	page.free();
 	#

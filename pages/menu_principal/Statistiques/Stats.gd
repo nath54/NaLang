@@ -20,6 +20,8 @@ const DIRECTION_OPTIONS: Array[String] = ["all", "src_dst", "dst_src"];
 @onready var _overview_title: Label = %OverviewTitle;
 @onready var _direction_title: Label = %DirectionTitle;
 @onready var _progression_title: Label = %ProgressionTitle;
+@onready var _mastered_curve_title: Label = %MasteredCurveTitle;
+@onready var _rates_curve_title: Label = %RatesCurveTitle;
 @onready var _half_mastered_title: Label = %HalfMasteredTitle;
 @onready var _half_mastered_hint: Label = %HalfMasteredHint;
 @onready var _hardest_title: Label = %HardestTitle;
@@ -50,7 +52,8 @@ const DIRECTION_OPTIONS: Array[String] = ["all", "src_dst", "dst_src"];
 @onready var _card_mastered_week: StatsCard = %CardMasteredWeek;
 @onready var _card_recall: StatsCard = %CardRecall;
 @onready var _card_recognition: StatsCard = %CardRecognition;
-@onready var _curve: StatsCurve = %StatsCurve;
+@onready var _mastered_curve: StatsCurve = %StatsCurve;
+@onready var _rates_curve: StatsCurve = %RatesCurve;
 
 
 func _ready() -> void:
@@ -64,6 +67,8 @@ func _refresh_texts() -> void:
 	_overview_title.text = tr("Overview");
 	_direction_title.text = tr("Direction breakdown");
 	_progression_title.text = tr("Progression");
+	_mastered_curve_title.text = tr("Mastered words over time");
+	_rates_curve_title.text = tr("Success rate and mastery over time");
 	_half_mastered_title.text = tr("Half-mastered words");
 	_half_mastered_hint.text = tr(
 		"Practice a sheet in Quiz to improve its mastery."
@@ -203,7 +208,14 @@ func _apply_stats(stats: Dictionary) -> void:
 		]
 	);
 	var curve: Array = stats.get("curve", []);
-	_curve.set_curve(curve, maxi(seen_words, 1));
+	var mastered_max: int = 1;
+	for raw_point in curve:
+		if typeof(raw_point) != TYPE_DICTIONARY:
+			continue;
+		var point: Dictionary = raw_point;
+		mastered_max = maxi(mastered_max, int(point.get("mastered", 0)));
+	_mastered_curve.set_curve(curve, mastered_max);
+	_rates_curve.set_curve(curve, 0);
 	_populate_half_mastered(stats.get("half_mastered", []));
 	_populate_hardest(stats.get("hardest", []));
 	_populate_mastered(stats.get("mastered_words", []));

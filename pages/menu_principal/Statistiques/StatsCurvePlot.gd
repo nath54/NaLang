@@ -2,7 +2,9 @@ class_name StatsCurvePlot
 extends Control
 
 # Custom-drawn plot area used by StatsCurve.tscn.
-# Visual parameters are exported so they can be tweaked in the inspector.
+# Each series can be enabled independently so a page can split raw counts and
+# percentage rates into separate plots. Visual parameters are exported so they
+# can be tweaked in the inspector.
 
 @export var background_color: Color = Color(0.5, 0.5, 0.5, 0.12);
 @export var grid_color: Color = Color(0.5, 0.5, 0.5, 0.28);
@@ -14,6 +16,11 @@ extends Control
 @export var point_radius: float = 3.0;
 @export var padding: float = 12.0;
 @export var grid_lines: int = 4;
+@export var show_mastered: bool = true;
+@export var show_mastery: bool = true;
+@export var show_success: bool = true;
+@export var scale_font_size: int = 11;
+@export var scale_color: Color = Color(0.45, 0.45, 0.45, 0.9);
 
 var _points: Array = [];
 var _mastered_max: int = 0;
@@ -69,36 +76,43 @@ func _draw() -> void:
 		if count > 1:
 			x_ratio = float(index) / float(count - 1);
 		var x: float = plot_rect.position.x + plot_rect.size.x * x_ratio;
-		var mastered_ratio: float = clampf(
-			float(point.get("mastered", 0)) / float(max_mastered),
-			0.0,
-			1.0
-		);
-		var mastery_ratio: float = clampf(
-			float(point.get("mastery", 0.0)),
-			0.0,
-			1.0
-		);
-		var success_ratio: float = clampf(
-			float(point.get("success_rate", 0.0)),
-			0.0,
-			1.0
-		);
-		mastered_points.append(Vector2(
-			x,
-			plot_rect.end.y - plot_rect.size.y * mastered_ratio
-		));
-		mastery_points.append(Vector2(
-			x,
-			plot_rect.end.y - plot_rect.size.y * mastery_ratio
-		));
-		success_points.append(Vector2(
-			x,
-			plot_rect.end.y - plot_rect.size.y * success_ratio
-		));
-	_draw_series(mastered_points, mastered_color);
-	_draw_series(mastery_points, mastery_color);
-	_draw_series(success_points, success_color);
+		if show_mastered:
+			var mastered_ratio: float = clampf(
+				float(point.get("mastered", 0)) / float(max_mastered),
+				0.0,
+				1.0
+			);
+			mastered_points.append(Vector2(
+				x,
+				plot_rect.end.y - plot_rect.size.y * mastered_ratio
+			));
+		if show_mastery:
+			var mastery_ratio: float = clampf(
+				float(point.get("mastery", 0.0)),
+				0.0,
+				1.0
+			);
+			mastery_points.append(Vector2(
+				x,
+				plot_rect.end.y - plot_rect.size.y * mastery_ratio
+			));
+		if show_success:
+			var success_ratio: float = clampf(
+				float(point.get("success_rate", 0.0)),
+				0.0,
+				1.0
+			);
+			success_points.append(Vector2(
+				x,
+				plot_rect.end.y - plot_rect.size.y * success_ratio
+			));
+	if show_mastered:
+		_draw_series(mastered_points, mastered_color);
+	if show_mastery:
+		_draw_series(mastery_points, mastery_color);
+	if show_success:
+		_draw_series(success_points, success_color);
+	_draw_scale_labels(plot_rect);
 
 
 func _draw_series(points: PackedVector2Array, color: Color) -> void:
@@ -109,3 +123,39 @@ func _draw_series(points: PackedVector2Array, color: Color) -> void:
 		return;
 	draw_polyline(points, color, line_width, true);
 	draw_circle(points[points.size() - 1], point_radius + 1.0, color);
+
+
+func _draw_scale_labels(plot_rect: Rect2) -> void:
+	var font: Font = get_theme_default_font();
+	if font == null:
+		return;
+	var top_text: String = "";
+	var bottom_text: String = "";
+	if show_mastered and not (show_mastery or show_success):
+		top_text = str(maxi(_mastered_max, 0));
+		bottom_text = "0";
+	elif (show_mastery or show_success) and not show_mastered:
+		top_text = "100 %";
+		bottom_text = "0 %";
+	else:
+		return;
+	var baseline_top: float = plot_rect.position.y + float(scale_font_size) + 4.0;
+	var baseline_bottom: float = plot_rect.end.y - 4.0;
+	draw_string(
+		font,
+		Vector2(plot_rect.position.x + 6.0, baseline_top),
+		top_text,
+		HORIZONTAL_ALIGNMENT_LEFT,
+		-1.0,
+		scale_font_size,
+		scale_color
+	);
+	draw_string(
+		font,
+		Vector2(plot_rect.position.x + 6.0, baseline_bottom),
+		bottom_text,
+		HORIZONTAL_ALIGNMENT_LEFT,
+		-1.0,
+		scale_font_size,
+		scale_color
+	);

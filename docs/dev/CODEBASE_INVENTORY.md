@@ -82,10 +82,10 @@ les règles métier dans les modules.
 
 | Script | Rôle | Dépendances principales | Doublons / remarques |
 | --- | --- | --- | --- |
-| `Statistiques/Stats.gd` | Contrôleur de la page de statistiques : filtres, cartes d'aperçu, courbe, listes et fun facts. | `Lib`, `Global`, `StatsCard`, `StatsCurve`, `StatsWordRow` | Aucune règle métier ; les éléments répétés viennent des templates `.tscn` et les filtres sont déclarés dans `Stats.tscn`. |
+| `Statistiques/Stats.gd` | Contrôleur de la page de statistiques : filtres, cartes d'aperçu, deux courbes séparées (mots maîtrisés / taux), listes et fun facts. | `Lib`, `Global`, `StatsCard`, `StatsCurve`, `StatsWordRow` | Aucune règle métier ; les éléments répétés viennent des templates `.tscn` et les filtres sont déclarés dans `Stats.tscn` ; le scroll horizontal est désactivé et les filtres ne s'élargissent plus au plus long libellé. |
 | `Statistiques/StatsCard.gd` | Template de carte d'aperçu ou de score directionnel. | — | `card_title` exporté et éditable dans l'inspecteur ; `setup_value()` remplit valeur/détail. |
-| `Statistiques/StatsCurve.gd` | Template de carte de courbe de progression avec légende et état vide. | `StatsCurvePlot` | Reçoit les points de `StatsLib` via `set_curve()` ; le tracé reste dans le nœud `%Plot`. |
-| `Statistiques/StatsCurvePlot.gd` | Nœud `Control` dédié au dessin de la courbe (trois séries). | — | Paramètres visuels exportés (couleurs, épaisseur, grille, marges) éditables dans l'inspecteur. |
+| `Statistiques/StatsCurve.gd` | Template de carte de courbe de progression avec légende et état vide ; séries activables par `show_mastered`, `show_mastery`, `show_success`. | `StatsCurvePlot` | Reçoit les points de `StatsLib` via `set_curve()` ; le tracé reste dans le nœud `%Plot` ; la page utilise deux instances (`%StatsCurve` pour le nombre brut de mots maîtrisés, `%RatesCurve` pour les taux). |
+| `Statistiques/StatsCurvePlot.gd` | Nœud `Control` dédié au dessin de la courbe (séries activables, repères d'échelle). | — | Paramètres visuels et séries exportés (couleurs, épaisseur, grille, marges, échelle) éditables dans l'inspecteur. |
 | `Statistiques/StatsWordRow.gd` | Template de ligne de mot avec point de maîtrise, détail, barre et score. | `KnowledgeDot` | Expose `setup()` ; aucun chemin de nœud interne utilisé depuis la page. |
 
 ### Paramètres et licences
