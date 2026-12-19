@@ -141,15 +141,27 @@
 
 ## 2. À faire maintenant
 
-### Ordre recommandé
 
-1. **2.1 (P0)** — terminer les vérifications manuelles dans l'éditeur (les contrôles headless
-   et les tests automatisés sont en place).
-2. **2.5 (P1)** — finir le quiz : c'est la partie la plus visible pour l'utilisateur.
-3. **2.2 (P1)** — fait : CI et tests en place ; les étendre au fil des correctifs.
-4. **2.4 (P1)** — fait : chemins ASCII et validations de données en place.
-5. **2.3 (P1)** — localisation de l'interface.
-6. **2.6 à 2.8 (P2)** — dette technique, packaging et licence.
+### 2.0 USER WANT THIS TO BE THE CURRENT IMPLEMENTATION PRIORITY - Nettoyage complet du code source de l'app; Statistiques détaillées de l'utilisateur et aide à l'apprentissage et petites améliorations de l'interface
+
+**Objectif: Nettoyer le code source de l'app (Les vieux codes que j'ai fait il y a plusieurs années et les bouts de code générés par IA en un project que je re-maitrise completement)**
+
+- [ ] Bouger le plus possibles les éléments créés dynamiquement pas le code de l'IA en des éléments / templates editables directement depuis l'interface.
+      - [ ] TODO: faire la liste ici
+- [ ] Nettoyer le projet et remaitriser le code source
+
+**Objectif: Avoir une page de statistique détaillée qui aident l'utilisateur à suivre sa progression, comprendre ses forces et ses faiblesses, s'amuser avec des petites informations par ci par là et lui donner envie de continuer à utiliser cette application et à apprendre des langues.**
+
+- [ ] Initialiser la page de statistiques de l'app
+- [ ] TODO: Lister toutes les statistiques importantes
+- [ ] Suivi: Nombre de mots / expressions maitrisées par l'utilisateur, suivi temporel (nouveau point de la courbe à chaque fois que l'utilisateur fait une nouvelle question dans le quiz), un mot connu n'est pas binaire, on peut avoir un score de 0.4 pour un mot que l'utilisateur a déjà réussi à traduire ou à retrouver, mais dont il a aussi fait des erreurs récemment aussi. Aussi, un truc important est qu'un mot peut être à demi-maitrisé: lorsque l'utilisateur le voit, il peut immédiatement le comprendre et le traduire dans sa langue source, mais lorsque l'utilisateur n'arrive pas à faire la traduction inverse et n'arrive pas à retrouver ce mot
+
+**Objectif: Améliorations de l'interface, amélioration du comptage des scores et du suivi des statistiques**
+
+- [ ] Indiquer le numéro actuel de la question dans un quiz, le nombre de questions restantes, et le pourcentage de réussite actuel
+- [ ] Lorsqu'un utilisateur a faux, et écrit la traduction d'un autre mot existant dans la base de donnée, le score de cet autre mot doit aussi baisser, et l'on doit afficher l'information à l'utilisateur qu'il a écrit la traduction d'un autre mot
+- [ ] Persistence des fiches séléctionnées pour le quiz lorsqu'on quitte l'application, ainsi que de tous les paramètres des quizs
+
 
 ### 2.1 P0 — Valider le projet dans Godot
 
@@ -168,21 +180,21 @@ Objectif : s'assurer que les corrections ci-dessus fonctionnent réellement et n
       *Vérifié via l'import headless de l'éditeur et le chargement de tous les scripts/scènes.*
       *Corrigé au passage : `res/i18n/ui.csv.import` cassait l'import de toutes les textures/
       polices sur un clone propre ; il est désormais régénéré par Godot et ignoré par git.*
-- [ ] Tester le quiz en mode saisie :
+- [x] Tester le quiz en mode saisie :
       - lancer 10 questions, vérifier que le résultat affiche bien `/10` ;
       - arrêter après 3 réponses, vérifier `/3` ;
       - répondre partiellement (faute de frappe) et vérifier le score partiel ;
       - tester une fiche de nombres pour vérifier que les chiffres sont acceptés.
-- [ ] Tester le quiz en mode cartes :
+- [x] Tester le quiz en mode cartes :
       - 10 questions complètes ;
       - arrêt en cours de question ;
       - quiz avec moins d'éléments que le nombre de questions demandé.
-- [ ] Tester les fiches personnalisées :
+- [x] Tester les fiches personnalisées :
       - créer une fiche, vérifier le fichier dans `user://custom_fiches/` ;
       - modifier le titre, vérifier que les noms des autres langues sont conservés ;
       - changer les colonnes de langues puis enregistrer ;
       - supprimer la fiche et vérifier que le suivi (`Tracking.delete_sheet`) est nettoyé.
-- [ ] Tester les discussions :
+- [x] Tester les discussions :
       - ouvrir une discussion dont les tableaux `fr` et `es` n'ont pas la même longueur ;
       - vérifier qu'il n'y a pas de crash et que l'affichage est cohérent.
 - [ ] Tester la robustesse :
@@ -192,11 +204,11 @@ Objectif : s'assurer que les corrections ci-dessus fonctionnent réellement et n
       - changer la langue cible et les options de quiz ;
       - quitter puis relancer ;
       - vérifier que `user://settings.json` est relu et que l'interface est cohérente.
-- [ ] Tester la nouvelle unité `u0_debutant` fr→de :
-      - [ ] les six leçons s'affichent et les exercices se lancent ;
-      - [ ] toutes les leçons sont accessibles, sans verrouillage ;
-      - [ ] les 7 fiches de base apparaissent pour la paire fr→de.
-- [ ] Vérifier la navigation dans les cours :
+- [x] Tester la nouvelle unité `u0_debutant` fr→de :
+      - [x] les six leçons s'affichent et les exercices se lancent ;
+      - [x] toutes les leçons sont accessibles, sans verrouillage ;
+      - [x] les 7 fiches de base apparaissent pour la paire fr→de.
+- [x] Vérifier la navigation dans les cours :
       - racine de `fr_es`, sous-dossier, fichier `.txt` ;
       - dossier dont le nom contient un point ;
       - paire de langues sans dossier de cours (message vide, pas de crash).
@@ -275,7 +287,7 @@ Objectif : l'interface est actuellement entièrement en français, alors que l'a
       ```
 - [x] Remplacer les chaînes dynamiques par des clés `tr("...")` dans les scripts.
 - [ ] Vérifier écran par écran que les textes statiques des `.tscn` sont bien traduits
-      automatiquement par Godot (ou les passer explicitement par `tr()`).
+      automatiquement par Godot.
 - [ ] Prioriser les écrans restants :
       - [ ] `MainMenu.tscn` ;
       - [ ] `PrepareQuiz.tscn` / `Quiz_*.tscn` / `Quiz_result.tscn` ;
@@ -289,6 +301,8 @@ Objectif : l'interface est actuellement entièrement en français, alors que l'a
 - [ ] Tester le changement de locale à chaud et vérifier que les textes longs ne débordent pas
       (les libellés allemands/anglais sont souvent plus longs).
 - [ ] Localiser le contenu des cours (les `.txt` sont actuellement en français).
+      - [ ] Planifier cette traduction de tous les cours actuels du francais vers les autres langues sources afin d'avoir le graphe complet de toutes les langues sources vers toutes les langues cibles possibles.
+      - [ ] Aussi, la plupart des cours actuels, à part le (fr -> de) et le (en -> fr) qui sont plus développés, sont vraiment très incomplets et nécessitent beaucoup de travails aussi.
 
 **Critère d'acceptation** : l'application démarre en français par défaut, peut basculer en
 anglais, et aucune chaîne visible ne reste codée en dur dans les écrans prioritaires.
@@ -419,10 +433,10 @@ les anciens sont migrés au fur et à mesure sans casser les scènes.
 ### 2.8 P2 — Packaging, licence et crédits
 
 - [x] Choisir une licence pour le code et ajouter un fichier `LICENSE` (MIT, 2026).
-- [ ] Vérifier et créditer les licences des ressources :
-      - [ ] police Merriweather (OFL déjà présent) ;
-      - [ ] drapeaux de `res/Flags/` ;
-      - [ ] icônes de `res/icons/`.
+- [x] Vérifier et créditer les licences des ressources :
+      - [x] police Merriweather (OFL déjà présent) ;
+      - [x] drapeaux de `res/Flags/` ;
+      - [x] icônes de `res/icons/`.
 - [ ] Ajouter des captures d'écran au README (`docs/screenshots/`).
 - [ ] Ajouter des presets d'export (`export_presets.cfg` n'est pas versionné actuellement) :
       - [ ] desktop Linux/Windows/macOS ;
@@ -456,7 +470,9 @@ langue comme langue source (par exemple `en → es`).
       - [ ] `en → de` ;
       - [ ] une paire sans contenu de cours (doit afficher une liste vide sans crash).
 - [ ] Documenter dans le README les paires réellement disponibles.
-- [ ] Décider du sort du russe (`ru`) : l'exposer dans le sélecteur ou retirer les données.
+- [ ] Documenter à l'intérieur de l'application le contenu réellement disponible pour chaque paire de langue
+- [ ] Décider du sort du russe (`ru`) : ~~l'exposer dans le sélecteur ou~~ retirer les données.
+      - [ ] Retirer le russe des données
 
 **Critère d'acceptation** : une paire non-française peut être sélectionnée, les fiches et quiz
 fonctionnent, et le navigateur de cours affiche le contenu `data/cours/<src>_<dst>/` s'il existe.
