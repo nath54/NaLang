@@ -20,11 +20,11 @@ les règles métier dans les modules.
 | `modules/DiscussionLib.gd` | Chargement et accès aux discussions. | `FileLib`, `Global` | Utilisé par `FicheLib` pour convertir une discussion en fiche. |
 | `modules/ExerciseLib.gd` | Chargement d'une session d'exercices, mélange, scoring MCQ/texte, réponse correcte, moyenne et enregistrement d'une réponse. | `CurriculumLib`, `TextLib`, `CourseProgress` | Logique extraite des contrôleurs `ExerciceSession` et `EditFiche` ; aucun doublon avec un autre module. |
 | `modules/FicheLib.gd` | Chargement/recherche de fiches, helpers de fiches personnalisées, construction du payload de sauvegarde d'une fiche. | `DiscussionLib`, `FileLib`, `Global` | Contient aussi la conversion discussion → fiche (volontairement déléguée à `DiscussionLib`) ; `build_sheet_data()` remplace l'ancienne logique d'`EditFiche`. |
-| `modules/FileLib.gd` | Accès disque : liste de fichiers, lecture texte/JSON, sauvegarde JSON. | `Global` | Aucun doublon. |
+| `modules/FileLib.gd` | Accès disque : liste de fichiers, lecture texte/JSON, sauvegarde JSON. | `Global` | `load_file()` ignore silencieusement un JSON invalide (retourne `{}`). |
 | `modules/I18nLib.gd` | Chargement des traductions depuis les ressources importées ou le CSV brut. | `Global` | Aucun doublon. |
 | `modules/MasteryLib.gd` | Importance, maîtrise de fiche/cours/dossier, seuils vert/orange, maîtrise d'une leçon de parcours. | `Tracking`, `FicheLib`, `CurriculumLib`, `CourseProgress` | Les seuils sont lus dans la même config que `Tracking` ; `MasteryLib` est la porte d'entrée pour les règles de maîtrise. |
-| `modules/QuizLib.gd` | Initialisation quiz, sélection pondérée, tirage du sens, tour de quiz, scoring de saisie, soumission de réponse et clé de commentaire de résultat. | `MasteryLib`, `Tracking`, `FicheLib`, `TextLib`, `Global` | Centralise la logique auparavant dupliquée dans `Quiz_cartes`, `Quiz_ecrire` et `Quiz_result`. |
-| `modules/SettingsLib.gd` | Lecture/écriture des préférences, validation des réglages, thème, langue d'interface, réinitialisation. | `Global` | Source des listes `SUPPORTED_UI_LOCALES` / `SUPPORTED_UI_THEMES`. |
+| `modules/QuizLib.gd` | Initialisation quiz, sélection pondérée, tirage du sens, tour de quiz, scoring de saisie, soumission de réponse, clé de commentaire, validation des fiches sélectionnées, snapshot/format du HUD et détection/pénalité des mots confondus. | `MasteryLib`, `Tracking`, `FicheLib`, `FileLib`, `TextLib`, `Global` | Centralise la logique auparavant dupliquée dans `Quiz_cartes`, `Quiz_ecrire` et `Quiz_result` ; le HUD et les confusions sont consommés via `Lib`. |
+| `modules/SettingsLib.gd` | Lecture/écriture des préférences (dont fiches sélectionnées et paramètres de quiz), validation des réglages, thème, langue d'interface, réinitialisation. | `Global`, `QuizLib` | Source des listes `SUPPORTED_UI_LOCALES` / `SUPPORTED_UI_THEMES` ; les fiches sauvegardées sont revalidées à la lecture et à l'écriture. |
 | `modules/TextLib.gd` | Normalisation de texte, distance de Levenshtein, clé de recherche des fiches. | — | `make_search_key()` remplace l'ancien helper privé de `ListeFiches`. |
 
 ## 2. Écrans et composants (`pages/menu_principal/`)
@@ -90,12 +90,12 @@ les règles métier dans les modules.
 
 | Script | Rôle | Dépendances principales | Doublons / remarques |
 | --- | --- | --- | --- |
-| `Quiz/PrepareQuiz.gd` | Écran de préparation : sélection des fiches, sens, type, nombre de questions. | `Global`, `Lib`, `AjoutsFichesQuiz`, `BoutonAjoutFicheQuiz` | Options et textes d'options via `tr()` ; scène de bouton typée en constante. |
+| `Quiz/PrepareQuiz.gd` | Écran de préparation : sélection des fiches, sens, type, nombre de questions, répétitions ; persistance de chaque mutation et des options. | `Global`, `Lib`, `AjoutsFichesQuiz`, `BoutonAjoutFicheQuiz` | Options et textes d'options via `tr()` ; scène de bouton typée en constante ; sélection revalidée dans `_ready()`. |
 | `Quiz/AjoutsFichesQuiz.gd` | Panneau d'ajout de fiches au quiz, avec sélection groupée des leçons tentées. | `Lib`, `Global`, `BoutonAjoutFicheQuiz` | Aucun doublon métier. |
 | `Quiz/BoutonAjoutFicheQuiz.gd` | Template `BoutonAjoutFicheQuiz` : ajouter/retirer une fiche. | — | Expose `setup()`, signal `on_ajout`. |
 | `Quiz/Card.gd` | Template `QuizCard` : carte recto/verso. | — | Expose `set_text_content()`. |
-| `Quiz/Quiz_cartes.gd` | Contrôleur du quiz en cartes. | `Lib`, `Global` | Tour, soumission et score délégués à `QuizLib` via `Lib`. |
-| `Quiz/Quiz_ecrire.gd` | Contrôleur du quiz en saisie. | `Lib`, `Global` | Tour, scoring et soumission délégués à `QuizLib` via `Lib`. |
+| `Quiz/Quiz_cartes.gd` | Contrôleur du quiz en cartes. | `Lib`, `Global` | Tour, soumission, score et HUD délégués à `QuizLib` via `Lib` ; `_update_quiz_status()` met à jour `%QuizStatusLabel`. |
+| `Quiz/Quiz_ecrire.gd` | Contrôleur du quiz en saisie. | `Lib`, `Global` | Tour, scoring et soumission délégués à `QuizLib` ; HUD via `_update_quiz_status()` et détection des mots confondus affichée dans `%Label_Confusion`. |
 | `Quiz/Quiz_result.gd` | Écran de résultat du quiz. | `Lib`, `Global`, `Tracking` | Commentaire et ratio délégués à `QuizLib` ; indice toujours via `tr()`. |
 
 ## 3. Écarts et points de vigilance restants

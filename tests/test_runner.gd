@@ -11,6 +11,15 @@ var _current: String = ""
 var _captured_attempted_sheets: Array[String] = []
 
 const QUIZ_RESULT_SCENE: PackedScene = preload("res://pages/menu_principal/Quiz/Quiz_result.tscn")
+const QUIZ_ECRIRE_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/Quiz/Quiz_ecrire.tscn"
+)
+const QUIZ_CARTES_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/Quiz/Quiz_cartes.tscn"
+)
+const PREPARE_QUIZ_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/Quiz/PrepareQuiz.tscn"
+)
 const SETTINGS_SCENE: PackedScene = preload("res://pages/menu_principal/Parametres/MainSettings.tscn")
 const MAIN_MENU_SCENE: PackedScene = preload("res://pages/menu_principal/MainMenu.tscn")
 const EXERCISE_SESSION_SCENE: PackedScene = preload("res://pages/menu_principal/Exercices/ExerciceSession.tscn")
@@ -40,6 +49,10 @@ func _ready() -> void:
 	_run("mastery rules module", _test_mastery_rules)
 	_run("exercise module", _test_exercise_module)
 	_run("quiz module", _test_quiz_module)
+	_run("quiz: status hud", _test_quiz_status_hud)
+	_run("quiz: confusion module", _test_quiz_confusion_module)
+	_run("quiz: confusion message", _test_quiz_confusion_message)
+	_run("quiz: settings persistence", _test_quiz_settings_persistence)
 	_run("sheet builder module", _test_sheet_builder)
 	_run("course progress", _test_course_progress)
 	_run("mcq choice order", _test_mcq_choice_order)
@@ -96,12 +109,20 @@ func _approx(actual: float, expected: float, message: String) -> void:
 
 
 func _tmp_sheet(sheet_id: String, elements: Dictionary) -> String:
+	return _tmp_sheet_with_langs(sheet_id, ["fr", "de"], elements)
+
+
+func _tmp_sheet_with_langs(
+	sheet_id: String,
+	langs: Array,
+	elements: Dictionary
+) -> String:
 	var path: String = Global.dir_custom_fiches + sheet_id + ".json"
 	var data: Dictionary = {
 		"schema": 2,
 		"id": sheet_id,
 		"name": {"fr": sheet_id},
-		"langs": ["fr", "de"],
+		"langs": langs,
 		"elements": elements,
 	}
 	Lib.save_json_file(path, data)
@@ -1263,6 +1284,501 @@ func _test_quiz_module() -> void:
 	Global.current_quiz_availables_elements = old_availables;
 	Global.current_quiz_allow_repetitions = old_allow_repetitions;
 	Global.current_quiz_done_elements = old_done;
+
+
+func _test_quiz_status_hud() -> void:
+	var old_tot: int = Global.quiz_tot_questions;
+	var old_current: int = Global.quiz_nb_current_questions;
+	var old_answers: int = Global.quiz_nb_answers;
+	var old_score: float = Global.quiz_score;
+	var old_locale: String = Global.ui_locale;
+	var old_translation_locale: String = TranslationServer.get_locale();
+	#
+	Global.ui_locale = "en";
+	TranslationServer.set_locale("en");
+	Global.quiz_tot_questions = 10;
+	Global.quiz_nb_current_questions = 1;
+	Global.quiz_nb_answers = 0;
+	Global.quiz_score = 0.0;
+	#
+	var snapshot: Dictionary = QuizLib.get_status_snapshot();
+	_eq(int(snapshot.get("current_question", -1)), 1, "snapshot current question");
+	_eq(int(snapshot.get("total_questions", -1)), 10, "snapshot total questions");
+	_eq(int(snapshot.get("remaining_questions", -1)), 9, "snapshot remaining questions");
+	_check(not bool(snapshot.get("has_answers", true)), "snapshot has no answers yet");
+	var status_text: String = QuizLib.format_quiz_status(snapshot);
+	_check(status_text.contains("Question 1/10"), "status shows question number");
+	_check(status_text.contains("Remaining: 9"), "status shows remaining questions");
+	_check(status_text.contains("Success: —"), "status shows dash without answers");
+	#
+	Global.quiz_nb_answers = 2;
+	Global.quiz_score = 1.0;
+	Global.quiz_nb_current_questions = 10;
+	snapshot = QuizLib.get_status_snapshot();
+	_eq(int(snapshot.get("remaining_questions", -1)), 0, "last question remaining is zero");
+	_approx(float(snapshot.get("success_ratio", -1.0)), 0.5, "snapshot success ratio");
+	status_text = QuizLib.format_quiz_status(snapshot);
+	_check(status_text.contains("Question 10/10"), "status shows last question");
+	_check(status_text.contains("Remaining: 0"), "status shows zero remaining");
+	_check(status_text.contains("Success: 50 %"), "status shows rounded success percentage");
+	_eq(
+		TranslationServer.translate("Remaining: %d"),
+		"Remaining: %d",
+		"remaining translation key exists"
+	);
+	_eq(
+		TranslationServer.translate("Success: %s"),
+		"Success: %s",
+		"success translation key exists"
+	);
+	#
+	var ecrire: Control = QUIZ_ECRIRE_SCENE.instantiate();
+	add_child(ecrire);
+	ecrire.current_quiz_state = 1;
+	ecrire._update_quiz_status();
+	var ecrire_label: Label = ecrire.get_node("%QuizStatusLabel");
+	_check(ecrire_label.visible, "input quiz status label visible while playing");
+	_check(ecrire_label.text.contains("Question 10/10"), "input quiz status label text");
+	ecrire.current_quiz_state = 0;
+	ecrire._update_quiz_status();
+	_check(not ecrire_label.visible, "input quiz status label hidden before start");
+	remove_child(ecrire);
+	ecrire.free();
+	#
+	var cartes: Control = QUIZ_CARTES_SCENE.instantiate();
+	add_child(cartes);
+	cartes.current_quiz_state = 3;
+	cartes._update_quiz_status();
+	var cartes_label: Label = cartes.get_node("%QuizStatusLabel");
+	_check(cartes_label.visible, "cards quiz status label visible while playing");
+	_check(cartes_label.text.contains("Question 10/10"), "cards quiz status label text");
+	cartes.current_quiz_state = 0;
+	cartes._update_quiz_status();
+	_check(not cartes_label.visible, "cards quiz status label hidden before start");
+	remove_child(cartes);
+	cartes.free();
+	#
+	Global.quiz_tot_questions = old_tot;
+	Global.quiz_nb_current_questions = old_current;
+	Global.quiz_nb_answers = old_answers;
+	Global.quiz_score = old_score;
+	Global.ui_locale = old_locale;
+	TranslationServer.set_locale(old_translation_locale);
+
+
+func _test_quiz_confusion_module() -> void:
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	var old_element: String = Global.current_quiz_element;
+	var old_sens: int = Global.current_quiz_question_sens;
+	var old_elements: Dictionary = Global.quiz_all_elements;
+	var old_refs: Dictionary = Global.quiz_all_element_refs;
+	var old_answers: int = Global.quiz_nb_answers;
+	var old_score: float = Global.quiz_score;
+	var old_done: Dictionary = Global.current_quiz_done_elements;
+	#
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	Tracking.delete_sheet("__test_confusion");
+	Global.quiz_all_elements = {
+		"__test_confusion:a": {"fr": ["bonjour"], "de": ["hallo"]},
+		"__test_confusion:b": {"fr": ["au revoir"], "de": ["tschüss"]},
+		"__test_confusion:c": {"fr": ["chien"], "de": ["Hund"]},
+	};
+	Global.quiz_all_element_refs = {
+		"__test_confusion:a": {"sheet": "__test_confusion", "element": "a"},
+		"__test_confusion:b": {"sheet": "__test_confusion", "element": "b"},
+		"__test_confusion:c": {"sheet": "__test_confusion", "element": "c"},
+	};
+	Global.current_quiz_element = "__test_confusion:a";
+	Global.current_quiz_question_sens = Global.QUIZ_SENS_SRC_DST;
+	Global.quiz_nb_answers = 0;
+	Global.quiz_score = 0.0;
+	Global.current_quiz_done_elements = {};
+	#
+	var confusion: Dictionary = QuizLib.find_confused_element(
+		"tschüss", "__test_confusion:a", true, 0.0
+	);
+	_eq(str(confusion.get("element_key", "")), "__test_confusion:b", "confusion element key");
+	_eq(str(confusion.get("word", "")), "au revoir", "confusion question-side word");
+	_eq(str(confusion.get("matched_word", "")), "tschüss", "confusion matched answer");
+	_eq(str(confusion.get("sheet", "")), "__test_confusion", "confusion sheet id");
+	_eq(str(confusion.get("element_id", "")), "b", "confusion element id");
+	var accented: Dictionary = QuizLib.find_confused_element(
+		"  TSCHÜSS! ", "__test_confusion:a", true, 0.0
+	);
+	_check(not accented.is_empty(), "confusion normalization handles accents and punctuation");
+	_check(
+		QuizLib.find_confused_element("tschüss", "__test_confusion:a", true, 0.9).is_empty(),
+		"correct answer skips confusion detection"
+	);
+	_check(
+		QuizLib.find_confused_element("", "__test_confusion:a", true, 0.0).is_empty(),
+		"empty answer skips confusion detection"
+	);
+	_check(
+		QuizLib.find_confused_element("zzzzzzzz", "__test_confusion:a", true, 0.0).is_empty(),
+		"below-threshold answer skips confusion detection"
+	);
+	_check(
+		QuizLib.find_confused_element("hallo", "__test_confusion:a", true, 0.0).is_empty(),
+		"current element is skipped by confusion detection"
+	);
+	#
+	Global.current_quiz_question_sens = Global.QUIZ_SENS_DST_SRC;
+	var reverse_confusion: Dictionary = QuizLib.find_confused_element(
+		"au revoir", "__test_confusion:a", false, 0.0
+	);
+	_eq(
+		str(reverse_confusion.get("element_key", "")),
+		"__test_confusion:b",
+		"reverse confusion element key"
+	);
+	_eq(
+		str(reverse_confusion.get("word", "")),
+		"tschüss",
+		"reverse confusion question-side word"
+	);
+	#
+	Global.current_quiz_question_sens = Global.QUIZ_SENS_SRC_DST;
+	QuizLib.record_confusion_penalty(confusion, "input");
+	_eq(Global.quiz_nb_answers, 0, "penalty does not increment quiz answers");
+	_approx(Global.quiz_score, 0.0, "penalty does not change quiz score");
+	_eq(
+		Tracking.get_tries("__test_confusion", "b", "fr", "de"),
+		1,
+		"other word gets one tracked try"
+	);
+	_approx(
+		Tracking.get_score("__test_confusion", "b", "fr", "de"),
+		0.0,
+		"other word gets a low score"
+	);
+	_eq(
+		Tracking.get_tries("__test_confusion", "a", "fr", "de"),
+		0,
+		"current word is not penalized as confusion"
+	);
+	#
+	Tracking.delete_sheet("__test_confusion");
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
+	Global.current_quiz_element = old_element;
+	Global.current_quiz_question_sens = old_sens;
+	Global.quiz_all_elements = old_elements;
+	Global.quiz_all_element_refs = old_refs;
+	Global.quiz_nb_answers = old_answers;
+	Global.quiz_score = old_score;
+	Global.current_quiz_done_elements = old_done;
+
+
+func _test_quiz_confusion_message() -> void:
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	var old_element: String = Global.current_quiz_element;
+	var old_sens: int = Global.current_quiz_question_sens;
+	var old_elements: Dictionary = Global.quiz_all_elements;
+	var old_refs: Dictionary = Global.quiz_all_element_refs;
+	var old_answers: int = Global.quiz_nb_answers;
+	var old_score: float = Global.quiz_score;
+	var old_tot: int = Global.quiz_tot_questions;
+	var old_current: int = Global.quiz_nb_current_questions;
+	var old_start_ms: int = Global.current_quiz_question_start_ms;
+	var old_done: Dictionary = Global.current_quiz_done_elements;
+	var old_locale: String = Global.ui_locale;
+	var old_translation_locale: String = TranslationServer.get_locale();
+	#
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	Global.quiz_all_elements = {
+		"__test_confusion_msg:a": {"fr": ["bonjour"], "de": ["hallo"]},
+		"__test_confusion_msg:b": {"fr": ["au revoir"], "de": ["tschüss"]},
+	};
+	Global.quiz_all_element_refs = {
+		"__test_confusion_msg:a": {"sheet": "__test_confusion_msg", "element": "a"},
+		"__test_confusion_msg:b": {"sheet": "__test_confusion_msg", "element": "b"},
+	};
+	Global.current_quiz_element = "__test_confusion_msg:a";
+	Global.current_quiz_question_sens = Global.QUIZ_SENS_SRC_DST;
+	Global.quiz_tot_questions = 10;
+	Global.quiz_nb_current_questions = 1;
+	Global.current_quiz_question_start_ms = Time.get_ticks_msec();
+	Global.quiz_nb_answers = 0;
+	Global.quiz_score = 0.0;
+	Global.current_quiz_done_elements = {};
+	Global.ui_locale = "en";
+	TranslationServer.set_locale("en");
+	Tracking.delete_sheet("__test_confusion_msg");
+	#
+	var node: Control = QUIZ_ECRIRE_SCENE.instantiate();
+	add_child(node);
+	node.current_quiz_state = 1;
+	var line_edit: LineEdit = node.get_node("%LineEdit");
+	line_edit.text = "tschüss";
+	node.next_stage_quiz();
+	var label: Label = node.get_node("%Label_Confusion");
+	_eq(node.current_quiz_state, 2, "confusion wrong answer moves to feedback state");
+	_check(label.visible, "confusion message is visible");
+	_check(label.text.contains("au revoir"), "confusion message names the other word");
+	_check(label.text.contains("another word"), "confusion message explains the confusion");
+	_check(Global.quiz_score < 0.5, "confused answer is not scored as correct");
+	_eq(Global.quiz_nb_answers, 1, "confused answer counts once in quiz answers");
+	_eq(
+		Tracking.get_tries("__test_confusion_msg", "b", "fr", "de"),
+		1,
+		"confusion message records other word penalty"
+	);
+	#
+	Global.current_quiz_question_start_ms = Time.get_ticks_msec();
+	line_edit.text = "hallo";
+	node.current_quiz_state = 1;
+	node.next_stage_quiz();
+	_check(not label.visible, "correct answer hides confusion message");
+	_eq(label.text, "", "confusion message is cleared on non-confusion answer");
+	_eq(
+		Tracking.get_tries("__test_confusion_msg", "b", "fr", "de"),
+		1,
+		"correct answer does not penalize another word"
+	);
+	#
+	remove_child(node);
+	node.free();
+	Tracking.delete_sheet("__test_confusion_msg");
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
+	Global.current_quiz_element = old_element;
+	Global.current_quiz_question_sens = old_sens;
+	Global.quiz_all_elements = old_elements;
+	Global.quiz_all_element_refs = old_refs;
+	Global.quiz_nb_answers = old_answers;
+	Global.quiz_score = old_score;
+	Global.quiz_tot_questions = old_tot;
+	Global.quiz_nb_current_questions = old_current;
+	Global.current_quiz_question_start_ms = old_start_ms;
+	Global.current_quiz_done_elements = old_done;
+	Global.ui_locale = old_locale;
+	TranslationServer.set_locale(old_translation_locale);
+
+
+func _test_quiz_settings_persistence() -> void:
+	var had_settings: bool = FileAccess.file_exists(SettingsLib.SETTINGS_PATH);
+	var old_settings_text: String = "";
+	if had_settings:
+		old_settings_text = FileAccess.get_file_as_string(SettingsLib.SETTINGS_PATH);
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	var old_sens: int = Global.quiz_sens;
+	var old_type: int = Global.quiz_type;
+	var old_tot: int = Global.quiz_tot_questions;
+	var old_repetitions: bool = Global.current_quiz_allow_repetitions;
+	var old_selected: Array[String] = Global.quiz_selected_fiches.duplicate();
+	#
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	var valid_path: String = _tmp_sheet("__test_persist_valid", {
+		"e1": {"importance": {"default": 0.5}, "fr": ["bonjour"], "de": ["hallo"]},
+	});
+	var compatible_both: String = _tmp_sheet_with_langs(
+		"__test_persist_fr_de_es",
+		["fr", "de", "es"],
+		{"e1": {"importance": {"default": 0.5}, "fr": ["oui"], "de": ["ja"],
+			"es": ["sí"]}}
+	);
+	var incompatible_path: String = _tmp_sheet_with_langs(
+		"__test_persist_fr_es",
+		["fr", "es"],
+		{"e1": {"importance": {"default": 0.5}, "fr": ["merci"], "es": ["gracias"]}}
+	);
+	var malformed_path: String = Global.dir_custom_fiches + "__test_persist_malformed.json";
+	var malformed_file: FileAccess = FileAccess.open(malformed_path, FileAccess.WRITE);
+	malformed_file.store_string("{broken");
+	malformed_file.close();
+	Lib.forget_fiche(malformed_path);
+	var missing_path: String = Global.dir_custom_fiches + "__test_persist_missing.json";
+	#
+	var sanitized: Array[String] = QuizLib.sanitize_selected_fiches(
+		[valid_path, valid_path, incompatible_path, malformed_path, missing_path, compatible_both],
+		"fr",
+		"de"
+	);
+	_eq(sanitized.size(), 2, "sanitize keeps only valid compatible sheets");
+	_check(valid_path in sanitized, "sanitize keeps valid sheet");
+	_check(compatible_both in sanitized, "sanitize keeps multi-language compatible sheet");
+	_check(not incompatible_path in sanitized, "sanitize drops incompatible sheet");
+	_check(not missing_path in sanitized, "sanitize drops missing sheet");
+	_check(not malformed_path in sanitized, "sanitize drops malformed sheet");
+	_remove_sheet(malformed_path);
+	#
+	Global.quiz_sens = Global.QUIZ_SENS_DST_SRC;
+	Global.quiz_type = Global.QUIZ_TYPE_CARTES;
+	Global.quiz_tot_questions = 20;
+	Global.current_quiz_allow_repetitions = true;
+	Global.quiz_selected_fiches = [valid_path, valid_path, incompatible_path, missing_path];
+	SettingsLib.save_settings();
+	var raw: Variant = JSON.parse_string(
+		FileAccess.get_file_as_string(SettingsLib.SETTINGS_PATH)
+	);
+	_check(typeof(raw) == TYPE_DICTIONARY, "settings file contains a JSON object");
+	var saved_data: Dictionary = raw if typeof(raw) == TYPE_DICTIONARY else {};
+	_eq(int(saved_data.get("quiz_sens", -1)), Global.QUIZ_SENS_DST_SRC, "saved quiz sens");
+	_eq(int(saved_data.get("quiz_type", -1)), Global.QUIZ_TYPE_CARTES, "saved quiz type");
+	_eq(int(saved_data.get("quiz_tot_questions", -1)), 20, "saved quiz question count");
+	_check(
+		bool(saved_data.get("current_quiz_allow_repetitions", false)),
+		"saved quiz repetitions flag"
+	);
+	var saved_selected: Array = saved_data.get("quiz_selected_fiches", []);
+	_eq(saved_selected.size(), 1, "saved selection is deduplicated and sanitized");
+	_eq(str(saved_selected[0]), valid_path, "saved selection keeps valid sheet");
+	#
+	Global.quiz_sens = Global.QUIZ_SENS_BOTH;
+	Global.quiz_type = Global.QUIZ_TYPE_INPUT;
+	Global.quiz_tot_questions = 5;
+	Global.current_quiz_allow_repetitions = false;
+	Global.quiz_selected_fiches = [];
+	SettingsLib.load_settings();
+	_eq(Global.quiz_sens, Global.QUIZ_SENS_DST_SRC, "loaded quiz sens");
+	_eq(Global.quiz_type, Global.QUIZ_TYPE_CARTES, "loaded quiz type");
+	_eq(Global.quiz_tot_questions, 20, "loaded quiz question count");
+	_check(Global.current_quiz_allow_repetitions, "loaded quiz repetitions flag");
+	_eq(Global.quiz_selected_fiches.size(), 1, "loaded selection size");
+	_eq(Global.quiz_selected_fiches[0], valid_path, "loaded selection keeps valid sheet");
+	#
+	# Simulate switching the language pair in settings.json without re-saving.
+	var changed_langs: Dictionary = saved_data.duplicate(true);
+	changed_langs["lang_src"] = "fr";
+	changed_langs["lang_dst"] = "es";
+	changed_langs["quiz_selected_fiches"] = [
+		valid_path,
+		compatible_both,
+		incompatible_path,
+		missing_path,
+	];
+	Lib.save_json_file(SettingsLib.SETTINGS_PATH, changed_langs);
+	Global.quiz_selected_fiches = [];
+	SettingsLib.load_settings();
+	_eq(Global.current_lang_src, "fr", "language change kept source language");
+	_eq(Global.current_lang_dst, "es", "language change applied destination language");
+	_eq(Global.quiz_selected_fiches.size(), 2, "language change keeps compatible sheets");
+	_check(
+		compatible_both in Global.quiz_selected_fiches,
+		"language change keeps multi-language sheet"
+	);
+	_check(
+		incompatible_path in Global.quiz_selected_fiches,
+		"language change keeps newly compatible sheet"
+	);
+	_check(
+		not valid_path in Global.quiz_selected_fiches,
+		"language change drops now-incompatible sheet"
+	);
+	#
+	# Old settings file without the new quiz keys must still load.
+	Lib.save_json_file(SettingsLib.SETTINGS_PATH, {
+		"lang_src": "fr",
+		"lang_dst": "de",
+		"ui_locale": "fr",
+		"ui_theme": "light",
+		"quiz_sens": Global.QUIZ_SENS_BOTH,
+		"quiz_type": Global.QUIZ_TYPE_INPUT,
+		"quiz_tot_questions": 10,
+	});
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	Global.current_quiz_allow_repetitions = false;
+	Global.quiz_selected_fiches = [valid_path];
+	SettingsLib.load_settings();
+	_eq(Global.quiz_selected_fiches.size(), 0, "old settings defaults selection to empty");
+	_check(
+		not Global.current_quiz_allow_repetitions,
+		"old settings keeps repetitions default"
+	);
+	#
+	# Corrupted settings must not crash and must leave the state untouched.
+	var corrupt_file: FileAccess = FileAccess.open(SettingsLib.SETTINGS_PATH, FileAccess.WRITE);
+	corrupt_file.store_string("{not valid json");
+	corrupt_file.close();
+	Global.quiz_selected_fiches = [valid_path];
+	SettingsLib.load_settings();
+	_eq(Global.quiz_selected_fiches.size(), 1, "corrupt settings leaves selection untouched");
+	#
+	# PrepareQuiz must persist every quiz option and sheet mutation.
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	Global.quiz_sens = Global.QUIZ_SENS_BOTH;
+	Global.quiz_type = Global.QUIZ_TYPE_INPUT;
+	Global.quiz_tot_questions = 10;
+	Global.current_quiz_allow_repetitions = false;
+	Global.quiz_selected_fiches = [];
+	SettingsLib.save_settings();
+	var prepare: Control = PREPARE_QUIZ_SCENE.instantiate();
+	add_child(prepare);
+	prepare._on_ajout_fiche_menu_on_fiche_selected(valid_path);
+	var prepare_data: Dictionary = _load_settings_dict();
+	var prepare_selected: Array = prepare_data.get("quiz_selected_fiches", []);
+	_check(valid_path in prepare_selected, "PrepareQuiz saves added sheet");
+	var bt_container: Node = prepare.get_node("%FicheBtSelecContainer");
+	var added_bt: BoutonAjoutFicheQuiz = null;
+	for child in bt_container.get_children():
+		if child is BoutonAjoutFicheQuiz:
+			added_bt = child;
+			break;
+	_check(added_bt != null, "PrepareQuiz adds a sheet button");
+	if added_bt != null:
+		prepare._on_bouton_fiche_deselectionne(valid_path, added_bt);
+		prepare_data = _load_settings_dict();
+		prepare_selected = prepare_data.get("quiz_selected_fiches", []);
+		_check(not valid_path in prepare_selected, "PrepareQuiz saves removed sheet");
+	var attempted_paths: Array[String] = [valid_path, valid_path];
+	prepare._on_attempted_lessons_selected(attempted_paths);
+	prepare_data = _load_settings_dict();
+	prepare_selected = prepare_data.get("quiz_selected_fiches", []);
+	_eq(prepare_selected.size(), 1, "PrepareQuiz saves attempted lesson sheets once");
+	_eq(str(prepare_selected[0]), valid_path, "PrepareQuiz persisted attempted sheet path");
+	prepare._on_chk_allow_repetitions_toggled(true);
+	prepare_data = _load_settings_dict();
+	_check(
+		bool(prepare_data.get("current_quiz_allow_repetitions", false)),
+		"PrepareQuiz saves repetitions flag"
+	);
+	prepare._on_opt_sens_item_selected(Global.QUIZ_SENS_BOTH);
+	prepare._on_opt_type_item_selected(Global.QUIZ_TYPE_CARTES);
+	prepare._on_opt_nb_qts_item_selected(2);
+	prepare_data = _load_settings_dict();
+	_eq(int(prepare_data.get("quiz_sens", -1)), Global.QUIZ_SENS_BOTH, "option saves sens");
+	_eq(int(prepare_data.get("quiz_type", -1)), Global.QUIZ_TYPE_CARTES, "option saves type");
+	_eq(int(prepare_data.get("quiz_tot_questions", -1)), 20, "option saves question count");
+	#
+	remove_child(prepare);
+	prepare.free();
+	#
+	_remove_sheet(valid_path);
+	_remove_sheet(compatible_both);
+	_remove_sheet(incompatible_path);
+	_remove_sheet(malformed_path);
+	if had_settings:
+		var restore_file: FileAccess = FileAccess.open(
+			SettingsLib.SETTINGS_PATH, FileAccess.WRITE
+		);
+		restore_file.store_string(old_settings_text);
+		restore_file.close();
+	elif FileAccess.file_exists(SettingsLib.SETTINGS_PATH):
+		DirAccess.remove_absolute(SettingsLib.SETTINGS_PATH);
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
+	Global.quiz_sens = old_sens;
+	Global.quiz_type = old_type;
+	Global.quiz_tot_questions = old_tot;
+	Global.current_quiz_allow_repetitions = old_repetitions;
+	Global.quiz_selected_fiches = old_selected;
+
+
+func _load_settings_dict() -> Dictionary:
+	var txt: String = FileAccess.get_file_as_string(SettingsLib.SETTINGS_PATH);
+	var parsed: Variant = JSON.parse_string(txt);
+	if typeof(parsed) == TYPE_DICTIONARY:
+		return parsed;
+	return {};
 
 
 func _test_sheet_builder() -> void:

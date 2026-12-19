@@ -253,6 +253,31 @@ func get_quiz_result_comment_key() -> String:
 func score_input_answer(user_input: String, element: Dictionary, ask_src: bool) -> float:
 	return QuizLib.score_input_answer(user_input, element, ask_src);
 
+func sanitize_selected_fiches(paths: Array, src: String, dst: String) -> Array[String]:
+	return QuizLib.sanitize_selected_fiches(paths, src, dst);
+
+func get_status_snapshot() -> Dictionary:
+	return QuizLib.get_status_snapshot();
+
+func format_quiz_status(snapshot: Dictionary) -> String:
+	return QuizLib.format_quiz_status(snapshot);
+
+func find_confused_element(
+	user_input: String,
+	current_element_key: String,
+	ask_src: bool,
+	answer_score: float
+) -> Dictionary:
+	return QuizLib.find_confused_element(
+		user_input,
+		current_element_key,
+		ask_src,
+		answer_score
+	);
+
+func record_confusion_penalty(confusion: Dictionary, quiz_type: String) -> void:
+	QuizLib.record_confusion_penalty(confusion, quiz_type);
+
 # ---------------------------------------------------------------------------
 # Text
 # ---------------------------------------------------------------------------

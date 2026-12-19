@@ -31,7 +31,11 @@ static func load_file(path: String) -> Dictionary:
 	if txt.strip_edges().is_empty():
 		return {};
 	#
-	var data: Variant = JSON.parse_string(txt);
+	var parser: JSON = JSON.new();
+	if parser.parse(txt) != OK:
+		return {};
+	#
+	var data: Variant = parser.data;
 	if typeof(data) != TYPE_DICTIONARY:
 		return {};
 	#

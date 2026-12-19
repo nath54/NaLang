@@ -68,6 +68,15 @@ func update_display() -> void:
 		%Quiz_State_2.visible = true;
 	elif current_quiz_state == 3:
 		%Result.visible = true;
+	#
+	_update_quiz_status();
+
+#
+func _update_quiz_status() -> void:
+	%QuizStatusLabel.visible = current_quiz_state > 0;
+	%QuizStatusLabel.text = Lib.format_quiz_status(
+		Lib.get_status_snapshot()
+	);
 
 #
 func _on_bt_stop_quiz_pressed() -> void:

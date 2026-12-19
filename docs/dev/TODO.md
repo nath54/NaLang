@@ -248,23 +248,25 @@ Petites informations ludiques (fun facts / motivation) :
 
 #### 2.0.5 Améliorations de l'interface du quiz et des scores
 
-- [ ] Indiquer dans le quiz (mode saisie et mode cartes) :
-      - [ ] le numéro actuel de la question ;
-      - [ ] le nombre de questions restantes ;
-      - [ ] le pourcentage de réussite actuel (score courant / réponses données × 100).
-      → Ajouter un label dédié dans `Quiz_ecrire.tscn` et `Quiz_cartes.tscn` (unique name, style thème), une méthode `_update_quiz_status()` commune, et les clés `tr()` dans `ui.csv`. Vérifier le cas « aucune réponse donnée » (afficher 0 % ou « — »).
-- [ ] Lorsqu'un utilisateur a faux et écrit la traduction d'un autre mot existant dans la base :
-      - [ ] détecter la correspondance dans le sens de la question (comparaison via `Lib.traite_txt()` / distance de Levenshtein normalisée, seuil à définir, ex. ≥ 0.85 ou égalité normalisée) ;
-      - [ ] ne pas déclencher la détection si la réponse est correcte pour le mot demandé ;
-      - [ ] enregistrer une réponse à score bas (0.0) pour **l'autre mot** via `Tracking.record_answer()` sur la même paire `src/dst` ;
-      - [ ] afficher à l'utilisateur un message traduit indiquant qu'il a écrit la traduction d'un autre mot (avec le mot concerné), sans révéler la mauvaise réponse comme validée ;
-      - [ ] ajouter un test unitaire du helper de détection (dans `QuizLib` de préférence) et un test du message affiché.
-- [ ] Persister les fiches sélectionnées pour le quiz et **tous** les paramètres de quiz :
-      - [ ] sauvegarder `quiz_selected_fiches` dans `user://settings.json` (ou fichier séparé mais documenté) ;
-      - [ ] sauvegarder `quiz_sens`, `quiz_type`, `quiz_tot_questions`, `current_quiz_allow_repetitions` et tout nouveau réglage de quiz ;
-      - [ ] sauvegarder aussi lors de l'ajout/suppression de fiche, de la sélection des fiches de leçons tentées et du lancement du quiz ;
-      - [ ] au démarrage, revalider les chemins sauvegardés (fichier supprimé, fiche devenue incompatible avec la paire de langues, doublons) et nettoyer silencieusement ;
-      - [ ] ajouter des tests : sauvegarde/relecture, nettoyage des chemins invalides, changement de langue et conservation des fiches compatibles.
+- [x] Indiquer dans le quiz (mode saisie et mode cartes) :
+      - [x] le numéro actuel de la question ;
+      - [x] le nombre de questions restantes ;
+      - [x] le pourcentage de réussite actuel (score courant / réponses données × 100).
+      → Réalisé : `QuizLib.get_status_snapshot()` et `QuizLib.format_quiz_status()` (exposés par `Lib`), `%QuizStatusLabel` dans `Quiz_ecrire.tscn` et `Quiz_cartes.tscn`, `_update_quiz_status()` dans les deux contrôleurs, clés `Remaining: %d` / `Success: %s` dans `ui.csv` ; le cas sans réponse affiche `—` et le pourcentage est arrondi.
+- [x] Lorsqu'un utilisateur a faux et écrit la traduction d'un autre mot existant dans la base :
+      - [x] détecter la correspondance dans le sens de la question (comparaison via `Lib.traite_txt()` / distance de Levenshtein normalisée, seuil à définir, ex. ≥ 0.85 ou égalité normalisée) ;
+      - [x] ne pas déclencher la détection si la réponse est correcte pour le mot demandé ;
+      - [x] enregistrer une réponse à score bas (0.0) pour **l'autre mot** via `Tracking.record_answer()` sur la même paire `src/dst` ;
+      - [x] afficher à l'utilisateur un message traduit indiquant qu'il a écrit la traduction d'un autre mot (avec le mot concerné), sans révéler la mauvaise réponse comme validée ;
+      - [x] ajouter un test unitaire du helper de détection (dans `QuizLib` de préférence) et un test du message affiché.
+      → Réalisé : `QuizLib.find_confused_element()` (seuil `CONFUSION_MATCH_THRESHOLD = 0.85`, sens de la question, mot courant ignoré, réponse correcte ignorée) et `QuizLib.record_confusion_penalty()` ; `%Label_Confusion` dans `Quiz_ecrire.tscn`, clé `You wrote the translation of another word: %s` dans `ui.csv` ; pénalité 0.0 enregistrée pour l'autre mot sans modifier les compteurs du quiz.
+- [x] Persister les fiches sélectionnées pour le quiz et **tous** les paramètres de quiz :
+      - [x] sauvegarder `quiz_selected_fiches` dans `user://settings.json` (ou fichier séparé mais documenté) ;
+      - [x] sauvegarder `quiz_sens`, `quiz_type`, `quiz_tot_questions`, `current_quiz_allow_repetitions` et tout nouveau réglage de quiz ;
+      - [x] sauvegarder aussi lors de l'ajout/suppression de fiche, de la sélection des fiches de leçons tentées et du lancement du quiz ;
+      - [x] au démarrage, revalider les chemins sauvegardés (fichier supprimé, fiche devenue incompatible avec la paire de langues, doublons) et nettoyer silencieusement ;
+      - [x] ajouter des tests : sauvegarde/relecture, nettoyage des chemins invalides, changement de langue et conservation des fiches compatibles.
+      → Réalisé : `SettingsLib.save_settings()` / `load_settings()` persistent `quiz_selected_fiches` et `current_quiz_allow_repetitions`, `QuizLib.sanitize_selected_fiches()` filtre préfixes autorisés, existence, JSON, doublons et compatibilité de langue ; `PrepareQuiz` persiste chaque mutation et expose `%ChkAllowRepetitions` ; `FileLib.load_file()` et `SettingsLib.load_settings()` ignorent silencieusement un JSON corrompu ; tests headless dédiés ajoutés.
 
 #### 2.0.6 Ordre d'implémentation conseillé
 

@@ -30,7 +30,10 @@ static func load_settings() -> void:
 	var txt: String = FileAccess.get_file_as_string(SettingsLib.SETTINGS_PATH);
 	if txt.strip_edges().is_empty():
 		return;
-	var parsed: Variant = JSON.parse_string(txt);
+	var parser: JSON = JSON.new();
+	if parser.parse(txt) != OK:
+		return;
+	var parsed: Variant = parser.data;
 	if typeof(parsed) != TYPE_DICTIONARY:
 		return;
 	#
@@ -74,9 +77,31 @@ static func load_settings() -> void:
 	var nb_questions: int = int(parsed.get("quiz_tot_questions", Global.quiz_tot_questions));
 	if nb_questions in SettingsLib.VALID_QUIZ_TOT_QUESTIONS:
 		Global.quiz_tot_questions = nb_questions;
+	#
+	var raw_selected: Variant = parsed.get("quiz_selected_fiches", []);
+	if typeof(raw_selected) == TYPE_ARRAY:
+		Global.quiz_selected_fiches = QuizLib.sanitize_selected_fiches(
+			raw_selected,
+			Global.current_lang_src,
+			Global.current_lang_dst
+		);
+	else:
+		Global.quiz_selected_fiches = [];
+	#
+	var raw_repetitions: Variant = parsed.get(
+		"current_quiz_allow_repetitions",
+		Global.current_quiz_allow_repetitions
+	);
+	if typeof(raw_repetitions) == TYPE_BOOL:
+		Global.current_quiz_allow_repetitions = raw_repetitions;
 
 # Enregistre les préférences utilisateur
 static func save_settings() -> void:
+	Global.quiz_selected_fiches = QuizLib.sanitize_selected_fiches(
+		Global.quiz_selected_fiches,
+		Global.current_lang_src,
+		Global.current_lang_dst
+	);
 	var data: Dictionary = {
 		"lang_src": Global.current_lang_src,
 		"lang_dst": Global.current_lang_dst,
@@ -85,6 +110,8 @@ static func save_settings() -> void:
 		"quiz_sens": Global.quiz_sens,
 		"quiz_type": Global.quiz_type,
 		"quiz_tot_questions": Global.quiz_tot_questions,
+		"current_quiz_allow_repetitions": Global.current_quiz_allow_repetitions,
+		"quiz_selected_fiches": Global.quiz_selected_fiches,
 		"course_view": Global.course_view,
 	};
 	#

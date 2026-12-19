@@ -4,6 +4,175 @@ extends RefCounted
 # Quiz session setup, selection and answer recording.
 
 const QUIZ_WEIGHT_EPSILON: float = 0.0001;
+const CONFUSION_MATCH_THRESHOLD: float = 0.85;
+
+static func sanitize_selected_fiches(
+	paths: Array,
+	src: String,
+	dst: String
+) -> Array[String]:
+	var result: Array[String] = [];
+	var allowed_prefixes: Array[String] = [
+		Global.dir_fiches,
+		Global.dir_custom_fiches,
+		Global.dir_discussions,
+	];
+	for raw_path in paths:
+		if typeof(raw_path) != TYPE_STRING:
+			continue;
+		#
+		var path: String = str(raw_path);
+		if path.is_empty() or path in result:
+			continue;
+		#
+		var allowed: bool = false;
+		for prefix in allowed_prefixes:
+			if path.begins_with(prefix):
+				allowed = true;
+				break;
+		if not allowed or not FileAccess.file_exists(path):
+			continue;
+		#
+		var data: Dictionary = FileLib.load_file(path);
+		var raw_langs: Variant = data.get("langs", []);
+		if typeof(raw_langs) != TYPE_ARRAY:
+			continue;
+		#
+		var langs: Array[String] = [];
+		for lang in raw_langs:
+			langs.append(str(lang));
+		#
+		if src in langs and dst in langs:
+			result.append(path);
+	return result;
+
+static func get_status_snapshot() -> Dictionary:
+	var total: int = maxi(Global.quiz_tot_questions, 0);
+	var current: int = clampi(Global.quiz_nb_current_questions, 0, total);
+	var answers: int = maxi(Global.quiz_nb_answers, 0);
+	var ratio: float = 0.0;
+	if answers > 0:
+		ratio = clampf(QuizLib.get_quiz_result_ratio(), 0.0, 1.0);
+	return {
+		"current_question": current,
+		"total_questions": total,
+		"remaining_questions": maxi(total - current, 0),
+		"answers": answers,
+		"has_answers": answers > 0,
+		"success_ratio": ratio,
+	};
+
+static func format_quiz_status(snapshot: Dictionary) -> String:
+	var parts: PackedStringArray = [];
+	parts.append(
+		TranslationServer.translate("Question %d/%d") % [
+			int(snapshot.get("current_question", 0)),
+			int(snapshot.get("total_questions", 0)),
+		]
+	);
+	parts.append(
+		TranslationServer.translate("Remaining: %d") % int(
+			snapshot.get("remaining_questions", 0)
+		)
+	);
+	#
+	var success_text: String = "—";
+	if bool(snapshot.get("has_answers", false)):
+		var percent: int = int(round(
+			float(snapshot.get("success_ratio", 0.0)) * 100.0
+		));
+		success_text = "%d %%" % percent;
+	parts.append(
+		TranslationServer.translate("Success: %s") % success_text
+	);
+	return " · ".join(parts);
+
+static func find_confused_element(
+	user_input: String,
+	current_element_key: String,
+	ask_src: bool,
+	answer_score: float
+) -> Dictionary:
+	var normalized_input: String = TextLib.traite_txt(user_input);
+	if normalized_input.is_empty() or answer_score >= QuizLib.CONFUSION_MATCH_THRESHOLD:
+		return {};
+	#
+	var answer_lang: String = (
+		Global.current_lang_dst if ask_src else Global.current_lang_src
+	);
+	var question_lang: String = (
+		Global.current_lang_src if ask_src else Global.current_lang_dst
+	);
+	var best_key: String = "";
+	var best_score: float = 0.0;
+	var best_answer: String = "";
+	var best_word: String = "";
+	#
+	for raw_key in Global.quiz_all_elements.keys():
+		var candidate_key: String = str(raw_key);
+		if candidate_key == current_element_key:
+			continue;
+		#
+		var candidate: Dictionary = Global.quiz_all_elements[candidate_key];
+		var answers: Variant = candidate.get(answer_lang, []);
+		if typeof(answers) != TYPE_ARRAY:
+			continue;
+		#
+		for raw_answer in answers:
+			var candidate_score: float = 1.0 - TextLib.normalized_levenshtein_distance(
+				normalized_input,
+				TextLib.traite_txt(str(raw_answer))
+			);
+			if candidate_score < QuizLib.CONFUSION_MATCH_THRESHOLD:
+				continue;
+			#
+			var is_better: bool = candidate_score > best_score;
+			var is_tie: bool = is_equal_approx(candidate_score, best_score);
+			if is_better or (
+				is_tie and (best_key.is_empty() or candidate_key < best_key)
+			):
+				best_score = candidate_score;
+				best_key = candidate_key;
+				best_answer = str(raw_answer);
+				var question_words: Variant = candidate.get(question_lang, []);
+				if typeof(question_words) == TYPE_ARRAY:
+					best_word = "; ".join(PackedStringArray(question_words));
+	#
+	if best_key.is_empty():
+		return {};
+	#
+	var ref: Dictionary = Global.quiz_all_element_refs.get(best_key, {});
+	if ref.is_empty():
+		return {};
+	#
+	return {
+		"element_key": best_key,
+		"sheet": str(ref.get("sheet", "")),
+		"element_id": str(ref.get("element", "")),
+		"word": best_word,
+		"matched_word": best_answer,
+		"score": best_score,
+	};
+
+static func record_confusion_penalty(
+	confusion: Dictionary,
+	quiz_type: String
+) -> void:
+	var sheet_id: String = str(confusion.get("sheet", ""));
+	var element_id: String = str(confusion.get("element_id", ""));
+	if sheet_id.is_empty() or element_id.is_empty():
+		return;
+	#
+	var pair: Array[String] = QuizLib.get_current_quiz_pair();
+	Tracking.record_answer(
+		sheet_id,
+		element_id,
+		pair[0],
+		pair[1],
+		quiz_type,
+		0.0,
+		0
+	);
 
 static func roll_question_direction() -> int:
 	if Global.quiz_sens == Global.QUIZ_SENS_DST_SRC:

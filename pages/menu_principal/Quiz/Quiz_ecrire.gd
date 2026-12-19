@@ -12,6 +12,7 @@ var current_quiz_state: int = 0;
 
 func _ready() -> void:
 	%LineEdit.placeholder_text = tr("Your answer here");
+	_update_quiz_status();
 
 #
 func init_quiz_turn() -> bool:
@@ -53,6 +54,22 @@ func next_stage_quiz() -> void:
 		# Affichage du score
 		%Label_Score.text = tr("Score: %.1f") % [score];
 		Lib.submit_quiz_answer(score, "input");
+		#
+		var confusion: Dictionary = Lib.find_confused_element(
+			user_input,
+			Global.current_quiz_element,
+			ask_src,
+			score
+		);
+		var has_confusion: bool = not confusion.is_empty();
+		if has_confusion:
+			Lib.record_confusion_penalty(confusion, "input");
+			%Label_Confusion.text = tr(
+				"You wrote the translation of another word: %s"
+			) % str(confusion.get("word", ""));
+		else:
+			%Label_Confusion.text = "";
+		%Label_Confusion.visible = has_confusion;
 	#
 	elif current_quiz_state == 2:
 		if init_quiz_turn():
@@ -72,6 +89,7 @@ func init_quiz_display() -> void:
 	var txt_dst: String = "; ".join(PackedStringArray(words_dst));
 	#
 	%LineEdit.text = "";
+	%Label_Confusion.visible = false;
 	%LineEdit.grab_focus();
 	#
 	var ask_src: bool = Global.current_quiz_question_sens == Global.QUIZ_SENS_SRC_DST;
@@ -95,6 +113,15 @@ func update_display() -> void:
 		%Quiz_State_1.visible = true;
 	elif current_quiz_state == 2:
 		%Quiz_State_2.visible = true;
+	#
+	_update_quiz_status();
+
+#
+func _update_quiz_status() -> void:
+	%QuizStatusLabel.visible = current_quiz_state > 0;
+	%QuizStatusLabel.text = Lib.format_quiz_status(
+		Lib.get_status_snapshot()
+	);
 
 #
 func _on_bt_stop_quiz_pressed() -> void:
