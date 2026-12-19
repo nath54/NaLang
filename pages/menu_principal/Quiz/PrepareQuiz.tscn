@@ -205,7 +205,9 @@ layout_mode = 2
 text = "Allow repetitions"
 
 [node name="BtStartQuiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=523148846]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 50)
+focus_mode = 2
 layout_mode = 2
 text = "Start quiz"
 
@@ -271,7 +273,9 @@ autowrap_mode = 2
 layout_mode = 2
 
 [node name="Bt_ok" type="Button" parent="PopUpNoFicheSelected/MarginContainer/Control/CenterContainer/VBoxContainer/CenterContainer" unique_id=72076544]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 50)
+focus_mode = 2
 layout_mode = 2
 text = "OK"
 

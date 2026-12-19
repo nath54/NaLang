@@ -54,7 +54,9 @@ theme_override_constants/separation = 50
 layout_mode = 2
 
 [node name="Bt_Stop_Quiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=15396189]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 40)
+focus_mode = 2
 layout_mode = 2
 text = "Stop"
 
@@ -91,7 +93,9 @@ text = "Try to guess the translation of this card."
 horizontal_alignment = 1
 
 [node name="Bt_start_quiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_0" unique_id=2040208150]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(200, 40)
+focus_mode = 2
 layout_mode = 2
 text = "start quiz"
 
@@ -144,20 +148,26 @@ theme_override_constants/v_separation = 15
 alignment = 1
 
 [node name="Bt_0" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Result/HFlowContainer" unique_id=768819863]
+unique_name_in_owner = true
 self_modulate = Color(1, 0, 0, 1)
 custom_minimum_size = Vector2(150, 40)
+focus_mode = 2
 layout_mode = 2
 text = "didn't know"
 
 [node name="Bt_5" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Result/HFlowContainer" unique_id=364886209]
+unique_name_in_owner = true
 self_modulate = Color(1, 0.458824, 0, 1)
 custom_minimum_size = Vector2(150, 40)
+focus_mode = 2
 layout_mode = 2
 text = "it's coming back"
 
 [node name="bt_10" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Result/HFlowContainer" unique_id=297956327]
+unique_name_in_owner = true
 self_modulate = Color(0, 1, 0, 1)
 custom_minimum_size = Vector2(150, 40)
+focus_mode = 2
 layout_mode = 2
 text = "knew it"
 

@@ -46,6 +46,7 @@ func _ready() -> void:
 	%HintLabel.text = tr(
 		"Questions are weighted toward words you know less. Perfect answers earn a mastery bonus."
 	);
+	%BtStartQuiz.grab_focus();
 
 #
 func _refresh_option_texts() -> void:
@@ -146,6 +147,7 @@ func _on_bt_start_quiz_pressed() -> void:
 	#
 	if Global.quiz_selected_fiches.is_empty():
 		%PopUpNoFicheSelected.visible = true;
+		%Bt_ok.grab_focus();
 		return;
 	#
 	if Global.quiz_type == Global.QUIZ_TYPE_CARTES:
@@ -156,6 +158,7 @@ func _on_bt_start_quiz_pressed() -> void:
 #
 func _on_bt_ok_pressed() -> void:
 	%PopUpNoFicheSelected.visible = false;
+	%BtStartQuiz.grab_focus();
 
 #
 func _on_opt_nb_qts_item_selected(index: int) -> void:

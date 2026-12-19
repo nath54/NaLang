@@ -89,12 +89,16 @@ theme_override_constants/separation = 25
 alignment = 1
 
 [node name="Bt_quit_Quiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=1916494435]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(175, 40)
+focus_mode = 2
 layout_mode = 2
 text = "Stop"
 
 [node name="Bt_redo_Quiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=1652668720]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(175, 40)
+focus_mode = 2
 layout_mode = 2
 text = "Restart"
 

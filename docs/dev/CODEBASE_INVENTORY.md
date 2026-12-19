@@ -101,13 +101,13 @@ les règles métier dans les modules.
 
 | Script | Rôle | Dépendances principales | Doublons / remarques |
 | --- | --- | --- | --- |
-| `Quiz/PrepareQuiz.gd` | Écran de préparation : sélection des fiches, sens, type, nombre de questions, répétitions ; persistance de chaque mutation et des options. | `Global`, `Lib`, `AjoutsFichesQuiz`, `BoutonAjoutFicheQuiz` | Options et textes d'options via `tr()` ; scène de bouton typée en constante ; sélection revalidée dans `_ready()`. |
+| `Quiz/PrepareQuiz.gd` | Écran de préparation : sélection des fiches, sens, type, nombre de questions, répétitions ; persistance de chaque mutation et des options ; focus clavier sur les actions. | `Global`, `Lib`, `AjoutsFichesQuiz`, `BoutonAjoutFicheQuiz` | Options et textes d'options via `tr()` ; scène de bouton typée en constante ; sélection revalidée dans `_ready()` ; `%BtStartQuiz` focalisé au démarrage et après fermeture du popup. |
 | `Quiz/AjoutsFichesQuiz.gd` | Panneau d'ajout de fiches au quiz, avec sélection groupée des leçons tentées. | `Lib`, `Global`, `BoutonAjoutFicheQuiz` | Aucun doublon métier. |
 | `Quiz/BoutonAjoutFicheQuiz.gd` | Template `BoutonAjoutFicheQuiz` : ajouter/retirer une fiche. | — | Expose `setup()`, signal `on_ajout`. |
-| `Quiz/Card.gd` | Template `QuizCard` : carte recto/verso. | — | Expose `set_text_content()`. |
-| `Quiz/Quiz_cartes.gd` | Contrôleur du quiz en cartes. | `Lib`, `Global` | Tour, soumission, score et HUD délégués à `QuizLib` via `Lib` ; `_update_quiz_status()` met à jour `%QuizStatusLabel`. |
-| `Quiz/Quiz_ecrire.gd` | Contrôleur du quiz en saisie. | `Lib`, `Global` | Tour, scoring et soumission délégués à `QuizLib` ; HUD via `_update_quiz_status()` et détection des mots confondus affichée dans `%Label_Confusion`. |
-| `Quiz/Quiz_result.gd` | Écran de résultat du quiz. | `Lib`, `Global`, `Tracking` | Commentaire et ratio délégués à `QuizLib` ; indice toujours via `tr()`. |
+| `Quiz/Card.gd` | Template `QuizCard` : carte recto/verso. | — | Expose `set_text_content()` ; `Card.tscn` est focalisable au clavier (`focus_mode = 2`). |
+| `Quiz/Quiz_cartes.gd` | Contrôleur du quiz en cartes. | `Lib`, `Global` | Tour, soumission, score et HUD délégués à `QuizLib` via `Lib` ; `_focus_active_control()` suit l'état (démarrer, carte 1, carte 2, notation) et Échap arrête le quiz. |
+| `Quiz/Quiz_ecrire.gd` | Contrôleur du quiz en saisie. | `Lib`, `Global` | Tour, scoring et soumission délégués à `QuizLib` ; `LineEdit.text_submitted` valide sans double avancement ; `_focus_active_control()` refocalise le champ à chaque nouvelle question et le bouton suivant après réponse ; Échap arrête le quiz. |
+| `Quiz/Quiz_result.gd` | Écran de résultat du quiz. | `Lib`, `Global`, `Tracking` | Commentaire et ratio délégués à `QuizLib` ; indice toujours via `tr()` ; focus sur `%Bt_redo_Quiz` et Échap vers le menu. |
 
 ## 3. Écarts et points de vigilance restants
 

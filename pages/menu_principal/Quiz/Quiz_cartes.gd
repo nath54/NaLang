@@ -10,6 +10,13 @@ Quiz states:
 """
 var current_quiz_state: int = 0;
 
+
+func _ready() -> void:
+	%Card1.pressed.connect(next_stage_quiz);
+	%Card2.pressed.connect(next_stage_quiz);
+	update_display();
+
+
 #
 func init_quiz_turn() -> bool:
 	if not Lib.start_quiz_turn():
@@ -70,6 +77,18 @@ func update_display() -> void:
 		%Result.visible = true;
 	#
 	_update_quiz_status();
+	_focus_active_control();
+
+
+func _focus_active_control() -> void:
+	if current_quiz_state == 0:
+		%Bt_start_quiz.grab_focus();
+	elif current_quiz_state == 1:
+		%Card1.grab_focus();
+	elif current_quiz_state == 2:
+		%Card2.grab_focus();
+	elif current_quiz_state == 3:
+		%Bt_0.grab_focus();
 
 #
 func _update_quiz_status() -> void:
@@ -103,9 +122,12 @@ func _on_bt_start_quiz_pressed() -> void:
 	Lib.init_quiz_variables();
 	#
 	next_stage_quiz();
-	#
-	%Card1.pressed.connect(next_stage_quiz);
-	%Card2.pressed.connect(next_stage_quiz);
+
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("ui_cancel"):
+		get_viewport().set_input_as_handled();
+		_on_bt_stop_quiz_pressed();
 
 
 func _exit_tree() -> void:

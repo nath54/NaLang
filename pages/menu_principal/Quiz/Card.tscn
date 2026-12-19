@@ -7,6 +7,7 @@ font_color = Color(0.396078, 0.141176, 0.0352941, 1)
 
 [node name="Card" type="TextureButton"]
 custom_minimum_size = Vector2(100, 100)
+focus_mode = 2
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0

@@ -65,6 +65,7 @@ func _ready() -> void:
 	_run("quiz: confusion module", _test_quiz_confusion_module)
 	_run("quiz: confusion message", _test_quiz_confusion_message)
 	_run("quiz: settings persistence", _test_quiz_settings_persistence)
+	_run("quiz: keyboard flow", _test_quiz_keyboard_flow)
 	_run("sheet builder module", _test_sheet_builder)
 	_run("course progress", _test_course_progress)
 	_run("mcq choice order", _test_mcq_choice_order)
@@ -2405,3 +2406,156 @@ func _test_stats_page_and_templates() -> void:
 	TranslationServer.set_locale(old_translation);
 	Global.current_lang_src = old_src;
 	Global.current_lang_dst = old_dst;
+
+
+# ---------------------------------------------------------------------------
+# Quiz keyboard-only flow
+# ---------------------------------------------------------------------------
+
+func _focus_is(node: Node) -> bool:
+	var control: Control = node as Control;
+	if control == null:
+		return false;
+	return get_viewport().gui_get_focus_owner() == control;
+
+
+func _test_quiz_keyboard_flow() -> void:
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	var old_selected: Array[String] = Global.quiz_selected_fiches;
+	var old_allow_repetitions: bool = Global.current_quiz_allow_repetitions;
+	var old_quiz_type: int = Global.quiz_type;
+	var old_quiz_sens: int = Global.quiz_sens;
+	var old_total: int = Global.quiz_tot_questions;
+	var old_score: float = Global.quiz_score;
+	var old_current: int = Global.quiz_nb_current_questions;
+	var old_answers: int = Global.quiz_nb_answers;
+	var old_element: String = Global.current_quiz_element;
+	var old_question_sens: int = Global.current_quiz_question_sens;
+	var old_all_elements: Dictionary = Global.quiz_all_elements;
+	var old_refs: Dictionary = Global.quiz_all_element_refs;
+	var old_available: Array[String] = Global.current_quiz_availables_elements;
+	var old_done: Dictionary = Global.current_quiz_done_elements;
+	#
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	Global.current_quiz_allow_repetitions = false;
+	Global.quiz_tot_questions = 2;
+	Global.quiz_sens = Global.QUIZ_SENS_SRC_DST;
+	var sheet_id: String = "__test_keyboard_quiz";
+	var path: String = _tmp_sheet(sheet_id, {
+		"e1": {"importance": {"default": 0.5}, "fr": ["bonjour"], "de": ["hallo"]},
+		"e2": {"importance": {"default": 0.5}, "fr": ["chat"], "de": ["Katze"]},
+	});
+	Global.quiz_selected_fiches = [path];
+	Tracking.delete_sheet(sheet_id);
+	#
+	Global.quiz_type = Global.QUIZ_TYPE_INPUT;
+	var ecrire: Control = QUIZ_ECRIRE_SCENE.instantiate();
+	add_child(ecrire);
+	_check(
+		_focus_is(ecrire.get_node("%Bt_Start_quiz")),
+		"input quiz focuses start button before starting"
+	);
+	ecrire._on_bt_start_quiz_pressed();
+	_eq(int(ecrire.current_quiz_state), 1, "input quiz starts on first question");
+	_check(
+		_focus_is(ecrire.get_node("%LineEdit")),
+		"input quiz focuses line edit on new question"
+	);
+	var line_edit: LineEdit = ecrire.get_node("%LineEdit") as LineEdit;
+	line_edit.text = "hallo";
+	ecrire._on_line_edit_text_submitted("hallo");
+	_eq(int(ecrire.current_quiz_state), 2, "text_submitted validates one step");
+	_check(
+		_focus_is(ecrire.get_node("%Bt_Next_Question")),
+		"input quiz focuses next button after answer"
+	);
+	ecrire._on_line_edit_text_submitted("hallo");
+	_eq(
+		int(ecrire.current_quiz_state),
+		2,
+		"repeated submit does not double-advance"
+	);
+	ecrire._on_bt_next_question_pressed();
+	_eq(int(ecrire.current_quiz_state), 1, "next button goes to next question");
+	_check(
+		_focus_is(ecrire.get_node("%LineEdit")),
+		"focus returns to line edit on next question"
+	);
+	remove_child(ecrire);
+	ecrire.free();
+	#
+	Global.quiz_type = Global.QUIZ_TYPE_CARTES;
+	var cartes: Control = QUIZ_CARTES_SCENE.instantiate();
+	add_child(cartes);
+	_check(
+		_focus_is(cartes.get_node("%Bt_start_quiz")),
+		"cards quiz focuses start button before starting"
+	);
+	cartes._on_bt_start_quiz_pressed();
+	_eq(int(cartes.current_quiz_state), 1, "cards quiz starts on first card");
+	_check(
+		_focus_is(cartes.get_node("%Card1")),
+		"cards quiz focuses first card"
+	);
+	(cartes.get_node("%Card1") as Control).emit_signal("pressed");
+	_eq(int(cartes.current_quiz_state), 2, "first card reveals translation");
+	_check(
+		_focus_is(cartes.get_node("%Card2")),
+		"cards quiz focuses translation card"
+	);
+	(cartes.get_node("%Card2") as Control).emit_signal("pressed");
+	_eq(int(cartes.current_quiz_state), 3, "second card reveals rating buttons");
+	_check(
+		_focus_is(cartes.get_node("%Bt_0")),
+		"cards quiz focuses first rating button"
+	);
+	(cartes.get_node("%Bt_5") as Button).emit_signal("pressed");
+	_eq(int(cartes.current_quiz_state), 1, "rating advances to next card");
+	_check(
+		_focus_is(cartes.get_node("%Card1")),
+		"focus returns to first card on next question"
+	);
+	remove_child(cartes);
+	cartes.free();
+	#
+	Global.quiz_type = Global.QUIZ_TYPE_INPUT;
+	Global.quiz_score = 1.0;
+	Global.quiz_nb_answers = 1;
+	var result: Control = QUIZ_RESULT_SCENE.instantiate();
+	add_child(result);
+	_check(
+		_focus_is(result.get_node("%Bt_redo_Quiz")),
+		"quiz result focuses restart button"
+	);
+	remove_child(result);
+	result.free();
+	#
+	var prepare: Control = PREPARE_QUIZ_SCENE.instantiate();
+	add_child(prepare);
+	_check(
+		_focus_is(prepare.get_node("%BtStartQuiz")),
+		"prepare quiz focuses start button"
+	);
+	remove_child(prepare);
+	prepare.free();
+	#
+	_remove_sheet(path);
+	Tracking.delete_sheet(sheet_id);
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
+	Global.quiz_selected_fiches = old_selected;
+	Global.current_quiz_allow_repetitions = old_allow_repetitions;
+	Global.quiz_type = old_quiz_type;
+	Global.quiz_sens = old_quiz_sens;
+	Global.quiz_tot_questions = old_total;
+	Global.quiz_score = old_score;
+	Global.quiz_nb_current_questions = old_current;
+	Global.quiz_nb_answers = old_answers;
+	Global.current_quiz_element = old_element;
+	Global.current_quiz_question_sens = old_question_sens;
+	Global.quiz_all_elements = old_all_elements;
+	Global.quiz_all_element_refs = old_refs;
+	Global.current_quiz_availables_elements = old_available;
+	Global.current_quiz_done_elements = old_done;

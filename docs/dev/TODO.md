@@ -497,17 +497,26 @@ Vérifié : 0 chemin non ASCII / avec espace / avec apostrophe sous `data/`.
       quiz : il ajoute toutes les fiches de leçons pour lesquelles au moins un exercice a été
       essayé (`CourseProgress.has_attempts`).
 
-- [ ] Corriger le double avancement possible via la touche Entrée :
+- [x] Corriger le double avancement possible via la touche Entrée :
       `Quiz_ecrire.gd` écoute à la fois `Bt_Validate` et l'action `Quiz_Input_Validate`.
       Ajouter un verrou (`is_processing` ou vérification stricte de `current_quiz_state`)
       pour éviter de passer deux états d'un coup.
-- [ ] Rendre `current_quiz_allow_repetitions` configurable :
-      - [ ] ajouter une option dans `PrepareQuiz.tscn` ;
-      - [ ] la sauvegarder dans `Global.save_settings()` ;
-      - [ ] vérifier le comportement de `select_quiz_next_question()` dans les deux modes.
-- [ ] Persister les fiches sélectionnées :
-      - [ ] stocker `quiz_selected_fiches` dans `settings.json` (ou un fichier séparé) ;
-      - [ ] revalider les chemins au démarrage (fiche supprimée, langues changées).
+      → Réalisé : l'écoute `_input`/`Quiz_Input_Validate` a été retirée de `Quiz_ecrire.gd` ; la validation passe par `LineEdit.text_submitted` (uniquement en état 1) ou par le bouton focalisé, sans double avancement.
+- [x] Rendre `current_quiz_allow_repetitions` configurable :
+      - [x] ajouter une option dans `PrepareQuiz.tscn` ;
+      - [x] la sauvegarder dans `Global.save_settings()` ;
+      - [x] vérifier le comportement de `select_quiz_next_question()` dans les deux modes.
+      → Réalisé en 2.0.5 (`%ChkAllowRepetitions`, persistance dans `SettingsLib`, tests de sélection).
+- [x] Persister les fiches sélectionnées :
+      - [x] stocker `quiz_selected_fiches` dans `settings.json` (ou un fichier séparé) ;
+      - [x] revalider les chemins au démarrage (fiche supprimée, langues changées).
+      → Réalisé en 2.0.5 (`SettingsLib` + `QuizLib.sanitize_selected_fiches()`).
+- [x] Rendre tout le déroulement du quiz utilisable uniquement au clavier sur ordinateur :
+      - [x] focaliser automatiquement le champ de saisie à chaque nouvelle question (`Quiz_ecrire`) ;
+      - [x] focaliser les boutons d'action (démarrer, valider, question suivante, résultats) ;
+      - [x] naviguer dans les cartes et les boutons de notation au clavier (`Quiz_cartes`) ;
+      - [x] permettre l'arrêt avec Échap et tester le parcours clavier en headless.
+      → Réalisé : `_focus_active_control()` après chaque changement d'état dans `Quiz_ecrire`, `Quiz_cartes`, `Quiz_result` et `PrepareQuiz` ; `LineEdit.text_submitted` valide la saisie ; `Card.tscn` et les boutons sont focalisables ; `ui_cancel` quitte le quiz/résultat ; test `quiz: keyboard flow` ajouté.
 - [ ] Afficher un avertissement avant de lancer un quiz si le nombre d'éléments disponibles
       est inférieur au nombre de questions demandé.
 - [ ] Améliorer le retour utilisateur :
