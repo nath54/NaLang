@@ -9,10 +9,32 @@ class_name EltFiche
 @export var lang_dst: String = "";
 var readonly: bool = false;
 
-var mot_node = preload("res://pages/menu_principal/FichesCustom/Mot.tscn");
+const MOT_SCENE: PackedScene = preload("res://pages/menu_principal/FichesCustom/Mot.tscn");
 const VIDE_SCENE: PackedScene = preload("res://pages/menu_principal/FichesCustom/Vide.tscn");
 
 @onready var _mastery_dot: KnowledgeDot = %KnowledgeDot;
+
+
+func setup(
+	words_src: Array,
+	words_dst: Array,
+	sheet: String,
+	element: String,
+	src_lang: String,
+	dst_lang: String,
+	is_readonly: bool
+) -> void:
+	words_1 = words_src;
+	words_2 = words_dst;
+	sheet_id = sheet;
+	element_id = element;
+	lang_src = src_lang;
+	lang_dst = dst_lang;
+	readonly = is_readonly;
+	if is_node_ready():
+		_refresh_mastery_dot();
+		set_words_col(%Col1, words_1);
+		set_words_col(%Col2, words_2);
 
 func _ready() -> void:
 	_refresh_mastery_dot();
@@ -38,8 +60,8 @@ func set_words_col(col: VBoxContainer, word_list: Array) -> void:
 	# Colone
 	col.add_child(VIDE_SCENE.instantiate());
 	for w in word_list:
-		var mot: Mot = mot_node.instantiate();
-		mot.mot = w;
+		var mot: Mot = MOT_SCENE.instantiate();
+		mot.set_word(w);
 		col.add_child(mot);
 	col.add_child(VIDE_SCENE.instantiate());
 
@@ -53,8 +75,8 @@ func _on_col_2_ready() -> void:
 
 
 func _on_bt_edit_ready() -> void:
-	$Elt/Bts/Bt_edit.visible = false;
+	%Bt_edit.visible = false;
 
 
 func _on_bt_supr_ready() -> void:
-	$Elt/Bts/Bt_supr.visible = false;
+	%Bt_supr.visible = false;

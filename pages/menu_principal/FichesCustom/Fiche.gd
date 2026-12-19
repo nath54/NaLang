@@ -60,13 +60,15 @@ func _render_page(page_index: int) -> void:
 		var wds2: Array = elt.get(Global.current_lang_dst, []);
 		#
 		var eltfiche: EltFiche = elt_node.instantiate();
-		eltfiche.words_1 = wds1;
-		eltfiche.words_2 = wds2;
-		eltfiche.sheet_id = Lib.get_fiche_id(fiche_path);
-		eltfiche.element_id = element_id;
-		eltfiche.lang_src = Global.current_lang_src;
-		eltfiche.lang_dst = Global.current_lang_dst;
-		eltfiche.readonly = readonly;
+		eltfiche.setup(
+			wds1,
+			wds2,
+			Lib.get_fiche_id(fiche_path),
+			element_id,
+			Global.current_lang_src,
+			Global.current_lang_dst,
+			readonly
+		);
 		%Elts_Container.add_child(eltfiche);
 	#
 	_update_page_controls();

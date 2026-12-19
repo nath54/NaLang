@@ -30,8 +30,7 @@ func refresh_list() -> void:
 
 func _add_button(fiche_path: String) -> void:
 	var bt: BoutonAjoutFicheQuiz = resbt.instantiate();
-	bt.texte = Lib.get_quiz_source_label(fiche_path);
-	bt.fiche_path = fiche_path;
+	bt.setup(Lib.get_quiz_source_label(fiche_path), fiche_path);
 	bt.connect("on_ajout", _on_bt_pressed);
 	%FichesBtContainer.add_child(bt);
 

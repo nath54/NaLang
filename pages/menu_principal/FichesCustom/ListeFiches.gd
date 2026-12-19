@@ -24,7 +24,7 @@ func _make_search_key(text: String) -> String:
 
 func add_fiche_button(f_name: String, f_path: String, readonly: bool) -> ButtonFiche:
 	var mbt: ButtonFiche = bt_node.instantiate();
-	mbt.texte = f_name;
+	mbt.set_title(f_name);
 	mbt.set_meta("search_key", _make_search_key(f_name));
 	mbt.set_meta("sheet_path", f_path);
 	ListeFiches.add_child(mbt);

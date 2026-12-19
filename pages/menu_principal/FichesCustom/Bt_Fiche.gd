@@ -1,7 +1,7 @@
 extends Button
 class_name ButtonFiche
 
-@export var texte = "";
+@export var texte: String = "";
 
 var _mastery_score: float = 0.0;
 var _mastery_has_data: bool = false;
@@ -9,13 +9,19 @@ var _mastery_coverage: float = 1.0;
 var _mastery_detail: String = "";
 
 @onready var _mastery_dot: KnowledgeDot = %KnowledgeDot;
+@onready var _label: Label = %Label;
 
-func _on_label_ready() -> void:
-	$HBoxContainer/Label.text = texte;
 
 func _ready() -> void:
 	focus_mode = FOCUS_NONE;
+	_label.text = texte;
 	_apply_mastery();
+
+
+func set_title(txt: String) -> void:
+	texte = txt;
+	if is_node_ready() and _label != null:
+		_label.text = texte;
 
 func set_mastery(score: float, has_data: bool, coverage: float = 1.0, detail: String = "") -> void:
 	_mastery_score = score;

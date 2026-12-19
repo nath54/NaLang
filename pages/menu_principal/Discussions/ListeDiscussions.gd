@@ -9,7 +9,7 @@ func _on_bt_retour_pressed() -> void:
 
 func add_discussion_button(d_name: String, d_path: String, readonly: bool) -> ButtonDiscussion:
 	var mbt: ButtonDiscussion = bt_node.instantiate();
-	mbt.texte = d_name;
+	mbt.set_title(d_name);
 	ListeDiscussions.add_child(mbt);
 	#
 	mbt.pressed.connect(click_discussion_bt.bind(d_path, readonly));

@@ -3,7 +3,7 @@
 [ext_resource type="Script" path="res://pages/menu_principal/FichesCustom/EltFiche.gd" id="2_ukrfa"]
 [ext_resource type="PackedScene" path="res://res/KnowledgeDot.tscn" id="3_dot"]
 
-[node name="ExElt1" type="PanelContainer"]
+[node name="EltFiche" type="PanelContainer"]
 custom_minimum_size = Vector2(50, 50)
 size_flags_vertical = 3
 mouse_filter = 1
@@ -39,11 +39,13 @@ theme_override_constants/separation = 8
 layout_mode = 2
 
 [node name="Bt_edit" type="Button" parent="Elt/Bts"]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 4
 text = "e"
 
 [node name="Bt_supr" type="Button" parent="Elt/Bts"]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 4
 text = "s"
