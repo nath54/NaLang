@@ -146,21 +146,122 @@
 
 **Objectif: Nettoyer le code source de l'app (Les vieux codes que j'ai fait il y a plusieurs années et les bouts de code générés par IA en un project que je re-maitrise completement)**
 
-- [ ] Bouger le plus possibles les éléments créés dynamiquement pas le code de l'IA en des éléments / templates editables directement depuis l'interface.
-      - [ ] TODO: faire la liste ici
-- [ ] Nettoyer le projet et remaitriser le code source
+#### 2.0.1 Déplacer les éléments créés dynamiquement vers des scènes / templates éditables
+
+Principe : tout élément visuel répété ou structurant doit exister dans un `.tscn` (éventuellement avec un script `class_name` et des propriétés `@export`), et le code doit se contenter de l'instancier, le configurer et le connecter. Cela permet de modifier le rendu dans l'éditeur Godot sans toucher au code.
+
+Inventaire des créations dynamiques actuelles à traiter :
+
+- [ ] `pages/menu_principal/FichesCustom/EditFiche.gd` — `_add_row()` construit à la main un `HBoxContainer`, deux `LineEdit` et un `Button`.
+      → Créer `Element_EditRow.tscn` + `Element_EditRow.gd` (ou réutiliser un template existant) avec `@export` / méthodes `setup(element_id, element, lang_src, lang_dst)` et signal `row_removed`. Déplacer aussi la connexion du bouton supprimer dans le template.
+- [ ] `pages/menu_principal/Exercices/ExerciceSession.gd` — `_build_choices()` crée des `Button.new()` pour les QCM.
+      → Créer `ChoiceButton.tscn` (bouton + marge/icône si besoin, variation de thème dédiée) instancié dans `_build_choices()`.
+- [ ] `pages/menu_principal/FichesCustom/EltFiche.gd` — `set_words_col()` utilise `Vide.new()` alors que `Vide.tscn` existe déjà.
+      → Instancier `Vide.tscn` (constante `PackedScene`) partout ; supprimer les créations directes de `Vide`.
+- [ ] `pages/menu_principal/NotionsImportantes/Cours.gd` — `_build_roadmap()` crée des `Label.new()` (titre d'unité, description, message "No roadmap") et des `MarginContainer.new()` pour envelopper chaque `ButtonFile`.
+      → Créer des templates de scène : `RoadmapUnitHeader.tscn` (titre + description), `RoadmapLessonRow.tscn` (marge + `ButtonFile` + `KnowledgeDot`), `RoadmapEmptyLabel.tscn` ou une scène `RoadmapEmpty.tscn`. Le code ne fait plus que remplir les textes et la maîtrise.
+- [ ] `pages/menu_principal/NotionsImportantes/Cours.gd` — `_add_parent_folder_button()` modifie directement `MarginContainer/HBoxContainer/TextureRect` et `%KnowledgeDot` sur un `ButtonFile`.
+      → Ajouter des méthodes publiques sur `ButtonFile` (`set_icon()`, `set_mastery_visible()`, `set_as_parent_folder()`) pour éviter les chemins de nœuds fragiles dans le code.
+- [ ] `pages/menu_principal/Parametres/MainSettings.gd` — les `OptionButton` sont remplis par code (`add_item`), et les textes sont réassignés dans `_refresh_texts()`.
+      → Définir les items et leurs clés de traduction dans `MainSettings.tscn` (ou dans un petit template de ligne de réglage `SettingRow.tscn`), et ne garder dans le code que la synchronisation avec l'état courant.
+- [ ] `pages/menu_principal/Quiz/PrepareQuiz.gd` — les boutons de fiches sélectionnées réutilisent déjà `BoutonAjoutFicheQuiz.tscn`, mais les options (`OptSens`, `OptNbQts`, `OptType`) sont remplies/renommées par code.
+      → Déclarer les items dans `PrepareQuiz.tscn` et ne mettre à jour que les libellés dynamiques (`tr(...)`, langues courantes).
+- [ ] `pages/menu_principal/Discussions/ListeDiscussions.gd` — utilise déjà `Bt_Discussion.tscn` (à vérifier) ; supprimer les chemins codés en dur (`DATA_PATH`) au profit de `Lib.get_discussions()`.
+- [ ] `pages/menu_principal/FichesCustom/ListeFiches.gd` — utilise déjà `Bt_Fiche.tscn` ; vérifier qu'aucun style/label n'est construit à la main.
+- [ ] `Global.translate_ui()` / `_translate_node()` — ne crée pas de nœuds, mais impose un traitement récursif des textes. À terme, préférer les clés `tr()` dans les scènes et scripts plutôt qu'une traduction par réécriture des textes déjà affichés.
+- [ ] Page de statistiques à venir : le graphe et les cartes de stat doivent être des scènes dédiées (`StatsCurve.tscn`, `StatsCard.tscn`, `StatsWordRow.tscn`), pas des `Control` dessinés ou assemblés intégralement en code invisible.
+- [ ] Uniformiser les templates existants : `KnowledgeDot.tscn`, `Card.tscn`, `Mot.tscn`, `EltFiche.tscn`, `BoutonAjoutFicheQuiz.tscn`, `ButtonFile.tscn`, `ButtonDirectory.tscn`, `Bt_Fiche.tscn`, `Bt_Discussion.tscn`, `Element_Item_Lang.tscn`. Vérifier que chacun expose des méthodes/propriétés propres et ne dépend pas de chemins de nœuds internes depuis l'extérieur.
+- [ ] Vérifier après chaque déplacement : le `.tscn` s'ouvre et se prévisualise dans l'éditeur, les tests headless passent, et aucune référence `preload`/`load` ne pointe encore vers l'ancien nœud construit à la main.
+
+#### 2.0.2 Nettoyer le projet et reprendre le contrôle du code source
+
+- [ ] Faire un inventaire des scripts `pages/` et `global/` : lister pour chacun son rôle, ses dépendances et les éventuels doublons avec `global/modules/`.
+- [ ] Supprimer les `print()` de debug restants (ex. `ButtonDirectory.gd` et `ButtonFile.gd` affichent encore `bt dir pressed` / `bt file pressed`).
+- [ ] Supprimer le code mort : `MainMenu._on_bt_parametres_pressed()` inutilisé, `Global.fiches_uses` / `discussions_uses` s'ils ne servent pas, `PrepareFicheSelect.gd` s'il est vide/inutilisé, anciens champs de `Global` remplacés par les modules.
+- [ ] Déplacer la logique métier restante hors des scripts de scène vers `global/modules/` (ex. calculs de maîtrise, sélection de quiz, statistiques) et garder les scripts d'écran comme simples contrôleurs d'interface.
+- [ ] Remplacer les vérifications `Global.ui_locale != "fr"` et les conditions de langue codées en dur par `tr()` et/ou des clés de traduction, sans `if` de locale.
+- [ ] Éviter les accès directs par chemins de nœuds (`$A/B/C`, `get_node("MarginContainer/...")`) dans les scripts : passer par `%UniqueNames` ou des méthodes typées sur les templates.
+- [ ] Relire chaque script modifié pour uniformiser : types explicites, `class_name`, `snake_case` pour les fichiers, `PascalCase` pour les classes, une fonction = une responsabilité (s'inspirer de 2.7).
+- [ ] Ajouter les nouveaux comportements en priorité sous forme de modules + tests avant de toucher aux scènes.
 
 **Objectif: Avoir une page de statistique détaillée qui aident l'utilisateur à suivre sa progression, comprendre ses forces et ses faiblesses, s'amuser avec des petites informations par ci par là et lui donner envie de continuer à utiliser cette application et à apprendre des langues.**
 
-- [ ] Initialiser la page de statistiques de l'app
-- [ ] TODO: Lister toutes les statistiques importantes
-- [ ] Suivi: Nombre de mots / expressions maitrisées par l'utilisateur, suivi temporel (nouveau point de la courbe à chaque fois que l'utilisateur fait une nouvelle question dans le quiz), un mot connu n'est pas binaire, on peut avoir un score de 0.4 pour un mot que l'utilisateur a déjà réussi à traduire ou à retrouver, mais dont il a aussi fait des erreurs récemment aussi. Aussi, un truc important est qu'un mot peut être à demi-maitrisé: lorsque l'utilisateur le voit, il peut immédiatement le comprendre et le traduire dans sa langue source, mais lorsque l'utilisateur n'arrive pas à faire la traduction inverse et n'arrive pas à retrouver ce mot
+#### 2.0.3 Page de statistiques — architecture et données
 
-**Objectif: Améliorations de l'interface, amélioration du comptage des scores et du suivi des statistiques**
+- [ ] Créer une page dédiée `pages/menu_principal/Statistiques/Stats.tscn` + `Stats.gd` (ou `Statistics/`), accessible depuis `MainMenu` (nouveau bouton traduit) et/ou `MoreDataAndTools`.
+- [ ] Créer un module `global/modules/StatsLib.gd` (façade `Lib`/`Global` si nécessaire) qui agrège les données depuis `Tracking` et `CourseProgress`, sans écrire dans les fichiers de suivi.
+- [ ] Source de données : états et historiques `user://tracking/state/` + `user://tracking/history/*.jsonl` (une entrée par réponse, avec `ts`, `sheet`, `elt`, `src`, `dst`, `quiz`, `score`, `ms`), `CourseProgress`, et `user://settings.json` (langues courantes, préférences).
+- [ ] Suivi temporel : produire un point de courbe pour **chaque nouvelle question de quiz** (chaque entrée d'historique), trié par `ts` : nombre de mots maîtrisés cumulés, score moyen de maîtrise, taux de réussite courant. Deux options à trancher : (a) rejouer les historiques à l'ouverture de la page (aucune migration nécessaire), ou (b) ajouter un snapshot par réponse dans `user://tracking/stats/curve.jsonl` (plus rapide, mais nécessite une migration et un rebuild). Recommandé : (a) pour rester fiable, avec cache éventuel.
+- [ ] Maîtrise non binaire : conserver un score continu `0.0 → 1.0` par élément **et par sens** (`src → dst` et `dst → src` séparément). Un score `0.4` signifie « compris/retrouvé parfois mais erreurs récentes » ; ne pas réduire à un booléen. Définir les seuils (rouge/orange/vert) depuis `Tracking.config.mastery`.
+- [ ] Reconnaissance vs rappel (mot à demi-maîtrisé) : calculer deux scores directionnels pour chaque élément. Un élément est « à demi-maîtrisé » quand la reconnaissance (`dst → src`, comprendre) est bonne mais que le rappel inverse (`src → dst`, retrouver/traduire) est faible (ex. reconnaissance ≥ seuil vert et rappel < seuil orange, ou écriture d'un écart configurable). Afficher cette catégorie et des conseils (« vous reconnaissez ce mot, entraînez-vous à le retrouver »).
+- [ ] Prévoir les filtres : paire de langues courante vs toutes les paires, fiche/leçon, période (7 jours, 30 jours, tout), type de quiz (saisie/cartes) et sens.
+- [ ] Ajouter les traductions de toutes les chaînes de la page dans `res/i18n/ui.csv` et tester le rendu dans les deux thèmes.
+- [ ] Ajouter des tests headless : agrégation d'un historique factice, courbe par réponse, séparation par sens, détection « à demi-maîtrisé », page vide sans données, et absence de crash si les fichiers de suivi sont absents/corrompus.
 
-- [ ] Indiquer le numéro actuel de la question dans un quiz, le nombre de questions restantes, et le pourcentage de réussite actuel
-- [ ] Lorsqu'un utilisateur a faux, et écrit la traduction d'un autre mot existant dans la base de donnée, le score de cet autre mot doit aussi baisser, et l'on doit afficher l'information à l'utilisateur qu'il a écrit la traduction d'un autre mot
-- [ ] Persistence des fiches séléctionnées pour le quiz lorsqu'on quitte l'application, ainsi que de tous les paramètres des quizs
+#### 2.0.4 Statistiques importantes à afficher / calculer
+
+Vue d'ensemble (aperçu) :
+
+- [ ] Nombre de mots / expressions **maîtrisés** (score ≥ seuil vert), **en cours** (orange), **à revoir** (rouge), **jamais travaillés** (total visible).
+- [ ] Nombre total de mots / expressions **vus** (au moins un essai) et taux de couverture (vus / total disponible pour la paire de langues ou pour les fiches suivies).
+- [ ] Score moyen de maîtrise (non binaire), taux de réussite global, nombre de réponses données, nombre de réponses parfaites et nombre de quiz terminés.
+- [ ] Temps total d'apprentissage et temps moyen par question (à partir de `ms` de l'historique), optionnellement temps par jour/session.
+- [ ] Série (streak) de jours consécutifs avec au moins une réponse, jours actifs, dernière activité.
+- [ ] Nombre de fiches personnalisées, de leçons de cours suivies et progression des exercices (`CourseProgress`).
+
+Suivi temporel :
+
+- [ ] Courbe par réponse de quiz : nombre de mots maîtrisés cumulés, score moyen de maîtrise, taux de réussite courant (point ajouté à chaque nouvelle question).
+- [ ] Courbe / agrégat par jour ou par session (questions répondues, réussite, temps), avec possibilité de survoler un point pour voir la date et la valeur.
+- [ ] Évolution de la maîtrise par fiche ou par leçon (au moins une sparkline ou un tableau trié).
+
+Forces et faiblesses :
+
+- [ ] Classement des mots / expressions les plus difficiles (score le plus bas, nombre d'échecs récents, temps moyen élevé).
+- [ ] Mots les plus maîtrisés / les plus pratiqués.
+- [ ] Répartition par sens : rappel `src → dst` vs reconnaissance `dst → src`, avec le score moyen de chaque sens.
+- [ ] Liste des mots **à demi-maîtrisés** : reconnaissance réussie mais rappel inverse échoué (voir 2.0.3).
+- [ ] Répartition par fiche, par unité/leçon du parcours et par type d'exercice (QCM, texte à trous, saisie).
+- [ ] Confusions fréquentes : mots dont la traduction a été écrite à la place d'un autre lors d'une erreur (alimentera aussi l'amélioration 2.0.6).
+
+Petites informations ludiques (fun facts / motivation) :
+
+- [ ] « Mot du jour » ou mot le plus pratiqué récemment.
+- [ ] Nombre total de réponses depuis le début, meilleure journée, meilleure série de jours.
+- [ ] Langue/pair la plus pratiquée et répartition par paire de langues.
+- [ ] Palier / progression du mois (« +X mots maîtrisés cette semaine »), avec un message d'encouragement adapté.
+- [ ] Records de précision (meilleur quiz, plus longue série de bonnes réponses si disponible).
+
+#### 2.0.5 Améliorations de l'interface du quiz et des scores
+
+- [ ] Indiquer dans le quiz (mode saisie et mode cartes) :
+      - [ ] le numéro actuel de la question ;
+      - [ ] le nombre de questions restantes ;
+      - [ ] le pourcentage de réussite actuel (score courant / réponses données × 100).
+      → Ajouter un label dédié dans `Quiz_ecrire.tscn` et `Quiz_cartes.tscn` (unique name, style thème), une méthode `_update_quiz_status()` commune, et les clés `tr()` dans `ui.csv`. Vérifier le cas « aucune réponse donnée » (afficher 0 % ou « — »).
+- [ ] Lorsqu'un utilisateur a faux et écrit la traduction d'un autre mot existant dans la base :
+      - [ ] détecter la correspondance dans le sens de la question (comparaison via `Lib.traite_txt()` / distance de Levenshtein normalisée, seuil à définir, ex. ≥ 0.85 ou égalité normalisée) ;
+      - [ ] ne pas déclencher la détection si la réponse est correcte pour le mot demandé ;
+      - [ ] enregistrer une réponse à score bas (0.0) pour **l'autre mot** via `Tracking.record_answer()` sur la même paire `src/dst` ;
+      - [ ] afficher à l'utilisateur un message traduit indiquant qu'il a écrit la traduction d'un autre mot (avec le mot concerné), sans révéler la mauvaise réponse comme validée ;
+      - [ ] ajouter un test unitaire du helper de détection (dans `QuizLib` de préférence) et un test du message affiché.
+- [ ] Persister les fiches sélectionnées pour le quiz et **tous** les paramètres de quiz :
+      - [ ] sauvegarder `quiz_selected_fiches` dans `user://settings.json` (ou fichier séparé mais documenté) ;
+      - [ ] sauvegarder `quiz_sens`, `quiz_type`, `quiz_tot_questions`, `current_quiz_allow_repetitions` et tout nouveau réglage de quiz ;
+      - [ ] sauvegarder aussi lors de l'ajout/suppression de fiche, de la sélection des fiches de leçons tentées et du lancement du quiz ;
+      - [ ] au démarrage, revalider les chemins sauvegardés (fichier supprimé, fiche devenue incompatible avec la paire de langues, doublons) et nettoyer silencieusement ;
+      - [ ] ajouter des tests : sauvegarde/relecture, nettoyage des chemins invalides, changement de langue et conservation des fiches compatibles.
+
+#### 2.0.6 Ordre d'implémentation conseillé
+
+1. Templates et nettoyage visuel (2.0.1) — déplacer `EditFiche` rows, `ChoiceButton`, `Vide` et la roadmap par scènes.
+2. Nettoyage du code et suppression du debug/code mort (2.0.2).
+3. Persistance complète des paramètres du quiz (2.0.5, dernière partie) + tests.
+4. HUD du quiz et détection des mots confondus (2.0.5).
+5. `StatsLib` + tests de calcul (2.0.3 et 2.0.4) avant de créer l'écran.
+6. Scène de statistiques avec templates dédiés, traductions et vérification dans les deux thèmes.
+
+**Critère d'acceptation 2.0** : plus aucun élément d'interface répété n'est construit exclusivement en code ; plus de `print()` de debug ni de code mort évident ; les paramètres et fiches sélectionnées du quiz survivent à un redémarrage ; le quiz affiche question/restant/réussite ; une confusion avec un autre mot est signalée et abaisse aussi le score de l'autre mot ; la page de statistiques affiche les compteurs, la courbe par réponse, les scores directionnels et les mots à demi-maîtrisés ; tous les nouveaux calculs sont couverts par les tests headless et `gdlint`/`pytest` reste vert.
 
 
 ### 2.1 P0 — Valider le projet dans Godot
