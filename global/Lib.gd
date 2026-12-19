@@ -279,6 +279,65 @@ func record_confusion_penalty(confusion: Dictionary, quiz_type: String) -> void:
 	QuizLib.record_confusion_penalty(confusion, quiz_type);
 
 # ---------------------------------------------------------------------------
+# Statistics
+# ---------------------------------------------------------------------------
+
+func default_stats_filters() -> Dictionary:
+	return StatsLib.default_filters();
+
+func load_history_records() -> Array[Dictionary]:
+	return StatsLib.load_history_records();
+
+func load_tracking_states() -> Dictionary:
+	return StatsLib.load_tracking_states();
+
+func filter_history_records(
+	records: Array,
+	src: String,
+	dst: String,
+	filters: Dictionary = {},
+	now_ts: int = -1
+) -> Array[Dictionary]:
+	return StatsLib.filter_records(records, src, dst, filters, now_ts);
+
+func aggregate_stats_records(
+	records: Array,
+	src: String,
+	dst: String,
+	context: Dictionary = {}
+) -> Dictionary:
+	return StatsLib.aggregate_records(records, src, dst, context);
+
+func build_stats(
+	src: String,
+	dst: String,
+	filters: Dictionary = {},
+	context: Dictionary = {}
+) -> Dictionary:
+	return StatsLib.build_stats(src, dst, filters, context);
+
+func build_progression_curve(
+	records: Array,
+	src: String = "",
+	dst: String = ""
+) -> Array[Dictionary]:
+	return StatsLib.build_progression_curve(records, src, dst);
+
+func count_available_words(src: String, dst: String) -> int:
+	return StatsLib.count_available_words(src, dst);
+
+func count_custom_sheets() -> int:
+	return StatsLib.count_custom_sheets();
+
+func resolve_stat_word_label(
+	sheet_id: String,
+	element_id: String,
+	src: String,
+	dst: String
+) -> String:
+	return StatsLib.resolve_word_label(sheet_id, element_id, src, dst);
+
+# ---------------------------------------------------------------------------
 # Text
 # ---------------------------------------------------------------------------
 

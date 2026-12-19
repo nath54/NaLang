@@ -11,3 +11,9 @@ func _on_bt_discussions_pressed() -> void:
 
 func _on_bt_dictionary_pressed() -> void:
 	pass # Replace with function body.
+
+
+func _on_bt_stats_pressed() -> void:
+	get_tree().change_scene_to_file(
+		"res://pages/menu_principal/Statistiques/Stats.tscn"
+	);

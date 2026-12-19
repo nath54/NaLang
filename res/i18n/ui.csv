@@ -244,3 +244,66 @@ Remaining: %d,Restantes : %d,Remaining: %d,剩余：%d,残り：%d,Restantes: %d
 Success: %s,Réussite : %s,Success: %s,正确率：%s,正答率：%s,Acierto: %s,Erfolg: %s,성공률: %s
 You wrote the translation of another word: %s,Vous avez écrit la traduction d'un autre mot : %s,You wrote the translation of another word: %s,您写的是另一个词的翻译：%s,別の単語の翻訳を入力しました：%s,Escribiste la traducción de otra palabra: %s,Sie haben die Übersetzung eines anderen Wortes geschrieben: %s,다른 단어의 번역을 입력했습니다: %s
 Allow repetitions,Autoriser les répétitions,Allow repetitions,允许重复,繰り返しを許可,Permitir repeticiones,Wiederholungen erlauben,반복 허용
+Statistics,Statistiques,Statistics,统计,統計,Estadísticas,Statistiken,통계
+Overview,Vue d'ensemble,Overview,概览,概要,Resumen,Übersicht,개요
+Direction breakdown,Répartition par sens,Direction breakdown,方向分布,方向別の内訳,Desglose por dirección,Aufschlüsselung nach Richtung,방향별 분석
+Progression,Progression,Progression,进度,進捗,Progreso,Fortschritt,진행 상황
+Half-mastered words,Mots à moitié maîtrisés,Half-mastered words,半掌握单词,半分習得した単語,Palabras medio dominadas,Halb beherrschte Wörter,절반만 익힌 단어
+Words to review,Mots à revoir,Words to review,待复习单词,復習が必要な単語,Palabras por repasar,Zu wiederholende Wörter,복습할 단어
+Mastered words,Mots maîtrisés,Mastered words,已掌握单词,習得済みの単語,Palabras dominadas,Beherrschte Wörter,익힌 단어
+Fun facts,Anecdotes,Fun facts,趣味数据,豆知識,Datos curiosos,Interessante Fakten,재미있는 사실
+No quiz answers yet. Complete a quiz to see your statistics.,Aucune réponse de quiz pour l'instant. Terminez un quiz pour voir vos statistiques.,No quiz answers yet. Complete a quiz to see your statistics.,还没有测验答题记录。完成一次测验即可查看统计。,まだクイズの回答がありません。クイズを完了すると統計が表示されます。,Aún no hay respuestas de cuestionario. Completa un cuestionario para ver tus estadísticas.,"Noch keine Quiz-Antworten. Schließe ein Quiz ab, um deine Statistiken zu sehen.",아직 퀴즈 응답이 없습니다. 퀴즈를 완료하면 통계를 볼 수 있습니다.
+No half-mastered words yet.,Aucun mot à moitié maîtrisé pour l'instant.,No half-mastered words yet.,还没有半掌握的单词。,半分習得した単語はまだありません。,Aún no hay palabras medio dominadas.,Noch keine halb beherrschten Wörter.,아직 절반만 익힌 단어가 없습니다.
+No words to review yet.,Aucun mot à revoir pour l'instant.,No words to review yet.,还没有需要复习的单词。,復習が必要な単語はまだありません。,Aún no hay palabras por repasar.,Noch keine zu wiederholenden Wörter.,아직 복습할 단어가 없습니다.
+No mastered words yet.,Aucun mot maîtrisé pour l'instant.,No mastered words yet.,还没有已掌握的单词。,習得済みの単語はまだありません。,Aún no hay palabras dominadas.,Noch keine beherrschten Wörter.,아직 익힌 단어가 없습니다.
+Current language pair,Paire de langues actuelle,Current language pair,当前语言组合,現在の言語ペア,Par de idiomas actual,Aktuelles Sprachpaar,현재 언어 쌍
+All language pairs,Toutes les paires de langues,All language pairs,所有语言组合,すべての言語ペア,Todos los pares de idiomas,Alle Sprachpaare,모든 언어 쌍
+All time,Tout l'historique,All time,全部时间,全期間,Todo el historial,Alle Zeit,전체 기간
+Last 7 days,7 derniers jours,Last 7 days,最近 7 天,過去 7 日間,Últimos 7 días,Letzte 7 Tage,최근 7일
+Last 30 days,30 derniers jours,Last 30 days,最近 30 天,過去 30 日間,Últimos 30 días,Letzte 30 Tage,최근 30일
+All quiz types,Tous les types de quiz,All quiz types,所有测验类型,すべてのクイズの種類,Todos los tipos de cuestionario,Alle Quiz-Typen,모든 퀴즈 유형
+Typing,Saisie au clavier,Typing,打字输入,入力,Escritura,Tippen,입력
+Cards,Cartes,Cards,卡片,カード,Tarjetas,Karten,카드
+Both directions,Les deux sens,Both directions,两个方向,両方向,Ambas direcciones,Beide Richtungen,양방향
+Recall (src -> dst),Rappel (src -> dst),Recall (src -> dst),回忆（src -> dst）,想起（src -> dst）,Recuerdo (src -> dst),Abrufen (src -> dst),회상 (src -> dst)
+Recognition (dst -> src),Reconnaissance (dst -> src),Recognition (dst -> src),识别（dst -> src）,認識（dst -> src）,Reconocimiento (dst -> src),Erkennen (dst -> src),인식 (dst -> src)
+Seen: %d,Vus : %d,Seen: %d,已学：%d,学習済み：%d,Vistos: %d,Gesehen: %d,학습함: %d
+Available: %d,Disponibles : %d,Available: %d,可用：%d,利用可能：%d,Disponibles: %d,Verfügbar: %d,사용 가능: %d
+Success rate: %d %%,Taux de réussite : %d %%,Success rate: %d %%,成功率：%d %%,正答率：%d %%,Tasa de éxito: %d %%,Erfolgsquote: %d %%,성공률: %d %%
+Perfect answers: %d,Réponses parfaites : %d,Perfect answers: %d,完美回答：%d,完璧な回答：%d,Respuestas perfectas: %d,Perfekte Antworten: %d,완벽한 답변: %d
+Sessions: %d,Sessions : %d,Sessions: %d,练习场次：%d,セッション：%d,Sesiones: %d,Sitzungen: %d,세션: %d
+Average: %s,Moyenne : %s,Average: %s,平均：%s,平均：%s,Promedio: %s,Durchschnitt: %s,평균: %s
+Best streak: %d days,Meilleure série : %d jours,Best streak: %d days,最长连续：%d 天,最長連続：%d 日,Mejor racha: %d días,Beste Serie: %d Tage,최장 연속: %d일
+Best: %d days,Record : %d jours,Best: %d days,最佳：%d 天,最高：%d 日,Mejor: %d días,Bestwert: %d Tage,최고: %d일
+Lessons attempted: %d / %d,Leçons essayées : %d / %d,Lessons attempted: %d / %d,已尝试课程：%d / %d,挑戦したレッスン：%d / %d,Lecciones intentadas: %d / %d,Versuchte Lektionen: %d / %d,시도한 레슨: %d / %d
+Last activity: %s,Dernière activité : %s,Last activity: %s,最近活动：%s,最後の活動：%s,Última actividad: %s,Letzte Aktivität: %s,마지막 활동: %s
+Words: %d - Answers: %d,Mots : %d - Réponses : %d,Words: %d - Answers: %d,单词：%d - 回答：%d,単語：%d - 回答：%d,Palabras: %d - Respuestas: %d,Wörter: %d - Antworten: %d,단어: %d - 응답: %d
+Recall: %d %% - Recognition: %d %%,Rappel : %d %% - Reconnaissance : %d %%,Recall: %d %% - Recognition: %d %%,回忆：%d %% - 识别：%d %%,想起：%d %% - 認識：%d %%,Recuerdo: %d %% - Reconocimiento: %d %%,Abrufen: %d %% - Erkennen: %d %%,회상: %d %% - 인식: %d %%
+%d tries - %d failures - average %s,%d essais - %d échecs - moyenne %s,%d tries - %d failures - average %s,%d 次尝试 - %d 次失败 - 平均 %s,%d 回試行 - %d 回失敗 - 平均 %s,%d intentos - %d fallos - promedio %s,%d Versuche - %d Fehler - Durchschnitt %s,%d회 시도 - %d회 실패 - 평균 %s
+%d tries - average %s,%d essais - moyenne %s,%d tries - average %s,%d 次尝试 - 平均 %s,%d 回試行 - 平均 %s,%d intentos - promedio %s,%d Versuche - Durchschnitt %s,%d회 시도 - 평균 %s
+Most practiced pair: no activity yet,Paire la plus pratiquée : aucune activité pour l'instant,Most practiced pair: no activity yet,练习最多的语言组合：暂无活动,最も練習した言語ペア：まだ活動なし,Par más practicado: aún sin actividad,Meistgeübtes Sprachpaar: noch keine Aktivität,가장 많이 연습한 언어 쌍: 아직 활동 없음
+Most practiced pair: %s,Paire la plus pratiquée : %s,Most practiced pair: %s,练习最多的语言组合：%s,最も練習した言語ペア：%s,Par más practicado: %s,Meistgeübtes Sprachpaar: %s,가장 많이 연습한 언어 쌍: %s
+Best day: %s (%d answers),Meilleur jour : %s (%d réponses),Best day: %s (%d answers),最佳日期：%s（%d 次回答）,最も良かった日：%s（%d 回回答）,Mejor día: %s (%d respuestas),Bester Tag: %s (%d Antworten),최고의 날: %s (응답 %d개)
+Best day: no activity yet,Meilleur jour : aucune activité pour l'instant,Best day: no activity yet,最佳日期：暂无活动,最も良かった日：まだ活動なし,Mejor día: aún sin actividad,Bester Tag: noch keine Aktivität,최고의 날: 아직 활동 없음
+Mastered this week: +%d,Maîtrisés cette semaine : +%d,Mastered this week: +%d,本周掌握：+%d,今週習得：+%d,Dominadas esta semana: +%d,Diese Woche beherrscht: +%d,이번 주 익힌 단어: +%d
+No activity yet,Aucune activité pour l'instant,No activity yet,暂无活动,まだ活動がありません,Aún no hay actividad,Noch keine Aktivität,아직 활동 없음
+%d min %d s,%d min %d s,%d min %d s,%d 分 %d 秒,%d 分 %d 秒,%d min %d s,%d Min. %d Sek.,%d분 %d초
+%d s,%d s,%d s,%d 秒,%d 秒,%d s,%d Sek.,%d초
+To review,À revoir,To review,待复习,復習が必要,Por repasar,Zu wiederholen,복습 필요
+Never worked,Jamais travaillés,Never worked,从未练习,未学習,Nunca practicadas,Nie bearbeitet,학습 안 함
+Average mastery,Maîtrise moyenne,Average mastery,平均掌握度,平均習得度,Dominio promedio,Durchschnittlicher Fortschritt,평균 숙련도
+Success rate,Taux de réussite,Success rate,成功率,正答率,Tasa de éxito,Erfolgsquote,성공률
+Answers,Réponses,Answers,回答数,回答数,Respuestas,Antworten,응답 수
+Study time,Temps d'étude,Study time,学习时间,学習時間,Tiempo de estudio,Lernzeit,학습 시간
+Active days,Jours actifs,Active days,活跃天数,活動日数,Días activos,Aktive Tage,활동 일수
+Current streak,Série actuelle,Current streak,当前连续,現在の連続記録,Racha actual,Aktuelle Serie,현재 연속
+Custom sheets,Fiches personnalisées,Custom sheets,自定义卡片组,カスタムシート,Fichas personalizadas,Eigene Blätter,사용자 지정 시트
+Mastered this week,Maîtrisés cette semaine,Mastered this week,本周掌握,今週習得,Dominadas esta semana,Diese Woche beherrscht,이번 주 익힌 단어
+Statistic,Statistique,Statistic,统计,統計,Estadística,Statistik,통계
+No answers yet. Complete a quiz to see your progression.,Aucune réponse pour l'instant. Terminez un quiz pour voir votre progression.,No answers yet. Complete a quiz to see your progression.,还没有回答。完成一次测验即可查看进度。,まだ回答がありません。クイズを完了すると進捗が表示されます。,Aún no hay respuestas. Completa un cuestionario para ver tu progreso.,"Noch keine Antworten. Schließe ein Quiz ab, um deinen Fortschritt zu sehen.",아직 응답이 없습니다. 퀴즈를 완료하면 진행 상황을 볼 수 있습니다.
+Mastered: %d,Maîtrisés : %d,Mastered: %d,已掌握：%d,習得済み：%d,Dominadas: %d,Beherrscht: %d,익힘: %d
+Average mastery: %d %%,Maîtrise moyenne : %d %%,Average mastery: %d %%,平均掌握度：%d %%,平均習得度：%d %%,Dominio promedio: %d %%,Durchschnittlicher Fortschritt: %d %%,평균 숙련도: %d %%
+Language pair,Paire de langues,Language pair,语言组合,言語ペア,Par de idiomas,Sprachpaar,언어 쌍
+Period,Période,Period,时间段,期間,Periodo,Zeitraum,기간
+Quiz type,Type de quiz,Quiz type,测验类型,クイズの種類,Tipo de cuestionario,Quiz-Typ,퀴즈 유형
+Direction,Sens,Direction,方向,方向,Dirección,Richtung,방향

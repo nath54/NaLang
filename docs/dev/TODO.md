@@ -202,49 +202,78 @@ Inventaire des créations dynamiques actuelles à traiter :
 
 #### 2.0.3 Page de statistiques — architecture et données
 
-- [ ] Créer une page dédiée `pages/menu_principal/Statistiques/Stats.tscn` + `Stats.gd` (ou `Statistics/`), accessible depuis `MainMenu` (nouveau bouton traduit) et/ou `MoreDataAndTools`.
-- [ ] Créer un module `global/modules/StatsLib.gd` (façade `Lib`/`Global` si nécessaire) qui agrège les données depuis `Tracking` et `CourseProgress`, sans écrire dans les fichiers de suivi.
-- [ ] Source de données : états et historiques `user://tracking/state/` + `user://tracking/history/*.jsonl` (une entrée par réponse, avec `ts`, `sheet`, `elt`, `src`, `dst`, `quiz`, `score`, `ms`), `CourseProgress`, et `user://settings.json` (langues courantes, préférences).
-- [ ] Suivi temporel : produire un point de courbe pour **chaque nouvelle question de quiz** (chaque entrée d'historique), trié par `ts` : nombre de mots maîtrisés cumulés, score moyen de maîtrise, taux de réussite courant. Deux options à trancher : (a) rejouer les historiques à l'ouverture de la page (aucune migration nécessaire), ou (b) ajouter un snapshot par réponse dans `user://tracking/stats/curve.jsonl` (plus rapide, mais nécessite une migration et un rebuild). Recommandé : (a) pour rester fiable, avec cache éventuel.
-- [ ] Maîtrise non binaire : conserver un score continu `0.0 → 1.0` par élément **et par sens** (`src → dst` et `dst → src` séparément). Un score `0.4` signifie « compris/retrouvé parfois mais erreurs récentes » ; ne pas réduire à un booléen. Définir les seuils (rouge/orange/vert) depuis `Tracking.config.mastery`.
-- [ ] Reconnaissance vs rappel (mot à demi-maîtrisé) : calculer deux scores directionnels pour chaque élément. Un élément est « à demi-maîtrisé » quand la reconnaissance (`dst → src`, comprendre) est bonne mais que le rappel inverse (`src → dst`, retrouver/traduire) est faible (ex. reconnaissance ≥ seuil vert et rappel < seuil orange, ou écriture d'un écart configurable). Afficher cette catégorie et des conseils (« vous reconnaissez ce mot, entraînez-vous à le retrouver »).
+- [x] Créer une page dédiée `pages/menu_principal/Statistiques/Stats.tscn` + `Stats.gd` (ou `Statistics/`), accessible depuis `MainMenu` (nouveau bouton traduit) et/ou `MoreDataAndTools`.
+      → Réalisé : `Stats.tscn`/`Stats.gd` créés et accessibles depuis `MoreDataAndTools` via le nouveau bouton `Bt_Stats` (icône `res/icons/stats.svg`).
+- [x] Créer un module `global/modules/StatsLib.gd` (façade `Lib`/`Global` si nécessaire) qui agrège les données depuis `Tracking` et `CourseProgress`, sans écrire dans les fichiers de suivi.
+      → Réalisé : `StatsLib` (exposé par `Lib`) charge les historiques/états de `Tracking`, agrège les réponses, calcule le contexte via `CourseProgress` et ne fait aucune écriture de suivi.
+- [x] Source de données : états et historiques `user://tracking/state/` + `user://tracking/history/*.jsonl` (une entrée par réponse, avec `ts`, `sheet`, `elt`, `src`, `dst`, `quiz`, `score`, `ms`), `CourseProgress`, et `user://settings.json` (langues courantes, préférences).
+      → Réalisé : `StatsLib.load_history_records()` lit et trie les `.jsonl`, `StatsLib.load_tracking_states()` lit les états, le contexte `CourseProgress`/fiches personnalisées est calculé dans `_build_context()` ; la page utilise les langues courantes de `Global` (issu de `settings.json`).
+- [x] Suivi temporel : produire un point de courbe pour **chaque nouvelle question de quiz** (chaque entrée d'historique), trié par `ts` : nombre de mots maîtrisés cumulés, score moyen de maîtrise, taux de réussite courant. Deux options à trancher : (a) rejouer les historiques à l'ouverture de la page (aucune migration nécessaire), ou (b) ajouter un snapshot par réponse dans `user://tracking/stats/curve.jsonl` (plus rapide, mais nécessite une migration et un rebuild). Recommandé : (a) pour rester fiable, avec cache éventuel.
+      → Réalisé : option (a) retenue ; `_replay_records()` ajoute un point `{ts, answers, mastered, mastery, success_rate}` par entrée d'historique et `build_progression_curve()` l'expose.
+- [x] Maîtrise non binaire : conserver un score continu `0.0 → 1.0` par élément **et par sens** (`src → dst` et `dst → src` séparément). Un score `0.4` signifie « compris/retrouvé parfois mais erreurs récentes » ; ne pas réduire à un booléen. Définir les seuils (rouge/orange/vert) depuis `Tracking.config.mastery`.
+      → Réalisé : les scores directionnels sont stockés par clé `sheet|elt|src>dst` avec pondération `old_weight`/`new_weight` de `Tracking` ; les seuils vert/orange passent par `MasteryLib` (même config `Tracking`).
+- [x] Reconnaissance vs rappel (mot à demi-maîtrisé) : calculer deux scores directionnels pour chaque élément. Un élément est « à demi-maîtrisé » quand la reconnaissance (`dst → src`, comprendre) est bonne mais que le rappel inverse (`src → dst`, retrouver/traduire) est faible (ex. reconnaissance ≥ seuil vert et rappel < seuil orange, ou écriture d'un écart configurable). Afficher cette catégorie et des conseils (« vous reconnaissez ce mot, entraînez-vous à le retrouver »).
+      → Réalisé : `_half_mastered()` détecte reconnaissance ≥ vert et rappel < orange, la page affiche la liste `HalfMasteredList` et le conseil `HalfMasteredHint`.
 - [ ] Prévoir les filtres : paire de langues courante vs toutes les paires, fiche/leçon, période (7 jours, 30 jours, tout), type de quiz (saisie/cartes) et sens.
+      → Partiel : filtres paire courante/toutes, période (tout/7/30 jours), type (saisie/cartes/tous) et sens (rappel/reconnaissance/les deux) sont dans `StatsLib`, testés et exposés dans `Stats.tscn` ; il reste le filtre par fiche/leçon.
 - [ ] Ajouter les traductions de toutes les chaînes de la page dans `res/i18n/ui.csv` et tester le rendu dans les deux thèmes.
-- [ ] Ajouter des tests headless : agrégation d'un historique factice, courbe par réponse, séparation par sens, détection « à demi-maîtrisé », page vide sans données, et absence de crash si les fichiers de suivi sont absents/corrompus.
+      → Traductions ajoutées (63 clés, 8 colonnes, CRLF) ; vérification visuelle du rendu dans les deux thèmes restant à faire.
+- [x] Ajouter des tests headless : agrégation d'un historique factice, courbe par réponse, séparation par sens, détection « à demi-maîtrisé », page vide sans données, et absence de crash si les fichiers de suivi sont absents/corrompus.
+      → Réalisé : tests `stats: history and states`, `stats: filters`, `stats: aggregation` et `stats: page and templates` (historique factice, courbe, sens, demi-maîtrise, page vide, JSON corrompu, templates).
 
 #### 2.0.4 Statistiques importantes à afficher / calculer
 
 Vue d'ensemble (aperçu) :
 
-- [ ] Nombre de mots / expressions **maîtrisés** (score ≥ seuil vert), **en cours** (orange), **à revoir** (rouge), **jamais travaillés** (total visible).
-- [ ] Nombre total de mots / expressions **vus** (au moins un essai) et taux de couverture (vus / total disponible pour la paire de langues ou pour les fiches suivies).
+- [x] Nombre de mots / expressions **maîtrisés** (score ≥ seuil vert), **en cours** (orange), **à revoir** (rouge), **jamais travaillés** (total visible).
+      → Réalisé : cartes `CardMastered`, `CardInProgress`, `CardToReview`, `CardNeverWorked` alimentées par `overview`.
+- [x] Nombre total de mots / expressions **vus** (au moins un essai) et taux de couverture (vus / total disponible pour la paire de langues ou pour les fiches suivies).
+      → Réalisé : `seen_words`, `total_words` (fiches + discussions disponibles pour la paire) et `coverage` via `StatsLib.count_available_words()` ; détail des cartes.
 - [ ] Score moyen de maîtrise (non binaire), taux de réussite global, nombre de réponses données, nombre de réponses parfaites et nombre de quiz terminés.
-- [ ] Temps total d'apprentissage et temps moyen par question (à partir de `ms` de l'historique), optionnellement temps par jour/session.
-- [ ] Série (streak) de jours consécutifs avec au moins une réponse, jours actifs, dernière activité.
-- [ ] Nombre de fiches personnalisées, de leçons de cours suivies et progression des exercices (`CourseProgress`).
+      → Partiel : maîtrise moyenne, réussite, réponses, réponses parfaites et sessions sont affichés ; le nombre exact de quiz terminés n'est pas distingué des sessions.
+- [x] Temps total d'apprentissage et temps moyen par question (à partir de `ms` de l'historique), optionnellement temps par jour/session.
+      → Réalisé : `study_ms`, `average_ms` et `sessions` agrégés depuis `ms`.
+- [x] Série (streak) de jours consécutifs avec au moins une réponse, jours actifs, dernière activité.
+      → Réalisé : `active_days`, `current_streak`, `best_streak`, `last_activity_date`.
+- [x] Nombre de fiches personnalisées, de leçons de cours suivies et progression des exercices (`CourseProgress`).
+      → Réalisé : `custom_sheets`, `lessons_attempted` et `lessons_total` (via `CourseProgress.has_attempts()`) ; la progression détaillée des exercices reste à intégrer.
 
 Suivi temporel :
 
-- [ ] Courbe par réponse de quiz : nombre de mots maîtrisés cumulés, score moyen de maîtrise, taux de réussite courant (point ajouté à chaque nouvelle question).
+- [x] Courbe par réponse de quiz : nombre de mots maîtrisés cumulés, score moyen de maîtrise, taux de réussite courant (point ajouté à chaque nouvelle question).
+      → Réalisé : template `StatsCurve.tscn` + `StatsCurvePlot.gd` alimenté par `curve` (trois séries et légende).
 - [ ] Courbe / agrégat par jour ou par session (questions répondues, réussite, temps), avec possibilité de survoler un point pour voir la date et la valeur.
+      → Non commencé : les dates par jour/session sont calculées dans `StatsLib` (`pair_distribution`, `best_day`, `sessions`) mais pas encore tracées avec survol.
 - [ ] Évolution de la maîtrise par fiche ou par leçon (au moins une sparkline ou un tableau trié).
+      → Non commencé.
 
 Forces et faiblesses :
 
-- [ ] Classement des mots / expressions les plus difficiles (score le plus bas, nombre d'échecs récents, temps moyen élevé).
+- [x] Classement des mots / expressions les plus difficiles (score le plus bas, nombre d'échecs récents, temps moyen élevé).
+      → Réalisé : `hardest` trie par score, échecs sous le seuil orange et essais, affiché dans `HardestList` (template `StatsWordRow.tscn`).
 - [ ] Mots les plus maîtrisés / les plus pratiqués.
-- [ ] Répartition par sens : rappel `src → dst` vs reconnaissance `dst → src`, avec le score moyen de chaque sens.
-- [ ] Liste des mots **à demi-maîtrisés** : reconnaissance réussie mais rappel inverse échoué (voir 2.0.3).
+      → Partiel : liste des mots les plus maîtrisés affichée (`MasteredList`) ; classement des plus pratiqués à ajouter.
+- [x] Répartition par sens : rappel `src → dst` vs reconnaissance `dst → src`, avec le score moyen de chaque sens.
+      → Réalisé : cartes `CardRecall` / `CardRecognition` avec moyenne, nombre de mots et réponses par sens.
+- [x] Liste des mots **à demi-maîtrisés** : reconnaissance réussie mais rappel inverse échoué (voir 2.0.3).
+      → Réalisé : `HalfMasteredList` et conseil `HalfMasteredHint`.
 - [ ] Répartition par fiche, par unité/leçon du parcours et par type d'exercice (QCM, texte à trous, saisie).
+      → Non commencé.
 - [ ] Confusions fréquentes : mots dont la traduction a été écrite à la place d'un autre lors d'une erreur (alimentera aussi l'amélioration 2.0.6).
+      → Non commencé : la détection existe côté quiz (2.0.5) mais l'historique n'enregistre pas encore le type de confusion.
 
 Petites informations ludiques (fun facts / motivation) :
 
 - [ ] « Mot du jour » ou mot le plus pratiqué récemment.
-- [ ] Nombre total de réponses depuis le début, meilleure journée, meilleure série de jours.
+      → Non commencé.
+- [x] Nombre total de réponses depuis le début, meilleure journée, meilleure série de jours.
+      → Réalisé : cartes `Answers`, fun facts `FunFactBestDay`, records de série dans les cartes de jours actifs.
 - [ ] Langue/pair la plus pratiquée et répartition par paire de langues.
+      → Partiel : `FunFactPair` affiche la paire la plus pratiquée ; la répartition détaillée est retournée par `StatsLib` mais pas encore affichée.
 - [ ] Palier / progression du mois (« +X mots maîtrisés cette semaine »), avec un message d'encouragement adapté.
+      → Partiel : `mastered_this_week` est affiché dans `FunFactWeekProgress` ; le message d'encouragement reste à ajouter.
 - [ ] Records de précision (meilleur quiz, plus longue série de bonnes réponses si disponible).
+      → Non commencé.
 
 #### 2.0.5 Améliorations de l'interface du quiz et des scores
 

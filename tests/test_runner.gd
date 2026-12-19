@@ -26,6 +26,18 @@ const EXERCISE_SESSION_SCENE: PackedScene = preload("res://pages/menu_principal/
 const COURSE_SCENE: PackedScene = preload("res://pages/menu_principal/NotionsImportantes/Cours.tscn")
 const FICHE_SCENE: PackedScene = preload("res://pages/menu_principal/FichesCustom/Fiche.tscn")
 const LICENSE_SCENE: PackedScene = preload("res://pages/menu_principal/Parametres/LicensePage.tscn")
+const STATS_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/Statistiques/Stats.tscn"
+)
+const STATS_CARD_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/Statistiques/StatsCard.tscn"
+)
+const STATS_WORD_ROW_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/Statistiques/StatsWordRow.tscn"
+)
+const STATS_CURVE_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/Statistiques/StatsCurve.tscn"
+)
 
 
 func _ready() -> void:
@@ -69,6 +81,10 @@ func _ready() -> void:
 	_run("settings page", _test_settings_page)
 	_run("license page", _test_license_page)
 	_run("static translations", _test_static_translations)
+	_run("stats: history and states", _test_stats_history_and_states)
+	_run("stats: filters", _test_stats_filters)
+	_run("stats: aggregation", _test_stats_aggregation)
+	_run("stats: page and templates", _test_stats_page_and_templates)
 
 	Tracking.flush()
 	CourseProgress.flush()
@@ -1863,3 +1879,529 @@ func _test_sheet_builder() -> void:
 		"Add at least one word.",
 		"sheet builder empty error key"
 	);
+
+
+# ---------------------------------------------------------------------------
+# Statistics module and page
+# ---------------------------------------------------------------------------
+
+func _test_stats_history_and_states() -> void:
+	var history_path: String = Tracking.HISTORY_DIR.path_join(
+		"__stats_test_history.jsonl"
+	);
+	var state_path: String = Tracking.STATE_DIR.path_join(
+		"__stats_test_state.json"
+	);
+	var corrupt_path: String = Tracking.STATE_DIR.path_join(
+		"__stats_test_corrupt.json"
+	);
+	var history_lines: Array[String] = [
+		JSON.stringify({
+			"sheet": "__stats_test_sheet",
+			"elt": "e1",
+			"src": "fr",
+			"dst": "de",
+			"quiz": "input",
+			"score": 0.5,
+			"ts": 2000,
+			"ms": 1000,
+		}),
+		"not json",
+		"[]",
+		JSON.stringify({
+			"sheet": "__stats_test_sheet",
+			"elt": "e2",
+			"src": "fr",
+			"dst": "de",
+			"quiz": "cards",
+			"score": 1.0,
+			"ts": 1000,
+			"ms": 500,
+		}),
+	];
+	var file: FileAccess = FileAccess.open(history_path, FileAccess.WRITE);
+	file.store_string("\n".join(history_lines) + "\n");
+	file.close();
+	var state_data: Dictionary = {
+		"sheet": "__stats_test_sheet",
+		"src": "fr",
+		"dst": "de",
+		"items": {"e1": {"score": 0.5, "tries": 1, "last": []}},
+	};
+	file = FileAccess.open(state_path, FileAccess.WRITE);
+	file.store_string(JSON.stringify(state_data));
+	file.close();
+	file = FileAccess.open(corrupt_path, FileAccess.WRITE);
+	file.store_string("{broken");
+	file.close();
+	#
+	var records: Array[Dictionary] = Lib.load_history_records();
+	var matching: Array[Dictionary] = [];
+	for record in records:
+		if str(record.get("sheet", "")) == "__stats_test_sheet":
+			matching.append(record);
+	_eq(matching.size(), 2, "history loader keeps valid records");
+	if matching.size() == 2:
+		_eq(int(matching[0].get("ts", 0)), 1000, "history records sorted ascending");
+		_eq(int(matching[1].get("ts", 0)), 2000, "history second record order");
+		_eq(str(matching[0].get("elt", "")), "e2", "history first record elt");
+	#
+	var states: Dictionary = Lib.load_tracking_states();
+	var state_key: String = "__stats_test_sheet|fr>de";
+	_check(states.has(state_key), "state loader reads valid state file");
+	_check(
+		not states.has("__stats_test_corrupt|fr>de"),
+		"state loader ignores corrupt file"
+	);
+	if states.has(state_key):
+		var loaded_state: Dictionary = states[state_key];
+		var items: Dictionary = loaded_state.get("items", {});
+		_check(items.has("e1"), "state loader keeps items");
+	#
+	var filters: Dictionary = Lib.default_stats_filters();
+	_eq(str(filters.get("pair", "")), "current", "default filter pair");
+	_eq(int(filters.get("period_days", -1)), 0, "default filter period");
+	#
+	DirAccess.remove_absolute(history_path);
+	DirAccess.remove_absolute(state_path);
+	DirAccess.remove_absolute(corrupt_path);
+	#
+	var temp_path: String = _tmp_sheet(
+		"__stats_label_sheet",
+		{"e1": {"fr": ["bonjour"], "de": ["hallo"]}}
+	);
+	_eq(
+		Lib.resolve_stat_word_label("__stats_label_sheet", "e1", "fr", "de"),
+		"bonjour",
+		"word label resolves from sheet"
+	);
+	_remove_sheet(temp_path);
+
+
+func _test_stats_filters() -> void:
+	var day: int = StatsLib.SECONDS_PER_DAY;
+	var base: int = 1700000000;
+	var records: Array = [
+		{
+			"sheet": "s1",
+			"elt": "w1",
+			"src": "fr",
+			"dst": "de",
+			"quiz": "input",
+			"score": 1.0,
+			"ts": base,
+			"ms": 1000,
+		},
+		{
+			"sheet": "s1",
+			"elt": "w2",
+			"src": "fr",
+			"dst": "de",
+			"quiz": "cards",
+			"score": 0.0,
+			"ts": base + 10 * day,
+			"ms": 1000,
+		},
+		{
+			"sheet": "s1",
+			"elt": "w1",
+			"src": "de",
+			"dst": "fr",
+			"quiz": "input",
+			"score": 0.5,
+			"ts": base + 20 * day,
+			"ms": 1000,
+		},
+		{
+			"sheet": "s2",
+			"elt": "w3",
+			"src": "en",
+			"dst": "es",
+			"quiz": "input",
+			"score": 1.0,
+			"ts": base + 30 * day,
+			"ms": 500,
+		},
+	];
+	var now_ts: int = base + 30 * day + 100;
+	var current: Array[Dictionary] = Lib.filter_history_records(
+		records,
+		"fr",
+		"de",
+		{"pair": "current"},
+		now_ts
+	);
+	_eq(current.size(), 3, "current pair keeps both directions");
+	var recall: Array[Dictionary] = StatsLib.filter_records(
+		records,
+		"fr",
+		"de",
+		{"pair": "current", "direction": "src_dst"},
+		now_ts
+	);
+	_eq(recall.size(), 2, "recall direction filters records");
+	var recognition: Array[Dictionary] = StatsLib.filter_records(
+		records,
+		"fr",
+		"de",
+		{"pair": "current", "direction": "dst_src"},
+		now_ts
+	);
+	_eq(recognition.size(), 1, "recognition direction filters records");
+	var typing: Array[Dictionary] = StatsLib.filter_records(
+		records,
+		"fr",
+		"de",
+		{"pair": "current", "quiz_type": "input"},
+		now_ts
+	);
+	_eq(typing.size(), 2, "quiz type filter keeps input records");
+	var cards: Array[Dictionary] = StatsLib.filter_records(
+		records,
+		"fr",
+		"de",
+		{"pair": "current", "quiz_type": "cards"},
+		now_ts
+	);
+	_eq(cards.size(), 1, "quiz type filter keeps cards records");
+	var recent: Array[Dictionary] = StatsLib.filter_records(
+		records,
+		"fr",
+		"de",
+		{"pair": "current", "period_days": 15},
+		now_ts
+	);
+	_eq(recent.size(), 1, "period filter excludes older records");
+	var all_pairs: Array[Dictionary] = StatsLib.filter_records(
+		records,
+		"fr",
+		"de",
+		{"pair": "all"},
+		now_ts
+	);
+	_eq(all_pairs.size(), 4, "all pairs keeps every record");
+	var all_cards: Array[Dictionary] = StatsLib.filter_records(
+		records,
+		"fr",
+		"de",
+		{"pair": "all", "quiz_type": "cards"},
+		now_ts
+	);
+	_eq(all_cards.size(), 1, "all pairs combined with quiz type filter");
+
+
+func _test_stats_aggregation() -> void:
+	var base: int = 1700000000;
+	var records: Array = [
+		{
+			"sheet": "s1",
+			"elt": "w1",
+			"src": "fr",
+			"dst": "de",
+			"quiz": "input",
+			"score": 1.0,
+			"ts": base,
+			"ms": 2000,
+		},
+		{
+			"sheet": "s1",
+			"elt": "w2",
+			"src": "fr",
+			"dst": "de",
+			"quiz": "input",
+			"score": 0.0,
+			"ts": base + 100,
+			"ms": 4000,
+		},
+		{
+			"sheet": "s1",
+			"elt": "w1",
+			"src": "de",
+			"dst": "fr",
+			"quiz": "input",
+			"score": 1.0,
+			"ts": base + 200,
+			"ms": 1000,
+		},
+		{
+			"sheet": "s1",
+			"elt": "w2",
+			"src": "de",
+			"dst": "fr",
+			"quiz": "input",
+			"score": 1.0,
+			"ts": base + 300,
+			"ms": 2000,
+		},
+	];
+	var context: Dictionary = {
+		"total_words": 10,
+		"custom_sheets": 2,
+		"lessons_attempted": 1,
+		"lessons_total": 3,
+		"word_labels": {"s1:w1": "mot1", "s1:w2": "mot2"},
+		"now_ts": base + 300,
+		"leaderboard_limit": 5,
+	};
+	var stats: Dictionary = Lib.aggregate_stats_records(
+		records,
+		"fr",
+		"de",
+		context
+	);
+	var overview: Dictionary = stats.get("overview", {});
+	_eq(int(overview.get("mastered", -1)), 1, "aggregate mastered words");
+	_eq(int(overview.get("in_progress", -1)), 1, "aggregate in progress words");
+	_eq(int(overview.get("needs_review", -1)), 0, "aggregate needs review");
+	_eq(int(overview.get("never_worked", -1)), 8, "aggregate never worked");
+	_eq(int(overview.get("seen_words", -1)), 2, "aggregate seen words");
+	_eq(int(overview.get("total_words", -1)), 10, "aggregate total words");
+	_approx(float(overview.get("coverage", -1.0)), 0.2, "aggregate coverage");
+	_approx(
+		float(overview.get("average_mastery", -1.0)),
+		0.75,
+		"aggregate average mastery"
+	);
+	_approx(
+		float(overview.get("success_rate", -1.0)),
+		0.75,
+		"aggregate success rate"
+	);
+	_eq(int(overview.get("answers", -1)), 4, "aggregate answer count");
+	_eq(int(overview.get("perfect_answers", -1)), 3, "aggregate perfect answers");
+	_eq(int(overview.get("study_ms", -1)), 9000, "aggregate study time");
+	_approx(float(overview.get("average_ms", -1.0)), 2250.0, "aggregate avg ms");
+	_eq(int(overview.get("sessions", -1)), 1, "aggregate sessions");
+	_eq(
+		int(overview.get("mastered_this_week", -1)),
+		1,
+		"aggregate mastered this week"
+	);
+	_eq(int(overview.get("custom_sheets", -1)), 2, "aggregate custom sheets");
+	_eq(int(overview.get("lessons_attempted", -1)), 1, "aggregate lessons done");
+	_eq(int(overview.get("lessons_total", -1)), 3, "aggregate lessons total");
+	var direction: Dictionary = stats.get("direction", {});
+	var recall: Dictionary = direction.get("recall", {});
+	var recognition: Dictionary = direction.get("recognition", {});
+	_approx(float(recall.get("score", -1.0)), 0.5, "direction recall score");
+	_eq(int(recall.get("items", -1)), 2, "direction recall items");
+	_eq(int(recall.get("answers", -1)), 2, "direction recall answers");
+	_approx(
+		float(recognition.get("score", -1.0)),
+		1.0,
+		"direction recognition score"
+	);
+	_eq(int(recognition.get("items", -1)), 2, "direction recognition items");
+	var curve: Array = stats.get("curve", []);
+	_eq(curve.size(), 4, "aggregate curve point count");
+	if not curve.is_empty():
+		var first: Dictionary = curve[0];
+		var last: Dictionary = curve[3];
+		_eq(int(first.get("mastered", -1)), 1, "curve first mastered count");
+		_eq(int(last.get("mastered", -1)), 1, "curve last mastered count");
+		_approx(float(last.get("mastery", -1.0)), 0.75, "curve last mastery");
+		_approx(
+			float(last.get("success_rate", -1.0)),
+			0.75,
+			"curve last success rate"
+		);
+	var direct_curve: Array[Dictionary] = Lib.build_progression_curve(records);
+	_eq(direct_curve.size(), 4, "build_progression_curve point count");
+	_approx(
+		float(direct_curve[direct_curve.size() - 1].get("mastery", -1.0)),
+		0.75,
+		"build_progression_curve last mastery"
+	);
+	var half: Array = stats.get("half_mastered", []);
+	_eq(half.size(), 1, "half-mastered list count");
+	if not half.is_empty():
+		var half_entry: Dictionary = half[0];
+		_eq(str(half_entry.get("word", "")), "mot2", "half-mastered word");
+		_approx(float(half_entry.get("recall", -1.0)), 0.0, "half recall");
+		_approx(
+			float(half_entry.get("recognition", -1.0)),
+			1.0,
+			"half recognition"
+		);
+	var hardest: Array = stats.get("hardest", []);
+	_eq(hardest.size(), 2, "hardest list count");
+	if not hardest.is_empty():
+		var hard_entry: Dictionary = hardest[0];
+		_eq(str(hard_entry.get("word", "")), "mot2", "hardest first word");
+		_approx(float(hard_entry.get("score", -1.0)), 0.5, "hardest score");
+		_eq(int(hard_entry.get("low_count", -1)), 1, "hardest failure count");
+	var mastered: Array = stats.get("mastered_words", []);
+	_eq(mastered.size(), 2, "mastered words list count");
+	if not mastered.is_empty():
+		var mastered_entry: Dictionary = mastered[0];
+		_eq(str(mastered_entry.get("word", "")), "mot1", "best mastered word");
+		_approx(float(mastered_entry.get("score", -1.0)), 1.0, "best score");
+	var empty_stats: Dictionary = Lib.aggregate_stats_records(
+		[],
+		"fr",
+		"de",
+		{"total_words": 0, "now_ts": base, "word_labels": {}}
+	);
+	var empty_overview: Dictionary = empty_stats.get("overview", {});
+	_eq(int(empty_overview.get("answers", -1)), 0, "empty aggregate answers");
+	_eq(int(empty_overview.get("mastered", -1)), 0, "empty aggregate mastered");
+	_eq(
+		(empty_stats.get("curve", [1]) as Array).size(),
+		0,
+		"empty aggregate curve"
+	);
+	_eq(
+		(empty_stats.get("half_mastered", [1]) as Array).size(),
+		0,
+		"empty half list"
+	);
+	_eq(
+		(empty_stats.get("hardest", [1]) as Array).size(),
+		0,
+		"empty hardest list"
+	);
+	_eq(
+		(empty_stats.get("mastered_words", [1]) as Array).size(),
+		0,
+		"empty mastered list"
+	);
+
+
+func _test_stats_page_and_templates() -> void:
+	var old_locale: String = Global.ui_locale;
+	var old_translation: String = TranslationServer.get_locale();
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	Global.ui_locale = "en";
+	TranslationServer.set_locale("en");
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	#
+	var card: StatsCard = STATS_CARD_SCENE.instantiate() as StatsCard;
+	card.card_title = "Mastered";
+	card.setup_value("42", "detail");
+	add_child(card);
+	_eq(
+		(card.get_node("%TitleLabel") as Label).text,
+		"Mastered",
+		"card title applied"
+	);
+	_eq((card.get_node("%ValueLabel") as Label).text, "42", "card value applied");
+	_eq(
+		(card.get_node("%DetailLabel") as Label).text,
+		"detail",
+		"card detail applied"
+	);
+	remove_child(card);
+	card.free();
+	#
+	var row: StatsWordRow = STATS_WORD_ROW_SCENE.instantiate() as StatsWordRow;
+	row.setup("Haus", "2 tries", 0.8, "80 %", true);
+	add_child(row);
+	_eq(
+		(row.get_node("%WordLabel") as Label).text,
+		"Haus",
+		"word row label applied"
+	);
+	_eq(
+		(row.get_node("%ScoreLabel") as Label).text,
+		"80 %",
+		"word row score applied"
+	);
+	_approx(
+		(row.get_node("%ProgressBar") as ProgressBar).value,
+		80.0,
+		"word row progress applied"
+	);
+	remove_child(row);
+	row.free();
+	#
+	var curve: StatsCurve = STATS_CURVE_SCENE.instantiate() as StatsCurve;
+	curve.set_curve([{
+		"ts": 1,
+		"answers": 1,
+		"mastered": 1,
+		"mastery": 0.5,
+		"success_rate": 1.0,
+	}], 4);
+	add_child(curve);
+	_check(
+		(curve.get_node("%Legend") as HBoxContainer).visible,
+		"curve legend visible with points"
+	);
+	_check(
+		not (curve.get_node("%EmptyLabel") as Label).visible,
+		"curve empty label hidden with points"
+	);
+	_check(
+		(curve.get_node("%LegendMasteredLabel") as Label).text.contains("1"),
+		"curve legend shows mastered count"
+	);
+	curve.set_curve([], 0);
+	_check(
+		not (curve.get_node("%Legend") as HBoxContainer).visible,
+		"curve legend hidden without points"
+	);
+	_check(
+		(curve.get_node("%EmptyLabel") as Label).visible,
+		"curve empty label visible without points"
+	);
+	remove_child(curve);
+	curve.free();
+	#
+	var page: Control = STATS_SCENE.instantiate();
+	add_child(page);
+	_eq(
+		(page.get_node("%PageTitle") as Label).text,
+		"Statistics",
+		"stats page title translated"
+	);
+	_eq(
+		(page.get_node("%OverviewGrid") as GridContainer).get_child_count(),
+		12,
+		"stats page overview card count"
+	);
+	_check(
+		page.get_node("%StatsCurve") is StatsCurve,
+		"stats page uses curve template"
+	);
+	var pair_option: OptionButton = page.get_node("%OptPair") as OptionButton;
+	_eq(pair_option.item_count, 2, "stats page pair filter item count");
+	_eq(
+		pair_option.get_item_text(0),
+		"Current language pair",
+		"stats page pair filter translated"
+	);
+	pair_option.selected = 1;
+	page._on_opt_pair_item_selected(1);
+	_check(
+		(page.get_node("%HalfMasteredList") is VBoxContainer),
+		"stats page list container exists"
+	);
+	var empty_stats: Dictionary = Lib.aggregate_stats_records(
+		[],
+		"fr",
+		"de",
+		{
+			"total_words": 0,
+			"custom_sheets": 0,
+			"lessons_attempted": 0,
+			"lessons_total": 0,
+			"word_labels": {},
+		}
+	);
+	page._apply_stats(empty_stats);
+	_check(
+		(page.get_node("%NoDataHint") as Label).visible,
+		"stats page shows empty hint without data"
+	);
+	var page_curve: StatsCurve = page.get_node("%StatsCurve") as StatsCurve;
+	var page_empty_label: Label = page_curve.get_node("%EmptyLabel") as Label;
+	_check(page_empty_label.visible, "stats page curve shows empty state");
+	remove_child(page);
+	page.free();
+	#
+	Global.ui_locale = old_locale;
+	TranslationServer.set_locale(old_translation);
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;

@@ -1,9 +1,10 @@
-[gd_scene format=3 uid="uid://vkqi15o4tepu"]
+[gd_scene load_steps=6 format=3 uid="uid://vkqi15o4tepu"]
 
 [ext_resource type="Texture2D" uid="uid://dx8ler07liq0p" path="res://res/icons/back.svg" id="1_iasuf"]
 [ext_resource type="Script" uid="uid://d4ctl37u60nbg" path="res://pages/menu_principal/MoreDataAndTools/more_data_and_tools.gd" id="1_y8w4s"]
 [ext_resource type="Texture2D" uid="uid://01q6t10kc3h" path="res://res/icons/main_bt_discussions.svg" id="3_fdmmp"]
 [ext_resource type="Texture2D" uid="uid://cy4bublpjfrhk" path="res://res/icons/dictionary.svg" id="4_wnvgc"]
+[ext_resource type="Texture2D" path="res://res/icons/stats.svg" id="5_stats"]
 
 [node name="MoreDataAndTools" type="Control" unique_id=1410063387]
 layout_mode = 3
@@ -179,6 +180,41 @@ text = "Dictionary"
 vertical_alignment = 1
 autowrap_mode = 3
 
+[node name="Bt_Stats" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1740000100]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Bt_Stats" unique_id=1740000101]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Bt_Stats/MarginContainer" unique_id=1740000102]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Bt_Stats/MarginContainer/HBoxContainer" unique_id=1740000103]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+texture = ExtResource("5_stats")
+expand_mode = 4
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Bt_Stats/MarginContainer/HBoxContainer" unique_id=1740000104]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Statistics"
+vertical_alignment = 1
+
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour" to="." method="_on_bt_retour_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/CenterContainer/GridContainer/Bt_Discussions" to="." method="_on_bt_discussions_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/CenterContainer/GridContainer/Bt_Dictionary" to="." method="_on_bt_dictionary_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Bt_Stats" to="." method="_on_bt_stats_pressed"]

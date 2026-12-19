@@ -25,6 +25,7 @@ les règles métier dans les modules.
 | `modules/MasteryLib.gd` | Importance, maîtrise de fiche/cours/dossier, seuils vert/orange, maîtrise d'une leçon de parcours. | `Tracking`, `FicheLib`, `CurriculumLib`, `CourseProgress` | Les seuils sont lus dans la même config que `Tracking` ; `MasteryLib` est la porte d'entrée pour les règles de maîtrise. |
 | `modules/QuizLib.gd` | Initialisation quiz, sélection pondérée, tirage du sens, tour de quiz, scoring de saisie, soumission de réponse, clé de commentaire, validation des fiches sélectionnées, snapshot/format du HUD et détection/pénalité des mots confondus. | `MasteryLib`, `Tracking`, `FicheLib`, `FileLib`, `TextLib`, `Global` | Centralise la logique auparavant dupliquée dans `Quiz_cartes`, `Quiz_ecrire` et `Quiz_result` ; le HUD et les confusions sont consommés via `Lib`. |
 | `modules/SettingsLib.gd` | Lecture/écriture des préférences (dont fiches sélectionnées et paramètres de quiz), validation des réglages, thème, langue d'interface, réinitialisation. | `Global`, `QuizLib` | Source des listes `SUPPORTED_UI_LOCALES` / `SUPPORTED_UI_THEMES` ; les fiches sauvegardées sont revalidées à la lecture et à l'écriture. |
+| `modules/StatsLib.gd` | Agrégation en lecture seule des statistiques : chargement des historiques JSONL et états de suivi, filtres, rejeu de la courbe par réponse, maîtrise par sens, mots à demi-maîtrisés, classements, fun facts et contexte (fiches personnalisées, leçons tentées via `CourseProgress`). | `Tracking`, `CourseProgress`, `MasteryLib`, `FileLib`, `FicheLib`, `CurriculumLib` | Aucune écriture dans les fichiers de suivi ; `StatsLib` expose aussi `load_tracking_states()`, `count_available_words()` et `resolve_word_label()`. |
 | `modules/TextLib.gd` | Normalisation de texte, distance de Levenshtein, clé de recherche des fiches. | — | `make_search_key()` remplace l'ancien helper privé de `ListeFiches`. |
 
 ## 2. Écrans et composants (`pages/menu_principal/`)
@@ -34,7 +35,7 @@ les règles métier dans les modules.
 | Script | Rôle | Dépendances principales | Doublons / remarques |
 | --- | --- | --- | --- |
 | `MainMenu.gd` | Contrôleur du menu principal : premier lancement, drapeaux, indice, navigation. | `SettingsLib`, `Global` | `_on_bt_parametres_pressed()` est bien utilisé par une connexion de `MainMenu.tscn` (à ne pas supprimer). |
-| `MoreDataAndTools/more_data_and_tools.gd` | Navigation vers Discussions et retour accueil. | — | Le bouton Dictionary est un stub `pass` en attente de fonctionnalité. |
+| `MoreDataAndTools/more_data_and_tools.gd` | Navigation vers Discussions, Statistiques et retour accueil. | — | Le bouton Dictionary est un stub `pass` en attente de fonctionnalité ; `Bt_Stats` ouvre la page de statistiques. |
 | `Welcoming/welcoming.gd` | Onboarding : choix source/cible, sauvegarde, validation. | `Global`, `SettingsLib`, `Element_Item_Lang` | Utilise `%Bt_Valider` (plus de chemin `get_node`). |
 | `Welcoming/welcome_background.gd` | Fond animé avec libellés flottants de bienvenue. | — | Libellés décoratifs générés en code (effet de fond assumé). |
 | `Welcoming/welcoming_animation.gd` | Animation 3D des libellés sur un `Path3D`. | `WelcomingAnimation.tscn` | Accède au chemin via `%Path3D` (plus de `$Path3D`). |
@@ -76,6 +77,16 @@ les règles métier dans les modules.
 | `NotionsImportantes/ButtonDirectory.gd` | Template `ButtonDirectory` : dossier et maîtrise. | `KnowledgeDot` | Plus de `print()`. |
 | `NotionsImportantes/RoadmapUnitHeader.gd` | Template d'en-tête d'unité de parcours. | — | Expose `setup()`. |
 | `NotionsImportantes/RoadmapLessonRow.gd` | Template de ligne de leçon du parcours. | `ButtonFile` | Expose `setup()`, signal `lesson_pressed`. |
+
+### Statistiques
+
+| Script | Rôle | Dépendances principales | Doublons / remarques |
+| --- | --- | --- | --- |
+| `Statistiques/Stats.gd` | Contrôleur de la page de statistiques : filtres, cartes d'aperçu, courbe, listes et fun facts. | `Lib`, `Global`, `StatsCard`, `StatsCurve`, `StatsWordRow` | Aucune règle métier ; les éléments répétés viennent des templates `.tscn` et les filtres sont déclarés dans `Stats.tscn`. |
+| `Statistiques/StatsCard.gd` | Template de carte d'aperçu ou de score directionnel. | — | `card_title` exporté et éditable dans l'inspecteur ; `setup_value()` remplit valeur/détail. |
+| `Statistiques/StatsCurve.gd` | Template de carte de courbe de progression avec légende et état vide. | `StatsCurvePlot` | Reçoit les points de `StatsLib` via `set_curve()` ; le tracé reste dans le nœud `%Plot`. |
+| `Statistiques/StatsCurvePlot.gd` | Nœud `Control` dédié au dessin de la courbe (trois séries). | — | Paramètres visuels exportés (couleurs, épaisseur, grille, marges) éditables dans l'inspecteur. |
+| `Statistiques/StatsWordRow.gd` | Template de ligne de mot avec point de maîtrise, détail, barre et score. | `KnowledgeDot` | Expose `setup()` ; aucun chemin de nœud interne utilisé depuis la page. |
 
 ### Paramètres et licences
 
