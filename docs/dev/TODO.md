@@ -1,6 +1,6 @@
 # TODO — NaLang
 
-> Dernière mise à jour : 2026-12-04
+> Dernière mise à jour : 2026-12-19
 >
 > Ce document sert de feuille de route technique. Les cases `[x]` correspondent à ce qui a
 > déjà été corrigé ; les sections suivantes détaillent ce qu'il reste à faire, par priorité.
@@ -152,20 +152,20 @@ Principe : tout élément visuel répété ou structurant doit exister dans un `
 
 Inventaire des créations dynamiques actuelles à traiter :
 
-- [ ] `pages/menu_principal/FichesCustom/EditFiche.gd` — `_add_row()` construit à la main un `HBoxContainer`, deux `LineEdit` et un `Button`.
-      → Créer `Element_EditRow.tscn` + `Element_EditRow.gd` (ou réutiliser un template existant) avec `@export` / méthodes `setup(element_id, element, lang_src, lang_dst)` et signal `row_removed`. Déplacer aussi la connexion du bouton supprimer dans le template.
-- [ ] `pages/menu_principal/Exercices/ExerciceSession.gd` — `_build_choices()` crée des `Button.new()` pour les QCM.
-      → Créer `ChoiceButton.tscn` (bouton + marge/icône si besoin, variation de thème dédiée) instancié dans `_build_choices()`.
-- [ ] `pages/menu_principal/FichesCustom/EltFiche.gd` — `set_words_col()` utilise `Vide.new()` alors que `Vide.tscn` existe déjà.
-      → Instancier `Vide.tscn` (constante `PackedScene`) partout ; supprimer les créations directes de `Vide`.
-- [ ] `pages/menu_principal/NotionsImportantes/Cours.gd` — `_build_roadmap()` crée des `Label.new()` (titre d'unité, description, message "No roadmap") et des `MarginContainer.new()` pour envelopper chaque `ButtonFile`.
-      → Créer des templates de scène : `RoadmapUnitHeader.tscn` (titre + description), `RoadmapLessonRow.tscn` (marge + `ButtonFile` + `KnowledgeDot`), `RoadmapEmptyLabel.tscn` ou une scène `RoadmapEmpty.tscn`. Le code ne fait plus que remplir les textes et la maîtrise.
-- [ ] `pages/menu_principal/NotionsImportantes/Cours.gd` — `_add_parent_folder_button()` modifie directement `MarginContainer/HBoxContainer/TextureRect` et `%KnowledgeDot` sur un `ButtonFile`.
-      → Ajouter des méthodes publiques sur `ButtonFile` (`set_icon()`, `set_mastery_visible()`, `set_as_parent_folder()`) pour éviter les chemins de nœuds fragiles dans le code.
-- [ ] `pages/menu_principal/Parametres/MainSettings.gd` — les `OptionButton` sont remplis par code (`add_item`), et les textes sont réassignés dans `_refresh_texts()`.
-      → Définir les items et leurs clés de traduction dans `MainSettings.tscn` (ou dans un petit template de ligne de réglage `SettingRow.tscn`), et ne garder dans le code que la synchronisation avec l'état courant.
-- [ ] `pages/menu_principal/Quiz/PrepareQuiz.gd` — les boutons de fiches sélectionnées réutilisent déjà `BoutonAjoutFicheQuiz.tscn`, mais les options (`OptSens`, `OptNbQts`, `OptType`) sont remplies/renommées par code.
-      → Déclarer les items dans `PrepareQuiz.tscn` et ne mettre à jour que les libellés dynamiques (`tr(...)`, langues courantes).
+- [x] `pages/menu_principal/FichesCustom/EditFiche.gd` — `_add_row()` construit à la main un `HBoxContainer`, deux `LineEdit` et un `Button`.
+      → Réalisé : `EltEditRow.tscn` + `elt_edit_row.gd` (`class_name EditFicheRow`) avec `create()` / `setup()` / `refresh()` / `commit()` et signal `remove_requested` ; `EditFiche.gd` ne manipule plus les nœuds internes des lignes.
+- [x] `pages/menu_principal/Exercices/ExerciceSession.gd` — `_build_choices()` crée des `Button.new()` pour les QCM.
+      → Réalisé : `ChoiceButton.tscn` instancié via `CHOICE_BUTTON_SCENE` dans `_build_choices()`.
+- [x] `pages/menu_principal/FichesCustom/EltFiche.gd` — `set_words_col()` utilise `Vide.new()` alors que `Vide.tscn` existe déjà.
+      → Réalisé : constante `VIDE_SCENE` (`PackedScene`) et instanciation de `Vide.tscn` pour les deux espaceurs ; plus aucune création directe de `Vide`.
+- [x] `pages/menu_principal/NotionsImportantes/Cours.gd` — `_build_roadmap()` crée des `Label.new()` (titre d'unité, description, message "No roadmap") et des `MarginContainer.new()` pour envelopper chaque `ButtonFile`.
+      → Réalisé : `RoadmapEmpty.tscn`, `RoadmapUnitHeader.tscn` + `RoadmapUnitHeader.gd`, `RoadmapLessonRow.tscn` + `RoadmapLessonRow.gd` ; `_build_roadmap()` ne crée plus de `Label` ni de `MarginContainer` en code.
+- [x] `pages/menu_principal/NotionsImportantes/Cours.gd` — `_add_parent_folder_button()` modifie directement `MarginContainer/HBoxContainer/TextureRect` et `%KnowledgeDot` sur un `ButtonFile`.
+      → Réalisé : `ButtonFile.gd` expose `set_icon()`, `set_mastery_visible()` et `set_as_parent_folder()` ; `TextureRect` est un nœud unique (`%TextureRect`) et `Cours.gd` n'utilise plus de chemin de nœud interne.
+- [x] `pages/menu_principal/Parametres/MainSettings.gd` — les `OptionButton` sont remplis par code (`add_item`), et les textes sont réassignés dans `_refresh_texts()`.
+      → Réalisé : les items de `OptUiLocale` et `OptTheme` et leurs clés de traduction sont déclarés dans `MainSettings.tscn` ; le script capture les clés, applique `tr()` et ne fait plus que synchroniser la sélection avec l'état courant.
+- [x] `pages/menu_principal/Quiz/PrepareQuiz.gd` — les boutons de fiches sélectionnées utilisent déjà `BoutonAjoutFicheQuiz.tscn`, mais les options (`OptSens`, `OptNbQts`, `OptType`) sont remplies/renommées par code.
+      → Réalisé : les items sont déclarés dans `PrepareQuiz.tscn` ; le script ne met à jour que les traductions des clés et les libellés dynamiques des langues courantes (`src -> dst`, `dst -> src`).
 - [ ] `pages/menu_principal/Discussions/ListeDiscussions.gd` — utilise déjà `Bt_Discussion.tscn` (à vérifier) ; supprimer les chemins codés en dur (`DATA_PATH`) au profit de `Lib.get_discussions()`.
 - [ ] `pages/menu_principal/FichesCustom/ListeFiches.gd` — utilise déjà `Bt_Fiche.tscn` ; vérifier qu'aucun style/label n'est construit à la main.
 - [ ] `Global.translate_ui()` / `_translate_node()` — ne crée pas de nœuds, mais impose un traitement récursif des textes. À terme, préférer les clés `tr()` dans les scènes et scripts plutôt qu'une traduction par réécriture des textes déjà affichés.

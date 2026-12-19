@@ -16,14 +16,7 @@ func _ready() -> void:
 	for sf in Global.quiz_selected_fiches:
 		ajout_fiche_selection(sf)
 	#
-	%OptSens.set_item_text(0, Global.current_lang_src + " -> " + Global.current_lang_dst);
-	%OptSens.set_item_text(1, Global.current_lang_dst + " -> " + Global.current_lang_src);
-	%OptSens.set_item_text(2, tr("both directions"));
-	%OptNbQts.set_item_text(0, tr("5 questions"));
-	%OptNbQts.set_item_text(1, tr("10 questions"));
-	%OptNbQts.set_item_text(2, tr("20 questions"));
-	%OptType.set_item_text(0, tr("cards"));
-	%OptType.set_item_text(1, tr("write the text"));
+	_refresh_option_texts();
 	#
 	%OptSens.select(Global.quiz_sens);
 	%OptType.select(Global.quiz_type);
@@ -44,6 +37,19 @@ func _ready() -> void:
 		%HintLabel.text = tr("Questions are weighted toward words you know less. Perfect answers earn a mastery bonus.");
 
 #
+func _refresh_option_texts() -> void:
+	_translate_option_items(%OptNbQts);
+	_translate_option_items(%OptType);
+	%OptSens.set_item_text(0, Global.current_lang_src + " -> " + Global.current_lang_dst);
+	%OptSens.set_item_text(1, Global.current_lang_dst + " -> " + Global.current_lang_src);
+	%OptSens.set_item_text(2, tr("both directions"));
+
+
+func _translate_option_items(option: OptionButton) -> void:
+	for i in range(option.item_count):
+		option.set_item_text(i, tr(option.get_item_text(i)));
+
+
 func _on_bt_retour_pressed() -> void:
 	get_tree().change_scene_to_file("res://pages/menu_principal/MainMenu.tscn");
 

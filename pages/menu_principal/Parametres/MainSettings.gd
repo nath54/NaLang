@@ -1,26 +1,20 @@
 extends Control
 
 const UI_LOCALES: Array[String] = ["fr", "en", "cn", "jp", "es", "de", "kr"];
-const UI_LOCALE_LABELS: Array[String] = [
-	"Français",
-	"English",
-	"中文（普通话）",
-	"日本語",
-	"Español",
-	"Deutsch",
-	"한국어",
-];
 const THEME_NAMES: Array[String] = ["light", "dark"];
-const THEME_LABELS: Array[String] = ["Light", "Dark"];
 const PRIVACY_URL: String = "https://nath54.github.io/NaLang/privacy.html";
 
 var _pending_import_path: String = "";
+var _ui_locale_item_keys: Array[String] = [];
+var _theme_item_keys: Array[String] = [];
 
 
 func _ready() -> void:
+	_capture_option_keys(%OptUiLocale, _ui_locale_item_keys);
+	_capture_option_keys(%OptTheme, _theme_item_keys);
 	_refresh_texts();
-	_populate_ui_locales();
-	_populate_themes();
+	_sync_ui_locale();
+	_sync_theme();
 	%OptUiLocale.item_selected.connect(_on_ui_locale_selected);
 	%OptTheme.item_selected.connect(_on_theme_selected);
 	%ConfirmReset.confirmed.connect(_on_confirm_reset_confirmed);
@@ -30,21 +24,20 @@ func _ready() -> void:
 	_update_status("");
 
 
-func _populate_ui_locales() -> void:
-	%OptUiLocale.clear();
-	for i in range(UI_LOCALES.size()):
-		%OptUiLocale.add_item(UI_LOCALE_LABELS[i], i);
+func _capture_option_keys(option: OptionButton, target: Array[String]) -> void:
+	target.clear();
+	for i in range(option.item_count):
+		target.append(option.get_item_text(i));
+
+
+func _sync_ui_locale() -> void:
 	var index: int = UI_LOCALES.find(Global.ui_locale);
 	if index < 0:
 		index = 0;
 	%OptUiLocale.select(index);
 
 
-func _populate_themes() -> void:
-	%OptTheme.clear();
-	for i in range(THEME_NAMES.size()):
-		%OptTheme.add_item(THEME_LABELS[i], i);
-	_refresh_theme_labels();
+func _sync_theme() -> void:
 	var index: int = THEME_NAMES.find(Global.ui_theme);
 	if index < 0:
 		index = 0;
@@ -52,6 +45,7 @@ func _populate_themes() -> void:
 
 
 func _refresh_texts() -> void:
+	_refresh_option_texts();
 	%Titre.text = tr("Settings");
 	%BackLabel.text = tr("Back");
 	%SaveLabel.text = tr("Save");
@@ -76,9 +70,14 @@ func _refresh_texts() -> void:
 	%ImportDialog.title = tr("Import data");
 
 
-func _refresh_theme_labels() -> void:
-	for i in range(THEME_NAMES.size()):
-		%OptTheme.set_item_text(i, tr(THEME_LABELS[i]));
+func _refresh_option_texts() -> void:
+	_apply_option_texts(%OptUiLocale, _ui_locale_item_keys);
+	_apply_option_texts(%OptTheme, _theme_item_keys);
+
+
+func _apply_option_texts(option: OptionButton, keys: Array[String]) -> void:
+	for i in range(mini(option.item_count, keys.size())):
+		option.set_item_text(i, tr(keys[i]));
 
 
 func _update_status(message: String, is_error: bool = false) -> void:
@@ -95,7 +94,6 @@ func _on_ui_locale_selected(index: int) -> void:
 	var locale: String = UI_LOCALES[index];
 	if SettingsLib.set_app_lang(locale):
 		_refresh_texts();
-		_refresh_theme_labels();
 		_update_status(tr("Application language updated."));
 	else:
 		_update_status(tr("Could not change the application language."), true);

@@ -454,8 +454,7 @@ func _add_parent_folder_button() -> void:
 	bt.content_return_on_pressed = "";
 	bt.set_display_text(tr("Parent folder"));
 	bt.set_status("");
-	bt.get_node("MarginContainer/HBoxContainer/TextureRect").texture = UP_ICON;
-	bt.get_node("%KnowledgeDot").visible = false;
+	bt.set_as_parent_folder(UP_ICON);
 	bt.bt_pressed.connect(_on_parent_folder_pressed);
 	%Directories_Files_Listing.add_child(bt);
 
