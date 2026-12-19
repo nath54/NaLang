@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[node name="RoadmapEmpty" type="Label"]
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+text = "No roadmap for this language pair."

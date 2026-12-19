@@ -10,6 +10,7 @@ class_name EltFiche
 var readonly: bool = false;
 
 var mot_node = preload("res://pages/menu_principal/FichesCustom/Mot.tscn");
+const VIDE_SCENE: PackedScene = preload("res://pages/menu_principal/FichesCustom/Vide.tscn");
 
 @onready var _mastery_dot: KnowledgeDot = %KnowledgeDot;
 
@@ -35,12 +36,12 @@ func set_words_col(col: VBoxContainer, word_list: Array) -> void:
 	for c in col.get_children():
 		c.queue_free();
 	# Colone
-	col.add_child(Vide.new());
+	col.add_child(VIDE_SCENE.instantiate());
 	for w in word_list:
 		var mot: Mot = mot_node.instantiate();
 		mot.mot = w;
 		col.add_child(mot);
-	col.add_child(Vide.new());
+	col.add_child(VIDE_SCENE.instantiate());
 
 
 func _on_col_1_ready() -> void:

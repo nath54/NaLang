@@ -2,6 +2,15 @@ extends Control
 
 const BT_FILE_SCENE: PackedScene = preload("res://pages/menu_principal/NotionsImportantes/ButtonFile.tscn");
 const BT_DIR_SCENE: PackedScene = preload("res://pages/menu_principal/NotionsImportantes/ButtonDirectory.tscn");
+const ROADMAP_EMPTY_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/NotionsImportantes/RoadmapEmpty.tscn"
+);
+const ROADMAP_UNIT_HEADER_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/NotionsImportantes/RoadmapUnitHeader.tscn"
+);
+const ROADMAP_LESSON_ROW_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/NotionsImportantes/RoadmapLessonRow.tscn"
+);
 const UP_ICON: Texture2D = preload("res://res/icons/up.svg");
 
 const MODE_EXPLORER: String = "explorer";
@@ -269,9 +278,8 @@ func _build_roadmap() -> void:
 	#
 	# If there are no parcours for this language pair, indicate it and stop here
 	if curriculum.is_empty():
-		var no_roadmap: Label = Label.new();
+		var no_roadmap: Label = ROADMAP_EMPTY_SCENE.instantiate();
 		no_roadmap.text = tr("No roadmap for this language pair.");
-		no_roadmap.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER;
 		%Roadmap_Container.add_child(no_roadmap);
 		return;
 	#
@@ -285,19 +293,12 @@ func _build_roadmap() -> void:
 		if typeof(raw_unit) != TYPE_DICTIONARY:
 			continue;
 		var unit: Dictionary = raw_unit;
-		var unit_title: Label = Label.new();
-		unit_title.text = str(unit.get("title", ""));
-		unit_title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART;
-		unit_title.add_theme_font_size_override("font_size", 22);
-		%Roadmap_Container.add_child(unit_title);
-		#
-		var description: String = str(unit.get("description", ""));
-		if not description.is_empty():
-			var unit_description: Label = Label.new();
-			unit_description.text = description;
-			unit_description.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART;
-			unit_description.add_theme_color_override("font_color", Color(0.35, 0.35, 0.35, 1));
-			%Roadmap_Container.add_child(unit_description);
+		var header: RoadmapUnitHeader = ROADMAP_UNIT_HEADER_SCENE.instantiate();
+		header.setup(
+			str(unit.get("title", "")),
+			str(unit.get("description", ""))
+		);
+		%Roadmap_Container.add_child(header);
 		#
 		var lessons: Variant = unit.get("lessons", []);
 		if typeof(lessons) != TYPE_ARRAY:
@@ -307,33 +308,23 @@ func _build_roadmap() -> void:
 				continue;
 			var lesson: Dictionary = raw_lesson;
 			var mastery: Dictionary = _lesson_mastery(lesson);
-			#
-			var bt: ButtonFile = BT_FILE_SCENE.instantiate();
 			var course: String = str(lesson.get("course", ""));
 			var course_path: String = "res://data/cours/%s_%s/%s" % [
 				Global.current_lang_src,
 				Global.current_lang_dst,
 				course
 			];
-			bt.content_return_on_pressed = course_path;
-			bt.set_display_text(str(lesson.get("title", course)));
-			bt.set_mastery(
-				float(mastery.get("score", 0.0)),
-				bool(mastery.get("has_data", false)),
-				float(mastery.get("coverage", 0.0)),
-				_mastery_detail(mastery)
+			var row: RoadmapLessonRow = ROADMAP_LESSON_ROW_SCENE.instantiate();
+			row.setup(
+				course_path,
+				str(lesson.get("title", course)),
+				mastery,
+				_roadmap_status_text(mastery),
+				_mastery_detail(mastery),
+				_lesson_tooltip(mastery)
 			);
-			bt.set_status(_roadmap_status_text(mastery));
-			bt.disabled = false;
-			bt.bt_pressed.connect(_on_roadmap_file_pressed);
-			bt.tooltip_text = _lesson_tooltip(mastery);
-			#
-			var margin_bt: MarginContainer = MarginContainer.new();
-			margin_bt.add_child(bt);
-			margin_bt.add_theme_constant_override("margin_left", 15);
-			margin_bt.add_theme_constant_override("margin_right", 25);
-			margin_bt.add_theme_constant_override("margin_top", 2);
-			%Roadmap_Container.add_child(margin_bt);
+			row.lesson_pressed.connect(_on_roadmap_file_pressed);
+			%Roadmap_Container.add_child(row);
 
 func _lesson_tooltip(mastery: Dictionary) -> String:
 	var threshold_pct: int = int(round(_green_threshold() * 100.0));
