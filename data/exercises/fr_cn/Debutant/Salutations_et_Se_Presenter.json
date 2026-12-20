@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_cn_debutant_salutations",
+	"src": "fr",
+	"dst": "cn",
+	"title": "Salutations et se présenter — exercices",
+	"subtopics": [
+		{
+			"id": "salutations",
+			"title": "Salutations",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dire « bonjour » ?",
+					"choices": [
+						"你好",
+						"谢谢",
+						"再见"
+					],
+					"answer": 0,
+					"explanation": "你好 = bonjour.",
+					"id": "l_cn_debutant_salutations_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Merci = ___.",
+					"translation": "Merci = 谢谢.",
+					"answer": [
+						"谢谢"
+					],
+					"explanation": "谢谢 = merci.",
+					"id": "l_cn_debutant_salutations_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Au revoir = ___.",
+					"translation": "Au revoir = 再见.",
+					"answer": [
+						"再见"
+					],
+					"explanation": "再见 = au revoir.",
+					"id": "l_cn_debutant_salutations_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : désolé.",
+					"answer": [
+						"对不起"
+					],
+					"explanation": "对不起 = désolé.",
+					"id": "l_cn_debutant_salutations_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "presentation",
+			"title": "Se présenter",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment demander son nom ?",
+					"choices": [
+						"你叫什么名字？",
+						"你多大？",
+						"你去哪儿？"
+					],
+					"answer": 0,
+					"explanation": "你叫什么名字？ = comment tu t'appelles ?",
+					"id": "l_cn_debutant_salutations_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je m'appelle Anna. = 我___安娜。",
+					"translation": "Je m'appelle Anna. = 我叫安娜。",
+					"answer": [
+						"叫"
+					],
+					"explanation": "我叫... = je m'appelle...",
+					"id": "l_cn_debutant_salutations_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Enchanté(e). = 很___认识你。",
+					"translation": "Enchanté(e). = 很高兴认识你。",
+					"answer": [
+						"高兴"
+					],
+					"explanation": "很高兴认识你 = enchanté(e).",
+					"id": "l_cn_debutant_salutations_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je suis français(e).",
+					"answer": [
+						"我是法国人"
+					],
+					"explanation": "我是法国人 = je suis français(e).",
+					"id": "l_cn_debutant_salutations_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "politesse",
+			"title": "Politesse",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dire « excusez-moi / s'il vous plaît » ?",
+					"choices": [
+						"请问",
+						"谢谢",
+						"再见"
+					],
+					"answer": 0,
+					"explanation": "请问 = excusez-moi / puis-je demander.",
+					"id": "l_cn_debutant_salutations_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "S'il vous plaît = ___.",
+					"translation": "S'il vous plaît = 请.",
+					"answer": [
+						"请"
+					],
+					"explanation": "请 = s'il vous plaît.",
+					"id": "l_cn_debutant_salutations_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "De rien = ___.",
+					"translation": "De rien = 不客气.",
+					"answer": [
+						"不客气"
+					],
+					"explanation": "不客气 = de rien.",
+					"id": "l_cn_debutant_salutations_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Comment vas-tu ?",
+					"answer": [
+						"你好吗？"
+					],
+					"explanation": "你好吗？ = comment vas-tu ?",
+					"id": "l_cn_debutant_salutations_s03_ex04"
+				}
+			]
+		}
+	]
+}

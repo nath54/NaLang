@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_cn_debutant_phrases_questions",
+	"src": "fr",
+	"dst": "cn",
+	"title": "Phrases simples et questions — exercices",
+	"subtopics": [
+		{
+			"id": "affirmatif",
+			"title": "Phrases affirmatives",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « Je mange une pomme » ?",
+					"choices": [
+						"我吃苹果。",
+						"苹果吃我。",
+						"吃我苹果。"
+					],
+					"answer": 0,
+					"explanation": "Ordre chinois : sujet + verbe + objet.",
+					"id": "l_cn_debutant_phrases_questions_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je vais à l'école. = 我___学校。",
+					"translation": "Je vais à l'école. = 我去学校。",
+					"answer": [
+						"去"
+					],
+					"explanation": "去 = aller.",
+					"id": "l_cn_debutant_phrases_questions_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il lit un livre. = 他___书。",
+					"translation": "Il lit un livre. = 他看书。",
+					"answer": [
+						"看"
+					],
+					"explanation": "看书 = lire un livre.",
+					"id": "l_cn_debutant_phrases_questions_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : J'aime le café.",
+					"answer": [
+						"我喜欢咖啡"
+					],
+					"explanation": "我喜欢咖啡 = j'aime le café.",
+					"id": "l_cn_debutant_phrases_questions_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Négation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Je ne mange pas. = ___",
+					"choices": [
+						"我不吃。",
+						"不我吃。",
+						"我吃没。"
+					],
+					"answer": 0,
+					"explanation": "Négation avec 不 devant le verbe.",
+					"id": "l_cn_debutant_phrases_questions_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je n'ai pas de temps. = 我___时间。",
+					"translation": "Je n'ai pas de temps. = 我没有时间。",
+					"answer": [
+						"没有"
+					],
+					"explanation": "没有 = ne pas avoir.",
+					"id": "l_cn_debutant_phrases_questions_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il ne vient pas aujourd'hui. = 他今天___来。",
+					"translation": "Il ne vient pas aujourd'hui. = 他今天不来。",
+					"answer": [
+						"不"
+					],
+					"explanation": "不 = ne... pas.",
+					"id": "l_cn_debutant_phrases_questions_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je ne comprends pas.",
+					"answer": [
+						"我不明白"
+					],
+					"explanation": "我不明白 = je ne comprends pas.",
+					"id": "l_cn_debutant_phrases_questions_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "questions",
+			"title": "Questions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment demander « Où vas-tu ? »",
+					"choices": [
+						"你去哪儿？",
+						"你叫什么？",
+						"你喜欢什么？"
+					],
+					"answer": 0,
+					"explanation": "哪儿 = où.",
+					"id": "l_cn_debutant_phrases_questions_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Que fais-tu ? = 你___什么？",
+					"translation": "Que fais-tu ? = 你做什么？",
+					"answer": [
+						"做"
+					],
+					"explanation": "做什么 = faire quoi.",
+					"id": "l_cn_debutant_phrases_questions_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Quand viens-tu ? = 你___来？",
+					"translation": "Quand viens-tu ? = 你什么时候来？",
+					"answer": [
+						"什么时候"
+					],
+					"explanation": "什么时候 = quand.",
+					"id": "l_cn_debutant_phrases_questions_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Qui es-tu ?",
+					"answer": [
+						"你是谁？"
+					],
+					"explanation": "谁 = qui.",
+					"id": "l_cn_debutant_phrases_questions_s03_ex04"
+				}
+			]
+		}
+	]
+}

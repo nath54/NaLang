@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_cn_grammaire_particules_ma_ma",
+	"name": {
+		"fr": "La particule 吗",
+		"cn": "疑问助词 吗"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_grammaire_particules_ma_ma",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_grammaire_particules_ma_ma_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Aimes-tu le café ?"
+			],
+			"cn": [
+				"你喜欢咖啡吗？"
+			]
+		},
+		"l_cn_grammaire_particules_ma_ma_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Es-tu étudiant ?"
+			],
+			"cn": [
+				"你是学生吗？"
+			]
+		},
+		"l_cn_grammaire_particules_ma_ma_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Oui, je suis étudiant."
+			],
+			"cn": [
+				"是，我是学生。"
+			]
+		},
+		"l_cn_grammaire_particules_ma_ma_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Non, je ne suis pas étudiant."
+			],
+			"cn": [
+				"不是，我不是学生。"
+			]
+		},
+		"l_cn_grammaire_particules_ma_ma_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Peux-tu m'aider ?"
+			],
+			"cn": [
+				"你可以帮我吗？"
+			]
+		},
+		"l_cn_grammaire_particules_ma_ma_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Veux-tu manger quelque chose ?"
+			],
+			"cn": [
+				"你想吃什么吗？"
+			]
+		},
+		"l_cn_grammaire_particules_ma_ma_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tu aimes le café."
+			],
+			"cn": [
+				"你喜欢咖啡。"
+			]
+		},
+		"l_cn_grammaire_particules_ma_ma_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule interrogative"
+			],
+			"cn": [
+				"吗"
+			]
+		},
+		"l_cn_grammaire_particules_ma_ma_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quoi"
+			],
+			"cn": [
+				"什么"
+			]
+		},
+		"l_cn_grammaire_particules_ma_ma_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qui"
+			],
+			"cn": [
+				"谁"
+			]
+		},
+		"l_cn_grammaire_particules_ma_ma_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"où"
+			],
+			"cn": [
+				"哪儿"
+			]
+		},
+		"l_cn_grammaire_particules_ma_ma_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quand"
+			],
+			"cn": [
+				"什么时候"
+			]
+		}
+	}
+}

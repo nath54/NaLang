@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_cn_debutant_salutations",
+	"name": {
+		"fr": "Salutations et se présenter",
+		"cn": "问候和自我介绍"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_debutant_salutations",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_debutant_salutations_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonjour"
+			],
+			"cn": [
+				"你好"
+			]
+		},
+		"l_cn_debutant_salutations_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment vas-tu ?"
+			],
+			"cn": [
+				"你好吗？"
+			]
+		},
+		"l_cn_debutant_salutations_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"merci"
+			],
+			"cn": [
+				"谢谢"
+			]
+		},
+		"l_cn_debutant_salutations_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"au revoir"
+			],
+			"cn": [
+				"再见"
+			]
+		},
+		"l_cn_debutant_salutations_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment tu t'appelles ?"
+			],
+			"cn": [
+				"你叫什么名字？"
+			]
+		},
+		"l_cn_debutant_salutations_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je m'appelle Anna"
+			],
+			"cn": [
+				"我叫安娜。"
+			]
+		},
+		"l_cn_debutant_salutations_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis français(e)"
+			],
+			"cn": [
+				"我是法国人。"
+			]
+		},
+		"l_cn_debutant_salutations_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"enchanté(e)"
+			],
+			"cn": [
+				"很高兴认识你。"
+			]
+		},
+		"l_cn_debutant_salutations_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"s'il vous plaît"
+			],
+			"cn": [
+				"请"
+			]
+		},
+		"l_cn_debutant_salutations_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"excusez-moi / puis-je demander"
+			],
+			"cn": [
+				"请问"
+			]
+		},
+		"l_cn_debutant_salutations_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"désolé"
+			],
+			"cn": [
+				"对不起"
+			]
+		},
+		"l_cn_debutant_salutations_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"de rien"
+			],
+			"cn": [
+				"不客气"
+			]
+		}
+	}
+}

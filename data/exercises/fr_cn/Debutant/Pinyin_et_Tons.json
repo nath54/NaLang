@@ -1,0 +1,152 @@
+{
+	"schema": 1,
+	"lesson": "l_cn_debutant_pinyin",
+	"src": "fr",
+	"dst": "cn",
+	"title": "Pinyin et tons — exercices",
+	"subtopics": [
+		{
+			"id": "tons",
+			"title": "Les tons",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Combien de tons compte le mandarin ?",
+					"choices": [
+						"4",
+						"3",
+						"5"
+					],
+					"answer": 0,
+					"explanation": "Le mandarin compte quatre tons principaux (plus le ton neutre).",
+					"id": "l_cn_debutant_pinyin_s01_ex01"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Quel ton est montant ?",
+					"choices": [
+						"le 2e ton",
+						"le 1er ton",
+						"le 4e ton"
+					],
+					"answer": 0,
+					"explanation": "Le 2e ton monte, comme dans má.",
+					"id": "l_cn_debutant_pinyin_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Le 1er ton est ___.",
+					"translation": "Le 1er ton est plat.",
+					"answer": [
+						"plat"
+					],
+					"explanation": "Le 1er ton est haut et plat.",
+					"id": "l_cn_debutant_pinyin_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Écrire le pinyin du 3e ton pour « bon » (hǎo).",
+					"answer": [
+						"hǎo"
+					],
+					"explanation": "Le 3e ton est descendant puis montant.",
+					"id": "l_cn_debutant_pinyin_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "initiales",
+			"title": "Initiales et finales",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment écrit-on le son « zh » dans « Chine » ?",
+					"choices": [
+						"zhōng",
+						"zōng",
+						"chōng"
+					],
+					"answer": 0,
+					"explanation": "中国 se transcrit zhōng guó.",
+					"id": "l_cn_debutant_pinyin_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« merci » se dit ___ (pinyin).",
+					"translation": "« merci » se dit xièxie.",
+					"answer": [
+						"xièxie"
+					],
+					"explanation": "谢谢 = xièxie.",
+					"id": "l_cn_debutant_pinyin_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« bonjour » se dit ___ (pinyin).",
+					"translation": "« bonjour » se dit nǐ hǎo.",
+					"answer": [
+						"nǐ hǎo"
+					],
+					"explanation": "你好 = nǐ hǎo.",
+					"id": "l_cn_debutant_pinyin_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Chine.",
+					"answer": [
+						"中国"
+					],
+					"explanation": "中国 = zhōng guó.",
+					"id": "l_cn_debutant_pinyin_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "exemples",
+			"title": "Mots d'exemple",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "« 我 » signifie ___",
+					"choices": [
+						"je / moi",
+						"tu",
+						"il"
+					],
+					"answer": 0,
+					"explanation": "我 = je / moi.",
+					"id": "l_cn_debutant_pinyin_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« 你 » signifie ___.",
+					"translation": "« 你 » signifie tu / toi.",
+					"answer": [
+						"tu / toi"
+					],
+					"explanation": "你 = tu / toi.",
+					"id": "l_cn_debutant_pinyin_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« 水 » signifie ___.",
+					"translation": "« 水 » signifie eau.",
+					"answer": [
+						"eau"
+					],
+					"explanation": "水 = eau.",
+					"id": "l_cn_debutant_pinyin_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : feu.",
+					"answer": [
+						"火"
+					],
+					"explanation": "火 = feu.",
+					"id": "l_cn_debutant_pinyin_s03_ex04"
+				}
+			]
+		}
+	]
+}

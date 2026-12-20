@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_cn_grammaire_structure_de_base_phrases_simples",
+	"name": {
+		"fr": "Phrases simples",
+		"cn": "简单句"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_grammaire_structure_de_base_phrases_simples",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_grammaire_structure_de_base_phrases_simples_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a une jolie maison."
+			],
+			"cn": [
+				"她有一个漂亮的家。"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_phrases_simples_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Aimes-tu manger du riz ?"
+			],
+			"cn": [
+				"你喜欢吃米饭吗？"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_phrases_simples_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Que fait-il ?"
+			],
+			"cn": [
+				"他在做什么？"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_phrases_simples_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Allons-y."
+			],
+			"cn": [
+				"我们走吧。"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_phrases_simples_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'aime boire du thé."
+			],
+			"cn": [
+				"我喜欢喝茶。"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_phrases_simples_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais à l'école."
+			],
+			"cn": [
+				"我去学校。"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_phrases_simples_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il lit un livre."
+			],
+			"cn": [
+				"他看书。"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_phrases_simples_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne mange pas."
+			],
+			"cn": [
+				"我不吃。"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_phrases_simples_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Qui es-tu ?"
+			],
+			"cn": [
+				"你是谁？"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_phrases_simples_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Comment vas-tu ?"
+			],
+			"cn": [
+				"你好吗？"
+			]
+		}
+	}
+}

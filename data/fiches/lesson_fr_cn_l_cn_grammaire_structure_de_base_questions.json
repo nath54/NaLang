@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_cn_grammaire_structure_de_base_questions",
+	"name": {
+		"fr": "Les questions",
+		"cn": "疑问句"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_grammaire_structure_de_base_questions",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_grammaire_structure_de_base_questions_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Y vas-tu ?"
+			],
+			"cn": [
+				"你去不去？"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_questions_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Comment tu t'appelles ?"
+			],
+			"cn": [
+				"你叫什么名字？"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_questions_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Où est-il allé ?"
+			],
+			"cn": [
+				"他去哪儿了？"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_questions_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Veux-tu des pommes ou des bananes ?"
+			],
+			"cn": [
+				"你要苹果还是香蕉？"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_questions_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ne le vois-tu pas ?"
+			],
+			"cn": [
+				"你看不到吗？"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_questions_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Es-tu étudiant ?"
+			],
+			"cn": [
+				"你是学生吗？"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_questions_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Aime-t-il la cuisine chinoise ?"
+			],
+			"cn": [
+				"他喜欢中国菜吗？"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_questions_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Es-tu étudiant ? (variante)"
+			],
+			"cn": [
+				"你是不是学生？"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_questions_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quoi, quel"
+			],
+			"cn": [
+				"什么"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_questions_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qui"
+			],
+			"cn": [
+				"谁"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_questions_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quel, où"
+			],
+			"cn": [
+				"哪"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_questions_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quand"
+			],
+			"cn": [
+				"什么时候"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_questions_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pourquoi"
+			],
+			"cn": [
+				"为什么"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_questions_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment"
+			],
+			"cn": [
+				"怎么"
+			]
+		}
+	}
+}

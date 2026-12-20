@@ -4,6 +4,71 @@
 	"dst": "cn",
 	"units": [
 		{
+			"id": "u0_debutant",
+			"title": "Débutant — les vraies bases",
+			"description": "Pinyin et tons, salutations, pronoms et verbes essentiels, nombres, phrases simples, particules et classificateurs.",
+			"lessons": [
+				{
+					"id": "l_cn_debutant_pinyin",
+					"title": "Pinyin et tons",
+					"course": "Debutant/Pinyin_et_Tons.txt",
+					"exercises": "Debutant/Pinyin_et_Tons.json",
+					"prerequisites": [],
+					"sheet": "lesson_fr_cn_l_cn_debutant_pinyin.json"
+				},
+				{
+					"id": "l_cn_debutant_salutations",
+					"title": "Salutations et se présenter",
+					"course": "Debutant/Salutations_et_Se_Presenter.txt",
+					"exercises": "Debutant/Salutations_et_Se_Presenter.json",
+					"prerequisites": [
+						"l_cn_debutant_pinyin"
+					],
+					"sheet": "lesson_fr_cn_l_cn_debutant_salutations.json"
+				},
+				{
+					"id": "l_cn_debutant_pronoms_verbes",
+					"title": "Pronoms et verbes essentiels",
+					"course": "Debutant/Pronoms_et_Verbes_Essentiels.txt",
+					"exercises": "Debutant/Pronoms_et_Verbes_Essentiels.json",
+					"prerequisites": [
+						"l_cn_debutant_salutations"
+					],
+					"sheet": "lesson_fr_cn_l_cn_debutant_pronoms_verbes.json"
+				},
+				{
+					"id": "l_cn_debutant_nombres",
+					"title": "Nombres et âge",
+					"course": "Debutant/Nombres_et_Age.txt",
+					"exercises": "Debutant/Nombres_et_Age.json",
+					"prerequisites": [
+						"l_cn_debutant_pronoms_verbes"
+					],
+					"sheet": "lesson_fr_cn_l_cn_debutant_nombres.json"
+				},
+				{
+					"id": "l_cn_debutant_phrases_questions",
+					"title": "Phrases simples et questions",
+					"course": "Debutant/Phrases_Simples_et_Questions.txt",
+					"exercises": "Debutant/Phrases_Simples_et_Questions.json",
+					"prerequisites": [
+						"l_cn_debutant_nombres"
+					],
+					"sheet": "lesson_fr_cn_l_cn_debutant_phrases_questions.json"
+				},
+				{
+					"id": "l_cn_debutant_particules_classificateurs",
+					"title": "Particules et classificateurs",
+					"course": "Debutant/Particules_et_Classificateurs.txt",
+					"exercises": "Debutant/Particules_et_Classificateurs.json",
+					"prerequisites": [
+						"l_cn_debutant_phrases_questions"
+					],
+					"sheet": "lesson_fr_cn_l_cn_debutant_particules_classificateurs.json"
+				}
+			]
+		},
+		{
 			"id": "u1_caracteres",
 			"title": "Caractères chinois",
 			"description": "Traits, radicaux, bases et niveaux HSK.",
@@ -13,7 +78,10 @@
 					"title": "Ordre des Traits",
 					"course": "Caracteres/Bases/Ordre_des_Traits.txt",
 					"exercises": "Caracteres/Bases/Ordre_des_Traits.json",
-					"prerequisites": []
+					"prerequisites": [
+						"l_cn_debutant_particules_classificateurs"
+					],
+					"sheet": "lesson_fr_cn_l_cn_caracteres_bases_ordre_des_traits.json"
 				},
 				{
 					"id": "l_cn_caracteres_bases_radicaux_communs",
@@ -22,7 +90,8 @@
 					"exercises": "Caracteres/Bases/Radicaux_Communs.json",
 					"prerequisites": [
 						"l_cn_caracteres_bases_ordre_des_traits"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_caracteres_bases_radicaux_communs.json"
 				},
 				{
 					"id": "l_cn_caracteres_bases_traits_fondamentaux",
@@ -49,7 +118,8 @@
 					"exercises": "Caracteres/Niveaux/HSK2.json",
 					"prerequisites": [
 						"l_cn_caracteres_niveaux_hsk1"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk2.json"
 				},
 				{
 					"id": "l_cn_caracteres_niveaux_hsk3",
@@ -58,7 +128,8 @@
 					"exercises": "Caracteres/Niveaux/HSK3.json",
 					"prerequisites": [
 						"l_cn_caracteres_niveaux_hsk2"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk3.json"
 				},
 				{
 					"id": "l_cn_caracteres_niveaux_hsk4",
@@ -76,7 +147,8 @@
 					"exercises": "Caracteres/Niveaux/HSK5.json",
 					"prerequisites": [
 						"l_cn_caracteres_niveaux_hsk4"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk5.json"
 				},
 				{
 					"id": "l_cn_caracteres_niveaux_hsk6",
@@ -101,7 +173,8 @@
 					"exercises": "Prononciation/Pinyin/Finales.json",
 					"prerequisites": [
 						"l_cn_caracteres_niveaux_hsk6"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_prononciation_pinyin_finales.json"
 				},
 				{
 					"id": "l_cn_prononciation_pinyin_initiales",
@@ -110,7 +183,8 @@
 					"exercises": "Prononciation/Pinyin/Initiales.json",
 					"prerequisites": [
 						"l_cn_prononciation_pinyin_finales"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_prononciation_pinyin_initiales.json"
 				},
 				{
 					"id": "l_cn_prononciation_pinyin_tons",
@@ -119,7 +193,8 @@
 					"exercises": "Prononciation/Pinyin/Tons.json",
 					"prerequisites": [
 						"l_cn_prononciation_pinyin_initiales"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_prononciation_pinyin_tons.json"
 				},
 				{
 					"id": "l_cn_prononciation_sons_specifiques_consonnes_aspirees",
@@ -128,7 +203,8 @@
 					"exercises": "Prononciation/Sons_Specifiques/Consonnes_Aspirees.json",
 					"prerequisites": [
 						"l_cn_prononciation_pinyin_tons"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_prononciation_sons_specifiques_consonnes_aspirees.json"
 				},
 				{
 					"id": "l_cn_prononciation_sons_specifiques_sons_difficiles",
@@ -137,7 +213,8 @@
 					"exercises": "Prononciation/Sons_Specifiques/Sons_Difficiles.json",
 					"prerequisites": [
 						"l_cn_prononciation_sons_specifiques_consonnes_aspirees"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_prononciation_sons_specifiques_sons_difficiles.json"
 				}
 			]
 		},
@@ -162,7 +239,8 @@
 					"exercises": "Grammaire/Particules/De_de.json",
 					"prerequisites": [
 						"l_cn_grammaire_particules_ba_ba"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_grammaire_particules_de_de.json"
 				},
 				{
 					"id": "l_cn_grammaire_particules_le_le",
@@ -171,7 +249,8 @@
 					"exercises": "Grammaire/Particules/Le_le.json",
 					"prerequisites": [
 						"l_cn_grammaire_particules_de_de"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_grammaire_particules_le_le.json"
 				},
 				{
 					"id": "l_cn_grammaire_particules_ma_ma",
@@ -180,7 +259,8 @@
 					"exercises": "Grammaire/Particules/Ma_ma.json",
 					"prerequisites": [
 						"l_cn_grammaire_particules_le_le"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_grammaire_particules_ma_ma.json"
 				},
 				{
 					"id": "l_cn_grammaire_structure_de_base_ordre_des_mots",
@@ -189,7 +269,8 @@
 					"exercises": "Grammaire/Structure_de_Base/Ordre_des_Mots.json",
 					"prerequisites": [
 						"l_cn_grammaire_particules_ma_ma"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_grammaire_structure_de_base_ordre_des_mots.json"
 				},
 				{
 					"id": "l_cn_grammaire_structure_de_base_phrases_simples",
@@ -198,7 +279,8 @@
 					"exercises": "Grammaire/Structure_de_Base/Phrases_Simples.json",
 					"prerequisites": [
 						"l_cn_grammaire_structure_de_base_ordre_des_mots"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_grammaire_structure_de_base_phrases_simples.json"
 				},
 				{
 					"id": "l_cn_grammaire_structure_de_base_questions",
@@ -207,7 +289,8 @@
 					"exercises": "Grammaire/Structure_de_Base/Questions.json",
 					"prerequisites": [
 						"l_cn_grammaire_structure_de_base_phrases_simples"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_grammaire_structure_de_base_questions.json"
 				},
 				{
 					"id": "l_cn_grammaire_structures_avancees_comparaisons",

@@ -1,0 +1,214 @@
+{
+	"schema": 2,
+	"id": "l_cn_debutant_nombres",
+	"name": {
+		"fr": "Nombres et âge",
+		"cn": "数字和年龄"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_debutant_nombres",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_debutant_nombres_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"zéro"
+			],
+			"cn": [
+				"零"
+			]
+		},
+		"l_cn_debutant_nombres_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un"
+			],
+			"cn": [
+				"一"
+			]
+		},
+		"l_cn_debutant_nombres_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux"
+			],
+			"cn": [
+				"二"
+			]
+		},
+		"l_cn_debutant_nombres_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trois"
+			],
+			"cn": [
+				"三"
+			]
+		},
+		"l_cn_debutant_nombres_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quatre"
+			],
+			"cn": [
+				"四"
+			]
+		},
+		"l_cn_debutant_nombres_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cinq"
+			],
+			"cn": [
+				"五"
+			]
+		},
+		"l_cn_debutant_nombres_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"six"
+			],
+			"cn": [
+				"六"
+			]
+		},
+		"l_cn_debutant_nombres_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sept"
+			],
+			"cn": [
+				"七"
+			]
+		},
+		"l_cn_debutant_nombres_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"huit"
+			],
+			"cn": [
+				"八"
+			]
+		},
+		"l_cn_debutant_nombres_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"neuf"
+			],
+			"cn": [
+				"九"
+			]
+		},
+		"l_cn_debutant_nombres_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dix"
+			],
+			"cn": [
+				"十"
+			]
+		},
+		"l_cn_debutant_nombres_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"onze"
+			],
+			"cn": [
+				"十一"
+			]
+		},
+		"l_cn_debutant_nombres_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vingt"
+			],
+			"cn": [
+				"二十"
+			]
+		},
+		"l_cn_debutant_nombres_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trente-cinq"
+			],
+			"cn": [
+				"三十五"
+			]
+		},
+		"l_cn_debutant_nombres_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cent"
+			],
+			"cn": [
+				"一百"
+			]
+		},
+		"l_cn_debutant_nombres_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quel âge as-tu ?"
+			],
+			"cn": [
+				"你多大？"
+			]
+		},
+		"l_cn_debutant_nombres_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai vingt ans"
+			],
+			"cn": [
+				"我今年二十岁。"
+			]
+		},
+		"l_cn_debutant_nombres_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mon frère a huit ans"
+			],
+			"cn": [
+				"我哥哥今年八岁。"
+			]
+		}
+	}
+}

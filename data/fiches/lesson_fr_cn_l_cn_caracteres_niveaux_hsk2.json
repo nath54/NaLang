@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_cn_caracteres_niveaux_hsk2",
+	"name": {
+		"fr": "HSK2",
+		"cn": "HSK2 汉字"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_caracteres_niveaux_hsk2",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_caracteres_niveaux_hsk2_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"eau"
+			],
+			"cn": [
+				"水"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk2_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bois"
+			],
+			"cn": [
+				"木"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk2_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bouche"
+			],
+			"cn": [
+				"口"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk2_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cœur"
+			],
+			"cn": [
+				"心"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk2_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"larme"
+			],
+			"cn": [
+				"泪"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk2_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"structure verticale"
+			],
+			"cn": [
+				"上下结构"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk2_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"structure horizontale"
+			],
+			"cn": [
+				"左右结构"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk2_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"caractère simple"
+			],
+			"cn": [
+				"独体字"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk2_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aimer"
+			],
+			"cn": [
+				"喜欢"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk2_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"travailler"
+			],
+			"cn": [
+				"工作"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk2_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"temps"
+			],
+			"cn": [
+				"时间"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk2_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"manger"
+			],
+			"cn": [
+				"吃"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk2_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ami"
+			],
+			"cn": [
+				"朋友"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk2_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il mange une pomme."
+			],
+			"cn": [
+				"他吃苹果。"
+			]
+		}
+	}
+}

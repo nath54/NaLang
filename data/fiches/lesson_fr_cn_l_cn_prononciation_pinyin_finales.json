@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_cn_prononciation_pinyin_finales",
+	"name": {
+		"fr": "Finales pinyin",
+		"cn": "韵母"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_prononciation_pinyin_finales",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_prononciation_pinyin_finales_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comme dans « papa »"
+			],
+			"cn": [
+				"a"
+			]
+		},
+		"l_cn_prononciation_pinyin_finales_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comme dans « mot »"
+			],
+			"cn": [
+				"o"
+			]
+		},
+		"l_cn_prononciation_pinyin_finales_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comme dans « le » arrondi"
+			],
+			"cn": [
+				"e"
+			]
+		},
+		"l_cn_prononciation_pinyin_finales_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comme dans « si »"
+			],
+			"cn": [
+				"i"
+			]
+		},
+		"l_cn_prononciation_pinyin_finales_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pinyin u (son « ou »)"
+			],
+			"cn": [
+				"u"
+			]
+		},
+		"l_cn_prononciation_pinyin_finales_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"voyelle arrondie comme dans « müller »"
+			],
+			"cn": [
+				"ü"
+			]
+		},
+		"l_cn_prononciation_pinyin_finales_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comme dans « aïe »"
+			],
+			"cn": [
+				"ai"
+			]
+		},
+		"l_cn_prononciation_pinyin_finales_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comme dans « hey »"
+			],
+			"cn": [
+				"ei"
+			]
+		},
+		"l_cn_prononciation_pinyin_finales_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comme dans « août »"
+			],
+			"cn": [
+				"ao"
+			]
+		},
+		"l_cn_prononciation_pinyin_finales_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pinyin ou (diphtongue)"
+			],
+			"cn": [
+				"ou"
+			]
+		},
+		"l_cn_prononciation_pinyin_finales_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"combinaison de i et a"
+			],
+			"cn": [
+				"ia"
+			]
+		},
+		"l_cn_prononciation_pinyin_finales_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"combinaison de i et e"
+			],
+			"cn": [
+				"ie"
+			]
+		},
+		"l_cn_prononciation_pinyin_finales_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"elle / il (pinyin)"
+			],
+			"cn": [
+				"tā"
+			]
+		},
+		"l_cn_prononciation_pinyin_finales_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"merci (pinyin)"
+			],
+			"cn": [
+				"xièxie"
+			]
+		}
+	}
+}

@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_cn_debutant_pronoms_verbes",
+	"src": "fr",
+	"dst": "cn",
+	"title": "Pronoms et verbes essentiels — exercices",
+	"subtopics": [
+		{
+			"id": "pronoms",
+			"title": "Pronoms personnels",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel pronom signifie « nous » ?",
+					"choices": [
+						"我们",
+						"你们",
+						"他们"
+					],
+					"answer": 0,
+					"explanation": "我们 = nous.",
+					"id": "l_cn_debutant_pronoms_verbes_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« je / moi » = ___.",
+					"translation": "« je / moi » = 我.",
+					"answer": [
+						"我"
+					],
+					"explanation": "我 = je / moi.",
+					"id": "l_cn_debutant_pronoms_verbes_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« tu / toi » = ___.",
+					"translation": "« tu / toi » = 你.",
+					"answer": [
+						"你"
+					],
+					"explanation": "你 = tu / toi.",
+					"id": "l_cn_debutant_pronoms_verbes_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ils / eux.",
+					"answer": [
+						"他们"
+					],
+					"explanation": "他们 = ils / eux.",
+					"id": "l_cn_debutant_pronoms_verbes_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "verbes",
+			"title": "Verbes essentiels",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "« 吃 » signifie ___",
+					"choices": [
+						"manger",
+						"boire",
+						"aller"
+					],
+					"answer": 0,
+					"explanation": "吃 = manger.",
+					"id": "l_cn_debutant_pronoms_verbes_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je bois de l'eau. = 我___水。",
+					"translation": "Je bois de l'eau. = 我喝水。",
+					"answer": [
+						"喝"
+					],
+					"explanation": "喝 = boire.",
+					"id": "l_cn_debutant_pronoms_verbes_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je vais à l'école. = 我___学校。",
+					"translation": "Je vais à l'école. = 我去学校。",
+					"answer": [
+						"去"
+					],
+					"explanation": "去 = aller.",
+					"id": "l_cn_debutant_pronoms_verbes_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : aimer.",
+					"answer": [
+						"喜欢"
+					],
+					"explanation": "喜欢 = aimer.",
+					"id": "l_cn_debutant_pronoms_verbes_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "etre_avoir",
+			"title": "Être et avoir",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Je suis étudiant. = 我___学生。",
+					"choices": [
+						"是",
+						"有",
+						"在"
+					],
+					"answer": 0,
+					"explanation": "是 = être.",
+					"id": "l_cn_debutant_pronoms_verbes_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai un livre. = 我___一本书。",
+					"translation": "J'ai un livre. = 我有一本书。",
+					"answer": [
+						"有"
+					],
+					"explanation": "有 = avoir.",
+					"id": "l_cn_debutant_pronoms_verbes_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il est à la maison. = 他___家。",
+					"translation": "Il est à la maison. = 他在家。",
+					"answer": [
+						"在"
+					],
+					"explanation": "在 = être à / se trouver.",
+					"id": "l_cn_debutant_pronoms_verbes_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je m'appelle Anna.",
+					"answer": [
+						"我叫安娜"
+					],
+					"explanation": "我叫... = je m'appelle...",
+					"id": "l_cn_debutant_pronoms_verbes_s03_ex04"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_cn_prononciation_pinyin_initiales",
+	"name": {
+		"fr": "Initiales pinyin",
+		"cn": "声母"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_prononciation_pinyin_initiales",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_prononciation_pinyin_initiales_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je / moi"
+			],
+			"cn": [
+				"我"
+			]
+		},
+		"l_cn_prononciation_pinyin_initiales_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"maison"
+			],
+			"cn": [
+				"家"
+			]
+		},
+		"l_cn_prononciation_pinyin_initiales_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aller"
+			],
+			"cn": [
+				"去"
+			]
+		},
+		"l_cn_prononciation_pinyin_initiales_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"école"
+			],
+			"cn": [
+				"学校"
+			]
+		},
+		"l_cn_prononciation_pinyin_initiales_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"milieu"
+			],
+			"cn": [
+				"中"
+			]
+		},
+		"l_cn_prononciation_pinyin_initiales_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"manger"
+			],
+			"cn": [
+				"吃"
+			]
+		},
+		"l_cn_prononciation_pinyin_initiales_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"être"
+			],
+			"cn": [
+				"是"
+			]
+		},
+		"l_cn_prononciation_pinyin_initiales_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"personne"
+			],
+			"cn": [
+				"人"
+			]
+		},
+		"l_cn_prononciation_pinyin_initiales_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"papa"
+			],
+			"cn": [
+				"爸爸"
+			]
+		},
+		"l_cn_prononciation_pinyin_initiales_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"maman"
+			],
+			"cn": [
+				"妈妈"
+			]
+		},
+		"l_cn_prononciation_pinyin_initiales_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bon"
+			],
+			"cn": [
+				"好"
+			]
+		},
+		"l_cn_prononciation_pinyin_initiales_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"eau"
+			],
+			"cn": [
+				"水"
+			]
+		}
+	}
+}

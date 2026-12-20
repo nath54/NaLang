@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_cn_grammaire_structure_de_base_ordre_des_mots",
+	"name": {
+		"fr": "Ordre des mots",
+		"cn": "语序"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_grammaire_structure_de_base_ordre_des_mots",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_grammaire_structure_de_base_ordre_des_mots_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je mange."
+			],
+			"cn": [
+				"我吃饭。"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_ordre_des_mots_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je mangeais hier."
+			],
+			"cn": [
+				"我昨天吃饭。"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_ordre_des_mots_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je mange à la maison."
+			],
+			"cn": [
+				"我在家吃饭。"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_ordre_des_mots_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il marche lentement."
+			],
+			"cn": [
+				"他慢慢地走。"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_ordre_des_mots_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Une belle fleur."
+			],
+			"cn": [
+				"漂亮的花。"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_ordre_des_mots_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je lis souvent."
+			],
+			"cn": [
+				"我常常看书。"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_ordre_des_mots_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Où es-tu ?"
+			],
+			"cn": [
+				"你在哪儿？"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_ordre_des_mots_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne mange pas."
+			],
+			"cn": [
+				"我不吃饭。"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_ordre_des_mots_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'étudie à l'école."
+			],
+			"cn": [
+				"我在学校学习。"
+			]
+		},
+		"l_cn_grammaire_structure_de_base_ordre_des_mots_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il aime boire du thé."
+			],
+			"cn": [
+				"他喜欢喝茶。"
+			]
+		}
+	}
+}

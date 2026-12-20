@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_cn_debutant_particules_classificateurs",
+	"src": "fr",
+	"dst": "cn",
+	"title": "Particules et classificateurs — exercices",
+	"subtopics": [
+		{
+			"id": "particules",
+			"title": "Particules de base",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle particule marque la possession ?",
+					"choices": [
+						"的",
+						"了",
+						"吗"
+					],
+					"answer": 0,
+					"explanation": "的 marque la possession : 我的书.",
+					"id": "l_cn_debutant_particules_classificateurs_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Tu aimes le café ? = 你喜欢咖啡___？",
+					"translation": "Tu aimes le café ? = 你喜欢咖啡吗？",
+					"answer": [
+						"吗"
+					],
+					"explanation": "吗 transforme en question fermée.",
+					"id": "l_cn_debutant_particules_classificateurs_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Action terminée : 我吃___饭。",
+					"translation": "J'ai mangé. = 我吃了饭。",
+					"answer": [
+						"了"
+					],
+					"explanation": "了 marque l'action terminée.",
+					"id": "l_cn_debutant_particules_classificateurs_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : mon livre.",
+					"answer": [
+						"我的书"
+					],
+					"explanation": "我的书 = mon livre.",
+					"id": "l_cn_debutant_particules_classificateurs_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "classificateurs",
+			"title": "Classificateurs",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel est le classificateur général ?",
+					"choices": [
+						"个",
+						"本",
+						"只"
+					],
+					"answer": 0,
+					"explanation": "个 est le classificateur général.",
+					"id": "l_cn_debutant_particules_classificateurs_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Un personne = 一___人。",
+					"translation": "Une personne = 一个人.",
+					"answer": [
+						"个"
+					],
+					"explanation": "一个人 = une personne.",
+					"id": "l_cn_debutant_particules_classificateurs_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Deux livres = 两___书。",
+					"translation": "Deux livres = 两本书.",
+					"answer": [
+						"本"
+					],
+					"explanation": "本书 = classificateur des livres.",
+					"id": "l_cn_debutant_particules_classificateurs_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : trois chats.",
+					"answer": [
+						"三只猫"
+					],
+					"explanation": "只 = classificateur pour les petits animaux.",
+					"id": "l_cn_debutant_particules_classificateurs_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "combinaisons",
+			"title": "Combinaisons utiles",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « J'ai deux grands frères » ?",
+					"choices": [
+						"我有两个哥哥。",
+						"我有两本哥哥。",
+						"我两只哥哥有。"
+					],
+					"answer": 0,
+					"explanation": "个 s'utilise pour les personnes.",
+					"id": "l_cn_debutant_particules_classificateurs_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Une personne = 一___人。",
+					"translation": "Une personne = 一个人.",
+					"answer": [
+						"个"
+					],
+					"explanation": "一个人 = une personne.",
+					"id": "l_cn_debutant_particules_classificateurs_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Deux livres = 两___书。",
+					"translation": "Deux livres = 两本书.",
+					"answer": [
+						"本"
+					],
+					"explanation": "两本书 = deux livres.",
+					"id": "l_cn_debutant_particules_classificateurs_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : mon professeur.",
+					"answer": [
+						"我的老师"
+					],
+					"explanation": "我的老师 = mon professeur.",
+					"id": "l_cn_debutant_particules_classificateurs_s03_ex04"
+				}
+			]
+		}
+	]
+}

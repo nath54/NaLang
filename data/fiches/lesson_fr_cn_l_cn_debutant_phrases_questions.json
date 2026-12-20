@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_cn_debutant_phrases_questions",
+	"name": {
+		"fr": "Phrases simples et questions",
+		"cn": "简单句和问题"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_debutant_phrases_questions",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_debutant_phrases_questions_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je mange une pomme"
+			],
+			"cn": [
+				"我吃苹果。"
+			]
+		},
+		"l_cn_debutant_phrases_questions_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je vais à l'école"
+			],
+			"cn": [
+				"我去学校。"
+			]
+		},
+		"l_cn_debutant_phrases_questions_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il lit un livre"
+			],
+			"cn": [
+				"他看书。"
+			]
+		},
+		"l_cn_debutant_phrases_questions_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'aime le café"
+			],
+			"cn": [
+				"我喜欢咖啡。"
+			]
+		},
+		"l_cn_debutant_phrases_questions_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je ne mange pas"
+			],
+			"cn": [
+				"我不吃。"
+			]
+		},
+		"l_cn_debutant_phrases_questions_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je n'ai pas de temps"
+			],
+			"cn": [
+				"我没有时间。"
+			]
+		},
+		"l_cn_debutant_phrases_questions_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il ne vient pas aujourd'hui"
+			],
+			"cn": [
+				"他今天不来。"
+			]
+		},
+		"l_cn_debutant_phrases_questions_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je ne comprends pas"
+			],
+			"cn": [
+				"我不明白。"
+			]
+		},
+		"l_cn_debutant_phrases_questions_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"où vas-tu ?"
+			],
+			"cn": [
+				"你去哪儿？"
+			]
+		},
+		"l_cn_debutant_phrases_questions_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que fais-tu ?"
+			],
+			"cn": [
+				"你做什么？"
+			]
+		},
+		"l_cn_debutant_phrases_questions_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quand viens-tu ?"
+			],
+			"cn": [
+				"你什么时候来？"
+			]
+		},
+		"l_cn_debutant_phrases_questions_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qui es-tu ?"
+			],
+			"cn": [
+				"你是谁？"
+			]
+		}
+	}
+}

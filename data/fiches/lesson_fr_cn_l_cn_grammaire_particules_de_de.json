@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_cn_grammaire_particules_de_de",
+	"name": {
+		"fr": "La particule 的",
+		"cn": "助词 的"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_grammaire_particules_de_de",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_grammaire_particules_de_de_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mon, ma, mes"
+			],
+			"cn": [
+				"我的"
+			]
+		},
+		"l_cn_grammaire_particules_de_de_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ton, ta, tes"
+			],
+			"cn": [
+				"你的"
+			]
+		},
+		"l_cn_grammaire_particules_de_de_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"son, sa, ses"
+			],
+			"cn": [
+				"他的"
+			]
+		},
+		"l_cn_grammaire_particules_de_de_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"notre, nos"
+			],
+			"cn": [
+				"我们的"
+			]
+		},
+		"l_cn_grammaire_particules_de_de_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"votre, vos"
+			],
+			"cn": [
+				"你们的"
+			]
+		},
+		"l_cn_grammaire_particules_de_de_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"leur, leurs"
+			],
+			"cn": [
+				"他们的"
+			]
+		},
+		"l_cn_grammaire_particules_de_de_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ma famille"
+			],
+			"cn": [
+				"我的家人"
+			]
+		},
+		"l_cn_grammaire_particules_de_de_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ton ami"
+			],
+			"cn": [
+				"你的朋友"
+			]
+		},
+		"l_cn_grammaire_particules_de_de_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"son livre"
+			],
+			"cn": [
+				"他的书"
+			]
+		},
+		"l_cn_grammaire_particules_de_de_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule de possession"
+			],
+			"cn": [
+				"的"
+			]
+		}
+	}
+}

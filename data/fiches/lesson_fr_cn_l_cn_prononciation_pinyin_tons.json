@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_cn_prononciation_pinyin_tons",
+	"name": {
+		"fr": "Tons pinyin",
+		"cn": "声调"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_prononciation_pinyin_tons",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_prononciation_pinyin_tons_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"maman (1er ton)"
+			],
+			"cn": [
+				"mā"
+			]
+		},
+		"l_cn_prononciation_pinyin_tons_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chanvre (2e ton)"
+			],
+			"cn": [
+				"má"
+			]
+		},
+		"l_cn_prononciation_pinyin_tons_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cheval (3e ton)"
+			],
+			"cn": [
+				"mǎ"
+			]
+		},
+		"l_cn_prononciation_pinyin_tons_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"gronder (4e ton)"
+			],
+			"cn": [
+				"mà"
+			]
+		},
+		"l_cn_prononciation_pinyin_tons_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule interrogative (ton neutre)"
+			],
+			"cn": [
+				"ma"
+			]
+		},
+		"l_cn_prononciation_pinyin_tons_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"maman"
+			],
+			"cn": [
+				"妈"
+			]
+		},
+		"l_cn_prononciation_pinyin_tons_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chanvre"
+			],
+			"cn": [
+				"麻"
+			]
+		},
+		"l_cn_prononciation_pinyin_tons_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cheval"
+			],
+			"cn": [
+				"马"
+			]
+		},
+		"l_cn_prononciation_pinyin_tons_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"gronder"
+			],
+			"cn": [
+				"骂"
+			]
+		},
+		"l_cn_prononciation_pinyin_tons_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule interrogative"
+			],
+			"cn": [
+				"吗"
+			]
+		},
+		"l_cn_prononciation_pinyin_tons_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Maman gronde le cheval."
+			],
+			"cn": [
+				"妈妈骂马。"
+			]
+		},
+		"l_cn_prononciation_pinyin_tons_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"maman, chanvre, cheval, gronder"
+			],
+			"cn": [
+				"mā, má, mǎ, mà"
+			]
+		}
+	}
+}
