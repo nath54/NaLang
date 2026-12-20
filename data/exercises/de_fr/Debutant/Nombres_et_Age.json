@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_de_debutant_nombres",
+	"src": "de",
+	"dst": "fr",
+	"title": "Zahlen und Alter – Übungen",
+	"subtopics": [
+		{
+			"id": "nombres_0_20",
+			"title": "Zahlen von 0 bis 20",
+			"exercises": [
+				{
+					"id": "l_de_debutant_nombres_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „trois“?",
+					"choices": ["zwei", "drei", "vier"],
+					"answer": 1,
+					"explanation": "trois = drei."
+				},
+				{
+					"id": "l_de_debutant_nombres_s01_ex02",
+					"type": "cloze",
+					"prompt": "fünf = ___.",
+					"translation": "fünf = cinq.",
+					"answer": ["cinq"],
+					"explanation": "cinq = fünf."
+				},
+				{
+					"id": "l_de_debutant_nombres_s01_ex03",
+					"type": "cloze",
+					"prompt": "zehn = ___.",
+					"translation": "zehn = dix.",
+					"answer": ["dix"],
+					"explanation": "dix = zehn."
+				},
+				{
+					"id": "l_de_debutant_nombres_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: sieben",
+					"answer": ["sept"],
+					"explanation": "sept = sieben."
+				}
+			]
+		},
+		{
+			"id": "nombres_10_100",
+			"title": "Zehner bis 100",
+			"exercises": [
+				{
+					"id": "l_de_debutant_nombres_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „dreißig“?",
+					"choices": ["trente", "treize", "quarante"],
+					"answer": 0,
+					"explanation": "trente = dreißig."
+				},
+				{
+					"id": "l_de_debutant_nombres_s02_ex02",
+					"type": "cloze",
+					"prompt": "fünfzig = ___.",
+					"translation": "fünfzig = cinquante.",
+					"answer": ["cinquante"],
+					"explanation": "cinquante = fünfzig."
+				},
+				{
+					"id": "l_de_debutant_nombres_s02_ex03",
+					"type": "cloze",
+					"prompt": "achtzig = ___.",
+					"translation": "achtzig = quatre-vingts.",
+					"answer": ["quatre-vingts"],
+					"explanation": "quatre-vingts = achtzig."
+				},
+				{
+					"id": "l_de_debutant_nombres_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: hundert",
+					"answer": ["cent"],
+					"explanation": "cent = hundert."
+				}
+			]
+		},
+		{
+			"id": "age",
+			"title": "Alter",
+			"exercises": [
+				{
+					"id": "l_de_debutant_nombres_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie fragt man „Wie alt bist du?“",
+					"choices": ["Comment tu t'appelles ?", "Quel âge as-tu ?", "Où habites-tu ?"],
+					"answer": 1,
+					"explanation": "Quel âge as-tu ? = Wie alt bist du?"
+				},
+				{
+					"id": "l_de_debutant_nombres_s03_ex02",
+					"type": "cloze",
+					"prompt": "Ich bin zwanzig Jahre alt. = J'ai ___ ans.",
+					"translation": "Ich bin zwanzig Jahre alt. = J'ai vingt ans.",
+					"answer": ["vingt"],
+					"explanation": "J'ai vingt ans. = Ich bin zwanzig Jahre alt."
+				},
+				{
+					"id": "l_de_debutant_nombres_s03_ex03",
+					"type": "cloze",
+					"prompt": "Mein Bruder ist acht Jahre alt. = Mon frère ___ huit ans.",
+					"translation": "Mein Bruder ist acht Jahre alt. = Mon frère a huit ans.",
+					"answer": ["a"],
+					"explanation": "Für das Alter verwendet man avoir: Mon frère a huit ans."
+				},
+				{
+					"id": "l_de_debutant_nombres_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich bin fünfzehn Jahre alt.",
+					"answer": ["J'ai quinze ans."],
+					"explanation": "J'ai quinze ans. = Ich bin fünfzehn Jahre alt."
+				}
+			]
+		}
+	]
+}

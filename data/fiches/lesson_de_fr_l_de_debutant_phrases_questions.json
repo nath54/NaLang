@@ -1,0 +1,31 @@
+{
+	"schema": 2,
+	"id": "l_de_debutant_phrases_questions",
+	"name": {
+		"de": "Einfache Sätze und Fragen",
+		"fr": "Phrases simples et questions"
+	},
+	"langs": ["de", "fr"],
+	"lesson": "l_de_debutant_phrases_questions",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_de_debutant_phrases_questions_01": {"importance": {"default": 0.5}, "de": ["Ich lese ein Buch."], "fr": ["Je lis un livre."]},
+		"l_de_debutant_phrases_questions_02": {"importance": {"default": 0.5}, "de": ["Wir arbeiten in Paris."], "fr": ["Nous travaillons à Paris."]},
+		"l_de_debutant_phrases_questions_03": {"importance": {"default": 0.5}, "de": ["Sie wohnt hier."], "fr": ["Elle habite ici."]},
+		"l_de_debutant_phrases_questions_04": {"importance": {"default": 0.5}, "de": ["Ich spreche kein Englisch."], "fr": ["Je ne parle pas anglais."]},
+		"l_de_debutant_phrases_questions_05": {"importance": {"default": 0.5}, "de": ["Er isst nicht."], "fr": ["Il ne mange pas."]},
+		"l_de_debutant_phrases_questions_06": {"importance": {"default": 0.5}, "de": ["Wir mögen keinen Kaffee."], "fr": ["Nous n'aimons pas le café."]},
+		"l_de_debutant_phrases_questions_07": {"importance": {"default": 0.5}, "de": ["Kommst du?"], "fr": ["Tu viens ?"]},
+		"l_de_debutant_phrases_questions_08": {"importance": {"default": 0.5}, "de": ["Sprichst du Französisch? (mit est-ce que)"], "fr": ["Est-ce que tu parles français ?"]},
+		"l_de_debutant_phrases_questions_09": {"importance": {"default": 0.5}, "de": ["wer"], "fr": ["qui"]},
+		"l_de_debutant_phrases_questions_10": {"importance": {"default": 0.5}, "de": ["wo"], "fr": ["où"]},
+		"l_de_debutant_phrases_questions_11": {"importance": {"default": 0.5}, "de": ["wann"], "fr": ["quand"]},
+		"l_de_debutant_phrases_questions_12": {"importance": {"default": 0.5}, "de": ["warum"], "fr": ["pourquoi"]},
+		"l_de_debutant_phrases_questions_13": {"importance": {"default": 0.5}, "de": ["wie"], "fr": ["comment"]},
+		"l_de_debutant_phrases_questions_14": {"importance": {"default": 0.5}, "de": ["wie viel"], "fr": ["combien"]},
+		"l_de_debutant_phrases_questions_15": {"importance": {"default": 0.5}, "de": ["Wer ist das?"], "fr": ["Qui est-ce ?"]},
+		"l_de_debutant_phrases_questions_16": {"importance": {"default": 0.5}, "de": ["Wo wohnst du?"], "fr": ["Où habites-tu ?"]},
+		"l_de_debutant_phrases_questions_17": {"importance": {"default": 0.5}, "de": ["Wann kommst du?"], "fr": ["Quand arrives-tu ?"]},
+		"l_de_debutant_phrases_questions_18": {"importance": {"default": 0.5}, "de": ["Was machst du?"], "fr": ["Que fais-tu ?"]}
+	}
+}

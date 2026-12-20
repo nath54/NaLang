@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_de_debutant_pronoms_verbes",
+	"src": "de",
+	"dst": "fr",
+	"title": "Pronomen und Grundverben – Übungen",
+	"subtopics": [
+		{
+			"id": "pronoms",
+			"title": "Personalpronomen",
+			"exercises": [
+				{
+					"id": "l_de_debutant_pronoms_verbes_s01_ex01",
+					"type": "mcq",
+					"prompt": "Welches Pronomen bedeutet „wir“?",
+					"choices": ["vous", "nous", "ils"],
+					"answer": 1,
+					"explanation": "nous = wir."
+				},
+				{
+					"id": "l_de_debutant_pronoms_verbes_s01_ex02",
+					"type": "cloze",
+					"prompt": "ich = ___.",
+					"translation": "ich = je.",
+					"answer": ["je"],
+					"explanation": "je = ich."
+				},
+				{
+					"id": "l_de_debutant_pronoms_verbes_s01_ex03",
+					"type": "cloze",
+					"prompt": "er = ___.",
+					"translation": "er = il.",
+					"answer": ["il"],
+					"explanation": "il = er."
+				},
+				{
+					"id": "l_de_debutant_pronoms_verbes_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: sie (Mehrzahl, feminin)",
+					"answer": ["elles"],
+					"explanation": "elles = sie (Mehrzahl, feminin)."
+				}
+			]
+		},
+		{
+			"id": "etre_avoir",
+			"title": "être und avoir",
+			"exercises": [
+				{
+					"id": "l_de_debutant_pronoms_verbes_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet die Form von „être“ für „ich“?",
+					"choices": ["je es", "je suis", "je est"],
+					"answer": 1,
+					"explanation": "je suis = ich bin."
+				},
+				{
+					"id": "l_de_debutant_pronoms_verbes_s02_ex02",
+					"type": "cloze",
+					"prompt": "du bist = tu ___.",
+					"translation": "du bist = tu es.",
+					"answer": ["es"],
+					"explanation": "tu es = du bist."
+				},
+				{
+					"id": "l_de_debutant_pronoms_verbes_s02_ex03",
+					"type": "cloze",
+					"prompt": "ich habe = ___.",
+					"translation": "ich habe = j'ai.",
+					"answer": ["j'ai"],
+					"explanation": "j'ai = ich habe."
+				},
+				{
+					"id": "l_de_debutant_pronoms_verbes_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: wir haben",
+					"answer": ["nous avons"],
+					"explanation": "nous avons = wir haben."
+				}
+			]
+		},
+		{
+			"id": "verbes",
+			"title": "Einfache Verben",
+			"exercises": [
+				{
+					"id": "l_de_debutant_pronoms_verbes_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich spreche“?",
+					"choices": ["je parle", "je parles", "je parlons"],
+					"answer": 0,
+					"explanation": "je parle = ich spreche."
+				},
+				{
+					"id": "l_de_debutant_pronoms_verbes_s03_ex02",
+					"type": "cloze",
+					"prompt": "wir wohnen = nous ___.",
+					"translation": "wir wohnen = nous habitons.",
+					"answer": ["habitons"],
+					"explanation": "nous habitons = wir wohnen."
+				},
+				{
+					"id": "l_de_debutant_pronoms_verbes_s03_ex03",
+					"type": "cloze",
+					"prompt": "sie (Mehrzahl) mögen = ils ___.",
+					"translation": "sie (Mehrzahl) mögen = ils aiment.",
+					"answer": ["aiment"],
+					"explanation": "ils aiment = sie mögen."
+				},
+				{
+					"id": "l_de_debutant_pronoms_verbes_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Sie spricht Französisch.",
+					"answer": ["Elle parle français."],
+					"explanation": "Elle parle français. = Sie spricht Französisch."
+				}
+			]
+		}
+	]
+}

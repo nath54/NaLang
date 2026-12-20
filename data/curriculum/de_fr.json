@@ -1,0 +1,62 @@
+{
+	"schema": 1,
+	"src": "de",
+	"dst": "fr",
+	"units": [
+		{
+			"id": "u0_debutant",
+			"title": "Anfänger – die echten Grundlagen",
+			"description": "Alphabet und Aussprache, Begrüßung, Pronomen und Grundverben, Zahlen, einfache Sätze und Fragen sowie Artikel und Plural.",
+			"lessons": [
+				{
+					"id": "l_de_debutant_alphabet",
+					"title": "Alphabet und Aussprache",
+					"course": "Debutant/Alphabet_et_Prononciation.txt",
+					"exercises": "Debutant/Alphabet_et_Prononciation.json",
+					"prerequisites": [],
+					"sheet": "lesson_de_fr_l_de_debutant_alphabet.json"
+				},
+				{
+					"id": "l_de_debutant_salutations",
+					"title": "Begrüßung und Vorstellung",
+					"course": "Debutant/Salutations_et_Se_Presenter.txt",
+					"exercises": "Debutant/Salutations_et_Se_Presenter.json",
+					"prerequisites": ["l_de_debutant_alphabet"],
+					"sheet": "lesson_de_fr_l_de_debutant_salutations.json"
+				},
+				{
+					"id": "l_de_debutant_pronoms_verbes",
+					"title": "Pronomen und Grundverben",
+					"course": "Debutant/Pronoms_et_Verbes_Essentiels.txt",
+					"exercises": "Debutant/Pronoms_et_Verbes_Essentiels.json",
+					"prerequisites": ["l_de_debutant_salutations"],
+					"sheet": "lesson_de_fr_l_de_debutant_pronoms_verbes.json"
+				},
+				{
+					"id": "l_de_debutant_nombres",
+					"title": "Zahlen und Alter",
+					"course": "Debutant/Nombres_et_Age.txt",
+					"exercises": "Debutant/Nombres_et_Age.json",
+					"prerequisites": ["l_de_debutant_pronoms_verbes"],
+					"sheet": "lesson_de_fr_l_de_debutant_nombres.json"
+				},
+				{
+					"id": "l_de_debutant_phrases_questions",
+					"title": "Einfache Sätze und Fragen",
+					"course": "Debutant/Phrases_Simples_et_Questions.txt",
+					"exercises": "Debutant/Phrases_Simples_et_Questions.json",
+					"prerequisites": ["l_de_debutant_nombres"],
+					"sheet": "lesson_de_fr_l_de_debutant_phrases_questions.json"
+				},
+				{
+					"id": "l_de_debutant_articles_pluriels",
+					"title": "Artikel und Plural",
+					"course": "Debutant/Articles_et_Pluriels.txt",
+					"exercises": "Debutant/Articles_et_Pluriels.json",
+					"prerequisites": ["l_de_debutant_phrases_questions"],
+					"sheet": "lesson_de_fr_l_de_debutant_articles_pluriels.json"
+				}
+			]
+		}
+	]
+}

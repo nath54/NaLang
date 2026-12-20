@@ -1,0 +1,119 @@
+{
+	"schema": 1,
+	"lesson": "l_de_debutant_salutations",
+	"src": "de",
+	"dst": "fr",
+	"title": "Begrüßung und Vorstellung – Übungen",
+	"subtopics": [
+		{
+			"id": "salutations",
+			"title": "Begrüßungen",
+			"exercises": [
+				{
+					"id": "l_de_debutant_salutations_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „Guten Tag“?",
+					"choices": ["Bonsoir", "Bonjour", "Bonne nuit"],
+					"answer": 1,
+					"explanation": "Bonjour = Guten Tag / Hallo."
+				},
+				{
+					"id": "l_de_debutant_salutations_s01_ex02",
+					"type": "mcq",
+					"prompt": "Wie verabschiedet man sich am Abend?",
+					"choices": ["Au revoir", "Bonjour", "Merci"],
+					"answer": 0,
+					"explanation": "Au revoir = Auf Wiedersehen."
+				},
+				{
+					"id": "l_de_debutant_salutations_s01_ex03",
+					"type": "cloze",
+					"prompt": "Guten Abend = ___.",
+					"translation": "Guten Abend = Bonsoir.",
+					"answer": ["Bonsoir"],
+					"explanation": "Bonsoir = Guten Abend."
+				},
+				{
+					"id": "l_de_debutant_salutations_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Bis bald",
+					"answer": ["À bientôt"],
+					"explanation": "À bientôt = Bis bald."
+				}
+			]
+		},
+		{
+			"id": "presentation",
+			"title": "Sich vorstellen",
+			"exercises": [
+				{
+					"id": "l_de_debutant_salutations_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie fragt man informell nach dem Namen?",
+					"choices": ["Comment allez-vous ?", "Comment tu t'appelles ?", "Où habites-tu ?"],
+					"answer": 1,
+					"explanation": "Comment tu t'appelles ? = Wie heißt du?"
+				},
+				{
+					"id": "l_de_debutant_salutations_s02_ex02",
+					"type": "cloze",
+					"prompt": "Ich heiße Anna. = ___ Anna.",
+					"translation": "Ich heiße Anna. = Je m'appelle Anna.",
+					"answer": ["Je m'appelle"],
+					"explanation": "Je m'appelle = ich heiße."
+				},
+				{
+					"id": "l_de_debutant_salutations_s02_ex03",
+					"type": "typing",
+					"prompt": "Übersetze: Freut mich.",
+					"answer": ["Enchanté(e)."],
+					"explanation": "Enchanté(e). = Freut mich."
+				},
+				{
+					"id": "l_de_debutant_salutations_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich komme aus Deutschland.",
+					"answer": ["Je viens d'Allemagne."],
+					"explanation": "Je viens d'Allemagne. = Ich komme aus Deutschland."
+				}
+			]
+		},
+		{
+			"id": "politesse",
+			"title": "Höflichkeit",
+			"exercises": [
+				{
+					"id": "l_de_debutant_salutations_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „Merci“?",
+					"choices": ["Bitte", "Danke", "Entschuldigung"],
+					"answer": 1,
+					"explanation": "Merci = Danke."
+				},
+				{
+					"id": "l_de_debutant_salutations_s03_ex02",
+					"type": "cloze",
+					"prompt": "Bitte (höflich) = ___.",
+					"translation": "Bitte (höflich) = S'il vous plaît.",
+					"answer": ["S'il vous plaît"],
+					"explanation": "S'il vous plaît = Bitte (höflich)."
+				},
+				{
+					"id": "l_de_debutant_salutations_s03_ex03",
+					"type": "cloze",
+					"prompt": "Gern geschehen = ___.",
+					"translation": "Gern geschehen = De rien.",
+					"answer": ["De rien"],
+					"explanation": "De rien = Gern geschehen."
+				},
+				{
+					"id": "l_de_debutant_salutations_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Wie geht es Ihnen?",
+					"answer": ["Comment allez-vous ?"],
+					"explanation": "Comment allez-vous ? = Wie geht es Ihnen?"
+				}
+			]
+		}
+	]
+}

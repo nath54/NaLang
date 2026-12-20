@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_de_debutant_alphabet",
+	"src": "de",
+	"dst": "fr",
+	"title": "Alphabet und Aussprache – Übungen",
+	"subtopics": [
+		{
+			"id": "alphabet",
+			"title": "Buchstaben",
+			"exercises": [
+				{
+					"id": "l_de_debutant_alphabet_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie viele Buchstaben hat das französische Alphabet?",
+					"choices": ["24", "26", "28"],
+					"answer": 1,
+					"explanation": "Das französische Alphabet hat 26 Buchstaben."
+				},
+				{
+					"id": "l_de_debutant_alphabet_s01_ex02",
+					"type": "cloze",
+					"prompt": "Buchstabe C = ___.",
+					"translation": "Buchstabe C = cé.",
+					"answer": ["cé"],
+					"explanation": "Der Buchstabe C heißt auf Französisch cé."
+				},
+				{
+					"id": "l_de_debutant_alphabet_s01_ex03",
+					"type": "cloze",
+					"prompt": "Buchstabe G = ___.",
+					"translation": "Buchstabe G = gé.",
+					"answer": ["gé"],
+					"explanation": "Der Buchstabe G heißt auf Französisch gé."
+				},
+				{
+					"id": "l_de_debutant_alphabet_s01_ex04",
+					"type": "typing",
+					"prompt": "Wie heißt der Buchstabe W auf Französisch?",
+					"answer": ["double-vé"],
+					"explanation": "W heißt auf Französisch double-vé."
+				}
+			]
+		},
+		{
+			"id": "sons",
+			"title": "Aussprache",
+			"exercises": [
+				{
+					"id": "l_de_debutant_alphabet_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie spricht man die Buchstabenkombination „ch“ in „chat“ aus?",
+					"choices": ["wie „k“", "wie „sch“", "wie „tz“"],
+					"answer": 1,
+					"explanation": "„ch“ wird im Französischen wie „sch“ gesprochen."
+				},
+				{
+					"id": "l_de_debutant_alphabet_s02_ex02",
+					"type": "mcq",
+					"prompt": "Wie spricht man „j“ in „jour“ aus?",
+					"choices": ["wie deutsches „j“", "wie „dsch“", "wie „ch“"],
+					"answer": 1,
+					"explanation": "Das französische „j“ klingt wie „dsch“ in Journal."
+				},
+				{
+					"id": "l_de_debutant_alphabet_s02_ex03",
+					"type": "cloze",
+					"prompt": "„gn“ in „montagne“ wird ähnlich wie ___ ausgesprochen.",
+					"translation": "„gn“ in „montagne“ wird ähnlich wie „nj“ ausgesprochen.",
+					"answer": ["nj"],
+					"explanation": "„gn“ wird wie „nj“ in Cognac gesprochen."
+				},
+				{
+					"id": "l_de_debutant_alphabet_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Berg",
+					"answer": ["montagne"],
+					"explanation": "montagne = Berg."
+				}
+			]
+		},
+		{
+			"id": "exemples",
+			"title": "Beispielwörter",
+			"exercises": [
+				{
+					"id": "l_de_debutant_alphabet_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „chat“?",
+					"choices": ["Hund", "Katze", "Vogel"],
+					"answer": 1,
+					"explanation": "chat = Katze."
+				},
+				{
+					"id": "l_de_debutant_alphabet_s03_ex02",
+					"type": "cloze",
+					"prompt": "Tag = ___.",
+					"translation": "Tag = jour.",
+					"answer": ["jour"],
+					"explanation": "jour = Tag."
+				},
+				{
+					"id": "l_de_debutant_alphabet_s03_ex03",
+					"type": "cloze",
+					"prompt": "vier = ___.",
+					"translation": "vier = quatre.",
+					"answer": ["quatre"],
+					"explanation": "quatre = vier."
+				},
+				{
+					"id": "l_de_debutant_alphabet_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Freunde",
+					"answer": ["les amis"],
+					"explanation": "les amis = die Freunde."
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_de_debutant_articles_pluriels",
+	"src": "de",
+	"dst": "fr",
+	"title": "Artikel und Plural – Übungen",
+	"subtopics": [
+		{
+			"id": "articles",
+			"title": "Artikel",
+			"exercises": [
+				{
+					"id": "l_de_debutant_articles_pluriels_s01_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Artikel steht vor einem maskulinen Substantiv im Singular?",
+					"choices": ["la", "le", "les"],
+					"answer": 1,
+					"explanation": "le = bestimmter Artikel maskulin Singular."
+				},
+				{
+					"id": "l_de_debutant_articles_pluriels_s01_ex02",
+					"type": "cloze",
+					"prompt": "das Buch (maskulin) = ___ livre",
+					"translation": "das Buch (maskulin) = le livre",
+					"answer": ["le"],
+					"explanation": "le livre = das Buch."
+				},
+				{
+					"id": "l_de_debutant_articles_pluriels_s01_ex03",
+					"type": "cloze",
+					"prompt": "ein Haus (feminin) = ___ maison",
+					"translation": "ein Haus (feminin) = une maison",
+					"answer": ["une"],
+					"explanation": "une maison = ein Haus."
+				},
+				{
+					"id": "l_de_debutant_articles_pluriels_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ein Buch",
+					"answer": ["un livre"],
+					"explanation": "un livre = ein Buch."
+				}
+			]
+		},
+		{
+			"id": "pluriel",
+			"title": "Plural",
+			"exercises": [
+				{
+					"id": "l_de_debutant_articles_pluriels_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was ist der Plural von „chapeau“?",
+					"choices": ["chapeaus", "chapeaux", "chapeau"],
+					"answer": 1,
+					"explanation": "Wörter auf -eau bilden den Plural mit -eaux: chapeaux."
+				},
+				{
+					"id": "l_de_debutant_articles_pluriels_s02_ex02",
+					"type": "cloze",
+					"prompt": "Plural von „jeu“ = ___.",
+					"translation": "Plural von „jeu“ = jeux.",
+					"answer": ["jeux"],
+					"explanation": "Wörter auf -eu bilden den Plural mit -eux: jeux."
+				},
+				{
+					"id": "l_de_debutant_articles_pluriels_s02_ex03",
+					"type": "cloze",
+					"prompt": "Plural von „cheval“ = ___.",
+					"translation": "Plural von „cheval“ = chevaux.",
+					"answer": ["chevaux"],
+					"explanation": "Viele Wörter auf -al werden im Plural zu -aux: chevaux."
+				},
+				{
+					"id": "l_de_debutant_articles_pluriels_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Bücher",
+					"answer": ["les livres"],
+					"explanation": "les livres = die Bücher."
+				}
+			]
+		},
+		{
+			"id": "exceptions",
+			"title": "Unveränderliche und unregelmäßige Formen",
+			"exercises": [
+				{
+					"id": "l_de_debutant_articles_pluriels_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet der Plural von „fils“ (Sohn)?",
+					"choices": ["fils", "filss", "filx"],
+					"answer": 0,
+					"explanation": "Wörter, die auf -s enden, bleiben im Plural unverändert: fils."
+				},
+				{
+					"id": "l_de_debutant_articles_pluriels_s03_ex02",
+					"type": "cloze",
+					"prompt": "Plural von „œil“ = ___.",
+					"translation": "Plural von „œil“ = yeux.",
+					"answer": ["yeux"],
+					"explanation": "œil → yeux ist unregelmäßig."
+				},
+				{
+					"id": "l_de_debutant_articles_pluriels_s03_ex03",
+					"type": "cloze",
+					"prompt": "Plural von „homme“ = ___.",
+					"translation": "Plural von „homme“ = hommes.",
+					"answer": ["hommes"],
+					"explanation": "homme → hommes."
+				},
+				{
+					"id": "l_de_debutant_articles_pluriels_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Frauen",
+					"answer": ["femmes"],
+					"explanation": "femmes = Frauen."
+				}
+			]
+		}
+	]
+}

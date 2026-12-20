@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_de_debutant_phrases_questions",
+	"src": "de",
+	"dst": "fr",
+	"title": "Einfache Sätze und Fragen – Übungen",
+	"subtopics": [
+		{
+			"id": "affirmatif",
+			"title": "Aussagesätze",
+			"exercises": [
+				{
+					"id": "l_de_debutant_phrases_questions_s01_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Satz ist richtig?",
+					"choices": ["Je lis un livre.", "Je un livre lis.", "Lis je un livre."],
+					"answer": 0,
+					"explanation": "Die Reihenfolge ist Subjekt + Verb + Ergänzung: Je lis un livre."
+				},
+				{
+					"id": "l_de_debutant_phrases_questions_s01_ex02",
+					"type": "cloze",
+					"prompt": "Wir arbeiten in Paris. = Nous ___ à Paris.",
+					"translation": "Wir arbeiten in Paris. = Nous travaillons à Paris.",
+					"answer": ["travaillons"],
+					"explanation": "nous travaillons = wir arbeiten."
+				},
+				{
+					"id": "l_de_debutant_phrases_questions_s01_ex03",
+					"type": "cloze",
+					"prompt": "Sie wohnt hier. = Elle ___ ici.",
+					"translation": "Sie wohnt hier. = Elle habite ici.",
+					"answer": ["habite"],
+					"explanation": "elle habite = sie wohnt."
+				},
+				{
+					"id": "l_de_debutant_phrases_questions_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich lese ein Buch.",
+					"answer": ["Je lis un livre."],
+					"explanation": "Je lis un livre. = Ich lese ein Buch."
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Verneinung",
+			"exercises": [
+				{
+					"id": "l_de_debutant_phrases_questions_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie verneint man „Je parle anglais.“?",
+					"choices": ["Je ne parle pas anglais.", "Je parle ne pas anglais.", "Je pas parle anglais."],
+					"answer": 0,
+					"explanation": "Die Verneinung ne ... pas umrahmt das Verb: Je ne parle pas anglais."
+				},
+				{
+					"id": "l_de_debutant_phrases_questions_s02_ex02",
+					"type": "cloze",
+					"prompt": "Er isst nicht. = Il ne mange ___.",
+					"translation": "Er isst nicht. = Il ne mange pas.",
+					"answer": ["pas"],
+					"explanation": "ne ... pas = nicht."
+				},
+				{
+					"id": "l_de_debutant_phrases_questions_s02_ex03",
+					"type": "cloze",
+					"prompt": "Wir mögen keinen Kaffee. = Nous ___ aimons pas le café.",
+					"translation": "Wir mögen keinen Kaffee. = Nous n'aimons pas le café.",
+					"answer": ["n'"],
+					"explanation": "Vor einem Vokal wird ne zu n'."
+				},
+				{
+					"id": "l_de_debutant_phrases_questions_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich spreche kein Englisch.",
+					"answer": ["Je ne parle pas anglais."],
+					"explanation": "Je ne parle pas anglais. = Ich spreche kein Englisch."
+				}
+			]
+		},
+		{
+			"id": "questions",
+			"title": "Fragen",
+			"exercises": [
+				{
+					"id": "l_de_debutant_phrases_questions_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie fragt man „Wo wohnst du?“",
+					"choices": ["Quand habites-tu ?", "Où habites-tu ?", "Qui habites-tu ?"],
+					"answer": 1,
+					"explanation": "Où habites-tu ? = Wo wohnst du?"
+				},
+				{
+					"id": "l_de_debutant_phrases_questions_s03_ex02",
+					"type": "cloze",
+					"prompt": "Wann kommst du? = ___ arrives-tu ?",
+					"translation": "Wann kommst du? = Quand arrives-tu ?",
+					"answer": ["Quand"],
+					"explanation": "Quand = wann."
+				},
+				{
+					"id": "l_de_debutant_phrases_questions_s03_ex03",
+					"type": "cloze",
+					"prompt": "Sprichst du Französisch? = Est-ce que tu ___ français ?",
+					"translation": "Sprichst du Französisch? = Est-ce que tu parles français ?",
+					"answer": ["parles"],
+					"explanation": "Est-ce que tu parles français ? = Sprichst du Französisch?"
+				},
+				{
+					"id": "l_de_debutant_phrases_questions_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Was machst du?",
+					"answer": ["Que fais-tu ?"],
+					"explanation": "Que fais-tu ? = Was machst du?"
+				}
+			]
+		}
+	]
+}
