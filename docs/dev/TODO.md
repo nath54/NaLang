@@ -55,6 +55,7 @@ See `docs/dev/CONTENT_GUIDE.md` for the detailed content inventory and expansion
   - [x] All legacy pairs complete: `fr→es`, `fr→en`, `fr→kr`, `fr→cn`, `fr→jp`.
 - [ ] Add new source-language starter paths (`en→es`, `en→de`, then others).
   - [x] `de→fr` starter path: handcrafted beginner unit (6 lessons, exercises, lesson sheets).
+  - [x] `de→fr` first grammar unit: 6 additional lessons, exercises and lesson sheets (12 total).
 
 ### 4. Statistics follow-ups — P2
 

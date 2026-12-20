@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_negation",
+	"src": "de",
+	"dst": "fr",
+	"title": "Verneinung und Einschränkung – Übungen",
+	"subtopics": [
+		{
+			"id": "base",
+			"title": "Grundformen",
+			"exercises": [
+				{
+					"id": "l_fr_negation_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie verneint man „Je parle anglais.“?",
+					"choices": ["Je ne parle pas anglais.", "Je parle ne pas anglais.", "Je pas parle anglais."],
+					"answer": 0,
+					"explanation": "Die Verneinung lautet ne ... pas: Je ne parle pas anglais."
+				},
+				{
+					"id": "l_fr_negation_s01_ex02",
+					"type": "cloze",
+					"prompt": "Ich rauche nie. = Je ne fume ___.",
+					"translation": "Ich rauche nie. = Je ne fume jamais.",
+					"answer": ["jamais"],
+					"explanation": "ne ... jamais = nie."
+				},
+				{
+					"id": "l_fr_negation_s01_ex03",
+					"type": "cloze",
+					"prompt": "Er sagt nichts. = Il ne dit ___.",
+					"translation": "Er sagt nichts. = Il ne dit rien.",
+					"answer": ["rien"],
+					"explanation": "ne ... rien = nichts."
+				},
+				{
+					"id": "l_fr_negation_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich habe nichts gesagt.",
+					"answer": ["Je n'ai rien dit."],
+					"explanation": "Je n'ai rien dit. = Ich habe nichts gesagt."
+				}
+			]
+		},
+		{
+			"id": "plus_personne",
+			"title": "plus, personne, que",
+			"exercises": [
+				{
+					"id": "l_fr_negation_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „ne ... plus“?",
+					"choices": ["nicht mehr", "nie", "nur"],
+					"answer": 0,
+					"explanation": "ne ... plus = nicht mehr."
+				},
+				{
+					"id": "l_fr_negation_s02_ex02",
+					"type": "cloze",
+					"prompt": "Niemand kommt. = ___ ne vient.",
+					"translation": "Niemand kommt. = Personne ne vient.",
+					"answer": ["Personne"],
+					"explanation": "personne ne ... = niemand."
+				},
+				{
+					"id": "l_fr_negation_s02_ex03",
+					"type": "cloze",
+					"prompt": "Ich habe nur einen Bruder. = Je n'ai ___ frère.",
+					"translation": "Ich habe nur einen Bruder. = Je n'ai qu'un frère.",
+					"answer": ["qu'un"],
+					"explanation": "ne ... que = nur; vor Vokal wird que zu qu'."
+				},
+				{
+					"id": "l_fr_negation_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Wir sehen ihn nicht mehr.",
+					"answer": ["Nous ne le voyons plus."],
+					"explanation": "Nous ne le voyons plus. = Wir sehen ihn nicht mehr."
+				}
+			]
+		},
+		{
+			"id": "ni",
+			"title": "ni ... ni und weitere Sätze",
+			"exercises": [
+				{
+					"id": "l_fr_negation_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „weder eine Katze noch einen Hund“?",
+					"choices": ["ni chat ni chien", "ne chat ne chien", "pas chat pas chien"],
+					"answer": 0,
+					"explanation": "ne ... ni ... ni = weder ... noch."
+				},
+				{
+					"id": "l_fr_negation_s03_ex02",
+					"type": "cloze",
+					"prompt": "Er isst nur Gemüse. = Il ne mange ___ des légumes.",
+					"translation": "Er isst nur Gemüse. = Il ne mange que des légumes.",
+					"answer": ["que"],
+					"explanation": "ne ... que = nur."
+				},
+				{
+					"id": "l_fr_negation_s03_ex03",
+					"type": "cloze",
+					"prompt": "Er hat weder Geld noch Zeit. = Il n'a ___ argent ni temps.",
+					"translation": "Er hat weder Geld noch Zeit. = Il n'a ni argent ni temps.",
+					"answer": ["ni"],
+					"explanation": "ne ... ni ... ni = weder ... noch."
+				},
+				{
+					"id": "l_fr_negation_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Sie kommt nie zu spät.",
+					"answer": ["Elle n'arrive jamais en retard."],
+					"explanation": "Elle n'arrive jamais en retard. = Sie kommt nie zu spät."
+				}
+			]
+		}
+	]
+}

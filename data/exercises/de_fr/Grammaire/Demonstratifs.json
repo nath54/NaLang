@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_demonstratifs",
+	"src": "de",
+	"dst": "fr",
+	"title": "Demonstrativbegleiter – Übungen",
+	"subtopics": [
+		{
+			"id": "formes",
+			"title": "Formen",
+			"exercises": [
+				{
+					"id": "l_fr_demonstratifs_s01_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Begleiter steht vor einem maskulinen Substantiv mit Vokal?",
+					"choices": ["ce", "cet", "cette"],
+					"answer": 1,
+					"explanation": "Vor Vokal oder stummem h steht cet: cet homme."
+				},
+				{
+					"id": "l_fr_demonstratifs_s01_ex02",
+					"type": "cloze",
+					"prompt": "dieses Buch = ___ livre",
+					"translation": "dieses Buch = ce livre",
+					"answer": ["ce"],
+					"explanation": "livre ist maskulin: ce livre."
+				},
+				{
+					"id": "l_fr_demonstratifs_s01_ex03",
+					"type": "cloze",
+					"prompt": "dieses Haus = ___ maison",
+					"translation": "dieses Haus = cette maison",
+					"answer": ["cette"],
+					"explanation": "maison ist feminin: cette maison."
+				},
+				{
+					"id": "l_fr_demonstratifs_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: diese Bücher",
+					"answer": ["ces livres"],
+					"explanation": "Im Plural steht ces: ces livres."
+				}
+			]
+		},
+		{
+			"id": "exemples",
+			"title": "Beispiele",
+			"exercises": [
+				{
+					"id": "l_fr_demonstratifs_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „dieser Mann“?",
+					"choices": ["ce homme", "cet homme", "cette homme"],
+					"answer": 1,
+					"explanation": "Vor Vokal: cet homme."
+				},
+				{
+					"id": "l_fr_demonstratifs_s02_ex02",
+					"type": "cloze",
+					"prompt": "dieser Freund = ___ ami",
+					"translation": "dieser Freund = cet ami",
+					"answer": ["cet"],
+					"explanation": "ami beginnt mit Vokal: cet ami."
+				},
+				{
+					"id": "l_fr_demonstratifs_s02_ex03",
+					"type": "cloze",
+					"prompt": "diese Freundin = ___ amie",
+					"translation": "diese Freundin = cette amie",
+					"answer": ["cette"],
+					"explanation": "amie ist feminin: cette amie."
+				},
+				{
+					"id": "l_fr_demonstratifs_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: diese Kinder",
+					"answer": ["ces enfants"],
+					"explanation": "ces enfants = diese Kinder."
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Sätze",
+			"exercises": [
+				{
+					"id": "l_fr_demonstratifs_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „Dieses Buch ist interessant.“?",
+					"choices": ["Ce livre est intéressant.", "Cette livre est intéressant.", "Ces livre est intéressant."],
+					"answer": 0,
+					"explanation": "livre ist maskulin Singular: Ce livre est intéressant."
+				},
+				{
+					"id": "l_fr_demonstratifs_s03_ex02",
+					"type": "cloze",
+					"prompt": "Dieses Haus ist groß. = ___ maison est grande.",
+					"translation": "Dieses Haus ist groß. = Cette maison est grande.",
+					"answer": ["Cette"],
+					"explanation": "maison ist feminin: Cette maison est grande."
+				},
+				{
+					"id": "l_fr_demonstratifs_s03_ex03",
+					"type": "cloze",
+					"prompt": "Diese Kinder sind nett. = ___ enfants sont gentils.",
+					"translation": "Diese Kinder sind nett. = Ces enfants sont gentils.",
+					"answer": ["Ces"],
+					"explanation": "Plural: Ces enfants sont gentils."
+				},
+				{
+					"id": "l_fr_demonstratifs_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Dieser Mann ist mein Nachbar.",
+					"answer": ["Cet homme est mon voisin."],
+					"explanation": "Cet homme est mon voisin. = Dieser Mann ist mein Nachbar."
+				}
+			]
+		}
+	]
+}

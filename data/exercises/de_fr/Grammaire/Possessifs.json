@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_possessifs",
+	"src": "de",
+	"dst": "fr",
+	"title": "Possessivbegleiter – Übungen",
+	"subtopics": [
+		{
+			"id": "singulier",
+			"title": "Singular",
+			"exercises": [
+				{
+					"id": "l_fr_possessifs_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „mein Haus“?",
+					"choices": ["mon maison", "ma maison", "mes maison"],
+					"answer": 1,
+					"explanation": "maison ist feminin: ma maison."
+				},
+				{
+					"id": "l_fr_possessifs_s01_ex02",
+					"type": "cloze",
+					"prompt": "mein Buch = ___ livre",
+					"translation": "mein Buch = mon livre",
+					"answer": ["mon"],
+					"explanation": "livre ist maskulin: mon livre."
+				},
+				{
+					"id": "l_fr_possessifs_s01_ex03",
+					"type": "cloze",
+					"prompt": "dein Haus = ___ maison",
+					"translation": "dein Haus = ta maison",
+					"answer": ["ta"],
+					"explanation": "maison ist feminin: ta maison."
+				},
+				{
+					"id": "l_fr_possessifs_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: sein Haus",
+					"answer": ["sa maison"],
+					"explanation": "sa maison = sein/ihr Haus."
+				}
+			]
+		},
+		{
+			"id": "pluriel",
+			"title": "Plural",
+			"exercises": [
+				{
+					"id": "l_fr_possessifs_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „meine Bücher“?",
+					"choices": ["mon livres", "ma livres", "mes livres"],
+					"answer": 2,
+					"explanation": "Im Plural verwendet man mes: mes livres."
+				},
+				{
+					"id": "l_fr_possessifs_s02_ex02",
+					"type": "cloze",
+					"prompt": "unsere Bücher = ___ livres",
+					"translation": "unsere Bücher = nos livres",
+					"answer": ["nos"],
+					"explanation": "nos livres = unsere Bücher."
+				},
+				{
+					"id": "l_fr_possessifs_s02_ex03",
+					"type": "cloze",
+					"prompt": "ihre Bücher (mehrere Besitzer) = ___ livres",
+					"translation": "ihre Bücher (mehrere Besitzer) = leurs livres",
+					"answer": ["leurs"],
+					"explanation": "leurs livres = ihre Bücher (mehrere Besitzer)."
+				},
+				{
+					"id": "l_fr_possessifs_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: eure Bücher",
+					"answer": ["vos livres"],
+					"explanation": "vos livres = eure/Ihre Bücher."
+				}
+			]
+		},
+		{
+			"id": "voyelle",
+			"title": "Vor Vokal und Beispiele",
+			"exercises": [
+				{
+					"id": "l_fr_possessifs_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „meine Freundin“?",
+					"choices": ["ma amie", "mon amie", "mes amie"],
+					"answer": 1,
+					"explanation": "Vor einem Vokal steht die maskuline Form: mon amie."
+				},
+				{
+					"id": "l_fr_possessifs_s03_ex02",
+					"type": "cloze",
+					"prompt": "deine Schule = ___ école",
+					"translation": "deine Schule = ton école",
+					"answer": ["ton"],
+					"explanation": "Vor Vokal: ton école."
+				},
+				{
+					"id": "l_fr_possessifs_s03_ex03",
+					"type": "cloze",
+					"prompt": "Mein Bruder wohnt in Lyon. = ___ frère habite à Lyon.",
+					"translation": "Mein Bruder wohnt in Lyon. = Mon frère habite à Lyon.",
+					"answer": ["Mon"],
+					"explanation": "mon frère = mein Bruder."
+				},
+				{
+					"id": "l_fr_possessifs_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ihre Kinder spielen im Garten.",
+					"answer": ["Leurs enfants jouent dans le jardin."],
+					"explanation": "Leurs enfants jouent dans le jardin. = Ihre Kinder spielen im Garten."
+				}
+			]
+		}
+	]
+}

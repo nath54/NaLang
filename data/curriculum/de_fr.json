@@ -21,7 +21,9 @@
 					"title": "Begrüßung und Vorstellung",
 					"course": "Debutant/Salutations_et_Se_Presenter.txt",
 					"exercises": "Debutant/Salutations_et_Se_Presenter.json",
-					"prerequisites": ["l_de_debutant_alphabet"],
+					"prerequisites": [
+						"l_de_debutant_alphabet"
+					],
 					"sheet": "lesson_de_fr_l_de_debutant_salutations.json"
 				},
 				{
@@ -29,7 +31,9 @@
 					"title": "Pronomen und Grundverben",
 					"course": "Debutant/Pronoms_et_Verbes_Essentiels.txt",
 					"exercises": "Debutant/Pronoms_et_Verbes_Essentiels.json",
-					"prerequisites": ["l_de_debutant_salutations"],
+					"prerequisites": [
+						"l_de_debutant_salutations"
+					],
 					"sheet": "lesson_de_fr_l_de_debutant_pronoms_verbes.json"
 				},
 				{
@@ -37,7 +41,9 @@
 					"title": "Zahlen und Alter",
 					"course": "Debutant/Nombres_et_Age.txt",
 					"exercises": "Debutant/Nombres_et_Age.json",
-					"prerequisites": ["l_de_debutant_pronoms_verbes"],
+					"prerequisites": [
+						"l_de_debutant_pronoms_verbes"
+					],
 					"sheet": "lesson_de_fr_l_de_debutant_nombres.json"
 				},
 				{
@@ -45,7 +51,9 @@
 					"title": "Einfache Sätze und Fragen",
 					"course": "Debutant/Phrases_Simples_et_Questions.txt",
 					"exercises": "Debutant/Phrases_Simples_et_Questions.json",
-					"prerequisites": ["l_de_debutant_nombres"],
+					"prerequisites": [
+						"l_de_debutant_nombres"
+					],
 					"sheet": "lesson_de_fr_l_de_debutant_phrases_questions.json"
 				},
 				{
@@ -53,8 +61,77 @@
 					"title": "Artikel und Plural",
 					"course": "Debutant/Articles_et_Pluriels.txt",
 					"exercises": "Debutant/Articles_et_Pluriels.json",
-					"prerequisites": ["l_de_debutant_phrases_questions"],
+					"prerequisites": [
+						"l_de_debutant_phrases_questions"
+					],
 					"sheet": "lesson_de_fr_l_de_debutant_articles_pluriels.json"
+				}
+			]
+		},
+		{
+			"id": "u1_grammaire_bases",
+			"title": "Grammatik – die Grundlagen",
+			"description": "Adjektive, Possessiv- und Demonstrativbegleiter, Ortspräpositionen, Verneinung und Präsens der Verben auf -er.",
+			"lessons": [
+				{
+					"id": "l_fr_adjectifs",
+					"title": "Adjektive und Angleichung",
+					"course": "Grammaire/Adjectifs.txt",
+					"exercises": "Grammaire/Adjectifs.json",
+					"prerequisites": [
+						"l_de_debutant_articles_pluriels"
+					],
+					"sheet": "lesson_de_fr_l_fr_adjectifs.json"
+				},
+				{
+					"id": "l_fr_possessifs",
+					"title": "Possessivbegleiter",
+					"course": "Grammaire/Possessifs.txt",
+					"exercises": "Grammaire/Possessifs.json",
+					"prerequisites": [
+						"l_fr_adjectifs"
+					],
+					"sheet": "lesson_de_fr_l_fr_possessifs.json"
+				},
+				{
+					"id": "l_fr_demonstratifs",
+					"title": "Demonstrativbegleiter",
+					"course": "Grammaire/Demonstratifs.txt",
+					"exercises": "Grammaire/Demonstratifs.json",
+					"prerequisites": [
+						"l_fr_possessifs"
+					],
+					"sheet": "lesson_de_fr_l_fr_demonstratifs.json"
+				},
+				{
+					"id": "l_fr_prepositions_lieu",
+					"title": "Präpositionen und Artikelverschmelzungen",
+					"course": "Grammaire/Prepositions_Lieu.txt",
+					"exercises": "Grammaire/Prepositions_Lieu.json",
+					"prerequisites": [
+						"l_fr_demonstratifs"
+					],
+					"sheet": "lesson_de_fr_l_fr_prepositions_lieu.json"
+				},
+				{
+					"id": "l_fr_negation",
+					"title": "Verneinung und Einschränkung",
+					"course": "Grammaire/Negation.txt",
+					"exercises": "Grammaire/Negation.json",
+					"prerequisites": [
+						"l_fr_prepositions_lieu"
+					],
+					"sheet": "lesson_de_fr_l_fr_negation.json"
+				},
+				{
+					"id": "l_fr_present_er",
+					"title": "Präsens der Verben auf -er",
+					"course": "Conjugaison/Present_ER.txt",
+					"exercises": "Conjugaison/Present_ER.json",
+					"prerequisites": [
+						"l_fr_negation"
+					],
+					"sheet": "lesson_de_fr_l_fr_present_er.json"
 				}
 			]
 		}

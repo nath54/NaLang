@@ -1,0 +1,29 @@
+{
+	"schema": 2,
+	"id": "l_fr_present_er",
+	"name": {
+		"de": "Präsens der Verben auf -er",
+		"fr": "Présent des verbes en -er"
+	},
+	"langs": ["de", "fr"],
+	"lesson": "l_fr_present_er",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_present_er_01": {"importance": {"default": 0.5}, "de": ["ich spreche"], "fr": ["je parle"]},
+		"l_fr_present_er_02": {"importance": {"default": 0.5}, "de": ["du sprichst"], "fr": ["tu parles"]},
+		"l_fr_present_er_03": {"importance": {"default": 0.5}, "de": ["er spricht"], "fr": ["il parle"]},
+		"l_fr_present_er_04": {"importance": {"default": 0.5}, "de": ["wir sprechen"], "fr": ["nous parlons"]},
+		"l_fr_present_er_05": {"importance": {"default": 0.5}, "de": ["ihr sprecht"], "fr": ["vous parlez"]},
+		"l_fr_present_er_06": {"importance": {"default": 0.5}, "de": ["sie sprechen"], "fr": ["ils parlent"]},
+		"l_fr_present_er_07": {"importance": {"default": 0.5}, "de": ["ich wohne"], "fr": ["j'habite"]},
+		"l_fr_present_er_08": {"importance": {"default": 0.5}, "de": ["wir wohnen"], "fr": ["nous habitons"]},
+		"l_fr_present_er_09": {"importance": {"default": 0.5}, "de": ["ich arbeite"], "fr": ["je travaille"]},
+		"l_fr_present_er_10": {"importance": {"default": 0.5}, "de": ["wir arbeiten"], "fr": ["nous travaillons"]},
+		"l_fr_present_er_11": {"importance": {"default": 0.5}, "de": ["wir essen"], "fr": ["nous mangeons"]},
+		"l_fr_present_er_12": {"importance": {"default": 0.5}, "de": ["wir beginnen"], "fr": ["nous commençons"]},
+		"l_fr_present_er_13": {"importance": {"default": 0.5}, "de": ["ich kaufe"], "fr": ["j'achète"]},
+		"l_fr_present_er_14": {"importance": {"default": 0.5}, "de": ["ich bevorzuge"], "fr": ["je préfère"]},
+		"l_fr_present_er_15": {"importance": {"default": 0.5}, "de": ["ich gehe"], "fr": ["je vais"]},
+		"l_fr_present_er_16": {"importance": {"default": 0.5}, "de": ["wir gehen"], "fr": ["nous allons"]}
+	}
+}

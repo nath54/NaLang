@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_adjectifs",
+	"src": "de",
+	"dst": "fr",
+	"title": "Adjektive und Angleichung – Übungen",
+	"subtopics": [
+		{
+			"id": "accord",
+			"title": "Angleichung",
+			"exercises": [
+				{
+					"id": "l_fr_adjectifs_s01_ex01",
+					"type": "mcq",
+					"prompt": "Welche Form ist feminin Singular?",
+					"choices": ["petit", "petite", "petits"],
+					"answer": 1,
+					"explanation": "Die feminine Form von petit ist petite."
+				},
+				{
+					"id": "l_fr_adjectifs_s01_ex02",
+					"type": "cloze",
+					"prompt": "große Frau = une ___ femme",
+					"translation": "große Frau = une grande femme",
+					"answer": ["grande"],
+					"explanation": "grand wird vor einem femininen Substantiv zu grande."
+				},
+				{
+					"id": "l_fr_adjectifs_s01_ex03",
+					"type": "cloze",
+					"prompt": "kleine Bücher = des ___ livres",
+					"translation": "kleine Bücher = des petits livres",
+					"answer": ["petits"],
+					"explanation": "Die maskuline Pluralform von petit ist petits."
+				},
+				{
+					"id": "l_fr_adjectifs_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ein schönes Haus",
+					"answer": ["une belle maison"],
+					"explanation": "beau wird vor femininem Substantiv zu belle."
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Unregelmäßige Formen",
+			"exercises": [
+				{
+					"id": "l_fr_adjectifs_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet die weibliche Form von „vieux“?",
+					"choices": ["vieuxe", "vieille", "vieilles"],
+					"answer": 1,
+					"explanation": "vieux → vieille."
+				},
+				{
+					"id": "l_fr_adjectifs_s02_ex02",
+					"type": "cloze",
+					"prompt": "ein gutes Essen = un ___ repas",
+					"translation": "ein gutes Essen = un bon repas",
+					"answer": ["bon"],
+					"explanation": "bon = gut (maskulin Singular)."
+				},
+				{
+					"id": "l_fr_adjectifs_s02_ex03",
+					"type": "cloze",
+					"prompt": "eine gute Idee = une ___ idée",
+					"translation": "eine gute Idee = une bonne idée",
+					"answer": ["bonne"],
+					"explanation": "bon wird feminin zu bonne."
+				},
+				{
+					"id": "l_fr_adjectifs_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ein weißes Hemd",
+					"answer": ["une chemise blanche"],
+					"explanation": "blanc wird feminin zu blanche."
+				}
+			]
+		},
+		{
+			"id": "place",
+			"title": "Stellung und Beispiele",
+			"exercises": [
+				{
+					"id": "l_fr_adjectifs_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wo steht das Adjektiv normalerweise?",
+					"choices": ["immer vor dem Substantiv", "meistens nach dem Substantiv", "immer am Satzende"],
+					"answer": 1,
+					"explanation": "Die meisten französischen Adjektive stehen nach dem Substantiv."
+				},
+				{
+					"id": "l_fr_adjectifs_s03_ex02",
+					"type": "cloze",
+					"prompt": "ein interessantes Buch = un livre ___",
+					"translation": "ein interessantes Buch = un livre intéressant",
+					"answer": ["intéressant"],
+					"explanation": "intéressant steht nach dem Substantiv."
+				},
+				{
+					"id": "l_fr_adjectifs_s03_ex03",
+					"type": "cloze",
+					"prompt": "glückliche Kinder = des enfants ___",
+					"translation": "glückliche Kinder = des enfants heureux",
+					"answer": ["heureux"],
+					"explanation": "heureux ist die maskuline Pluralform."
+				},
+				{
+					"id": "l_fr_adjectifs_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: eine alte Frau",
+					"answer": ["une vieille femme"],
+					"explanation": "vieux wird vor femininem Substantiv zu vieille."
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_present_er",
+	"src": "de",
+	"dst": "fr",
+	"title": "Präsens der Verben auf -er – Übungen",
+	"subtopics": [
+		{
+			"id": "parler",
+			"title": "parler",
+			"exercises": [
+				{
+					"id": "l_fr_present_er_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich spreche“?",
+					"choices": ["je parle", "je parles", "je parlons"],
+					"answer": 0,
+					"explanation": "je parle = ich spreche."
+				},
+				{
+					"id": "l_fr_present_er_s01_ex02",
+					"type": "cloze",
+					"prompt": "du sprichst = tu ___",
+					"translation": "du sprichst = tu parles",
+					"answer": ["parles"],
+					"explanation": "tu parles = du sprichst."
+				},
+				{
+					"id": "l_fr_present_er_s01_ex03",
+					"type": "cloze",
+					"prompt": "wir sprechen = nous ___",
+					"translation": "wir sprechen = nous parlons",
+					"answer": ["parlons"],
+					"explanation": "nous parlons = wir sprechen."
+				},
+				{
+					"id": "l_fr_present_er_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: sie sprechen (Mehrzahl)",
+					"answer": ["ils parlent"],
+					"explanation": "ils parlent = sie sprechen."
+				}
+			]
+		},
+		{
+			"id": "autres",
+			"title": "Weitere Verben",
+			"exercises": [
+				{
+					"id": "l_fr_present_er_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich wohne“?",
+					"choices": ["j'habite", "je habite", "j'habites"],
+					"answer": 0,
+					"explanation": "j'habite = ich wohne."
+				},
+				{
+					"id": "l_fr_present_er_s02_ex02",
+					"type": "cloze",
+					"prompt": "wir arbeiten = nous ___",
+					"translation": "wir arbeiten = nous travaillons",
+					"answer": ["travaillons"],
+					"explanation": "nous travaillons = wir arbeiten."
+				},
+				{
+					"id": "l_fr_present_er_s02_ex03",
+					"type": "cloze",
+					"prompt": "ich arbeite = je ___",
+					"translation": "ich arbeite = je travaille",
+					"answer": ["travaille"],
+					"explanation": "je travaille = ich arbeite."
+				},
+				{
+					"id": "l_fr_present_er_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: wir wohnen",
+					"answer": ["nous habitons"],
+					"explanation": "nous habitons = wir wohnen."
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Schreibweisen und aller",
+			"exercises": [
+				{
+					"id": "l_fr_present_er_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „wir essen“?",
+					"choices": ["nous mangons", "nous mangeons", "nous mangez"],
+					"answer": 1,
+					"explanation": "Bei manger steht vor o ein e: nous mangeons."
+				},
+				{
+					"id": "l_fr_present_er_s03_ex02",
+					"type": "cloze",
+					"prompt": "wir beginnen = nous ___",
+					"translation": "wir beginnen = nous commençons",
+					"answer": ["commençons"],
+					"explanation": "Bei commencer wird c vor o zu ç: nous commençons."
+				},
+				{
+					"id": "l_fr_present_er_s03_ex03",
+					"type": "cloze",
+					"prompt": "ich kaufe = j'___",
+					"translation": "ich kaufe = j'achète",
+					"answer": ["achète"],
+					"explanation": "acheter wird zu j'achète."
+				},
+				{
+					"id": "l_fr_present_er_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ich gehe",
+					"answer": ["je vais"],
+					"explanation": "aller ist unregelmäßig: je vais."
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_prepositions_lieu",
+	"src": "de",
+	"dst": "fr",
+	"title": "Präpositionen und Artikelverschmelzungen – Übungen",
+	"subtopics": [
+		{
+			"id": "lieu",
+			"title": "Ortspräpositionen",
+			"exercises": [
+				{
+					"id": "l_fr_prepositions_lieu_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „sur“?",
+					"choices": ["unter", "auf", "in"],
+					"answer": 1,
+					"explanation": "sur = auf."
+				},
+				{
+					"id": "l_fr_prepositions_lieu_s01_ex02",
+					"type": "cloze",
+					"prompt": "unter = ___",
+					"translation": "unter = sous",
+					"answer": ["sous"],
+					"explanation": "sous = unter."
+				},
+				{
+					"id": "l_fr_prepositions_lieu_s01_ex03",
+					"type": "cloze",
+					"prompt": "zwischen = ___",
+					"translation": "zwischen = entre",
+					"answer": ["entre"],
+					"explanation": "entre = zwischen."
+				},
+				{
+					"id": "l_fr_prepositions_lieu_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: bei",
+					"answer": ["chez"],
+					"explanation": "chez = bei (jemandem)."
+				}
+			]
+		},
+		{
+			"id": "contractions",
+			"title": "Artikelverschmelzungen",
+			"exercises": [
+				{
+					"id": "l_fr_prepositions_lieu_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet à + le?",
+					"choices": ["au", "aux", "du"],
+					"answer": 0,
+					"explanation": "à + le = au."
+				},
+				{
+					"id": "l_fr_prepositions_lieu_s02_ex02",
+					"type": "cloze",
+					"prompt": "de + les = ___",
+					"translation": "de + les = des",
+					"answer": ["des"],
+					"explanation": "de + les = des."
+				},
+				{
+					"id": "l_fr_prepositions_lieu_s02_ex03",
+					"type": "cloze",
+					"prompt": "zum Markt = ___ marché",
+					"translation": "zum Markt = au marché",
+					"answer": ["au"],
+					"explanation": "à + le marché = au marché."
+				},
+				{
+					"id": "l_fr_prepositions_lieu_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: vom Büro",
+					"answer": ["du bureau"],
+					"explanation": "de + le bureau = du bureau."
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Sätze",
+			"exercises": [
+				{
+					"id": "l_fr_prepositions_lieu_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „Das Buch ist auf dem Tisch.“?",
+					"choices": ["Le livre est sous la table.", "Le livre est sur la table.", "Le livre est dans la table."],
+					"answer": 1,
+					"explanation": "sur la table = auf dem Tisch."
+				},
+				{
+					"id": "l_fr_prepositions_lieu_s03_ex02",
+					"type": "cloze",
+					"prompt": "Die Katze ist unter dem Stuhl. = Le chat est ___ la chaise.",
+					"translation": "Die Katze ist unter dem Stuhl. = Le chat est sous la chaise.",
+					"answer": ["sous"],
+					"explanation": "sous la chaise = unter dem Stuhl."
+				},
+				{
+					"id": "l_fr_prepositions_lieu_s03_ex03",
+					"type": "cloze",
+					"prompt": "Wir sprechen mit den Kindern. = Nous parlons ___ enfants.",
+					"translation": "Wir sprechen mit den Kindern. = Nous parlons aux enfants.",
+					"answer": ["aux"],
+					"explanation": "à + les enfants = aux enfants."
+				},
+				{
+					"id": "l_fr_prepositions_lieu_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich bin bei meinem Freund.",
+					"answer": ["Je suis chez mon ami."],
+					"explanation": "Je suis chez mon ami. = Ich bin bei meinem Freund."
+				}
+			]
+		}
+	]
+}
