@@ -11,7 +11,7 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
-PAIRS = [("fr", "de"), ("en", "fr"), ("fr", "es"), ("fr", "en"), ("fr", "kr"), ("fr", "cn")]
+PAIRS = [("fr", "de"), ("en", "fr"), ("fr", "es"), ("fr", "en"), ("fr", "kr"), ("fr", "cn"), ("fr", "jp")]
 FICHE_FILES = sorted((DATA / "fiches").glob("*.json"))
 LESSON_SHEET_FILES = sorted((DATA / "fiches").glob("lesson_*.json"))
 COURSE_FILES = sorted(

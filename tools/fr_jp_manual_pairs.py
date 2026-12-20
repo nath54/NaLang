@@ -1,0 +1,57 @@
+"""Curated fr -> ja pairs for table/culture-heavy Japanese lessons."""
+
+MANUAL_PAIRS = {
+    "l_jp_ecriture_kanji_bases_radicaux_communs": [
+        ("personne", "人"), ("bouche", "口"), ("montagne", "山"),
+        ("rivière", "川"), ("soleil", "日"), ("lune", "月"),
+        ("arbre", "木"), ("eau", "水"), ("feu", "火"),
+        ("cœur", "心"), ("main", "手"), ("œil", "目"),
+        ("oreille", "耳"), ("pied", "足"),
+    ],
+    "l_jp_expressions_idiomatiques_kotowaza_proverbes": [
+        ("Même le singe tombe de l'arbre.", "猿も木から落ちる"),
+        ("Avec de la patience, on vient à bout de tout.", "石の上にも三年"),
+        ("Tomber sept fois et se relever huit fois.", "七転び八起き"),
+        ("Préférer le concret aux apparences.", "花より団子"),
+        ("La grenouille au fond du puits ne connaît pas la mer.", "井の中の蛙大海を知らず"),
+        ("Plus on se dépêche, plus il faut prendre son temps.", "急がば回れ"),
+        ("La persévérance est une force.", "継続は力なり"),
+        ("Un voyage de mille lieues commence par un pas.", "千里の道も一歩から"),
+        ("Chaque rencontre est unique.", "一期一会"),
+        ("Ne pas oublier ses débuts.", "初心忘るべからず"),
+    ],
+    "l_jp_prononciation_sons_de_base_consonnes": [
+        ("ka", "か"), ("ki", "き"), ("ku", "く"),
+        ("ke", "け"), ("ko", "こ"), ("sa", "さ"),
+        ("shi", "し"), ("su", "す"), ("se", "せ"),
+        ("so", "そ"), ("ta", "た"), ("chi", "ち"),
+        ("tsu", "つ"), ("te", "て"), ("to", "と"),
+    ],
+    "l_jp_verbes_et_temps_formes_verbales_forme_imperative": [
+        ("Va !", "行け"), ("Viens !", "来い"), ("Mange !", "食べろ"),
+        ("Regarde !", "見ろ"), ("Assieds-toi !", "座れ"),
+        ("Attends !", "待て"), ("Parle !", "話せ"),
+        ("Écris !", "書け"), ("Lis !", "読め"),
+        ("Lève-toi !", "起きろ"), ("Ne fais pas !", "するな"),
+        ("Ne va pas !", "行くな"),
+    ],
+    "l_jp_verbes_et_temps_modalites_necessite_nakerehanaranai": [
+        ("Je dois aller.", "行かなければならない"),
+        ("Je dois manger.", "食べなければならない"),
+        ("Je dois étudier.", "勉強しなければならない"),
+        ("Je dois travailler.", "働かなければならない"),
+        ("Je dois attendre.", "待たなければならない"),
+        ("Je dois le faire.", "しなければならない"),
+        ("Je dois venir.", "来なければならない"),
+        ("Je dois lire.", "読まなければならない"),
+        ("Je dois écrire.", "書かなければならない"),
+        ("Je dois dormir.", "寝なければならない"),
+    ],
+    "l_jp_ecriture_kanji_niveaux_jlpt_n3": [
+        ("montagne", "山"), ("rivière", "川"), ("forêt", "森"),
+        ("bois", "林"), ("population", "人口"), ("volcan", "火山"),
+        ("mercredi", "水曜日"), ("lundi", "月曜日"), ("mardi", "火曜日"),
+        ("jeudi", "木曜日"), ("vendredi", "金曜日"), ("samedi", "土曜日"),
+        ("dimanche", "日曜日"),
+    ],
+}
