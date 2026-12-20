@@ -1,0 +1,603 @@
+{
+	"schema": 1,
+	"src": "fr",
+	"dst": "cn",
+	"units": [
+		{
+			"id": "u1_caracteres",
+			"title": "Caractères chinois",
+			"description": "Traits, radicaux, bases et niveaux HSK.",
+			"lessons": [
+				{
+					"id": "l_cn_caracteres_bases_ordre_des_traits",
+					"title": "Ordre des Traits",
+					"course": "Caracteres/Bases/Ordre_des_Traits.txt",
+					"exercises": "Caracteres/Bases/Ordre_des_Traits.json",
+					"prerequisites": []
+				},
+				{
+					"id": "l_cn_caracteres_bases_radicaux_communs",
+					"title": "Radicaux Communs",
+					"course": "Caracteres/Bases/Radicaux_Communs.txt",
+					"exercises": "Caracteres/Bases/Radicaux_Communs.json",
+					"prerequisites": [
+						"l_cn_caracteres_bases_ordre_des_traits"
+					]
+				},
+				{
+					"id": "l_cn_caracteres_bases_traits_fondamentaux",
+					"title": "Traits Fondamentaux",
+					"course": "Caracteres/Bases/Traits_Fondamentaux.txt",
+					"exercises": "Caracteres/Bases/Traits_Fondamentaux.json",
+					"prerequisites": [
+						"l_cn_caracteres_bases_radicaux_communs"
+					]
+				},
+				{
+					"id": "l_cn_caracteres_niveaux_hsk1",
+					"title": "HSK1",
+					"course": "Caracteres/Niveaux/HSK1.txt",
+					"exercises": "Caracteres/Niveaux/HSK1.json",
+					"prerequisites": [
+						"l_cn_caracteres_bases_traits_fondamentaux"
+					]
+				},
+				{
+					"id": "l_cn_caracteres_niveaux_hsk2",
+					"title": "HSK2",
+					"course": "Caracteres/Niveaux/HSK2.txt",
+					"exercises": "Caracteres/Niveaux/HSK2.json",
+					"prerequisites": [
+						"l_cn_caracteres_niveaux_hsk1"
+					]
+				},
+				{
+					"id": "l_cn_caracteres_niveaux_hsk3",
+					"title": "HSK3",
+					"course": "Caracteres/Niveaux/HSK3.txt",
+					"exercises": "Caracteres/Niveaux/HSK3.json",
+					"prerequisites": [
+						"l_cn_caracteres_niveaux_hsk2"
+					]
+				},
+				{
+					"id": "l_cn_caracteres_niveaux_hsk4",
+					"title": "HSK4",
+					"course": "Caracteres/Niveaux/HSK4.txt",
+					"exercises": "Caracteres/Niveaux/HSK4.json",
+					"prerequisites": [
+						"l_cn_caracteres_niveaux_hsk3"
+					]
+				},
+				{
+					"id": "l_cn_caracteres_niveaux_hsk5",
+					"title": "HSK5",
+					"course": "Caracteres/Niveaux/HSK5.txt",
+					"exercises": "Caracteres/Niveaux/HSK5.json",
+					"prerequisites": [
+						"l_cn_caracteres_niveaux_hsk4"
+					]
+				},
+				{
+					"id": "l_cn_caracteres_niveaux_hsk6",
+					"title": "HSK6",
+					"course": "Caracteres/Niveaux/HSK6.txt",
+					"exercises": "Caracteres/Niveaux/HSK6.json",
+					"prerequisites": [
+						"l_cn_caracteres_niveaux_hsk5"
+					]
+				}
+			]
+		},
+		{
+			"id": "u2_prononciation",
+			"title": "Prononciation",
+			"description": "Pinyin, tons, initiales, finales et sons spécifiques.",
+			"lessons": [
+				{
+					"id": "l_cn_prononciation_pinyin_finales",
+					"title": "Finales",
+					"course": "Prononciation/Pinyin/Finales.txt",
+					"exercises": "Prononciation/Pinyin/Finales.json",
+					"prerequisites": [
+						"l_cn_caracteres_niveaux_hsk6"
+					]
+				},
+				{
+					"id": "l_cn_prononciation_pinyin_initiales",
+					"title": "Initiales",
+					"course": "Prononciation/Pinyin/Initiales.txt",
+					"exercises": "Prononciation/Pinyin/Initiales.json",
+					"prerequisites": [
+						"l_cn_prononciation_pinyin_finales"
+					]
+				},
+				{
+					"id": "l_cn_prononciation_pinyin_tons",
+					"title": "Tons",
+					"course": "Prononciation/Pinyin/Tons.txt",
+					"exercises": "Prononciation/Pinyin/Tons.json",
+					"prerequisites": [
+						"l_cn_prononciation_pinyin_initiales"
+					]
+				},
+				{
+					"id": "l_cn_prononciation_sons_specifiques_consonnes_aspirees",
+					"title": "Consonnes Aspirees",
+					"course": "Prononciation/Sons_Specifiques/Consonnes_Aspirees.txt",
+					"exercises": "Prononciation/Sons_Specifiques/Consonnes_Aspirees.json",
+					"prerequisites": [
+						"l_cn_prononciation_pinyin_tons"
+					]
+				},
+				{
+					"id": "l_cn_prononciation_sons_specifiques_sons_difficiles",
+					"title": "Sons Difficiles",
+					"course": "Prononciation/Sons_Specifiques/Sons_Difficiles.txt",
+					"exercises": "Prononciation/Sons_Specifiques/Sons_Difficiles.json",
+					"prerequisites": [
+						"l_cn_prononciation_sons_specifiques_consonnes_aspirees"
+					]
+				}
+			]
+		},
+		{
+			"id": "u3_grammaire",
+			"title": "Grammaire",
+			"description": "Particules, structures de base, structures avancées et aspects.",
+			"lessons": [
+				{
+					"id": "l_cn_grammaire_particules_ba_ba",
+					"title": "Ba ba",
+					"course": "Grammaire/Particules/Ba_ba.txt",
+					"exercises": "Grammaire/Particules/Ba_ba.json",
+					"prerequisites": [
+						"l_cn_prononciation_sons_specifiques_sons_difficiles"
+					]
+				},
+				{
+					"id": "l_cn_grammaire_particules_de_de",
+					"title": "De de",
+					"course": "Grammaire/Particules/De_de.txt",
+					"exercises": "Grammaire/Particules/De_de.json",
+					"prerequisites": [
+						"l_cn_grammaire_particules_ba_ba"
+					]
+				},
+				{
+					"id": "l_cn_grammaire_particules_le_le",
+					"title": "Le le",
+					"course": "Grammaire/Particules/Le_le.txt",
+					"exercises": "Grammaire/Particules/Le_le.json",
+					"prerequisites": [
+						"l_cn_grammaire_particules_de_de"
+					]
+				},
+				{
+					"id": "l_cn_grammaire_particules_ma_ma",
+					"title": "Ma ma",
+					"course": "Grammaire/Particules/Ma_ma.txt",
+					"exercises": "Grammaire/Particules/Ma_ma.json",
+					"prerequisites": [
+						"l_cn_grammaire_particules_le_le"
+					]
+				},
+				{
+					"id": "l_cn_grammaire_structure_de_base_ordre_des_mots",
+					"title": "Ordre des Mots",
+					"course": "Grammaire/Structure_de_Base/Ordre_des_Mots.txt",
+					"exercises": "Grammaire/Structure_de_Base/Ordre_des_Mots.json",
+					"prerequisites": [
+						"l_cn_grammaire_particules_ma_ma"
+					]
+				},
+				{
+					"id": "l_cn_grammaire_structure_de_base_phrases_simples",
+					"title": "Phrases Simples",
+					"course": "Grammaire/Structure_de_Base/Phrases_Simples.txt",
+					"exercises": "Grammaire/Structure_de_Base/Phrases_Simples.json",
+					"prerequisites": [
+						"l_cn_grammaire_structure_de_base_ordre_des_mots"
+					]
+				},
+				{
+					"id": "l_cn_grammaire_structure_de_base_questions",
+					"title": "Questions",
+					"course": "Grammaire/Structure_de_Base/Questions.txt",
+					"exercises": "Grammaire/Structure_de_Base/Questions.json",
+					"prerequisites": [
+						"l_cn_grammaire_structure_de_base_phrases_simples"
+					]
+				},
+				{
+					"id": "l_cn_grammaire_structures_avancees_comparaisons",
+					"title": "Comparaisons",
+					"course": "Grammaire/Structures_Avancees/Comparaisons.txt",
+					"exercises": "Grammaire/Structures_Avancees/Comparaisons.json",
+					"prerequisites": [
+						"l_cn_grammaire_structure_de_base_questions"
+					]
+				},
+				{
+					"id": "l_cn_grammaire_structures_avancees_complement_de_direction",
+					"title": "Complement de Direction",
+					"course": "Grammaire/Structures_Avancees/Complement_de_Direction.txt",
+					"exercises": "Grammaire/Structures_Avancees/Complement_de_Direction.json",
+					"prerequisites": [
+						"l_cn_grammaire_structures_avancees_comparaisons"
+					]
+				},
+				{
+					"id": "l_cn_grammaire_structures_avancees_complement_de_resultat",
+					"title": "Complement de Resultat",
+					"course": "Grammaire/Structures_Avancees/Complement_de_Resultat.txt",
+					"exercises": "Grammaire/Structures_Avancees/Complement_de_Resultat.json",
+					"prerequisites": [
+						"l_cn_grammaire_structures_avancees_complement_de_direction"
+					]
+				},
+				{
+					"id": "l_cn_grammaire_structures_avancees_phrases_conditionnelles",
+					"title": "Phrases Conditionnelles",
+					"course": "Grammaire/Structures_Avancees/Phrases_Conditionnelles.txt",
+					"exercises": "Grammaire/Structures_Avancees/Phrases_Conditionnelles.json",
+					"prerequisites": [
+						"l_cn_grammaire_structures_avancees_complement_de_resultat"
+					]
+				},
+				{
+					"id": "l_cn_grammaire_temps_et_aspect_aspect_perfectif",
+					"title": "Aspect Perfectif",
+					"course": "Grammaire/Temps_et_Aspect/Aspect_Perfectif.txt",
+					"exercises": "Grammaire/Temps_et_Aspect/Aspect_Perfectif.json",
+					"prerequisites": [
+						"l_cn_grammaire_structures_avancees_phrases_conditionnelles"
+					]
+				},
+				{
+					"id": "l_cn_grammaire_temps_et_aspect_aspect_progressif",
+					"title": "Aspect Progressif",
+					"course": "Grammaire/Temps_et_Aspect/Aspect_Progressif.txt",
+					"exercises": "Grammaire/Temps_et_Aspect/Aspect_Progressif.json",
+					"prerequisites": [
+						"l_cn_grammaire_temps_et_aspect_aspect_perfectif"
+					]
+				},
+				{
+					"id": "l_cn_grammaire_temps_et_aspect_futur",
+					"title": "Futur",
+					"course": "Grammaire/Temps_et_Aspect/Futur.txt",
+					"exercises": "Grammaire/Temps_et_Aspect/Futur.json",
+					"prerequisites": [
+						"l_cn_grammaire_temps_et_aspect_aspect_progressif"
+					]
+				},
+				{
+					"id": "l_cn_grammaire_temps_et_aspect_passe",
+					"title": "Passe",
+					"course": "Grammaire/Temps_et_Aspect/Passe.txt",
+					"exercises": "Grammaire/Temps_et_Aspect/Passe.json",
+					"prerequisites": [
+						"l_cn_grammaire_temps_et_aspect_futur"
+					]
+				},
+				{
+					"id": "l_cn_grammaire_temps_et_aspect_present",
+					"title": "Present",
+					"course": "Grammaire/Temps_et_Aspect/Present.txt",
+					"exercises": "Grammaire/Temps_et_Aspect/Present.json",
+					"prerequisites": [
+						"l_cn_grammaire_temps_et_aspect_passe"
+					]
+				}
+			]
+		},
+		{
+			"id": "u4_parties_du_discours",
+			"title": "Parties du discours",
+			"description": "Adjectifs, adverbes, classificateurs, noms, pronoms et verbes.",
+			"lessons": [
+				{
+					"id": "l_cn_parties_du_discours_adjectifs",
+					"title": "Adjectifs",
+					"course": "Parties_du_Discours/Adjectifs.txt",
+					"exercises": "Parties_du_Discours/Adjectifs.json",
+					"prerequisites": [
+						"l_cn_grammaire_temps_et_aspect_present"
+					]
+				},
+				{
+					"id": "l_cn_parties_du_discours_adverbes",
+					"title": "Adverbes",
+					"course": "Parties_du_Discours/Adverbes.txt",
+					"exercises": "Parties_du_Discours/Adverbes.json",
+					"prerequisites": [
+						"l_cn_parties_du_discours_adjectifs"
+					]
+				},
+				{
+					"id": "l_cn_parties_du_discours_classificateurs",
+					"title": "Classificateurs",
+					"course": "Parties_du_Discours/Classificateurs.txt",
+					"exercises": "Parties_du_Discours/Classificateurs.json",
+					"prerequisites": [
+						"l_cn_parties_du_discours_adverbes"
+					]
+				},
+				{
+					"id": "l_cn_parties_du_discours_noms",
+					"title": "Noms",
+					"course": "Parties_du_Discours/Noms.txt",
+					"exercises": "Parties_du_Discours/Noms.json",
+					"prerequisites": [
+						"l_cn_parties_du_discours_classificateurs"
+					]
+				},
+				{
+					"id": "l_cn_parties_du_discours_pronoms",
+					"title": "Pronoms",
+					"course": "Parties_du_Discours/Pronoms.txt",
+					"exercises": "Parties_du_Discours/Pronoms.json",
+					"prerequisites": [
+						"l_cn_parties_du_discours_noms"
+					]
+				},
+				{
+					"id": "l_cn_parties_du_discours_verbes",
+					"title": "Verbes",
+					"course": "Parties_du_Discours/Verbes.txt",
+					"exercises": "Parties_du_Discours/Verbes.json",
+					"prerequisites": [
+						"l_cn_parties_du_discours_pronoms"
+					]
+				}
+			]
+		},
+		{
+			"id": "u5_verbes_et_temps",
+			"title": "Verbes et temps",
+			"description": "Aspects, expressions temporelles, modalités et structures spéciales.",
+			"lessons": [
+				{
+					"id": "l_cn_verbes_et_temps_aspects_continuatif_zhe",
+					"title": "Continuatif zhe",
+					"course": "Verbes_et_Temps/Aspects/Continuatif_zhe.txt",
+					"exercises": "Verbes_et_Temps/Aspects/Continuatif_zhe.json",
+					"prerequisites": [
+						"l_cn_parties_du_discours_verbes"
+					]
+				},
+				{
+					"id": "l_cn_verbes_et_temps_aspects_experientiel_guo",
+					"title": "Experientiel guo",
+					"course": "Verbes_et_Temps/Aspects/Experientiel_guo.txt",
+					"exercises": "Verbes_et_Temps/Aspects/Experientiel_guo.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_aspects_continuatif_zhe"
+					]
+				},
+				{
+					"id": "l_cn_verbes_et_temps_aspects_perfectif_le",
+					"title": "Perfectif le",
+					"course": "Verbes_et_Temps/Aspects/Perfectif_le.txt",
+					"exercises": "Verbes_et_Temps/Aspects/Perfectif_le.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_aspects_experientiel_guo"
+					]
+				},
+				{
+					"id": "l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai",
+					"title": "Progressif zai zhengzai",
+					"course": "Verbes_et_Temps/Aspects/Progressif_zai_zhengzai.txt",
+					"exercises": "Verbes_et_Temps/Aspects/Progressif_zai_zhengzai.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_aspects_perfectif_le"
+					]
+				},
+				{
+					"id": "l_cn_verbes_et_temps_expressions_temporelles_futur",
+					"title": "Futur",
+					"course": "Verbes_et_Temps/Expressions_Temporelles/Futur.txt",
+					"exercises": "Verbes_et_Temps/Expressions_Temporelles/Futur.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai"
+					]
+				},
+				{
+					"id": "l_cn_verbes_et_temps_expressions_temporelles_habitude",
+					"title": "Habitude",
+					"course": "Verbes_et_Temps/Expressions_Temporelles/Habitude.txt",
+					"exercises": "Verbes_et_Temps/Expressions_Temporelles/Habitude.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_expressions_temporelles_futur"
+					]
+				},
+				{
+					"id": "l_cn_verbes_et_temps_expressions_temporelles_passe",
+					"title": "Passe",
+					"course": "Verbes_et_Temps/Expressions_Temporelles/Passe.txt",
+					"exercises": "Verbes_et_Temps/Expressions_Temporelles/Passe.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_expressions_temporelles_habitude"
+					]
+				},
+				{
+					"id": "l_cn_verbes_et_temps_expressions_temporelles_present",
+					"title": "Present",
+					"course": "Verbes_et_Temps/Expressions_Temporelles/Present.txt",
+					"exercises": "Verbes_et_Temps/Expressions_Temporelles/Present.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_expressions_temporelles_passe"
+					]
+				},
+				{
+					"id": "l_cn_verbes_et_temps_modalites_capacite_neng_ke_yi",
+					"title": "Capacite Neng Ke Yi",
+					"course": "Verbes_et_Temps/Modalites/Capacite_Neng_Ke_Yi.txt",
+					"exercises": "Verbes_et_Temps/Modalites/Capacite_Neng_Ke_Yi.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_expressions_temporelles_present"
+					]
+				},
+				{
+					"id": "l_cn_verbes_et_temps_modalites_necessite_yao_de",
+					"title": "Necessite Yao De",
+					"course": "Verbes_et_Temps/Modalites/Necessite_Yao_De.txt",
+					"exercises": "Verbes_et_Temps/Modalites/Necessite_Yao_De.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_modalites_capacite_neng_ke_yi"
+					]
+				},
+				{
+					"id": "l_cn_verbes_et_temps_modalites_permission_ke_yi",
+					"title": "Permission Ke Yi",
+					"course": "Verbes_et_Temps/Modalites/Permission_Ke_Yi.txt",
+					"exercises": "Verbes_et_Temps/Modalites/Permission_Ke_Yi.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_modalites_necessite_yao_de"
+					]
+				},
+				{
+					"id": "l_cn_verbes_et_temps_modalites_possibilite_hui",
+					"title": "Possibilite Hui",
+					"course": "Verbes_et_Temps/Modalites/Possibilite_Hui.txt",
+					"exercises": "Verbes_et_Temps/Modalites/Possibilite_Hui.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_modalites_permission_ke_yi"
+					]
+				},
+				{
+					"id": "l_cn_verbes_et_temps_structure_de_base_marqueurs_de_temps",
+					"title": "Marqueurs de Temps",
+					"course": "Verbes_et_Temps/Structure_de_Base/Marqueurs_de_Temps.txt",
+					"exercises": "Verbes_et_Temps/Structure_de_Base/Marqueurs_de_Temps.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_modalites_possibilite_hui"
+					]
+				},
+				{
+					"id": "l_cn_verbes_et_temps_structure_de_base_verbes_invariables",
+					"title": "Verbes Invariables",
+					"course": "Verbes_et_Temps/Structure_de_Base/Verbes_Invariables.txt",
+					"exercises": "Verbes_et_Temps/Structure_de_Base/Verbes_Invariables.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_structure_de_base_marqueurs_de_temps"
+					]
+				},
+				{
+					"id": "l_cn_verbes_et_temps_structures_speciales_complement_de_potentialite",
+					"title": "Complement de Potentialite",
+					"course": "Verbes_et_Temps/Structures_Speciales/Complement_de_Potentialite.txt",
+					"exercises": "Verbes_et_Temps/Structures_Speciales/Complement_de_Potentialite.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_structure_de_base_verbes_invariables"
+					]
+				},
+				{
+					"id": "l_cn_verbes_et_temps_structures_speciales_verbes_directionnels",
+					"title": "Verbes Directionnels",
+					"course": "Verbes_et_Temps/Structures_Speciales/Verbes_Directionnels.txt",
+					"exercises": "Verbes_et_Temps/Structures_Speciales/Verbes_Directionnels.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_structures_speciales_complement_de_potentialite"
+					]
+				},
+				{
+					"id": "l_cn_verbes_et_temps_structures_speciales_verbes_en_serie",
+					"title": "Verbes en Serie",
+					"course": "Verbes_et_Temps/Structures_Speciales/Verbes_en_Serie.txt",
+					"exercises": "Verbes_et_Temps/Structures_Speciales/Verbes_en_Serie.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_structures_speciales_verbes_directionnels"
+					]
+				},
+				{
+					"id": "l_cn_verbes_et_temps_structures_speciales_verbes_resultatifs",
+					"title": "Verbes Resultatifs",
+					"course": "Verbes_et_Temps/Structures_Speciales/Verbes_Resultatifs.txt",
+					"exercises": "Verbes_et_Temps/Structures_Speciales/Verbes_Resultatifs.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_structures_speciales_verbes_en_serie"
+					]
+				}
+			]
+		},
+		{
+			"id": "u6_culture",
+			"title": "Culture chinoise",
+			"description": "Calendrier, fêtes, histoire et étiquette.",
+			"lessons": [
+				{
+					"id": "l_cn_culture_calendrier_chinois",
+					"title": "Calendrier Chinois",
+					"course": "Culture/Calendrier_Chinois.txt",
+					"exercises": "Culture/Calendrier_Chinois.json",
+					"prerequisites": [
+						"l_cn_verbes_et_temps_structures_speciales_verbes_resultatifs"
+					]
+				},
+				{
+					"id": "l_cn_culture_etiquette",
+					"title": "etiquette",
+					"course": "Culture/etiquette.txt",
+					"exercises": "Culture/etiquette.json",
+					"prerequisites": [
+						"l_cn_culture_calendrier_chinois"
+					]
+				},
+				{
+					"id": "l_cn_culture_fetes_traditionnelles",
+					"title": "Fetes Traditionnelles",
+					"course": "Culture/Fetes_Traditionnelles.txt",
+					"exercises": "Culture/Fetes_Traditionnelles.json",
+					"prerequisites": [
+						"l_cn_culture_etiquette"
+					]
+				},
+				{
+					"id": "l_cn_culture_histoire_de_la_langue",
+					"title": "Histoire de la Langue",
+					"course": "Culture/Histoire_de_la_Langue.txt",
+					"exercises": "Culture/Histoire_de_la_Langue.json",
+					"prerequisites": [
+						"l_cn_culture_fetes_traditionnelles"
+					]
+				}
+			]
+		},
+		{
+			"id": "u7_expressions_idiomatiques",
+			"title": "Expressions idiomatiques",
+			"description": "Chengyu, expressions courantes et proverbes.",
+			"lessons": [
+				{
+					"id": "l_cn_expressions_idiomatiques_chengyu",
+					"title": "Chengyu",
+					"course": "Expressions_Idiomatiques/Chengyu.txt",
+					"exercises": "Expressions_Idiomatiques/Chengyu.json",
+					"prerequisites": [
+						"l_cn_culture_histoire_de_la_langue"
+					]
+				},
+				{
+					"id": "l_cn_expressions_idiomatiques_expressions_courantes",
+					"title": "Expressions Courantes",
+					"course": "Expressions_Idiomatiques/Expressions_Courantes.txt",
+					"exercises": "Expressions_Idiomatiques/Expressions_Courantes.json",
+					"prerequisites": [
+						"l_cn_expressions_idiomatiques_chengyu"
+					]
+				},
+				{
+					"id": "l_cn_expressions_idiomatiques_proverbes",
+					"title": "Proverbes",
+					"course": "Expressions_Idiomatiques/Proverbes.txt",
+					"exercises": "Expressions_Idiomatiques/Proverbes.json",
+					"prerequisites": [
+						"l_cn_expressions_idiomatiques_expressions_courantes"
+					]
+				}
+			]
+		}
+	]
+}

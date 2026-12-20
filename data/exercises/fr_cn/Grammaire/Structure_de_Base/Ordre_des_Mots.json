@@ -1,0 +1,87 @@
+{
+	"schema": 1,
+	"lesson": "l_cn_grammaire_structure_de_base_ordre_des_mots",
+	"src": "fr",
+	"dst": "cn",
+	"title": "Ordre des Mots — exercices",
+	"subtopics": [
+		{
+			"id": "l_cn_grammaire_structure_de_base_ordre_des_mots_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_cn_grammaire_structure_de_base_ordre_des_mots_ex_01",
+					"type": "typing",
+					"prompt": "Je mange",
+					"answer": [
+						"我吃饭。"
+					],
+					"explanation": "Traduire en chinois."
+				},
+				{
+					"id": "l_cn_grammaire_structure_de_base_ordre_des_mots_ex_02",
+					"type": "typing",
+					"prompt": "Je mangeais hier",
+					"answer": [
+						"我昨天吃饭。"
+					],
+					"explanation": "Traduire en chinois."
+				},
+				{
+					"id": "l_cn_grammaire_structure_de_base_ordre_des_mots_ex_03",
+					"type": "typing",
+					"prompt": "Je mange à la maison",
+					"answer": [
+						"我在家吃饭。"
+					],
+					"explanation": "Traduire en chinois."
+				},
+				{
+					"id": "l_cn_grammaire_structure_de_base_ordre_des_mots_ex_04",
+					"type": "typing",
+					"prompt": "Il marche lentement",
+					"answer": [
+						"他慢慢地走。"
+					],
+					"explanation": "Traduire en chinois."
+				},
+				{
+					"id": "l_cn_grammaire_structure_de_base_ordre_des_mots_ex_05",
+					"type": "typing",
+					"prompt": "Une belle fleur",
+					"answer": [
+						"漂亮的花。"
+					],
+					"explanation": "Traduire en chinois."
+				},
+				{
+					"id": "l_cn_grammaire_structure_de_base_ordre_des_mots_ex_06",
+					"type": "typing",
+					"prompt": "Je lis souvent",
+					"answer": [
+						"我常常看书。"
+					],
+					"explanation": "Traduire en chinois."
+				},
+				{
+					"id": "l_cn_grammaire_structure_de_base_ordre_des_mots_ex_07",
+					"type": "typing",
+					"prompt": "Où es-tu ?",
+					"answer": [
+						"你在哪儿？"
+					],
+					"explanation": "Traduire en chinois."
+				},
+				{
+					"id": "l_cn_grammaire_structure_de_base_ordre_des_mots_ex_08",
+					"type": "typing",
+					"prompt": "Je ne mange pas",
+					"answer": [
+						"我不吃饭。"
+					],
+					"explanation": "Traduire en chinois."
+				}
+			]
+		}
+	]
+}
