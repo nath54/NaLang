@@ -5,7 +5,7 @@
 > This is the current, prioritized roadmap. Completed release history is in git;
 > finished implementation checklists are intentionally not kept here.
 
-## Current state (0.9.8.9)
+## Current state (0.9.8.10)
 
 - `fr→de` and `en→fr` courses are complete with exercises and handcrafted lesson sheets.
 - Lesson sheet validation is wired into quiz results and counts toward mastery statistics.
