@@ -56,6 +56,10 @@ def check_web_files() -> None:
     index_html = (WEB_CHECK_DIR / "index.html").read_text(encoding="utf-8")
     if "index.js" not in index_html:
         raise RuntimeError("Web export index.html does not reference index.js")
+    if '"experimentalVK":true' not in index_html:
+        raise RuntimeError("Web export does not enable the touch virtual keyboard")
+    if '"focusCanvas":true' not in index_html:
+        raise RuntimeError("Web export does not focus the canvas on start")
 
 
 def main() -> int:
