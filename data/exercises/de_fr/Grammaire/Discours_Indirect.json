@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_discours_indirect",
+	"src": "de",
+	"dst": "fr",
+	"title": "Indirekte Rede – Übungen",
+	"subtopics": [
+		{
+			"id": "affirmations",
+			"title": "Aussagesätze",
+			"exercises": [
+				{
+					"id": "l_fr_discours_indirect_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet die indirekte Rede zu „Il dit : Je suis malade“?",
+					"choices": [
+						"Il dit qu'il est malade.",
+						"Il dit qu'il était malade.",
+						"Il dit si il est malade."
+					],
+					"answer": 0,
+					"explanation": "Il dit qu'il est malade."
+				},
+				{
+					"id": "l_fr_discours_indirect_s01_ex02",
+					"type": "cloze",
+					"prompt": "Er hat gesagt, dass er krank war. = Il a dit qu'il ___ malade.",
+					"translation": "Er hat gesagt, dass er krank war. = Il a dit qu'il était malade.",
+					"answer": [
+						"était"
+					],
+					"explanation": "Präsens wird nach Vergangenheit zu imparfait: était."
+				},
+				{
+					"id": "l_fr_discours_indirect_s01_ex03",
+					"type": "cloze",
+					"prompt": "Er hat gesagt, dass er fertig war. = Il a dit qu'il ___ fini.",
+					"translation": "Er hat gesagt, dass er fertig war. = Il a dit qu'il avait fini.",
+					"answer": [
+						"avait"
+					],
+					"explanation": "passé composé wird zu plus-que-parfait: avait fini."
+				},
+				{
+					"id": "l_fr_discours_indirect_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Sie hat gesagt, dass sie am nächsten Tag abreisen würde.",
+					"answer": [
+						"Elle a dit qu'elle partirait le lendemain."
+					],
+					"explanation": "Elle a dit qu'elle partirait le lendemain."
+				}
+			]
+		},
+		{
+			"id": "questions",
+			"title": "Fragen",
+			"exercises": [
+				{
+					"id": "l_fr_discours_indirect_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie gibt man „Tu viens ?“ indirekt wieder?",
+					"choices": [
+						"Il m'a demandé si je venais.",
+						"Il m'a demandé que je viens.",
+						"Il m'a demandé où je venais."
+					],
+					"answer": 0,
+					"explanation": "Ja/Nein-Frage mit si: Il m'a demandé si je venais."
+				},
+				{
+					"id": "l_fr_discours_indirect_s02_ex02",
+					"type": "cloze",
+					"prompt": "Sie hat mich gefragt, wo ich wohne. = Elle m'a demandé ___ j'habitais.",
+					"translation": "Sie hat mich gefragt, wo ich wohne. = Elle m'a demandé où j'habitais.",
+					"answer": [
+						"où"
+					],
+					"explanation": "où = wo."
+				},
+				{
+					"id": "l_fr_discours_indirect_s02_ex03",
+					"type": "cloze",
+					"prompt": "Er hat mich gefragt, ob ich komme. = Il m'a demandé ___ je venais.",
+					"translation": "Er hat mich gefragt, ob ich komme. = Il m'a demandé si je venais.",
+					"answer": [
+						"si"
+					],
+					"explanation": "si = ob."
+				},
+				{
+					"id": "l_fr_discours_indirect_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Sie hat mich gefragt, wo ich wohne.",
+					"answer": [
+						"Elle m'a demandé où j'habitais."
+					],
+					"explanation": "Elle m'a demandé où j'habitais."
+				}
+			]
+		},
+		{
+			"id": "exemples",
+			"title": "Weitere Beispiele",
+			"exercises": [
+				{
+					"id": "l_fr_discours_indirect_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „Elle dit : Je suis prête“ indirekt?",
+					"choices": [
+						"Elle dit qu'elle est prête.",
+						"Elle dit qu'elle était prête.",
+						"Elle dit si elle est prête."
+					],
+					"answer": 0,
+					"explanation": "Elle dit qu'elle est prête."
+				},
+				{
+					"id": "l_fr_discours_indirect_s03_ex02",
+					"type": "cloze",
+					"prompt": "Sie hat gesagt, dass sie ihre Arbeit beendet hatte. = Elle a dit qu'elle ___ fini son travail.",
+					"translation": "Sie hat gesagt, dass sie ihre Arbeit beendet hatte. = Elle a dit qu'elle avait fini son travail.",
+					"answer": [
+						"avait"
+					],
+					"explanation": "avait fini = hatte beendet."
+				},
+				{
+					"id": "l_fr_discours_indirect_s03_ex03",
+					"type": "cloze",
+					"prompt": "Er hat erklärt, dass er keine Zeit hatte. = Il a expliqué qu'il n'___ pas le temps.",
+					"translation": "Er hat erklärt, dass er keine Zeit hatte. = Il a expliqué qu'il n'avait pas le temps.",
+					"answer": [
+						"avait"
+					],
+					"explanation": "il n'avait pas = er hatte nicht."
+				},
+				{
+					"id": "l_fr_discours_indirect_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Er hat gesagt, dass er am nächsten Tag kommen würde.",
+					"answer": [
+						"Il a dit qu'il viendrait le lendemain."
+					],
+					"explanation": "Il a dit qu'il viendrait le lendemain."
+				}
+			]
+		}
+	]
+}

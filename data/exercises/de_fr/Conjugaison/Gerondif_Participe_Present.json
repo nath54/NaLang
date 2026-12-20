@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_gerondif_participe_present",
+	"src": "de",
+	"dst": "fr",
+	"title": "Gérondif und Participe présent – Übungen",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Participe présent",
+			"exercises": [
+				{
+					"id": "l_fr_gerondif_participe_present_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet der participe présent von „parler“?",
+					"choices": [
+						"parlant",
+						"parlé",
+						"parler"
+					],
+					"answer": 0,
+					"explanation": "parler → parlant."
+				},
+				{
+					"id": "l_fr_gerondif_participe_present_s01_ex02",
+					"type": "cloze",
+					"prompt": "finir → ___",
+					"translation": "finir → finissant",
+					"answer": [
+						"finissant"
+					],
+					"explanation": "finir → finissant."
+				},
+				{
+					"id": "l_fr_gerondif_participe_present_s01_ex03",
+					"type": "cloze",
+					"prompt": "être → ___",
+					"translation": "être → étant",
+					"answer": [
+						"étant"
+					],
+					"explanation": "être → étant."
+				},
+				{
+					"id": "l_fr_gerondif_participe_present_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: avoir (participe présent)",
+					"answer": [
+						"ayant"
+					],
+					"explanation": "avoir → ayant."
+				}
+			]
+		},
+		{
+			"id": "gerondif",
+			"title": "Gérondif",
+			"exercises": [
+				{
+					"id": "l_fr_gerondif_participe_present_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „Er isst, während er fernsieht“?",
+					"choices": [
+						"Il mange en regardant la télé.",
+						"Il mange regardant la télé.",
+						"Il mange en regarde la télé."
+					],
+					"answer": 0,
+					"explanation": "en + participe présent: en regardant."
+				},
+				{
+					"id": "l_fr_gerondif_participe_present_s02_ex02",
+					"type": "cloze",
+					"prompt": "Ich lerne, während ich Musik höre. = Je révise en ___ de la musique.",
+					"translation": "Ich lerne, während ich Musik höre. = Je révise en écoutant de la musique.",
+					"answer": [
+						"écoutant"
+					],
+					"explanation": "écouter → écoutant."
+				},
+				{
+					"id": "l_fr_gerondif_participe_present_s02_ex03",
+					"type": "cloze",
+					"prompt": "Ruf mich an, wenn du in Paris ankommst. = En ___ à Paris, appelle-moi.",
+					"translation": "Ruf mich an, wenn du in Paris ankommst. = En arrivant à Paris, appelle-moi.",
+					"answer": [
+						"arrivant"
+					],
+					"explanation": "arriver → arrivant."
+				},
+				{
+					"id": "l_fr_gerondif_participe_present_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Sie hat Französisch gelernt, indem sie in Frankreich lebte.",
+					"answer": [
+						"Elle a appris le français en vivant en France."
+					],
+					"explanation": "Elle a appris le français en vivant en France."
+				}
+			]
+		},
+		{
+			"id": "participe",
+			"title": "Participe présent ohne en",
+			"exercises": [
+				{
+					"id": "l_fr_gerondif_participe_present_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „Ayant fini ses devoirs“?",
+					"choices": [
+						"Nachdem er seine Hausaufgaben beendet hatte",
+						"Weil er Hausaufgaben hat",
+						"Bevor er Hausaufgaben macht"
+					],
+					"answer": 0,
+					"explanation": "Ayant fini ses devoirs = nachdem er seine Hausaufgaben beendet hatte."
+				},
+				{
+					"id": "l_fr_gerondif_participe_present_s03_ex02",
+					"type": "cloze",
+					"prompt": "Weil er krank war, blieb er zu Hause. = ___ malade, il est resté à la maison.",
+					"translation": "Weil er krank war, blieb er zu Hause. = Étant malade, il est resté à la maison.",
+					"answer": [
+						"Étant"
+					],
+					"explanation": "être → étant."
+				},
+				{
+					"id": "l_fr_gerondif_participe_present_s03_ex03",
+					"type": "cloze",
+					"prompt": "faire → participe présent = ___",
+					"translation": "faire → participe présent = faisant",
+					"answer": [
+						"faisant"
+					],
+					"explanation": "faire → faisant."
+				},
+				{
+					"id": "l_fr_gerondif_participe_present_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Wir gehen spazieren, während wir über das Wetter sprechen.",
+					"answer": [
+						"Nous nous promenons en parlant du temps."
+					],
+					"explanation": "Nous nous promenons en parlant du temps."
+				}
+			]
+		}
+	]
+}

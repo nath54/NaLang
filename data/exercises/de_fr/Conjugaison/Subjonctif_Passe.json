@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_subjonctif_passe",
+	"src": "de",
+	"dst": "fr",
+	"title": "Subjonctif passé – Übungen",
+	"subtopics": [
+		{
+			"id": "avoir",
+			"title": "Mit avoir",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_passe_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „dass ich gegessen habe“?",
+					"choices": [
+						"que j'aie mangé",
+						"que je mange",
+						"que j'avais mangé"
+					],
+					"answer": 0,
+					"explanation": "subjonctif présent von avoir + Partizip: que j'aie mangé."
+				},
+				{
+					"id": "l_fr_subjonctif_passe_s01_ex02",
+					"type": "cloze",
+					"prompt": "dass du gegessen hast = que tu ___ mangé",
+					"translation": "dass du gegessen hast = que tu aies mangé",
+					"answer": [
+						"aies"
+					],
+					"explanation": "que tu aies mangé = dass du gegessen hast."
+				},
+				{
+					"id": "l_fr_subjonctif_passe_s01_ex03",
+					"type": "cloze",
+					"prompt": "dass wir gegessen haben = que nous ___ mangé",
+					"translation": "dass wir gegessen haben = que nous ayons mangé",
+					"answer": [
+						"ayons"
+					],
+					"explanation": "que nous ayons mangé = dass wir gegessen haben."
+				},
+				{
+					"id": "l_fr_subjonctif_passe_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: dass er gegessen hat",
+					"answer": [
+						"qu'il ait mangé"
+					],
+					"explanation": "qu'il ait mangé = dass er gegessen hat."
+				}
+			]
+		},
+		{
+			"id": "etre",
+			"title": "Mit être",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_passe_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „dass er gegangen ist“?",
+					"choices": [
+						"qu'il soit parti",
+						"qu'il est parti",
+						"qu'il partait"
+					],
+					"answer": 0,
+					"explanation": "subjonctif présent von être + Partizip: qu'il soit parti."
+				},
+				{
+					"id": "l_fr_subjonctif_passe_s02_ex02",
+					"type": "cloze",
+					"prompt": "dass sie gegangen ist = qu'elle ___ partie",
+					"translation": "dass sie gegangen ist = qu'elle soit partie",
+					"answer": [
+						"soit"
+					],
+					"explanation": "qu'elle soit partie = dass sie gegangen ist."
+				},
+				{
+					"id": "l_fr_subjonctif_passe_s02_ex03",
+					"type": "cloze",
+					"prompt": "dass wir angekommen sind = que nous ___ arrivés",
+					"translation": "dass wir angekommen sind = que nous soyons arrivés",
+					"answer": [
+						"soyons"
+					],
+					"explanation": "que nous soyons arrivés = dass wir angekommen sind."
+				},
+				{
+					"id": "l_fr_subjonctif_passe_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: dass sie (Mehrzahl) angekommen sind",
+					"answer": [
+						"qu'ils soient arrivés"
+					],
+					"explanation": "qu'ils soient arrivés = dass sie angekommen sind."
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Sätze",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_passe_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „Ich bin froh, dass du gekommen bist“?",
+					"choices": [
+						"Je suis content que tu sois venu.",
+						"Je suis content que tu viens.",
+						"Je suis content que tu étais venu."
+					],
+					"answer": 0,
+					"explanation": "Je suis content que tu sois venu."
+				},
+				{
+					"id": "l_fr_subjonctif_passe_s03_ex02",
+					"type": "cloze",
+					"prompt": "Du musst vor Mittag fertig sein. = Il faut que tu ___ fini avant midi.",
+					"translation": "Du musst vor Mittag fertig sein. = Il faut que tu aies fini avant midi.",
+					"answer": [
+						"aies"
+					],
+					"explanation": "que tu aies fini = dass du fertig bist."
+				},
+				{
+					"id": "l_fr_subjonctif_passe_s03_ex03",
+					"type": "cloze",
+					"prompt": "Obwohl es geregnet hat, sind wir rausgegangen. = Bien qu'il ___ plu, nous sommes sortis.",
+					"translation": "Obwohl es geregnet hat, sind wir rausgegangen. = Bien qu'il ait plu, nous sommes sortis.",
+					"answer": [
+						"ait"
+					],
+					"explanation": "bien qu'il ait plu = obwohl es geregnet hat."
+				},
+				{
+					"id": "l_fr_subjonctif_passe_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Wir sind froh, dass ihr bestanden habt.",
+					"answer": [
+						"Nous sommes contents que vous ayez réussi."
+					],
+					"explanation": "Nous sommes contents que vous ayez réussi."
+				}
+			]
+		}
+	]
+}

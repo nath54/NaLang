@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_causatif_faire",
+	"src": "de",
+	"dst": "fr",
+	"title": "Kausativ: faire + Infinitiv – Übungen",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Bildung",
+			"exercises": [
+				{
+					"id": "l_fr_causatif_faire_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „Ich lasse mein Auto reparieren“?",
+					"choices": [
+						"Je fais réparer ma voiture.",
+						"Je répare ma voiture.",
+						"Je fais ma voiture réparer."
+					],
+					"answer": 0,
+					"explanation": "faire + Infinitiv: Je fais réparer ma voiture."
+				},
+				{
+					"id": "l_fr_causatif_faire_s01_ex02",
+					"type": "cloze",
+					"prompt": "Er lässt ein Haus bauen. = Il fait ___ une maison.",
+					"translation": "Er lässt ein Haus bauen. = Il fait construire une maison.",
+					"answer": [
+						"construire"
+					],
+					"explanation": "construire = bauen."
+				},
+				{
+					"id": "l_fr_causatif_faire_s01_ex03",
+					"type": "cloze",
+					"prompt": "Ich lasse den Arzt kommen. = Je fais ___ le médecin.",
+					"translation": "Ich lasse den Arzt kommen. = Je fais venir le médecin.",
+					"answer": [
+						"venir"
+					],
+					"explanation": "venir = kommen."
+				},
+				{
+					"id": "l_fr_causatif_faire_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Wir lassen die Einkäufe liefern.",
+					"answer": [
+						"Nous faisons livrer les courses."
+					],
+					"explanation": "Nous faisons livrer les courses."
+				}
+			]
+		},
+		{
+			"id": "sens",
+			"title": "Bedeutung",
+			"exercises": [
+				{
+					"id": "l_fr_causatif_faire_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „Tu fais rire tout le monde“?",
+					"choices": [
+						"Du bringst alle zum Lachen.",
+						"Du lachst alle aus.",
+						"Du machst alle müde."
+					],
+					"answer": 0,
+					"explanation": "faire rire = zum Lachen bringen."
+				},
+				{
+					"id": "l_fr_causatif_faire_s02_ex02",
+					"type": "cloze",
+					"prompt": "Der Lehrer lässt die Schüler den Satz wiederholen. = Le professeur fait ___ la phrase aux élèves.",
+					"translation": "Der Lehrer lässt die Schüler den Satz wiederholen. = Le professeur fait répéter la phrase aux élèves.",
+					"answer": [
+						"répéter"
+					],
+					"explanation": "répéter = wiederholen."
+				},
+				{
+					"id": "l_fr_causatif_faire_s02_ex03",
+					"type": "cloze",
+					"prompt": "Du bringst alle zum Lachen. = Tu fais ___ tout le monde.",
+					"translation": "Du bringst alle zum Lachen. = Tu fais rire tout le monde.",
+					"answer": [
+						"rire"
+					],
+					"explanation": "rire = lachen."
+				},
+				{
+					"id": "l_fr_causatif_faire_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Er lässt einen Brief von seinem Assistenten schreiben.",
+					"answer": [
+						"Il fait écrire une lettre par son assistant."
+					],
+					"explanation": "Il fait écrire une lettre par son assistant."
+				}
+			]
+		},
+		{
+			"id": "pronoms",
+			"title": "Pronomen und se faire",
+			"exercises": [
+				{
+					"id": "l_fr_causatif_faire_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „Ich lasse es reparieren“?",
+					"choices": [
+						"Je le fais réparer.",
+						"Je fais le réparer.",
+						"Je lui fais réparer."
+					],
+					"answer": 0,
+					"explanation": "Das Objektpronomen steht vor faire: Je le fais réparer."
+				},
+				{
+					"id": "l_fr_causatif_faire_s03_ex02",
+					"type": "cloze",
+					"prompt": "Ich lasse ihn das Auto reparieren. = Je ___ fais réparer la voiture.",
+					"translation": "Ich lasse ihn das Auto reparieren. = Je lui fais réparer la voiture.",
+					"answer": [
+						"lui"
+					],
+					"explanation": "lui = ihn (indirektes Objekt)."
+				},
+				{
+					"id": "l_fr_causatif_faire_s03_ex03",
+					"type": "cloze",
+					"prompt": "Sie hat sich die Haare schneiden lassen. = Elle s'est fait ___ les cheveux.",
+					"translation": "Sie hat sich die Haare schneiden lassen. = Elle s'est fait couper les cheveux.",
+					"answer": [
+						"couper"
+					],
+					"explanation": "couper = schneiden."
+				},
+				{
+					"id": "l_fr_causatif_faire_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich lasse ihn das Auto reparieren.",
+					"answer": [
+						"Je lui fais réparer la voiture."
+					],
+					"explanation": "Je lui fais réparer la voiture."
+				}
+			]
+		}
+	]
+}

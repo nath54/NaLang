@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_conditionnel_passe",
+	"src": "de",
+	"dst": "fr",
+	"title": "Conditionnel passé – Übungen",
+	"subtopics": [
+		{
+			"id": "avoir",
+			"title": "Mit avoir",
+			"exercises": [
+				{
+					"id": "l_fr_conditionnel_passe_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich hätte gegessen“?",
+					"choices": [
+						"j'aurais mangé",
+						"j'ai mangé",
+						"je mangerais"
+					],
+					"answer": 0,
+					"explanation": "avoir im conditionnel présent + Partizip: j'aurais mangé."
+				},
+				{
+					"id": "l_fr_conditionnel_passe_s01_ex02",
+					"type": "cloze",
+					"prompt": "du hättest gegessen = tu ___ mangé",
+					"translation": "du hättest gegessen = tu aurais mangé",
+					"answer": [
+						"aurais"
+					],
+					"explanation": "tu aurais mangé = du hättest gegessen."
+				},
+				{
+					"id": "l_fr_conditionnel_passe_s01_ex03",
+					"type": "cloze",
+					"prompt": "wir hätten gegessen = nous ___ mangé",
+					"translation": "wir hätten gegessen = nous aurions mangé",
+					"answer": [
+						"aurions"
+					],
+					"explanation": "nous aurions mangé = wir hätten gegessen."
+				},
+				{
+					"id": "l_fr_conditionnel_passe_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: er hätte gegessen",
+					"answer": [
+						"il aurait mangé"
+					],
+					"explanation": "il aurait mangé = er hätte gegessen."
+				}
+			]
+		},
+		{
+			"id": "etre",
+			"title": "Mit être",
+			"exercises": [
+				{
+					"id": "l_fr_conditionnel_passe_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „er wäre gegangen“?",
+					"choices": [
+						"il serait allé",
+						"il était allé",
+						"il ira"
+					],
+					"answer": 0,
+					"explanation": "aller verwendet être: il serait allé."
+				},
+				{
+					"id": "l_fr_conditionnel_passe_s02_ex02",
+					"type": "cloze",
+					"prompt": "sie wäre gegangen = elle ___ partie",
+					"translation": "sie wäre gegangen = elle serait partie",
+					"answer": [
+						"serait"
+					],
+					"explanation": "elle serait partie = sie wäre gegangen."
+				},
+				{
+					"id": "l_fr_conditionnel_passe_s02_ex03",
+					"type": "cloze",
+					"prompt": "wir wären angekommen = nous ___ arrivés",
+					"translation": "wir wären angekommen = nous serions arrivés",
+					"answer": [
+						"serions"
+					],
+					"explanation": "nous serions arrivés = wir wären angekommen."
+				},
+				{
+					"id": "l_fr_conditionnel_passe_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: sie (Mehrzahl) wären angekommen",
+					"answer": [
+						"ils seraient arrivés"
+					],
+					"explanation": "ils seraient arrivés = sie wären angekommen."
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Bedauern und Wünsche",
+			"exercises": [
+				{
+					"id": "l_fr_conditionnel_passe_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „Ich hätte früher gehen sollen“?",
+					"choices": [
+						"J'aurais dû partir plus tôt.",
+						"Je dois partir plus tôt.",
+						"J'aurai dû partir plus tôt."
+					],
+					"answer": 0,
+					"explanation": "J'aurais dû partir plus tôt."
+				},
+				{
+					"id": "l_fr_conditionnel_passe_s03_ex02",
+					"type": "cloze",
+					"prompt": "Du hättest es mir sagen können. = Tu ___ pu me le dire.",
+					"translation": "Du hättest es mir sagen können. = Tu aurais pu me le dire.",
+					"answer": [
+						"aurais"
+					],
+					"explanation": "tu aurais pu = du hättest gekonnt."
+				},
+				{
+					"id": "l_fr_conditionnel_passe_s03_ex03",
+					"type": "cloze",
+					"prompt": "Er wäre gekommen, wenn er Zeit gehabt hätte. = Il ___ venu s'il avait eu le temps.",
+					"translation": "Er wäre gekommen, wenn er Zeit gehabt hätte. = Il serait venu s'il avait eu le temps.",
+					"answer": [
+						"serait"
+					],
+					"explanation": "il serait venu = er wäre gekommen."
+				},
+				{
+					"id": "l_fr_conditionnel_passe_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Sie hätte lieber zu Hause bleiben wollen.",
+					"answer": [
+						"Elle aurait préféré rester à la maison."
+					],
+					"explanation": "Elle aurait préféré rester à la maison."
+				}
+			]
+		}
+	]
+}

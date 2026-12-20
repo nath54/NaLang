@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_fr_discours_indirect",
+	"name": {
+		"de": "Indirekte Rede",
+		"fr": "Le discours indirect"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_discours_indirect",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_discours_indirect_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er sagt, dass er krank ist."
+			],
+			"fr": [
+				"Il dit qu'il est malade."
+			]
+		},
+		"l_fr_discours_indirect_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er hat gesagt, dass er krank war."
+			],
+			"fr": [
+				"Il a dit qu'il était malade."
+			]
+		},
+		"l_fr_discours_indirect_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er hat gesagt, dass er fertig war."
+			],
+			"fr": [
+				"Il a dit qu'il avait fini."
+			]
+		},
+		"l_fr_discours_indirect_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er hat gesagt, dass er am nächsten Tag abreisen würde."
+			],
+			"fr": [
+				"Il a dit qu'il partirait le lendemain."
+			]
+		},
+		"l_fr_discours_indirect_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie sagt, dass sie bereit ist."
+			],
+			"fr": [
+				"Elle dit qu'elle est prête."
+			]
+		},
+		"l_fr_discours_indirect_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie hat gesagt, dass sie ihre Arbeit beendet hatte."
+			],
+			"fr": [
+				"Elle a dit qu'elle avait fini son travail."
+			]
+		},
+		"l_fr_discours_indirect_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie hat gesagt, dass sie am nächsten Tag abreisen würde."
+			],
+			"fr": [
+				"Elle a dit qu'elle partirait le lendemain."
+			]
+		},
+		"l_fr_discours_indirect_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er hat mich gefragt, ob ich komme."
+			],
+			"fr": [
+				"Il m'a demandé si je venais."
+			]
+		},
+		"l_fr_discours_indirect_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie hat mich gefragt, wo ich wohne."
+			],
+			"fr": [
+				"Elle m'a demandé où j'habitais."
+			]
+		},
+		"l_fr_discours_indirect_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er hat erklärt, dass er keine Zeit hatte."
+			],
+			"fr": [
+				"Il a expliqué qu'il n'avait pas le temps."
+			]
+		}
+	}
+}

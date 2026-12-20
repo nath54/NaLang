@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_fr_gerondif_participe_present",
+	"name": {
+		"de": "Gérondif und Participe présent",
+		"fr": "Le gérondif et le participe présent"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_gerondif_participe_present",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_gerondif_participe_present_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"parler → participe présent"
+			],
+			"fr": [
+				"parlant"
+			]
+		},
+		"l_fr_gerondif_participe_present_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"finir → participe présent"
+			],
+			"fr": [
+				"finissant"
+			]
+		},
+		"l_fr_gerondif_participe_present_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"faire → participe présent"
+			],
+			"fr": [
+				"faisant"
+			]
+		},
+		"l_fr_gerondif_participe_present_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"être → participe présent"
+			],
+			"fr": [
+				"étant"
+			]
+		},
+		"l_fr_gerondif_participe_present_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"avoir → participe présent"
+			],
+			"fr": [
+				"ayant"
+			]
+		},
+		"l_fr_gerondif_participe_present_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er isst, während er fernsieht."
+			],
+			"fr": [
+				"Il mange en regardant la télé."
+			]
+		},
+		"l_fr_gerondif_participe_present_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich lerne, während ich Musik höre."
+			],
+			"fr": [
+				"Je révise en écoutant de la musique."
+			]
+		},
+		"l_fr_gerondif_participe_present_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ruf mich an, wenn du in Paris ankommst."
+			],
+			"fr": [
+				"En arrivant à Paris, appelle-moi."
+			]
+		},
+		"l_fr_gerondif_participe_present_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie hat Französisch gelernt, indem sie in Frankreich lebte."
+			],
+			"fr": [
+				"Elle a appris le français en vivant en France."
+			]
+		},
+		"l_fr_gerondif_participe_present_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Nachdem er seine Hausaufgaben beendet hatte, ging er raus."
+			],
+			"fr": [
+				"Ayant fini ses devoirs, il est sorti."
+			]
+		},
+		"l_fr_gerondif_participe_present_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Weil er krank war, blieb er zu Hause."
+			],
+			"fr": [
+				"Étant malade, il est resté à la maison."
+			]
+		},
+		"l_fr_gerondif_participe_present_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wir gehen spazieren, während wir über das Wetter sprechen."
+			],
+			"fr": [
+				"Nous nous promenons en parlant du temps."
+			]
+		}
+	}
+}

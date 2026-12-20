@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_fr_futur_anterieur",
+	"name": {
+		"de": "Futur antérieur – die vollendete Zukunft",
+		"fr": "Le futur antérieur"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_futur_anterieur",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_futur_anterieur_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich werde gegessen haben"
+			],
+			"fr": [
+				"j'aurai mangé"
+			]
+		},
+		"l_fr_futur_anterieur_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"du wirst gegessen haben"
+			],
+			"fr": [
+				"tu auras mangé"
+			]
+		},
+		"l_fr_futur_anterieur_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er wird gegessen haben"
+			],
+			"fr": [
+				"il aura mangé"
+			]
+		},
+		"l_fr_futur_anterieur_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir werden gegessen haben"
+			],
+			"fr": [
+				"nous aurons mangé"
+			]
+		},
+		"l_fr_futur_anterieur_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er wird gegangen sein"
+			],
+			"fr": [
+				"il sera parti"
+			]
+		},
+		"l_fr_futur_anterieur_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie wird gegangen sein"
+			],
+			"fr": [
+				"elle sera partie"
+			]
+		},
+		"l_fr_futur_anterieur_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir werden angekommen sein"
+			],
+			"fr": [
+				"nous serons arrivés"
+			]
+		},
+		"l_fr_futur_anterieur_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie (Mehrzahl) werden angekommen sein"
+			],
+			"fr": [
+				"ils seront arrivés"
+			]
+		},
+		"l_fr_futur_anterieur_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wenn du ankommst, werde ich das Abendessen schon vorbereitet haben."
+			],
+			"fr": [
+				"Quand tu arriveras, j'aurai déjà préparé le dîner."
+			]
+		},
+		"l_fr_futur_anterieur_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er wird seine Hausaufgaben vor acht Uhr beendet haben."
+			],
+			"fr": [
+				"Il aura fini ses devoirs avant huit heures."
+			]
+		},
+		"l_fr_futur_anterieur_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wir werden vor Mittag abgefahren sein."
+			],
+			"fr": [
+				"Nous serons partis avant midi."
+			]
+		},
+		"l_fr_futur_anterieur_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie wird in Paris angekommen sein."
+			],
+			"fr": [
+				"Elle sera arrivée à Paris."
+			]
+		},
+		"l_fr_futur_anterieur_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Du wirst es in fünf Minuten verstanden haben."
+			],
+			"fr": [
+				"Tu auras compris en cinq minutes."
+			]
+		},
+		"l_fr_futur_anterieur_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich werde nicht vor morgen fertig sein."
+			],
+			"fr": [
+				"Je n'aurai pas fini avant demain."
+			]
+		}
+	}
+}

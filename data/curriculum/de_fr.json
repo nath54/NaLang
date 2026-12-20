@@ -402,6 +402,73 @@
 					"sheet": "lesson_de_fr_l_fr_voix_passive.json"
 				}
 			]
+		},
+		{
+			"id": "u6_temps_composes_discours",
+			"title": "Zeiten und Redewiedergabe",
+			"description": "Futur antérieur, conditionnel passé, subjonctif passé, indirekte Rede, gérondif/participe présent und kausatives faire.",
+			"lessons": [
+				{
+					"id": "l_fr_futur_anterieur",
+					"title": "Futur antérieur – die vollendete Zukunft",
+					"course": "Conjugaison/Futur_Anterieur.txt",
+					"exercises": "Conjugaison/Futur_Anterieur.json",
+					"prerequisites": [
+						"l_fr_voix_passive"
+					],
+					"sheet": "lesson_de_fr_l_fr_futur_anterieur.json"
+				},
+				{
+					"id": "l_fr_conditionnel_passe",
+					"title": "Conditionnel passé – die vollendete Möglichkeitsform",
+					"course": "Conjugaison/Conditionnel_Passe.txt",
+					"exercises": "Conjugaison/Conditionnel_Passe.json",
+					"prerequisites": [
+						"l_fr_futur_anterieur"
+					],
+					"sheet": "lesson_de_fr_l_fr_conditionnel_passe.json"
+				},
+				{
+					"id": "l_fr_subjonctif_passe",
+					"title": "Subjonctif passé – die vollendete subjektive Vergangenheit",
+					"course": "Conjugaison/Subjonctif_Passe.txt",
+					"exercises": "Conjugaison/Subjonctif_Passe.json",
+					"prerequisites": [
+						"l_fr_conditionnel_passe"
+					],
+					"sheet": "lesson_de_fr_l_fr_subjonctif_passe.json"
+				},
+				{
+					"id": "l_fr_discours_indirect",
+					"title": "Indirekte Rede",
+					"course": "Grammaire/Discours_Indirect.txt",
+					"exercises": "Grammaire/Discours_Indirect.json",
+					"prerequisites": [
+						"l_fr_subjonctif_passe"
+					],
+					"sheet": "lesson_de_fr_l_fr_discours_indirect.json"
+				},
+				{
+					"id": "l_fr_gerondif_participe_present",
+					"title": "Gérondif und Participe présent",
+					"course": "Conjugaison/Gerondif_Participe_Present.txt",
+					"exercises": "Conjugaison/Gerondif_Participe_Present.json",
+					"prerequisites": [
+						"l_fr_discours_indirect"
+					],
+					"sheet": "lesson_de_fr_l_fr_gerondif_participe_present.json"
+				},
+				{
+					"id": "l_fr_causatif_faire",
+					"title": "Kausativ: faire + Infinitiv",
+					"course": "Grammaire/Construction_Causative.txt",
+					"exercises": "Grammaire/Construction_Causative.json",
+					"prerequisites": [
+						"l_fr_gerondif_participe_present"
+					],
+					"sheet": "lesson_de_fr_l_fr_causatif_faire.json"
+				}
+			]
 		}
 	]
 }

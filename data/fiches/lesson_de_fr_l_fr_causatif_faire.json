@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_fr_causatif_faire",
+	"name": {
+		"de": "Kausativ: faire + Infinitiv",
+		"fr": "La construction causative avec faire"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_causatif_faire",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_causatif_faire_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich lasse mein Auto reparieren."
+			],
+			"fr": [
+				"Je fais réparer ma voiture."
+			]
+		},
+		"l_fr_causatif_faire_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er lässt ein Haus bauen."
+			],
+			"fr": [
+				"Il fait construire une maison."
+			]
+		},
+		"l_fr_causatif_faire_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich lasse den Arzt kommen."
+			],
+			"fr": [
+				"Je fais venir le médecin."
+			]
+		},
+		"l_fr_causatif_faire_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wir lassen die Einkäufe liefern."
+			],
+			"fr": [
+				"Nous faisons livrer les courses."
+			]
+		},
+		"l_fr_causatif_faire_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Du bringst alle zum Lachen."
+			],
+			"fr": [
+				"Tu fais rire tout le monde."
+			]
+		},
+		"l_fr_causatif_faire_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie hat sich die Haare schneiden lassen."
+			],
+			"fr": [
+				"Elle s'est fait couper les cheveux."
+			]
+		},
+		"l_fr_causatif_faire_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich lasse es reparieren."
+			],
+			"fr": [
+				"Je le fais réparer."
+			]
+		},
+		"l_fr_causatif_faire_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich lasse ihn das Auto reparieren."
+			],
+			"fr": [
+				"Je lui fais réparer la voiture."
+			]
+		},
+		"l_fr_causatif_faire_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Der Lehrer lässt die Schüler den Satz wiederholen."
+			],
+			"fr": [
+				"Le professeur fait répéter la phrase aux élèves."
+			]
+		},
+		"l_fr_causatif_faire_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er lässt einen Brief von seinem Assistenten schreiben."
+			],
+			"fr": [
+				"Il fait écrire une lettre par son assistant."
+			]
+		}
+	}
+}

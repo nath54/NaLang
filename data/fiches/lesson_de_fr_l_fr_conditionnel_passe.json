@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_fr_conditionnel_passe",
+	"name": {
+		"de": "Conditionnel passé – die vollendete Möglichkeitsform",
+		"fr": "Le conditionnel passé"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_conditionnel_passe",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_conditionnel_passe_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich hätte gegessen"
+			],
+			"fr": [
+				"j'aurais mangé"
+			]
+		},
+		"l_fr_conditionnel_passe_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"du hättest gegessen"
+			],
+			"fr": [
+				"tu aurais mangé"
+			]
+		},
+		"l_fr_conditionnel_passe_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er hätte gegessen"
+			],
+			"fr": [
+				"il aurait mangé"
+			]
+		},
+		"l_fr_conditionnel_passe_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir hätten gegessen"
+			],
+			"fr": [
+				"nous aurions mangé"
+			]
+		},
+		"l_fr_conditionnel_passe_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er wäre gegangen"
+			],
+			"fr": [
+				"il serait allé"
+			]
+		},
+		"l_fr_conditionnel_passe_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie wäre gegangen"
+			],
+			"fr": [
+				"elle serait partie"
+			]
+		},
+		"l_fr_conditionnel_passe_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir wären angekommen"
+			],
+			"fr": [
+				"nous serions arrivés"
+			]
+		},
+		"l_fr_conditionnel_passe_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie (Mehrzahl) wären angekommen"
+			],
+			"fr": [
+				"ils seraient arrivés"
+			]
+		},
+		"l_fr_conditionnel_passe_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich hätte früher gehen sollen."
+			],
+			"fr": [
+				"J'aurais dû partir plus tôt."
+			]
+		},
+		"l_fr_conditionnel_passe_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Du hättest es mir sagen können."
+			],
+			"fr": [
+				"Tu aurais pu me le dire."
+			]
+		},
+		"l_fr_conditionnel_passe_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er wäre gekommen, wenn er Zeit gehabt hätte."
+			],
+			"fr": [
+				"Il serait venu s'il avait eu le temps."
+			]
+		},
+		"l_fr_conditionnel_passe_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wir hätten gern das Museum besucht."
+			],
+			"fr": [
+				"Nous aurions aimé visiter le musée."
+			]
+		},
+		"l_fr_conditionnel_passe_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie hätte lieber zu Hause bleiben wollen."
+			],
+			"fr": [
+				"Elle aurait préféré rester à la maison."
+			]
+		},
+		"l_fr_conditionnel_passe_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie wären früher aufgestanden."
+			],
+			"fr": [
+				"Ils se seraient levés plus tôt."
+			]
+		}
+	}
+}

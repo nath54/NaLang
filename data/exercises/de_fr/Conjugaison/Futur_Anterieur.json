@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_futur_anterieur",
+	"src": "de",
+	"dst": "fr",
+	"title": "Futur antérieur – Übungen",
+	"subtopics": [
+		{
+			"id": "avoir",
+			"title": "Mit avoir",
+			"exercises": [
+				{
+					"id": "l_fr_futur_anterieur_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich werde gegessen haben“?",
+					"choices": [
+						"j'aurai mangé",
+						"j'ai mangé",
+						"je mangerai"
+					],
+					"answer": 0,
+					"explanation": "avoir im futur simple + Partizip: j'aurai mangé."
+				},
+				{
+					"id": "l_fr_futur_anterieur_s01_ex02",
+					"type": "cloze",
+					"prompt": "du wirst gegessen haben = tu ___ mangé",
+					"translation": "du wirst gegessen haben = tu auras mangé",
+					"answer": [
+						"auras"
+					],
+					"explanation": "tu auras mangé = du wirst gegessen haben."
+				},
+				{
+					"id": "l_fr_futur_anterieur_s01_ex03",
+					"type": "cloze",
+					"prompt": "wir werden gegessen haben = nous ___ mangé",
+					"translation": "wir werden gegessen haben = nous aurons mangé",
+					"answer": [
+						"aurons"
+					],
+					"explanation": "nous aurons mangé = wir werden gegessen haben."
+				},
+				{
+					"id": "l_fr_futur_anterieur_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: er wird gegessen haben",
+					"answer": [
+						"il aura mangé"
+					],
+					"explanation": "il aura mangé = er wird gegessen haben."
+				}
+			]
+		},
+		{
+			"id": "etre",
+			"title": "Mit être",
+			"exercises": [
+				{
+					"id": "l_fr_futur_anterieur_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „er wird gegangen sein“?",
+					"choices": [
+						"il sera parti",
+						"il est parti",
+						"il partira"
+					],
+					"answer": 0,
+					"explanation": "aller verwendet être: il sera parti."
+				},
+				{
+					"id": "l_fr_futur_anterieur_s02_ex02",
+					"type": "cloze",
+					"prompt": "sie wird gegangen sein = elle ___ partie",
+					"translation": "sie wird gegangen sein = elle sera partie",
+					"answer": [
+						"sera"
+					],
+					"explanation": "elle sera partie = sie wird gegangen sein."
+				},
+				{
+					"id": "l_fr_futur_anterieur_s02_ex03",
+					"type": "cloze",
+					"prompt": "wir werden angekommen sein = nous ___ arrivés",
+					"translation": "wir werden angekommen sein = nous serons arrivés",
+					"answer": [
+						"serons"
+					],
+					"explanation": "nous serons arrivés = wir werden angekommen sein."
+				},
+				{
+					"id": "l_fr_futur_anterieur_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: sie (Mehrzahl) werden angekommen sein",
+					"answer": [
+						"ils seront arrivés"
+					],
+					"explanation": "ils seront arrivés = sie werden angekommen sein."
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Sätze",
+			"exercises": [
+				{
+					"id": "l_fr_futur_anterieur_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „Wenn du ankommst, werde ich das Abendessen schon vorbereitet haben“?",
+					"choices": [
+						"Quand tu arriveras, j'aurai déjà préparé le dîner.",
+						"Quand tu arrives, je prépare le dîner.",
+						"Quand tu arriveras, je préparerai le dîner."
+					],
+					"answer": 0,
+					"explanation": "Quand tu arriveras, j'aurai déjà préparé le dîner."
+				},
+				{
+					"id": "l_fr_futur_anterieur_s03_ex02",
+					"type": "cloze",
+					"prompt": "Er wird seine Hausaufgaben vor acht Uhr beendet haben. = Il ___ fini ses devoirs avant huit heures.",
+					"translation": "Er wird seine Hausaufgaben vor acht Uhr beendet haben. = Il aura fini ses devoirs avant huit heures.",
+					"answer": [
+						"aura"
+					],
+					"explanation": "il aura fini = er wird beendet haben."
+				},
+				{
+					"id": "l_fr_futur_anterieur_s03_ex03",
+					"type": "cloze",
+					"prompt": "Wir werden vor Mittag abgefahren sein. = Nous serons ___ avant midi.",
+					"translation": "Wir werden vor Mittag abgefahren sein. = Nous serons partis avant midi.",
+					"answer": [
+						"partis"
+					],
+					"explanation": "partir → partis (Mehrzahl)."
+				},
+				{
+					"id": "l_fr_futur_anterieur_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich werde nicht vor morgen fertig sein.",
+					"answer": [
+						"Je n'aurai pas fini avant demain."
+					],
+					"explanation": "Je n'aurai pas fini avant demain."
+				}
+			]
+		}
+	]
+}
