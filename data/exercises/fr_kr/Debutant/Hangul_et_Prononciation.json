@@ -1,0 +1,140 @@
+{
+	"schema": 1,
+	"lesson": "l_kr_debutant_hangul",
+	"src": "fr",
+	"dst": "kr",
+	"title": "Hangul et prononciation — exercices",
+	"subtopics": [
+		{
+			"id": "consonnes",
+			"title": "Consonnes de base",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Combien de consonnes de base compte le Hangul ?",
+					"choices": [
+						"14",
+						"10",
+						"24"
+					],
+					"answer": 0,
+					"explanation": "Le Hangul compte 14 consonnes de base.",
+					"id": "l_kr_debutant_hangul_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "La consonne ㄱ se prononce ___.",
+					"translation": "La consonne ㄱ se prononce g/k.",
+					"answer": [
+						"g/k"
+					],
+					"explanation": "ㄱ se prononce g ou k selon le contexte.",
+					"id": "l_kr_debutant_hangul_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "La consonne ㄴ se prononce ___.",
+					"translation": "La consonne ㄴ se prononce n.",
+					"answer": [
+						"n"
+					],
+					"explanation": "ㄴ se prononce n.",
+					"id": "l_kr_debutant_hangul_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Écrire la consonne « s » en Hangul.",
+					"answer": [
+						"ㅅ"
+					],
+					"explanation": "ㅅ correspond au son s.",
+					"id": "l_kr_debutant_hangul_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "voyelles",
+			"title": "Voyelles de base",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Combien de voyelles de base compte le Hangul ?",
+					"choices": [
+						"10",
+						"14",
+						"5"
+					],
+					"answer": 0,
+					"explanation": "Le Hangul compte 10 voyelles de base.",
+					"id": "l_kr_debutant_hangul_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "La voyelle ㅏ se prononce ___.",
+					"translation": "La voyelle ㅏ se prononce a.",
+					"answer": [
+						"a"
+					],
+					"explanation": "ㅏ se prononce a.",
+					"id": "l_kr_debutant_hangul_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "La voyelle ㅗ se prononce ___.",
+					"translation": "La voyelle ㅗ se prononce o.",
+					"answer": [
+						"o"
+					],
+					"explanation": "ㅗ se prononce o.",
+					"id": "l_kr_debutant_hangul_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Écrire la voyelle « i » en Hangul.",
+					"answer": [
+						"ㅣ"
+					],
+					"explanation": "ㅣ correspond au son i.",
+					"id": "l_kr_debutant_hangul_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "syllabes",
+			"title": "Former une syllabe",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle syllabe est formée de ㄱ + ㅏ ?",
+					"choices": [
+						"가",
+						"강",
+						"거"
+					],
+					"answer": 0,
+					"explanation": "ㄱ + ㅏ donne 가 (ga).",
+					"id": "l_kr_debutant_hangul_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ㄱ + ㅏ + ㅇ donne ___.",
+					"translation": "ㄱ + ㅏ + ㅇ donne 강.",
+					"answer": [
+						"강"
+					],
+					"explanation": "강 se prononce gang.",
+					"id": "l_kr_debutant_hangul_s03_ex02"
+				},
+				{
+					"type": "typing",
+					"prompt": "Écrire « école » en coréen.",
+					"answer": [
+						"학교"
+					],
+					"explanation": "학교 se prononce hak-gyo.",
+					"id": "l_kr_debutant_hangul_s03_ex03"
+				}
+			]
+		}
+	]
+}

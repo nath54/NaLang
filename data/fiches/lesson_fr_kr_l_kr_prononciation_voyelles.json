@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_kr_prononciation_voyelles",
+	"name": {
+		"fr": "Les voyelles de base",
+		"kr": "기본 모음 발음"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_prononciation_voyelles",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_prononciation_voyelles_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"a comme dans « papa »"
+			],
+			"kr": [
+				"ㅏ"
+			]
+		},
+		"l_kr_prononciation_voyelles_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ya comme dans « yack »"
+			],
+			"kr": [
+				"ㅑ"
+			]
+		},
+		"l_kr_prononciation_voyelles_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"eo comme dans « sort »"
+			],
+			"kr": [
+				"ㅓ"
+			]
+		},
+		"l_kr_prononciation_voyelles_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"yeo comme dans « miyeon »"
+			],
+			"kr": [
+				"ㅕ"
+			]
+		},
+		"l_kr_prononciation_voyelles_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"o comme dans « bol »"
+			],
+			"kr": [
+				"ㅗ"
+			]
+		},
+		"l_kr_prononciation_voyelles_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"yo comme dans « yoga »"
+			],
+			"kr": [
+				"ㅛ"
+			]
+		},
+		"l_kr_prononciation_voyelles_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"u comme dans « cou »"
+			],
+			"kr": [
+				"ㅜ"
+			]
+		},
+		"l_kr_prononciation_voyelles_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"yu comme dans « you »"
+			],
+			"kr": [
+				"ㅠ"
+			]
+		},
+		"l_kr_prononciation_voyelles_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"eu comme dans « peur »"
+			],
+			"kr": [
+				"ㅡ"
+			]
+		},
+		"l_kr_prononciation_voyelles_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"i comme dans « si »"
+			],
+			"kr": [
+				"ㅣ"
+			]
+		},
+		"l_kr_prononciation_voyelles_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ae comme dans « jae »"
+			],
+			"kr": [
+				"ㅐ"
+			]
+		},
+		"l_kr_prononciation_voyelles_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ça va"
+			],
+			"kr": [
+				"괜찮아요"
+			]
+		},
+		"l_kr_prononciation_voyelles_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je vais à l'école"
+			],
+			"kr": [
+				"학교에 가요"
+			]
+		},
+		"l_kr_prononciation_voyelles_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonjour"
+			],
+			"kr": [
+				"안녕하세요"
+			]
+		}
+	}
+}

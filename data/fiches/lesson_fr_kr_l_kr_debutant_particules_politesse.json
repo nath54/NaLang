@@ -1,0 +1,203 @@
+{
+	"schema": 2,
+	"id": "l_kr_debutant_particules_politesse",
+	"name": {
+		"fr": "Particules et politesse",
+		"kr": "조사와 높임말"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_debutant_particules_politesse",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_debutant_particules_politesse_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule de sujet"
+			],
+			"kr": [
+				"이/가"
+			]
+		},
+		"l_kr_debutant_particules_politesse_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule de thème"
+			],
+			"kr": [
+				"은/는"
+			]
+		},
+		"l_kr_debutant_particules_politesse_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule d'objet direct"
+			],
+			"kr": [
+				"을/를"
+			]
+		},
+		"l_kr_debutant_particules_politesse_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule de direction / lieu / temps"
+			],
+			"kr": [
+				"에"
+			]
+		},
+		"l_kr_debutant_particules_politesse_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule de lieu d'action / provenance"
+			],
+			"kr": [
+				"에서"
+			]
+		},
+		"l_kr_debutant_particules_politesse_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je mange une pomme"
+			],
+			"kr": [
+				"저는 사과를 먹어요"
+			]
+		},
+		"l_kr_debutant_particules_politesse_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je vais à la maison"
+			],
+			"kr": [
+				"집에 가요"
+			]
+		},
+		"l_kr_debutant_particules_politesse_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'étudie dans la chambre"
+			],
+			"kr": [
+				"방에서 공부해요"
+			]
+		},
+		"l_kr_debutant_particules_politesse_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"forme polie courante"
+			],
+			"kr": [
+				"-아요/-어요"
+			]
+		},
+		"l_kr_debutant_particules_politesse_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"forme polie formelle"
+			],
+			"kr": [
+				"-습니다/-ㅂ니다"
+			]
+		},
+		"l_kr_debutant_particules_politesse_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je mange du pain (forme courante)"
+			],
+			"kr": [
+				"빵을 먹어요"
+			]
+		},
+		"l_kr_debutant_particules_politesse_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je mange du pain (forme formelle)"
+			],
+			"kr": [
+				"빵을 먹습니다"
+			]
+		},
+		"l_kr_debutant_particules_politesse_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"merci beaucoup"
+			],
+			"kr": [
+				"정말 감사합니다"
+			]
+		},
+		"l_kr_debutant_particules_politesse_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"excusez-moi"
+			],
+			"kr": [
+				"실례합니다"
+			]
+		},
+		"l_kr_debutant_particules_politesse_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis désolé(e)"
+			],
+			"kr": [
+				"미안합니다"
+			]
+		},
+		"l_kr_debutant_particules_politesse_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment allez-vous ?"
+			],
+			"kr": [
+				"잘 지내세요?"
+			]
+		},
+		"l_kr_debutant_particules_politesse_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"s'il vous plaît"
+			],
+			"kr": [
+				"부탁합니다"
+			]
+		}
+	}
+}

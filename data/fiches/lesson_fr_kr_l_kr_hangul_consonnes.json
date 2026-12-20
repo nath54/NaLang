@@ -1,0 +1,203 @@
+{
+	"schema": 2,
+	"id": "l_kr_hangul_consonnes",
+	"name": {
+		"fr": "Les consonnes du Hangul",
+		"kr": "한글 자음"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_hangul_consonnes",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_hangul_consonnes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"consonne giyeok"
+			],
+			"kr": [
+				"ㄱ"
+			]
+		},
+		"l_kr_hangul_consonnes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"consonne nieun"
+			],
+			"kr": [
+				"ㄴ"
+			]
+		},
+		"l_kr_hangul_consonnes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"consonne digeut"
+			],
+			"kr": [
+				"ㄷ"
+			]
+		},
+		"l_kr_hangul_consonnes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"consonne rieul"
+			],
+			"kr": [
+				"ㄹ"
+			]
+		},
+		"l_kr_hangul_consonnes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"consonne mieum"
+			],
+			"kr": [
+				"ㅁ"
+			]
+		},
+		"l_kr_hangul_consonnes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"consonne bieup"
+			],
+			"kr": [
+				"ㅂ"
+			]
+		},
+		"l_kr_hangul_consonnes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"consonne shiot"
+			],
+			"kr": [
+				"ㅅ"
+			]
+		},
+		"l_kr_hangul_consonnes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"consonne ieung"
+			],
+			"kr": [
+				"ㅇ"
+			]
+		},
+		"l_kr_hangul_consonnes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"consonne jieut"
+			],
+			"kr": [
+				"ㅈ"
+			]
+		},
+		"l_kr_hangul_consonnes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"consonne chieut"
+			],
+			"kr": [
+				"ㅊ"
+			]
+		},
+		"l_kr_hangul_consonnes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"consonne kieuk"
+			],
+			"kr": [
+				"ㅋ"
+			]
+		},
+		"l_kr_hangul_consonnes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"consonne tieut"
+			],
+			"kr": [
+				"ㅌ"
+			]
+		},
+		"l_kr_hangul_consonnes_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"consonne pieup"
+			],
+			"kr": [
+				"ㅍ"
+			]
+		},
+		"l_kr_hangul_consonnes_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"consonne hieut"
+			],
+			"kr": [
+				"ㅎ"
+			]
+		},
+		"l_kr_hangul_consonnes_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pain"
+			],
+			"kr": [
+				"빵"
+			]
+		},
+		"l_kr_hangul_consonnes_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"billet"
+			],
+			"kr": [
+				"표"
+			]
+		},
+		"l_kr_hangul_consonnes_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"alphabet coréen"
+			],
+			"kr": [
+				"한글"
+			]
+		}
+	}
+}

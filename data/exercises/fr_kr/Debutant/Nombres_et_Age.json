@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_kr_debutant_nombres",
+	"src": "fr",
+	"dst": "kr",
+	"title": "Nombres et âge — exercices",
+	"subtopics": [
+		{
+			"id": "sino",
+			"title": "Nombres sino-coréens",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "3 en sino-coréen = ___",
+					"choices": [
+						"삼",
+						"이",
+						"사"
+					],
+					"answer": 0,
+					"explanation": "삼 = trois.",
+					"id": "l_kr_debutant_nombres_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "5 = ___.",
+					"translation": "5 = 오.",
+					"answer": [
+						"오"
+					],
+					"explanation": "오 = cinq.",
+					"id": "l_kr_debutant_nombres_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "10 = ___.",
+					"translation": "10 = 십.",
+					"answer": [
+						"십"
+					],
+					"explanation": "십 = dix.",
+					"id": "l_kr_debutant_nombres_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : sept (sino-coréen).",
+					"answer": [
+						"칠"
+					],
+					"explanation": "칠 = sept.",
+					"id": "l_kr_debutant_nombres_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "native",
+			"title": "Nombres natifs",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "2 en coréen natif = ___",
+					"choices": [
+						"둘",
+						"이",
+						"셋"
+					],
+					"answer": 0,
+					"explanation": "둘 = deux (natif).",
+					"id": "l_kr_debutant_nombres_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "3 (natif) = ___.",
+					"translation": "3 (natif) = 셋.",
+					"answer": [
+						"셋"
+					],
+					"explanation": "셋 = trois (natif).",
+					"id": "l_kr_debutant_nombres_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "5 (natif) = ___.",
+					"translation": "5 (natif) = 다섯.",
+					"answer": [
+						"다섯"
+					],
+					"explanation": "다섯 = cinq (natif).",
+					"id": "l_kr_debutant_nombres_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : un (natif).",
+					"answer": [
+						"하나"
+					],
+					"explanation": "하나 = un (natif).",
+					"id": "l_kr_debutant_nombres_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "age",
+			"title": "L'âge",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel âge as-tu ? = ___?",
+					"choices": [
+						"몇 살이에요",
+						"어디에 가요",
+						"이름이 뭐예요"
+					],
+					"answer": 0,
+					"explanation": "몇 살이에요? = quel âge as-tu ?",
+					"id": "l_kr_debutant_nombres_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai vingt ans. = 저는 스무 ___예요.",
+					"translation": "J'ai vingt ans. = 저는 스무 살이에요.",
+					"answer": [
+						"살"
+					],
+					"explanation": "스무 살 = vingt ans.",
+					"id": "l_kr_debutant_nombres_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai huit ans. = 저는 여덟 ___이에요.",
+					"translation": "J'ai huit ans. = 저는 여덟 살이에요.",
+					"answer": [
+						"살"
+					],
+					"explanation": "여덟 살 = huit ans.",
+					"id": "l_kr_debutant_nombres_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : J'ai quinze ans.",
+					"answer": [
+						"저는 열다섯 살이에요"
+					],
+					"explanation": "열다섯 살이에요 = j'ai quinze ans.",
+					"id": "l_kr_debutant_nombres_s03_ex04"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_kr_topik_ii",
+	"name": {
+		"fr": "Niveau TOPIK II",
+		"kr": "토픽 II"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_topik_ii",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_topik_ii_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quel est le thème de ce texte ?"
+			],
+			"kr": [
+				"이 글의 주제는 무엇인가요?"
+			]
+		},
+		"l_kr_topik_ii_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Écrivez un essai sur la culture coréenne"
+			],
+			"kr": [
+				"한국의 문화에 대해 글을 쓰세요"
+			]
+		},
+		"l_kr_topik_ii_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pouvoir rédiger des textes simples et parler coréen dans diverses situations"
+			],
+			"kr": [
+				"간단한 작문을 할 수 있고 여러 가지 상황에서 한국어로 말할 수 있다"
+			]
+		},
+		"l_kr_topik_ii_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pouvoir discuter de divers sujets avec une certaine profondeur"
+			],
+			"kr": [
+				"다양한 주제에 대해 어느 정도 깊이 있게 대화할 수 있다"
+			]
+		},
+		"l_kr_topik_ii_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pouvoir parler et écrire de manière logique sur des sujets complexes"
+			],
+			"kr": [
+				"복잡한 주제에 대해 논리적으로 말할 수 있고 글을 쓸 수 있다"
+			]
+		},
+		"l_kr_topik_ii_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pouvoir communiquer librement dans toutes les situations"
+			],
+			"kr": [
+				"모든 상황에서 자유롭게 의사소통할 수 있다"
+			]
+		},
+		"l_kr_topik_ii_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"écoute"
+			],
+			"kr": [
+				"듣기"
+			]
+		},
+		"l_kr_topik_ii_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"questions"
+			],
+			"kr": [
+				"질문"
+			]
+		},
+		"l_kr_topik_ii_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lecture"
+			],
+			"kr": [
+				"읽기"
+			]
+		},
+		"l_kr_topik_ii_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"écriture"
+			],
+			"kr": [
+				"쓰기"
+			]
+		},
+		"l_kr_topik_ii_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"grammaire"
+			],
+			"kr": [
+				"문법"
+			]
+		},
+		"l_kr_topik_ii_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vocabulaire"
+			],
+			"kr": [
+				"어휘"
+			]
+		}
+	}
+}

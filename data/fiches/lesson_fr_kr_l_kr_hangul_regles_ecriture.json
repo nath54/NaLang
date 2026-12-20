@@ -1,0 +1,203 @@
+{
+	"schema": 2,
+	"id": "l_kr_hangul_regles_ecriture",
+	"name": {
+		"fr": "Les règles d'écriture du Hangul",
+		"kr": "한글 쓰기 규칙"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_hangul_regles_ecriture",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_hangul_regles_ecriture_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"hieut"
+			],
+			"kr": [
+				"ㅎ"
+			]
+		},
+		"l_kr_hangul_regles_ecriture_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"giyeok"
+			],
+			"kr": [
+				"ㄱ"
+			]
+		},
+		"l_kr_hangul_regles_ecriture_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nieun"
+			],
+			"kr": [
+				"ㄴ"
+			]
+		},
+		"l_kr_hangul_regles_ecriture_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"digeut"
+			],
+			"kr": [
+				"ㄷ"
+			]
+		},
+		"l_kr_hangul_regles_ecriture_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rieul"
+			],
+			"kr": [
+				"ㄹ"
+			]
+		},
+		"l_kr_hangul_regles_ecriture_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mieum"
+			],
+			"kr": [
+				"ㅁ"
+			]
+		},
+		"l_kr_hangul_regles_ecriture_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bieup"
+			],
+			"kr": [
+				"ㅂ"
+			]
+		},
+		"l_kr_hangul_regles_ecriture_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"siot"
+			],
+			"kr": [
+				"ㅅ"
+			]
+		},
+		"l_kr_hangul_regles_ecriture_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ieung"
+			],
+			"kr": [
+				"ㅇ"
+			]
+		},
+		"l_kr_hangul_regles_ecriture_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jieut"
+			],
+			"kr": [
+				"ㅈ"
+			]
+		},
+		"l_kr_hangul_regles_ecriture_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ya"
+			],
+			"kr": [
+				"ㅑ"
+			]
+		},
+		"l_kr_hangul_regles_ecriture_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"eo"
+			],
+			"kr": [
+				"ㅓ"
+			]
+		},
+		"l_kr_hangul_regles_ecriture_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"yeo"
+			],
+			"kr": [
+				"ㅕ"
+			]
+		},
+		"l_kr_hangul_regles_ecriture_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"yo"
+			],
+			"kr": [
+				"ㅛ"
+			]
+		},
+		"l_kr_hangul_regles_ecriture_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"yu"
+			],
+			"kr": [
+				"ㅠ"
+			]
+		},
+		"l_kr_hangul_regles_ecriture_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"eu"
+			],
+			"kr": [
+				"ㅡ"
+			]
+		},
+		"l_kr_hangul_regles_ecriture_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"i"
+			],
+			"kr": [
+				"ㅣ"
+			]
+		}
+	}
+}

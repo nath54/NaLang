@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_kr_questions",
+	"name": {
+		"fr": "Les questions",
+		"kr": "질문하기"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_questions",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_questions_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Que faites-vous ?"
+			],
+			"kr": [
+				"뭐 해요?"
+			]
+		},
+		"l_kr_questions_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Où allez-vous ?"
+			],
+			"kr": [
+				"어디에 가요?"
+			]
+		},
+		"l_kr_questions_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quand venez-vous ?"
+			],
+			"kr": [
+				"언제 와요?"
+			]
+		},
+		"l_kr_questions_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pourquoi pleures-tu ?"
+			],
+			"kr": [
+				"왜 울어요?"
+			]
+		},
+		"l_kr_questions_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Comment ça va ?"
+			],
+			"kr": [
+				"어떻게 지내요?"
+			]
+		},
+		"l_kr_questions_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Combien ça coûte ?"
+			],
+			"kr": [
+				"이거 얼마예요?"
+			]
+		},
+		"l_kr_questions_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Êtes-vous étudiant ?"
+			],
+			"kr": [
+				"당신은 학생이에요?"
+			]
+		},
+		"l_kr_questions_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Qu'est-ce que c'est ?"
+			],
+			"kr": [
+				"이것은 무엇이에요?"
+			]
+		},
+		"l_kr_questions_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Qui êtes-vous ?"
+			],
+			"kr": [
+				"누구예요?"
+			]
+		},
+		"l_kr_questions_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Où est-on ici ?"
+			],
+			"kr": [
+				"여기가 어디인가요?"
+			]
+		},
+		"l_kr_questions_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Que faites-vous ? (formel)"
+			],
+			"kr": [
+				"무엇을 합니까?"
+			]
+		},
+		"l_kr_questions_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Où allez-vous ? (variante)"
+			],
+			"kr": [
+				"어디 가요?"
+			]
+		}
+	}
+}

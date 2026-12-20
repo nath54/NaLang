@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_kr_prononciation_consonnes",
+	"name": {
+		"fr": "Les consonnes de base",
+		"kr": "기본 자음 발음"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_prononciation_consonnes",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_prononciation_consonnes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"g/k"
+			],
+			"kr": [
+				"ㄱ"
+			]
+		},
+		"l_kr_prononciation_consonnes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"d/t"
+			],
+			"kr": [
+				"ㄷ"
+			]
+		},
+		"l_kr_prononciation_consonnes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"r/l"
+			],
+			"kr": [
+				"ㄹ"
+			]
+		},
+		"l_kr_prononciation_consonnes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"b/p"
+			],
+			"kr": [
+				"ㅂ"
+			]
+		},
+		"l_kr_prononciation_consonnes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j/ch"
+			],
+			"kr": [
+				"ㅈ"
+			]
+		},
+		"l_kr_prononciation_consonnes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ch"
+			],
+			"kr": [
+				"ㅊ"
+			]
+		},
+		"l_kr_prononciation_consonnes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"kk"
+			],
+			"kr": [
+				"ㄲ"
+			]
+		},
+		"l_kr_prononciation_consonnes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tt"
+			],
+			"kr": [
+				"ㄸ"
+			]
+		},
+		"l_kr_prononciation_consonnes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pp"
+			],
+			"kr": [
+				"ㅃ"
+			]
+		},
+		"l_kr_prononciation_consonnes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ss"
+			],
+			"kr": [
+				"ㅆ"
+			]
+		},
+		"l_kr_prononciation_consonnes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jj"
+			],
+			"kr": [
+				"ㅉ"
+			]
+		},
+		"l_kr_prononciation_consonnes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pain"
+			],
+			"kr": [
+				"빵"
+			]
+		},
+		"l_kr_prononciation_consonnes_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"école"
+			],
+			"kr": [
+				"학교"
+			]
+		},
+		"l_kr_prononciation_consonnes_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"merci"
+			],
+			"kr": [
+				"감사합니다"
+			]
+		}
+	}
+}

@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_kr_topik_i",
+	"name": {
+		"fr": "Niveau TOPIK I",
+		"kr": "토픽 I"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_topik_i",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_topik_i_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Combien ça coûte pour l'eau ?"
+			],
+			"kr": [
+				"물은 얼마에요?"
+			]
+		},
+		"l_kr_topik_i_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Corée du Sud"
+			],
+			"kr": [
+				"한국"
+			]
+		},
+		"l_kr_topik_i_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"salut"
+			],
+			"kr": [
+				"안녕"
+			]
+		},
+		"l_kr_topik_i_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"amour"
+			],
+			"kr": [
+				"사랑"
+			]
+		},
+		"l_kr_topik_i_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"alphabet coréen"
+			],
+			"kr": [
+				"한글"
+			]
+		},
+		"l_kr_topik_i_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Séoul"
+			],
+			"kr": [
+				"서울"
+			]
+		},
+		"l_kr_topik_i_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonjour"
+			],
+			"kr": [
+				"안녕하세요"
+			]
+		},
+		"l_kr_topik_i_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"merci"
+			],
+			"kr": [
+				"감사합니다"
+			]
+		},
+		"l_kr_topik_i_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis désolé(e)"
+			],
+			"kr": [
+				"죄송합니다"
+			]
+		},
+		"l_kr_topik_i_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quel est votre nom ?"
+			],
+			"kr": [
+				"이름이 뭐예요?"
+			]
+		},
+		"l_kr_topik_i_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Où allez-vous ?"
+			],
+			"kr": [
+				"어디에 가요?"
+			]
+		},
+		"l_kr_topik_i_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Combien ça coûte ?"
+			],
+			"kr": [
+				"얼마에요?"
+			]
+		},
+		"l_kr_topik_i_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"école"
+			],
+			"kr": [
+				"학교"
+			]
+		},
+		"l_kr_topik_i_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"eau"
+			],
+			"kr": [
+				"물"
+			]
+		}
+	}
+}

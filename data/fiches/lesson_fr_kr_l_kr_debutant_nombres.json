@@ -1,0 +1,192 @@
+{
+	"schema": 2,
+	"id": "l_kr_debutant_nombres",
+	"name": {
+		"fr": "Nombres et âge",
+		"kr": "숫자와 나이"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_debutant_nombres",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_debutant_nombres_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un (sino-coréen)"
+			],
+			"kr": [
+				"일"
+			]
+		},
+		"l_kr_debutant_nombres_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux (sino-coréen)"
+			],
+			"kr": [
+				"이"
+			]
+		},
+		"l_kr_debutant_nombres_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trois (sino-coréen)"
+			],
+			"kr": [
+				"삼"
+			]
+		},
+		"l_kr_debutant_nombres_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quatre (sino-coréen)"
+			],
+			"kr": [
+				"사"
+			]
+		},
+		"l_kr_debutant_nombres_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cinq (sino-coréen)"
+			],
+			"kr": [
+				"오"
+			]
+		},
+		"l_kr_debutant_nombres_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dix (sino-coréen)"
+			],
+			"kr": [
+				"십"
+			]
+		},
+		"l_kr_debutant_nombres_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un (natif)"
+			],
+			"kr": [
+				"하나"
+			]
+		},
+		"l_kr_debutant_nombres_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux (natif)"
+			],
+			"kr": [
+				"둘"
+			]
+		},
+		"l_kr_debutant_nombres_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trois (natif)"
+			],
+			"kr": [
+				"셋"
+			]
+		},
+		"l_kr_debutant_nombres_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cinq (natif)"
+			],
+			"kr": [
+				"다섯"
+			]
+		},
+		"l_kr_debutant_nombres_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"huit (natif)"
+			],
+			"kr": [
+				"여덟"
+			]
+		},
+		"l_kr_debutant_nombres_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dix (natif)"
+			],
+			"kr": [
+				"열"
+			]
+		},
+		"l_kr_debutant_nombres_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quel âge as-tu ?"
+			],
+			"kr": [
+				"몇 살이에요?"
+			]
+		},
+		"l_kr_debutant_nombres_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai vingt ans"
+			],
+			"kr": [
+				"저는 스무 살이에요"
+			]
+		},
+		"l_kr_debutant_nombres_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai quinze ans"
+			],
+			"kr": [
+				"저는 열다섯 살이에요"
+			]
+		},
+		"l_kr_debutant_nombres_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai huit ans"
+			],
+			"kr": [
+				"저는 여덟 살이에요"
+			]
+		}
+	}
+}

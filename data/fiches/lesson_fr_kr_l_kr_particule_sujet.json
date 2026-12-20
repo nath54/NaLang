@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_kr_particule_sujet",
+	"name": {
+		"fr": "La particule de sujet 이/가",
+		"kr": "주격 조사 이/가"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_particule_sujet",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_particule_sujet_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le chat est mignon"
+			],
+			"kr": [
+				"고양이가 귀여워요"
+			]
+		},
+		"l_kr_particule_sujet_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Moi, je suis étudiant"
+			],
+			"kr": [
+				"저는 학생이에요"
+			]
+		},
+		"l_kr_particule_sujet_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il y a un chat"
+			],
+			"kr": [
+				"고양이가 있어요"
+			]
+		},
+		"l_kr_particule_sujet_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Un nouvel étudiant est arrivé"
+			],
+			"kr": [
+				"새로운 학생이 왔어요"
+			]
+		},
+		"l_kr_particule_sujet_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cette femme est professeur"
+			],
+			"kr": [
+				"그 여자가 선생님이에요"
+			]
+		},
+		"l_kr_particule_sujet_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le chat boit de l'eau"
+			],
+			"kr": [
+				"고양이가 물을 마셔요"
+			]
+		},
+		"l_kr_particule_sujet_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il pleut"
+			],
+			"kr": [
+				"비가 와요"
+			]
+		},
+		"l_kr_particule_sujet_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il pleut souvent"
+			],
+			"kr": [
+				"비는 자주 와요"
+			]
+		},
+		"l_kr_particule_sujet_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le livre est intéressant"
+			],
+			"kr": [
+				"책이 재미있어요"
+			]
+		},
+		"l_kr_particule_sujet_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule de sujet"
+			],
+			"kr": [
+				"이/가"
+			]
+		}
+	}
+}

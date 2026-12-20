@@ -49,7 +49,8 @@ See `docs/dev/CONTENT_GUIDE.md` for the detailed content inventory and expansion
   - [x] `fr→es` complete: 8 units / 46 lessons, exercises, handcrafted sheets, BBCode/content fixes.
   - [x] `fr→en` complete: 9 units / 55 lessons, exercises, handcrafted sheets, BBCode/content fixes.
   - [x] `fr→kr` Pack A: curriculum (7 units / 53 lessons) + exercise banks + BBCode fixes.
-  - [ ] `fr→kr` Pack B/C: add `u0_debutant` and handcraft lesson sheets.
+  - [x] `fr→kr` Pack B: `u0_debutant` added (6 lessons, exercises, handcrafted sheets).
+  - [ ] `fr→kr` Pack C: remaining 37 handcrafted lesson sheets (22 / 59 done).
 - [ ] Add new source-language starter paths (`en→es`, `en→de`, then others).
 
 ### 4. Statistics follow-ups — P2

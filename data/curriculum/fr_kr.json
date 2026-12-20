@@ -4,6 +4,71 @@
 	"dst": "kr",
 	"units": [
 		{
+			"id": "u0_debutant",
+			"title": "Débutant — les vraies bases",
+			"description": "Hangul, salutations, pronoms et verbes essentiels, nombres, phrases simples, particules et politesse.",
+			"lessons": [
+				{
+					"id": "l_kr_debutant_hangul",
+					"title": "Hangul et prononciation",
+					"course": "Debutant/Hangul_et_Prononciation.txt",
+					"exercises": "Debutant/Hangul_et_Prononciation.json",
+					"prerequisites": [],
+					"sheet": "lesson_fr_kr_l_kr_debutant_hangul.json"
+				},
+				{
+					"id": "l_kr_debutant_salutations",
+					"title": "Salutations et se présenter",
+					"course": "Debutant/Salutations_et_Se_Presenter.txt",
+					"exercises": "Debutant/Salutations_et_Se_Presenter.json",
+					"prerequisites": [
+						"l_kr_debutant_hangul"
+					],
+					"sheet": "lesson_fr_kr_l_kr_debutant_salutations.json"
+				},
+				{
+					"id": "l_kr_debutant_pronoms_verbes",
+					"title": "Pronoms et verbes essentiels",
+					"course": "Debutant/Pronoms_et_Verbes_Essentiels.txt",
+					"exercises": "Debutant/Pronoms_et_Verbes_Essentiels.json",
+					"prerequisites": [
+						"l_kr_debutant_salutations"
+					],
+					"sheet": "lesson_fr_kr_l_kr_debutant_pronoms_verbes.json"
+				},
+				{
+					"id": "l_kr_debutant_nombres",
+					"title": "Nombres et âge",
+					"course": "Debutant/Nombres_et_Age.txt",
+					"exercises": "Debutant/Nombres_et_Age.json",
+					"prerequisites": [
+						"l_kr_debutant_pronoms_verbes"
+					],
+					"sheet": "lesson_fr_kr_l_kr_debutant_nombres.json"
+				},
+				{
+					"id": "l_kr_debutant_phrases_questions",
+					"title": "Phrases simples et questions",
+					"course": "Debutant/Phrases_Simples_et_Questions.txt",
+					"exercises": "Debutant/Phrases_Simples_et_Questions.json",
+					"prerequisites": [
+						"l_kr_debutant_nombres"
+					],
+					"sheet": "lesson_fr_kr_l_kr_debutant_phrases_questions.json"
+				},
+				{
+					"id": "l_kr_debutant_particules_politesse",
+					"title": "Particules et politesse",
+					"course": "Debutant/Particules_et_Politesse.txt",
+					"exercises": "Debutant/Particules_et_Politesse.json",
+					"prerequisites": [
+						"l_kr_debutant_phrases_questions"
+					],
+					"sheet": "lesson_fr_kr_l_kr_debutant_particules_politesse.json"
+				}
+			]
+		},
+		{
 			"id": "u1_alphabet_et_ecriture",
 			"title": "Alphabet et écriture",
 			"description": "Hangul, consonnes, voyelles, combinaisons et niveaux TOPIK.",
@@ -13,7 +78,10 @@
 					"title": "Les consonnes du Hangul",
 					"course": "Alphabet_et_Ecriture/Hangul/Consonnes.txt",
 					"exercises": "Alphabet_et_Ecriture/Hangul/Consonnes.json",
-					"prerequisites": []
+					"prerequisites": [
+						"l_kr_debutant_particules_politesse"
+					],
+					"sheet": "lesson_fr_kr_l_kr_hangul_consonnes.json"
 				},
 				{
 					"id": "l_kr_hangul_voyelles",
@@ -22,7 +90,8 @@
 					"exercises": "Alphabet_et_Ecriture/Hangul/Voyelles.json",
 					"prerequisites": [
 						"l_kr_hangul_consonnes"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_hangul_voyelles.json"
 				},
 				{
 					"id": "l_kr_hangul_combinaisons",
@@ -40,7 +109,8 @@
 					"exercises": "Alphabet_et_Ecriture/Hangul/Regles_d_ecriture.json",
 					"prerequisites": [
 						"l_kr_hangul_combinaisons"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_hangul_regles_ecriture.json"
 				},
 				{
 					"id": "l_kr_topik_i",
@@ -49,7 +119,8 @@
 					"exercises": "Alphabet_et_Ecriture/Niveaux/TOPIK_I.json",
 					"prerequisites": [
 						"l_kr_hangul_regles_ecriture"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_topik_i.json"
 				},
 				{
 					"id": "l_kr_topik_ii",
@@ -58,7 +129,8 @@
 					"exercises": "Alphabet_et_Ecriture/Niveaux/TOPIK_II.json",
 					"prerequisites": [
 						"l_kr_topik_i"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_topik_ii.json"
 				}
 			]
 		},
@@ -74,7 +146,8 @@
 					"exercises": "Prononciation/Sons_de_Base/Consonnes.json",
 					"prerequisites": [
 						"l_kr_topik_ii"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_prononciation_consonnes.json"
 				},
 				{
 					"id": "l_kr_prononciation_voyelles",
@@ -83,7 +156,8 @@
 					"exercises": "Prononciation/Sons_de_Base/Voyelles.json",
 					"prerequisites": [
 						"l_kr_prononciation_consonnes"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_prononciation_voyelles.json"
 				},
 				{
 					"id": "l_kr_assimilation",
@@ -92,7 +166,8 @@
 					"exercises": "Prononciation/Regles_Phonologiques/Assimilation.json",
 					"prerequisites": [
 						"l_kr_prononciation_voyelles"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_assimilation.json"
 				},
 				{
 					"id": "l_kr_palatalisation",
@@ -126,7 +201,8 @@
 					"exercises": "Grammaire/Particules/Sujet_i_ga.json",
 					"prerequisites": [
 						"l_kr_sons_difficiles"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_particule_sujet.json"
 				},
 				{
 					"id": "l_kr_particule_theme",
@@ -135,7 +211,8 @@
 					"exercises": "Grammaire/Particules/Theme_eun_neun.json",
 					"prerequisites": [
 						"l_kr_particule_sujet"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_particule_theme.json"
 				},
 				{
 					"id": "l_kr_particule_objet",
@@ -144,7 +221,8 @@
 					"exercises": "Grammaire/Particules/Objet_eul_reul.json",
 					"prerequisites": [
 						"l_kr_particule_theme"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_particule_objet.json"
 				},
 				{
 					"id": "l_kr_particule_lieu",
@@ -153,7 +231,8 @@
 					"exercises": "Grammaire/Particules/Lieu_e_eseo.json",
 					"prerequisites": [
 						"l_kr_particule_objet"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_particule_lieu.json"
 				},
 				{
 					"id": "l_kr_ordre_des_mots",
@@ -162,7 +241,8 @@
 					"exercises": "Grammaire/Structure_de_Base/Ordre_des_Mots.json",
 					"prerequisites": [
 						"l_kr_particule_lieu"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_ordre_des_mots.json"
 				},
 				{
 					"id": "l_kr_phrases_simples",
@@ -180,7 +260,8 @@
 					"exercises": "Grammaire/Structure_de_Base/Questions.json",
 					"prerequisites": [
 						"l_kr_phrases_simples"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_questions.json"
 				}
 			]
 		},
@@ -275,7 +356,8 @@
 					"exercises": "Parties_du_Discours/Adjectifs.json",
 					"prerequisites": [
 						"l_kr_futur"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_adjectifs.json"
 				},
 				{
 					"id": "l_kr_adverbes",
@@ -320,7 +402,8 @@
 					"exercises": "Parties_du_Discours/Verbes.json",
 					"prerequisites": [
 						"l_kr_pronoms"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_verbes.json"
 				}
 			]
 		},

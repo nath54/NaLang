@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_kr_adjectifs",
+	"name": {
+		"fr": "Les adjectifs coréens",
+		"kr": "형용사"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_adjectifs",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_adjectifs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il y a un grand arbre"
+			],
+			"kr": [
+				"큰 나무가 있다"
+			]
+		},
+		"l_kr_adjectifs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cette nourriture est délicieuse"
+			],
+			"kr": [
+				"이 음식이 맛있다"
+			]
+		},
+		"l_kr_adjectifs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'aime les petits chats"
+			],
+			"kr": [
+				"나는 작은 고양이를 좋아한다"
+			]
+		},
+		"l_kr_adjectifs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La nourriture était délicieuse hier"
+			],
+			"kr": [
+				"어제 음식이 맛있었다"
+			]
+		},
+		"l_kr_adjectifs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce livre est plus épais que cet autre livre"
+			],
+			"kr": [
+				"이 책이 저 책보다 더 두껍다"
+			]
+		},
+		"l_kr_adjectifs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est la plus belle"
+			],
+			"kr": [
+				"그녀는 가장 아름답다"
+			]
+		},
+		"l_kr_adjectifs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ceci est moins délicieux que cela"
+			],
+			"kr": [
+				"이 것은 저 것보다 덜 맛있다"
+			]
+		},
+		"l_kr_adjectifs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"être grand"
+			],
+			"kr": [
+				"크다"
+			]
+		},
+		"l_kr_adjectifs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"être beau"
+			],
+			"kr": [
+				"예쁘다"
+			]
+		},
+		"l_kr_adjectifs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"être délicieux"
+			],
+			"kr": [
+				"맛있다"
+			]
+		},
+		"l_kr_adjectifs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"petit"
+			],
+			"kr": [
+				"작은"
+			]
+		},
+		"l_kr_adjectifs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"grand"
+			],
+			"kr": [
+				"큰"
+			]
+		}
+	}
+}

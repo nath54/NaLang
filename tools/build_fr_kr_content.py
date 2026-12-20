@@ -4,13 +4,16 @@
 from __future__ import annotations
 
 import argparse
+import copy
 import json
 import re
 from pathlib import Path
 
 try:
+    from fr_kr_debutant_content import BEGINNER_LESSONS, BEGINNER_UNIT
     from fr_kr_manual_pairs import MANUAL_PAIRS
 except ModuleNotFoundError:  # when run as ``python -m tools.build_fr_kr_content``
+    from tools.fr_kr_debutant_content import BEGINNER_LESSONS, BEGINNER_UNIT
     from tools.fr_kr_manual_pairs import MANUAL_PAIRS
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -22,6 +25,7 @@ CURRICULUM = DATA / "curriculum" / "fr_kr.json"
 MAX_EXERCISES_PER_LESSON = 12
 
 UNITS = [
+    BEGINNER_UNIT,
     {"id": "u1_alphabet_et_ecriture", "title": "Alphabet et écriture", "description": "Hangul, consonnes, voyelles, combinaisons et niveaux TOPIK."},
     {"id": "u2_prononciation", "title": "Prononciation", "description": "Sons de base et règles phonologiques."},
     {"id": "u3_grammaire_bases", "title": "Grammaire — les bases", "description": "Particules, ordre des mots, phrases simples et questions."},
@@ -31,7 +35,28 @@ UNITS = [
     {"id": "u7_expressions_et_culture", "title": "Expressions et culture", "description": "Culture coréenne, expressions courantes, onomatopées et proverbes."},
 ]
 
-LESSONS = [
+BEGINNER_LESSON_ROWS = [
+    (
+        BEGINNER_UNIT["id"],
+        lesson["id"],
+        lesson["title"],
+        lesson["course"],
+    )
+    for lesson in BEGINNER_LESSONS
+]
+BEGINNER_EXERCISES = {
+    lesson["id"]: {
+        "schema": 1,
+        "lesson": lesson["id"],
+        "src": "fr",
+        "dst": "kr",
+        "title": f"{lesson['title']} — exercices",
+        "subtopics": lesson["subtopics"],
+    }
+    for lesson in BEGINNER_LESSONS
+}
+
+LESSONS = BEGINNER_LESSON_ROWS + [
     # u1 — alphabet et écriture
     ("u1_alphabet_et_ecriture", "l_kr_hangul_consonnes", "Les consonnes du Hangul", "Alphabet_et_Ecriture/Hangul/Consonnes.txt"),
     ("u1_alphabet_et_ecriture", "l_kr_hangul_voyelles", "Les voyelles du Hangul", "Alphabet_et_Ecriture/Hangul/Voyelles.txt"),
@@ -202,6 +227,20 @@ def lesson_pairs(lesson_id: str, course: str) -> list[tuple[str, str]]:
 
 
 def make_exercise_file(lesson_id: str, title: str, course: str) -> dict:
+    if lesson_id in BEGINNER_EXERCISES:
+        payload = copy.deepcopy(BEGINNER_EXERCISES[lesson_id])
+        for subtopic_index, subtopic in enumerate(
+            payload["subtopics"],
+            start=1,
+        ):
+            for exercise_index, exercise in enumerate(
+                subtopic["exercises"],
+                start=1,
+            ):
+                exercise["id"] = (
+                    f"{lesson_id}_s{subtopic_index:02d}_ex{exercise_index:02d}"
+                )
+        return payload
     pairs = lesson_pairs(lesson_id, course)
     if not pairs:
         raise SystemExit(f"{lesson_id}: no usable French/Korean pairs")
@@ -278,6 +317,13 @@ def main() -> int:
     print(f"{len(LESSONS)} lessons in {len(UNITS)} units")
     for unit_id, lesson_id, title, course in LESSONS:
         del unit_id, title
+        if lesson_id in BEGINNER_EXERCISES:
+            count = sum(
+                len(subtopic["exercises"])
+                for subtopic in BEGINNER_EXERCISES[lesson_id]["subtopics"]
+            )
+            print(f"  {lesson_id}: manual beginner exercises ({count})")
+            continue
         pairs = lesson_pairs(lesson_id, course)
         print(f"  {lesson_id}: {len(pairs)} pairs, {min(len(pairs), MAX_EXERCISES_PER_LESSON)} exercises")
 

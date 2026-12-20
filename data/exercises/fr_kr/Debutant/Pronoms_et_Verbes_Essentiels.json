@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_kr_debutant_pronoms_verbes",
+	"src": "fr",
+	"dst": "kr",
+	"title": "Pronoms et verbes essentiels — exercices",
+	"subtopics": [
+		{
+			"id": "pronoms",
+			"title": "Pronoms de base",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel pronom signifie « je » (poli) ?",
+					"choices": [
+						"저",
+						"너",
+						"그"
+					],
+					"answer": 0,
+					"explanation": "저 = je (forme polie).",
+					"id": "l_kr_debutant_pronoms_verbes_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« nous » en coréen est ___.",
+					"translation": "« nous » en coréen est 우리.",
+					"answer": [
+						"우리"
+					],
+					"explanation": "우리 = nous.",
+					"id": "l_kr_debutant_pronoms_verbes_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« tu / toi » (familier) est ___.",
+					"translation": "« tu » est 너.",
+					"answer": [
+						"너"
+					],
+					"explanation": "너 = tu (familier).",
+					"id": "l_kr_debutant_pronoms_verbes_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : il / lui.",
+					"answer": [
+						"그"
+					],
+					"explanation": "그 = il / lui.",
+					"id": "l_kr_debutant_pronoms_verbes_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "verbes_base",
+			"title": "Verbes essentiels",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Je suis étudiant. = 저는 학생___.",
+					"choices": [
+						"이에요",
+						"먹어요",
+						"가요"
+					],
+					"answer": 0,
+					"explanation": "학생이에요 = je suis étudiant.",
+					"id": "l_kr_debutant_pronoms_verbes_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai un livre. = 책이 ___.",
+					"translation": "J'ai un livre. = 책이 있어요.",
+					"answer": [
+						"있어요"
+					],
+					"explanation": "있어요 = il y a / j'ai.",
+					"id": "l_kr_debutant_pronoms_verbes_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je mange du riz. = 밥을 ___.",
+					"translation": "Je mange du riz. = 밥을 먹어요.",
+					"answer": [
+						"먹어요"
+					],
+					"explanation": "먹어요 = je mange.",
+					"id": "l_kr_debutant_pronoms_verbes_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je vais à l'école.",
+					"answer": [
+						"학교에 가요"
+					],
+					"explanation": "학교에 가요 = je vais à l'école.",
+					"id": "l_kr_debutant_pronoms_verbes_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "verbes_frequents",
+			"title": "Autres verbes fréquents",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "« 좋아하다 » signifie ___",
+					"choices": [
+						"aimer",
+						"manger",
+						"aller"
+					],
+					"answer": 0,
+					"explanation": "좋아하다 = aimer.",
+					"id": "l_kr_debutant_pronoms_verbes_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je lis un livre. = 책을 ___.",
+					"translation": "Je lis un livre. = 책을 읽어요.",
+					"answer": [
+						"읽어요"
+					],
+					"explanation": "읽어요 = je lis.",
+					"id": "l_kr_debutant_pronoms_verbes_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je bois de l'eau. = 물을 ___.",
+					"translation": "Je bois de l'eau. = 물을 마셔요.",
+					"answer": [
+						"마셔요"
+					],
+					"explanation": "마셔요 = je bois.",
+					"id": "l_kr_debutant_pronoms_verbes_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je viens.",
+					"answer": [
+						"와요"
+					],
+					"explanation": "와요 = je viens.",
+					"id": "l_kr_debutant_pronoms_verbes_s03_ex04"
+				}
+			]
+		}
+	]
+}

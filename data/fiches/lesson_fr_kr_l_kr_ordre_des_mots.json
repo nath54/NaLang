@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "l_kr_ordre_des_mots",
+	"name": {
+		"fr": "L'ordre des mots",
+		"kr": "어순"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_ordre_des_mots",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_ordre_des_mots_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle cuisine à la maison tous les jours"
+			],
+			"kr": [
+				"그녀는 매일 집에서 요리해요"
+			]
+		},
+		"l_kr_ordre_des_mots_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je mange une pomme"
+			],
+			"kr": [
+				"나는 사과를 먹어요"
+			]
+		},
+		"l_kr_ordre_des_mots_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"L'étudiant lit un livre"
+			],
+			"kr": [
+				"학생이 책을 읽어요"
+			]
+		},
+		"l_kr_ordre_des_mots_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est jolie"
+			],
+			"kr": [
+				"그녀는 예뻐요"
+			]
+		},
+		"l_kr_ordre_des_mots_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle écrit une lettre"
+			],
+			"kr": [
+				"그녀가 편지를 써요"
+			]
+		},
+		"l_kr_ordre_des_mots_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'étudie à la bibliothèque le matin"
+			],
+			"kr": [
+				"나는 아침에 도서관에서 공부해요"
+			]
+		},
+		"l_kr_ordre_des_mots_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il fait du sport au parc l'après-midi"
+			],
+			"kr": [
+				"그는 오후에 공원에서 운동해요"
+			]
+		},
+		"l_kr_ordre_des_mots_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous dînons au restaurant le soir"
+			],
+			"kr": [
+				"우리는 저녁에 식당에서 저녁을 먹어요"
+			]
+		},
+		"l_kr_ordre_des_mots_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je bois de l'eau"
+			],
+			"kr": [
+				"나는 물을 마셔요"
+			]
+		}
+	}
+}

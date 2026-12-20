@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_kr_debutant_salutations",
+	"src": "fr",
+	"dst": "kr",
+	"title": "Salutations et se présenter — exercices",
+	"subtopics": [
+		{
+			"id": "salutations",
+			"title": "Salutations",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dire « bonjour » poliment ?",
+					"choices": [
+						"안녕하세요",
+						"감사합니다",
+						"안녕히 가세요"
+					],
+					"answer": 0,
+					"explanation": "안녕하세요 = bonjour (poli).",
+					"id": "l_kr_debutant_salutations_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Merci = ___.",
+					"translation": "Merci = 감사합니다.",
+					"answer": [
+						"감사합니다"
+					],
+					"explanation": "감사합니다 = merci (poli).",
+					"id": "l_kr_debutant_salutations_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Au revoir (à celui qui reste) = ___.",
+					"translation": "Au revoir = 안녕히 가세요.",
+					"answer": [
+						"안녕히 가세요"
+					],
+					"explanation": "안녕히 가세요 = au revoir.",
+					"id": "l_kr_debutant_salutations_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : oui.",
+					"answer": [
+						"네"
+					],
+					"explanation": "네 = oui.",
+					"id": "l_kr_debutant_salutations_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "presentation",
+			"title": "Se présenter",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment demander son nom ?",
+					"choices": [
+						"이름이 뭐예요?",
+						"어디에 가요?",
+						"몇 살이에요?"
+					],
+					"answer": 0,
+					"explanation": "이름이 뭐예요? = comment tu t'appelles ?",
+					"id": "l_kr_debutant_salutations_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je m'appelle Anna. = 저는 안나___.",
+					"translation": "Je m'appelle Anna. = 저는 안나입니다.",
+					"answer": [
+						"입니다"
+					],
+					"explanation": "저는 ...입니다 = je suis ...",
+					"id": "l_kr_debutant_salutations_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Enchanté(e). = 만나서 ___.",
+					"translation": "Enchanté(e). = 만나서 반갑습니다.",
+					"answer": [
+						"반갑습니다"
+					],
+					"explanation": "만나서 반갑습니다 = enchanté(e).",
+					"id": "l_kr_debutant_salutations_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je viens de France.",
+					"answer": [
+						"프랑스에서 왔어요"
+					],
+					"explanation": "프랑스에서 왔어요 = je viens de France.",
+					"id": "l_kr_debutant_salutations_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "politesse",
+			"title": "Politesse",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dire « s'il vous plaît » ?",
+					"choices": [
+						"부탁합니다",
+						"고맙습니다",
+						"죄송합니다"
+					],
+					"answer": 0,
+					"explanation": "부탁합니다 = s'il vous plaît.",
+					"id": "l_kr_debutant_salutations_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je suis désolé(e). = ___.",
+					"translation": "Je suis désolé(e). = 죄송합니다.",
+					"answer": [
+						"죄송합니다"
+					],
+					"explanation": "죄송합니다 = je suis désolé(e).",
+					"id": "l_kr_debutant_salutations_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Comment allez-vous ? = ___?",
+					"translation": "Comment allez-vous ? = 어떻게 지내세요?",
+					"answer": [
+						"어떻게 지내세요"
+					],
+					"explanation": "어떻게 지내세요? = comment allez-vous ?",
+					"id": "l_kr_debutant_salutations_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : De rien.",
+					"answer": [
+						"천만에요"
+					],
+					"explanation": "천만에요 = de rien.",
+					"id": "l_kr_debutant_salutations_s03_ex04"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_kr_debutant_phrases_questions",
+	"src": "fr",
+	"dst": "kr",
+	"title": "Phrases simples et questions — exercices",
+	"subtopics": [
+		{
+			"id": "affirmatif",
+			"title": "Phrases affirmatives",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « Je mange du riz » ?",
+					"choices": [
+						"저는 밥을 먹어요.",
+						"밥은 저를 먹어요.",
+						"먹어요 밥을 저는."
+					],
+					"answer": 0,
+					"explanation": "Ordre coréen : sujet + objet + verbe.",
+					"id": "l_kr_debutant_phrases_questions_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je vais à l'école. = 저는 학교에 ___.",
+					"translation": "Je vais à l'école. = 저는 학교에 가요.",
+					"answer": [
+						"가요"
+					],
+					"explanation": "가요 = je vais.",
+					"id": "l_kr_debutant_phrases_questions_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Le chat est mignon. = 고양이가 ___.",
+					"translation": "Le chat est mignon. = 고양이가 귀여워요.",
+					"answer": [
+						"귀여워요"
+					],
+					"explanation": "귀여워요 = c'est mignon.",
+					"id": "l_kr_debutant_phrases_questions_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je suis étudiant.",
+					"answer": [
+						"저는 학생이에요"
+					],
+					"explanation": "저는 학생이에요 = je suis étudiant.",
+					"id": "l_kr_debutant_phrases_questions_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Négation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Je ne mange pas. = ___",
+					"choices": [
+						"먹지 않아요.",
+						"먹어요 않아요.",
+						"안 먹어요 없어요."
+					],
+					"answer": 0,
+					"explanation": "Négation avec -지 않아요.",
+					"id": "l_kr_debutant_phrases_questions_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je n'ai pas de temps. = 시간이 ___.",
+					"translation": "Je n'ai pas de temps. = 시간이 없어요.",
+					"answer": [
+						"없어요"
+					],
+					"explanation": "없어요 = il n'y a pas.",
+					"id": "l_kr_debutant_phrases_questions_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Ce n'est pas un livre. = 책이 ___.",
+					"translation": "Ce n'est pas un livre. = 책이 아니에요.",
+					"answer": [
+						"아니에요"
+					],
+					"explanation": "아니에요 = ce n'est pas.",
+					"id": "l_kr_debutant_phrases_questions_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je ne comprends pas.",
+					"answer": [
+						"이해하지 못해요"
+					],
+					"explanation": "이해하지 못해요 = je ne comprends pas.",
+					"id": "l_kr_debutant_phrases_questions_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "questions",
+			"title": "Questions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment demander « Où vas-tu ? »",
+					"choices": [
+						"어디에 가요?",
+						"뭐 해요?",
+						"누구예요?"
+					],
+					"answer": 0,
+					"explanation": "어디 = où.",
+					"id": "l_kr_debutant_phrases_questions_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Que fais-tu ? = ___ 해요?",
+					"translation": "Que fais-tu ? = 뭐 해요?",
+					"answer": [
+						"뭐"
+					],
+					"explanation": "뭐 = quoi / que.",
+					"id": "l_kr_debutant_phrases_questions_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Quand viens-tu ? = ___ 와요?",
+					"translation": "Quand viens-tu ? = 언제 와요?",
+					"answer": [
+						"언제"
+					],
+					"explanation": "언제 = quand.",
+					"id": "l_kr_debutant_phrases_questions_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Qui es-tu ?",
+					"answer": [
+						"누구예요?"
+					],
+					"explanation": "누구 = qui.",
+					"id": "l_kr_debutant_phrases_questions_s03_ex04"
+				}
+			]
+		}
+	]
+}

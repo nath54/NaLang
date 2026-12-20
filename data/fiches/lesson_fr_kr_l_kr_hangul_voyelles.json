@@ -1,0 +1,181 @@
+{
+	"schema": 2,
+	"id": "l_kr_hangul_voyelles",
+	"name": {
+		"fr": "Les voyelles du Hangul",
+		"kr": "한글 모음"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_hangul_voyelles",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_hangul_voyelles_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"a comme dans « papa »"
+			],
+			"kr": [
+				"ㅏ"
+			]
+		},
+		"l_kr_hangul_voyelles_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ya comme dans « maya »"
+			],
+			"kr": [
+				"ㅑ"
+			]
+		},
+		"l_kr_hangul_voyelles_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"eo comme dans « sort »"
+			],
+			"kr": [
+				"ㅓ"
+			]
+		},
+		"l_kr_hangul_voyelles_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"yeo comme dans « yeux » avec un son o"
+			],
+			"kr": [
+				"ㅕ"
+			]
+		},
+		"l_kr_hangul_voyelles_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"o comme dans « eau »"
+			],
+			"kr": [
+				"ㅗ"
+			]
+		},
+		"l_kr_hangul_voyelles_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"yo comme dans « yo-yo »"
+			],
+			"kr": [
+				"ㅛ"
+			]
+		},
+		"l_kr_hangul_voyelles_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ou comme dans « cou »"
+			],
+			"kr": [
+				"ㅜ"
+			]
+		},
+		"l_kr_hangul_voyelles_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"yu comme dans « you »"
+			],
+			"kr": [
+				"ㅠ"
+			]
+		},
+		"l_kr_hangul_voyelles_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"eu comme dans « peur »"
+			],
+			"kr": [
+				"ㅡ"
+			]
+		},
+		"l_kr_hangul_voyelles_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"i comme dans « si »"
+			],
+			"kr": [
+				"ㅣ"
+			]
+		},
+		"l_kr_hangul_voyelles_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la syllabe ga"
+			],
+			"kr": [
+				"가"
+			]
+		},
+		"l_kr_hangul_voyelles_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la syllabe gya"
+			],
+			"kr": [
+				"갸"
+			]
+		},
+		"l_kr_hangul_voyelles_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"étranger"
+			],
+			"kr": [
+				"외국"
+			]
+		},
+		"l_kr_hangul_voyelles_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"livre"
+			],
+			"kr": [
+				"책"
+			]
+		},
+		"l_kr_hangul_voyelles_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"école"
+			],
+			"kr": [
+				"학교"
+			]
+		}
+	}
+}

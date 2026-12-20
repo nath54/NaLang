@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_kr_particule_lieu",
+	"name": {
+		"fr": "La particule de lieu 에/에서",
+		"kr": "장소 조사 에/에서"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_particule_lieu",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_particule_lieu_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est dans la chambre"
+			],
+			"kr": [
+				"그는 방에 있어요"
+			]
+		},
+		"l_kr_particule_lieu_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il/Elle étudie à l'école"
+			],
+			"kr": [
+				"학교에서 공부합니다"
+			]
+		},
+		"l_kr_particule_lieu_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il/Elle fait du shopping au centre commercial"
+			],
+			"kr": [
+				"백화점에서 쇼핑해요"
+			]
+		},
+		"l_kr_particule_lieu_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais à la bibliothèque"
+			],
+			"kr": [
+				"도서관에 가요"
+			]
+		},
+		"l_kr_particule_lieu_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Vous rencontrez au café"
+			],
+			"kr": [
+				"커피숍에서 만나요"
+			]
+		},
+		"l_kr_particule_lieu_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais à l'école"
+			],
+			"kr": [
+				"저는 학교에 갑니다"
+			]
+		},
+		"l_kr_particule_lieu_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il retourne à la maison"
+			],
+			"kr": [
+				"그는 집에 돌아갑니다"
+			]
+		},
+		"l_kr_particule_lieu_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sur le bureau"
+			],
+			"kr": [
+				"책상 위에"
+			]
+		},
+		"l_kr_particule_lieu_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dans la chambre"
+			],
+			"kr": [
+				"방에"
+			]
+		},
+		"l_kr_particule_lieu_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à l'école (action)"
+			],
+			"kr": [
+				"학교에서"
+			]
+		},
+		"l_kr_particule_lieu_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à la maison (direction)"
+			],
+			"kr": [
+				"집에"
+			]
+		},
+		"l_kr_particule_lieu_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"au café (action)"
+			],
+			"kr": [
+				"커피숍에서"
+			]
+		},
+		"l_kr_particule_lieu_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule de direction / lieu"
+			],
+			"kr": [
+				"에"
+			]
+		},
+		"l_kr_particule_lieu_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule de lieu d'action"
+			],
+			"kr": [
+				"에서"
+			]
+		}
+	}
+}

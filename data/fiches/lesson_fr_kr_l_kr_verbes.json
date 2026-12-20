@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_kr_verbes",
+	"name": {
+		"fr": "Les verbes coréens",
+		"kr": "동사"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_verbes",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_verbes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais à l'école (formel)"
+			],
+			"kr": [
+				"저는 학교에 가요"
+			]
+		},
+		"l_kr_verbes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai lu un livre (formel)"
+			],
+			"kr": [
+				"저는 책을 읽었어요"
+			]
+		},
+		"l_kr_verbes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vous rencontrerai demain (formel)"
+			],
+			"kr": [
+				"내일 만날 거예요"
+			]
+		},
+		"l_kr_verbes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais y aller (informel)"
+			],
+			"kr": [
+				"나 갈게"
+			]
+		},
+		"l_kr_verbes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais (formel)"
+			],
+			"kr": [
+				"저는 갑니다"
+			]
+		},
+		"l_kr_verbes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aller"
+			],
+			"kr": [
+				"가다"
+			]
+		},
+		"l_kr_verbes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"manger"
+			],
+			"kr": [
+				"먹다"
+			]
+		},
+		"l_kr_verbes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"voir"
+			],
+			"kr": [
+				"보다"
+			]
+		},
+		"l_kr_verbes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"faire"
+			],
+			"kr": [
+				"하다"
+			]
+		},
+		"l_kr_verbes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"donner"
+			],
+			"kr": [
+				"주다"
+			]
+		},
+		"l_kr_verbes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lire"
+			],
+			"kr": [
+				"읽다"
+			]
+		},
+		"l_kr_verbes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"boire"
+			],
+			"kr": [
+				"마시다"
+			]
+		}
+	}
+}

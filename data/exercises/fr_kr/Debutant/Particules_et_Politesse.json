@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_kr_debutant_particules_politesse",
+	"src": "fr",
+	"dst": "kr",
+	"title": "Particules et politesse — exercices",
+	"subtopics": [
+		{
+			"id": "particules",
+			"title": "Particules de base",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle particule marque le sujet ?",
+					"choices": [
+						"이/가",
+						"을/를",
+						"에/에서"
+					],
+					"answer": 0,
+					"explanation": "이/가 marque le sujet.",
+					"id": "l_kr_debutant_particules_politesse_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je mange une pomme. = 저는 사과___ 먹어요.",
+					"translation": "Je mange une pomme. = 저는 사과를 먹어요.",
+					"answer": [
+						"를"
+					],
+					"explanation": "사과를 = la pomme (objet).",
+					"id": "l_kr_debutant_particules_politesse_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je vais à la maison. = 집___ 가요.",
+					"translation": "Je vais à la maison. = 집에 가요.",
+					"answer": [
+						"에"
+					],
+					"explanation": "에 marque la direction ou le lieu.",
+					"id": "l_kr_debutant_particules_politesse_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : dans la chambre (lieu d'action).",
+					"answer": [
+						"방에서"
+					],
+					"explanation": "에서 marque le lieu de l'action.",
+					"id": "l_kr_debutant_particules_politesse_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "politesse",
+			"title": "Terminaisons polies",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle terminaison est la plus polie et formelle ?",
+					"choices": [
+						"-습니다/-ㅂ니다",
+						"-아요/-어요",
+						"-어"
+					],
+					"answer": 0,
+					"explanation": "-습니다/-ㅂ니다 est la forme polie formelle.",
+					"id": "l_kr_debutant_particules_politesse_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je mange du pain. (poli) = 빵을 ___.",
+					"translation": "Je mange du pain. = 빵을 먹어요.",
+					"answer": [
+						"먹어요"
+					],
+					"explanation": "먹어요 = forme polie courante.",
+					"id": "l_kr_debutant_particules_politesse_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je mange du pain. (formel) = 빵을 ___.",
+					"translation": "Je mange du pain. = 빵을 먹습니다.",
+					"answer": [
+						"먹습니다"
+					],
+					"explanation": "먹습니다 = forme polie formelle.",
+					"id": "l_kr_debutant_particules_politesse_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Merci beaucoup.",
+					"answer": [
+						"정말 감사합니다"
+					],
+					"explanation": "정말 감사합니다 = merci beaucoup.",
+					"id": "l_kr_debutant_particules_politesse_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "formules",
+			"title": "Formules utiles",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dire « excusez-moi » ?",
+					"choices": [
+						"실례합니다",
+						"감사합니다",
+						"안녕하세요"
+					],
+					"answer": 0,
+					"explanation": "실례합니다 = excusez-moi.",
+					"id": "l_kr_debutant_particules_politesse_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je suis désolé(e). = ___.",
+					"translation": "Je suis désolé(e). = 미안합니다.",
+					"answer": [
+						"미안합니다"
+					],
+					"explanation": "미안합니다 = je suis désolé(e).",
+					"id": "l_kr_debutant_particules_politesse_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Comment allez-vous ? = ___?",
+					"translation": "Comment allez-vous ? = 잘 지내세요?",
+					"answer": [
+						"잘 지내세요"
+					],
+					"explanation": "잘 지내세요? = comment allez-vous ?",
+					"id": "l_kr_debutant_particules_politesse_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : S'il vous plaît.",
+					"answer": [
+						"부탁합니다"
+					],
+					"explanation": "부탁합니다 = s'il vous plaît.",
+					"id": "l_kr_debutant_particules_politesse_s03_ex04"
+				}
+			]
+		}
+	]
+}

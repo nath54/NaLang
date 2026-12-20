@@ -1,0 +1,137 @@
+{
+	"schema": 2,
+	"id": "l_kr_particule_objet",
+	"name": {
+		"fr": "La particule d'objet 을/를",
+		"kr": "목적격 조사 을/를"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_particule_objet",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_particule_objet_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je mange la pomme"
+			],
+			"kr": [
+				"나는 사과를 먹어요"
+			]
+		},
+		"l_kr_particule_objet_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je regarde un film (formel)"
+			],
+			"kr": [
+				"저는 영화를 봅니다"
+			]
+		},
+		"l_kr_particule_objet_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je regarde un film (familier)"
+			],
+			"kr": [
+				"나는 영화를 봐"
+			]
+		},
+		"l_kr_particule_objet_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je lis un livre"
+			],
+			"kr": [
+				"나는 책을 읽어요"
+			]
+		},
+		"l_kr_particule_objet_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le livre (objet)"
+			],
+			"kr": [
+				"책을"
+			]
+		},
+		"l_kr_particule_objet_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le chat (objet)"
+			],
+			"kr": [
+				"고양이를"
+			]
+		},
+		"l_kr_particule_objet_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la pomme (objet)"
+			],
+			"kr": [
+				"사과를"
+			]
+		},
+		"l_kr_particule_objet_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le film (objet)"
+			],
+			"kr": [
+				"영화를"
+			]
+		},
+		"l_kr_particule_objet_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'eau (objet)"
+			],
+			"kr": [
+				"물을"
+			]
+		},
+		"l_kr_particule_objet_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le riz (objet)"
+			],
+			"kr": [
+				"밥을"
+			]
+		},
+		"l_kr_particule_objet_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule d'objet direct"
+			],
+			"kr": [
+				"을/를"
+			]
+		}
+	}
+}

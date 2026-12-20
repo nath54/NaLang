@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_kr_particule_theme",
+	"name": {
+		"fr": "La particule de thème 은/는",
+		"kr": "보조사 은/는"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_particule_theme",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_particule_theme_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis étudiant"
+			],
+			"kr": [
+				"나는 학생입니다"
+			]
+		},
+		"l_kr_particule_theme_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce chat est mignon"
+			],
+			"kr": [
+				"이 고양이는 귀여워요"
+			]
+		},
+		"l_kr_particule_theme_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis étudiant, mais mon ami est professeur"
+			],
+			"kr": [
+				"저는 학생이고, 제 친구는 선생님입니다"
+			]
+		},
+		"l_kr_particule_theme_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La nourriture coréenne est délicieuse et bonne pour la santé"
+			],
+			"kr": [
+				"한국 음식은 맛있고, 건강에도 좋아요"
+			]
+		},
+		"l_kr_particule_theme_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il fait froid en hiver, mais il fait chaud en été"
+			],
+			"kr": [
+				"겨울에는 춥지만, 여름에는 더워요"
+			]
+		},
+		"l_kr_particule_theme_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le livre (avec 은/는)"
+			],
+			"kr": [
+				"책은"
+			]
+		},
+		"l_kr_particule_theme_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la personne (avec 은/는)"
+			],
+			"kr": [
+				"사람은"
+			]
+		},
+		"l_kr_particule_theme_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je (avec 은/는)"
+			],
+			"kr": [
+				"나는"
+			]
+		},
+		"l_kr_particule_theme_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous (avec 은/는)"
+			],
+			"kr": [
+				"우리는"
+			]
+		},
+		"l_kr_particule_theme_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en hiver (avec 에는)"
+			],
+			"kr": [
+				"겨울에는"
+			]
+		},
+		"l_kr_particule_theme_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en été (avec 에는)"
+			],
+			"kr": [
+				"여름에는"
+			]
+		},
+		"l_kr_particule_theme_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule de thème"
+			],
+			"kr": [
+				"은/는"
+			]
+		}
+	}
+}

@@ -1,0 +1,192 @@
+{
+	"schema": 2,
+	"id": "l_kr_debutant_salutations",
+	"name": {
+		"fr": "Salutations et se présenter",
+		"kr": "인사와 자기소개"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_debutant_salutations",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_debutant_salutations_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonjour (poli)"
+			],
+			"kr": [
+				"안녕하세요"
+			]
+		},
+		"l_kr_debutant_salutations_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"au revoir (à celui qui part)"
+			],
+			"kr": [
+				"안녕히 가세요"
+			]
+		},
+		"l_kr_debutant_salutations_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"au revoir (à celui qui reste)"
+			],
+			"kr": [
+				"안녕히 계세요"
+			]
+		},
+		"l_kr_debutant_salutations_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"merci (poli)"
+			],
+			"kr": [
+				"감사합니다"
+			]
+		},
+		"l_kr_debutant_salutations_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"oui"
+			],
+			"kr": [
+				"네"
+			]
+		},
+		"l_kr_debutant_salutations_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"non"
+			],
+			"kr": [
+				"아니요"
+			]
+		},
+		"l_kr_debutant_salutations_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment tu t'appelles ?"
+			],
+			"kr": [
+				"이름이 뭐예요?"
+			]
+		},
+		"l_kr_debutant_salutations_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je m'appelle Anna"
+			],
+			"kr": [
+				"저는 안나입니다"
+			]
+		},
+		"l_kr_debutant_salutations_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"enchanté(e)"
+			],
+			"kr": [
+				"만나서 반갑습니다"
+			]
+		},
+		"l_kr_debutant_salutations_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je viens de France"
+			],
+			"kr": [
+				"프랑스에서 왔어요"
+			]
+		},
+		"l_kr_debutant_salutations_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"d'où venez-vous ?"
+			],
+			"kr": [
+				"어디에서 왔어요?"
+			]
+		},
+		"l_kr_debutant_salutations_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"s'il vous plaît"
+			],
+			"kr": [
+				"부탁합니다"
+			]
+		},
+		"l_kr_debutant_salutations_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis désolé(e)"
+			],
+			"kr": [
+				"죄송합니다"
+			]
+		},
+		"l_kr_debutant_salutations_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"de rien"
+			],
+			"kr": [
+				"천만에요"
+			]
+		},
+		"l_kr_debutant_salutations_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment allez-vous ?"
+			],
+			"kr": [
+				"어떻게 지내세요?"
+			]
+		},
+		"l_kr_debutant_salutations_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je vais bien"
+			],
+			"kr": [
+				"잘 지내요"
+			]
+		}
+	}
+}
