@@ -1,0 +1,69 @@
+{
+	"schema": 1,
+	"lesson": "l_en_intonation",
+	"src": "fr",
+	"dst": "en",
+	"title": "L'intonation — exercices",
+	"subtopics": [
+		{
+			"id": "l_en_intonation_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_en_intonation_ex_01",
+					"type": "typing",
+					"prompt": "Viens-tu ?",
+					"answer": [
+						"Are you coming?"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_intonation_ex_02",
+					"type": "typing",
+					"prompt": "Parles-tu anglais ?",
+					"answer": [
+						"Do you speak English?"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_intonation_ex_03",
+					"type": "typing",
+					"prompt": "Où vas-tu ?",
+					"answer": [
+						"Where are you going?"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_intonation_ex_04",
+					"type": "typing",
+					"prompt": "J'ai acheté des pommes, des bananes, des oranges, et des raisins",
+					"answer": [
+						"I bought apples, bananas, oranges, and grapes"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_intonation_ex_05",
+					"type": "typing",
+					"prompt": "Tu as fait quoi ?",
+					"answer": [
+						"You did what?"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_intonation_ex_06",
+					"type": "typing",
+					"prompt": "C'est le meilleur choix",
+					"answer": [
+						"This is the best choice"
+					],
+					"explanation": "Traduire en anglais."
+				}
+			]
+		}
+	]
+}

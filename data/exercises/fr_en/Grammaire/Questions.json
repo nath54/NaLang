@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_en_questions",
+	"src": "fr",
+	"dst": "en",
+	"title": "Les questions — exercices",
+	"subtopics": [
+		{
+			"id": "l_en_questions_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_en_questions_ex_01",
+					"type": "typing",
+					"prompt": "Es-tu heureux ?",
+					"answer": [
+						"Are you happy?"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_questions_ex_02",
+					"type": "typing",
+					"prompt": "Sait-elle nager ?",
+					"answer": [
+						"Can she swim?"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_questions_ex_03",
+					"type": "typing",
+					"prompt": "Aimes-tu la pizza ?",
+					"answer": [
+						"Do you like pizza?"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_questions_ex_04",
+					"type": "typing",
+					"prompt": "Est-il allé au magasin ?",
+					"answer": [
+						"Did he go to the store?"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_questions_ex_05",
+					"type": "typing",
+					"prompt": "Qui es-tu ?",
+					"answer": [
+						"Who are you?"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_questions_ex_06",
+					"type": "typing",
+					"prompt": "Qu'est-ce que c'est ?",
+					"answer": [
+						"What is this?"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_questions_ex_07",
+					"type": "typing",
+					"prompt": "Où allons-nous ?",
+					"answer": [
+						"Where are we going?"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_questions_ex_08",
+					"type": "typing",
+					"prompt": "Quand commence le film ?",
+					"answer": [
+						"When does the movie start?"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_questions_ex_09",
+					"type": "typing",
+					"prompt": "Pourquoi es-tu en retard ?",
+					"answer": [
+						"Why are you late?"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_questions_ex_10",
+					"type": "typing",
+					"prompt": "Comment fais-tu cela ?",
+					"answer": [
+						"How do you do this?"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_questions_ex_11",
+					"type": "typing",
+					"prompt": "Que peux-tu voir ?",
+					"answer": [
+						"What can you see?"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_questions_ex_12",
+					"type": "typing",
+					"prompt": "Où habite-t-elle ?",
+					"answer": [
+						"Where does she live?"
+					],
+					"explanation": "Traduire en anglais."
+				}
+			]
+		}
+	]
+}

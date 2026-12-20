@@ -1,0 +1,502 @@
+{
+	"schema": 1,
+	"src": "fr",
+	"dst": "en",
+	"units": [
+		{
+			"id": "u1_prononciation",
+			"title": "Prononciation",
+			"description": "Alphabet, accentuation, intonation, liaisons et sons anglais.",
+			"lessons": [
+				{
+					"id": "l_en_alphabet",
+					"title": "L'alphabet anglais",
+					"course": "Prononciation/Alphabet.txt",
+					"exercises": "Prononciation/Alphabet.json",
+					"prerequisites": []
+				},
+				{
+					"id": "l_en_accentuation",
+					"title": "L'accentuation anglaise",
+					"course": "Prononciation/Accentuation.txt",
+					"exercises": "Prononciation/Accentuation.json",
+					"prerequisites": [
+						"l_en_alphabet"
+					]
+				},
+				{
+					"id": "l_en_intonation",
+					"title": "L'intonation",
+					"course": "Prononciation/Intonation.txt",
+					"exercises": "Prononciation/Intonation.json",
+					"prerequisites": [
+						"l_en_accentuation"
+					]
+				},
+				{
+					"id": "l_en_liaisons",
+					"title": "Les liaisons",
+					"course": "Prononciation/Liaisons.txt",
+					"exercises": "Prononciation/Liaisons.json",
+					"prerequisites": [
+						"l_en_intonation"
+					]
+				},
+				{
+					"id": "l_en_sons_consonantiques",
+					"title": "Les sons consonantiques",
+					"course": "Prononciation/Sons_Consonantiques.txt",
+					"exercises": "Prononciation/Sons_Consonantiques.json",
+					"prerequisites": [
+						"l_en_liaisons"
+					]
+				},
+				{
+					"id": "l_en_sons_vocaliques",
+					"title": "Les sons vocaliques",
+					"course": "Prononciation/Sons_Vocaliques.txt",
+					"exercises": "Prononciation/Sons_Vocaliques.json",
+					"prerequisites": [
+						"l_en_sons_consonantiques"
+					]
+				}
+			]
+		},
+		{
+			"id": "u2_nombres",
+			"title": "Nombres et expressions",
+			"description": "Nombres cardinaux, ordinaux, dates, heures et quantités.",
+			"lessons": [
+				{
+					"id": "l_en_nombres_cardinaux",
+					"title": "Les nombres cardinaux",
+					"course": "Nombres/Cardinaux.txt",
+					"exercises": "Nombres/Cardinaux.json",
+					"prerequisites": [
+						"l_en_sons_vocaliques"
+					]
+				},
+				{
+					"id": "l_en_nombres_ordinaux",
+					"title": "Les nombres ordinaux",
+					"course": "Nombres/Ordinaux.txt",
+					"exercises": "Nombres/Ordinaux.json",
+					"prerequisites": [
+						"l_en_nombres_cardinaux"
+					]
+				},
+				{
+					"id": "l_en_dates_heures",
+					"title": "Les dates et les heures",
+					"course": "Nombres/Dates_et_Heures.txt",
+					"exercises": "Nombres/Dates_et_Heures.json",
+					"prerequisites": [
+						"l_en_nombres_ordinaux"
+					]
+				},
+				{
+					"id": "l_en_expressions_quantite",
+					"title": "Les expressions de quantité",
+					"course": "Nombres/Expressions_de_quantite.txt",
+					"exercises": "Nombres/Expressions_de_quantite.json",
+					"prerequisites": [
+						"l_en_dates_heures"
+					]
+				}
+			]
+		},
+		{
+			"id": "u3_grammaire_bases",
+			"title": "Grammaire — les bases",
+			"description": "Articles, adjectifs, pronoms, questions, négation et construction de phrase.",
+			"lessons": [
+				{
+					"id": "l_en_articles",
+					"title": "Les articles anglais",
+					"course": "Grammaire/Articles.txt",
+					"exercises": "Grammaire/Articles.json",
+					"prerequisites": [
+						"l_en_expressions_quantite"
+					]
+				},
+				{
+					"id": "l_en_adjectifs",
+					"title": "Les adjectifs anglais",
+					"course": "Grammaire/Adjectifs.txt",
+					"exercises": "Grammaire/Adjectifs.json",
+					"prerequisites": [
+						"l_en_articles"
+					]
+				},
+				{
+					"id": "l_en_pronoms_personnels",
+					"title": "Les pronoms personnels",
+					"course": "Grammaire/Pronoms_Personnels.txt",
+					"exercises": "Grammaire/Pronoms_Personnels.json",
+					"prerequisites": [
+						"l_en_adjectifs"
+					]
+				},
+				{
+					"id": "l_en_pronoms_demonstratifs",
+					"title": "Les pronoms démonstratifs",
+					"course": "Grammaire/Pronoms_Demonstratifs.txt",
+					"exercises": "Grammaire/Pronoms_Demonstratifs.json",
+					"prerequisites": [
+						"l_en_pronoms_personnels"
+					]
+				},
+				{
+					"id": "l_en_questions",
+					"title": "Les questions",
+					"course": "Grammaire/Questions.txt",
+					"exercises": "Grammaire/Questions.json",
+					"prerequisites": [
+						"l_en_pronoms_demonstratifs"
+					]
+				},
+				{
+					"id": "l_en_negation",
+					"title": "La négation",
+					"course": "Grammaire/Negation.txt",
+					"exercises": "Grammaire/Negation.json",
+					"prerequisites": [
+						"l_en_questions"
+					]
+				},
+				{
+					"id": "l_en_conjonctions",
+					"title": "Les conjonctions",
+					"course": "Grammaire/Conjonctions.txt",
+					"exercises": "Grammaire/Conjonctions.json",
+					"prerequisites": [
+						"l_en_negation"
+					]
+				},
+				{
+					"id": "l_en_construction_phrase",
+					"title": "La construction de la phrase",
+					"course": "Grammaire/Construction_de_la_phrase.txt",
+					"exercises": "Grammaire/Construction_de_la_phrase.json",
+					"prerequisites": [
+						"l_en_conjonctions"
+					]
+				},
+				{
+					"id": "l_en_prepositions",
+					"title": "Les prépositions",
+					"course": "Grammaire/Prepositions.txt",
+					"exercises": "Grammaire/Prepositions.json",
+					"prerequisites": [
+						"l_en_construction_phrase"
+					]
+				}
+			]
+		},
+		{
+			"id": "u4_grammaire_avancee",
+			"title": "Grammaire avancée",
+			"description": "Adverbes, comparaisons, verbes irréguliers, phrasal verbs et voix passive.",
+			"lessons": [
+				{
+					"id": "l_en_adverbes",
+					"title": "Les adverbes",
+					"course": "Grammaire/Adverbes.txt",
+					"exercises": "Grammaire/Adverbes.json",
+					"prerequisites": [
+						"l_en_prepositions"
+					]
+				},
+				{
+					"id": "l_en_comparatifs_superlatifs",
+					"title": "Comparatifs et superlatifs",
+					"course": "Grammaire/Comparatifs_et_Superlatifs.txt",
+					"exercises": "Grammaire/Comparatifs_et_Superlatifs.json",
+					"prerequisites": [
+						"l_en_adverbes"
+					]
+				},
+				{
+					"id": "l_en_verbes_irreguliers",
+					"title": "Les verbes irréguliers",
+					"course": "Grammaire/Verbes_Irreguliers.txt",
+					"exercises": "Grammaire/Verbes_Irreguliers.json",
+					"prerequisites": [
+						"l_en_comparatifs_superlatifs"
+					]
+				},
+				{
+					"id": "l_en_phrasal_verbs",
+					"title": "Les phrasal verbs",
+					"course": "Grammaire/Phrasal_Verbs.txt",
+					"exercises": "Grammaire/Phrasal_Verbs.json",
+					"prerequisites": [
+						"l_en_verbes_irreguliers"
+					]
+				},
+				{
+					"id": "l_en_voix_passive",
+					"title": "La voix passive",
+					"course": "Grammaire/Voix_Passive.txt",
+					"exercises": "Grammaire/Voix_Passive.json",
+					"prerequisites": [
+						"l_en_phrasal_verbs"
+					]
+				}
+			]
+		},
+		{
+			"id": "u5_indicatif",
+			"title": "Conjugaison — indicatif",
+			"description": "Présent, temps du passé, futurs et aspects continus/perfects.",
+			"lessons": [
+				{
+					"id": "l_en_present_simple",
+					"title": "Le présent simple",
+					"course": "Conjugaison/Indicatif/Present_Simple.txt",
+					"exercises": "Conjugaison/Indicatif/Present_Simple.json",
+					"prerequisites": [
+						"l_en_voix_passive"
+					]
+				},
+				{
+					"id": "l_en_present_continuous",
+					"title": "Le présent continu",
+					"course": "Conjugaison/Indicatif/Present_Continuous.txt",
+					"exercises": "Conjugaison/Indicatif/Present_Continuous.json",
+					"prerequisites": [
+						"l_en_present_simple"
+					]
+				},
+				{
+					"id": "l_en_present_perfect",
+					"title": "Le present perfect",
+					"course": "Conjugaison/Indicatif/Present_Perfect.txt",
+					"exercises": "Conjugaison/Indicatif/Present_Perfect.json",
+					"prerequisites": [
+						"l_en_present_continuous"
+					]
+				},
+				{
+					"id": "l_en_present_perfect_continuous",
+					"title": "Le present perfect continu",
+					"course": "Conjugaison/Indicatif/Present_Perfect_Continuous.txt",
+					"exercises": "Conjugaison/Indicatif/Present_Perfect_Continuous.json",
+					"prerequisites": [
+						"l_en_present_perfect"
+					]
+				},
+				{
+					"id": "l_en_past_simple",
+					"title": "Le passé simple",
+					"course": "Conjugaison/Indicatif/Past_Simple.txt",
+					"exercises": "Conjugaison/Indicatif/Past_Simple.json",
+					"prerequisites": [
+						"l_en_present_perfect_continuous"
+					]
+				},
+				{
+					"id": "l_en_past_continuous",
+					"title": "Le passé continu",
+					"course": "Conjugaison/Indicatif/Past_Continuous.txt",
+					"exercises": "Conjugaison/Indicatif/Past_Continuous.json",
+					"prerequisites": [
+						"l_en_past_simple"
+					]
+				},
+				{
+					"id": "l_en_past_perfect",
+					"title": "Le past perfect",
+					"course": "Conjugaison/Indicatif/Past_Perfect.txt",
+					"exercises": "Conjugaison/Indicatif/Past_Perfect.json",
+					"prerequisites": [
+						"l_en_past_continuous"
+					]
+				},
+				{
+					"id": "l_en_past_perfect_continuous",
+					"title": "Le past perfect continu",
+					"course": "Conjugaison/Indicatif/Past_Perfect_Continuous.txt",
+					"exercises": "Conjugaison/Indicatif/Past_Perfect_Continuous.json",
+					"prerequisites": [
+						"l_en_past_perfect"
+					]
+				},
+				{
+					"id": "l_en_future_simple",
+					"title": "Le futur simple",
+					"course": "Conjugaison/Indicatif/Future_Simple.txt",
+					"exercises": "Conjugaison/Indicatif/Future_Simple.json",
+					"prerequisites": [
+						"l_en_past_perfect_continuous"
+					]
+				},
+				{
+					"id": "l_en_future_continuous",
+					"title": "Le futur continu",
+					"course": "Conjugaison/Indicatif/Future_Continuous.txt",
+					"exercises": "Conjugaison/Indicatif/Future_Continuous.json",
+					"prerequisites": [
+						"l_en_future_simple"
+					]
+				},
+				{
+					"id": "l_en_future_perfect",
+					"title": "Le futur antérieur",
+					"course": "Conjugaison/Indicatif/Future_Perfect.txt",
+					"exercises": "Conjugaison/Indicatif/Future_Perfect.json",
+					"prerequisites": [
+						"l_en_future_continuous"
+					]
+				},
+				{
+					"id": "l_en_future_perfect_continuous",
+					"title": "Le futur antérieur continu",
+					"course": "Conjugaison/Indicatif/Future_Perfect_Continuous.txt",
+					"exercises": "Conjugaison/Indicatif/Future_Perfect_Continuous.json",
+					"prerequisites": [
+						"l_en_future_perfect"
+					]
+				}
+			]
+		},
+		{
+			"id": "u6_conditionnels",
+			"title": "Conditionnels",
+			"description": "Zero, First, Second, Third et conditionnels mixtes.",
+			"lessons": [
+				{
+					"id": "l_en_zero_conditional",
+					"title": "Le zero conditional",
+					"course": "Conjugaison/Conditionnels/Zero_Conditional.txt",
+					"exercises": "Conjugaison/Conditionnels/Zero_Conditional.json",
+					"prerequisites": [
+						"l_en_future_perfect_continuous"
+					]
+				},
+				{
+					"id": "l_en_first_conditional",
+					"title": "Le first conditional",
+					"course": "Conjugaison/Conditionnels/First_Conditional.txt",
+					"exercises": "Conjugaison/Conditionnels/First_Conditional.json",
+					"prerequisites": [
+						"l_en_zero_conditional"
+					]
+				},
+				{
+					"id": "l_en_second_conditional",
+					"title": "Le second conditional",
+					"course": "Conjugaison/Conditionnels/Second_Conditional.txt",
+					"exercises": "Conjugaison/Conditionnels/Second_Conditional.json",
+					"prerequisites": [
+						"l_en_first_conditional"
+					]
+				},
+				{
+					"id": "l_en_third_conditional",
+					"title": "Le third conditional",
+					"course": "Conjugaison/Conditionnels/Third_Conditional.txt",
+					"exercises": "Conjugaison/Conditionnels/Third_Conditional.json",
+					"prerequisites": [
+						"l_en_second_conditional"
+					]
+				},
+				{
+					"id": "l_en_mixed_conditionals",
+					"title": "Les conditionnels mixtes",
+					"course": "Conjugaison/Conditionnels/Mixed_Conditionals.txt",
+					"exercises": "Conjugaison/Conditionnels/Mixed_Conditionals.json",
+					"prerequisites": [
+						"l_en_third_conditional"
+					]
+				}
+			]
+		},
+		{
+			"id": "u7_modes_et_formes",
+			"title": "Modes et formes verbales",
+			"description": "Impératif, infinitif, gérondif et participes.",
+			"lessons": [
+				{
+					"id": "l_en_imperatif",
+					"title": "L'impératif",
+					"course": "Conjugaison/Imperatif/Imperatif.txt",
+					"exercises": "Conjugaison/Imperatif/Imperatif.json",
+					"prerequisites": [
+						"l_en_mixed_conditionals"
+					]
+				},
+				{
+					"id": "l_en_infinitif",
+					"title": "L'infinitif",
+					"course": "Conjugaison/Formes/Infinitif.txt",
+					"exercises": "Conjugaison/Formes/Infinitif.json",
+					"prerequisites": [
+						"l_en_imperatif"
+					]
+				},
+				{
+					"id": "l_en_gerondif",
+					"title": "Le gérondif",
+					"course": "Conjugaison/Formes/Gerondif.txt",
+					"exercises": "Conjugaison/Formes/Gerondif.json",
+					"prerequisites": [
+						"l_en_infinitif"
+					]
+				},
+				{
+					"id": "l_en_participe_passe",
+					"title": "Le participe passé",
+					"course": "Conjugaison/Formes/Participe_Passe.txt",
+					"exercises": "Conjugaison/Formes/Participe_Passe.json",
+					"prerequisites": [
+						"l_en_gerondif"
+					]
+				},
+				{
+					"id": "l_en_participe_present",
+					"title": "Le participe présent",
+					"course": "Conjugaison/Formes/Participe_Present.txt",
+					"exercises": "Conjugaison/Formes/Participe_Present.json",
+					"prerequisites": [
+						"l_en_participe_passe"
+					]
+				}
+			]
+		},
+		{
+			"id": "u8_vocabulaire_et_registres",
+			"title": "Vocabulaire, expressions et registres",
+			"description": "Expressions idiomatiques, faux amis et registres de langue.",
+			"lessons": [
+				{
+					"id": "l_en_expressions_idiomatiques",
+					"title": "Les expressions idiomatiques",
+					"course": "Vocabulaire_et_Expressions/Expressions_Idiomatiques.txt",
+					"exercises": "Vocabulaire_et_Expressions/Expressions_Idiomatiques.json",
+					"prerequisites": [
+						"l_en_participe_present"
+					]
+				},
+				{
+					"id": "l_en_faux_amis",
+					"title": "Les faux amis",
+					"course": "Vocabulaire_et_Expressions/Faux_Amis.txt",
+					"exercises": "Vocabulaire_et_Expressions/Faux_Amis.json",
+					"prerequisites": [
+						"l_en_expressions_idiomatiques"
+					]
+				},
+				{
+					"id": "l_en_registres_de_langue",
+					"title": "Les registres de langue",
+					"course": "Vocabulaire_et_Expressions/Registres_de_Langue.txt",
+					"exercises": "Vocabulaire_et_Expressions/Registres_de_Langue.json",
+					"prerequisites": [
+						"l_en_faux_amis"
+					]
+				}
+			]
+		}
+	]
+}

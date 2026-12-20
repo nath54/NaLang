@@ -47,6 +47,8 @@ See `docs/dev/CONTENT_GUIDE.md` for the detailed content inventory and expansion
 - [ ] Document available content per language pair inside the app or course selector.
 - [ ] Complete legacy `fr→es`, `fr→en`, `fr→kr`, `fr→cn`, `fr→jp` pairs in packs.
   - [x] `fr→es` complete: 8 units / 46 lessons, exercises, handcrafted sheets, BBCode/content fixes.
+  - [x] `fr→en` Pack A: curriculum (8 units / 49 lessons) + exercise banks + BBCode/content fixes.
+  - [ ] `fr→en` Pack B/C: add `u0_debutant` and handcraft lesson sheets.
 - [ ] Add new source-language starter paths (`en→es`, `en→de`, then others).
 
 ### 4. Statistics follow-ups — P2

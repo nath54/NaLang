@@ -1,0 +1,105 @@
+{
+	"schema": 1,
+	"lesson": "l_en_negation",
+	"src": "fr",
+	"dst": "en",
+	"title": "La négation — exercices",
+	"subtopics": [
+		{
+			"id": "l_en_negation_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_en_negation_ex_01",
+					"type": "typing",
+					"prompt": "Je n'aime pas les pommes",
+					"answer": [
+						"I don't like apples"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_negation_ex_02",
+					"type": "typing",
+					"prompt": "Il n'est pas allé à l'école hier",
+					"answer": [
+						"He didn't go to school yesterday"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_negation_ex_03",
+					"type": "typing",
+					"prompt": "Ils ne sont pas encore prêts",
+					"answer": [
+						"They aren't ready yet"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_negation_ex_04",
+					"type": "typing",
+					"prompt": "Elle ne trouve pas ses clés",
+					"answer": [
+						"She can't find her keys"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_negation_ex_05",
+					"type": "typing",
+					"prompt": "Nous n'assisterons pas à la réunion",
+					"answer": [
+						"We won't attend the meeting"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_negation_ex_06",
+					"type": "typing",
+					"prompt": "Je n'ai pas de voiture",
+					"answer": [
+						"I don't have a car"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_negation_ex_07",
+					"type": "typing",
+					"prompt": "Ils n'ont pas fini leurs devoirs",
+					"answer": [
+						"They haven't finished their homework"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_negation_ex_08",
+					"type": "typing",
+					"prompt": "Je ne parle pas anglais",
+					"answer": [
+						"I don't speak English"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_negation_ex_09",
+					"type": "typing",
+					"prompt": "Il ne vient pas aujourd'hui",
+					"answer": [
+						"He isn't coming today"
+					],
+					"explanation": "Traduire en anglais."
+				},
+				{
+					"id": "l_en_negation_ex_10",
+					"type": "typing",
+					"prompt": "Nous n'avons pas de temps",
+					"answer": [
+						"We don't have time"
+					],
+					"explanation": "Traduire en anglais."
+				}
+			]
+		}
+	]
+}
