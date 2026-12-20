@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "l_en_present_continuous",
+	"name": {
+		"fr": "Le présent continu",
+		"en": "Present continuous"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_present_continuous",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_present_continuous_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je parle anglais en ce moment."
+			],
+			"en": [
+				"I am speaking English."
+			]
+		},
+		"l_en_present_continuous_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est en train de manger."
+			],
+			"en": [
+				"She is eating."
+			]
+		},
+		"l_en_present_continuous_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous nous rencontrons à 17h."
+			],
+			"en": [
+				"We are meeting at 5 PM."
+			]
+		},
+		"l_en_present_continuous_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vis à Londres ce mois-ci."
+			],
+			"en": [
+				"I am living in London this month."
+			]
+		},
+		"l_en_present_continuous_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il se plaint toujours."
+			],
+			"en": [
+				"He is always complaining."
+			]
+		},
+		"l_en_present_continuous_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je connais la réponse."
+			],
+			"en": [
+				"I know the answer."
+			]
+		},
+		"l_en_present_continuous_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis en train d'écrire."
+			],
+			"en": [
+				"I am writing."
+			]
+		},
+		"l_en_present_continuous_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils jouent au football."
+			],
+			"en": [
+				"They are playing football."
+			]
+		},
+		"l_en_present_continuous_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle travaille maintenant."
+			],
+			"en": [
+				"She is working now."
+			]
+		}
+	}
+}

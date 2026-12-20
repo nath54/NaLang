@@ -20,16 +20,14 @@ pairs:
 | `fr→de` | 68 | 10 units / 68 lessons | 68 lessons | 68 handcrafted | Complete |
 | `en→fr` | 80 | 44 units / 80 lessons | 80 lessons | 80 handcrafted | Complete |
 | `fr→es` | 46 | 8 units / 46 lessons | 46 lessons | 46 handcrafted | Complete |
-| `fr→en` | 55 | 9 units / 55 lessons | 55 lessons | 22 handcrafted | In progress |
+| `fr→en` | 55 | 9 units / 55 lessons | 55 lessons | 55 handcrafted | Complete |
 | `fr→kr` | 53 | — | — | — | Legacy texts only |
 | `fr→cn` | 61 | — | — | — | Legacy texts only |
 | `fr→jp` | 63 | — | — | — | Legacy texts only |
 
-`fr→es` is now complete with 46 lessons (including a beginner unit), curricula,
-exercise banks and 46 handcrafted sheets. `fr→en` now has a 55-lesson curriculum including
-a beginner unit, 55 exercise banks and 22 handcrafted sheets; 33 lesson sheets remain.
-The three course-only pairs (`fr→kr`, `fr→cn`, `fr→jp`) still need curricula, exercise
-banks and sheets (177 lessons).
+`fr→es` (46 lessons) and `fr→en` (55 lessons) are now complete with beginner units,
+curricula, exercise banks and handcrafted sheets. The three remaining course-only pairs
+(`fr→kr`, `fr→cn`, `fr→jp`) still need curricula, exercise banks and sheets (177 lessons).
 
 `ru` data has been removed from the source content.
 
@@ -145,7 +143,7 @@ Progress:
   malformed BBCode fixed in six legacy texts; `Faux_Amis.txt` Russian typo fixed.
 - `fr→en`: Pack B done — `u0_debutant` added with 6 lessons, 6 exercise banks and
   6 handcrafted sheets (55 lessons total in 9 units).
-- `fr→en`: 16 legacy lesson sheets handcrafted (22 sheets done total; 33 remaining).
+- `fr→en`: all 55 handcrafted lesson sheets complete; pair finished.
 
 ### Phase 2 — Add new source-language pairs
 

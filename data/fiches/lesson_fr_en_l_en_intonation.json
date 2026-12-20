@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "l_en_intonation",
+	"name": {
+		"fr": "L'intonation anglaise",
+		"en": "English intonation"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_intonation",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_intonation_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Viens-tu ?"
+			],
+			"en": [
+				"Are you coming?"
+			]
+		},
+		"l_en_intonation_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Parles-tu anglais ?"
+			],
+			"en": [
+				"Do you speak English?"
+			]
+		},
+		"l_en_intonation_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Où vas-tu ?"
+			],
+			"en": [
+				"Where are you going?"
+			]
+		},
+		"l_en_intonation_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai acheté des pommes, des bananes, des oranges, et des raisins."
+			],
+			"en": [
+				"I bought apples, bananas, oranges, and grapes."
+			]
+		},
+		"l_en_intonation_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tu as fait quoi ?"
+			],
+			"en": [
+				"You did what?"
+			]
+		},
+		"l_en_intonation_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"C'est le meilleur choix."
+			],
+			"en": [
+				"This is the best choice."
+			]
+		},
+		"l_en_intonation_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tu aimes le café ?"
+			],
+			"en": [
+				"Do you like coffee?"
+			]
+		},
+		"l_en_intonation_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il ne vient pas."
+			],
+			"en": [
+				"He isn't coming."
+			]
+		},
+		"l_en_intonation_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quelle belle journée !"
+			],
+			"en": [
+				"What a beautiful day!"
+			]
+		}
+	}
+}

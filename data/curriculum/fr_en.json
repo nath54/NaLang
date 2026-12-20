@@ -90,7 +90,8 @@
 					"exercises": "Prononciation/Accentuation.json",
 					"prerequisites": [
 						"l_en_alphabet"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_accentuation.json"
 				},
 				{
 					"id": "l_en_intonation",
@@ -99,7 +100,8 @@
 					"exercises": "Prononciation/Intonation.json",
 					"prerequisites": [
 						"l_en_accentuation"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_intonation.json"
 				},
 				{
 					"id": "l_en_liaisons",
@@ -108,7 +110,8 @@
 					"exercises": "Prononciation/Liaisons.json",
 					"prerequisites": [
 						"l_en_intonation"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_liaisons.json"
 				},
 				{
 					"id": "l_en_sons_consonantiques",
@@ -117,7 +120,8 @@
 					"exercises": "Prononciation/Sons_Consonantiques.json",
 					"prerequisites": [
 						"l_en_liaisons"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_sons_consonantiques.json"
 				},
 				{
 					"id": "l_en_sons_vocaliques",
@@ -126,7 +130,8 @@
 					"exercises": "Prononciation/Sons_Vocaliques.json",
 					"prerequisites": [
 						"l_en_sons_consonantiques"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_sons_vocaliques.json"
 				}
 			]
 		},
@@ -142,7 +147,8 @@
 					"exercises": "Nombres/Cardinaux.json",
 					"prerequisites": [
 						"l_en_sons_vocaliques"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_nombres_cardinaux.json"
 				},
 				{
 					"id": "l_en_nombres_ordinaux",
@@ -151,7 +157,8 @@
 					"exercises": "Nombres/Ordinaux.json",
 					"prerequisites": [
 						"l_en_nombres_cardinaux"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_nombres_ordinaux.json"
 				},
 				{
 					"id": "l_en_dates_heures",
@@ -160,7 +167,8 @@
 					"exercises": "Nombres/Dates_et_Heures.json",
 					"prerequisites": [
 						"l_en_nombres_ordinaux"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_dates_heures.json"
 				},
 				{
 					"id": "l_en_expressions_quantite",
@@ -169,7 +177,8 @@
 					"exercises": "Nombres/Expressions_de_quantite.json",
 					"prerequisites": [
 						"l_en_dates_heures"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_expressions_quantite.json"
 				}
 			]
 		},
@@ -265,7 +274,8 @@
 					"exercises": "Grammaire/Prepositions.json",
 					"prerequisites": [
 						"l_en_construction_phrase"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_prepositions.json"
 				}
 			]
 		},
@@ -348,7 +358,8 @@
 					"exercises": "Conjugaison/Indicatif/Present_Continuous.json",
 					"prerequisites": [
 						"l_en_present_simple"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_present_continuous.json"
 				},
 				{
 					"id": "l_en_present_perfect",
@@ -367,7 +378,8 @@
 					"exercises": "Conjugaison/Indicatif/Present_Perfect_Continuous.json",
 					"prerequisites": [
 						"l_en_present_perfect"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_present_perfect_continuous.json"
 				},
 				{
 					"id": "l_en_past_simple",
@@ -376,7 +388,8 @@
 					"exercises": "Conjugaison/Indicatif/Past_Simple.json",
 					"prerequisites": [
 						"l_en_present_perfect_continuous"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_past_simple.json"
 				},
 				{
 					"id": "l_en_past_continuous",
@@ -385,7 +398,8 @@
 					"exercises": "Conjugaison/Indicatif/Past_Continuous.json",
 					"prerequisites": [
 						"l_en_past_simple"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_past_continuous.json"
 				},
 				{
 					"id": "l_en_past_perfect",
@@ -394,7 +408,8 @@
 					"exercises": "Conjugaison/Indicatif/Past_Perfect.json",
 					"prerequisites": [
 						"l_en_past_continuous"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_past_perfect.json"
 				},
 				{
 					"id": "l_en_past_perfect_continuous",
@@ -403,7 +418,8 @@
 					"exercises": "Conjugaison/Indicatif/Past_Perfect_Continuous.json",
 					"prerequisites": [
 						"l_en_past_perfect"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_past_perfect_continuous.json"
 				},
 				{
 					"id": "l_en_future_simple",
@@ -412,7 +428,8 @@
 					"exercises": "Conjugaison/Indicatif/Future_Simple.json",
 					"prerequisites": [
 						"l_en_past_perfect_continuous"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_future_simple.json"
 				},
 				{
 					"id": "l_en_future_continuous",
@@ -421,7 +438,8 @@
 					"exercises": "Conjugaison/Indicatif/Future_Continuous.json",
 					"prerequisites": [
 						"l_en_future_simple"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_future_continuous.json"
 				},
 				{
 					"id": "l_en_future_perfect",
@@ -430,7 +448,8 @@
 					"exercises": "Conjugaison/Indicatif/Future_Perfect.json",
 					"prerequisites": [
 						"l_en_future_continuous"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_future_perfect.json"
 				},
 				{
 					"id": "l_en_future_perfect_continuous",
@@ -439,7 +458,8 @@
 					"exercises": "Conjugaison/Indicatif/Future_Perfect_Continuous.json",
 					"prerequisites": [
 						"l_en_future_perfect"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_future_perfect_continuous.json"
 				}
 			]
 		},
@@ -455,7 +475,8 @@
 					"exercises": "Conjugaison/Conditionnels/Zero_Conditional.json",
 					"prerequisites": [
 						"l_en_future_perfect_continuous"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_zero_conditional.json"
 				},
 				{
 					"id": "l_en_first_conditional",
@@ -464,7 +485,8 @@
 					"exercises": "Conjugaison/Conditionnels/First_Conditional.json",
 					"prerequisites": [
 						"l_en_zero_conditional"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_first_conditional.json"
 				},
 				{
 					"id": "l_en_second_conditional",
@@ -473,7 +495,8 @@
 					"exercises": "Conjugaison/Conditionnels/Second_Conditional.json",
 					"prerequisites": [
 						"l_en_first_conditional"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_second_conditional.json"
 				},
 				{
 					"id": "l_en_third_conditional",
@@ -482,7 +505,8 @@
 					"exercises": "Conjugaison/Conditionnels/Third_Conditional.json",
 					"prerequisites": [
 						"l_en_second_conditional"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_third_conditional.json"
 				},
 				{
 					"id": "l_en_mixed_conditionals",
@@ -491,7 +515,8 @@
 					"exercises": "Conjugaison/Conditionnels/Mixed_Conditionals.json",
 					"prerequisites": [
 						"l_en_third_conditional"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_mixed_conditionals.json"
 				}
 			]
 		},
@@ -507,7 +532,8 @@
 					"exercises": "Conjugaison/Imperatif/Imperatif.json",
 					"prerequisites": [
 						"l_en_mixed_conditionals"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_imperatif.json"
 				},
 				{
 					"id": "l_en_infinitif",
@@ -516,7 +542,8 @@
 					"exercises": "Conjugaison/Formes/Infinitif.json",
 					"prerequisites": [
 						"l_en_imperatif"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_infinitif.json"
 				},
 				{
 					"id": "l_en_gerondif",
@@ -525,7 +552,8 @@
 					"exercises": "Conjugaison/Formes/Gerondif.json",
 					"prerequisites": [
 						"l_en_infinitif"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_gerondif.json"
 				},
 				{
 					"id": "l_en_participe_passe",
@@ -534,7 +562,8 @@
 					"exercises": "Conjugaison/Formes/Participe_Passe.json",
 					"prerequisites": [
 						"l_en_gerondif"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_participe_passe.json"
 				},
 				{
 					"id": "l_en_participe_present",
@@ -543,7 +572,8 @@
 					"exercises": "Conjugaison/Formes/Participe_Present.json",
 					"prerequisites": [
 						"l_en_participe_passe"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_participe_present.json"
 				}
 			]
 		},
@@ -559,7 +589,8 @@
 					"exercises": "Vocabulaire_et_Expressions/Expressions_Idiomatiques.json",
 					"prerequisites": [
 						"l_en_participe_present"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_expressions_idiomatiques.json"
 				},
 				{
 					"id": "l_en_faux_amis",
@@ -568,7 +599,8 @@
 					"exercises": "Vocabulaire_et_Expressions/Faux_Amis.json",
 					"prerequisites": [
 						"l_en_expressions_idiomatiques"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_faux_amis.json"
 				},
 				{
 					"id": "l_en_registres_de_langue",
@@ -577,7 +609,8 @@
 					"exercises": "Vocabulaire_et_Expressions/Registres_de_Langue.json",
 					"prerequisites": [
 						"l_en_faux_amis"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_registres_de_langue.json"
 				}
 			]
 		}

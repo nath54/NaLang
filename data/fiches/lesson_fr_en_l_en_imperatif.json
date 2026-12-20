@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_en_imperatif",
+	"name": {
+		"fr": "L'impératif anglais",
+		"en": "The imperative"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_imperatif",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_imperatif_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Écoute-moi !"
+			],
+			"en": [
+				"Listen to me!"
+			]
+		},
+		"l_en_imperatif_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Essaie ce gâteau !"
+			],
+			"en": [
+				"Try this cake!"
+			]
+		},
+		"l_en_imperatif_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Entrez !"
+			],
+			"en": [
+				"Come in!"
+			]
+		},
+		"l_en_imperatif_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Fais attention !"
+			],
+			"en": [
+				"Be careful!"
+			]
+		},
+		"l_en_imperatif_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ne me quitte pas !"
+			],
+			"en": [
+				"Don't leave me!"
+			]
+		},
+		"l_en_imperatif_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Veuillez vous asseoir"
+			],
+			"en": [
+				"Please sit down"
+			]
+		},
+		"l_en_imperatif_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"S'il te plaît, assieds-toi"
+			],
+			"en": [
+				"Sit down, please"
+			]
+		},
+		"l_en_imperatif_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Assieds-toi !"
+			],
+			"en": [
+				"Sit down!"
+			]
+		},
+		"l_en_imperatif_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Lève-toi !"
+			],
+			"en": [
+				"Stand up!"
+			]
+		},
+		"l_en_imperatif_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ouvre la porte !"
+			],
+			"en": [
+				"Open the door!"
+			]
+		},
+		"l_en_imperatif_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ferme la fenêtre !"
+			],
+			"en": [
+				"Close the window!"
+			]
+		},
+		"l_en_imperatif_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ne touche pas à ça !"
+			],
+			"en": [
+				"Don't touch that!"
+			]
+		},
+		"l_en_imperatif_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ne t'assieds pas là !"
+			],
+			"en": [
+				"Don't sit there!"
+			]
+		},
+		"l_en_imperatif_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"N'ouvre pas la porte !"
+			],
+			"en": [
+				"Don't open the door!"
+			]
+		}
+	}
+}

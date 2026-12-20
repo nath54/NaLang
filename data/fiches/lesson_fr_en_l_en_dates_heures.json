@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_en_dates_heures",
+	"name": {
+		"fr": "Les dates et les heures",
+		"en": "Dates and times"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_dates_heures",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_dates_heures_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"25 décembre 2023"
+			],
+			"en": [
+				"December 25, 2023"
+			]
+		},
+		"l_en_dates_heures_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"5 octobre 2021"
+			],
+			"en": [
+				"October 5, 2021"
+			]
+		},
+		"l_en_dates_heures_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"6h30 du matin"
+			],
+			"en": [
+				"6:30 am"
+			]
+		},
+		"l_en_dates_heures_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"20h45"
+			],
+			"en": [
+				"8:45 pm"
+			]
+		},
+		"l_en_dates_heures_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"18h30"
+			],
+			"en": [
+				"6:30 pm"
+			]
+		},
+		"l_en_dates_heures_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"huit heures et quart"
+			],
+			"en": [
+				"8:15"
+			]
+		},
+		"l_en_dates_heures_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cinq heures et demie"
+			],
+			"en": [
+				"5:30"
+			]
+		},
+		"l_en_dates_heures_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"midi"
+			],
+			"en": [
+				"noon"
+			]
+		},
+		"l_en_dates_heures_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"minuit"
+			],
+			"en": [
+				"midnight"
+			]
+		},
+		"l_en_dates_heures_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lundi 12 mai"
+			],
+			"en": [
+				"Monday, May 12"
+			]
+		}
+	}
+}

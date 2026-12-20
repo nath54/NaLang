@@ -71,12 +71,10 @@ and tracks per-word knowledge so practice focuses where it matters.
 
 **Source language:** the app is built around a source/target pair
 (`current_lang_src` → `current_lang_dst`). Complete courses with curricula, exercises and
-handcrafted lesson sheets currently exist for `fr→de` (68 lessons), `en→fr` (80 lessons) and
-`fr→es` (46 lessons, including a beginner unit). `fr→en` now has a 55-lesson curriculum
-(including a beginner unit), exercise banks and 22 handcrafted lesson sheets; the remaining
-sheets are still being authored. Legacy course texts also exist for `fr→kr`, `fr→cn` and
-`fr→jp`; these are being audited and completed in the content roadmap
-(`docs/dev/CONTENT_GUIDE.md`). Sheets
+handcrafted lesson sheets currently exist for `fr→de` (68 lessons), `en→fr` (80 lessons),
+`fr→es` (46 lessons) and `fr→en` (55 lessons), including beginner units for the newer paths.
+Legacy course texts also exist for `fr→kr`, `fr→cn` and `fr→jp`; these are being audited
+and completed in the content roadmap (`docs/dev/CONTENT_GUIDE.md`). Sheets
 support arbitrary language pairs, so quizzes work for other source languages as soon as
 matching sheets exist. Adding a new source language requires:
 

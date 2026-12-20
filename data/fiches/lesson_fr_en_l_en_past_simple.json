@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_en_past_simple",
+	"name": {
+		"fr": "Le passé simple",
+		"en": "Past simple"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_past_simple",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_past_simple_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a travaillé tard hier."
+			],
+			"en": [
+				"She worked late yesterday."
+			]
+		},
+		"l_en_past_simple_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est allé au magasin la semaine dernière."
+			],
+			"en": [
+				"He went to the store last week."
+			]
+		},
+		"l_en_past_simple_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je l'ai rencontré il y a deux jours."
+			],
+			"en": [
+				"I met him two days ago."
+			]
+		},
+		"l_en_past_simple_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils rendaient visite à leurs grands-parents chaque été."
+			],
+			"en": [
+				"They visited their grandparents every summer."
+			]
+		},
+		"l_en_past_simple_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il était un scientifique célèbre."
+			],
+			"en": [
+				"He was a famous scientist."
+			]
+		},
+		"l_en_past_simple_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle n'a pas pris de petit déjeuner ce matin."
+			],
+			"en": [
+				"She didn't eat breakfast this morning."
+			]
+		},
+		"l_en_past_simple_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ont-ils regardé le film hier ?"
+			],
+			"en": [
+				"Did they watch the movie yesterday?"
+			]
+		},
+		"l_en_past_simple_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous avons mangé au restaurant."
+			],
+			"en": [
+				"We ate at the restaurant."
+			]
+		},
+		"l_en_past_simple_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a écrit une lettre."
+			],
+			"en": [
+				"She wrote a letter."
+			]
+		},
+		"l_en_past_simple_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils sont partis tôt."
+			],
+			"en": [
+				"They left early."
+			]
+		}
+	}
+}

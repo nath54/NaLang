@@ -1,0 +1,137 @@
+{
+	"schema": 2,
+	"id": "l_en_nombres_cardinaux",
+	"name": {
+		"fr": "Les nombres cardinaux",
+		"en": "Cardinal numbers"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_nombres_cardinaux",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_nombres_cardinaux_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"zéro"
+			],
+			"en": [
+				"zero"
+			]
+		},
+		"l_en_nombres_cardinaux_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un"
+			],
+			"en": [
+				"one"
+			]
+		},
+		"l_en_nombres_cardinaux_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dix"
+			],
+			"en": [
+				"ten"
+			]
+		},
+		"l_en_nombres_cardinaux_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vingt"
+			],
+			"en": [
+				"twenty"
+			]
+		},
+		"l_en_nombres_cardinaux_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cent"
+			],
+			"en": [
+				"one hundred"
+			]
+		},
+		"l_en_nombres_cardinaux_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mille"
+			],
+			"en": [
+				"one thousand"
+			]
+		},
+		"l_en_nombres_cardinaux_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai deux chats."
+			],
+			"en": [
+				"I have two cats."
+			]
+		},
+		"l_en_nombres_cardinaux_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a vingt ans."
+			],
+			"en": [
+				"She is twenty years old."
+			]
+		},
+		"l_en_nombres_cardinaux_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il y a quatre-vingt-dix étudiants dans le hall."
+			],
+			"en": [
+				"There are ninety students in the hall."
+			]
+		},
+		"l_en_nombres_cardinaux_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il y a cinq cents pages dans le livre."
+			],
+			"en": [
+				"There are five hundred pages in the book."
+			]
+		},
+		"l_en_nombres_cardinaux_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La population de la ville est de dix mille."
+			],
+			"en": [
+				"The population of the town is ten thousand."
+			]
+		}
+	}
+}

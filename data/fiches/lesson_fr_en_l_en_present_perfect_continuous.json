@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_en_present_perfect_continuous",
+	"name": {
+		"fr": "Le present perfect continu",
+		"en": "Present perfect continuous"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_present_perfect_continuous",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_present_perfect_continuous_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils n'ont pas étudié."
+			],
+			"en": [
+				"They have not been studying."
+			]
+		},
+		"l_en_present_perfect_continuous_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"A-t-il lu / Est-ce qu'il lit encore ?"
+			],
+			"en": [
+				"Has he been reading?"
+			]
+		},
+		"l_en_present_perfect_continuous_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils vivent ici depuis cinq ans."
+			],
+			"en": [
+				"They have been living here for five years."
+			]
+		},
+		"l_en_present_perfect_continuous_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est fatigué parce qu'il a couru."
+			],
+			"en": [
+				"He's tired because he has been running."
+			]
+		},
+		"l_en_present_perfect_continuous_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pendant cinq heures"
+			],
+			"en": [
+				"For five hours"
+			]
+		},
+		"l_en_present_perfect_continuous_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"depuis lundi"
+			],
+			"en": [
+				"Since Monday"
+			]
+		},
+		"l_en_present_perfect_continuous_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"récemment"
+			],
+			"en": [
+				"Recently"
+			]
+		},
+		"l_en_present_perfect_continuous_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dernièrement"
+			],
+			"en": [
+				"Lately"
+			]
+		},
+		"l_en_present_perfect_continuous_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je travaille ici depuis avril."
+			],
+			"en": [
+				"I have been working here since April."
+			]
+		},
+		"l_en_present_perfect_continuous_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle se sent mieux ces derniers temps."
+			],
+			"en": [
+				"She has been feeling better lately."
+			]
+		}
+	}
+}

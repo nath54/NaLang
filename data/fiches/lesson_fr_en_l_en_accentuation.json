@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_en_accentuation",
+	"name": {
+		"fr": "L'accentuation anglaise",
+		"en": "English stress and accentuation"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_accentuation",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_accentuation_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"heureux"
+			],
+			"en": [
+				"happy"
+			]
+		},
+		"l_en_accentuation_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"docteur"
+			],
+			"en": [
+				"doctor"
+			]
+		},
+		"l_en_accentuation_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"se détendre"
+			],
+			"en": [
+				"to relax"
+			]
+		},
+		"l_en_accentuation_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"augmenter"
+			],
+			"en": [
+				"to increase"
+			]
+		},
+		"l_en_accentuation_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"décider"
+			],
+			"en": [
+				"to decide"
+			]
+		},
+		"l_en_accentuation_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai besoin de me détendre."
+			],
+			"en": [
+				"I need to relax."
+			]
+		},
+		"l_en_accentuation_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le docteur est là."
+			],
+			"en": [
+				"The doctor is in."
+			]
+		},
+		"l_en_accentuation_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle adore la glace."
+			],
+			"en": [
+				"She loves ice cream."
+			]
+		},
+		"l_en_accentuation_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai une nouvelle voiture."
+			],
+			"en": [
+				"I have a new car."
+			]
+		},
+		"l_en_accentuation_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tu vas à la fête ?"
+			],
+			"en": [
+				"Are you going to the party?"
+			]
+		}
+	}
+}

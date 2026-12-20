@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_en_sons_consonantiques",
+	"name": {
+		"fr": "Les sons consonantiques",
+		"en": "English consonant sounds"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_sons_consonantiques",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_sons_consonantiques_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tom a un chien."
+			],
+			"en": [
+				"Tom has a dog."
+			]
+		},
+		"l_en_sons_consonantiques_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Va chercher le chat."
+			],
+			"en": [
+				"Go get the cat."
+			]
+		},
+		"l_en_sons_consonantiques_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Trouve la camionnette."
+			],
+			"en": [
+				"Find the van."
+			]
+		},
+		"l_en_sons_consonantiques_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pense à ceci."
+			],
+			"en": [
+				"Think about this."
+			]
+		},
+		"l_en_sons_consonantiques_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Regarde le zèbre au zoo."
+			],
+			"en": [
+				"See the zebra at the zoo."
+			]
+		},
+		"l_en_sons_consonantiques_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Assieds-toi simplement sur la chaise."
+			],
+			"en": [
+				"Just sit in the chair."
+			]
+		},
+		"l_en_sons_consonantiques_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Chante une belle chanson."
+			],
+			"en": [
+				"Sing a nice song."
+			]
+		},
+		"l_en_sons_consonantiques_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Regarde la lampe rouge."
+			],
+			"en": [
+				"Look at the red lamp."
+			]
+		},
+		"l_en_sons_consonantiques_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous voulons de l'eau, oui."
+			],
+			"en": [
+				"We want water, yes."
+			]
+		},
+		"l_en_sons_consonantiques_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Apporte un sac, s'il te plaît."
+			],
+			"en": [
+				"Please bring a bag."
+			]
+		}
+	}
+}

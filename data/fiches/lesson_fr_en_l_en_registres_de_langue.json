@@ -1,0 +1,137 @@
+{
+	"schema": 2,
+	"id": "l_en_registres_de_langue",
+	"name": {
+		"fr": "Les registres de langue",
+		"en": "Language registers"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_registres_de_langue",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_registres_de_langue_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonjour, comment ça va ? Voulez-vous vous joindre à nous pour déjeuner ?"
+			],
+			"en": [
+				"Hello, how are you? Would you like to join us for lunch?"
+			]
+		},
+		"l_en_registres_de_langue_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonjour, comment allez-vous ? Nous serions ravis si vous pouviez assister à notre réunion."
+			],
+			"en": [
+				"Good afternoon, how do you do? We would be delighted if you could attend our meeting."
+			]
+		},
+		"l_en_registres_de_langue_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Merci ! (familier)"
+			],
+			"en": [
+				"Thanks!"
+			]
+		},
+		"l_en_registres_de_langue_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Merci ! (courant)"
+			],
+			"en": [
+				"Thank you!"
+			]
+		},
+		"l_en_registres_de_langue_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vous remercie de votre aide."
+			],
+			"en": [
+				"I appreciate your assistance."
+			]
+		},
+		"l_en_registres_de_langue_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tu veux sortir ? (familier)"
+			],
+			"en": [
+				"Wanna hang out?"
+			]
+		},
+		"l_en_registres_de_langue_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Veux-tu sortir ? (courant)"
+			],
+			"en": [
+				"Do you want to hang out?"
+			]
+		},
+		"l_en_registres_de_langue_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Souhaitez-vous vous joindre à nous pour une sortie ?"
+			],
+			"en": [
+				"Would you like to join us for an outing?"
+			]
+		},
+		"l_en_registres_de_langue_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"À plus tard, les gars !"
+			],
+			"en": [
+				"See you later, guys!"
+			]
+		},
+		"l_en_registres_de_langue_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"À plus tard, tout le monde !"
+			],
+			"en": [
+				"See you later, everyone!"
+			]
+		},
+		"l_en_registres_de_langue_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je me réjouis de vous revoir."
+			],
+			"en": [
+				"I look forward to seeing you again."
+			]
+		}
+	}
+}

@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_en_future_perfect",
+	"name": {
+		"fr": "Le futur antérieur",
+		"en": "Future perfect"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_future_perfect",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_future_perfect_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'aurai travaillé."
+			],
+			"en": [
+				"I will have worked."
+			]
+		},
+		"l_en_future_perfect_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tu auras fini."
+			],
+			"en": [
+				"You will have finished."
+			]
+		},
+		"l_en_future_perfect_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il sera parti."
+			],
+			"en": [
+				"He will have left."
+			]
+		},
+		"l_en_future_perfect_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous aurons mangé."
+			],
+			"en": [
+				"We will have eaten."
+			]
+		},
+		"l_en_future_perfect_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils auront vu le film."
+			],
+			"en": [
+				"They will have seen the movie."
+			]
+		},
+		"l_en_future_perfect_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"D'ici demain, j'aurai terminé mon travail."
+			],
+			"en": [
+				"By tomorrow, I will have finished my work."
+			]
+		},
+		"l_en_future_perfect_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle aura écrit la lettre."
+			],
+			"en": [
+				"She will have written the letter."
+			]
+		},
+		"l_en_future_perfect_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quand tu arriveras, nous aurons mangé."
+			],
+			"en": [
+				"By the time you arrive, we will have eaten."
+			]
+		},
+		"l_en_future_perfect_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il aura oublié ses clés."
+			],
+			"en": [
+				"He will have forgotten his keys."
+			]
+		},
+		"l_en_future_perfect_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous aurons visité Paris."
+			],
+			"en": [
+				"We will have visited Paris."
+			]
+		}
+	}
+}

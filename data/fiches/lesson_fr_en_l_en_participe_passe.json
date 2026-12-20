@@ -1,0 +1,104 @@
+{
+	"schema": 2,
+	"id": "l_en_participe_passe",
+	"name": {
+		"fr": "Le participe passé anglais",
+		"en": "The past participle"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_participe_passe",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_participe_passe_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a marché jusqu'au magasin."
+			],
+			"en": [
+				"She has walked to the store."
+			]
+		},
+		"l_en_participe_passe_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils ont pris le bus."
+			],
+			"en": [
+				"They have taken the bus."
+			]
+		},
+		"l_en_participe_passe_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous avons vu ce film."
+			],
+			"en": [
+				"We have seen this movie."
+			]
+		},
+		"l_en_participe_passe_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le livre a été écrit par Jane."
+			],
+			"en": [
+				"The book was written by Jane."
+			]
+		},
+		"l_en_participe_passe_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La fenêtre cassée doit être réparée."
+			],
+			"en": [
+				"The broken window needs to be fixed."
+			]
+		},
+		"l_en_participe_passe_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai mangé. / Elle a mangé."
+			],
+			"en": [
+				"I have eaten. / She has eaten."
+			]
+		},
+		"l_en_participe_passe_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La chambre est nettoyée. / Les chambres sont nettoyées."
+			],
+			"en": [
+				"The room is cleaned. / The rooms are cleaned."
+			]
+		},
+		"l_en_participe_passe_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est évident que ... / Il était considéré comme"
+			],
+			"en": [
+				"It is given that ... / He was seen as"
+			]
+		}
+	}
+}

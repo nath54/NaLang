@@ -1,0 +1,159 @@
+{
+	"schema": 2,
+	"id": "l_en_infinitif",
+	"name": {
+		"fr": "L'infinitif anglais",
+		"en": "The infinitive"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_infinitif",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_infinitif_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il n'a fait que se plaindre."
+			],
+			"en": [
+				"He did nothing but complain."
+			]
+		},
+		"l_en_infinitif_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il semble qu'elle soit en retard."
+			],
+			"en": [
+				"She seems to be running late."
+			]
+		},
+		"l_en_infinitif_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle veut apprendre l'espagnol."
+			],
+			"en": [
+				"She wants to learn Spanish."
+			]
+		},
+		"l_en_infinitif_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est prêt à partir."
+			],
+			"en": [
+				"He is ready to leave."
+			]
+		},
+		"l_en_infinitif_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai besoin d'un dictionnaire afin de traduire ce texte."
+			],
+			"en": [
+				"I need a dictionary in order to translate this text."
+			]
+		},
+		"l_en_infinitif_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle sait très bien nager."
+			],
+			"en": [
+				"She can swim very well."
+			]
+		},
+		"l_en_infinitif_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je l'ai vu partir."
+			],
+			"en": [
+				"I saw him leave."
+			]
+		},
+		"l_en_infinitif_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pourquoi attendre ?"
+			],
+			"en": [
+				"Why wait?"
+			]
+		},
+		"l_en_infinitif_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vouloir"
+			],
+			"en": [
+				"want"
+			]
+		},
+		"l_en_infinitif_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"décider"
+			],
+			"en": [
+				"decide"
+			]
+		},
+		"l_en_infinitif_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"promettre"
+			],
+			"en": [
+				"promise"
+			]
+		},
+		"l_en_infinitif_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"espérer"
+			],
+			"en": [
+				"hope"
+			]
+		},
+		"l_en_infinitif_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"apprendre"
+			],
+			"en": [
+				"learn"
+			]
+		}
+	}
+}

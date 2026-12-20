@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_en_faux_amis",
+	"name": {
+		"fr": "Les faux amis",
+		"en": "False friends"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_faux_amis",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_faux_amis_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"En fait, je ne pense pas que ce soit une bonne idée."
+			],
+			"en": [
+				"Actually, I don't think that's a good idea."
+			]
+		},
+		"l_en_faux_amis_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Sois raisonnable et économise pour les urgences."
+			],
+			"en": [
+				"Be sensible and save some money for emergencies."
+			]
+		},
+		"l_en_faux_amis_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a une peau très sensible."
+			],
+			"en": [
+				"She has very sensitive skin."
+			]
+		},
+		"l_en_faux_amis_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai acheté ce livre dans une librairie."
+			],
+			"en": [
+				"I bought this book in a bookstore."
+			]
+		},
+		"l_en_faux_amis_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai emprunté ce livre à la bibliothèque."
+			],
+			"en": [
+				"I borrowed this book from the library."
+			]
+		},
+		"l_en_faux_amis_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est important d'utiliser un préservatif pour la sécurité."
+			],
+			"en": [
+				"It is important to use a condom for safety."
+			]
+		},
+		"l_en_faux_amis_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cette nourriture ne contient pas d'agents de conservation artificiels."
+			],
+			"en": [
+				"This food contains no artificial preservatives."
+			]
+		},
+		"l_en_faux_amis_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je dois attendre mon ami ici."
+			],
+			"en": [
+				"I have to wait for my friend here."
+			]
+		},
+		"l_en_faux_amis_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais assister à la réunion demain."
+			],
+			"en": [
+				"I will attend the meeting tomorrow."
+			]
+		},
+		"l_en_faux_amis_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La traduction efficace des faux amis demande de la prudence."
+			],
+			"en": [
+				"The effective translation of false friends requires caution."
+			]
+		},
+		"l_en_faux_amis_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le contexte aide à déterminer la signification exacte."
+			],
+			"en": [
+				"Context helps to determine the exact meaning."
+			]
+		},
+		"l_en_faux_amis_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il travaille actuellement sur un nouveau projet."
+			],
+			"en": [
+				"He is currently working on a new project."
+			]
+		}
+	}
+}

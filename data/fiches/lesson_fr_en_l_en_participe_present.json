@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "l_en_participe_present",
+	"name": {
+		"fr": "Le participe présent anglais",
+		"en": "The present participle"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_participe_present",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_participe_present_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est en train de lire un livre."
+			],
+			"en": [
+				"She is reading a book."
+			]
+		},
+		"l_en_participe_present_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"C'était un film intéressant."
+			],
+			"en": [
+				"It was an interesting movie."
+			]
+		},
+		"l_en_participe_present_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nager est amusant."
+			],
+			"en": [
+				"Swimming is fun."
+			]
+		},
+		"l_en_participe_present_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est douée pour dessiner."
+			],
+			"en": [
+				"She is good at drawing."
+			]
+		},
+		"l_en_participe_present_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle écoutait de la musique en travaillant."
+			],
+			"en": [
+				"She listened to music while working."
+			]
+		},
+		"l_en_participe_present_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le film était intéressant."
+			],
+			"en": [
+				"The movie was interesting."
+			]
+		},
+		"l_en_participe_present_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le livre est passionnant."
+			],
+			"en": [
+				"The book is exciting."
+			]
+		},
+		"l_en_participe_present_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai vu un homme portant un chapeau."
+			],
+			"en": [
+				"I saw a man wearing a hat."
+			]
+		},
+		"l_en_participe_present_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est entré en courant."
+			],
+			"en": [
+				"He came in running."
+			]
+		}
+	}
+}

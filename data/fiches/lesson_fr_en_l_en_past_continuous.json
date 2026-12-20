@@ -1,0 +1,104 @@
+{
+	"schema": 2,
+	"id": "l_en_past_continuous",
+	"name": {
+		"fr": "Le passé continu",
+		"en": "Past continuous"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_past_continuous",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_past_continuous_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"À 20h, je dînais."
+			],
+			"en": [
+				"At 8 PM, I was eating dinner."
+			]
+		},
+		"l_en_past_continuous_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je lisais un livre quand il a appelé."
+			],
+			"en": [
+				"I was reading a book when he called."
+			]
+		},
+		"l_en_past_continuous_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pendant qu'elle cuisinait, il regardait la télévision."
+			],
+			"en": [
+				"While she was cooking, he was watching TV."
+			]
+		},
+		"l_en_past_continuous_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pendant que je travaillais, ils jouaient."
+			],
+			"en": [
+				"While I was working, they were playing."
+			]
+		},
+		"l_en_past_continuous_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"À ce moment-là, je pensais à mon avenir."
+			],
+			"en": [
+				"At that moment, I was thinking about my future."
+			]
+		},
+		"l_en_past_continuous_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quand le téléphone a sonné, j'écrivais une lettre."
+			],
+			"en": [
+				"When the phone rang, I was writing a letter."
+			]
+		},
+		"l_en_past_continuous_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pour les sujets I, he, she, it"
+			],
+			"en": [
+				"was"
+			]
+		},
+		"l_en_past_continuous_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pour les sujets you, we, they"
+			],
+			"en": [
+				"were"
+			]
+		}
+	}
+}

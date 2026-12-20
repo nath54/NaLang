@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "l_en_zero_conditional",
+	"name": {
+		"fr": "Le zero conditional",
+		"en": "Zero conditional"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_zero_conditional",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_zero_conditional_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si vous laissez tomber un objet, il tombe."
+			],
+			"en": [
+				"If you drop an object, it falls."
+			]
+		},
+		"l_en_zero_conditional_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si j'ai mal à la tête, je prends une aspirine."
+			],
+			"en": [
+				"If I have a headache, I take an aspirin."
+			]
+		},
+		"l_en_zero_conditional_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si vous ajoutez deux et deux, vous obtenez quatre."
+			],
+			"en": [
+				"If you add two and two, you get four."
+			]
+		},
+		"l_en_zero_conditional_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"S'il pleut demain, nous annulerons le pique-nique."
+			],
+			"en": [
+				"If it rains tomorrow, we will cancel the picnic."
+			]
+		},
+		"l_en_zero_conditional_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si vous chauffez de l'eau à 100 degrés Celsius, elle bout."
+			],
+			"en": [
+				"If you heat water to 100 degrees Celsius, it boils."
+			]
+		},
+		"l_en_zero_conditional_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"S'il pleut, l'herbe est mouillée."
+			],
+			"en": [
+				"If it rains, the grass gets wet."
+			]
+		},
+		"l_en_zero_conditional_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si vous mélangez du rouge et du bleu, vous obtenez du violet."
+			],
+			"en": [
+				"If you mix red and blue, you get purple."
+			]
+		},
+		"l_en_zero_conditional_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si tu chauffes de la glace, elle fond."
+			],
+			"en": [
+				"If you heat ice, it melts."
+			]
+		},
+		"l_en_zero_conditional_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"S'il gèle, l'eau devient glace."
+			],
+			"en": [
+				"If it freezes, water becomes ice."
+			]
+		}
+	}
+}

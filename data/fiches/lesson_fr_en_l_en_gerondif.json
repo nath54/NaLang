@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "l_en_gerondif",
+	"name": {
+		"fr": "Le gérondif anglais",
+		"en": "The gerund"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_gerondif",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_gerondif_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est en train de lire un livre."
+			],
+			"en": [
+				"She is reading a book."
+			]
+		},
+		"l_en_gerondif_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Courir le matin est rafraîchissant."
+			],
+			"en": [
+				"Running in the morning is refreshing."
+			]
+		},
+		"l_en_gerondif_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils pensent déménager dans une nouvelle ville."
+			],
+			"en": [
+				"They are thinking about moving to a new city."
+			]
+		},
+		"l_en_gerondif_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a admis avoir cassé le vase."
+			],
+			"en": [
+				"She admitted breaking the vase."
+			]
+		},
+		"l_en_gerondif_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Lire est amusant."
+			],
+			"en": [
+				"Reading is fun."
+			]
+		},
+		"l_en_gerondif_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nager est bon pour la santé."
+			],
+			"en": [
+				"Swimming is good for your health."
+			]
+		},
+		"l_en_gerondif_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis en train de manger."
+			],
+			"en": [
+				"I am eating."
+			]
+		},
+		"l_en_gerondif_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est en train de travailler."
+			],
+			"en": [
+				"He is working."
+			]
+		},
+		"l_en_gerondif_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Après avoir mangé, nous sommes sortis."
+			],
+			"en": [
+				"After eating, we went out."
+			]
+		}
+	}
+}

@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "l_en_past_perfect",
+	"name": {
+		"fr": "Le past perfect",
+		"en": "Past perfect"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_past_perfect",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_past_perfect_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il était allé se coucher quand j'ai appelé."
+			],
+			"en": [
+				"He had gone to bed when I called."
+			]
+		},
+		"l_en_past_perfect_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quand nous sommes arrivés, le concert avait déjà commencé."
+			],
+			"en": [
+				"By the time we arrived, the concert had already started."
+			]
+		},
+		"l_en_past_perfect_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle avait vécu à Londres avant de déménager à Paris."
+			],
+			"en": [
+				"She had lived in London before she moved to Paris."
+			]
+		},
+		"l_en_past_perfect_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si seulement j'avais su, je l'aurais aidée."
+			],
+			"en": [
+				"If only I had known, I would have helped her."
+			]
+		},
+		"l_en_past_perfect_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Après avoir fini, il est allé se coucher."
+			],
+			"en": [
+				"After he had finished, he went to bed."
+			]
+		},
+		"l_en_past_perfect_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle n'avait pas de travail parce qu'elle avait perdu le précédent."
+			],
+			"en": [
+				"She didn't have a job because she had lost her previous one."
+			]
+		},
+		"l_en_past_perfect_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'avais déjà mangé."
+			],
+			"en": [
+				"I had already eaten."
+			]
+		},
+		"l_en_past_perfect_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils étaient arrivés avant nous."
+			],
+			"en": [
+				"They had arrived before us."
+			]
+		},
+		"l_en_past_perfect_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle avait fini son travail."
+			],
+			"en": [
+				"She had finished her work."
+			]
+		}
+	}
+}

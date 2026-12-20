@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "l_en_nombres_ordinaux",
+	"name": {
+		"fr": "Les nombres ordinaux",
+		"en": "Ordinal numbers"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_nombres_ordinaux",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_nombres_ordinaux_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"premier"
+			],
+			"en": [
+				"first"
+			]
+		},
+		"l_en_nombres_ordinaux_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deuxième"
+			],
+			"en": [
+				"second"
+			]
+		},
+		"l_en_nombres_ordinaux_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"troisième"
+			],
+			"en": [
+				"third"
+			]
+		},
+		"l_en_nombres_ordinaux_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cinquième"
+			],
+			"en": [
+				"fifth"
+			]
+		},
+		"l_en_nombres_ordinaux_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vingtième"
+			],
+			"en": [
+				"twentieth"
+			]
+		},
+		"l_en_nombres_ordinaux_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a terminé à la vingtième-et-unième place."
+			],
+			"en": [
+				"She finished in 21st place."
+			]
+		},
+		"l_en_nombres_ordinaux_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Son anniversaire est le 5 mai."
+			],
+			"en": [
+				"Her birthday is on the 5th of May."
+			]
+		},
+		"l_en_nombres_ordinaux_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est arrivé à la troisième place."
+			],
+			"en": [
+				"He came in third place."
+			]
+		},
+		"l_en_nombres_ordinaux_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Premièrement, mélangez les ingrédients."
+			],
+			"en": [
+				"First, mix the ingredients."
+			]
+		}
+	}
+}

@@ -1,0 +1,104 @@
+{
+	"schema": 2,
+	"id": "l_en_third_conditional",
+	"name": {
+		"fr": "Le third conditional",
+		"en": "Third conditional"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_third_conditional",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_third_conditional_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si elle avait étudié plus dur, elle aurait réussi l'examen."
+			],
+			"en": [
+				"If she had studied harder, she would have passed the exam."
+			]
+		},
+		"l_en_third_conditional_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si tu m'avais écouté, nous ne serions pas en retard."
+			],
+			"en": [
+				"If you had listened to me, we wouldn't have been late."
+			]
+		},
+		"l_en_third_conditional_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"S'ils avaient pris le vol précédent, ils auraient évité la tempête."
+			],
+			"en": [
+				"If they had taken the earlier flight, they would have avoided the storm."
+			]
+		},
+		"l_en_third_conditional_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"S'il avait couru plus vite, il aurait pu gagner la course."
+			],
+			"en": [
+				"If he had run faster, he could have won the race."
+			]
+		},
+		"l_en_third_conditional_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"S'il avait plu, l'événement aurait pu être annulé."
+			],
+			"en": [
+				"If it had rained, the event might have been canceled."
+			]
+		},
+		"l_en_third_conditional_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si tu avais appelé, nous aurions dû être informés plus tôt."
+			],
+			"en": [
+				"If you had called, we should have been notified sooner."
+			]
+		},
+		"l_en_third_conditional_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si j'avais su, je te l'aurais dit."
+			],
+			"en": [
+				"If I had known, I would have told you."
+			]
+		},
+		"l_en_third_conditional_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"S'ils étaient partis plus tôt, ils seraient arrivés à l'heure."
+			],
+			"en": [
+				"If they had left earlier, they would have arrived on time."
+			]
+		}
+	}
+}

@@ -1,0 +1,104 @@
+{
+	"schema": 2,
+	"id": "l_en_future_continuous",
+	"name": {
+		"fr": "Le futur continu",
+		"en": "Future continuous"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_future_continuous",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_future_continuous_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils ne seront pas en train de jouer."
+			],
+			"en": [
+				"They will not be playing."
+			]
+		},
+		"l_en_future_continuous_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Seras-tu en train de travailler ?"
+			],
+			"en": [
+				"Will you be working?"
+			]
+		},
+		"l_en_future_continuous_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"À 20h, il sera en train de regarder la télévision."
+			],
+			"en": [
+				"At 8 PM, he will be watching TV."
+			]
+		},
+		"l_en_future_continuous_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pendant que tu liras, je préparerai le dîner."
+			],
+			"en": [
+				"While you are reading, I will be cooking dinner."
+			]
+		},
+		"l_en_future_continuous_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle sera en train de voyager à cette date le mois prochain."
+			],
+			"en": [
+				"She will be traveling by this time next month."
+			]
+		},
+		"l_en_future_continuous_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je t'appellerai demain."
+			],
+			"en": [
+				"I will call you tomorrow."
+			]
+		},
+		"l_en_future_continuous_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"D'ici la semaine prochaine, ils auront terminé le projet."
+			],
+			"en": [
+				"By next week, they will have finished the project."
+			]
+		},
+		"l_en_future_continuous_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"En 2025, cela fera 10 ans qu'elle travaillera ici."
+			],
+			"en": [
+				"By 2025, she will have been working here for 10 years."
+			]
+		}
+	}
+}

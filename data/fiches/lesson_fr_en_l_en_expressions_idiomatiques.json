@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_en_expressions_idiomatiques",
+	"name": {
+		"fr": "Les expressions idiomatiques",
+		"en": "Idiomatic expressions"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_expressions_idiomatiques",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_expressions_idiomatiques_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ne pas se sentir bien"
+			],
+			"en": [
+				"under the weather"
+			]
+		},
+		"l_en_expressions_idiomatiques_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"détendre l'atmosphère"
+			],
+			"en": [
+				"break the ice"
+			]
+		},
+		"l_en_expressions_idiomatiques_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"très facile"
+			],
+			"en": [
+				"piece of cake"
+			]
+		},
+		"l_en_expressions_idiomatiques_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"révéler un secret"
+			],
+			"en": [
+				"let the cat out of the bag"
+			]
+		},
+		"l_en_expressions_idiomatiques_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aller se coucher"
+			],
+			"en": [
+				"hit the sack"
+			]
+		},
+		"l_en_expressions_idiomatiques_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne me sens pas très bien aujourd'hui."
+			],
+			"en": [
+				"I'm feeling a bit under the weather today."
+			]
+		},
+		"l_en_expressions_idiomatiques_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai raconté une blague pour détendre l'atmosphère lors de la réunion."
+			],
+			"en": [
+				"I told a joke to break the ice at the meeting."
+			]
+		},
+		"l_en_expressions_idiomatiques_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cet examen était très facile."
+			],
+			"en": [
+				"That exam was a piece of cake."
+			]
+		},
+		"l_en_expressions_idiomatiques_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Qui a révélé le secret de la fête surprise ?"
+			],
+			"en": [
+				"Who let the cat out of the bag about the surprise party?"
+			]
+		},
+		"l_en_expressions_idiomatiques_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis vraiment fatigué. Je pense aller me coucher tôt ce soir."
+			],
+			"en": [
+				"I'm really tired. I think I'll hit the sack early tonight."
+			]
+		}
+	}
+}

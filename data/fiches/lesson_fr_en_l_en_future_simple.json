@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "l_en_future_simple",
+	"name": {
+		"fr": "Le futur simple",
+		"en": "Future simple"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_future_simple",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_future_simple_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle n'assistera pas à la réunion."
+			],
+			"en": [
+				"She will not attend the meeting."
+			]
+		},
+		"l_en_future_simple_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Arriveront-ils à l'heure ?"
+			],
+			"en": [
+				"Will they arrive on time?"
+			]
+		},
+		"l_en_future_simple_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais répondre au téléphone."
+			],
+			"en": [
+				"I'll answer the phone."
+			]
+		},
+		"l_en_future_simple_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il pleuvra demain."
+			],
+			"en": [
+				"It will rain tomorrow."
+			]
+		},
+		"l_en_future_simple_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je t'aiderai avec tes devoirs."
+			],
+			"en": [
+				"I will help you with your homework."
+			]
+		},
+		"l_en_future_simple_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle aura 18 ans la semaine prochaine."
+			],
+			"en": [
+				"She will turn 18 next week."
+			]
+		},
+		"l_en_future_simple_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je pense qu'elle viendra à la fête."
+			],
+			"en": [
+				"I think she will come to the party."
+			]
+		},
+		"l_en_future_simple_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Soyez sûr qu'ils vous soutiendront."
+			],
+			"en": [
+				"Be sure that they will support you."
+			]
+		},
+		"l_en_future_simple_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils arriveront probablement en retard."
+			],
+			"en": [
+				"They will probably arrive late."
+			]
+		}
+	}
+}

@@ -1,0 +1,104 @@
+{
+	"schema": 2,
+	"id": "l_en_liaisons",
+	"name": {
+		"fr": "Les liaisons en anglais",
+		"en": "English linking"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_liaisons",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_liaisons_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a demandé du café noir."
+			],
+			"en": [
+				"She asked for black coffee."
+			]
+		},
+		"l_en_liaisons_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Va-t'en immédiatement."
+			],
+			"en": [
+				"Go away immediately."
+			]
+		},
+		"l_en_liaisons_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"C'est une idée intéressante."
+			],
+			"en": [
+				"It's an interesting idea."
+			]
+		},
+		"l_en_liaisons_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je crie."
+			],
+			"en": [
+				"I scream."
+			]
+		},
+		"l_en_liaisons_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Une glace."
+			],
+			"en": [
+				"Ice cream."
+			]
+		},
+		"l_en_liaisons_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Regarder des films ou écouter des podcasts."
+			],
+			"en": [
+				"Watching movies or listening to podcasts."
+			]
+		},
+		"l_en_liaisons_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Enregistrez-vous et écoutez ensuite."
+			],
+			"en": [
+				"Record yourself and then play it back."
+			]
+		},
+		"l_en_liaisons_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Mangeons une pomme."
+			],
+			"en": [
+				"Let's eat an apple."
+			]
+		}
+	}
+}
