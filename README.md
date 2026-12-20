@@ -384,6 +384,10 @@ python data/verify_errors.py
 
 # Export every preset and write build/SHA256SUMS-<version>.txt
 python tools/export_all.py --godot "D:/path/to/Godot_v4.7.2-stable_win64.exe"
+
+# Publish the release and upload build artifacts to GitHub
+python tools/publish_release.py --dry-run
+python tools/publish_release.py
 ```
 
 ## Localization
