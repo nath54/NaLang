@@ -1,0 +1,192 @@
+{
+	"schema": 2,
+	"id": "l_it_adjectifs",
+	"name": {
+		"fr": "Les adjectifs et leur accord",
+		"it": "Gli aggettivi e il loro accordo"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_adjectifs",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_adjectifs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un garçon grand"
+			],
+			"it": [
+				"un ragazzo alto"
+			]
+		},
+		"l_it_adjectifs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une fille grande"
+			],
+			"it": [
+				"una ragazza alta"
+			]
+		},
+		"l_it_adjectifs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux garçons grands"
+			],
+			"it": [
+				"due ragazzi alti"
+			]
+		},
+		"l_it_adjectifs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux filles grandes"
+			],
+			"it": [
+				"due ragazze alte"
+			]
+		},
+		"l_it_adjectifs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un livre intéressant"
+			],
+			"it": [
+				"un libro interessante"
+			]
+		},
+		"l_it_adjectifs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une histoire intéressante"
+			],
+			"it": [
+				"una storia interessante"
+			]
+		},
+		"l_it_adjectifs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux livres intéressants"
+			],
+			"it": [
+				"due libri interessanti"
+			]
+		},
+		"l_it_adjectifs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux histoires intéressantes"
+			],
+			"it": [
+				"due storie interessanti"
+			]
+		},
+		"l_it_adjectifs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un bon café"
+			],
+			"it": [
+				"un buon caffè"
+			]
+		},
+		"l_it_adjectifs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une bonne idée"
+			],
+			"it": [
+				"una buona idea"
+			]
+		},
+		"l_it_adjectifs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux bons amis"
+			],
+			"it": [
+				"due buoni amici"
+			]
+		},
+		"l_it_adjectifs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux bonnes idées"
+			],
+			"it": [
+				"due buone idee"
+			]
+		},
+		"l_it_adjectifs_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un petit livre"
+			],
+			"it": [
+				"un piccolo libro"
+			]
+		},
+		"l_it_adjectifs_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une petite maison"
+			],
+			"it": [
+				"una piccola casa"
+			]
+		},
+		"l_it_adjectifs_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux petits livres"
+			],
+			"it": [
+				"due piccoli libri"
+			]
+		},
+		"l_it_adjectifs_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux petites maisons"
+			],
+			"it": [
+				"due piccole case"
+			]
+		}
+	}
+}

@@ -1,0 +1,324 @@
+{
+	"schema": 2,
+	"id": "l_it_debutant_nombres",
+	"name": {
+		"fr": "Nombres et âge",
+		"it": "Numeri ed età"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_debutant_nombres",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_debutant_nombres_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"0"
+			],
+			"it": [
+				"zero"
+			]
+		},
+		"l_it_debutant_nombres_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"1"
+			],
+			"it": [
+				"uno"
+			]
+		},
+		"l_it_debutant_nombres_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"2"
+			],
+			"it": [
+				"due"
+			]
+		},
+		"l_it_debutant_nombres_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"3"
+			],
+			"it": [
+				"tre"
+			]
+		},
+		"l_it_debutant_nombres_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"4"
+			],
+			"it": [
+				"quattro"
+			]
+		},
+		"l_it_debutant_nombres_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"5"
+			],
+			"it": [
+				"cinque"
+			]
+		},
+		"l_it_debutant_nombres_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"6"
+			],
+			"it": [
+				"sei"
+			]
+		},
+		"l_it_debutant_nombres_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"7"
+			],
+			"it": [
+				"sette"
+			]
+		},
+		"l_it_debutant_nombres_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"8"
+			],
+			"it": [
+				"otto"
+			]
+		},
+		"l_it_debutant_nombres_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"9"
+			],
+			"it": [
+				"nove"
+			]
+		},
+		"l_it_debutant_nombres_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"10"
+			],
+			"it": [
+				"dieci"
+			]
+		},
+		"l_it_debutant_nombres_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"11"
+			],
+			"it": [
+				"undici"
+			]
+		},
+		"l_it_debutant_nombres_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"12"
+			],
+			"it": [
+				"dodici"
+			]
+		},
+		"l_it_debutant_nombres_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"15"
+			],
+			"it": [
+				"quindici"
+			]
+		},
+		"l_it_debutant_nombres_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"20"
+			],
+			"it": [
+				"venti"
+			]
+		},
+		"l_it_debutant_nombres_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"21"
+			],
+			"it": [
+				"ventuno"
+			]
+		},
+		"l_it_debutant_nombres_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"30"
+			],
+			"it": [
+				"trenta"
+			]
+		},
+		"l_it_debutant_nombres_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"40"
+			],
+			"it": [
+				"quaranta"
+			]
+		},
+		"l_it_debutant_nombres_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"50"
+			],
+			"it": [
+				"cinquanta"
+			]
+		},
+		"l_it_debutant_nombres_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"60"
+			],
+			"it": [
+				"sessanta"
+			]
+		},
+		"l_it_debutant_nombres_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"70"
+			],
+			"it": [
+				"settanta"
+			]
+		},
+		"l_it_debutant_nombres_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"80"
+			],
+			"it": [
+				"ottanta"
+			]
+		},
+		"l_it_debutant_nombres_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"90"
+			],
+			"it": [
+				"novanta"
+			]
+		},
+		"l_it_debutant_nombres_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"100"
+			],
+			"it": [
+				"cento"
+			]
+		},
+		"l_it_debutant_nombres_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quel âge as-tu ?"
+			],
+			"it": [
+				"Quanti anni hai ?"
+			]
+		},
+		"l_it_debutant_nombres_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J’ai vingt ans."
+			],
+			"it": [
+				"Ho venti anni."
+			]
+		},
+		"l_it_debutant_nombres_27": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Mon frère a huit ans."
+			],
+			"it": [
+				"Mio fratello ha otto anni."
+			]
+		},
+		"l_it_debutant_nombres_28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J’ai quinze ans."
+			],
+			"it": [
+				"Ho quindici anni."
+			]
+		}
+	}
+}

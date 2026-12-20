@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_adjectifs",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les adjectifs et leur accord — exercices",
+	"subtopics": [
+		{
+			"id": "en_o",
+			"title": "Adjectifs en -o",
+			"exercises": [
+				{
+					"id": "l_it_adjectifs_s01_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « un garçon grand » ?",
+					"choices": [
+						"un ragazzo alto",
+						"una ragazza alta",
+						"un ragazzo alta"
+					],
+					"answer": 0,
+					"explanation": "un ragazzo alto = un garçon grand."
+				},
+				{
+					"id": "l_it_adjectifs_s01_ex02",
+					"type": "cloze",
+					"prompt": "une fille grande = una ragazza ___",
+					"translation": "une fille grande = una ragazza alta",
+					"answer": [
+						"alta"
+					],
+					"explanation": "La forme féminine de alto est alta."
+				},
+				{
+					"id": "l_it_adjectifs_s01_ex03",
+					"type": "cloze",
+					"prompt": "deux garçons grands = due ragazzi ___",
+					"translation": "deux garçons grands = due ragazzi alti",
+					"answer": [
+						"alti"
+					],
+					"explanation": "Masculin pluriel : alti."
+				},
+				{
+					"id": "l_it_adjectifs_s01_ex04",
+					"type": "typing",
+					"prompt": "Traduire : deux filles grandes",
+					"answer": [
+						"due ragazze alte"
+					],
+					"explanation": "due ragazze alte = deux filles grandes."
+				}
+			]
+		},
+		{
+			"id": "en_e",
+			"title": "Adjectifs en -e",
+			"exercises": [
+				{
+					"id": "l_it_adjectifs_s02_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « un livre intéressant » ?",
+					"choices": [
+						"un libro interessante",
+						"una storia interessante",
+						"un libro interessanti"
+					],
+					"answer": 0,
+					"explanation": "un libro interessante = un livre intéressant."
+				},
+				{
+					"id": "l_it_adjectifs_s02_ex02",
+					"type": "cloze",
+					"prompt": "une histoire intéressante = una storia ___",
+					"translation": "une histoire intéressante = una storia interessante",
+					"answer": [
+						"interessante"
+					],
+					"explanation": "Les adjectifs en -e gardent la même forme au féminin."
+				},
+				{
+					"id": "l_it_adjectifs_s02_ex03",
+					"type": "cloze",
+					"prompt": "deux livres intéressants = due libri ___",
+					"translation": "deux livres intéressants = due libri interessanti",
+					"answer": [
+						"interessanti"
+					],
+					"explanation": "Pluriel des adjectifs en -e : -i."
+				},
+				{
+					"id": "l_it_adjectifs_s02_ex04",
+					"type": "typing",
+					"prompt": "Traduire : deux histoires intéressantes",
+					"answer": [
+						"due storie interessanti"
+					],
+					"explanation": "due storie interessanti = deux histoires intéressantes."
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Adjectifs particuliers",
+			"exercises": [
+				{
+					"id": "l_it_adjectifs_s03_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « un bon café » ?",
+					"choices": [
+						"un buono caffè",
+						"un buon caffè",
+						"una buona caffè"
+					],
+					"answer": 1,
+					"explanation": "Devant un nom masculin singulier, buono devient souvent buon : un buon caffè."
+				},
+				{
+					"id": "l_it_adjectifs_s03_ex02",
+					"type": "cloze",
+					"prompt": "une bonne idée = una ___ idea",
+					"translation": "une bonne idée = una buona idea",
+					"answer": [
+						"buona"
+					],
+					"explanation": "buona = bonne (féminin)."
+				},
+				{
+					"id": "l_it_adjectifs_s03_ex03",
+					"type": "cloze",
+					"prompt": "deux bons amis = due ___ amici",
+					"translation": "deux bons amis = due buoni amici",
+					"answer": [
+						"buoni"
+					],
+					"explanation": "Masculin pluriel : buoni."
+				},
+				{
+					"id": "l_it_adjectifs_s03_ex04",
+					"type": "typing",
+					"prompt": "Traduire : deux petites maisons",
+					"answer": [
+						"due piccole case"
+					],
+					"explanation": "due piccole case = deux petites maisons."
+				}
+			]
+		}
+	]
+}

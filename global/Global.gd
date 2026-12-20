@@ -103,7 +103,8 @@ const LANGUAGES_NAMES: Dictionary = {
 	"es": "Spanish",
 	"en": "English",
 	"de": "German",
-	"kr": "Korean"
+	"kr": "Korean",
+	"it": "Italian"
 };
 
 # Crée le dossier des fiches utilisateur au démarrage et restaure les préférences

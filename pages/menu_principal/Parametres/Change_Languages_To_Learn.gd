@@ -8,8 +8,8 @@ const UI_LOCALES: Array[String] = [
 	"fr",
 	"de",
 	"es",
-	"jp",
 	"cn",
+	"jp",
 	"kr"
 ];
 var lang_selection: int = LANG_SELECTION_DST;

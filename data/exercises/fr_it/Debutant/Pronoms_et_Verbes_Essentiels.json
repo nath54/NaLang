@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_debutant_pronoms_verbes",
+	"src": "fr",
+	"dst": "it",
+	"title": "Pronoms et verbes essentiels — exercices",
+	"subtopics": [
+		{
+			"id": "pronoms",
+			"title": "Pronoms sujets",
+			"exercises": [
+				{
+					"id": "l_it_debutant_pronoms_verbes_s01_ex01",
+					"type": "mcq",
+					"prompt": "Quel pronom signifie « nous » ?",
+					"choices": [
+						"voi",
+						"noi",
+						"loro"
+					],
+					"answer": 1,
+					"explanation": "noi = nous."
+				},
+				{
+					"id": "l_it_debutant_pronoms_verbes_s01_ex02",
+					"type": "cloze",
+					"prompt": "je = ___",
+					"translation": "je = io",
+					"answer": [
+						"io"
+					],
+					"explanation": "io = je."
+				},
+				{
+					"id": "l_it_debutant_pronoms_verbes_s01_ex03",
+					"type": "cloze",
+					"prompt": "il = ___",
+					"translation": "il = lui",
+					"answer": [
+						"lui"
+					],
+					"explanation": "lui = il."
+				},
+				{
+					"id": "l_it_debutant_pronoms_verbes_s01_ex04",
+					"type": "typing",
+					"prompt": "Traduire : ils / elles",
+					"answer": [
+						"loro"
+					],
+					"explanation": "loro = ils / elles."
+				}
+			]
+		},
+		{
+			"id": "etre_avoir",
+			"title": "essere et avere",
+			"exercises": [
+				{
+					"id": "l_it_debutant_pronoms_verbes_s02_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « je suis » ?",
+					"choices": [
+						"io sono",
+						"io ho",
+						"io sei"
+					],
+					"answer": 0,
+					"explanation": "io sono = je suis."
+				},
+				{
+					"id": "l_it_debutant_pronoms_verbes_s02_ex02",
+					"type": "cloze",
+					"prompt": "tu as = tu ___",
+					"translation": "tu as = tu hai",
+					"answer": [
+						"hai"
+					],
+					"explanation": "tu hai = tu as."
+				},
+				{
+					"id": "l_it_debutant_pronoms_verbes_s02_ex03",
+					"type": "cloze",
+					"prompt": "nous sommes = noi ___",
+					"translation": "nous sommes = noi siamo",
+					"answer": [
+						"siamo"
+					],
+					"explanation": "noi siamo = nous sommes."
+				},
+				{
+					"id": "l_it_debutant_pronoms_verbes_s02_ex04",
+					"type": "typing",
+					"prompt": "Traduire : ils ont",
+					"answer": [
+						"loro hanno"
+					],
+					"explanation": "loro hanno = ils ont."
+				}
+			]
+		},
+		{
+			"id": "verbes",
+			"title": "Verbes réguliers",
+			"exercises": [
+				{
+					"id": "l_it_debutant_pronoms_verbes_s03_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « je parle » ?",
+					"choices": [
+						"io parlo",
+						"io parli",
+						"io parla"
+					],
+					"answer": 0,
+					"explanation": "io parlo = je parle."
+				},
+				{
+					"id": "l_it_debutant_pronoms_verbes_s03_ex02",
+					"type": "cloze",
+					"prompt": "nous habitons = noi ___",
+					"translation": "nous habitons = noi abitiamo",
+					"answer": [
+						"abitiamo"
+					],
+					"explanation": "noi abitiamo = nous habitons."
+				},
+				{
+					"id": "l_it_debutant_pronoms_verbes_s03_ex03",
+					"type": "cloze",
+					"prompt": "je mange = io ___",
+					"translation": "je mange = io mangio",
+					"answer": [
+						"mangio"
+					],
+					"explanation": "io mangio = je mange."
+				},
+				{
+					"id": "l_it_debutant_pronoms_verbes_s03_ex04",
+					"type": "typing",
+					"prompt": "Traduire : nous travaillons",
+					"answer": [
+						"noi lavoriamo"
+					],
+					"explanation": "noi lavoriamo = nous travaillons."
+				}
+			]
+		}
+	]
+}

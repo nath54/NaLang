@@ -1,0 +1,269 @@
+{
+	"schema": 2,
+	"id": "l_it_debutant_pronoms_verbes",
+	"name": {
+		"fr": "Pronoms et verbes essentiels",
+		"it": "Pronomi e verbi essenziali"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_debutant_pronoms_verbes",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_debutant_pronoms_verbes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je (pronom sujet)"
+			],
+			"it": [
+				"io"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu (pronom sujet)"
+			],
+			"it": [
+				"tu"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il (pronom sujet)"
+			],
+			"it": [
+				"lui"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"elle (pronom sujet)"
+			],
+			"it": [
+				"lei"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous (pronom sujet)"
+			],
+			"it": [
+				"noi"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous (pronom sujet)"
+			],
+			"it": [
+				"voi"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles (pronom sujet)"
+			],
+			"it": [
+				"loro"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis"
+			],
+			"it": [
+				"io sono"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu es"
+			],
+			"it": [
+				"tu sei"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il est"
+			],
+			"it": [
+				"lui è"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous sommes"
+			],
+			"it": [
+				"noi siamo"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous êtes"
+			],
+			"it": [
+				"voi siete"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils sont"
+			],
+			"it": [
+				"loro sono"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j’ai"
+			],
+			"it": [
+				"io ho"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu as"
+			],
+			"it": [
+				"tu hai"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il a"
+			],
+			"it": [
+				"lui ha"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous avons"
+			],
+			"it": [
+				"noi abbiamo"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous avez"
+			],
+			"it": [
+				"voi avete"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils ont"
+			],
+			"it": [
+				"loro hanno"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je parle"
+			],
+			"it": [
+				"io parlo"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous habitons"
+			],
+			"it": [
+				"noi abitiamo"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je mange"
+			],
+			"it": [
+				"io mangio"
+			]
+		},
+		"l_it_debutant_pronoms_verbes_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous travaillons"
+			],
+			"it": [
+				"noi lavoriamo"
+			]
+		}
+	}
+}

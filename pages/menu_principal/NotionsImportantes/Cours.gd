@@ -143,6 +143,7 @@ func _show_lesson_view() -> void:
 	%BottomBar.visible = true;
 	_update_path_label();
 	_update_mode_option();
+	UiLib.configure_scroll_touch(%FileExplorerScroll);
 
 func _set_navigation_visible(is_visible: bool) -> void:
 	%OptCrtLessonMode.visible = is_visible;
@@ -384,6 +385,8 @@ func update_display() -> void:
 		node.queue_free();
 	#
 	if current_file != "":
+		%TextContent.fit_content = true;
+		%TextContent.scroll_active = false;
 		%TextContent.text = Lib.load_text_file(current_file);
 		%TextContent.visible = true;
 		%TextContent.scroll_to_line(0);

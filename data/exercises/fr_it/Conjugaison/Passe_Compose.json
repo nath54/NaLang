@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_passe_compose",
+	"src": "fr",
+	"dst": "it",
+	"title": "Le passé composé — exercices",
+	"subtopics": [
+		{
+			"id": "participes",
+			"title": "Participes passés",
+			"exercises": [
+				{
+					"id": "l_it_passe_compose_s01_ex01",
+					"type": "mcq",
+					"prompt": "Quel est le participe passé de « parlare » ?",
+					"choices": [
+						"parlato",
+						"parlito",
+						"parluto"
+					],
+					"answer": 0,
+					"explanation": "parlare → parlato."
+				},
+				{
+					"id": "l_it_passe_compose_s01_ex02",
+					"type": "cloze",
+					"prompt": "vendre → participe passé = ___",
+					"translation": "vendre → participe passé = venduto",
+					"answer": [
+						"venduto"
+					],
+					"explanation": "vendere → venduto."
+				},
+				{
+					"id": "l_it_passe_compose_s01_ex03",
+					"type": "cloze",
+					"prompt": "dormir → participe passé = ___",
+					"translation": "dormir → participe passé = dormito",
+					"answer": [
+						"dormito"
+					],
+					"explanation": "dormire → dormito."
+				},
+				{
+					"id": "l_it_passe_compose_s01_ex04",
+					"type": "typing",
+					"prompt": "Traduire : fait (participe passé de faire)",
+					"answer": [
+						"fatto"
+					],
+					"explanation": "fare → fatto."
+				}
+			]
+		},
+		{
+			"id": "avere",
+			"title": "Avec avere",
+			"exercises": [
+				{
+					"id": "l_it_passe_compose_s02_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « j’ai mangé » ?",
+					"choices": [
+						"ho mangiato",
+						"sono mangiato",
+						"hai mangiato"
+					],
+					"answer": 0,
+					"explanation": "mangiare utilise avere : ho mangiato."
+				},
+				{
+					"id": "l_it_passe_compose_s02_ex02",
+					"type": "cloze",
+					"prompt": "tu as vendu = tu ___ venduto",
+					"translation": "tu as vendu = tu hai venduto",
+					"answer": [
+						"hai"
+					],
+					"explanation": "tu hai venduto = tu as vendu."
+				},
+				{
+					"id": "l_it_passe_compose_s02_ex03",
+					"type": "cloze",
+					"prompt": "nous avons fini = noi ___ finito",
+					"translation": "nous avons fini = noi abbiamo finito",
+					"answer": [
+						"abbiamo"
+					],
+					"explanation": "noi abbiamo finito = nous avons fini."
+				},
+				{
+					"id": "l_it_passe_compose_s02_ex04",
+					"type": "typing",
+					"prompt": "Traduire : j’ai vu",
+					"answer": [
+						"ho visto"
+					],
+					"explanation": "vedere → visto : ho visto."
+				}
+			]
+		},
+		{
+			"id": "etre",
+			"title": "Avec essere",
+			"exercises": [
+				{
+					"id": "l_it_passe_compose_s03_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « je suis allé » (homme) ?",
+					"choices": [
+						"sono andato",
+						"ho andato",
+						"sono andata"
+					],
+					"answer": 0,
+					"explanation": "andare utilise essere : sono andato."
+				},
+				{
+					"id": "l_it_passe_compose_s03_ex02",
+					"type": "cloze",
+					"prompt": "elle est partie = ___ partita",
+					"translation": "elle est partie = è partita",
+					"answer": [
+						"è"
+					],
+					"explanation": "partire utilise essere : è partita."
+				},
+				{
+					"id": "l_it_passe_compose_s03_ex03",
+					"type": "cloze",
+					"prompt": "nous sommes arrivés = ___ arrivati",
+					"translation": "nous sommes arrivés = siamo arrivati",
+					"answer": [
+						"siamo"
+					],
+					"explanation": "arrivare utilise essere : siamo arrivati."
+				},
+				{
+					"id": "l_it_passe_compose_s03_ex04",
+					"type": "typing",
+					"prompt": "Traduire : ils sont restés",
+					"answer": [
+						"sono rimasti"
+					],
+					"explanation": "sono rimasti = ils sont restés."
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_present_reguliers",
+	"src": "fr",
+	"dst": "it",
+	"title": "Le présent des verbes réguliers — exercices",
+	"subtopics": [
+		{
+			"id": "are",
+			"title": "Verbes en -are",
+			"exercises": [
+				{
+					"id": "l_it_present_reguliers_s01_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « je parle » ?",
+					"choices": [
+						"parlo",
+						"parli",
+						"parla"
+					],
+					"answer": 0,
+					"explanation": "parlare : io parlo."
+				},
+				{
+					"id": "l_it_present_reguliers_s01_ex02",
+					"type": "cloze",
+					"prompt": "tu parles = tu ___",
+					"translation": "tu parles = tu parli",
+					"answer": [
+						"parli"
+					],
+					"explanation": "tu parli = tu parles."
+				},
+				{
+					"id": "l_it_present_reguliers_s01_ex03",
+					"type": "cloze",
+					"prompt": "nous parlons = noi ___",
+					"translation": "nous parlons = noi parliamo",
+					"answer": [
+						"parliamo"
+					],
+					"explanation": "noi parliamo = nous parlons."
+				},
+				{
+					"id": "l_it_present_reguliers_s01_ex04",
+					"type": "typing",
+					"prompt": "Traduire : ils parlent",
+					"answer": [
+						"loro parlano"
+					],
+					"explanation": "loro parlano = ils parlent."
+				}
+			]
+		},
+		{
+			"id": "ere",
+			"title": "Verbes en -ere",
+			"exercises": [
+				{
+					"id": "l_it_present_reguliers_s02_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « je vends » ?",
+					"choices": [
+						"vendo",
+						"vendi",
+						"vende"
+					],
+					"answer": 0,
+					"explanation": "vendere : io vendo."
+				},
+				{
+					"id": "l_it_present_reguliers_s02_ex02",
+					"type": "cloze",
+					"prompt": "nous vendons = noi ___",
+					"translation": "nous vendons = noi vendiamo",
+					"answer": [
+						"vendiamo"
+					],
+					"explanation": "noi vendiamo = nous vendons."
+				},
+				{
+					"id": "l_it_present_reguliers_s02_ex03",
+					"type": "cloze",
+					"prompt": "je crois = io ___",
+					"translation": "je crois = io credo",
+					"answer": [
+						"credo"
+					],
+					"explanation": "io credo = je crois."
+				},
+				{
+					"id": "l_it_present_reguliers_s02_ex04",
+					"type": "typing",
+					"prompt": "Traduire : nous croyons",
+					"answer": [
+						"noi crediamo"
+					],
+					"explanation": "noi crediamo = nous croyons."
+				}
+			]
+		},
+		{
+			"id": "ire",
+			"title": "Verbes en -ire",
+			"exercises": [
+				{
+					"id": "l_it_present_reguliers_s03_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « je finis » ?",
+					"choices": [
+						"finisco",
+						"finisci",
+						"finisce"
+					],
+					"answer": 0,
+					"explanation": "finire : io finisco."
+				},
+				{
+					"id": "l_it_present_reguliers_s03_ex02",
+					"type": "cloze",
+					"prompt": "tu finis = tu ___",
+					"translation": "tu finis = tu finisci",
+					"answer": [
+						"finisci"
+					],
+					"explanation": "tu finisci = tu finis."
+				},
+				{
+					"id": "l_it_present_reguliers_s03_ex03",
+					"type": "cloze",
+					"prompt": "ils finissent = loro ___",
+					"translation": "ils finissent = loro finiscono",
+					"answer": [
+						"finiscono"
+					],
+					"explanation": "loro finiscono = ils finissent."
+				},
+				{
+					"id": "l_it_present_reguliers_s03_ex04",
+					"type": "typing",
+					"prompt": "Traduire : je comprends",
+					"answer": [
+						"io capisco"
+					],
+					"explanation": "io capisco = je comprends."
+				}
+			]
+		}
+	]
+}

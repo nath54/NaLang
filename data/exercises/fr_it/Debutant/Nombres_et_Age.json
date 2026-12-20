@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_debutant_nombres",
+	"src": "fr",
+	"dst": "it",
+	"title": "Nombres et âge — exercices",
+	"subtopics": [
+		{
+			"id": "nombres",
+			"title": "De 0 à 12",
+			"exercises": [
+				{
+					"id": "l_it_debutant_nombres_s01_ex01",
+					"type": "mcq",
+					"prompt": "Que signifie « tre » ?",
+					"choices": [
+						"deux",
+						"trois",
+						"quatre"
+					],
+					"answer": 1,
+					"explanation": "tre = trois."
+				},
+				{
+					"id": "l_it_debutant_nombres_s01_ex02",
+					"type": "cloze",
+					"prompt": "cinq = ___",
+					"translation": "cinq = cinque",
+					"answer": [
+						"cinque"
+					],
+					"explanation": "cinque = cinq."
+				},
+				{
+					"id": "l_it_debutant_nombres_s01_ex03",
+					"type": "cloze",
+					"prompt": "dix = ___",
+					"translation": "dix = dieci",
+					"answer": [
+						"dieci"
+					],
+					"explanation": "dieci = dix."
+				},
+				{
+					"id": "l_it_debutant_nombres_s01_ex04",
+					"type": "typing",
+					"prompt": "Traduire : douze",
+					"answer": [
+						"dodici"
+					],
+					"explanation": "dodici = douze."
+				}
+			]
+		},
+		{
+			"id": "dizaines",
+			"title": "Dizaines",
+			"exercises": [
+				{
+					"id": "l_it_debutant_nombres_s02_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « trente » ?",
+					"choices": [
+						"trenta",
+						"tre",
+						"quaranta"
+					],
+					"answer": 0,
+					"explanation": "trenta = trente."
+				},
+				{
+					"id": "l_it_debutant_nombres_s02_ex02",
+					"type": "cloze",
+					"prompt": "cinquante = ___",
+					"translation": "cinquante = cinquanta",
+					"answer": [
+						"cinquanta"
+					],
+					"explanation": "cinquanta = cinquante."
+				},
+				{
+					"id": "l_it_debutant_nombres_s02_ex03",
+					"type": "cloze",
+					"prompt": "quatre-vingts = ___",
+					"translation": "quatre-vingts = ottanta",
+					"answer": [
+						"ottanta"
+					],
+					"explanation": "ottanta = quatre-vingts."
+				},
+				{
+					"id": "l_it_debutant_nombres_s02_ex04",
+					"type": "typing",
+					"prompt": "Traduire : cent",
+					"answer": [
+						"cento"
+					],
+					"explanation": "cento = cent."
+				}
+			]
+		},
+		{
+			"id": "age",
+			"title": "Âge",
+			"exercises": [
+				{
+					"id": "l_it_debutant_nombres_s03_ex01",
+					"type": "mcq",
+					"prompt": "Comment demande-t-on l’âge ?",
+					"choices": [
+						"Come stai ?",
+						"Quanti anni hai ?",
+						"Di dove sei ?"
+					],
+					"answer": 1,
+					"explanation": "Quanti anni hai ? = quel âge as-tu ?"
+				},
+				{
+					"id": "l_it_debutant_nombres_s03_ex02",
+					"type": "cloze",
+					"prompt": "J’ai vingt ans. = ___ venti anni.",
+					"translation": "J’ai vingt ans. = Ho venti anni.",
+					"answer": [
+						"Ho"
+					],
+					"explanation": "Ho venti anni. = j’ai vingt ans."
+				},
+				{
+					"id": "l_it_debutant_nombres_s03_ex03",
+					"type": "cloze",
+					"prompt": "Mon frère a huit ans. = Mio fratello ___ otto anni.",
+					"translation": "Mon frère a huit ans. = Mio fratello ha otto anni.",
+					"answer": [
+						"ha"
+					],
+					"explanation": "ha otto anni = a huit ans."
+				},
+				{
+					"id": "l_it_debutant_nombres_s03_ex04",
+					"type": "typing",
+					"prompt": "Traduire : J’ai quinze ans.",
+					"answer": [
+						"Ho quindici anni."
+					],
+					"explanation": "Ho quindici anni. = j’ai quinze ans."
+				}
+			]
+		}
+	]
+}

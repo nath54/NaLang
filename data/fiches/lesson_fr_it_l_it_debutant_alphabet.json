@@ -1,0 +1,181 @@
+{
+	"schema": 2,
+	"id": "l_it_debutant_alphabet",
+	"name": {
+		"fr": "Alphabet et prononciation",
+		"it": "Alfabeto e pronuncia"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_debutant_alphabet",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_debutant_alphabet_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"maison"
+			],
+			"it": [
+				"casa"
+			]
+		},
+		"l_it_debutant_alphabet_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dîner"
+			],
+			"it": [
+				"cena"
+			]
+		},
+		"l_it_debutant_alphabet_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chat"
+			],
+			"it": [
+				"gatto"
+			]
+		},
+		"l_it_debutant_alphabet_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"glace"
+			],
+			"it": [
+				"gelato"
+			]
+		},
+		"l_it_debutant_alphabet_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"clé"
+			],
+			"it": [
+				"chiave"
+			]
+		},
+		"l_it_debutant_alphabet_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"salle de bains"
+			],
+			"it": [
+				"bagno"
+			]
+		},
+		"l_it_debutant_alphabet_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"famille"
+			],
+			"it": [
+				"famiglia"
+			]
+		},
+		"l_it_debutant_alphabet_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"poisson"
+			],
+			"it": [
+				"pesce"
+			]
+		},
+		"l_it_debutant_alphabet_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ballon"
+			],
+			"it": [
+				"palla"
+			]
+		},
+		"l_it_debutant_alphabet_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"grand-père"
+			],
+			"it": [
+				"nonno"
+			]
+		},
+		"l_it_debutant_alphabet_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pizza"
+			],
+			"it": [
+				"pizza"
+			]
+		},
+		"l_it_debutant_alphabet_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quatre"
+			],
+			"it": [
+				"quattro"
+			]
+		},
+		"l_it_debutant_alphabet_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"frère"
+			],
+			"it": [
+				"fratello"
+			]
+		},
+		"l_it_debutant_alphabet_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"livre"
+			],
+			"it": [
+				"libro"
+			]
+		},
+		"l_it_debutant_alphabet_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"école"
+			],
+			"it": [
+				"scuola"
+			]
+		}
+	}
+}

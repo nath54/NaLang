@@ -1,0 +1,225 @@
+{
+	"schema": 2,
+	"id": "l_it_passe_compose",
+	"name": {
+		"fr": "Le passé composé",
+		"it": "Il passato prossimo"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_passe_compose",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_passe_compose_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j’ai parlé"
+			],
+			"it": [
+				"ho parlato"
+			]
+		},
+		"l_it_passe_compose_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j’ai mangé"
+			],
+			"it": [
+				"ho mangiato"
+			]
+		},
+		"l_it_passe_compose_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu as vendu"
+			],
+			"it": [
+				"hai venduto"
+			]
+		},
+		"l_it_passe_compose_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous avons vendu"
+			],
+			"it": [
+				"abbiamo venduto"
+			]
+		},
+		"l_it_passe_compose_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu as dormi"
+			],
+			"it": [
+				"hai dormito"
+			]
+		},
+		"l_it_passe_compose_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j’ai fini"
+			],
+			"it": [
+				"ho finito"
+			]
+		},
+		"l_it_passe_compose_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j’ai fait"
+			],
+			"it": [
+				"ho fatto"
+			]
+		},
+		"l_it_passe_compose_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu as dit"
+			],
+			"it": [
+				"hai detto"
+			]
+		},
+		"l_it_passe_compose_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j’ai vu"
+			],
+			"it": [
+				"ho visto"
+			]
+		},
+		"l_it_passe_compose_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j’ai pris"
+			],
+			"it": [
+				"ho preso"
+			]
+		},
+		"l_it_passe_compose_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j’ai écrit"
+			],
+			"it": [
+				"ho scritto"
+			]
+		},
+		"l_it_passe_compose_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j’ai lu"
+			],
+			"it": [
+				"ho letto"
+			]
+		},
+		"l_it_passe_compose_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis allé (homme)"
+			],
+			"it": [
+				"sono andato"
+			]
+		},
+		"l_it_passe_compose_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis allée (femme)"
+			],
+			"it": [
+				"sono andata"
+			]
+		},
+		"l_it_passe_compose_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"elle est partie"
+			],
+			"it": [
+				"è partita"
+			]
+		},
+		"l_it_passe_compose_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous sommes arrivés"
+			],
+			"it": [
+				"siamo arrivati"
+			]
+		},
+		"l_it_passe_compose_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils sont restés"
+			],
+			"it": [
+				"sono rimasti"
+			]
+		},
+		"l_it_passe_compose_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je n’ai pas mangé"
+			],
+			"it": [
+				"non ho mangiato"
+			]
+		},
+		"l_it_passe_compose_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il est né"
+			],
+			"it": [
+				"è nato"
+			]
+		}
+	}
+}

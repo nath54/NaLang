@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_debutant_salutations",
+	"src": "fr",
+	"dst": "it",
+	"title": "Salutations et se présenter — exercices",
+	"subtopics": [
+		{
+			"id": "salutations",
+			"title": "Salutations",
+			"exercises": [
+				{
+					"id": "l_it_debutant_salutations_s01_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « bonjour » le matin ?",
+					"choices": [
+						"Buonasera",
+						"Buongiorno",
+						"Buonanotte"
+					],
+					"answer": 1,
+					"explanation": "Buongiorno = bonjour le matin."
+				},
+				{
+					"id": "l_it_debutant_salutations_s01_ex02",
+					"type": "cloze",
+					"prompt": "Bonsoir = ___",
+					"translation": "Bonsoir = Buonasera",
+					"answer": [
+						"Buonasera"
+					],
+					"explanation": "Buonasera = bonsoir."
+				},
+				{
+					"id": "l_it_debutant_salutations_s01_ex03",
+					"type": "cloze",
+					"prompt": "À bientôt = ___",
+					"translation": "À bientôt = A presto",
+					"answer": [
+						"A presto"
+					],
+					"explanation": "A presto = à bientôt."
+				},
+				{
+					"id": "l_it_debutant_salutations_s01_ex04",
+					"type": "typing",
+					"prompt": "Traduire : salut (familier)",
+					"answer": [
+						"Ciao"
+					],
+					"explanation": "Ciao = salut (familier)."
+				}
+			]
+		},
+		{
+			"id": "presentation",
+			"title": "Se présenter",
+			"exercises": [
+				{
+					"id": "l_it_debutant_salutations_s02_ex01",
+					"type": "mcq",
+					"prompt": "Comment demander son nom ?",
+					"choices": [
+						"Come stai ?",
+						"Come ti chiami ?",
+						"Di dove sei ?"
+					],
+					"answer": 1,
+					"explanation": "Come ti chiami ? = comment tu t’appelles ?"
+				},
+				{
+					"id": "l_it_debutant_salutations_s02_ex02",
+					"type": "cloze",
+					"prompt": "Je m’appelle Anna. = ___ Anna.",
+					"translation": "Je m’appelle Anna. = Mi chiamo Anna.",
+					"answer": [
+						"Mi chiamo"
+					],
+					"explanation": "Mi chiamo = je m’appelle."
+				},
+				{
+					"id": "l_it_debutant_salutations_s02_ex03",
+					"type": "cloze",
+					"prompt": "Comment vas-tu ? = ___ ?",
+					"translation": "Comment vas-tu ? = Come stai ?",
+					"answer": [
+						"Come stai"
+					],
+					"explanation": "Come stai ? = comment vas-tu ?"
+				},
+				{
+					"id": "l_it_debutant_salutations_s02_ex04",
+					"type": "typing",
+					"prompt": "Traduire : D’où viens-tu ?",
+					"answer": [
+						"Di dove sei ?"
+					],
+					"explanation": "Di dove sei ? = d’où viens-tu ?"
+				}
+			]
+		},
+		{
+			"id": "politesse",
+			"title": "Politesse",
+			"exercises": [
+				{
+					"id": "l_it_debutant_salutations_s03_ex01",
+					"type": "mcq",
+					"prompt": "Que signifie « grazie » ?",
+					"choices": [
+						"merci",
+						"pardon",
+						"de rien"
+					],
+					"answer": 0,
+					"explanation": "grazie = merci."
+				},
+				{
+					"id": "l_it_debutant_salutations_s03_ex02",
+					"type": "cloze",
+					"prompt": "De rien = ___",
+					"translation": "De rien = Prego",
+					"answer": [
+						"Prego"
+					],
+					"explanation": "Prego = de rien / je vous en prie."
+				},
+				{
+					"id": "l_it_debutant_salutations_s03_ex03",
+					"type": "cloze",
+					"prompt": "Pardon (familier) = ___",
+					"translation": "Pardon (familier) = Scusa",
+					"answer": [
+						"Scusa"
+					],
+					"explanation": "Scusa = pardon (familier)."
+				},
+				{
+					"id": "l_it_debutant_salutations_s03_ex04",
+					"type": "typing",
+					"prompt": "Traduire : excusez-moi (formel)",
+					"answer": [
+						"Scusi"
+					],
+					"explanation": "Scusi = excusez-moi (formel)."
+				}
+			]
+		}
+	]
+}

@@ -826,6 +826,14 @@ func _test_course_view_state() -> void:
 	#
 	node.current_file = "res://data/cours/fr_de/Grammaire/Bases/Genres.txt";
 	node._show_lesson_view();
+	var lesson_text: RichTextLabel = node.get_node("%TextContent") as RichTextLabel;
+	_check(lesson_text.fit_content, "lesson text expands to content for outer scrolling");
+	_check(not lesson_text.scroll_active, "lesson text does not keep an inner scrollbar");
+	_eq(
+		lesson_text.mouse_filter,
+		Control.MOUSE_FILTER_IGNORE,
+		"lesson text lets mouse/touch scroll pass through"
+	);
 	_check(not node.get_node("%OptCrtLessonMode").visible, "mode menu hidden in lesson");
 	_check(not node.get_node("%Path").visible, "path hidden in lesson");
 	_check(not node.get_node("%HSeparator2").visible, "path separator hidden in lesson");
@@ -1091,6 +1099,10 @@ func _test_settings_lib() -> void:
 # ---------------------------------------------------------------------------
 
 func _test_discussions() -> void:
+	var old_src: String = Global.current_lang_src
+	var old_dst: String = Global.current_lang_dst
+	Global.current_lang_src = "fr"
+	Global.current_lang_dst = "de"
 	var discussions: Array[String] = Lib.get_discussions()
 	_check(discussions.size() >= 4, "discussions listed")
 
@@ -1111,6 +1123,8 @@ func _test_discussions() -> void:
 	_check(path in Lib.get_discussions_availables_for_theses_langs(), "discussion available for current pair")
 	var label: String = Lib.get_quiz_source_label(path)
 	_check(label.contains(Lib.get_discussion_nom(path)), "discussion quiz label")
+	Global.current_lang_src = old_src
+	Global.current_lang_dst = old_dst
 
 
 # ---------------------------------------------------------------------------
@@ -1129,7 +1143,7 @@ const THEME_VARIATIONS: Array[Array] = [
 	["PurpleCardPanel", "Panel", "panel"],
 	["ListRow", "PanelContainer", "panel"],
 	["DiscussionBubble", "PanelContainer", "panel"],
-	["CoursePanel", "Panel", "panel"],
+	["CoursePanel", "PanelContainer", "panel"],
 	["PopupCard", "Panel", "panel"],
 	["SelectionPanel", "PanelContainer", "panel"],
 ]

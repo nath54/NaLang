@@ -5,8 +5,8 @@ const UI_LOCALES: Array[String] = [
 	"fr",
 	"de",
 	"es",
-	"jp",
 	"cn",
+	"jp",
 	"kr"
 ]
 

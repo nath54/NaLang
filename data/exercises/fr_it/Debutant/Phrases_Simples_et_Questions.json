@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_debutant_phrases_questions",
+	"src": "fr",
+	"dst": "it",
+	"title": "Phrases simples et questions — exercices",
+	"subtopics": [
+		{
+			"id": "affirmatif",
+			"title": "Phrases affirmatives",
+			"exercises": [
+				{
+					"id": "l_it_debutant_phrases_questions_s01_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « Je parle italien » ?",
+					"choices": [
+						"Parlo italiano.",
+						"Parli italiano.",
+						"Parlano italiano."
+					],
+					"answer": 0,
+					"explanation": "Parlo italiano. = je parle italien."
+				},
+				{
+					"id": "l_it_debutant_phrases_questions_s01_ex02",
+					"type": "cloze",
+					"prompt": "Nous mangeons la pizza. = ___ la pizza.",
+					"translation": "Nous mangeons la pizza. = Mangiamo la pizza.",
+					"answer": [
+						"Mangiamo"
+					],
+					"explanation": "Mangiamo = nous mangeons."
+				},
+				{
+					"id": "l_it_debutant_phrases_questions_s01_ex03",
+					"type": "cloze",
+					"prompt": "Ils habitent à Rome. = ___ a Roma.",
+					"translation": "Ils habitent à Rome. = Abitano a Roma.",
+					"answer": [
+						"Abitano"
+					],
+					"explanation": "Abitano = ils habitent."
+				},
+				{
+					"id": "l_it_debutant_phrases_questions_s01_ex04",
+					"type": "typing",
+					"prompt": "Traduire : Nous habitons à Paris.",
+					"answer": [
+						"Abitiamo a Parigi."
+					],
+					"explanation": "Abitiamo a Parigi. = nous habitons à Paris."
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "La négation",
+			"exercises": [
+				{
+					"id": "l_it_debutant_phrases_questions_s02_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « Je ne parle pas anglais » ?",
+					"choices": [
+						"Non parlo inglese.",
+						"Parlo non inglese.",
+						"Non parlo non inglese."
+					],
+					"answer": 0,
+					"explanation": "non se place devant le verbe."
+				},
+				{
+					"id": "l_it_debutant_phrases_questions_s02_ex02",
+					"type": "cloze",
+					"prompt": "Je ne mange pas de viande. = Non ___ carne.",
+					"translation": "Je ne mange pas de viande. = Non mangio carne.",
+					"answer": [
+						"mangio"
+					],
+					"explanation": "Non mangio carne."
+				},
+				{
+					"id": "l_it_debutant_phrases_questions_s02_ex03",
+					"type": "cloze",
+					"prompt": "Je n’habite pas ici. = Non ___ qui.",
+					"translation": "Je n’habite pas ici. = Non abito qui.",
+					"answer": [
+						"abito"
+					],
+					"explanation": "Non abito qui."
+				},
+				{
+					"id": "l_it_debutant_phrases_questions_s02_ex04",
+					"type": "typing",
+					"prompt": "Traduire : Je ne parle pas italien.",
+					"answer": [
+						"Non parlo italiano."
+					],
+					"explanation": "Non parlo italiano. = je ne parle pas italien."
+				}
+			]
+		},
+		{
+			"id": "questions",
+			"title": "Questions",
+			"exercises": [
+				{
+					"id": "l_it_debutant_phrases_questions_s03_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « Où habites-tu ? »",
+					"choices": [
+						"Dove abiti ?",
+						"Quando abiti ?",
+						"Chi abiti ?"
+					],
+					"answer": 0,
+					"explanation": "Dove abiti ? = où habites-tu ?"
+				},
+				{
+					"id": "l_it_debutant_phrases_questions_s03_ex02",
+					"type": "cloze",
+					"prompt": "Quand arrives-tu ? = ___ arrivi ?",
+					"translation": "Quand arrives-tu ? = Quando arrivi ?",
+					"answer": [
+						"Quando"
+					],
+					"explanation": "Quando = quand."
+				},
+				{
+					"id": "l_it_debutant_phrases_questions_s03_ex03",
+					"type": "cloze",
+					"prompt": "Que fais-tu ? = Che cosa ___ ?",
+					"translation": "Que fais-tu ? = Che cosa fai ?",
+					"answer": [
+						"fai"
+					],
+					"explanation": "Che cosa fai ? = que fais-tu ?"
+				},
+				{
+					"id": "l_it_debutant_phrases_questions_s03_ex04",
+					"type": "typing",
+					"prompt": "Traduire : Qui est-ce ?",
+					"answer": [
+						"Chi è ?"
+					],
+					"explanation": "Chi è ? = qui est-ce ?"
+				}
+			]
+		}
+	]
+}

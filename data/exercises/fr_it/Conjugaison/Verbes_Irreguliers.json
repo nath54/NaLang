@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_verbes_irreguliers",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les verbes irréguliers fréquents — exercices",
+	"subtopics": [
+		{
+			"id": "andare_fare",
+			"title": "andare et fare",
+			"exercises": [
+				{
+					"id": "l_it_verbes_irreguliers_s01_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « je vais » ?",
+					"choices": [
+						"vado",
+						"vai",
+						"va"
+					],
+					"answer": 0,
+					"explanation": "andare : io vado."
+				},
+				{
+					"id": "l_it_verbes_irreguliers_s01_ex02",
+					"type": "cloze",
+					"prompt": "tu vas = tu ___",
+					"translation": "tu vas = tu vai",
+					"answer": [
+						"vai"
+					],
+					"explanation": "tu vai = tu vas."
+				},
+				{
+					"id": "l_it_verbes_irreguliers_s01_ex03",
+					"type": "cloze",
+					"prompt": "nous faisons = noi ___",
+					"translation": "nous faisons = noi facciamo",
+					"answer": [
+						"facciamo"
+					],
+					"explanation": "noi facciamo = nous faisons."
+				},
+				{
+					"id": "l_it_verbes_irreguliers_s01_ex04",
+					"type": "typing",
+					"prompt": "Traduire : ils vont",
+					"answer": [
+						"loro vanno"
+					],
+					"explanation": "loro vanno = ils vont."
+				}
+			]
+		},
+		{
+			"id": "modaux",
+			"title": "Verbes modaux",
+			"exercises": [
+				{
+					"id": "l_it_verbes_irreguliers_s02_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « je peux » ?",
+					"choices": [
+						"posso",
+						"puoi",
+						"può"
+					],
+					"answer": 0,
+					"explanation": "potere : io posso."
+				},
+				{
+					"id": "l_it_verbes_irreguliers_s02_ex02",
+					"type": "cloze",
+					"prompt": "tu veux = tu ___",
+					"translation": "tu veux = tu vuoi",
+					"answer": [
+						"vuoi"
+					],
+					"explanation": "tu vuoi = tu veux."
+				},
+				{
+					"id": "l_it_verbes_irreguliers_s02_ex03",
+					"type": "cloze",
+					"prompt": "je dois = io ___",
+					"translation": "je dois = io devo",
+					"answer": [
+						"devo"
+					],
+					"explanation": "io devo = je dois."
+				},
+				{
+					"id": "l_it_verbes_irreguliers_s02_ex04",
+					"type": "typing",
+					"prompt": "Traduire : tu dois",
+					"answer": [
+						"tu devi"
+					],
+					"explanation": "tu devi = tu dois."
+				}
+			]
+		},
+		{
+			"id": "autres",
+			"title": "Autres verbes",
+			"exercises": [
+				{
+					"id": "l_it_verbes_irreguliers_s03_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « je sors » ?",
+					"choices": [
+						"esco",
+						"esci",
+						"esce"
+					],
+					"answer": 0,
+					"explanation": "uscire : io esco."
+				},
+				{
+					"id": "l_it_verbes_irreguliers_s03_ex02",
+					"type": "cloze",
+					"prompt": "tu viens = tu ___",
+					"translation": "tu viens = tu vieni",
+					"answer": [
+						"vieni"
+					],
+					"explanation": "tu vieni = tu viens."
+				},
+				{
+					"id": "l_it_verbes_irreguliers_s03_ex03",
+					"type": "cloze",
+					"prompt": "je dis = io ___",
+					"translation": "je dis = io dico",
+					"answer": [
+						"dico"
+					],
+					"explanation": "io dico = je dis."
+				},
+				{
+					"id": "l_it_verbes_irreguliers_s03_ex04",
+					"type": "typing",
+					"prompt": "Traduire : je reste",
+					"answer": [
+						"io sto"
+					],
+					"explanation": "io sto = je reste."
+				}
+			]
+		}
+	]
+}

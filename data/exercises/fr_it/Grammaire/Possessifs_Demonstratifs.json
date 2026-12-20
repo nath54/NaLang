@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_possessifs_demonstratifs",
+	"src": "fr",
+	"dst": "it",
+	"title": "Possessifs et démonstratifs — exercices",
+	"subtopics": [
+		{
+			"id": "possessifs",
+			"title": "Adjectifs possessifs",
+			"exercises": [
+				{
+					"id": "l_it_possessifs_demonstratifs_s01_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « mon livre » ?",
+					"choices": [
+						"mio libro",
+						"il mio libro",
+						"il mia libro"
+					],
+					"answer": 1,
+					"explanation": "Le possessif garde l’article : il mio libro."
+				},
+				{
+					"id": "l_it_possessifs_demonstratifs_s01_ex02",
+					"type": "cloze",
+					"prompt": "ma maison = la ___ casa",
+					"translation": "ma maison = la mia casa",
+					"answer": [
+						"mia"
+					],
+					"explanation": "mia = ma (féminin)."
+				},
+				{
+					"id": "l_it_possessifs_demonstratifs_s01_ex03",
+					"type": "cloze",
+					"prompt": "nos livres = i ___ libri",
+					"translation": "nos livres = i nostri libri",
+					"answer": [
+						"nostri"
+					],
+					"explanation": "nostri = nos (masculin pluriel)."
+				},
+				{
+					"id": "l_it_possessifs_demonstratifs_s01_ex04",
+					"type": "typing",
+					"prompt": "Traduire : leur maison",
+					"answer": [
+						"la loro casa"
+					],
+					"explanation": "la loro casa = leur maison."
+				}
+			]
+		},
+		{
+			"id": "famille",
+			"title": "Famille et possessifs",
+			"exercises": [
+				{
+					"id": "l_it_possessifs_demonstratifs_s02_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « mon frère » ?",
+					"choices": [
+						"il mio fratello",
+						"mio fratello",
+						"la mia fratello"
+					],
+					"answer": 1,
+					"explanation": "Devant un nom de famille singulier, l’article est souvent omis : mio fratello."
+				},
+				{
+					"id": "l_it_possessifs_demonstratifs_s02_ex02",
+					"type": "cloze",
+					"prompt": "ma sœur = ___ sorella",
+					"translation": "ma sœur = mia sorella",
+					"answer": [
+						"mia"
+					],
+					"explanation": "mia sorella = ma sœur."
+				},
+				{
+					"id": "l_it_possessifs_demonstratifs_s02_ex03",
+					"type": "cloze",
+					"prompt": "mes parents = i miei ___",
+					"translation": "mes parents = i miei genitori",
+					"answer": [
+						"genitori"
+					],
+					"explanation": "i miei genitori = mes parents."
+				},
+				{
+					"id": "l_it_possessifs_demonstratifs_s02_ex04",
+					"type": "typing",
+					"prompt": "Traduire : leurs livres",
+					"answer": [
+						"i loro libri"
+					],
+					"explanation": "i loro libri = leurs livres."
+				}
+			]
+		},
+		{
+			"id": "demonstratifs",
+			"title": "Démonstratifs",
+			"exercises": [
+				{
+					"id": "l_it_possessifs_demonstratifs_s03_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « ce livre » ?",
+					"choices": [
+						"questa libro",
+						"questo libro",
+						"quel libro"
+					],
+					"answer": 1,
+					"explanation": "questo libro = ce livre."
+				},
+				{
+					"id": "l_it_possessifs_demonstratifs_s03_ex02",
+					"type": "cloze",
+					"prompt": "cette maison = ___ casa",
+					"translation": "cette maison = questa casa",
+					"answer": [
+						"questa"
+					],
+					"explanation": "questa casa = cette maison."
+				},
+				{
+					"id": "l_it_possessifs_demonstratifs_s03_ex03",
+					"type": "cloze",
+					"prompt": "ce garçon (là-bas) = ___ ragazzo",
+					"translation": "ce garçon (là-bas) = quel ragazzo",
+					"answer": [
+						"quel"
+					],
+					"explanation": "quel ragazzo = ce garçon (là-bas)."
+				},
+				{
+					"id": "l_it_possessifs_demonstratifs_s03_ex04",
+					"type": "typing",
+					"prompt": "Traduire : cette fille (là-bas)",
+					"answer": [
+						"quella ragazza"
+					],
+					"explanation": "quella ragazza = cette fille (là-bas)."
+				}
+			]
+		}
+	]
+}

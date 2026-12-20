@@ -25,12 +25,13 @@ pairs:
 | `fr→cn` | 67 | 8 units / 67 lessons | 67 lessons | 67 handcrafted | Complete |
 | `fr→jp` | 69 | 8 units / 69 lessons | 69 lessons | 69 handcrafted | Complete |
 | `de→fr` | 42 | 7 units / 42 lessons | 42 lessons | 42 handcrafted | In progress |
+| `fr→it` | 12 | 2 units / 12 lessons | 12 lessons | 12 handcrafted | Starter path |
 
 `fr→es` (46 lessons), `fr→en` (55 lessons) and `fr→kr` (59 lessons) are now complete
 with beginner units, curricula, exercise banks and handcrafted sheets. `fr→cn` (67 lessons) is now complete with a beginner unit, curricula, exercise banks and
 handcrafted sheets. `fr→jp` (69 lessons) is now complete with a beginner unit, curricula, exercise banks and
 handcrafted sheets. All seven legacy course pairs now have complete curricula, exercise
-banks and lesson sheets. A handcrafted `de→fr` path is in progress with 42 lessons (beginner, grammar, verbs/tenses, pronouns/comparisons, everyday-life, advanced-grammar and compound-tenses/reported-speech units); more units will be added in later packs.
+banks and lesson sheets. A handcrafted `de→fr` path is in progress with 42 lessons (beginner, grammar, verbs/tenses, pronouns/comparisons, everyday-life, advanced-grammar and compound-tenses/reported-speech units); more units will be added in later packs. A new handcrafted `fr→it` starter path is available with 12 lessons across 2 units.
 
 `ru` data has been removed from the source content.
 

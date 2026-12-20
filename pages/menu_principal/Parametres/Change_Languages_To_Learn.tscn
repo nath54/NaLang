@@ -350,6 +350,10 @@ lang = "cn"
 layout_mode = 2
 lang = "kr"
 
+[node name="Element_Item_Lang8" type="Control" parent="PopUp_Select_Language/Control/MarginContainer/VBoxContainer/ScrollContainer/Lang_Selection_Items" unique_id=2141674886 instance=ExtResource("13_gyg3a")]
+layout_mode = 2
+lang = "it"
+
 [node name="HSeparator2" type="HSeparator" parent="PopUp_Select_Language/Control/MarginContainer/VBoxContainer" unique_id=66854785]
 layout_mode = 2
 
@@ -370,4 +374,5 @@ text = "Cancel"
 [connection signal="lang_selected" from="PopUp_Select_Language/Control/MarginContainer/VBoxContainer/ScrollContainer/Lang_Selection_Items/Element_Item_Lang5" to="." method="on_lang_selected"]
 [connection signal="lang_selected" from="PopUp_Select_Language/Control/MarginContainer/VBoxContainer/ScrollContainer/Lang_Selection_Items/Element_Item_Lang6" to="." method="on_lang_selected"]
 [connection signal="lang_selected" from="PopUp_Select_Language/Control/MarginContainer/VBoxContainer/ScrollContainer/Lang_Selection_Items/Element_Item_Lang7" to="." method="on_lang_selected"]
+[connection signal="lang_selected" from="PopUp_Select_Language/Control/MarginContainer/VBoxContainer/ScrollContainer/Lang_Selection_Items/Element_Item_Lang8" to="." method="on_lang_selected"]
 [connection signal="pressed" from="PopUp_Select_Language/Control/MarginContainer/VBoxContainer/Bt_Cancel" to="." method="_on_bt_cancel_pressed"]

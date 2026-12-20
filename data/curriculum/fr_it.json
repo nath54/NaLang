@@ -1,0 +1,139 @@
+{
+	"schema": 1,
+	"src": "fr",
+	"dst": "it",
+	"units": [
+		{
+			"id": "u0_debutant",
+			"title": "Débutant — les vraies bases",
+			"description": "Alphabet et prononciation, salutations, pronoms et verbes essentiels, nombres et âge, phrases simples, articles et pluriels.",
+			"lessons": [
+				{
+					"id": "l_it_debutant_alphabet",
+					"title": "Alphabet et prononciation",
+					"course": "Debutant/Alphabet_et_Prononciation.txt",
+					"exercises": "Debutant/Alphabet_et_Prononciation.json",
+					"prerequisites": [],
+					"sheet": "lesson_fr_it_l_it_debutant_alphabet.json"
+				},
+				{
+					"id": "l_it_debutant_salutations",
+					"title": "Salutations et se présenter",
+					"course": "Debutant/Salutations_et_Se_Presenter.txt",
+					"exercises": "Debutant/Salutations_et_Se_Presenter.json",
+					"prerequisites": [
+						"l_it_debutant_alphabet"
+					],
+					"sheet": "lesson_fr_it_l_it_debutant_salutations.json"
+				},
+				{
+					"id": "l_it_debutant_pronoms_verbes",
+					"title": "Pronoms et verbes essentiels",
+					"course": "Debutant/Pronoms_et_Verbes_Essentiels.txt",
+					"exercises": "Debutant/Pronoms_et_Verbes_Essentiels.json",
+					"prerequisites": [
+						"l_it_debutant_salutations"
+					],
+					"sheet": "lesson_fr_it_l_it_debutant_pronoms_verbes.json"
+				},
+				{
+					"id": "l_it_debutant_nombres",
+					"title": "Nombres et âge",
+					"course": "Debutant/Nombres_et_Age.txt",
+					"exercises": "Debutant/Nombres_et_Age.json",
+					"prerequisites": [
+						"l_it_debutant_pronoms_verbes"
+					],
+					"sheet": "lesson_fr_it_l_it_debutant_nombres.json"
+				},
+				{
+					"id": "l_it_debutant_phrases_questions",
+					"title": "Phrases simples et questions",
+					"course": "Debutant/Phrases_Simples_et_Questions.txt",
+					"exercises": "Debutant/Phrases_Simples_et_Questions.json",
+					"prerequisites": [
+						"l_it_debutant_nombres"
+					],
+					"sheet": "lesson_fr_it_l_it_debutant_phrases_questions.json"
+				},
+				{
+					"id": "l_it_debutant_articles_pluriels",
+					"title": "Articles et pluriels",
+					"course": "Debutant/Articles_et_Pluriels.txt",
+					"exercises": "Debutant/Articles_et_Pluriels.json",
+					"prerequisites": [
+						"l_it_debutant_phrases_questions"
+					],
+					"sheet": "lesson_fr_it_l_it_debutant_articles_pluriels.json"
+				}
+			]
+		},
+		{
+			"id": "u1_grammaire_bases",
+			"title": "Grammaire — les bases",
+			"description": "Présent régulier, verbes irréguliers, adjectifs, possessifs et démonstratifs, prépositions et passé composé.",
+			"lessons": [
+				{
+					"id": "l_it_present_reguliers",
+					"title": "Le présent des verbes réguliers",
+					"course": "Conjugaison/Present_Reguliers.txt",
+					"exercises": "Conjugaison/Present_Reguliers.json",
+					"prerequisites": [
+						"l_it_debutant_articles_pluriels"
+					],
+					"sheet": "lesson_fr_it_l_it_present_reguliers.json"
+				},
+				{
+					"id": "l_it_verbes_irreguliers",
+					"title": "Les verbes irréguliers fréquents",
+					"course": "Conjugaison/Verbes_Irreguliers.txt",
+					"exercises": "Conjugaison/Verbes_Irreguliers.json",
+					"prerequisites": [
+						"l_it_present_reguliers"
+					],
+					"sheet": "lesson_fr_it_l_it_verbes_irreguliers.json"
+				},
+				{
+					"id": "l_it_adjectifs",
+					"title": "Les adjectifs et leur accord",
+					"course": "Grammaire/Adjectifs.txt",
+					"exercises": "Grammaire/Adjectifs.json",
+					"prerequisites": [
+						"l_it_verbes_irreguliers"
+					],
+					"sheet": "lesson_fr_it_l_it_adjectifs.json"
+				},
+				{
+					"id": "l_it_possessifs_demonstratifs",
+					"title": "Possessifs et démonstratifs",
+					"course": "Grammaire/Possessifs_Demonstratifs.txt",
+					"exercises": "Grammaire/Possessifs_Demonstratifs.json",
+					"prerequisites": [
+						"l_it_adjectifs"
+					],
+					"sheet": "lesson_fr_it_l_it_possessifs_demonstratifs.json"
+				},
+				{
+					"id": "l_it_prepositions",
+					"title": "Prépositions et articles contractés",
+					"course": "Grammaire/Prepositions.txt",
+					"exercises": "Grammaire/Prepositions.json",
+					"prerequisites": [
+						"l_it_possessifs_demonstratifs"
+					],
+					"sheet": "lesson_fr_it_l_it_prepositions.json"
+				},
+				{
+					"id": "l_it_passe_compose",
+					"title": "Le passé composé",
+					"course": "Conjugaison/Passe_Compose.txt",
+					"exercises": "Conjugaison/Passe_Compose.json",
+					"prerequisites": [
+						"l_it_prepositions"
+					],
+					"sheet": "lesson_fr_it_l_it_passe_compose.json"
+				}
+			]
+		}
+	]
+}

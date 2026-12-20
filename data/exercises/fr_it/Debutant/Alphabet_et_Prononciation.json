@@ -1,0 +1,152 @@
+{
+	"schema": 1,
+	"lesson": "l_it_debutant_alphabet",
+	"src": "fr",
+	"dst": "it",
+	"title": "Alphabet et prononciation — exercices",
+	"subtopics": [
+		{
+			"id": "sons",
+			"title": "Sons et combinaisons",
+			"exercises": [
+				{
+					"id": "l_it_debutant_alphabet_s01_ex01",
+					"type": "mcq",
+					"prompt": "Comment se prononce « c » dans « cena » ?",
+					"choices": [
+						"[k]",
+						"[tʃ]",
+						"[s]"
+					],
+					"answer": 1,
+					"explanation": "Devant e et i, c se prononce [tʃ] : cena."
+				},
+				{
+					"id": "l_it_debutant_alphabet_s01_ex02",
+					"type": "mcq",
+					"prompt": "Comment se prononce « g » dans « gatto » ?",
+					"choices": [
+						"[dʒ]",
+						"[g]",
+						"[ʒ]"
+					],
+					"answer": 1,
+					"explanation": "Devant a, o, u, g se prononce [g] : gatto."
+				},
+				{
+					"id": "l_it_debutant_alphabet_s01_ex03",
+					"type": "cloze",
+					"prompt": "Dans « chiave », « ch » se prononce comme ___ .",
+					"translation": "Dans « chiave », « ch » se prononce comme [k].",
+					"answer": [
+						"[k]"
+					],
+					"explanation": "ch garde le son dur [k]."
+				},
+				{
+					"id": "l_it_debutant_alphabet_s01_ex04",
+					"type": "typing",
+					"prompt": "Quel son donne « gn » dans « bagno » ?",
+					"answer": [
+						"[ɲ]"
+					],
+					"explanation": "gn se prononce [ɲ] comme dans bagno."
+				}
+			]
+		},
+		{
+			"id": "mots",
+			"title": "Mots de base",
+			"exercises": [
+				{
+					"id": "l_it_debutant_alphabet_s02_ex01",
+					"type": "mcq",
+					"prompt": "Que signifie « casa » ?",
+					"choices": [
+						"maison",
+						"clé",
+						"chat"
+					],
+					"answer": 0,
+					"explanation": "casa = maison."
+				},
+				{
+					"id": "l_it_debutant_alphabet_s02_ex02",
+					"type": "cloze",
+					"prompt": "chat = ___",
+					"translation": "chat = gatto",
+					"answer": [
+						"gatto"
+					],
+					"explanation": "gatto = chat."
+				},
+				{
+					"id": "l_it_debutant_alphabet_s02_ex03",
+					"type": "cloze",
+					"prompt": "clé = ___",
+					"translation": "clé = chiave",
+					"answer": [
+						"chiave"
+					],
+					"explanation": "chiave = clé."
+				},
+				{
+					"id": "l_it_debutant_alphabet_s02_ex04",
+					"type": "typing",
+					"prompt": "Traduire : glace",
+					"answer": [
+						"gelato"
+					],
+					"explanation": "gelato = glace."
+				}
+			]
+		},
+		{
+			"id": "orthographe",
+			"title": "Orthographe et exemples",
+			"exercises": [
+				{
+					"id": "l_it_debutant_alphabet_s03_ex01",
+					"type": "mcq",
+					"prompt": "Quel mot signifie « ballon » ?",
+					"choices": [
+						"pala",
+						"palla",
+						"pane"
+					],
+					"answer": 1,
+					"explanation": "palla = ballon ; les consonnes doubles sont prononcées plus longtemps."
+				},
+				{
+					"id": "l_it_debutant_alphabet_s03_ex02",
+					"type": "cloze",
+					"prompt": "frère = ___",
+					"translation": "frère = fratello",
+					"answer": [
+						"fratello"
+					],
+					"explanation": "fratello = frère."
+				},
+				{
+					"id": "l_it_debutant_alphabet_s03_ex03",
+					"type": "cloze",
+					"prompt": "école = ___",
+					"translation": "école = scuola",
+					"answer": [
+						"scuola"
+					],
+					"explanation": "scuola = école."
+				},
+				{
+					"id": "l_it_debutant_alphabet_s03_ex04",
+					"type": "typing",
+					"prompt": "Traduire : grand-père",
+					"answer": [
+						"nonno"
+					],
+					"explanation": "nonno = grand-père."
+				}
+			]
+		}
+	]
+}

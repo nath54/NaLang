@@ -16,6 +16,8 @@ per-word progress tracking.
 - **In-progress `de→fr` path** — 42 handcrafted lessons across 7 units so far (beginner,
   grammar, verbs/tenses, pronouns/comparisons, everyday life, advanced grammar, compound
   tenses/reported speech).
+- **Starter `fr→it` path** — 12 handcrafted lessons across 2 units (beginner foundations and
+  grammar basics).
 - **Lesson practice** — exercises after each lesson, optional quick quiz, and lesson-sheet
   validation whose mastered words feed vocabulary statistics.
 - **Vocabulary sheets** — built-in sheets, frequency-ranked dictionary sheets, and custom
@@ -57,6 +59,7 @@ Korean.
 | `fr→cn` | 67 | 8 | Complete |
 | `fr→jp` | 69 | 8 | Complete |
 | `de→fr` | 42 | 7 | In progress |
+| `fr→it` | 12 | 2 | Starter path |
 
 Every listed lesson currently has a course text, an exercise bank, and a handcrafted lesson
 sheet. `de→fr` will continue to expand in later content packs. See

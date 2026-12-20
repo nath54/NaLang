@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_debutant_articles_pluriels",
+	"src": "fr",
+	"dst": "it",
+	"title": "Articles et pluriels — exercices",
+	"subtopics": [
+		{
+			"id": "articles_definis",
+			"title": "Articles définis",
+			"exercises": [
+				{
+					"id": "l_it_debutant_articles_pluriels_s01_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « le livre » ?",
+					"choices": [
+						"la libro",
+						"il libro",
+						"lo libro"
+					],
+					"answer": 1,
+					"explanation": "il libro = le livre."
+				},
+				{
+					"id": "l_it_debutant_articles_pluriels_s01_ex02",
+					"type": "cloze",
+					"prompt": "la maison = ___ casa",
+					"translation": "la maison = la casa",
+					"answer": [
+						"la"
+					],
+					"explanation": "la casa = la maison."
+				},
+				{
+					"id": "l_it_debutant_articles_pluriels_s01_ex03",
+					"type": "cloze",
+					"prompt": "les étudiants = ___ studenti",
+					"translation": "les étudiants = gli studenti",
+					"answer": [
+						"gli"
+					],
+					"explanation": "gli studenti = les étudiants."
+				},
+				{
+					"id": "l_it_debutant_articles_pluriels_s01_ex04",
+					"type": "typing",
+					"prompt": "Traduire : le sac à dos",
+					"answer": [
+						"lo zaino"
+					],
+					"explanation": "lo zaino = le sac à dos."
+				}
+			]
+		},
+		{
+			"id": "articles_indefinis",
+			"title": "Articles indéfinis",
+			"exercises": [
+				{
+					"id": "l_it_debutant_articles_pluriels_s02_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « un étudiant » ?",
+					"choices": [
+						"un studente",
+						"uno studente",
+						"una studente"
+					],
+					"answer": 1,
+					"explanation": "Devant s + consonne : uno studente."
+				},
+				{
+					"id": "l_it_debutant_articles_pluriels_s02_ex02",
+					"type": "cloze",
+					"prompt": "une maison = ___ casa",
+					"translation": "une maison = una casa",
+					"answer": [
+						"una"
+					],
+					"explanation": "una casa = une maison."
+				},
+				{
+					"id": "l_it_debutant_articles_pluriels_s02_ex03",
+					"type": "cloze",
+					"prompt": "un livre = ___ libro",
+					"translation": "un livre = un libro",
+					"answer": [
+						"un"
+					],
+					"explanation": "un libro = un livre."
+				},
+				{
+					"id": "l_it_debutant_articles_pluriels_s02_ex04",
+					"type": "typing",
+					"prompt": "Traduire : une amie",
+					"answer": [
+						"un’amica"
+					],
+					"explanation": "un’amica = une amie."
+				}
+			]
+		},
+		{
+			"id": "pluriels",
+			"title": "Pluriels",
+			"exercises": [
+				{
+					"id": "l_it_debutant_articles_pluriels_s03_ex01",
+					"type": "mcq",
+					"prompt": "Quel est le pluriel de « libro » ?",
+					"choices": [
+						"libri",
+						"libre",
+						"libros"
+					],
+					"answer": 0,
+					"explanation": "libro → libri."
+				},
+				{
+					"id": "l_it_debutant_articles_pluriels_s03_ex02",
+					"type": "cloze",
+					"prompt": "Pluriel de « casa » = ___",
+					"translation": "Pluriel de « casa » = case",
+					"answer": [
+						"case"
+					],
+					"explanation": "casa → case."
+				},
+				{
+					"id": "l_it_debutant_articles_pluriels_s03_ex03",
+					"type": "cloze",
+					"prompt": "Pluriel de « amica » = ___",
+					"translation": "Pluriel de « amica » = amiche",
+					"answer": [
+						"amiche"
+					],
+					"explanation": "amica → amiche."
+				},
+				{
+					"id": "l_it_debutant_articles_pluriels_s03_ex04",
+					"type": "typing",
+					"prompt": "Traduire : hommes",
+					"answer": [
+						"uomini"
+					],
+					"explanation": "uomo → uomini."
+				}
+			]
+		}
+	]
+}

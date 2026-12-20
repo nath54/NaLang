@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_prepositions",
+	"src": "fr",
+	"dst": "it",
+	"title": "Prépositions et articles contractés — exercices",
+	"subtopics": [
+		{
+			"id": "simples",
+			"title": "Prépositions simples",
+			"exercises": [
+				{
+					"id": "l_it_prepositions_s01_ex01",
+					"type": "mcq",
+					"prompt": "Que signifie « con » ?",
+					"choices": [
+						"sans",
+						"avec",
+						"sous"
+					],
+					"answer": 1,
+					"explanation": "con = avec."
+				},
+				{
+					"id": "l_it_prepositions_s01_ex02",
+					"type": "cloze",
+					"prompt": "sur = ___",
+					"translation": "sur = su",
+					"answer": [
+						"su"
+					],
+					"explanation": "su = sur."
+				},
+				{
+					"id": "l_it_prepositions_s01_ex03",
+					"type": "cloze",
+					"prompt": "pour = ___",
+					"translation": "pour = per",
+					"answer": [
+						"per"
+					],
+					"explanation": "per = pour."
+				},
+				{
+					"id": "l_it_prepositions_s01_ex04",
+					"type": "typing",
+					"prompt": "Traduire : entre",
+					"answer": [
+						"tra"
+					],
+					"explanation": "tra (ou fra) = entre."
+				}
+			]
+		},
+		{
+			"id": "contractes",
+			"title": "Articles contractés",
+			"exercises": [
+				{
+					"id": "l_it_prepositions_s02_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « du » (de + le) ?",
+					"choices": [
+						"del",
+						"al",
+						"della"
+					],
+					"answer": 0,
+					"explanation": "di + il = del."
+				},
+				{
+					"id": "l_it_prepositions_s02_ex02",
+					"type": "cloze",
+					"prompt": "au (à + le) = ___",
+					"translation": "au (à + le) = al",
+					"answer": [
+						"al"
+					],
+					"explanation": "a + il = al."
+				},
+				{
+					"id": "l_it_prepositions_s02_ex03",
+					"type": "cloze",
+					"prompt": "dans la = ___",
+					"translation": "dans la = nella",
+					"answer": [
+						"nella"
+					],
+					"explanation": "in + la = nella."
+				},
+				{
+					"id": "l_it_prepositions_s02_ex04",
+					"type": "typing",
+					"prompt": "Traduire : chez les amis",
+					"answer": [
+						"dagli amici"
+					],
+					"explanation": "da + gli = dagli : dagli amici."
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Phrases",
+			"exercises": [
+				{
+					"id": "l_it_prepositions_s03_ex01",
+					"type": "mcq",
+					"prompt": "Comment dit-on « Je vais au marché » ?",
+					"choices": [
+						"Vado al mercato.",
+						"Vado del mercato.",
+						"Vado sul mercato."
+					],
+					"answer": 0,
+					"explanation": "Vado al mercato. = je vais au marché."
+				},
+				{
+					"id": "l_it_prepositions_s03_ex02",
+					"type": "cloze",
+					"prompt": "Le livre est sur la table. = Il libro è ___ tavolo.",
+					"translation": "Le livre est sur la table. = Il libro è sul tavolo.",
+					"answer": [
+						"sul"
+					],
+					"explanation": "su + il = sul."
+				},
+				{
+					"id": "l_it_prepositions_s03_ex03",
+					"type": "cloze",
+					"prompt": "J’habite dans la maison blanche. = Abito ___ casa bianca.",
+					"translation": "J’habite dans la maison blanche. = Abito nella casa bianca.",
+					"answer": [
+						"nella"
+					],
+					"explanation": "in + la = nella."
+				},
+				{
+					"id": "l_it_prepositions_s03_ex04",
+					"type": "typing",
+					"prompt": "Traduire : Je viens de Paris.",
+					"answer": [
+						"Vengo da Parigi."
+					],
+					"explanation": "Vengo da Parigi. = je viens de Paris."
+				}
+			]
+		}
+	]
+}
