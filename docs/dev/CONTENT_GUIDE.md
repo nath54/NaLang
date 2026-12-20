@@ -21,13 +21,14 @@ pairs:
 | `en→fr` | 80 | 44 units / 80 lessons | 80 lessons | 80 handcrafted | Complete |
 | `fr→es` | 46 | 8 units / 46 lessons | 46 lessons | 46 handcrafted | Complete |
 | `fr→en` | 55 | 9 units / 55 lessons | 55 lessons | 55 handcrafted | Complete |
-| `fr→kr` | 53 | — | — | — | Legacy texts only |
+| `fr→kr` | 53 | 7 units / 53 lessons | 53 lessons | pending | In progress |
 | `fr→cn` | 61 | — | — | — | Legacy texts only |
 | `fr→jp` | 63 | — | — | — | Legacy texts only |
 
 `fr→es` (46 lessons) and `fr→en` (55 lessons) are now complete with beginner units,
-curricula, exercise banks and handcrafted sheets. The three remaining course-only pairs
-(`fr→kr`, `fr→cn`, `fr→jp`) still need curricula, exercise banks and sheets (177 lessons).
+curricula, exercise banks and handcrafted sheets. `fr→kr` now has a 53-lesson curriculum
+and exercise banks; its 53 handcrafted sheets are pending. The two remaining course-only
+pairs (`fr→cn`, `fr→jp`) still need curricula, exercise banks and sheets (124 lessons).
 
 `ru` data has been removed from the source content.
 
@@ -144,6 +145,8 @@ Progress:
 - `fr→en`: Pack B done — `u0_debutant` added with 6 lessons, 6 exercise banks and
   6 handcrafted sheets (55 lessons total in 9 units).
 - `fr→en`: all 55 handcrafted lesson sheets complete; pair finished.
+- `fr→kr`: Pack A done — legacy 53 lessons structured in 7 units with 53 exercise banks;
+  malformed BBCode fixed in six legacy texts. Next: add a beginner unit and handcraft sheets.
 
 ### Phase 2 — Add new source-language pairs
 

@@ -1,0 +1,531 @@
+{
+	"schema": 1,
+	"src": "fr",
+	"dst": "kr",
+	"units": [
+		{
+			"id": "u1_alphabet_et_ecriture",
+			"title": "Alphabet et écriture",
+			"description": "Hangul, consonnes, voyelles, combinaisons et niveaux TOPIK.",
+			"lessons": [
+				{
+					"id": "l_kr_hangul_consonnes",
+					"title": "Les consonnes du Hangul",
+					"course": "Alphabet_et_Ecriture/Hangul/Consonnes.txt",
+					"exercises": "Alphabet_et_Ecriture/Hangul/Consonnes.json",
+					"prerequisites": []
+				},
+				{
+					"id": "l_kr_hangul_voyelles",
+					"title": "Les voyelles du Hangul",
+					"course": "Alphabet_et_Ecriture/Hangul/Voyelles.txt",
+					"exercises": "Alphabet_et_Ecriture/Hangul/Voyelles.json",
+					"prerequisites": [
+						"l_kr_hangul_consonnes"
+					]
+				},
+				{
+					"id": "l_kr_hangul_combinaisons",
+					"title": "Les combinaisons du Hangul",
+					"course": "Alphabet_et_Ecriture/Hangul/Combinaisons.txt",
+					"exercises": "Alphabet_et_Ecriture/Hangul/Combinaisons.json",
+					"prerequisites": [
+						"l_kr_hangul_voyelles"
+					]
+				},
+				{
+					"id": "l_kr_hangul_regles_ecriture",
+					"title": "Les règles d'écriture du Hangul",
+					"course": "Alphabet_et_Ecriture/Hangul/Regles_d_ecriture.txt",
+					"exercises": "Alphabet_et_Ecriture/Hangul/Regles_d_ecriture.json",
+					"prerequisites": [
+						"l_kr_hangul_combinaisons"
+					]
+				},
+				{
+					"id": "l_kr_topik_i",
+					"title": "Niveau TOPIK I",
+					"course": "Alphabet_et_Ecriture/Niveaux/TOPIK_I.txt",
+					"exercises": "Alphabet_et_Ecriture/Niveaux/TOPIK_I.json",
+					"prerequisites": [
+						"l_kr_hangul_regles_ecriture"
+					]
+				},
+				{
+					"id": "l_kr_topik_ii",
+					"title": "Niveau TOPIK II",
+					"course": "Alphabet_et_Ecriture/Niveaux/TOPIK_II.txt",
+					"exercises": "Alphabet_et_Ecriture/Niveaux/TOPIK_II.json",
+					"prerequisites": [
+						"l_kr_topik_i"
+					]
+				}
+			]
+		},
+		{
+			"id": "u2_prononciation",
+			"title": "Prononciation",
+			"description": "Sons de base et règles phonologiques.",
+			"lessons": [
+				{
+					"id": "l_kr_prononciation_consonnes",
+					"title": "Les consonnes de base",
+					"course": "Prononciation/Sons_de_Base/Consonnes.txt",
+					"exercises": "Prononciation/Sons_de_Base/Consonnes.json",
+					"prerequisites": [
+						"l_kr_topik_ii"
+					]
+				},
+				{
+					"id": "l_kr_prononciation_voyelles",
+					"title": "Les voyelles de base",
+					"course": "Prononciation/Sons_de_Base/Voyelles.txt",
+					"exercises": "Prononciation/Sons_de_Base/Voyelles.json",
+					"prerequisites": [
+						"l_kr_prononciation_consonnes"
+					]
+				},
+				{
+					"id": "l_kr_assimilation",
+					"title": "L'assimilation",
+					"course": "Prononciation/Regles_Phonologiques/Assimilation.txt",
+					"exercises": "Prononciation/Regles_Phonologiques/Assimilation.json",
+					"prerequisites": [
+						"l_kr_prononciation_voyelles"
+					]
+				},
+				{
+					"id": "l_kr_palatalisation",
+					"title": "La palatalisation",
+					"course": "Prononciation/Regles_Phonologiques/Palatalization.txt",
+					"exercises": "Prononciation/Regles_Phonologiques/Palatalization.json",
+					"prerequisites": [
+						"l_kr_assimilation"
+					]
+				},
+				{
+					"id": "l_kr_sons_difficiles",
+					"title": "Les sons difficiles",
+					"course": "Prononciation/Regles_Phonologiques/Sons_Difficiles.txt",
+					"exercises": "Prononciation/Regles_Phonologiques/Sons_Difficiles.json",
+					"prerequisites": [
+						"l_kr_palatalisation"
+					]
+				}
+			]
+		},
+		{
+			"id": "u3_grammaire_bases",
+			"title": "Grammaire — les bases",
+			"description": "Particules, ordre des mots, phrases simples et questions.",
+			"lessons": [
+				{
+					"id": "l_kr_particule_sujet",
+					"title": "La particule de sujet 이/가",
+					"course": "Grammaire/Particules/Sujet_i_ga.txt",
+					"exercises": "Grammaire/Particules/Sujet_i_ga.json",
+					"prerequisites": [
+						"l_kr_sons_difficiles"
+					]
+				},
+				{
+					"id": "l_kr_particule_theme",
+					"title": "La particule de thème 은/는",
+					"course": "Grammaire/Particules/Theme_eun_neun.txt",
+					"exercises": "Grammaire/Particules/Theme_eun_neun.json",
+					"prerequisites": [
+						"l_kr_particule_sujet"
+					]
+				},
+				{
+					"id": "l_kr_particule_objet",
+					"title": "La particule d'objet 을/를",
+					"course": "Grammaire/Particules/Objet_eul_reul.txt",
+					"exercises": "Grammaire/Particules/Objet_eul_reul.json",
+					"prerequisites": [
+						"l_kr_particule_theme"
+					]
+				},
+				{
+					"id": "l_kr_particule_lieu",
+					"title": "La particule de lieu 에/에서",
+					"course": "Grammaire/Particules/Lieu_e_eseo.txt",
+					"exercises": "Grammaire/Particules/Lieu_e_eseo.json",
+					"prerequisites": [
+						"l_kr_particule_objet"
+					]
+				},
+				{
+					"id": "l_kr_ordre_des_mots",
+					"title": "L'ordre des mots",
+					"course": "Grammaire/Structure_de_Base/Ordre_des_Mots.txt",
+					"exercises": "Grammaire/Structure_de_Base/Ordre_des_Mots.json",
+					"prerequisites": [
+						"l_kr_particule_lieu"
+					]
+				},
+				{
+					"id": "l_kr_phrases_simples",
+					"title": "Les phrases simples",
+					"course": "Grammaire/Structure_de_Base/Phrases_Simples.txt",
+					"exercises": "Grammaire/Structure_de_Base/Phrases_Simples.json",
+					"prerequisites": [
+						"l_kr_ordre_des_mots"
+					]
+				},
+				{
+					"id": "l_kr_questions",
+					"title": "Les questions",
+					"course": "Grammaire/Structure_de_Base/Questions.txt",
+					"exercises": "Grammaire/Structure_de_Base/Questions.json",
+					"prerequisites": [
+						"l_kr_phrases_simples"
+					]
+				}
+			]
+		},
+		{
+			"id": "u4_grammaire_avancee",
+			"title": "Grammaire avancée",
+			"description": "Comparaisons, causatives, passives, conditionnelles et temps.",
+			"lessons": [
+				{
+					"id": "l_kr_comparaisons",
+					"title": "Les comparaisons",
+					"course": "Grammaire/Structures_Avancees/Comparaisons.txt",
+					"exercises": "Grammaire/Structures_Avancees/Comparaisons.json",
+					"prerequisites": [
+						"l_kr_questions"
+					]
+				},
+				{
+					"id": "l_kr_causatives",
+					"title": "Les constructions causatives",
+					"course": "Grammaire/Structures_Avancees/Constructions_Causatives.txt",
+					"exercises": "Grammaire/Structures_Avancees/Constructions_Causatives.json",
+					"prerequisites": [
+						"l_kr_comparaisons"
+					]
+				},
+				{
+					"id": "l_kr_passives",
+					"title": "Les constructions passives",
+					"course": "Grammaire/Structures_Avancees/Constructions_Passives.txt",
+					"exercises": "Grammaire/Structures_Avancees/Constructions_Passives.json",
+					"prerequisites": [
+						"l_kr_causatives"
+					]
+				},
+				{
+					"id": "l_kr_conditionnelles",
+					"title": "Les phrases conditionnelles",
+					"course": "Grammaire/Structures_Avancees/Phrases_Conditionnelles.txt",
+					"exercises": "Grammaire/Structures_Avancees/Phrases_Conditionnelles.json",
+					"prerequisites": [
+						"l_kr_passives"
+					]
+				},
+				{
+					"id": "l_kr_aspect_progressif",
+					"title": "L'aspect progressif",
+					"course": "Grammaire/Temps_et_Aspect/Aspect_Progressif.txt",
+					"exercises": "Grammaire/Temps_et_Aspect/Aspect_Progressif.json",
+					"prerequisites": [
+						"l_kr_conditionnelles"
+					]
+				},
+				{
+					"id": "l_kr_present",
+					"title": "Le présent",
+					"course": "Grammaire/Temps_et_Aspect/Present.txt",
+					"exercises": "Grammaire/Temps_et_Aspect/Present.json",
+					"prerequisites": [
+						"l_kr_aspect_progressif"
+					]
+				},
+				{
+					"id": "l_kr_passe",
+					"title": "Le passé",
+					"course": "Grammaire/Temps_et_Aspect/Passe.txt",
+					"exercises": "Grammaire/Temps_et_Aspect/Passe.json",
+					"prerequisites": [
+						"l_kr_present"
+					]
+				},
+				{
+					"id": "l_kr_futur",
+					"title": "Le futur",
+					"course": "Grammaire/Temps_et_Aspect/Futur.txt",
+					"exercises": "Grammaire/Temps_et_Aspect/Futur.json",
+					"prerequisites": [
+						"l_kr_passe"
+					]
+				}
+			]
+		},
+		{
+			"id": "u5_parties_du_discours",
+			"title": "Parties du discours",
+			"description": "Adjectifs, adverbes, noms, numéraux, pronoms et verbes.",
+			"lessons": [
+				{
+					"id": "l_kr_adjectifs",
+					"title": "Les adjectifs",
+					"course": "Parties_du_Discours/Adjectifs.txt",
+					"exercises": "Parties_du_Discours/Adjectifs.json",
+					"prerequisites": [
+						"l_kr_futur"
+					]
+				},
+				{
+					"id": "l_kr_adverbes",
+					"title": "Les adverbes",
+					"course": "Parties_du_Discours/Adverbes.txt",
+					"exercises": "Parties_du_Discours/Adverbes.json",
+					"prerequisites": [
+						"l_kr_adjectifs"
+					]
+				},
+				{
+					"id": "l_kr_noms",
+					"title": "Les noms",
+					"course": "Parties_du_Discours/Noms.txt",
+					"exercises": "Parties_du_Discours/Noms.json",
+					"prerequisites": [
+						"l_kr_adverbes"
+					]
+				},
+				{
+					"id": "l_kr_numeraux",
+					"title": "Les numéraux",
+					"course": "Parties_du_Discours/Numeraux.txt",
+					"exercises": "Parties_du_Discours/Numeraux.json",
+					"prerequisites": [
+						"l_kr_noms"
+					]
+				},
+				{
+					"id": "l_kr_pronoms",
+					"title": "Les pronoms",
+					"course": "Parties_du_Discours/Pronoms.txt",
+					"exercises": "Parties_du_Discours/Pronoms.json",
+					"prerequisites": [
+						"l_kr_numeraux"
+					]
+				},
+				{
+					"id": "l_kr_verbes",
+					"title": "Les verbes",
+					"course": "Parties_du_Discours/Verbes.txt",
+					"exercises": "Parties_du_Discours/Verbes.json",
+					"prerequisites": [
+						"l_kr_pronoms"
+					]
+				}
+			]
+		},
+		{
+			"id": "u6_verbes_et_temps",
+			"title": "Verbes et temps",
+			"description": "Conjugaisons, modalités, politesse et structures spéciales.",
+			"lessons": [
+				{
+					"id": "l_kr_verbes_reguliers",
+					"title": "Les verbes réguliers",
+					"course": "Verbes_et_Temps/Conjugaisons/Verbes_Reguliers.txt",
+					"exercises": "Verbes_et_Temps/Conjugaisons/Verbes_Reguliers.json",
+					"prerequisites": [
+						"l_kr_verbes"
+					]
+				},
+				{
+					"id": "l_kr_verbes_irreguliers",
+					"title": "Les verbes irréguliers",
+					"course": "Verbes_et_Temps/Conjugaisons/Verbes_Irreguliers.txt",
+					"exercises": "Verbes_et_Temps/Conjugaisons/Verbes_Irreguliers.json",
+					"prerequisites": [
+						"l_kr_verbes_reguliers"
+					]
+				},
+				{
+					"id": "l_kr_adjectifs_verbaux",
+					"title": "Les adjectifs verbaux",
+					"course": "Verbes_et_Temps/Conjugaisons/Adjectifs_Verbaux.txt",
+					"exercises": "Verbes_et_Temps/Conjugaisons/Adjectifs_Verbaux.json",
+					"prerequisites": [
+						"l_kr_verbes_irreguliers"
+					]
+				},
+				{
+					"id": "l_kr_capacite",
+					"title": "La capacité (을/ㄹ 수 있다)",
+					"course": "Verbes_et_Temps/Modalites/Capacite_su_issda.txt",
+					"exercises": "Verbes_et_Temps/Modalites/Capacite_su_issda.json",
+					"prerequisites": [
+						"l_kr_adjectifs_verbaux"
+					]
+				},
+				{
+					"id": "l_kr_necessite",
+					"title": "La nécessité (야 되다)",
+					"course": "Verbes_et_Temps/Modalites/Necessite_ya_doeda.txt",
+					"exercises": "Verbes_et_Temps/Modalites/Necessite_ya_doeda.json",
+					"prerequisites": [
+						"l_kr_capacite"
+					]
+				},
+				{
+					"id": "l_kr_permission",
+					"title": "La permission (도 되다)",
+					"course": "Verbes_et_Temps/Modalites/Permission_do_doeda.txt",
+					"exercises": "Verbes_et_Temps/Modalites/Permission_do_doeda.json",
+					"prerequisites": [
+						"l_kr_necessite"
+					]
+				},
+				{
+					"id": "l_kr_possibilite",
+					"title": "La possibilité (으/ㄹ 수 있다)",
+					"course": "Verbes_et_Temps/Modalites/Possibilite_r_su_issda.txt",
+					"exercises": "Verbes_et_Temps/Modalites/Possibilite_r_su_issda.json",
+					"prerequisites": [
+						"l_kr_permission"
+					]
+				},
+				{
+					"id": "l_kr_forme_familiere",
+					"title": "La forme familière 아요/어요",
+					"course": "Verbes_et_Temps/Niveaux_de_Politesse/Forme_Familiere_ayo_eoyo.txt",
+					"exercises": "Verbes_et_Temps/Niveaux_de_Politesse/Forme_Familiere_ayo_eoyo.json",
+					"prerequisites": [
+						"l_kr_possibilite"
+					]
+				},
+				{
+					"id": "l_kr_forme_honorifique",
+					"title": "La forme honorifique",
+					"course": "Verbes_et_Temps/Niveaux_de_Politesse/Forme_Honorifique.txt",
+					"exercises": "Verbes_et_Temps/Niveaux_de_Politesse/Forme_Honorifique.json",
+					"prerequisites": [
+						"l_kr_forme_familiere"
+					]
+				},
+				{
+					"id": "l_kr_forme_intime",
+					"title": "La forme intime 아/어",
+					"course": "Verbes_et_Temps/Niveaux_de_Politesse/Forme_Intime_a_eo.txt",
+					"exercises": "Verbes_et_Temps/Niveaux_de_Politesse/Forme_Intime_a_eo.json",
+					"prerequisites": [
+						"l_kr_forme_honorifique"
+					]
+				},
+				{
+					"id": "l_kr_forme_polie",
+					"title": "La forme polie ㅂ니다/습니다",
+					"course": "Verbes_et_Temps/Niveaux_de_Politesse/Forme_Polie_bnida_seubnida.txt",
+					"exercises": "Verbes_et_Temps/Niveaux_de_Politesse/Forme_Polie_bnida_seubnida.json",
+					"prerequisites": [
+						"l_kr_forme_intime"
+					]
+				},
+				{
+					"id": "l_kr_constructions_go",
+					"title": "Les constructions en -고",
+					"course": "Verbes_et_Temps/Structures_Speciales/Constructions_en_go.txt",
+					"exercises": "Verbes_et_Temps/Structures_Speciales/Constructions_en_go.json",
+					"prerequisites": [
+						"l_kr_forme_polie"
+					]
+				},
+				{
+					"id": "l_kr_constructions_seo",
+					"title": "Les constructions en -서",
+					"course": "Verbes_et_Temps/Structures_Speciales/Constructions_en_seo.txt",
+					"exercises": "Verbes_et_Temps/Structures_Speciales/Constructions_en_seo.json",
+					"prerequisites": [
+						"l_kr_constructions_go"
+					]
+				},
+				{
+					"id": "l_kr_verbes_composes",
+					"title": "Les verbes composés",
+					"course": "Verbes_et_Temps/Structures_Speciales/Verbes_Composes.txt",
+					"exercises": "Verbes_et_Temps/Structures_Speciales/Verbes_Composes.json",
+					"prerequisites": [
+						"l_kr_constructions_seo"
+					]
+				}
+			]
+		},
+		{
+			"id": "u7_expressions_et_culture",
+			"title": "Expressions et culture",
+			"description": "Culture coréenne, expressions courantes, onomatopées et proverbes.",
+			"lessons": [
+				{
+					"id": "l_kr_culture_etiquette",
+					"title": "L'étiquette coréenne",
+					"course": "Culture/etiquette.txt",
+					"exercises": "Culture/etiquette.json",
+					"prerequisites": [
+						"l_kr_verbes_composes"
+					]
+				},
+				{
+					"id": "l_kr_culture_fetes",
+					"title": "Les fêtes traditionnelles",
+					"course": "Culture/Fetes_Traditionnelles.txt",
+					"exercises": "Culture/Fetes_Traditionnelles.json",
+					"prerequisites": [
+						"l_kr_culture_etiquette"
+					]
+				},
+				{
+					"id": "l_kr_culture_histoire",
+					"title": "Histoire de la langue coréenne",
+					"course": "Culture/Histoire_de_la_Langue.txt",
+					"exercises": "Culture/Histoire_de_la_Langue.json",
+					"prerequisites": [
+						"l_kr_culture_fetes"
+					]
+				},
+				{
+					"id": "l_kr_culture_kpop",
+					"title": "K-Pop et culture moderne",
+					"course": "Culture/K-Pop_et_Culture_Moderne.txt",
+					"exercises": "Culture/K-Pop_et_Culture_Moderne.json",
+					"prerequisites": [
+						"l_kr_culture_histoire"
+					]
+				},
+				{
+					"id": "l_kr_expressions_courantes",
+					"title": "Les expressions courantes",
+					"course": "Expressions_Idiomatiques/Expressions_Courantes.txt",
+					"exercises": "Expressions_Idiomatiques/Expressions_Courantes.json",
+					"prerequisites": [
+						"l_kr_culture_kpop"
+					]
+				},
+				{
+					"id": "l_kr_onomatopees",
+					"title": "Les onomatopées",
+					"course": "Expressions_Idiomatiques/Onomatopees.txt",
+					"exercises": "Expressions_Idiomatiques/Onomatopees.json",
+					"prerequisites": [
+						"l_kr_expressions_courantes"
+					]
+				},
+				{
+					"id": "l_kr_proverbes",
+					"title": "Les proverbes coréens",
+					"course": "Expressions_Idiomatiques/Proverbes.txt",
+					"exercises": "Expressions_Idiomatiques/Proverbes.json",
+					"prerequisites": [
+						"l_kr_onomatopees"
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,78 @@
+{
+	"schema": 1,
+	"lesson": "l_kr_proverbes",
+	"src": "fr",
+	"dst": "kr",
+	"title": "Les proverbes coréens — exercices",
+	"subtopics": [
+		{
+			"id": "l_kr_proverbes_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_kr_proverbes_ex_01",
+					"type": "typing",
+					"prompt": "Les paroles qui partent doivent être belles pour que celles qui reviennent soient belles",
+					"answer": [
+						"가는 말이 고와야 오는 말이 곱다"
+					],
+					"explanation": "Traduire en coréen."
+				},
+				{
+					"id": "l_kr_proverbes_ex_02",
+					"type": "typing",
+					"prompt": "Si l'on parle de quelqu'un, même un tigre arrive",
+					"answer": [
+						"호랑이도 제 말을 하면 온다"
+					],
+					"explanation": "Traduire en coréen."
+				},
+				{
+					"id": "l_kr_proverbes_ex_03",
+					"type": "typing",
+					"prompt": "La connaissance est le pouvoir",
+					"answer": [
+						"아는 것이 힘이다"
+					],
+					"explanation": "Traduire en coréen."
+				},
+				{
+					"id": "l_kr_proverbes_ex_04",
+					"type": "typing",
+					"prompt": "Le nombril est plus grand que le ventre",
+					"answer": [
+						"배보다 배꼽이 더 크다"
+					],
+					"explanation": "Traduire en coréen."
+				},
+				{
+					"id": "l_kr_proverbes_ex_05",
+					"type": "typing",
+					"prompt": "Un chien qui poursuivait un poulet regarde le toit",
+					"answer": [
+						"닭 쫓던 개 지붕 쳐다본다"
+					],
+					"explanation": "Traduire en coréen."
+				},
+				{
+					"id": "l_kr_proverbes_ex_06",
+					"type": "typing",
+					"prompt": "Même la vue des Monts Geumgang est meilleure après avoir mangé",
+					"answer": [
+						"금강산도 식후경"
+					],
+					"explanation": "Traduire en coréen."
+				},
+				{
+					"id": "l_kr_proverbes_ex_07",
+					"type": "typing",
+					"prompt": "proverbe",
+					"answer": [
+						"속담"
+					],
+					"explanation": "Traduire en coréen."
+				}
+			]
+		}
+	]
+}
