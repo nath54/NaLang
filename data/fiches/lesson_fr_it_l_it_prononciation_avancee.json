@@ -1,0 +1,456 @@
+{
+	"schema": 2,
+	"id": "l_it_prononciation_avancee",
+	"name": {
+		"fr": "Prononciation — voyelles, rythme et variations",
+		"it": "Pronuncia — vocali, ritmo e variazioni"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_prononciation_avancee",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_prononciation_avancee_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bien (e ouvert)"
+			],
+			"it": [
+				"bene"
+			]
+		},
+		"l_it_prononciation_avancee_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"soir (e fermé)"
+			],
+			"it": [
+				"sera"
+			]
+		},
+		"l_it_prononciation_avancee_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"café (è ouvert)"
+			],
+			"it": [
+				"caffè"
+			]
+		},
+		"l_it_prononciation_avancee_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pourquoi (é fermé)"
+			],
+			"it": [
+				"perché"
+			]
+		},
+		"l_it_prononciation_avancee_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"soleil (o fermé)"
+			],
+			"it": [
+				"sole"
+			]
+		},
+		"l_it_prononciation_avancee_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chose (o ouvert)"
+			],
+			"it": [
+				"cosa"
+			]
+		},
+		"l_it_prononciation_avancee_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bon (o ouvert)"
+			],
+			"it": [
+				"buono"
+			]
+		},
+		"l_it_prononciation_avancee_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"doucement (diphtongue)"
+			],
+			"it": [
+				"piano"
+			]
+		},
+		"l_it_prononciation_avancee_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"hier"
+			],
+			"it": [
+				"ieri"
+			]
+		},
+		"l_it_prononciation_avancee_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fleur"
+			],
+			"it": [
+				"fiore"
+			]
+		},
+		"l_it_prononciation_avancee_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fleuve"
+			],
+			"it": [
+				"fiume"
+			]
+		},
+		"l_it_prononciation_avancee_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"école"
+			],
+			"it": [
+				"scuola"
+			]
+		},
+		"l_it_prononciation_avancee_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"plus"
+			],
+			"it": [
+				"più"
+			]
+		},
+		"l_it_prononciation_avancee_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pays (hiatus)"
+			],
+			"it": [
+				"paese"
+			]
+		},
+		"l_it_prononciation_avancee_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aérien (hiatus)"
+			],
+			"it": [
+				"aereo"
+			]
+		},
+		"l_it_prononciation_avancee_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"parler (accent avant-dernière)"
+			],
+			"it": [
+				"parlare"
+			]
+		},
+		"l_it_prononciation_avancee_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"journal"
+			],
+			"it": [
+				"giornale"
+			]
+		},
+		"l_it_prononciation_avancee_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"étudiant"
+			],
+			"it": [
+				"studente"
+			]
+		},
+		"l_it_prononciation_avancee_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ville (accent final)"
+			],
+			"it": [
+				"città"
+			]
+		},
+		"l_it_prononciation_avancee_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"téléphone (accent 3e syllabe)"
+			],
+			"it": [
+				"telefono"
+			]
+		},
+		"l_it_prononciation_avancee_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"médecin"
+			],
+			"it": [
+				"medico"
+			]
+		},
+		"l_it_prononciation_avancee_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"musique"
+			],
+			"it": [
+				"musica"
+			]
+		},
+		"l_it_prononciation_avancee_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"table"
+			],
+			"it": [
+				"tavolo"
+			]
+		},
+		"l_it_prononciation_avancee_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dimanche"
+			],
+			"it": [
+				"domenica"
+			]
+		},
+		"l_it_prononciation_avancee_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vingt-trois"
+			],
+			"it": [
+				"ventitré"
+			]
+		},
+		"l_it_prononciation_avancee_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trente-trois"
+			],
+			"it": [
+				"trentatré"
+			]
+		},
+		"l_it_prononciation_avancee_27": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cent trois"
+			],
+			"it": [
+				"centotré"
+			]
+		},
+		"l_it_prononciation_avancee_28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"balle"
+			],
+			"it": [
+				"palla"
+			]
+		},
+		"l_it_prononciation_avancee_29": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pelle"
+			],
+			"it": [
+				"pala"
+			]
+		},
+		"l_it_prononciation_avancee_30": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sommeil"
+			],
+			"it": [
+				"sonno"
+			]
+		},
+		"l_it_prononciation_avancee_31": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis"
+			],
+			"it": [
+				"sono"
+			]
+		},
+		"l_it_prononciation_avancee_32": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"maison"
+			],
+			"it": [
+				"casa"
+			]
+		},
+		"l_it_prononciation_avancee_33": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"zéro"
+			],
+			"it": [
+				"zero"
+			]
+		},
+		"l_it_prononciation_avancee_34": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pizza"
+			],
+			"it": [
+				"pizza"
+			]
+		},
+		"l_it_prononciation_avancee_35": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"famille"
+			],
+			"it": [
+				"famiglia"
+			]
+		},
+		"l_it_prononciation_avancee_36": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"salle de bain"
+			],
+			"it": [
+				"bagno"
+			]
+		},
+		"l_it_prononciation_avancee_37": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'homme"
+			],
+			"it": [
+				"l'uomo"
+			]
+		},
+		"l_it_prononciation_avancee_38": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'amie"
+			],
+			"it": [
+				"l'amica"
+			]
+		},
+		"l_it_prononciation_avancee_39": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cette année"
+			],
+			"it": [
+				"quest'anno"
+			]
+		},
+		"l_it_prononciation_avancee_40": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il y a"
+			],
+			"it": [
+				"c'è"
+			]
+		}
+	}
+}

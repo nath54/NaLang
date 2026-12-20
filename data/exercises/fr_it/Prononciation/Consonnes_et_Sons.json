@@ -145,6 +145,53 @@
 					"id": "l_it_consonnes_sons_s03_ex04"
 				}
 			]
+		},
+		{
+			"id": "s_z_sc",
+			"title": "Les sons de s, z et sc",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Dans « casa », le s est :",
+					"choices": [
+						"sourd /s/",
+						"sonore /z/",
+						"muet"
+					],
+					"answer": 1,
+					"explanation": "Casa se prononce avec un s sonore /z/.",
+					"id": "l_it_consonnes_sons_s04_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "soleil = ___",
+					"translation": "soleil = sole",
+					"answer": [
+						"sole"
+					],
+					"explanation": "Sole = soleil, avec s sourd.",
+					"id": "l_it_consonnes_sons_s04_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "zéro = ___",
+					"translation": "zéro = zero",
+					"answer": [
+						"zero"
+					],
+					"explanation": "Zero = zéro.",
+					"id": "l_it_consonnes_sons_s04_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : escalier",
+					"answer": [
+						"scala"
+					],
+					"explanation": "Scala = escalier, avec sc dur.",
+					"id": "l_it_consonnes_sons_s04_ex04"
+				}
+			]
 		}
 	]
 }

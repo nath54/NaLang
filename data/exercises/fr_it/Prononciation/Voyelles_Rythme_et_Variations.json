@@ -1,0 +1,197 @@
+{
+	"schema": 1,
+	"lesson": "l_it_prononciation_avancee",
+	"src": "fr",
+	"dst": "it",
+	"title": "Prononciation — voyelles, rythme et variations — exercices",
+	"subtopics": [
+		{
+			"id": "voyelles",
+			"title": "Voyelles ouvertes et fermées",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel accent indique généralement une voyelle fermée ?",
+					"choices": [
+						"é",
+						"è",
+						"à"
+					],
+					"answer": 0,
+					"explanation": "L'accent aigu é indique généralement une voyelle fermée.",
+					"id": "l_it_prononciation_avancee_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "chose = ___",
+					"translation": "chose = cosa",
+					"answer": [
+						"cosa"
+					],
+					"explanation": "Cosa = chose, avec o ouvert.",
+					"id": "l_it_prononciation_avancee_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "soir = ___",
+					"translation": "soir = sera",
+					"answer": [
+						"sera"
+					],
+					"explanation": "Sera = soir, avec e fermé.",
+					"id": "l_it_prononciation_avancee_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : café",
+					"answer": [
+						"caffè"
+					],
+					"explanation": "Caffè = café, avec è ouvert.",
+					"id": "l_it_prononciation_avancee_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "diphtongues",
+			"title": "Diphtongues et hiatus",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel mot contient une diphtongue ?",
+					"choices": [
+						"fiore",
+						"paese",
+						"aereo"
+					],
+					"answer": 0,
+					"explanation": "Fiore contient la diphtongue io ; paese et aereo sont des hiatus.",
+					"id": "l_it_prononciation_avancee_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "fleur = ___",
+					"translation": "fleur = fiore",
+					"answer": [
+						"fiore"
+					],
+					"explanation": "Fiore = fleur.",
+					"id": "l_it_prononciation_avancee_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "pays = ___",
+					"translation": "pays = paese",
+					"answer": [
+						"paese"
+					],
+					"explanation": "Paese = pays, avec hiatus.",
+					"id": "l_it_prononciation_avancee_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : aérien",
+					"answer": [
+						"aereo"
+					],
+					"explanation": "Aereo = aérien.",
+					"id": "l_it_prononciation_avancee_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "rythme",
+			"title": "Accent tonique et rythme",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel mot a l'accent sur la troisième syllabe en partant de la fin ?",
+					"choices": [
+						"telefono",
+						"parlare",
+						"città"
+					],
+					"answer": 0,
+					"explanation": "Telefono est sdrucciolo : l'accent tombe sur « le ».",
+					"id": "l_it_prononciation_avancee_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "téléphone = ___",
+					"translation": "téléphone = telefono",
+					"answer": [
+						"telefono"
+					],
+					"explanation": "Telefono = téléphone, accent sur la troisième syllabe en partant de la fin.",
+					"id": "l_it_prononciation_avancee_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "table = ___",
+					"translation": "table = tavolo",
+					"answer": [
+						"tavolo"
+					],
+					"explanation": "Tavolo = table, accent sur la troisième syllabe en partant de la fin.",
+					"id": "l_it_prononciation_avancee_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : dimanche",
+					"answer": [
+						"domenica"
+					],
+					"explanation": "Domenica = dimanche.",
+					"id": "l_it_prononciation_avancee_s03_ex04"
+				}
+			]
+		},
+		{
+			"id": "sons_elision",
+			"title": "Sons, longueur et élision",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Dans « sole », le s est :",
+					"choices": [
+						"sourd /s/",
+						"sonore /z/",
+						"muet"
+					],
+					"answer": 0,
+					"explanation": "Sole se prononce avec un s sourd.",
+					"id": "l_it_prononciation_avancee_s04_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "balle = ___",
+					"translation": "balle = palla",
+					"answer": [
+						"palla"
+					],
+					"explanation": "Palla = balle, avec consonne double longue.",
+					"id": "l_it_prononciation_avancee_s04_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "cette année = ___",
+					"translation": "cette année = quest'anno",
+					"answer": [
+						"quest'anno"
+					],
+					"explanation": "Quest'anno = cette année, avec élision.",
+					"id": "l_it_prononciation_avancee_s04_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : l'homme",
+					"answer": [
+						"l'uomo"
+					],
+					"explanation": "L'uomo = l'homme, avec élision.",
+					"id": "l_it_prononciation_avancee_s04_ex04"
+				}
+			]
+		}
+	]
+}

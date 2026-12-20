@@ -145,6 +145,53 @@
 					"id": "l_it_accent_tonique_s03_ex04"
 				}
 			]
+		},
+		{
+			"id": "nombres_tre",
+			"title": "Accent des nombres en -tré",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment écrit-on 23 ?",
+					"choices": [
+						"ventitré",
+						"ventitre",
+						"ventitrè"
+					],
+					"answer": 0,
+					"explanation": "Ventitré prend un accent aigu final.",
+					"id": "l_it_accent_tonique_s04_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "33 = ___",
+					"translation": "33 = trentatré",
+					"answer": [
+						"trentatré"
+					],
+					"explanation": "Trentatré = 33.",
+					"id": "l_it_accent_tonique_s04_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "103 = ___",
+					"translation": "103 = centotré",
+					"answer": [
+						"centotré"
+					],
+					"explanation": "Centotré = 103.",
+					"id": "l_it_accent_tonique_s04_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : 43",
+					"answer": [
+						"quarantatré"
+					],
+					"explanation": "Quarantatré = 43.",
+					"id": "l_it_accent_tonique_s04_ex04"
+				}
+			]
 		}
 	]
 }

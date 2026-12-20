@@ -25,13 +25,13 @@ pairs:
 | `fr→cn` | 67 | 8 units / 67 lessons | 67 lessons | 67 handcrafted | Complete |
 | `fr→jp` | 69 | 8 units / 69 lessons | 69 lessons | 69 handcrafted | Complete |
 | `de→fr` | 42 | 7 units / 42 lessons | 42 lessons | 42 handcrafted | In progress |
-| `fr→it` | 84 | 14 units / 84 lessons | 84 lessons | 84 handcrafted | Complete |
+| `fr→it` | 85 | 14 units / 85 lessons | 85 lessons | 85 handcrafted | Complete |
 
 `fr→es` (46 lessons), `fr→en` (55 lessons) and `fr→kr` (59 lessons) are now complete
 with beginner units, curricula, exercise banks and handcrafted sheets. `fr→cn` (67 lessons) is now complete with a beginner unit, curricula, exercise banks and
 handcrafted sheets. `fr→jp` (69 lessons) is now complete with a beginner unit, curricula, exercise banks and
 handcrafted sheets. All seven legacy course pairs now have complete curricula, exercise
-banks and lesson sheets. A handcrafted `de→fr` path is in progress with 42 lessons (beginner, grammar, verbs/tenses, pronouns/comparisons, everyday-life, advanced-grammar and compound-tenses/reported-speech units); more units will be added in later packs. The handcrafted `fr→it` path is complete with 84 lessons across 14 units and 6 bilingual dialogues, covering foundations, grammar, vocabulary, culture, practical situations, and revisions.
+banks and lesson sheets. A handcrafted `de→fr` path is in progress with 42 lessons (beginner, grammar, verbs/tenses, pronouns/comparisons, everyday-life, advanced-grammar and compound-tenses/reported-speech units); more units will be added in later packs. The handcrafted `fr→it` path is complete with 85 lessons across 14 units and 6 bilingual dialogues, covering foundations, grammar, pronunciation, vocabulary, culture, practical situations, and revisions.
 
 `ru` data has been removed from the source content.
 
@@ -203,6 +203,9 @@ Progress:
   banks and 6 handcrafted lesson sheets (78 lessons total).
 - `fr→it`: Pack C12 done — handcrafted `u13_revisions` added with 6 lessons, 6 exercise
   banks and 6 handcrafted lesson sheets (84 lessons total); 6 bilingual dialogues added.
+- `fr→it`: pronunciation refinement — enriched alphabet, consonant and accent lessons,
+  added the `-tré` compound-number rule and an advanced pronunciation lesson
+  (85 lessons total).
 
 ### Phase 2 — Add new source-language pairs
 

@@ -75,6 +75,7 @@ See `docs/dev/CONTENT_GUIDE.md` for the detailed content inventory and expansion
   - [x] `fr→it` culture and situations unit: études/formalités, régions, cuisine, art/musique/cinéma, fêtes et Italie contemporaine (78 total).
   - [x] `fr→it` revision unit: 6 leçons de révision transversales (84 total).
   - [x] `fr→it` bilingual dialogues: 6 dialogues pratiques (restaurant, gare, médecin, logement, entretien, achats).
+  - [x] `fr→it` pronunciation refinement: voyelles ouvertes/fermées, diphtongues, accent tonique, variations régionales, règle des nombres en `-tré` et leçon de prononciation avancée (85 total).
 
 ### 4. Statistics follow-ups — P2
 

@@ -147,6 +147,53 @@
 					"explanation": "nonno = grand-père."
 				}
 			]
+		},
+		{
+			"id": "voyelles_diphtongues",
+			"title": "Voyelles et diphtongues",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle voyelle italienne reste stable dans sa prononciation ?",
+					"choices": [
+						"a",
+						"e",
+						"o"
+					],
+					"answer": 0,
+					"explanation": "Le a est stable ; e et o peuvent être ouverts ou fermés.",
+					"id": "l_it_debutant_alphabet_s04_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "fleur = ___",
+					"translation": "fleur = fiore",
+					"answer": [
+						"fiore"
+					],
+					"explanation": "Fiore = fleur.",
+					"id": "l_it_debutant_alphabet_s04_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "hier = ___",
+					"translation": "hier = ieri",
+					"answer": [
+						"ieri"
+					],
+					"explanation": "Ieri = hier.",
+					"id": "l_it_debutant_alphabet_s04_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : doucement",
+					"answer": [
+						"piano"
+					],
+					"explanation": "Piano = doucement.",
+					"id": "l_it_debutant_alphabet_s04_ex04"
+				}
+			]
 		}
 	]
 }

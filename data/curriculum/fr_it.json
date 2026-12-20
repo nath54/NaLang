@@ -473,7 +473,7 @@
 		{
 			"id": "u7_prononciation_culture",
 			"title": "Prononciation, expressions et culture",
-			"description": "Accent et orthographe, consonnes et sons, faux amis, expressions idiomatiques, registres et culture italienne.",
+			"description": "Accent, consonnes et sons, voyelles et rythme, faux amis, expressions idiomatiques, registres et culture italienne.",
 			"lessons": [
 				{
 					"id": "l_it_accent_tonique",
@@ -496,12 +496,22 @@
 					"sheet": "lesson_fr_it_l_it_consonnes_sons.json"
 				},
 				{
+					"id": "l_it_prononciation_avancee",
+					"title": "Prononciation — voyelles, rythme et variations",
+					"course": "Prononciation/Voyelles_Rythme_et_Variations.txt",
+					"exercises": "Prononciation/Voyelles_Rythme_et_Variations.json",
+					"prerequisites": [
+						"l_it_consonnes_sons"
+					],
+					"sheet": "lesson_fr_it_l_it_prononciation_avancee.json"
+				},
+				{
 					"id": "l_it_faux_amis",
 					"title": "Les faux amis",
 					"course": "Vocabulaire/Faux_Amis.txt",
 					"exercises": "Vocabulaire/Faux_Amis.json",
 					"prerequisites": [
-						"l_it_consonnes_sons"
+						"l_it_prononciation_avancee"
 					],
 					"sheet": "lesson_fr_it_l_it_faux_amis.json"
 				},

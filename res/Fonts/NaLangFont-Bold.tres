@@ -1,8 +1,9 @@
-[gd_resource type="FontVariation" load_steps=3 format=3]
+[gd_resource type="FontVariation" load_steps=4 format=3]
 
 [ext_resource type="FontFile" path="res://res/Merriweather/Merriweather-Bold.ttf" id="1_merri"]
 [ext_resource type="FontFile" path="res://res/Fonts/NotoSansCJK-Regular.ttc" id="2_noto"]
+[ext_resource type="FontFile" path="res://res/Fonts/NotoSans-Regular.ttf" id="3_notosans"]
 
 [resource]
 base_font = ExtResource("1_merri")
-fallbacks = Array[Font]([ExtResource("2_noto")])
+fallbacks = Array[Font]([ExtResource("2_noto"), ExtResource("3_notosans")])

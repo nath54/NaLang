@@ -84,6 +84,7 @@ func _ready() -> void:
 	_run("quiz result display", _test_quiz_result)
 	_run("settings lib", _test_settings_lib)
 	_run("theme variations", _test_theme_variations)
+	_run("font fallbacks", _test_font_fallbacks)
 	_run("backup export/import", _test_backup_lib)
 	_run("settings page", _test_settings_page)
 	_run("license page", _test_license_page)
@@ -1147,6 +1148,18 @@ const THEME_VARIATIONS: Array[Array] = [
 	["PopupCard", "Panel", "panel"],
 	["SelectionPanel", "PanelContainer", "panel"],
 ]
+
+func _test_font_fallbacks() -> void:
+	var font: Font = load("res://res/Fonts/NaLangFont.tres")
+	_check(font != null, "NaLangFont loads")
+	if font == null:
+		return
+	for character in ["ɲ", "ʎ", "ʃ", "ʒ", "ɛ", "ɔ", "ŋ", "ˈ", "ː", "中", "あ", "한"]:
+		_check(
+			font.has_char(character.unicode_at(0)),
+			"font fallback covers " + character
+		)
+
 
 func _test_theme_variations() -> void:
 	for theme_path in THEME_PATHS:

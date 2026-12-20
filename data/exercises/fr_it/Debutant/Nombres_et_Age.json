@@ -145,6 +145,53 @@
 					"explanation": "Ho quindici anni. = j’ai quinze ans."
 				}
 			]
+		},
+		{
+			"id": "nombres_composes",
+			"title": "Nombres composés",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment écrit-on 23 ?",
+					"choices": [
+						"ventitré",
+						"ventitre",
+						"ventitrè"
+					],
+					"answer": 0,
+					"explanation": "Ventitré prend un accent aigu final.",
+					"id": "l_it_debutant_nombres_s04_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "33 = ___",
+					"translation": "33 = trentatré",
+					"answer": [
+						"trentatré"
+					],
+					"explanation": "Trentatré = 33.",
+					"id": "l_it_debutant_nombres_s04_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "103 = ___",
+					"translation": "103 = centotré",
+					"answer": [
+						"centotré"
+					],
+					"explanation": "Centotré = 103.",
+					"id": "l_it_debutant_nombres_s04_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : J’ai vingt-trois ans.",
+					"answer": [
+						"Ho ventitré anni."
+					],
+					"explanation": "Ho ventitré anni. = J’ai vingt-trois ans.",
+					"id": "l_it_debutant_nombres_s04_ex04"
+				}
+			]
 		}
 	]
 }
