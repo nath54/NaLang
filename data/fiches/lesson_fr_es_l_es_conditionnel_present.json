@@ -1,0 +1,159 @@
+{
+	"schema": 2,
+	"id": "l_es_conditionnel_present",
+	"name": {
+		"fr": "Le conditionnel présent",
+		"es": "El condicional simple"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_conditionnel_present",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_conditionnel_present_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Voudrais-tu venir voir un film avec moi ce soir ?"
+			],
+			"es": [
+				"¿Te gustaría venir a ver una película esta noche conmigo?"
+			]
+		},
+		"l_es_conditionnel_present_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Puis-je avoir un verre d'eau, s'il vous plaît ?"
+			],
+			"es": [
+				"¿Podría darme un vaso de agua, por favor?"
+			]
+		},
+		"l_es_conditionnel_present_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cela me ferait plaisir !"
+			],
+			"es": [
+				"¡Me encantaría que!"
+			]
+		},
+		"l_es_conditionnel_present_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le réfrigérateur est vide, ne serait-il pas temps de le remplir ?"
+			],
+			"es": [
+				"La nevera está vacía, ¿no debería ser hora de rellenarla?"
+			]
+		},
+		"l_es_conditionnel_present_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il pourrait pleuvoir aujourd'hui."
+			],
+			"es": [
+				"Podría llover hoy."
+			]
+		},
+		"l_es_conditionnel_present_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je pensais que tu serais chez toi !"
+			],
+			"es": [
+				"¡Pensé que estarías en casa!"
+			]
+		},
+		"l_es_conditionnel_present_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Albi avait dit qu'elle irait ailleurs."
+			],
+			"es": [
+				"Albi había dicho que iría a otra parte."
+			]
+		},
+		"l_es_conditionnel_present_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je parlerais"
+			],
+			"es": [
+				"hablaría"
+			]
+		},
+		"l_es_conditionnel_present_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu parlerais"
+			],
+			"es": [
+				"hablarías"
+			]
+		},
+		"l_es_conditionnel_present_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous parlerions"
+			],
+			"es": [
+				"hablaríamos"
+			]
+		},
+		"l_es_conditionnel_present_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles parleraient"
+			],
+			"es": [
+				"hablarían"
+			]
+		},
+		"l_es_conditionnel_present_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je mangerais"
+			],
+			"es": [
+				"comería"
+			]
+		},
+		"l_es_conditionnel_present_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je vivrais"
+			],
+			"es": [
+				"viviría"
+			]
+		}
+	}
+}

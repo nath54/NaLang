@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_es_gerondif",
+	"name": {
+		"fr": "Le gérondif",
+		"es": "El gerundio"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_gerondif",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_gerondif_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en parlant"
+			],
+			"es": [
+				"hablando"
+			]
+		},
+		"l_es_gerondif_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en mangeant"
+			],
+			"es": [
+				"comiendo"
+			]
+		},
+		"l_es_gerondif_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en vivant"
+			],
+			"es": [
+				"viviendo"
+			]
+		},
+		"l_es_gerondif_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis en train de lire."
+			],
+			"es": [
+				"Estoy leyendo."
+			]
+		},
+		"l_es_gerondif_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est en train de manger."
+			],
+			"es": [
+				"Ella está comiendo."
+			]
+		},
+		"l_es_gerondif_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous sommes en train d'étudier."
+			],
+			"es": [
+				"Estamos estudiando."
+			]
+		},
+		"l_es_gerondif_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est en train de dormir."
+			],
+			"es": [
+				"Él está durmiendo."
+			]
+		},
+		"l_es_gerondif_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"hablar (gérondif)"
+			],
+			"es": [
+				"hablando"
+			]
+		},
+		"l_es_gerondif_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comer (gérondif)"
+			],
+			"es": [
+				"comiendo"
+			]
+		},
+		"l_es_gerondif_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vivir (gérondif)"
+			],
+			"es": [
+				"viviendo"
+			]
+		},
+		"l_es_gerondif_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"leer (gérondif)"
+			],
+			"es": [
+				"leyendo"
+			]
+		},
+		"l_es_gerondif_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"escribir (gérondif)"
+			],
+			"es": [
+				"escribiendo"
+			]
+		}
+	}
+}

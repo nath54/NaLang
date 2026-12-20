@@ -1,0 +1,51 @@
+{
+	"schema": 1,
+	"lesson": "l_es_subjonctif_futur",
+	"src": "fr",
+	"dst": "es",
+	"title": "Le futur du subjonctif — exercices",
+	"subtopics": [
+		{
+			"id": "l_es_subjonctif_futur_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_es_subjonctif_futur_ex_01",
+					"type": "typing",
+					"prompt": "J’espère qu’elle parlera avec lui demain",
+					"answer": [
+						"Espero que ella hable con él mañana"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_subjonctif_futur_ex_02",
+					"type": "typing",
+					"prompt": "Si tu y étais, tu lui parlerais",
+					"answer": [
+						"Si tú fueras, hablaras con él"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_subjonctif_futur_ex_03",
+					"type": "typing",
+					"prompt": "Je veux qu’ils viennent à la fête",
+					"answer": [
+						"Quiero que ellos vengan a la fiesta"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_subjonctif_futur_ex_04",
+					"type": "typing",
+					"prompt": "Je ne crois pas qu’ils arriveront à temps",
+					"answer": [
+						"No creo que lleguen a tiempo"
+					],
+					"explanation": "Traduire en espagnol."
+				}
+			]
+		}
+	]
+}

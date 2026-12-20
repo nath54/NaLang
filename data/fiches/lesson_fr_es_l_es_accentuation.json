@@ -1,0 +1,192 @@
+{
+	"schema": 2,
+	"id": "l_es_accentuation",
+	"name": {
+		"fr": "L'accentuation espagnole",
+		"es": "La acentuación española"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_accentuation",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_accentuation_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"L'arbre est très grand."
+			],
+			"es": [
+				"El árbol es muy alto."
+			]
+		},
+		"l_es_accentuation_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il étudie les mathématiques tous les jours."
+			],
+			"es": [
+				"Estudia matemáticas todos los días."
+			]
+		},
+		"l_es_accentuation_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Fais-le facilement."
+			],
+			"es": [
+				"Hazlo fácilmente."
+			]
+		},
+		"l_es_accentuation_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il veut bien plus de thé."
+			],
+			"es": [
+				"Él sí quiere más té."
+			]
+		},
+		"l_es_accentuation_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Que veux-tu ?"
+			],
+			"es": [
+				"¿Qué quieres?"
+			]
+		},
+		"l_es_accentuation_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Toi, sois plus aimable."
+			],
+			"es": [
+				"Tú sé más amable."
+			]
+		},
+		"l_es_accentuation_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chanson"
+			],
+			"es": [
+				"canción"
+			]
+		},
+		"l_es_accentuation_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"réunit"
+			],
+			"es": [
+				"reúne"
+			]
+		},
+		"l_es_accentuation_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai perdu"
+			],
+			"es": [
+				"perdí"
+			]
+		},
+		"l_es_accentuation_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bébé"
+			],
+			"es": [
+				"bebé"
+			]
+		},
+		"l_es_accentuation_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"français"
+			],
+			"es": [
+				"francés"
+			]
+		},
+		"l_es_accentuation_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"arbre"
+			],
+			"es": [
+				"árbol"
+			]
+		},
+		"l_es_accentuation_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"prison"
+			],
+			"es": [
+				"cárcel"
+			]
+		},
+		"l_es_accentuation_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"facile"
+			],
+			"es": [
+				"fácil"
+			]
+		},
+		"l_es_accentuation_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"oiseau"
+			],
+			"es": [
+				"pájaro"
+			]
+		},
+		"l_es_accentuation_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rapide"
+			],
+			"es": [
+				"rápido"
+			]
+		}
+	}
+}

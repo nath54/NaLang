@@ -1,0 +1,51 @@
+{
+	"schema": 1,
+	"lesson": "l_es_imparfait",
+	"src": "fr",
+	"dst": "es",
+	"title": "L'imparfait de l'indicatif — exercices",
+	"subtopics": [
+		{
+			"id": "l_es_imparfait_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_es_imparfait_ex_01",
+					"type": "typing",
+					"prompt": "Sara dansait au rythme de la musique",
+					"answer": [
+						"Sara bailaba al ritmo de la música"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_imparfait_ex_02",
+					"type": "typing",
+					"prompt": "Pedro mangeait tout les jours de la Paella",
+					"answer": [
+						"Pedro comía paella todos los días"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_imparfait_ex_03",
+					"type": "typing",
+					"prompt": "Sofia passait ses journées la tête plongée dans ses bouquins",
+					"answer": [
+						"Sofía pasaba los días inmersa en sus libros"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_imparfait_ex_04",
+					"type": "typing",
+					"prompt": "Diego jouait de la flûte quand Maria l'a soudain salué",
+					"answer": [
+						"Diego tocaba la flauta cuando María le saludó de repente"
+					],
+					"explanation": "Traduire en espagnol."
+				}
+			]
+		}
+	]
+}

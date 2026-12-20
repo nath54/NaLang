@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_es_futur_simple",
+	"name": {
+		"fr": "Le futur simple de l'indicatif",
+		"es": "El futuro simple de indicativo"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_futur_simple",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_futur_simple_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je parlerai avec elle demain."
+			],
+			"es": [
+				"Hablaré con ella mañana."
+			]
+		},
+		"l_es_futur_simple_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous irons au parc."
+			],
+			"es": [
+				"Iremos al parque."
+			]
+		},
+		"l_es_futur_simple_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils finiront leur travail."
+			],
+			"es": [
+				"Terminarán su trabajo."
+			]
+		},
+		"l_es_futur_simple_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tu seras content."
+			],
+			"es": [
+				"Estarás contento."
+			]
+		},
+		"l_es_futur_simple_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Demain je mangerai des churros."
+			],
+			"es": [
+				"Mañana comeré churros."
+			]
+		},
+		"l_es_futur_simple_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bianca ne pourra pas finir ses devoirs demain."
+			],
+			"es": [
+				"Bianca no podrá terminar su tarea mañana."
+			]
+		},
+		"l_es_futur_simple_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je parlerai"
+			],
+			"es": [
+				"hablaré"
+			]
+		},
+		"l_es_futur_simple_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu parleras"
+			],
+			"es": [
+				"hablarás"
+			]
+		},
+		"l_es_futur_simple_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle parlera"
+			],
+			"es": [
+				"hablará"
+			]
+		},
+		"l_es_futur_simple_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous parlerons"
+			],
+			"es": [
+				"hablaremos"
+			]
+		},
+		"l_es_futur_simple_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous parlerez (Espagne)"
+			],
+			"es": [
+				"hablaréis"
+			]
+		},
+		"l_es_futur_simple_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles parleront"
+			],
+			"es": [
+				"hablarán"
+			]
+		},
+		"l_es_futur_simple_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je mangerai"
+			],
+			"es": [
+				"comeré"
+			]
+		},
+		"l_es_futur_simple_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je vivrai"
+			],
+			"es": [
+				"viviré"
+			]
+		}
+	}
+}

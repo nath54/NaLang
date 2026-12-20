@@ -1,0 +1,379 @@
+{
+	"schema": 2,
+	"id": "l_es_pronoms_personnels",
+	"name": {
+		"fr": "Les pronoms personnels espagnols",
+		"es": "Los pronombres personales en español"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_pronoms_personnels",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_pronoms_personnels_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je"
+			],
+			"es": [
+				"yo"
+			]
+		},
+		"l_es_pronoms_personnels_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu"
+			],
+			"es": [
+				"tú"
+			]
+		},
+		"l_es_pronoms_personnels_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il"
+			],
+			"es": [
+				"él"
+			]
+		},
+		"l_es_pronoms_personnels_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"elle"
+			],
+			"es": [
+				"ella"
+			]
+		},
+		"l_es_pronoms_personnels_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous (formel)"
+			],
+			"es": [
+				"usted"
+			]
+		},
+		"l_es_pronoms_personnels_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous"
+			],
+			"es": [
+				"nosotros"
+			]
+		},
+		"l_es_pronoms_personnels_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous (pluriel familier, Espagne)"
+			],
+			"es": [
+				"vosotros"
+			]
+		},
+		"l_es_pronoms_personnels_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils"
+			],
+			"es": [
+				"ellos"
+			]
+		},
+		"l_es_pronoms_personnels_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"me (complément direct)"
+			],
+			"es": [
+				"me"
+			]
+		},
+		"l_es_pronoms_personnels_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"te (complément direct)"
+			],
+			"es": [
+				"te"
+			]
+		},
+		"l_es_pronoms_personnels_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le (complément direct masculin)"
+			],
+			"es": [
+				"lo"
+			]
+		},
+		"l_es_pronoms_personnels_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la (complément direct féminin)"
+			],
+			"es": [
+				"la"
+			]
+		},
+		"l_es_pronoms_personnels_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous (complément direct)"
+			],
+			"es": [
+				"nos"
+			]
+		},
+		"l_es_pronoms_personnels_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous (complément direct, Espagne)"
+			],
+			"es": [
+				"os"
+			]
+		},
+		"l_es_pronoms_personnels_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les (complément direct masculin)"
+			],
+			"es": [
+				"los"
+			]
+		},
+		"l_es_pronoms_personnels_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les (complément direct féminin)"
+			],
+			"es": [
+				"las"
+			]
+		},
+		"l_es_pronoms_personnels_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"me (complément indirect)"
+			],
+			"es": [
+				"me"
+			]
+		},
+		"l_es_pronoms_personnels_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"te (complément indirect)"
+			],
+			"es": [
+				"te"
+			]
+		},
+		"l_es_pronoms_personnels_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lui (complément indirect)"
+			],
+			"es": [
+				"le"
+			]
+		},
+		"l_es_pronoms_personnels_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous (complément indirect)"
+			],
+			"es": [
+				"nos"
+			]
+		},
+		"l_es_pronoms_personnels_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous (complément indirect, Espagne)"
+			],
+			"es": [
+				"os"
+			]
+		},
+		"l_es_pronoms_personnels_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"leur (complément indirect)"
+			],
+			"es": [
+				"les"
+			]
+		},
+		"l_es_pronoms_personnels_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"me (réfléchi)"
+			],
+			"es": [
+				"me"
+			]
+		},
+		"l_es_pronoms_personnels_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"te (réfléchi)"
+			],
+			"es": [
+				"te"
+			]
+		},
+		"l_es_pronoms_personnels_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"se (réfléchi)"
+			],
+			"es": [
+				"se"
+			]
+		},
+		"l_es_pronoms_personnels_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous (réfléchi)"
+			],
+			"es": [
+				"nos"
+			]
+		},
+		"l_es_pronoms_personnels_27": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous (réfléchi, Espagne)"
+			],
+			"es": [
+				"os"
+			]
+		},
+		"l_es_pronoms_personnels_28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"moi (après préposition)"
+			],
+			"es": [
+				"mí"
+			]
+		},
+		"l_es_pronoms_personnels_29": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"toi (après préposition)"
+			],
+			"es": [
+				"ti"
+			]
+		},
+		"l_es_pronoms_personnels_30": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je le vois."
+			],
+			"es": [
+				"Lo veo."
+			]
+		},
+		"l_es_pronoms_personnels_31": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je lui donne un cadeau."
+			],
+			"es": [
+				"Le doy un regalo."
+			]
+		},
+		"l_es_pronoms_personnels_32": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je me lave les mains."
+			],
+			"es": [
+				"Me lavo las manos."
+			]
+		},
+		"l_es_pronoms_personnels_33": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le cadeau est pour moi."
+			],
+			"es": [
+				"El regalo es para mí."
+			]
+		}
+	}
+}

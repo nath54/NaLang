@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_es_imperatif",
+	"name": {
+		"fr": "L'impératif",
+		"es": "El imperativo"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_imperatif",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_imperatif_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Viens ici."
+			],
+			"es": [
+				"Ven aquí."
+			]
+		},
+		"l_es_imperatif_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Parle plus lentement."
+			],
+			"es": [
+				"Habla más despacio."
+			]
+		},
+		"l_es_imperatif_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Parlez plus lentement."
+			],
+			"es": [
+				"Hablen más despacio."
+			]
+		},
+		"l_es_imperatif_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Mangeons ensemble."
+			],
+			"es": [
+				"Comamos juntos."
+			]
+		},
+		"l_es_imperatif_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ne fume pas ici."
+			],
+			"es": [
+				"No fumes aquí."
+			]
+		},
+		"l_es_imperatif_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ne fumez pas ici."
+			],
+			"es": [
+				"No fumen aquí."
+			]
+		},
+		"l_es_imperatif_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Lève-toi tôt."
+			],
+			"es": [
+				"Levántate temprano."
+			]
+		},
+		"l_es_imperatif_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tú (hablar, impératif)"
+			],
+			"es": [
+				"habla"
+			]
+		},
+		"l_es_imperatif_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"usted (hablar, impératif)"
+			],
+			"es": [
+				"hable"
+			]
+		},
+		"l_es_imperatif_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nosotros (hablar, impératif)"
+			],
+			"es": [
+				"hablemos"
+			]
+		},
+		"l_es_imperatif_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vosotros (hablar, impératif)"
+			],
+			"es": [
+				"hablad"
+			]
+		},
+		"l_es_imperatif_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ustedes (hablar, impératif)"
+			],
+			"es": [
+				"hablen"
+			]
+		}
+	}
+}

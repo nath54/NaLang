@@ -1,0 +1,78 @@
+{
+	"schema": 1,
+	"lesson": "l_es_negation",
+	"src": "fr",
+	"dst": "es",
+	"title": "La négation — exercices",
+	"subtopics": [
+		{
+			"id": "l_es_negation_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_es_negation_ex_01",
+					"type": "typing",
+					"prompt": "Je ne parle pas espagnol",
+					"answer": [
+						"No hablo español"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_negation_ex_02",
+					"type": "typing",
+					"prompt": "María ne vient pas aujourd'hui",
+					"answer": [
+						"María no viene hoy"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_negation_ex_03",
+					"type": "typing",
+					"prompt": "Je ne vais jamais au cinéma",
+					"answer": [
+						"Nunca voy al cine"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_negation_ex_04",
+					"type": "typing",
+					"prompt": "Il n'y a personne ici",
+					"answer": [
+						"No hay nadie aquí"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_negation_ex_05",
+					"type": "typing",
+					"prompt": "Il vaut mieux ne rien dire",
+					"answer": [
+						"Es mejor no decir nada"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_negation_ex_06",
+					"type": "typing",
+					"prompt": "ne... plus",
+					"answer": [
+						"ya no"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_negation_ex_07",
+					"type": "typing",
+					"prompt": "pas encore",
+					"answer": [
+						"todavía no"
+					],
+					"explanation": "Traduire en espagnol."
+				}
+			]
+		}
+	]
+}

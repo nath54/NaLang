@@ -1,0 +1,78 @@
+{
+	"schema": 1,
+	"lesson": "l_es_participe_passe",
+	"src": "fr",
+	"dst": "es",
+	"title": "Le participe passé — exercices",
+	"subtopics": [
+		{
+			"id": "l_es_participe_passe_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_es_participe_passe_ex_01",
+					"type": "typing",
+					"prompt": "parlé",
+					"answer": [
+						"hablado"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_participe_passe_ex_02",
+					"type": "typing",
+					"prompt": "mangé",
+					"answer": [
+						"comido"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_participe_passe_ex_03",
+					"type": "typing",
+					"prompt": "vécu",
+					"answer": [
+						"vivido"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_participe_passe_ex_04",
+					"type": "typing",
+					"prompt": "J'ai parlé avec María",
+					"answer": [
+						"He hablado con María"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_participe_passe_ex_05",
+					"type": "typing",
+					"prompt": "Nous avons mangé à midi",
+					"answer": [
+						"Hemos comido al mediodía"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_participe_passe_ex_06",
+					"type": "typing",
+					"prompt": "Ils sont partis hier",
+					"answer": [
+						"Se fueron ayer"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_participe_passe_ex_07",
+					"type": "typing",
+					"prompt": "Elle est arrivée tôt",
+					"answer": [
+						"Ella llegó temprano"
+					],
+					"explanation": "Traduire en espagnol."
+				}
+			]
+		}
+	]
+}

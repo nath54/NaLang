@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_es_passe_compose",
+	"name": {
+		"fr": "Le passé composé de l'indicatif",
+		"es": "El pretérito perfecto compuesto"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_passe_compose",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_passe_compose_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai étudié l'espagnol."
+			],
+			"es": [
+				"He estudiado español."
+			]
+		},
+		"l_es_passe_compose_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous avons vu un film."
+			],
+			"es": [
+				"Hemos visto una película."
+			]
+		},
+		"l_es_passe_compose_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils sont arrivés ce matin."
+			],
+			"es": [
+				"Han llegado esta mañana."
+			]
+		},
+		"l_es_passe_compose_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a écrit une lettre."
+			],
+			"es": [
+				"Ella ha escrito una carta."
+			]
+		},
+		"l_es_passe_compose_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cette semaine, Pablo a commencé un régime végétarien."
+			],
+			"es": [
+				"Esta semana, Pablo ha empezado una dieta vegetariana."
+			]
+		},
+		"l_es_passe_compose_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Mon petit frère est né il y a quelques jours."
+			],
+			"es": [
+				"Mi hermano pequeño ha nacido hace unos días."
+			]
+		},
+		"l_es_passe_compose_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai parlé"
+			],
+			"es": [
+				"he hablado"
+			]
+		},
+		"l_es_passe_compose_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu as parlé"
+			],
+			"es": [
+				"has hablado"
+			]
+		},
+		"l_es_passe_compose_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle a parlé"
+			],
+			"es": [
+				"ha hablado"
+			]
+		},
+		"l_es_passe_compose_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous avons parlé"
+			],
+			"es": [
+				"hemos hablado"
+			]
+		},
+		"l_es_passe_compose_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous avez parlé (Espagne)"
+			],
+			"es": [
+				"habéis hablado"
+			]
+		},
+		"l_es_passe_compose_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles ont parlé"
+			],
+			"es": [
+				"han hablado"
+			]
+		}
+	}
+}

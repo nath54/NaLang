@@ -1,0 +1,192 @@
+{
+	"schema": 2,
+	"id": "l_es_articles",
+	"name": {
+		"fr": "Les articles espagnols",
+		"es": "Los artículos en español"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_articles",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_articles_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini masculin singulier"
+			],
+			"es": [
+				"el"
+			]
+		},
+		"l_es_articles_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini féminin singulier"
+			],
+			"es": [
+				"la"
+			]
+		},
+		"l_es_articles_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini masculin pluriel"
+			],
+			"es": [
+				"los"
+			]
+		},
+		"l_es_articles_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini féminin pluriel"
+			],
+			"es": [
+				"las"
+			]
+		},
+		"l_es_articles_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini masculin singulier"
+			],
+			"es": [
+				"un"
+			]
+		},
+		"l_es_articles_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini féminin singulier"
+			],
+			"es": [
+				"una"
+			]
+		},
+		"l_es_articles_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini masculin pluriel"
+			],
+			"es": [
+				"unos"
+			]
+		},
+		"l_es_articles_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini féminin pluriel"
+			],
+			"es": [
+				"unas"
+			]
+		},
+		"l_es_articles_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'eau (singulier)"
+			],
+			"es": [
+				"el agua"
+			]
+		},
+		"l_es_articles_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les eaux"
+			],
+			"es": [
+				"las aguas"
+			]
+		},
+		"l_es_articles_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'aigle (singulier)"
+			],
+			"es": [
+				"el águila"
+			]
+		},
+		"l_es_articles_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à + le"
+			],
+			"es": [
+				"al"
+			]
+		},
+		"l_es_articles_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"de + le"
+			],
+			"es": [
+				"del"
+			]
+		},
+		"l_es_articles_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'important"
+			],
+			"es": [
+				"lo importante"
+			]
+		},
+		"l_es_articles_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article neutre"
+			],
+			"es": [
+				"lo"
+			]
+		},
+		"l_es_articles_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est médecin."
+			],
+			"es": [
+				"Es médico."
+			]
+		}
+	}
+}

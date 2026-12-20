@@ -1,0 +1,156 @@
+{
+	"schema": 1,
+	"lesson": "l_es_debutant_alphabet",
+	"src": "fr",
+	"dst": "es",
+	"title": "Alphabet et prononciation — exercices",
+	"subtopics": [
+		{
+			"id": "alphabet",
+			"title": "Les lettres",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Combien de lettres compte l'alphabet espagnol ?",
+					"choices": [
+						"27",
+						"26",
+						"29"
+					],
+					"answer": 0,
+					"explanation": "L'espagnol compte 27 lettres, avec le ñ en plus.",
+					"id": "l_es_debutant_alphabet_s01_ex01"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Quelle lettre supplémentaire possède l'espagnol par rapport au français ?",
+					"choices": [
+						"ñ",
+						"ç",
+						"é"
+					],
+					"answer": 0,
+					"explanation": "Le ñ est une lettre propre à l'espagnol.",
+					"id": "l_es_debutant_alphabet_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "La lettre « ñ » s'appelle ___.",
+					"translation": "La lettre « ñ » s'appelle eñe.",
+					"answer": [
+						"eñe"
+					],
+					"explanation": "La lettre ñ se nomme eñe.",
+					"id": "l_es_debutant_alphabet_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Écrire « Espagne » en espagnol.",
+					"answer": [
+						"España"
+					],
+					"explanation": "Espagne = España, avec ñ.",
+					"id": "l_es_debutant_alphabet_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "accents",
+			"title": "Accents et ponctuation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel signe utilise-t-on pour écrire « español » ?",
+					"choices": [
+						"le ñ",
+						"le tilde sur le n",
+						"un accent aigu sur le o"
+					],
+					"answer": 0,
+					"explanation": "español s'écrit avec le ñ.",
+					"id": "l_es_debutant_alphabet_s02_ex01"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Comment commence une question fermée en espagnol ?",
+					"choices": [
+						"¿",
+						"?",
+						"!"
+					],
+					"answer": 0,
+					"explanation": "Les questions commencent par ¿ et finissent par ?.",
+					"id": "l_es_debutant_alphabet_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Le mot « année » en espagnol est ___.",
+					"translation": "Le mot « année » en espagnol est año.",
+					"answer": [
+						"año"
+					],
+					"explanation": "año = année, avec ñ.",
+					"id": "l_es_debutant_alphabet_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Écrire « espagnol » (la langue) en espagnol.",
+					"answer": [
+						"español"
+					],
+					"explanation": "español = espagnol.",
+					"id": "l_es_debutant_alphabet_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "sons",
+			"title": "Sons spécifiques",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment se prononce le « j » espagnol ?",
+					"choices": [
+						"comme un « h » soufflé",
+						"comme le « j » français",
+						"comme un « k »"
+					],
+					"answer": 0,
+					"explanation": "Le j espagnol est proche d'un h fortement soufflé.",
+					"id": "l_es_debutant_alphabet_s03_ex01"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Comment se prononce « ll » dans « llamar » ?",
+					"choices": [
+						"comme un « y »",
+						"comme un « l » double",
+						"comme un « r »"
+					],
+					"answer": 0,
+					"explanation": "ll se prononce généralement comme un y.",
+					"id": "l_es_debutant_alphabet_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« Le livre » en espagnol est ___.",
+					"translation": "« Le livre » en espagnol est el libro.",
+					"answer": [
+						"el libro"
+					],
+					"explanation": "libro = livre.",
+					"id": "l_es_debutant_alphabet_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : le ciel.",
+					"answer": [
+						"el cielo"
+					],
+					"explanation": "cielo = ciel.",
+					"id": "l_es_debutant_alphabet_s03_ex04"
+				}
+			]
+		}
+	]
+}

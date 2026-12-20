@@ -1,0 +1,51 @@
+{
+	"schema": 1,
+	"lesson": "l_es_subjonctif_plus_que_parfait",
+	"src": "fr",
+	"dst": "es",
+	"title": "Le plus-que-parfait du subjonctif — exercices",
+	"subtopics": [
+		{
+			"id": "l_es_subjonctif_plus_que_parfait_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_es_subjonctif_plus_que_parfait_ex_01",
+					"type": "typing",
+					"prompt": "Bien qu'il eût mangé",
+					"answer": [
+						"Aunque hubiera comido"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_subjonctif_plus_que_parfait_ex_02",
+					"type": "typing",
+					"prompt": "Je ne pensais pas qu'elle fût arrivée",
+					"answer": [
+						"No pensaba que ella hubiera llegado"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_subjonctif_plus_que_parfait_ex_03",
+					"type": "typing",
+					"prompt": "Si j'avais su, je serais venu",
+					"answer": [
+						"Si lo hubiera sabido, habría venido"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_subjonctif_plus_que_parfait_ex_04",
+					"type": "typing",
+					"prompt": "Il aurait aimé que tu aies envoyé une carte",
+					"answer": [
+						"Le habría gustado que hubieras mandado una postal"
+					],
+					"explanation": "Traduire en espagnol."
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,51 @@
+{
+	"schema": 1,
+	"lesson": "l_es_present",
+	"src": "fr",
+	"dst": "es",
+	"title": "Le présent de l'indicatif — exercices",
+	"subtopics": [
+		{
+			"id": "l_es_present_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_es_present_ex_01",
+					"type": "typing",
+					"prompt": "C'est Juan",
+					"answer": [
+						"Este es Juan"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_present_ex_02",
+					"type": "typing",
+					"prompt": "Il joue aux échecs",
+					"answer": [
+						"Juega al ajedrez"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_present_ex_03",
+					"type": "typing",
+					"prompt": "Il pratique ce sport depuis longtemps",
+					"answer": [
+						"Practica este deporte desde hace mucho tiempo"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_present_ex_04",
+					"type": "typing",
+					"prompt": "Demain, il a son examen",
+					"answer": [
+						"Mañana tiene su examen"
+					],
+					"explanation": "Traduire en espagnol."
+				}
+			]
+		}
+	]
+}

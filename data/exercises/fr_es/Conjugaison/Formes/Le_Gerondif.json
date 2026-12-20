@@ -1,0 +1,78 @@
+{
+	"schema": 1,
+	"lesson": "l_es_gerondif",
+	"src": "fr",
+	"dst": "es",
+	"title": "Le gérondif — exercices",
+	"subtopics": [
+		{
+			"id": "l_es_gerondif_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_es_gerondif_ex_01",
+					"type": "typing",
+					"prompt": "en parlant",
+					"answer": [
+						"hablando"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_gerondif_ex_02",
+					"type": "typing",
+					"prompt": "en mangeant",
+					"answer": [
+						"comiendo"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_gerondif_ex_03",
+					"type": "typing",
+					"prompt": "en vivant",
+					"answer": [
+						"viviendo"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_gerondif_ex_04",
+					"type": "typing",
+					"prompt": "Je suis en train de lire",
+					"answer": [
+						"Estoy leyendo"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_gerondif_ex_05",
+					"type": "typing",
+					"prompt": "Elle est en train de manger",
+					"answer": [
+						"Ella está comiendo"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_gerondif_ex_06",
+					"type": "typing",
+					"prompt": "Nous sommes en train d'étudier",
+					"answer": [
+						"Estamos estudiando"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_gerondif_ex_07",
+					"type": "typing",
+					"prompt": "Il est en train de dormir",
+					"answer": [
+						"Él está durmiendo"
+					],
+					"explanation": "Traduire en espagnol."
+				}
+			]
+		}
+	]
+}

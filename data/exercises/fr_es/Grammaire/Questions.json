@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_es_questions",
+	"src": "fr",
+	"dst": "es",
+	"title": "Les questions — exercices",
+	"subtopics": [
+		{
+			"id": "l_es_questions_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_es_questions_ex_01",
+					"type": "typing",
+					"prompt": "Qu'est-ce que tu fais ?",
+					"answer": [
+						"¿Qué haces?"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_questions_ex_02",
+					"type": "typing",
+					"prompt": "Qui est-il ?",
+					"answer": [
+						"¿Quién es él?"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_questions_ex_03",
+					"type": "typing",
+					"prompt": "Où habites-tu ?",
+					"answer": [
+						"¿Dónde vives?"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_questions_ex_04",
+					"type": "typing",
+					"prompt": "Tu viens",
+					"answer": [
+						"Tú vienes"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_questions_ex_05",
+					"type": "typing",
+					"prompt": "Tu viens ?",
+					"answer": [
+						"¿Tú vienes?"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_questions_ex_06",
+					"type": "typing",
+					"prompt": "Il sait quoi faire",
+					"answer": [
+						"Él sabe qué hacer"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_questions_ex_07",
+					"type": "typing",
+					"prompt": "Il ne sait pas quoi faire",
+					"answer": [
+						"Él no sabe qué hacer"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_questions_ex_08",
+					"type": "typing",
+					"prompt": "Que veux-tu ?",
+					"answer": [
+						"¿Qué quieres?"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_questions_ex_09",
+					"type": "typing",
+					"prompt": "Où sont les toilettes ?",
+					"answer": [
+						"¿Dónde está el baño?"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_questions_ex_10",
+					"type": "typing",
+					"prompt": "Comment tu t'appelles ?",
+					"answer": [
+						"¿Cómo te llamas?"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_questions_ex_11",
+					"type": "typing",
+					"prompt": "Tu viens à la fête ?",
+					"answer": [
+						"¿Vienes a la fiesta?"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_questions_ex_12",
+					"type": "typing",
+					"prompt": "Ton frère est-il grand ?",
+					"answer": [
+						"¿Es alto tu hermano?"
+					],
+					"explanation": "Traduire en espagnol."
+				}
+			]
+		}
+	]
+}

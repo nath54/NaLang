@@ -1,0 +1,203 @@
+{
+	"schema": 2,
+	"id": "l_es_debutant_nombres",
+	"name": {
+		"fr": "Nombres et âge",
+		"es": "Números y edad"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_debutant_nombres",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_debutant_nombres_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"zéro"
+			],
+			"es": [
+				"cero"
+			]
+		},
+		"l_es_debutant_nombres_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un"
+			],
+			"es": [
+				"uno"
+			]
+		},
+		"l_es_debutant_nombres_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux"
+			],
+			"es": [
+				"dos"
+			]
+		},
+		"l_es_debutant_nombres_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trois"
+			],
+			"es": [
+				"tres"
+			]
+		},
+		"l_es_debutant_nombres_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quatre"
+			],
+			"es": [
+				"cuatro"
+			]
+		},
+		"l_es_debutant_nombres_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cinq"
+			],
+			"es": [
+				"cinco"
+			]
+		},
+		"l_es_debutant_nombres_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sept"
+			],
+			"es": [
+				"siete"
+			]
+		},
+		"l_es_debutant_nombres_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dix"
+			],
+			"es": [
+				"diez"
+			]
+		},
+		"l_es_debutant_nombres_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quinze"
+			],
+			"es": [
+				"quince"
+			]
+		},
+		"l_es_debutant_nombres_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"seize"
+			],
+			"es": [
+				"dieciséis"
+			]
+		},
+		"l_es_debutant_nombres_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vingt"
+			],
+			"es": [
+				"veinte"
+			]
+		},
+		"l_es_debutant_nombres_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trente-cinq"
+			],
+			"es": [
+				"treinta y cinco"
+			]
+		},
+		"l_es_debutant_nombres_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cent"
+			],
+			"es": [
+				"cien"
+			]
+		},
+		"l_es_debutant_nombres_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mille"
+			],
+			"es": [
+				"mil"
+			]
+		},
+		"l_es_debutant_nombres_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai quinze ans"
+			],
+			"es": [
+				"Tengo quince años."
+			]
+		},
+		"l_es_debutant_nombres_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quel âge as-tu ?"
+			],
+			"es": [
+				"¿Cuántos años tienes?"
+			]
+		},
+		"l_es_debutant_nombres_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mon frère a huit ans"
+			],
+			"es": [
+				"Mi hermano tiene ocho años."
+			]
+		}
+	}
+}

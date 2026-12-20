@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_es_debutant_nombres",
+	"src": "fr",
+	"dst": "es",
+	"title": "Nombres et âge — exercices",
+	"subtopics": [
+		{
+			"id": "0_15",
+			"title": "De 0 à 15",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "3 en espagnol = ___",
+					"choices": [
+						"tres",
+						"cuatro",
+						"dos"
+					],
+					"answer": 0,
+					"explanation": "tres = trois.",
+					"id": "l_es_debutant_nombres_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "5 = ___.",
+					"translation": "5 = cinco.",
+					"answer": [
+						"cinco"
+					],
+					"explanation": "cinco = cinq.",
+					"id": "l_es_debutant_nombres_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "10 = ___.",
+					"translation": "10 = diez.",
+					"answer": [
+						"diez"
+					],
+					"explanation": "diez = dix.",
+					"id": "l_es_debutant_nombres_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : sept",
+					"answer": [
+						"siete"
+					],
+					"explanation": "siete = sept.",
+					"id": "l_es_debutant_nombres_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "16_1000",
+			"title": "De 16 à 1000",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "16 s'écrit ___ en espagnol.",
+					"choices": [
+						"dieciséis",
+						"diez y seis",
+						"dieciseis"
+					],
+					"answer": 0,
+					"explanation": "16 = dieciséis avec accent.",
+					"id": "l_es_debutant_nombres_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "20 = ___.",
+					"translation": "20 = veinte.",
+					"answer": [
+						"veinte"
+					],
+					"explanation": "veinte = vingt.",
+					"id": "l_es_debutant_nombres_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "100 = ___.",
+					"translation": "100 = cien.",
+					"answer": [
+						"cien"
+					],
+					"explanation": "cien = cent.",
+					"id": "l_es_debutant_nombres_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : trente-cinq",
+					"answer": [
+						"treinta y cinco"
+					],
+					"explanation": "treinta y cinco = trente-cinq.",
+					"id": "l_es_debutant_nombres_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "age",
+			"title": "L'âge",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "J'ai vingt ans. = ___",
+					"choices": [
+						"Tengo veinte años.",
+						"Soy veinte años.",
+						"Estoy veinte años."
+					],
+					"answer": 0,
+					"explanation": "En espagnol, on utilise tener pour l'âge.",
+					"id": "l_es_debutant_nombres_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Quel âge as-tu ? = ¿Cuántos años ___?",
+					"translation": "Quel âge as-tu ? = ¿Cuántos años tienes?",
+					"answer": [
+						"tienes"
+					],
+					"explanation": "tener : tú tienes.",
+					"id": "l_es_debutant_nombres_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Mon frère a huit ans. = Mi hermano ___ ocho años.",
+					"translation": "Mon frère a huit ans. = Mi hermano tiene ocho años.",
+					"answer": [
+						"tiene"
+					],
+					"explanation": "tener : él tiene.",
+					"id": "l_es_debutant_nombres_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : J'ai quinze ans.",
+					"answer": [
+						"Tengo quince años"
+					],
+					"explanation": "Tengo + nombre + años.",
+					"id": "l_es_debutant_nombres_s03_ex04"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_es_debutant_pronoms_verbes",
+	"src": "fr",
+	"dst": "es",
+	"title": "Pronoms et verbes essentiels — exercices",
+	"subtopics": [
+		{
+			"id": "pronoms",
+			"title": "Pronoms personnels",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel pronom signifie « nous » ?",
+					"choices": [
+						"nosotros",
+						"vosotros",
+						"ellos"
+					],
+					"answer": 0,
+					"explanation": "nosotros = nous.",
+					"id": "l_es_debutant_pronoms_verbes_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« je » en espagnol est ___.",
+					"translation": "« je » en espagnol est yo.",
+					"answer": [
+						"yo"
+					],
+					"explanation": "yo = je.",
+					"id": "l_es_debutant_pronoms_verbes_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« tu » (familier) en espagnol est ___.",
+					"translation": "« tu » (familier) en espagnol est tú.",
+					"answer": [
+						"tú"
+					],
+					"explanation": "tú = tu.",
+					"id": "l_es_debutant_pronoms_verbes_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : vous (pluriel, utilisé en Espagne).",
+					"answer": [
+						"vosotros"
+					],
+					"explanation": "vosotros = vous (pluriel).",
+					"id": "l_es_debutant_pronoms_verbes_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "ser_estar_tener",
+			"title": "ser, estar et tener",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Je suis étudiant. = ___ estudiante.",
+					"choices": [
+						"Soy",
+						"Estoy",
+						"Tengo"
+					],
+					"answer": 0,
+					"explanation": "ser s'utilise pour l'identité : soy estudiante.",
+					"id": "l_es_debutant_pronoms_verbes_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Tu ___ espagnol. (ser)",
+					"translation": "Tu es espagnol. = Tú eres español.",
+					"answer": [
+						"eres"
+					],
+					"explanation": "ser : tú eres.",
+					"id": "l_es_debutant_pronoms_verbes_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai dix ans. = ___ diez años.",
+					"translation": "J'ai dix ans. = Tengo diez años.",
+					"answer": [
+						"Tengo"
+					],
+					"explanation": "tener : yo tengo.",
+					"id": "l_es_debutant_pronoms_verbes_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Nous sommes contents.",
+					"answer": [
+						"Estamos contentos"
+					],
+					"explanation": "estar + état : estamos contentos.",
+					"id": "l_es_debutant_pronoms_verbes_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "verbes",
+			"title": "Verbes réguliers",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Je parle espagnol. = ___ español.",
+					"choices": [
+						"Hablo",
+						"Hablas",
+						"Habla"
+					],
+					"answer": 0,
+					"explanation": "hablar : yo hablo.",
+					"id": "l_es_debutant_pronoms_verbes_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Tu ___ mucha fruta. (comer)",
+					"translation": "Tu manges beaucoup de fruits. = Tú comes mucha fruta.",
+					"answer": [
+						"comes"
+					],
+					"explanation": "comer : tú comes.",
+					"id": "l_es_debutant_pronoms_verbes_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous ___ à Madrid. (vivir)",
+					"translation": "Nous vivons à Madrid. = Nosotros vivimos en Madrid.",
+					"answer": [
+						"vivimos"
+					],
+					"explanation": "vivir : nosotros vivimos.",
+					"id": "l_es_debutant_pronoms_verbes_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Elle travaille ici.",
+					"answer": [
+						"Ella trabaja aquí"
+					],
+					"explanation": "trabajar : ella trabaja.",
+					"id": "l_es_debutant_pronoms_verbes_s03_ex04"
+				}
+			]
+		}
+	]
+}

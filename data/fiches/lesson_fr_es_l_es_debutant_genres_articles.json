@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_es_debutant_genres_articles",
+	"name": {
+		"fr": "Genres et articles",
+		"es": "Géneros y artículos"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_debutant_genres_articles",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_debutant_genres_articles_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le garçon"
+			],
+			"es": [
+				"el niño"
+			]
+		},
+		"l_es_debutant_genres_articles_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la maison"
+			],
+			"es": [
+				"la casa"
+			]
+		},
+		"l_es_debutant_genres_articles_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les livres"
+			],
+			"es": [
+				"los libros"
+			]
+		},
+		"l_es_debutant_genres_articles_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les maisons"
+			],
+			"es": [
+				"las casas"
+			]
+		},
+		"l_es_debutant_genres_articles_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un garçon"
+			],
+			"es": [
+				"un niño"
+			]
+		},
+		"l_es_debutant_genres_articles_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une maison"
+			],
+			"es": [
+				"una casa"
+			]
+		},
+		"l_es_debutant_genres_articles_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"des livres"
+			],
+			"es": [
+				"unos libros"
+			]
+		},
+		"l_es_debutant_genres_articles_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"des maisons"
+			],
+			"es": [
+				"unas casas"
+			]
+		},
+		"l_es_debutant_genres_articles_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le problème"
+			],
+			"es": [
+				"el problema"
+			]
+		},
+		"l_es_debutant_genres_articles_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la main"
+			],
+			"es": [
+				"la mano"
+			]
+		},
+		"l_es_debutant_genres_articles_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'eau"
+			],
+			"es": [
+				"el agua"
+			]
+		},
+		"l_es_debutant_genres_articles_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la ville"
+			],
+			"es": [
+				"la ciudad"
+			]
+		},
+		"l_es_debutant_genres_articles_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les villes"
+			],
+			"es": [
+				"las ciudades"
+			]
+		},
+		"l_es_debutant_genres_articles_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le livre"
+			],
+			"es": [
+				"el libro"
+			]
+		}
+	}
+}

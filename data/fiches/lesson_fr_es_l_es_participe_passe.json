@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_es_participe_passe",
+	"name": {
+		"fr": "Le participe passé",
+		"es": "El participio pasado"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_participe_passe",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_participe_passe_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"parlé"
+			],
+			"es": [
+				"hablado"
+			]
+		},
+		"l_es_participe_passe_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mangé"
+			],
+			"es": [
+				"comido"
+			]
+		},
+		"l_es_participe_passe_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vécu"
+			],
+			"es": [
+				"vivido"
+			]
+		},
+		"l_es_participe_passe_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai parlé avec María."
+			],
+			"es": [
+				"He hablado con María."
+			]
+		},
+		"l_es_participe_passe_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous avons mangé à midi."
+			],
+			"es": [
+				"Hemos comido al mediodía."
+			]
+		},
+		"l_es_participe_passe_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils sont partis hier."
+			],
+			"es": [
+				"Se fueron ayer."
+			]
+		},
+		"l_es_participe_passe_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est arrivée tôt."
+			],
+			"es": [
+				"Ella llegó temprano."
+			]
+		},
+		"l_es_participe_passe_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"hablar (participe passé)"
+			],
+			"es": [
+				"hablado"
+			]
+		},
+		"l_es_participe_passe_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comer (participe passé)"
+			],
+			"es": [
+				"comido"
+			]
+		},
+		"l_es_participe_passe_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vivir (participe passé)"
+			],
+			"es": [
+				"vivido"
+			]
+		},
+		"l_es_participe_passe_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"leer (participe passé)"
+			],
+			"es": [
+				"leído"
+			]
+		},
+		"l_es_participe_passe_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"escribir (participe passé)"
+			],
+			"es": [
+				"escrito"
+			]
+		}
+	}
+}

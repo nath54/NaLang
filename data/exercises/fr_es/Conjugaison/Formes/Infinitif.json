@@ -1,0 +1,78 @@
+{
+	"schema": 1,
+	"lesson": "l_es_infinitif",
+	"src": "fr",
+	"dst": "es",
+	"title": "L'infinitif — exercices",
+	"subtopics": [
+		{
+			"id": "l_es_infinitif_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_es_infinitif_ex_01",
+					"type": "typing",
+					"prompt": "parler",
+					"answer": [
+						"hablar"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_infinitif_ex_02",
+					"type": "typing",
+					"prompt": "manger",
+					"answer": [
+						"comer"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_infinitif_ex_03",
+					"type": "typing",
+					"prompt": "vivre",
+					"answer": [
+						"vivir"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_infinitif_ex_04",
+					"type": "typing",
+					"prompt": "Je veux apprendre l'espagnol",
+					"answer": [
+						"Quiero aprender español"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_infinitif_ex_05",
+					"type": "typing",
+					"prompt": "Il faut étudier",
+					"answer": [
+						"Hay que estudiar"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_infinitif_ex_06",
+					"type": "typing",
+					"prompt": "Après avoir mangé, nous partirons",
+					"answer": [
+						"Después de comer, nos iremos"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_infinitif_ex_07",
+					"type": "typing",
+					"prompt": "Avant de partir, appelle-moi",
+					"answer": [
+						"Antes de irte, llámame"
+					],
+					"explanation": "Traduire en espagnol."
+				}
+			]
+		}
+	]
+}

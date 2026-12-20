@@ -1,0 +1,151 @@
+{
+	"schema": 1,
+	"lesson": "l_es_debutant_salutations",
+	"src": "fr",
+	"dst": "es",
+	"title": "Salutations et se présenter — exercices",
+	"subtopics": [
+		{
+			"id": "salutations",
+			"title": "Salutations",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dire « bonjour » le matin ?",
+					"choices": [
+						"Buenos días",
+						"Buenas noches",
+						"Adiós"
+					],
+					"answer": 0,
+					"explanation": "Le matin : buenos días.",
+					"id": "l_es_debutant_salutations_s01_ex01"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Comment dire « au revoir » ?",
+					"choices": [
+						"Adiós",
+						"Hola",
+						"Gracias"
+					],
+					"answer": 0,
+					"explanation": "Adiós = au revoir.",
+					"id": "l_es_debutant_salutations_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Bonne nuit = ___.",
+					"translation": "Bonne nuit = Buenas noches.",
+					"answer": [
+						"Buenas noches"
+					],
+					"explanation": "Buenas noches s'emploie aussi pour bonne nuit.",
+					"id": "l_es_debutant_salutations_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : bonjour (salutation générale).",
+					"answer": [
+						"Hola"
+					],
+					"explanation": "Hola = bonjour / salut.",
+					"id": "l_es_debutant_salutations_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "presentation",
+			"title": "Se présenter",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment demander le nom (informel) ?",
+					"choices": [
+						"¿Cómo te llamas?",
+						"¿Cómo estás?",
+						"¿Dónde vives?"
+					],
+					"answer": 0,
+					"explanation": "¿Cómo te llamas? = comment tu t'appelles ?",
+					"id": "l_es_debutant_salutations_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je m'appelle Anna. = ___ Anna.",
+					"translation": "Je m'appelle Anna. = Me llamo Anna.",
+					"answer": [
+						"Me llamo"
+					],
+					"explanation": "Me llamo = je m'appelle.",
+					"id": "l_es_debutant_salutations_s02_ex02"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Enchanté(e).",
+					"answer": [
+						"Mucho gusto"
+					],
+					"explanation": "Mucho gusto = enchanté(e).",
+					"id": "l_es_debutant_salutations_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je viens de France.",
+					"answer": [
+						"Soy de Francia"
+					],
+					"explanation": "Soy de + pays = je viens de.",
+					"id": "l_es_debutant_salutations_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "politesse",
+			"title": "Politesse",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dire « merci » ?",
+					"choices": [
+						"Gracias",
+						"Por favor",
+						"Lo siento"
+					],
+					"answer": 0,
+					"explanation": "Gracias = merci.",
+					"id": "l_es_debutant_salutations_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "S'il vous plaît = ___.",
+					"translation": "S'il vous plaît = Por favor.",
+					"answer": [
+						"Por favor"
+					],
+					"explanation": "Por favor = s'il vous plaît.",
+					"id": "l_es_debutant_salutations_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je suis désolé(e). = ___.",
+					"translation": "Je suis désolé(e). = Lo siento.",
+					"answer": [
+						"Lo siento"
+					],
+					"explanation": "Lo siento = je suis désolé(e).",
+					"id": "l_es_debutant_salutations_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Comment ça va ?",
+					"answer": [
+						"¿Cómo estás?"
+					],
+					"explanation": "¿Cómo estás? = comment ça va ?",
+					"id": "l_es_debutant_salutations_s03_ex04"
+				}
+			]
+		}
+	]
+}

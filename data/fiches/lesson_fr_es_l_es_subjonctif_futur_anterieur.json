@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_es_subjonctif_futur_anterieur",
+	"name": {
+		"fr": "Le futur antérieur du subjonctif",
+		"es": "El futuro perfecto de subjuntivo"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_subjonctif_futur_anterieur",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_subjonctif_futur_anterieur_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quand il sera arrivé, nous partirons."
+			],
+			"es": [
+				"Cuando haya llegado, nos iremos."
+			]
+		},
+		"l_es_subjonctif_futur_anterieur_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Dès que tu auras fini, appelle-moi."
+			],
+			"es": [
+				"En cuanto hayas terminado, llámame."
+			]
+		},
+		"l_es_subjonctif_futur_anterieur_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Lorsque nous aurons mangé, nous sortirons."
+			],
+			"es": [
+				"Cuando hayamos comido, saldremos."
+			]
+		},
+		"l_es_subjonctif_futur_anterieur_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quand elle aura compris, elle répondra."
+			],
+			"es": [
+				"Cuando haya entendido, responderá."
+			]
+		},
+		"l_es_subjonctif_futur_anterieur_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"yo (hablar, futur antérieur du subjonctif)"
+			],
+			"es": [
+				"hubiere hablado"
+			]
+		},
+		"l_es_subjonctif_futur_anterieur_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tú (hablar, futur antérieur du subjonctif)"
+			],
+			"es": [
+				"hubieres hablado"
+			]
+		},
+		"l_es_subjonctif_futur_anterieur_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"él / ella (hablar, futur antérieur du subjonctif)"
+			],
+			"es": [
+				"hubiere hablado"
+			]
+		},
+		"l_es_subjonctif_futur_anterieur_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nosotros (hablar, futur antérieur du subjonctif)"
+			],
+			"es": [
+				"hubiéremos hablado"
+			]
+		},
+		"l_es_subjonctif_futur_anterieur_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vosotros (hablar, futur antérieur du subjonctif)"
+			],
+			"es": [
+				"hubiereis hablado"
+			]
+		},
+		"l_es_subjonctif_futur_anterieur_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ellos / ellas (hablar, futur antérieur du subjonctif)"
+			],
+			"es": [
+				"hubieren hablado"
+			]
+		}
+	}
+}

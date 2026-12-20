@@ -1,0 +1,225 @@
+{
+	"schema": 2,
+	"id": "l_es_ser_estar",
+	"name": {
+		"fr": "Ser vs Estar",
+		"es": "Ser y estar"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_ser_estar",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_ser_estar_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis (ser)"
+			],
+			"es": [
+				"soy"
+			]
+		},
+		"l_es_ser_estar_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu es (ser)"
+			],
+			"es": [
+				"eres"
+			]
+		},
+		"l_es_ser_estar_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle est (ser)"
+			],
+			"es": [
+				"es"
+			]
+		},
+		"l_es_ser_estar_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous sommes (ser)"
+			],
+			"es": [
+				"somos"
+			]
+		},
+		"l_es_ser_estar_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous êtes (ser, Espagne)"
+			],
+			"es": [
+				"sois"
+			]
+		},
+		"l_es_ser_estar_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles sont (ser)"
+			],
+			"es": [
+				"son"
+			]
+		},
+		"l_es_ser_estar_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis (estar)"
+			],
+			"es": [
+				"estoy"
+			]
+		},
+		"l_es_ser_estar_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu es (estar)"
+			],
+			"es": [
+				"estás"
+			]
+		},
+		"l_es_ser_estar_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle est (estar)"
+			],
+			"es": [
+				"está"
+			]
+		},
+		"l_es_ser_estar_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous sommes (estar)"
+			],
+			"es": [
+				"estamos"
+			]
+		},
+		"l_es_ser_estar_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous êtes (estar, Espagne)"
+			],
+			"es": [
+				"estáis"
+			]
+		},
+		"l_es_ser_estar_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles sont (estar)"
+			],
+			"es": [
+				"están"
+			]
+		},
+		"l_es_ser_estar_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis María."
+			],
+			"es": [
+				"Soy María."
+			]
+		},
+		"l_es_ser_estar_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est médecin."
+			],
+			"es": [
+				"Es un médico."
+			]
+		},
+		"l_es_ser_estar_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis fatigué."
+			],
+			"es": [
+				"Estoy cansado."
+			]
+		},
+		"l_es_ser_estar_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le livre est sur la table."
+			],
+			"es": [
+				"El libro está en la mesa."
+			]
+		},
+		"l_es_ser_estar_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est ennuyeux."
+			],
+			"es": [
+				"Es aburrido."
+			]
+		},
+		"l_es_ser_estar_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il s'ennuie."
+			],
+			"es": [
+				"Está aburrido."
+			]
+		},
+		"l_es_ser_estar_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis en train d'étudier."
+			],
+			"es": [
+				"Estoy estudiando."
+			]
+		}
+	}
+}

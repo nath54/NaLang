@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_es_debutant_phrases_questions",
+	"src": "fr",
+	"dst": "es",
+	"title": "Phrases simples et questions — exercices",
+	"subtopics": [
+		{
+			"id": "affirmatif",
+			"title": "Phrases affirmatives",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase est correcte ?",
+					"choices": [
+						"Yo hablo español.",
+						"Yo español hablo.",
+						"Hablo yo español."
+					],
+					"answer": 0,
+					"explanation": "En espagnol, le verbe suit généralement le sujet : yo hablo español.",
+					"id": "l_es_debutant_phrases_questions_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous habitons à Madrid. = Nosotros ___ en Madrid.",
+					"translation": "Nous habitons à Madrid. = Nosotros vivimos en Madrid.",
+					"answer": [
+						"vivimos"
+					],
+					"explanation": "vivir : nosotros vivimos.",
+					"id": "l_es_debutant_phrases_questions_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle étudie l'espagnol. = Ella ___ español.",
+					"translation": "Elle étudie l'espagnol. = Ella estudia español.",
+					"answer": [
+						"estudia"
+					],
+					"explanation": "estudiar : ella estudia.",
+					"id": "l_es_debutant_phrases_questions_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : J'aime le café.",
+					"answer": [
+						"Me gusta el café"
+					],
+					"explanation": "Me gusta = j'aime.",
+					"id": "l_es_debutant_phrases_questions_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Négation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Je ne parle pas espagnol. = ___",
+					"choices": [
+						"No hablo español.",
+						"Hablo no español.",
+						"No español hablo."
+					],
+					"answer": 0,
+					"explanation": "no se place devant le verbe.",
+					"id": "l_es_debutant_phrases_questions_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je n'ai pas de temps. = No ___ tiempo.",
+					"translation": "Je n'ai pas de temps. = No tengo tiempo.",
+					"answer": [
+						"tengo"
+					],
+					"explanation": "tener : yo tengo.",
+					"id": "l_es_debutant_phrases_questions_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Elle ne vient pas aujourd'hui. = Ella no ___ hoy.",
+					"translation": "Elle ne vient pas aujourd'hui. = Ella no viene hoy.",
+					"answer": [
+						"viene"
+					],
+					"explanation": "venir : ella viene.",
+					"id": "l_es_debutant_phrases_questions_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je ne comprends pas.",
+					"answer": [
+						"No entiendo"
+					],
+					"explanation": "no + verbe = ne pas.",
+					"id": "l_es_debutant_phrases_questions_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "questions",
+			"title": "Questions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment demander « Qu'est-ce que tu fais ? »",
+					"choices": [
+						"¿Qué haces?",
+						"¿Dónde vives?",
+						"¿Cómo estás?"
+					],
+					"answer": 0,
+					"explanation": "¿Qué haces? = qu'est-ce que tu fais ?",
+					"id": "l_es_debutant_phrases_questions_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Où habites-tu ? = ¿___ vives?",
+					"translation": "Où habites-tu ? = ¿Dónde vives?",
+					"answer": [
+						"Dónde"
+					],
+					"explanation": "dónde = où.",
+					"id": "l_es_debutant_phrases_questions_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Quand viens-tu ? = ¿___ vienes?",
+					"translation": "Quand viens-tu ? = ¿Cuándo vienes?",
+					"answer": [
+						"Cuándo"
+					],
+					"explanation": "cuándo = quand.",
+					"id": "l_es_debutant_phrases_questions_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Qui est-ce ?",
+					"answer": [
+						"¿Quién es?"
+					],
+					"explanation": "quién = qui.",
+					"id": "l_es_debutant_phrases_questions_s03_ex04"
+				}
+			]
+		}
+	]
+}

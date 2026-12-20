@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_es_infinitif",
+	"name": {
+		"fr": "L'infinitif",
+		"es": "El infinitivo"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_infinitif",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_infinitif_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"parler"
+			],
+			"es": [
+				"hablar"
+			]
+		},
+		"l_es_infinitif_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"manger"
+			],
+			"es": [
+				"comer"
+			]
+		},
+		"l_es_infinitif_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vivre"
+			],
+			"es": [
+				"vivir"
+			]
+		},
+		"l_es_infinitif_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je veux apprendre l'espagnol."
+			],
+			"es": [
+				"Quiero aprender español."
+			]
+		},
+		"l_es_infinitif_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il faut étudier."
+			],
+			"es": [
+				"Hay que estudiar."
+			]
+		},
+		"l_es_infinitif_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Après avoir mangé, nous partirons."
+			],
+			"es": [
+				"Después de comer, nos iremos."
+			]
+		},
+		"l_es_infinitif_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Avant de partir, appelle-moi."
+			],
+			"es": [
+				"Antes de irte, llámame."
+			]
+		},
+		"l_es_infinitif_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"écrire"
+			],
+			"es": [
+				"escribir"
+			]
+		},
+		"l_es_infinitif_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ouvrir"
+			],
+			"es": [
+				"abrir"
+			]
+		},
+		"l_es_infinitif_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"boire"
+			],
+			"es": [
+				"beber"
+			]
+		},
+		"l_es_infinitif_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lire"
+			],
+			"es": [
+				"leer"
+			]
+		},
+		"l_es_infinitif_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je veux manger."
+			],
+			"es": [
+				"Quiero comer."
+			]
+		}
+	}
+}

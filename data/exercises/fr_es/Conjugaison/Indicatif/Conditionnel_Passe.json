@@ -1,0 +1,51 @@
+{
+	"schema": 1,
+	"lesson": "l_es_conditionnel_passe",
+	"src": "fr",
+	"dst": "es",
+	"title": "Le conditionnel passé — exercices",
+	"subtopics": [
+		{
+			"id": "l_es_conditionnel_passe_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_es_conditionnel_passe_ex_01",
+					"type": "typing",
+					"prompt": "J'aurais étudié davantage",
+					"answer": [
+						"Habría estudiado más"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_conditionnel_passe_ex_02",
+					"type": "typing",
+					"prompt": "Nous serions partis plus tôt",
+					"answer": [
+						"Habríamos salido antes"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_conditionnel_passe_ex_03",
+					"type": "typing",
+					"prompt": "Elle aurait voulu venir",
+					"answer": [
+						"Ella habría querido venir"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_conditionnel_passe_ex_04",
+					"type": "typing",
+					"prompt": "Nous aurions pu être plus attentifs en classe",
+					"answer": [
+						"Habríamos podido estar más atentos en clase"
+					],
+					"explanation": "Traduire en espagnol."
+				}
+			]
+		}
+	]
+}

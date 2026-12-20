@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_es_subjonctif_futur",
+	"name": {
+		"fr": "Le futur du subjonctif",
+		"es": "El futuro de subjuntivo"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_subjonctif_futur",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_subjonctif_futur_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'espère qu'elle parlera avec lui demain."
+			],
+			"es": [
+				"Espero que ella hable con él mañana."
+			]
+		},
+		"l_es_subjonctif_futur_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si tu y étais, tu lui parlerais."
+			],
+			"es": [
+				"Si tú fueras, hablaras con él."
+			]
+		},
+		"l_es_subjonctif_futur_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je veux qu'ils viennent à la fête."
+			],
+			"es": [
+				"Quiero que ellos vengan a la fiesta."
+			]
+		},
+		"l_es_subjonctif_futur_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne crois pas qu'ils arriveront à temps."
+			],
+			"es": [
+				"No creo que lleguen a tiempo."
+			]
+		},
+		"l_es_subjonctif_futur_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"yo (hablar, futur du subjonctif)"
+			],
+			"es": [
+				"hablare"
+			]
+		},
+		"l_es_subjonctif_futur_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tú (hablar, futur du subjonctif)"
+			],
+			"es": [
+				"hablares"
+			]
+		},
+		"l_es_subjonctif_futur_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"él / ella (hablar, futur du subjonctif)"
+			],
+			"es": [
+				"hablare"
+			]
+		},
+		"l_es_subjonctif_futur_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nosotros (hablar, futur du subjonctif)"
+			],
+			"es": [
+				"habláremos"
+			]
+		},
+		"l_es_subjonctif_futur_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vosotros (hablar, futur du subjonctif)"
+			],
+			"es": [
+				"hablareis"
+			]
+		},
+		"l_es_subjonctif_futur_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ellos / ellas (hablar, futur du subjonctif)"
+			],
+			"es": [
+				"hablaren"
+			]
+		},
+		"l_es_subjonctif_futur_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"yo (comer, futur du subjonctif)"
+			],
+			"es": [
+				"comiere"
+			]
+		},
+		"l_es_subjonctif_futur_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"yo (vivir, futur du subjonctif)"
+			],
+			"es": [
+				"viviere"
+			]
+		}
+	}
+}

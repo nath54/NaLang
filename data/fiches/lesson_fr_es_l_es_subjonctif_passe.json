@@ -1,0 +1,137 @@
+{
+	"schema": 2,
+	"id": "l_es_subjonctif_passe",
+	"name": {
+		"fr": "Le passé du subjonctif",
+		"es": "El pretérito perfecto de subjuntivo"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_subjonctif_passe",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_subjonctif_passe_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'espère que tu aies réussi."
+			],
+			"es": [
+				"Espero que hayas aprobado."
+			]
+		},
+		"l_es_subjonctif_passe_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il doute que nous soyons arrivés."
+			],
+			"es": [
+				"Duda que hayamos llegado."
+			]
+		},
+		"l_es_subjonctif_passe_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bien qu'elle soit partie."
+			],
+			"es": [
+				"Aunque ella se haya ido."
+			]
+		},
+		"l_es_subjonctif_passe_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne crois pas qu'il ait menti."
+			],
+			"es": [
+				"No creo que haya mentido."
+			]
+		},
+		"l_es_subjonctif_passe_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il espère que tout se soit bien passé."
+			],
+			"es": [
+				"Espera que todo haya ido bien."
+			]
+		},
+		"l_es_subjonctif_passe_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que j'aie parlé"
+			],
+			"es": [
+				"haya hablado"
+			]
+		},
+		"l_es_subjonctif_passe_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que tu aies parlé"
+			],
+			"es": [
+				"hayas hablado"
+			]
+		},
+		"l_es_subjonctif_passe_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que nous ayons parlé"
+			],
+			"es": [
+				"hayamos hablado"
+			]
+		},
+		"l_es_subjonctif_passe_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qu'ils aient parlé"
+			],
+			"es": [
+				"hayan hablado"
+			]
+		},
+		"l_es_subjonctif_passe_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que j'aie mangé"
+			],
+			"es": [
+				"haya comido"
+			]
+		},
+		"l_es_subjonctif_passe_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que j'aie vécu"
+			],
+			"es": [
+				"haya vivido"
+			]
+		}
+	}
+}

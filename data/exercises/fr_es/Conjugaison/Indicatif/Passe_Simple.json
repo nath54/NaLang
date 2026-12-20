@@ -1,0 +1,60 @@
+{
+	"schema": 1,
+	"lesson": "l_es_passe_simple",
+	"src": "fr",
+	"dst": "es",
+	"title": "Le passé simple de l'indicatif — exercices",
+	"subtopics": [
+		{
+			"id": "l_es_passe_simple_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_es_passe_simple_ex_01",
+					"type": "typing",
+					"prompt": "Il parla longtemps",
+					"answer": [
+						"Habló mucho tiempo"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_passe_simple_ex_02",
+					"type": "typing",
+					"prompt": "Nous mangeâmes ensemble",
+					"answer": [
+						"Comimos juntos"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_passe_simple_ex_03",
+					"type": "typing",
+					"prompt": "Elle finit son devoir",
+					"answer": [
+						"Ella terminó su tarea"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_passe_simple_ex_04",
+					"type": "typing",
+					"prompt": "Ils partirent hier",
+					"answer": [
+						"Se fueron ayer"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_passe_simple_ex_05",
+					"type": "typing",
+					"prompt": "Valentina et Lucas jouèrent aux échecs hier soir",
+					"answer": [
+						"Valentina y Lucas jugaron ajedrez anoche"
+					],
+					"explanation": "Traduire en espagnol."
+				}
+			]
+		}
+	]
+}

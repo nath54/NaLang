@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_es_subjonctif_plus_que_parfait",
+	"name": {
+		"fr": "Le plus-que-parfait du subjonctif",
+		"es": "El pluscuamperfecto de subjuntivo"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_subjonctif_plus_que_parfait",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_subjonctif_plus_que_parfait_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bien qu'il eût mangé."
+			],
+			"es": [
+				"Aunque hubiera comido."
+			]
+		},
+		"l_es_subjonctif_plus_que_parfait_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne pensais pas qu'elle fût arrivée."
+			],
+			"es": [
+				"No pensaba que ella hubiera llegado."
+			]
+		},
+		"l_es_subjonctif_plus_que_parfait_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si j'avais su, je serais venu."
+			],
+			"es": [
+				"Si lo hubiera sabido, habría venido."
+			]
+		},
+		"l_es_subjonctif_plus_que_parfait_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il aurait aimé que tu aies envoyé une carte."
+			],
+			"es": [
+				"Le habría gustado que hubieras mandado una postal."
+			]
+		},
+		"l_es_subjonctif_plus_que_parfait_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que j'eusse parlé"
+			],
+			"es": [
+				"hubiera hablado"
+			]
+		},
+		"l_es_subjonctif_plus_que_parfait_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que tu eusses parlé"
+			],
+			"es": [
+				"hubieras hablado"
+			]
+		},
+		"l_es_subjonctif_plus_que_parfait_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que nous eussions parlé"
+			],
+			"es": [
+				"hubiéramos hablado"
+			]
+		},
+		"l_es_subjonctif_plus_que_parfait_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qu'ils eussent parlé"
+			],
+			"es": [
+				"hubieran hablado"
+			]
+		},
+		"l_es_subjonctif_plus_que_parfait_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que j'eusse mangé"
+			],
+			"es": [
+				"hubiera comido"
+			]
+		},
+		"l_es_subjonctif_plus_que_parfait_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que j'eusse vécu"
+			],
+			"es": [
+				"hubiera vivido"
+			]
+		}
+	}
+}

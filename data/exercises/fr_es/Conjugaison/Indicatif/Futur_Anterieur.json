@@ -1,0 +1,60 @@
+{
+	"schema": 1,
+	"lesson": "l_es_futur_anterieur",
+	"src": "fr",
+	"dst": "es",
+	"title": "Le futur antérieur de l'indicatif — exercices",
+	"subtopics": [
+		{
+			"id": "l_es_futur_anterieur_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_es_futur_anterieur_ex_01",
+					"type": "typing",
+					"prompt": "Quand tu arriveras, j'aurai déjà mangé",
+					"answer": [
+						"Cuando llegues, ya habré comido"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_futur_anterieur_ex_02",
+					"type": "typing",
+					"prompt": "Dans une heure, il sera parti",
+					"answer": [
+						"En una hora, se habrá ido"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_futur_anterieur_ex_03",
+					"type": "typing",
+					"prompt": "Avant demain, nous aurons fini",
+					"answer": [
+						"Antes de mañana, habremos terminado"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_futur_anterieur_ex_04",
+					"type": "typing",
+					"prompt": "Tu auras reçu mon message",
+					"answer": [
+						"Habrás recibido mi mensaje"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_futur_anterieur_ex_05",
+					"type": "typing",
+					"prompt": "Il aura probablement oublié ses affaires",
+					"answer": [
+						"Probablemente habrá olvidado sus cosas"
+					],
+					"explanation": "Traduire en espagnol."
+				}
+			]
+		}
+	]
+}

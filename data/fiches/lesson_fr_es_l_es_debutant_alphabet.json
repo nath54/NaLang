@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_es_debutant_alphabet",
+	"name": {
+		"fr": "Alphabet et prononciation",
+		"es": "El alfabeto y la pronunciación"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_debutant_alphabet",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_debutant_alphabet_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'alphabet"
+			],
+			"es": [
+				"el alfabeto"
+			]
+		},
+		"l_es_debutant_alphabet_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la lettre « ñ »"
+			],
+			"es": [
+				"eñe"
+			]
+		},
+		"l_es_debutant_alphabet_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Espagne"
+			],
+			"es": [
+				"España"
+			]
+		},
+		"l_es_debutant_alphabet_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"espagnol"
+			],
+			"es": [
+				"español"
+			]
+		},
+		"l_es_debutant_alphabet_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"année"
+			],
+			"es": [
+				"el año"
+			]
+		},
+		"l_es_debutant_alphabet_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"maison"
+			],
+			"es": [
+				"casa"
+			]
+		},
+		"l_es_debutant_alphabet_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ciel"
+			],
+			"es": [
+				"el cielo"
+			]
+		},
+		"l_es_debutant_alphabet_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"gens"
+			],
+			"es": [
+				"gente"
+			]
+		},
+		"l_es_debutant_alphabet_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jouer"
+			],
+			"es": [
+				"jugar"
+			]
+		},
+		"l_es_debutant_alphabet_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"appeler"
+			],
+			"es": [
+				"llamar"
+			]
+		},
+		"l_es_debutant_alphabet_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"enfant"
+			],
+			"es": [
+				"el niño"
+			]
+		},
+		"l_es_debutant_alphabet_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"souris"
+			],
+			"es": [
+				"ratón"
+			]
+		},
+		"l_es_debutant_alphabet_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chien"
+			],
+			"es": [
+				"el perro"
+			]
+		},
+		"l_es_debutant_alphabet_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chaussure"
+			],
+			"es": [
+				"zapato"
+			]
+		}
+	}
+}

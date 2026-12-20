@@ -1,0 +1,104 @@
+{
+	"schema": 2,
+	"id": "l_es_construction_phrase",
+	"name": {
+		"fr": "La construction de la phrase",
+		"es": "La construcción de la frase"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_construction_phrase",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_construction_phrase_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Marie mange une pomme."
+			],
+			"es": [
+				"María come una manzana."
+			]
+		},
+		"l_es_construction_phrase_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le garçon lit un livre."
+			],
+			"es": [
+				"El niño lee un libro."
+			]
+		},
+		"l_es_construction_phrase_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je veux voir un film."
+			],
+			"es": [
+				"Quiero ver una película."
+			]
+		},
+		"l_es_construction_phrase_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous sommes allés au cinéma."
+			],
+			"es": [
+				"Fuimos al cine."
+			]
+		},
+		"l_es_construction_phrase_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est à la maison."
+			],
+			"es": [
+				"Ella está en casa."
+			]
+		},
+		"l_es_construction_phrase_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il parle espagnol."
+			],
+			"es": [
+				"Él habla español."
+			]
+		},
+		"l_es_construction_phrase_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils habitent à Madrid."
+			],
+			"es": [
+				"Ellos viven en Madrid."
+			]
+		},
+		"l_es_construction_phrase_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Demain, nous irons à la plage."
+			],
+			"es": [
+				"Mañana iremos a la playa."
+			]
+		}
+	}
+}

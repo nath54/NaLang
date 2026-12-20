@@ -1,0 +1,78 @@
+{
+	"schema": 1,
+	"lesson": "l_es_conditionnel_present",
+	"src": "fr",
+	"dst": "es",
+	"title": "Le conditionnel présent — exercices",
+	"subtopics": [
+		{
+			"id": "l_es_conditionnel_present_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_es_conditionnel_present_ex_01",
+					"type": "typing",
+					"prompt": "Voudrais-tu venir voir un film avec moi ce soir ?",
+					"answer": [
+						"¿Te gustaría venir a ver una película esta noche conmigo?"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_conditionnel_present_ex_02",
+					"type": "typing",
+					"prompt": "Puis-je avoir un verre d'eau, s'il vous plaît ?",
+					"answer": [
+						"¿Podría darme un vaso de agua, por favor?"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_conditionnel_present_ex_03",
+					"type": "typing",
+					"prompt": "Cela me ferait plaisir!",
+					"answer": [
+						"¡Me encantaría que!"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_conditionnel_present_ex_04",
+					"type": "typing",
+					"prompt": "Le réfrigérateur est vide, ne serait-il pas temps de le remplir ?",
+					"answer": [
+						"La nevera está vacía, ¿no debería ser hora de rellenarla?"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_conditionnel_present_ex_05",
+					"type": "typing",
+					"prompt": "Il pourrait pleuvoir aujourd'hui",
+					"answer": [
+						"Podría llover hoy"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_conditionnel_present_ex_06",
+					"type": "typing",
+					"prompt": "Je pensais que tu serais chez toi!",
+					"answer": [
+						"¡Pensé que estarías en casa!"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_conditionnel_present_ex_07",
+					"type": "typing",
+					"prompt": "Albi avait dit qu'elle irait ailleurs",
+					"answer": [
+						"Albi había dicho que iría a otra parte"
+					],
+					"explanation": "Traduire en espagnol."
+				}
+			]
+		}
+	]
+}

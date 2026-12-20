@@ -1,0 +1,214 @@
+{
+	"schema": 2,
+	"id": "l_es_negation",
+	"name": {
+		"fr": "La négation",
+		"es": "La negación"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_negation",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_negation_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ne... pas"
+			],
+			"es": [
+				"no"
+			]
+		},
+		"l_es_negation_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jamais"
+			],
+			"es": [
+				"nunca"
+			]
+		},
+		"l_es_negation_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"personne"
+			],
+			"es": [
+				"nadie"
+			]
+		},
+		"l_es_negation_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rien"
+			],
+			"es": [
+				"nada"
+			]
+		},
+		"l_es_negation_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aucun (devant nom masculin singulier)"
+			],
+			"es": [
+				"ningún"
+			]
+		},
+		"l_es_negation_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aucun (forme complète)"
+			],
+			"es": [
+				"ninguno"
+			]
+		},
+		"l_es_negation_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"non plus"
+			],
+			"es": [
+				"tampoco"
+			]
+		},
+		"l_es_negation_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ne... plus"
+			],
+			"es": [
+				"ya no"
+			]
+		},
+		"l_es_negation_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pas encore"
+			],
+			"es": [
+				"todavía no"
+			]
+		},
+		"l_es_negation_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne parle pas espagnol."
+			],
+			"es": [
+				"No hablo español."
+			]
+		},
+		"l_es_negation_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"María ne vient pas aujourd'hui."
+			],
+			"es": [
+				"María no viene hoy."
+			]
+		},
+		"l_es_negation_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne vais jamais au cinéma."
+			],
+			"es": [
+				"Nunca voy al cine."
+			]
+		},
+		"l_es_negation_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il n'y a personne ici."
+			],
+			"es": [
+				"No hay nadie aquí."
+			]
+		},
+		"l_es_negation_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne veux rien."
+			],
+			"es": [
+				"No quiero nada."
+			]
+		},
+		"l_es_negation_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Personne ne le sait."
+			],
+			"es": [
+				"Nadie lo sabe."
+			]
+		},
+		"l_es_negation_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je n'ai aucun livre."
+			],
+			"es": [
+				"No tengo ningún libro."
+			]
+		},
+		"l_es_negation_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Moi non plus, je ne le comprends pas."
+			],
+			"es": [
+				"Yo tampoco lo entiendo."
+			]
+		},
+		"l_es_negation_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il vaut mieux ne rien dire."
+			],
+			"es": [
+				"Es mejor no decir nada."
+			]
+		}
+	}
+}

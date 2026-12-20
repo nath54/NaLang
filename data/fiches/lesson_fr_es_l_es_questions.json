@@ -1,0 +1,214 @@
+{
+	"schema": 2,
+	"id": "l_es_questions",
+	"name": {
+		"fr": "Les questions espagnoles",
+		"es": "Las preguntas en español"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_questions",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_questions_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quoi ?"
+			],
+			"es": [
+				"¿Qué?"
+			]
+		},
+		"l_es_questions_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Qui ?"
+			],
+			"es": [
+				"¿Quién?"
+			]
+		},
+		"l_es_questions_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Où ?"
+			],
+			"es": [
+				"¿Dónde?"
+			]
+		},
+		"l_es_questions_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quand ?"
+			],
+			"es": [
+				"¿Cuándo?"
+			]
+		},
+		"l_es_questions_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pourquoi ?"
+			],
+			"es": [
+				"¿Por qué?"
+			]
+		},
+		"l_es_questions_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Comment ?"
+			],
+			"es": [
+				"¿Cómo?"
+			]
+		},
+		"l_es_questions_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Lequel ?"
+			],
+			"es": [
+				"¿Cuál?"
+			]
+		},
+		"l_es_questions_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Combien ? (masculin)"
+			],
+			"es": [
+				"¿Cuántos?"
+			]
+		},
+		"l_es_questions_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Combien ? (féminin)"
+			],
+			"es": [
+				"¿Cuántas?"
+			]
+		},
+		"l_es_questions_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tu viens à la fête ?"
+			],
+			"es": [
+				"¿Vienes a la fiesta?"
+			]
+		},
+		"l_es_questions_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ton frère est-il grand ?"
+			],
+			"es": [
+				"¿Es alto tu hermano?"
+			]
+		},
+		"l_es_questions_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"As-tu faim ?"
+			],
+			"es": [
+				"¿Tienes hambre?"
+			]
+		},
+		"l_es_questions_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Aimes-tu la musique ?"
+			],
+			"es": [
+				"¿Te gusta la música?"
+			]
+		},
+		"l_es_questions_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Qu'est-ce que tu fais ?"
+			],
+			"es": [
+				"¿Qué haces?"
+			]
+		},
+		"l_es_questions_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Qui est-il ?"
+			],
+			"es": [
+				"¿Quién es él?"
+			]
+		},
+		"l_es_questions_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Où habites-tu ?"
+			],
+			"es": [
+				"¿Dónde vives?"
+			]
+		},
+		"l_es_questions_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Où sont les toilettes ?"
+			],
+			"es": [
+				"¿Dónde está el baño?"
+			]
+		},
+		"l_es_questions_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Comment tu t'appelles ?"
+			],
+			"es": [
+				"¿Cómo te llamas?"
+			]
+		}
+	}
+}

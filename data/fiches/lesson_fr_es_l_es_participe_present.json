@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_es_participe_present",
+	"name": {
+		"fr": "Le participe présent",
+		"es": "El participio presente"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_participe_present",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_participe_present_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"parlant"
+			],
+			"es": [
+				"hablando"
+			]
+		},
+		"l_es_participe_present_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mangeant"
+			],
+			"es": [
+				"comiendo"
+			]
+		},
+		"l_es_participe_present_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vivant"
+			],
+			"es": [
+				"viviendo"
+			]
+		},
+		"l_es_participe_present_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"étant"
+			],
+			"es": [
+				"siendo"
+			]
+		},
+		"l_es_participe_present_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ayant"
+			],
+			"es": [
+				"habiendo"
+			]
+		},
+		"l_es_participe_present_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"En arrivant, il a vu le professeur."
+			],
+			"es": [
+				"Al llegar, vio al profesor."
+			]
+		},
+		"l_es_participe_present_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"En marchant, elle écoute de la musique."
+			],
+			"es": [
+				"Caminando, ella escucha música."
+			]
+		},
+		"l_es_participe_present_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"hablar (participe présent)"
+			],
+			"es": [
+				"hablando"
+			]
+		},
+		"l_es_participe_present_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comer (participe présent)"
+			],
+			"es": [
+				"comiendo"
+			]
+		},
+		"l_es_participe_present_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vivir (participe présent)"
+			],
+			"es": [
+				"viviendo"
+			]
+		},
+		"l_es_participe_present_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ser (participe présent)"
+			],
+			"es": [
+				"siendo"
+			]
+		},
+		"l_es_participe_present_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tener (participe présent)"
+			],
+			"es": [
+				"teniendo"
+			]
+		}
+	}
+}

@@ -1,0 +1,225 @@
+{
+	"schema": 2,
+	"id": "l_es_adjectifs",
+	"name": {
+		"fr": "Les adjectifs espagnols",
+		"es": "Los adjetivos en español"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_adjectifs",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_adjectifs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"grand (taille)"
+			],
+			"es": [
+				"alto"
+			]
+		},
+		"l_es_adjectifs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"joli"
+			],
+			"es": [
+				"bonito"
+			]
+		},
+		"l_es_adjectifs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"joyeux / joyeuse"
+			],
+			"es": [
+				"alegre"
+			]
+		},
+		"l_es_adjectifs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"intelligent / intelligente"
+			],
+			"es": [
+				"inteligente"
+			]
+		},
+		"l_es_adjectifs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"facile"
+			],
+			"es": [
+				"fácil"
+			]
+		},
+		"l_es_adjectifs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bon"
+			],
+			"es": [
+				"bueno"
+			]
+		},
+		"l_es_adjectifs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mauvais"
+			],
+			"es": [
+				"malo"
+			]
+		},
+		"l_es_adjectifs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"grand"
+			],
+			"es": [
+				"grande"
+			]
+		},
+		"l_es_adjectifs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"petit"
+			],
+			"es": [
+				"pequeño"
+			]
+		},
+		"l_es_adjectifs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rouge"
+			],
+			"es": [
+				"rojo"
+			]
+		},
+		"l_es_adjectifs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une grande maison"
+			],
+			"es": [
+				"una casa grande"
+			]
+		},
+		"l_es_adjectifs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une voiture rouge"
+			],
+			"es": [
+				"un coche rojo"
+			]
+		},
+		"l_es_adjectifs_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un bon homme"
+			],
+			"es": [
+				"un buen hombre"
+			]
+		},
+		"l_es_adjectifs_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une grande idée"
+			],
+			"es": [
+				"una gran idea"
+			]
+		},
+		"l_es_adjectifs_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"María est plus grande que Juan."
+			],
+			"es": [
+				"María es más alta que Juan."
+			]
+		},
+		"l_es_adjectifs_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce livre est moins intéressant que l'autre."
+			],
+			"es": [
+				"Este libro es menos interesante que el otro."
+			]
+		},
+		"l_es_adjectifs_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pedro est aussi intelligent que sa sœur."
+			],
+			"es": [
+				"Pedro es tan inteligente como su hermana."
+			]
+		},
+		"l_es_adjectifs_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"C'est le garçon le plus grand de la classe."
+			],
+			"es": [
+				"Es el chico más alto de la clase."
+			]
+		},
+		"l_es_adjectifs_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce film est très intéressant."
+			],
+			"es": [
+				"Esta película es interesantísima."
+			]
+		}
+	}
+}

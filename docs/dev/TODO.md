@@ -46,6 +46,7 @@ See `docs/dev/CONTENT_GUIDE.md` for the detailed content inventory and expansion
 - [ ] Test live UI locale switching with long labels.
 - [ ] Document available content per language pair inside the app or course selector.
 - [ ] Complete legacy `fr→es`, `fr→en`, `fr→kr`, `fr→cn`, `fr→jp` pairs in packs.
+  - [x] `fr→es` complete: 8 units / 46 lessons, exercises, handcrafted sheets, BBCode/content fixes.
 - [ ] Add new source-language starter paths (`en→es`, `en→de`, then others).
 
 ### 4. Statistics follow-ups — P2

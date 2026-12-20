@@ -1,0 +1,236 @@
+{
+	"schema": 2,
+	"id": "l_es_pronoms_demonstratifs",
+	"name": {
+		"fr": "Les pronoms démonstratifs",
+		"es": "Los pronombres demostrativos"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_pronoms_demonstratifs",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_pronoms_demonstratifs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"celui-ci (masculin)"
+			],
+			"es": [
+				"este"
+			]
+		},
+		"l_es_pronoms_demonstratifs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"celle-ci (féminin)"
+			],
+			"es": [
+				"esta"
+			]
+		},
+		"l_es_pronoms_demonstratifs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ceux-ci (masculin)"
+			],
+			"es": [
+				"estos"
+			]
+		},
+		"l_es_pronoms_demonstratifs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"celles-ci (féminin)"
+			],
+			"es": [
+				"estas"
+			]
+		},
+		"l_es_pronoms_demonstratifs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"celui-là / celle-là (distance moyenne)"
+			],
+			"es": [
+				"ese"
+			]
+		},
+		"l_es_pronoms_demonstratifs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"celle-là (distance moyenne, féminin)"
+			],
+			"es": [
+				"esa"
+			]
+		},
+		"l_es_pronoms_demonstratifs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ceux-là (distance moyenne, masculin)"
+			],
+			"es": [
+				"esos"
+			]
+		},
+		"l_es_pronoms_demonstratifs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"celles-là (distance moyenne, féminin)"
+			],
+			"es": [
+				"esas"
+			]
+		},
+		"l_es_pronoms_demonstratifs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"celui-là (éloigné, masculin)"
+			],
+			"es": [
+				"aquel"
+			]
+		},
+		"l_es_pronoms_demonstratifs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"celle-là (éloignée, féminin)"
+			],
+			"es": [
+				"aquella"
+			]
+		},
+		"l_es_pronoms_demonstratifs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ceux-là (éloignés, masculin)"
+			],
+			"es": [
+				"aquellos"
+			]
+		},
+		"l_es_pronoms_demonstratifs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"celles-là (éloignées, féminin)"
+			],
+			"es": [
+				"aquellas"
+			]
+		},
+		"l_es_pronoms_demonstratifs_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ceci"
+			],
+			"es": [
+				"esto"
+			]
+		},
+		"l_es_pronoms_demonstratifs_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cela"
+			],
+			"es": [
+				"eso"
+			]
+		},
+		"l_es_pronoms_demonstratifs_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cela là-bas"
+			],
+			"es": [
+				"aquello"
+			]
+		},
+		"l_es_pronoms_demonstratifs_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'aime ce livre."
+			],
+			"es": [
+				"Me gusta este libro."
+			]
+		},
+		"l_es_pronoms_demonstratifs_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'aime celui-ci."
+			],
+			"es": [
+				"Me gusta este."
+			]
+		},
+		"l_es_pronoms_demonstratifs_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je n'aime pas cela."
+			],
+			"es": [
+				"No me gusta eso."
+			]
+		},
+		"l_es_pronoms_demonstratifs_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Celle-là est ta maison."
+			],
+			"es": [
+				"Esa es tu casa."
+			]
+		},
+		"l_es_pronoms_demonstratifs_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cela là-bas était incroyable."
+			],
+			"es": [
+				"Aquello fue increíble."
+			]
+		}
+	}
+}

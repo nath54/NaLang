@@ -1,0 +1,152 @@
+{
+	"schema": 1,
+	"lesson": "l_es_debutant_genres_articles",
+	"src": "fr",
+	"dst": "es",
+	"title": "Genres et articles — exercices",
+	"subtopics": [
+		{
+			"id": "genres",
+			"title": "Genre des noms",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel est le genre de « casa » ?",
+					"choices": [
+						"féminin",
+						"masculin",
+						"les deux"
+					],
+					"answer": 0,
+					"explanation": "casa est féminin : la casa.",
+					"id": "l_es_debutant_genres_articles_s01_ex01"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Quel est le genre de « problema » ?",
+					"choices": [
+						"masculin",
+						"féminin",
+						"neutre"
+					],
+					"answer": 0,
+					"explanation": "problema est masculin malgré le -a : el problema.",
+					"id": "l_es_debutant_genres_articles_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« main » en espagnol est ___.",
+					"translation": "« main » en espagnol est la mano.",
+					"answer": [
+						"la mano"
+					],
+					"explanation": "mano est féminin : la mano.",
+					"id": "l_es_debutant_genres_articles_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : le livre.",
+					"answer": [
+						"el libro"
+					],
+					"explanation": "libro est masculin : el libro.",
+					"id": "l_es_debutant_genres_articles_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "articles_definis",
+			"title": "Articles définis",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel article accompagne « libros » ?",
+					"choices": [
+						"los",
+						"las",
+						"el"
+					],
+					"answer": 0,
+					"explanation": "libros est masculin pluriel : los libros.",
+					"id": "l_es_debutant_genres_articles_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "La maison = ___ casa.",
+					"translation": "La maison = La casa.",
+					"answer": [
+						"La"
+					],
+					"explanation": "casa est féminin singulier : la casa.",
+					"id": "l_es_debutant_genres_articles_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Les maisons = ___ casas.",
+					"translation": "Les maisons = Las casas.",
+					"answer": [
+						"Las"
+					],
+					"explanation": "casas est féminin pluriel : las casas.",
+					"id": "l_es_debutant_genres_articles_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : le garçon.",
+					"answer": [
+						"el niño"
+					],
+					"explanation": "niño est masculin singulier : el niño.",
+					"id": "l_es_debutant_genres_articles_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "articles_indefinis",
+			"title": "Articles indéfinis et pluriels",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel article accompagne « una » ?",
+					"choices": [
+						"un nom féminin",
+						"un nom masculin",
+						"un nom pluriel"
+					],
+					"answer": 0,
+					"explanation": "una s'utilise avec un nom féminin singulier.",
+					"id": "l_es_debutant_genres_articles_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Un garçon = ___ niño.",
+					"translation": "Un garçon = un niño.",
+					"answer": [
+						"un"
+					],
+					"explanation": "un niño = un garçon.",
+					"id": "l_es_debutant_genres_articles_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Des livres = ___ libros.",
+					"translation": "Des livres = unos libros.",
+					"answer": [
+						"unos"
+					],
+					"explanation": "unos libros = des livres.",
+					"id": "l_es_debutant_genres_articles_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : des maisons.",
+					"answer": [
+						"unas casas"
+					],
+					"explanation": "unas casas = des maisons.",
+					"id": "l_es_debutant_genres_articles_s03_ex04"
+				}
+			]
+		}
+	]
+}

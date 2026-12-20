@@ -1,0 +1,181 @@
+{
+	"schema": 2,
+	"id": "l_es_alphabet",
+	"name": {
+		"fr": "L'alphabet espagnol",
+		"es": "El alfabeto español"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_alphabet",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_alphabet_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'alphabet"
+			],
+			"es": [
+				"el alfabeto"
+			]
+		},
+		"l_es_alphabet_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la lettre ñ"
+			],
+			"es": [
+				"la letra « ñ »"
+			]
+		},
+		"l_es_alphabet_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le nom de la lettre ñ"
+			],
+			"es": [
+				"eñe"
+			]
+		},
+		"l_es_alphabet_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le nom de la lettre h"
+			],
+			"es": [
+				"hache"
+			]
+		},
+		"l_es_alphabet_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le nom de la lettre j"
+			],
+			"es": [
+				"jota"
+			]
+		},
+		"l_es_alphabet_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le nom de la lettre x"
+			],
+			"es": [
+				"equis"
+			]
+		},
+		"l_es_alphabet_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le nom de la lettre b"
+			],
+			"es": [
+				"be"
+			]
+		},
+		"l_es_alphabet_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le nom de la lettre c"
+			],
+			"es": [
+				"ce"
+			]
+		},
+		"l_es_alphabet_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"garçon"
+			],
+			"es": [
+				"chico"
+			]
+		},
+		"l_es_alphabet_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"flamme"
+			],
+			"es": [
+				"llama"
+			]
+		},
+		"l_es_alphabet_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chien"
+			],
+			"es": [
+				"perro"
+			]
+		},
+		"l_es_alphabet_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"oui"
+			],
+			"es": [
+				"sí"
+			]
+		},
+		"l_es_alphabet_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"si (condition)"
+			],
+			"es": [
+				"si"
+			]
+		},
+		"l_es_alphabet_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'accent"
+			],
+			"es": [
+				"el acento"
+			]
+		},
+		"l_es_alphabet_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lettre toujours muette"
+			],
+			"es": [
+				"h"
+			]
+		}
+	}
+}

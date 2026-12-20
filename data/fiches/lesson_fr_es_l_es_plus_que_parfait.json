@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_es_plus_que_parfait",
+	"name": {
+		"fr": "Le plus-que-parfait de l'indicatif",
+		"es": "El pluscuamperfecto de indicativo"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_plus_que_parfait",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_plus_que_parfait_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'avais déjà mangé."
+			],
+			"es": [
+				"Ya había comido."
+			]
+		},
+		"l_es_plus_que_parfait_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il était parti avant nous."
+			],
+			"es": [
+				"Se había ido antes que nosotros."
+			]
+		},
+		"l_es_plus_que_parfait_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous avions étudié."
+			],
+			"es": [
+				"Habíamos estudiado."
+			]
+		},
+		"l_es_plus_que_parfait_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle avait fini son travail."
+			],
+			"es": [
+				"Ella había terminado su trabajo."
+			]
+		},
+		"l_es_plus_que_parfait_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Paula avait beaucoup pleuré pendant le déménagement."
+			],
+			"es": [
+				"Paula había llorado mucho durante la mudanza."
+			]
+		},
+		"l_es_plus_que_parfait_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'avais parlé"
+			],
+			"es": [
+				"había hablado"
+			]
+		},
+		"l_es_plus_que_parfait_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu avais parlé"
+			],
+			"es": [
+				"habías hablado"
+			]
+		},
+		"l_es_plus_que_parfait_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous avions parlé"
+			],
+			"es": [
+				"habíamos hablado"
+			]
+		},
+		"l_es_plus_que_parfait_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles avaient parlé"
+			],
+			"es": [
+				"habían hablado"
+			]
+		},
+		"l_es_plus_que_parfait_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'avais mangé"
+			],
+			"es": [
+				"había comido"
+			]
+		}
+	}
+}

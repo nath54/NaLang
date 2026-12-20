@@ -1,0 +1,60 @@
+{
+	"schema": 1,
+	"lesson": "l_es_subjonctif_present",
+	"src": "fr",
+	"dst": "es",
+	"title": "Le présent du subjonctif — exercices",
+	"subtopics": [
+		{
+			"id": "l_es_subjonctif_present_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_es_subjonctif_present_ex_01",
+					"type": "typing",
+					"prompt": "Je ne pense pas être sobre",
+					"answer": [
+						"No creo que esté sobrio"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_subjonctif_present_ex_02",
+					"type": "typing",
+					"prompt": "Nous jouons au basket bien qu'il pleuve",
+					"answer": [
+						"Jugamos al baloncesto aunque llueva"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_subjonctif_present_ex_03",
+					"type": "typing",
+					"prompt": "Peut-être que Juan est là-bas?",
+					"answer": [
+						"¿Quizás Juan esté ahí?"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_subjonctif_present_ex_04",
+					"type": "typing",
+					"prompt": "Sans que ce soit bien difficile, ils font attention",
+					"answer": [
+						"Sin que sea muy difícil, tienen cuidado"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_subjonctif_present_ex_05",
+					"type": "typing",
+					"prompt": "Ne pleure pas!",
+					"answer": [
+						"¡No llores!"
+					],
+					"explanation": "Traduire en espagnol."
+				}
+			]
+		}
+	]
+}

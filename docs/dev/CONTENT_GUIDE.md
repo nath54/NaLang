@@ -19,14 +19,16 @@ pairs:
 | --- | ---: | --- | --- | --- | --- |
 | `fr→de` | 68 | 10 units / 68 lessons | 68 lessons | 68 handcrafted | Complete |
 | `en→fr` | 80 | 44 units / 80 lessons | 80 lessons | 80 handcrafted | Complete |
-| `fr→es` | 40 | — | — | — | Legacy texts only |
+| `fr→es` | 46 | 8 units / 46 lessons | 46 lessons | 46 handcrafted | Complete |
 | `fr→en` | 49 | — | — | — | Legacy texts only |
 | `fr→kr` | 53 | — | — | — | Legacy texts only |
 | `fr→cn` | 61 | — | — | — | Legacy texts only |
 | `fr→jp` | 63 | — | — | — | Legacy texts only |
 
-There are 266 legacy lessons across the five course-only pairs that still need auditing,
-curriculum metadata, exercises and handcrafted lesson sheets.
+`fr→es` is now complete with 46 lessons (including a beginner unit), curricula,
+exercise banks and 46 handcrafted sheets. Across the remaining four legacy pairs
+(`fr→en`, `fr→kr`, `fr→cn`, `fr→jp`), 226 lessons still need curricula, exercise banks
+and handcrafted lesson sheets.
 
 `ru` data has been removed from the source content.
 
@@ -114,7 +116,7 @@ A pair is considered complete when:
 Recommended order (adjustable): complete the smallest legacy pair first to establish
 the workflow, then continue by priority.
 
-1. `fr→es` — 40 lessons
+1. `fr→es` — complete (46 lessons including beginner unit)
 2. `fr→en` — 49 lessons
 3. `fr→kr` — 53 lessons
 4. `fr→cn` — 61 lessons
@@ -129,6 +131,15 @@ For each pair, work in packs:
 - **Pack C — core grammar and vocabulary:** add exercises/sheets lesson by lesson,
   usually 5–10 lessons per batch, validating after every pack.
 - **Pack D — advanced lessons:** finish the remaining lessons and audit the whole pair.
+
+Progress:
+
+- `fr→es`: Pack A done — legacy 40 lessons structured in 7 units with 40 exercise
+  banks; malformed BBCode fixed in `Prepositions.txt`, `Alphabet.txt` and
+  `Sons_Specifiques.txt`; negation example corrected in `Negation.txt`.
+- `fr→es`: Pack B done — `u0_debutant` added with 6 lessons, 6 exercise banks and
+  6 handcrafted sheets (46 lessons total in 8 units).
+- `fr→es`: all 46 handcrafted lesson sheets complete; pair finished.
 
 ### Phase 2 — Add new source-language pairs
 

@@ -1,0 +1,159 @@
+{
+	"schema": 2,
+	"id": "l_es_subjonctif_present",
+	"name": {
+		"fr": "Le présent du subjonctif",
+		"es": "El presente de subjuntivo"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"lesson": "l_es_subjonctif_present",
+	"curriculum": "fr_es",
+	"elements": {
+		"l_es_subjonctif_present_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne pense pas être sobre."
+			],
+			"es": [
+				"No creo que esté sobrio."
+			]
+		},
+		"l_es_subjonctif_present_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous jouons au basket bien qu'il pleuve."
+			],
+			"es": [
+				"Jugamos al baloncesto aunque llueva."
+			]
+		},
+		"l_es_subjonctif_present_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Peut-être que Juan est là-bas ?"
+			],
+			"es": [
+				"¿Quizás Juan esté ahí?"
+			]
+		},
+		"l_es_subjonctif_present_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Sans que ce soit bien difficile, ils font attention."
+			],
+			"es": [
+				"Sin que sea muy difícil, tienen cuidado."
+			]
+		},
+		"l_es_subjonctif_present_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ne pleure pas !"
+			],
+			"es": [
+				"¡No llores!"
+			]
+		},
+		"l_es_subjonctif_present_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que je parle"
+			],
+			"es": [
+				"que yo hable"
+			]
+		},
+		"l_es_subjonctif_present_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que tu parles"
+			],
+			"es": [
+				"que tú hables"
+			]
+		},
+		"l_es_subjonctif_present_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qu'il parle"
+			],
+			"es": [
+				"que él hable"
+			]
+		},
+		"l_es_subjonctif_present_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que nous parlions"
+			],
+			"es": [
+				"que nosotros hablemos"
+			]
+		},
+		"l_es_subjonctif_present_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qu'ils parlent"
+			],
+			"es": [
+				"que ellos hablen"
+			]
+		},
+		"l_es_subjonctif_present_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que je mange"
+			],
+			"es": [
+				"que yo coma"
+			]
+		},
+		"l_es_subjonctif_present_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que tu manges"
+			],
+			"es": [
+				"que tú comas"
+			]
+		},
+		"l_es_subjonctif_present_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que nous vivions"
+			],
+			"es": [
+				"que nosotros vivamos"
+			]
+		}
+	}
+}

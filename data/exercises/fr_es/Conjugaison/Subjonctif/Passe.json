@@ -1,0 +1,60 @@
+{
+	"schema": 1,
+	"lesson": "l_es_subjonctif_passe",
+	"src": "fr",
+	"dst": "es",
+	"title": "Le passé du subjonctif — exercices",
+	"subtopics": [
+		{
+			"id": "l_es_subjonctif_passe_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_es_subjonctif_passe_ex_01",
+					"type": "typing",
+					"prompt": "J'espère que tu aies réussi",
+					"answer": [
+						"Espero que hayas aprobado"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_subjonctif_passe_ex_02",
+					"type": "typing",
+					"prompt": "Il doute que nous soyons arrivés",
+					"answer": [
+						"Duda que hayamos llegado"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_subjonctif_passe_ex_03",
+					"type": "typing",
+					"prompt": "Bien qu'elle soit partie",
+					"answer": [
+						"Aunque ella se haya ido"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_subjonctif_passe_ex_04",
+					"type": "typing",
+					"prompt": "Je ne crois pas qu'il ait menti",
+					"answer": [
+						"No creo que haya mentido"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_subjonctif_passe_ex_05",
+					"type": "typing",
+					"prompt": "Il espère que tout se soit bien passé",
+					"answer": [
+						"Espera que todo haya ido bien"
+					],
+					"explanation": "Traduire en espagnol."
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,69 @@
+{
+	"schema": 1,
+	"lesson": "l_es_passe_compose",
+	"src": "fr",
+	"dst": "es",
+	"title": "Le passé composé de l'indicatif — exercices",
+	"subtopics": [
+		{
+			"id": "l_es_passe_compose_sub_01",
+			"title": "Traductions et exemples",
+			"exercises": [
+				{
+					"id": "l_es_passe_compose_ex_01",
+					"type": "typing",
+					"prompt": "J'ai étudié l'espagnol",
+					"answer": [
+						"He estudiado español"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_passe_compose_ex_02",
+					"type": "typing",
+					"prompt": "Nous avons vu un film",
+					"answer": [
+						"Hemos visto una película"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_passe_compose_ex_03",
+					"type": "typing",
+					"prompt": "Ils sont arrivés ce matin",
+					"answer": [
+						"Han llegado esta mañana"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_passe_compose_ex_04",
+					"type": "typing",
+					"prompt": "Elle a écrit une lettre",
+					"answer": [
+						"Ella ha escrito una carta"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_passe_compose_ex_05",
+					"type": "typing",
+					"prompt": "Cette semaine, Pablo a commencé un régime végétarien",
+					"answer": [
+						"Esta semana, Pablo ha empezado una dieta vegetariana"
+					],
+					"explanation": "Traduire en espagnol."
+				},
+				{
+					"id": "l_es_passe_compose_ex_06",
+					"type": "typing",
+					"prompt": "Mon petit frère est né il y a quelques jours",
+					"answer": [
+						"Mi hermano pequeño ha nacido hace unos días"
+					],
+					"explanation": "Traduire en espagnol."
+				}
+			]
+		}
+	]
+}

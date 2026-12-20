@@ -1,0 +1,521 @@
+{
+	"schema": 1,
+	"src": "fr",
+	"dst": "es",
+	"units": [
+		{
+			"id": "u0_debutant",
+			"title": "Débutant — les vraies bases",
+			"description": "Alphabet, salutations, pronoms et verbes essentiels, nombres, phrases simples, genres et articles.",
+			"lessons": [
+				{
+					"id": "l_es_debutant_alphabet",
+					"title": "Alphabet et prononciation",
+					"course": "Debutant/Alphabet_et_Prononciation.txt",
+					"exercises": "Debutant/Alphabet_et_Prononciation.json",
+					"prerequisites": [],
+					"sheet": "lesson_fr_es_l_es_debutant_alphabet.json"
+				},
+				{
+					"id": "l_es_debutant_salutations",
+					"title": "Salutations et se présenter",
+					"course": "Debutant/Salutations_et_Se_Presenter.txt",
+					"exercises": "Debutant/Salutations_et_Se_Presenter.json",
+					"prerequisites": [
+						"l_es_debutant_alphabet"
+					],
+					"sheet": "lesson_fr_es_l_es_debutant_salutations.json"
+				},
+				{
+					"id": "l_es_debutant_pronoms_verbes",
+					"title": "Pronoms et verbes essentiels",
+					"course": "Debutant/Pronoms_et_Verbes_Essentiels.txt",
+					"exercises": "Debutant/Pronoms_et_Verbes_Essentiels.json",
+					"prerequisites": [
+						"l_es_debutant_salutations"
+					],
+					"sheet": "lesson_fr_es_l_es_debutant_pronoms_verbes.json"
+				},
+				{
+					"id": "l_es_debutant_nombres",
+					"title": "Nombres et âge",
+					"course": "Debutant/Nombres_et_Age.txt",
+					"exercises": "Debutant/Nombres_et_Age.json",
+					"prerequisites": [
+						"l_es_debutant_pronoms_verbes"
+					],
+					"sheet": "lesson_fr_es_l_es_debutant_nombres.json"
+				},
+				{
+					"id": "l_es_debutant_phrases_questions",
+					"title": "Phrases simples et questions",
+					"course": "Debutant/Phrases_Simples_et_Questions.txt",
+					"exercises": "Debutant/Phrases_Simples_et_Questions.json",
+					"prerequisites": [
+						"l_es_debutant_nombres"
+					],
+					"sheet": "lesson_fr_es_l_es_debutant_phrases_questions.json"
+				},
+				{
+					"id": "l_es_debutant_genres_articles",
+					"title": "Genres et articles",
+					"course": "Debutant/Genres_et_Articles.txt",
+					"exercises": "Debutant/Genres_et_Articles.json",
+					"prerequisites": [
+						"l_es_debutant_phrases_questions"
+					],
+					"sheet": "lesson_fr_es_l_es_debutant_genres_articles.json"
+				}
+			]
+		},
+		{
+			"id": "u1_prononciation",
+			"title": "Prononciation",
+			"description": "Alphabet, accentuation et sons spécifiques de l'espagnol.",
+			"lessons": [
+				{
+					"id": "l_es_alphabet",
+					"title": "L'alphabet espagnol",
+					"course": "Prononciation/Alphabet.txt",
+					"exercises": "Prononciation/Alphabet.json",
+					"prerequisites": [
+						"l_es_debutant_genres_articles"
+					],
+					"sheet": "lesson_fr_es_l_es_alphabet.json"
+				},
+				{
+					"id": "l_es_accentuation",
+					"title": "L'accentuation espagnole",
+					"course": "Prononciation/Accentuation.txt",
+					"exercises": "Prononciation/Accentuation.json",
+					"prerequisites": [
+						"l_es_alphabet"
+					],
+					"sheet": "lesson_fr_es_l_es_accentuation.json"
+				},
+				{
+					"id": "l_es_sons_specifiques",
+					"title": "Les sons spécifiques de l'espagnol",
+					"course": "Prononciation/Sons_Specifiques.txt",
+					"exercises": "Prononciation/Sons_Specifiques.json",
+					"prerequisites": [
+						"l_es_accentuation"
+					],
+					"sheet": "lesson_fr_es_l_es_sons_specifiques.json"
+				}
+			]
+		},
+		{
+			"id": "u2_nombres",
+			"title": "Nombres et quantités",
+			"description": "Nombres cardinaux, ordinaux et expressions de quantité.",
+			"lessons": [
+				{
+					"id": "l_es_nombres_cardinaux",
+					"title": "Les nombres cardinaux",
+					"course": "Nombres/Cardinaux.txt",
+					"exercises": "Nombres/Cardinaux.json",
+					"prerequisites": [
+						"l_es_sons_specifiques"
+					],
+					"sheet": "lesson_fr_es_l_es_nombres_cardinaux.json"
+				},
+				{
+					"id": "l_es_nombres_ordinaux",
+					"title": "Les nombres ordinaux",
+					"course": "Nombres/Ordinaux.txt",
+					"exercises": "Nombres/Ordinaux.json",
+					"prerequisites": [
+						"l_es_nombres_cardinaux"
+					],
+					"sheet": "lesson_fr_es_l_es_nombres_ordinaux.json"
+				},
+				{
+					"id": "l_es_expressions_quantite",
+					"title": "Les expressions de quantité",
+					"course": "Nombres/Expressions_de_quantite.txt",
+					"exercises": "Nombres/Expressions_de_quantite.json",
+					"prerequisites": [
+						"l_es_nombres_ordinaux"
+					],
+					"sheet": "lesson_fr_es_l_es_expressions_quantite.json"
+				}
+			]
+		},
+		{
+			"id": "u3_grammaire_bases",
+			"title": "Grammaire — les bases",
+			"description": "Articles, adjectifs, pronoms, verbes, ser/estar, négation et questions.",
+			"lessons": [
+				{
+					"id": "l_es_articles",
+					"title": "Les articles espagnols",
+					"course": "Grammaire/Articles.txt",
+					"exercises": "Grammaire/Articles.json",
+					"prerequisites": [
+						"l_es_expressions_quantite"
+					],
+					"sheet": "lesson_fr_es_l_es_articles.json"
+				},
+				{
+					"id": "l_es_adjectifs",
+					"title": "Les adjectifs espagnols",
+					"course": "Grammaire/Adjectifs.txt",
+					"exercises": "Grammaire/Adjectifs.json",
+					"prerequisites": [
+						"l_es_articles"
+					],
+					"sheet": "lesson_fr_es_l_es_adjectifs.json"
+				},
+				{
+					"id": "l_es_pronoms_personnels",
+					"title": "Les pronoms personnels",
+					"course": "Grammaire/Pronoms_Personnels.txt",
+					"exercises": "Grammaire/Pronoms_Personnels.json",
+					"prerequisites": [
+						"l_es_adjectifs"
+					],
+					"sheet": "lesson_fr_es_l_es_pronoms_personnels.json"
+				},
+				{
+					"id": "l_es_pronoms_demonstratifs",
+					"title": "Les pronoms démonstratifs",
+					"course": "Grammaire/Pronoms_Demonstratifs.txt",
+					"exercises": "Grammaire/Pronoms_Demonstratifs.json",
+					"prerequisites": [
+						"l_es_pronoms_personnels"
+					],
+					"sheet": "lesson_fr_es_l_es_pronoms_demonstratifs.json"
+				},
+				{
+					"id": "l_es_verbes",
+					"title": "Les verbes espagnols",
+					"course": "Grammaire/Verbes.txt",
+					"exercises": "Grammaire/Verbes.json",
+					"prerequisites": [
+						"l_es_pronoms_demonstratifs"
+					],
+					"sheet": "lesson_fr_es_l_es_verbes.json"
+				},
+				{
+					"id": "l_es_ser_estar",
+					"title": "Ser vs Estar",
+					"course": "Grammaire/Ser_vs_Estar.txt",
+					"exercises": "Grammaire/Ser_vs_Estar.json",
+					"prerequisites": [
+						"l_es_verbes"
+					],
+					"sheet": "lesson_fr_es_l_es_ser_estar.json"
+				},
+				{
+					"id": "l_es_negation",
+					"title": "La négation",
+					"course": "Grammaire/Negation.txt",
+					"exercises": "Grammaire/Negation.json",
+					"prerequisites": [
+						"l_es_ser_estar"
+					],
+					"sheet": "lesson_fr_es_l_es_negation.json"
+				},
+				{
+					"id": "l_es_questions",
+					"title": "Les questions",
+					"course": "Grammaire/Questions.txt",
+					"exercises": "Grammaire/Questions.json",
+					"prerequisites": [
+						"l_es_negation"
+					],
+					"sheet": "lesson_fr_es_l_es_questions.json"
+				}
+			]
+		},
+		{
+			"id": "u4_grammaire_avancee",
+			"title": "Grammaire avancée",
+			"description": "Adverbes, comparaisons, conjonctions, construction de phrase et prépositions.",
+			"lessons": [
+				{
+					"id": "l_es_adverbes",
+					"title": "Les adverbes",
+					"course": "Grammaire/Adverbes.txt",
+					"exercises": "Grammaire/Adverbes.json",
+					"prerequisites": [
+						"l_es_questions"
+					],
+					"sheet": "lesson_fr_es_l_es_adverbes.json"
+				},
+				{
+					"id": "l_es_comparatifs_superlatifs",
+					"title": "Comparatifs et superlatifs",
+					"course": "Grammaire/Comparatifs_et_Superlatifs.txt",
+					"exercises": "Grammaire/Comparatifs_et_Superlatifs.json",
+					"prerequisites": [
+						"l_es_adverbes"
+					],
+					"sheet": "lesson_fr_es_l_es_comparatifs_superlatifs.json"
+				},
+				{
+					"id": "l_es_conjonctions",
+					"title": "Les conjonctions",
+					"course": "Grammaire/Conjonctions.txt",
+					"exercises": "Grammaire/Conjonctions.json",
+					"prerequisites": [
+						"l_es_comparatifs_superlatifs"
+					],
+					"sheet": "lesson_fr_es_l_es_conjonctions.json"
+				},
+				{
+					"id": "l_es_construction_phrase",
+					"title": "La construction de la phrase",
+					"course": "Grammaire/Construction_de_la_phrase.txt",
+					"exercises": "Grammaire/Construction_de_la_phrase.json",
+					"prerequisites": [
+						"l_es_conjonctions"
+					],
+					"sheet": "lesson_fr_es_l_es_construction_phrase.json"
+				},
+				{
+					"id": "l_es_prepositions",
+					"title": "Les prépositions",
+					"course": "Grammaire/Prepositions.txt",
+					"exercises": "Grammaire/Prepositions.json",
+					"prerequisites": [
+						"l_es_construction_phrase"
+					],
+					"sheet": "lesson_fr_es_l_es_prepositions.json"
+				},
+				{
+					"id": "l_es_por_para",
+					"title": "Por vs Para",
+					"course": "Grammaire/Por_vs_Para.txt",
+					"exercises": "Grammaire/Por_vs_Para.json",
+					"prerequisites": [
+						"l_es_prepositions"
+					],
+					"sheet": "lesson_fr_es_l_es_por_para.json"
+				}
+			]
+		},
+		{
+			"id": "u5_indicatif",
+			"title": "Conjugaison — indicatif",
+			"description": "Présent, temps du passé, futurs et conditionnels de l'indicatif.",
+			"lessons": [
+				{
+					"id": "l_es_present",
+					"title": "Le présent de l'indicatif",
+					"course": "Conjugaison/Indicatif/Present.txt",
+					"exercises": "Conjugaison/Indicatif/Present.json",
+					"prerequisites": [
+						"l_es_por_para"
+					],
+					"sheet": "lesson_fr_es_l_es_present.json"
+				},
+				{
+					"id": "l_es_imparfait",
+					"title": "L'imparfait de l'indicatif",
+					"course": "Conjugaison/Indicatif/Imparfait.txt",
+					"exercises": "Conjugaison/Indicatif/Imparfait.json",
+					"prerequisites": [
+						"l_es_present"
+					],
+					"sheet": "lesson_fr_es_l_es_imparfait.json"
+				},
+				{
+					"id": "l_es_passe_compose",
+					"title": "Le passé composé de l'indicatif",
+					"course": "Conjugaison/Indicatif/Passe_Compose.txt",
+					"exercises": "Conjugaison/Indicatif/Passe_Compose.json",
+					"prerequisites": [
+						"l_es_imparfait"
+					],
+					"sheet": "lesson_fr_es_l_es_passe_compose.json"
+				},
+				{
+					"id": "l_es_passe_simple",
+					"title": "Le passé simple de l'indicatif",
+					"course": "Conjugaison/Indicatif/Passe_Simple.txt",
+					"exercises": "Conjugaison/Indicatif/Passe_Simple.json",
+					"prerequisites": [
+						"l_es_passe_compose"
+					],
+					"sheet": "lesson_fr_es_l_es_passe_simple.json"
+				},
+				{
+					"id": "l_es_plus_que_parfait",
+					"title": "Le plus-que-parfait de l'indicatif",
+					"course": "Conjugaison/Indicatif/Plus_Que_Parfait.txt",
+					"exercises": "Conjugaison/Indicatif/Plus_Que_Parfait.json",
+					"prerequisites": [
+						"l_es_passe_simple"
+					],
+					"sheet": "lesson_fr_es_l_es_plus_que_parfait.json"
+				},
+				{
+					"id": "l_es_futur_simple",
+					"title": "Le futur simple de l'indicatif",
+					"course": "Conjugaison/Indicatif/Futur_Simple.txt",
+					"exercises": "Conjugaison/Indicatif/Futur_Simple.json",
+					"prerequisites": [
+						"l_es_plus_que_parfait"
+					],
+					"sheet": "lesson_fr_es_l_es_futur_simple.json"
+				},
+				{
+					"id": "l_es_futur_anterieur",
+					"title": "Le futur antérieur de l'indicatif",
+					"course": "Conjugaison/Indicatif/Futur_Anterieur.txt",
+					"exercises": "Conjugaison/Indicatif/Futur_Anterieur.json",
+					"prerequisites": [
+						"l_es_futur_simple"
+					],
+					"sheet": "lesson_fr_es_l_es_futur_anterieur.json"
+				},
+				{
+					"id": "l_es_conditionnel_present",
+					"title": "Le conditionnel présent",
+					"course": "Conjugaison/Indicatif/Conditionnel_Present.txt",
+					"exercises": "Conjugaison/Indicatif/Conditionnel_Present.json",
+					"prerequisites": [
+						"l_es_futur_anterieur"
+					],
+					"sheet": "lesson_fr_es_l_es_conditionnel_present.json"
+				},
+				{
+					"id": "l_es_conditionnel_passe",
+					"title": "Le conditionnel passé",
+					"course": "Conjugaison/Indicatif/Conditionnel_Passe.txt",
+					"exercises": "Conjugaison/Indicatif/Conditionnel_Passe.json",
+					"prerequisites": [
+						"l_es_conditionnel_present"
+					],
+					"sheet": "lesson_fr_es_l_es_conditionnel_passe.json"
+				}
+			]
+		},
+		{
+			"id": "u6_subjonctif",
+			"title": "Conjugaison — subjonctif",
+			"description": "Subjonctif présent, passé, imparfait, plus-que-parfait et futurs.",
+			"lessons": [
+				{
+					"id": "l_es_subjonctif_present",
+					"title": "Le présent du subjonctif",
+					"course": "Conjugaison/Subjonctif/Present.txt",
+					"exercises": "Conjugaison/Subjonctif/Present.json",
+					"prerequisites": [
+						"l_es_conditionnel_passe"
+					],
+					"sheet": "lesson_fr_es_l_es_subjonctif_present.json"
+				},
+				{
+					"id": "l_es_subjonctif_passe",
+					"title": "Le passé du subjonctif",
+					"course": "Conjugaison/Subjonctif/Passe.txt",
+					"exercises": "Conjugaison/Subjonctif/Passe.json",
+					"prerequisites": [
+						"l_es_subjonctif_present"
+					],
+					"sheet": "lesson_fr_es_l_es_subjonctif_passe.json"
+				},
+				{
+					"id": "l_es_subjonctif_imparfait",
+					"title": "L'imparfait du subjonctif",
+					"course": "Conjugaison/Subjonctif/Imparfait.txt",
+					"exercises": "Conjugaison/Subjonctif/Imparfait.json",
+					"prerequisites": [
+						"l_es_subjonctif_passe"
+					],
+					"sheet": "lesson_fr_es_l_es_subjonctif_imparfait.json"
+				},
+				{
+					"id": "l_es_subjonctif_plus_que_parfait",
+					"title": "Le plus-que-parfait du subjonctif",
+					"course": "Conjugaison/Subjonctif/Plus_Que_Parfait.txt",
+					"exercises": "Conjugaison/Subjonctif/Plus_Que_Parfait.json",
+					"prerequisites": [
+						"l_es_subjonctif_imparfait"
+					],
+					"sheet": "lesson_fr_es_l_es_subjonctif_plus_que_parfait.json"
+				},
+				{
+					"id": "l_es_subjonctif_futur",
+					"title": "Le futur du subjonctif",
+					"course": "Conjugaison/Subjonctif/Futur.txt",
+					"exercises": "Conjugaison/Subjonctif/Futur.json",
+					"prerequisites": [
+						"l_es_subjonctif_plus_que_parfait"
+					],
+					"sheet": "lesson_fr_es_l_es_subjonctif_futur.json"
+				},
+				{
+					"id": "l_es_subjonctif_futur_anterieur",
+					"title": "Le futur antérieur du subjonctif",
+					"course": "Conjugaison/Subjonctif/Futur_Anterieur.txt",
+					"exercises": "Conjugaison/Subjonctif/Futur_Anterieur.json",
+					"prerequisites": [
+						"l_es_subjonctif_futur"
+					],
+					"sheet": "lesson_fr_es_l_es_subjonctif_futur_anterieur.json"
+				}
+			]
+		},
+		{
+			"id": "u7_modes_et_formes",
+			"title": "Modes et formes verbales",
+			"description": "Impératif, infinitif, gérondif et participes.",
+			"lessons": [
+				{
+					"id": "l_es_imperatif",
+					"title": "L'impératif",
+					"course": "Conjugaison/Imperatif/Imperatif.txt",
+					"exercises": "Conjugaison/Imperatif/Imperatif.json",
+					"prerequisites": [
+						"l_es_subjonctif_futur_anterieur"
+					],
+					"sheet": "lesson_fr_es_l_es_imperatif.json"
+				},
+				{
+					"id": "l_es_infinitif",
+					"title": "L'infinitif",
+					"course": "Conjugaison/Formes/Infinitif.txt",
+					"exercises": "Conjugaison/Formes/Infinitif.json",
+					"prerequisites": [
+						"l_es_imperatif"
+					],
+					"sheet": "lesson_fr_es_l_es_infinitif.json"
+				},
+				{
+					"id": "l_es_gerondif",
+					"title": "Le gérondif",
+					"course": "Conjugaison/Formes/Le_Gerondif.txt",
+					"exercises": "Conjugaison/Formes/Le_Gerondif.json",
+					"prerequisites": [
+						"l_es_infinitif"
+					],
+					"sheet": "lesson_fr_es_l_es_gerondif.json"
+				},
+				{
+					"id": "l_es_participe_passe",
+					"title": "Le participe passé",
+					"course": "Conjugaison/Formes/Participe_Passe.txt",
+					"exercises": "Conjugaison/Formes/Participe_Passe.json",
+					"prerequisites": [
+						"l_es_gerondif"
+					],
+					"sheet": "lesson_fr_es_l_es_participe_passe.json"
+				},
+				{
+					"id": "l_es_participe_present",
+					"title": "Le participe présent",
+					"course": "Conjugaison/Formes/Participe_Present.txt",
+					"exercises": "Conjugaison/Formes/Participe_Present.json",
+					"prerequisites": [
+						"l_es_participe_passe"
+					],
+					"sheet": "lesson_fr_es_l_es_participe_present.json"
+				}
+			]
+		}
+	]
+}
