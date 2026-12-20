@@ -131,8 +131,11 @@ godot --headless --path . --export-release "Web" build/web/index.html
 python tools/export_all.py --godot "D:/path/to/Godot_v4.7.2-stable_win64.exe"
 ```
 
-Pushing to `main` runs `.github/workflows/pages.yml`: it exports the Web build and publishes
-it to the `gh-pages` branch while preserving `privacy.html`.
+Pushing to `main` runs `.github/workflows/pages.yml`. The workflow has a lightweight gate:
+it rebuilds the Web app only when the commit message matches the Web trigger regex
+(`[web]`, `web:`, `web(scope):`, or a scoped conventional commit such as `fix(web): …`), or
+when the workflow is started manually with `workflow_dispatch`. It then exports the Web build
+and publishes it to the `gh-pages` branch while preserving `privacy.html`.
 
 GitHub Pages should be configured as **Settings → Pages → Build and deployment → Deploy from
 a branch → `gh-pages` / `(root)`**. The app is then available at
