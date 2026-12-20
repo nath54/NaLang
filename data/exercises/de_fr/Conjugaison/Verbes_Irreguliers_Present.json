@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_verbes_irreguliers",
+	"src": "de",
+	"dst": "fr",
+	"title": "Unregelmäßige Verben im Präsens – Übungen",
+	"subtopics": [
+		{
+			"id": "aller_faire",
+			"title": "aller und faire",
+			"exercises": [
+				{
+					"id": "l_fr_verbes_irreguliers_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich gehe“?",
+					"choices": ["je vais", "je vas", "j'aille"],
+					"answer": 0,
+					"explanation": "aller: je vais = ich gehe."
+				},
+				{
+					"id": "l_fr_verbes_irreguliers_s01_ex02",
+					"type": "cloze",
+					"prompt": "wir gehen = nous ___",
+					"translation": "wir gehen = nous allons",
+					"answer": ["allons"],
+					"explanation": "aller: nous allons = wir gehen."
+				},
+				{
+					"id": "l_fr_verbes_irreguliers_s01_ex03",
+					"type": "cloze",
+					"prompt": "ich mache = je ___",
+					"translation": "ich mache = je fais",
+					"answer": ["fais"],
+					"explanation": "faire: je fais = ich mache."
+				},
+				{
+					"id": "l_fr_verbes_irreguliers_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: wir machen",
+					"answer": ["nous faisons"],
+					"explanation": "faire: nous faisons = wir machen."
+				}
+			]
+		},
+		{
+			"id": "prendre_venir",
+			"title": "prendre und venir",
+			"exercises": [
+				{
+					"id": "l_fr_verbes_irreguliers_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich nehme“?",
+					"choices": ["je prends", "je prende", "je prenons"],
+					"answer": 0,
+					"explanation": "prendre: je prends = ich nehme."
+				},
+				{
+					"id": "l_fr_verbes_irreguliers_s02_ex02",
+					"type": "cloze",
+					"prompt": "wir nehmen = nous ___",
+					"translation": "wir nehmen = nous prenons",
+					"answer": ["prenons"],
+					"explanation": "prendre: nous prenons = wir nehmen."
+				},
+				{
+					"id": "l_fr_verbes_irreguliers_s02_ex03",
+					"type": "cloze",
+					"prompt": "ich komme = je ___",
+					"translation": "ich komme = je viens",
+					"answer": ["viens"],
+					"explanation": "venir: je viens = ich komme."
+				},
+				{
+					"id": "l_fr_verbes_irreguliers_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: wir kommen",
+					"answer": ["nous venons"],
+					"explanation": "venir: nous venons = wir kommen."
+				}
+			]
+		},
+		{
+			"id": "modaux",
+			"title": "Modalverben und weitere Verben",
+			"exercises": [
+				{
+					"id": "l_fr_verbes_irreguliers_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich kann“?",
+					"choices": ["je peux", "je peu", "je pouvons"],
+					"answer": 0,
+					"explanation": "pouvoir: je peux = ich kann."
+				},
+				{
+					"id": "l_fr_verbes_irreguliers_s03_ex02",
+					"type": "cloze",
+					"prompt": "ich muss = je ___",
+					"translation": "ich muss = je dois",
+					"answer": ["dois"],
+					"explanation": "devoir: je dois = ich muss."
+				},
+				{
+					"id": "l_fr_verbes_irreguliers_s03_ex03",
+					"type": "cloze",
+					"prompt": "ich sehe = je ___",
+					"translation": "ich sehe = je vois",
+					"answer": ["vois"],
+					"explanation": "voir: je vois = ich sehe."
+				},
+				{
+					"id": "l_fr_verbes_irreguliers_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ich sage",
+					"answer": ["je dis"],
+					"explanation": "dire: je dis = ich sage."
+				}
+			]
+		}
+	]
+}

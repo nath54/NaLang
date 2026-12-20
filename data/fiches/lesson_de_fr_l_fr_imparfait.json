@@ -1,0 +1,29 @@
+{
+	"schema": 2,
+	"id": "l_fr_imparfait",
+	"name": {
+		"de": "Imparfait – die Beschreibung der Vergangenheit",
+		"fr": "L'imparfait"
+	},
+	"langs": ["de", "fr"],
+	"lesson": "l_fr_imparfait",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_imparfait_01": {"importance": {"default": 0.5}, "de": ["ich sprach"], "fr": ["je parlais"]},
+		"l_fr_imparfait_02": {"importance": {"default": 0.5}, "de": ["du sprachst"], "fr": ["tu parlais"]},
+		"l_fr_imparfait_03": {"importance": {"default": 0.5}, "de": ["er sprach"], "fr": ["il parlait"]},
+		"l_fr_imparfait_04": {"importance": {"default": 0.5}, "de": ["wir sprachen"], "fr": ["nous parlions"]},
+		"l_fr_imparfait_05": {"importance": {"default": 0.5}, "de": ["ihr spracht"], "fr": ["vous parliez"]},
+		"l_fr_imparfait_06": {"importance": {"default": 0.5}, "de": ["sie sprachen"], "fr": ["ils parlaient"]},
+		"l_fr_imparfait_07": {"importance": {"default": 0.5}, "de": ["ich war"], "fr": ["j'étais"]},
+		"l_fr_imparfait_08": {"importance": {"default": 0.5}, "de": ["du warst"], "fr": ["tu étais"]},
+		"l_fr_imparfait_09": {"importance": {"default": 0.5}, "de": ["er war"], "fr": ["il était"]},
+		"l_fr_imparfait_10": {"importance": {"default": 0.5}, "de": ["wir waren"], "fr": ["nous étions"]},
+		"l_fr_imparfait_11": {"importance": {"default": 0.5}, "de": ["ich hatte"], "fr": ["j'avais"]},
+		"l_fr_imparfait_12": {"importance": {"default": 0.5}, "de": ["wir hatten"], "fr": ["nous avions"]},
+		"l_fr_imparfait_13": {"importance": {"default": 0.5}, "de": ["ich wohnte"], "fr": ["j'habitais"]},
+		"l_fr_imparfait_14": {"importance": {"default": 0.5}, "de": ["wir wohnten"], "fr": ["nous habitions"]},
+		"l_fr_imparfait_15": {"importance": {"default": 0.5}, "de": ["Als ich klein war, spielte ich Fußball."], "fr": ["Quand j'étais petit, je jouais au football."]},
+		"l_fr_imparfait_16": {"importance": {"default": 0.5}, "de": ["Das Wetter war schön."], "fr": ["Il faisait beau."]}
+	}
+}

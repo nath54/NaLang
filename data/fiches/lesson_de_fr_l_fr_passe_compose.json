@@ -1,0 +1,29 @@
+{
+	"schema": 2,
+	"id": "l_fr_passe_compose",
+	"name": {
+		"de": "Passé composé – die Vergangenheit",
+		"fr": "Le passé composé"
+	},
+	"langs": ["de", "fr"],
+	"lesson": "l_fr_passe_compose",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_passe_compose_01": {"importance": {"default": 0.5}, "de": ["ich habe gesprochen"], "fr": ["j'ai parlé"]},
+		"l_fr_passe_compose_02": {"importance": {"default": 0.5}, "de": ["du hast beendet"], "fr": ["tu as fini"]},
+		"l_fr_passe_compose_03": {"importance": {"default": 0.5}, "de": ["er hat verkauft"], "fr": ["il a vendu"]},
+		"l_fr_passe_compose_04": {"importance": {"default": 0.5}, "de": ["ich habe gegessen"], "fr": ["j'ai mangé"]},
+		"l_fr_passe_compose_05": {"importance": {"default": 0.5}, "de": ["wir haben beendet"], "fr": ["nous avons fini"]},
+		"l_fr_passe_compose_06": {"importance": {"default": 0.5}, "de": ["ich habe gesehen"], "fr": ["j'ai vu"]},
+		"l_fr_passe_compose_07": {"importance": {"default": 0.5}, "de": ["ich habe gemacht"], "fr": ["j'ai fait"]},
+		"l_fr_passe_compose_08": {"importance": {"default": 0.5}, "de": ["ich habe genommen"], "fr": ["j'ai pris"]},
+		"l_fr_passe_compose_09": {"importance": {"default": 0.5}, "de": ["er ist angekommen"], "fr": ["il est arrivé"]},
+		"l_fr_passe_compose_10": {"importance": {"default": 0.5}, "de": ["sie ist gegangen"], "fr": ["elle est allée"]},
+		"l_fr_passe_compose_11": {"importance": {"default": 0.5}, "de": ["sie (Mehrzahl) sind gegangen"], "fr": ["ils sont partis"]},
+		"l_fr_passe_compose_12": {"importance": {"default": 0.5}, "de": ["sie (Mehrzahl, feminin) sind angekommen"], "fr": ["elles sont arrivées"]},
+		"l_fr_passe_compose_13": {"importance": {"default": 0.5}, "de": ["wir sind geblieben"], "fr": ["nous sommes restés"]},
+		"l_fr_passe_compose_14": {"importance": {"default": 0.5}, "de": ["ich habe nicht gegessen"], "fr": ["je n'ai pas mangé"]},
+		"l_fr_passe_compose_15": {"importance": {"default": 0.5}, "de": ["ich habe einen Apfel gegessen"], "fr": ["j'ai mangé une pomme"]},
+		"l_fr_passe_compose_16": {"importance": {"default": 0.5}, "de": ["er ist gestern angekommen"], "fr": ["il est arrivé hier"]}
+	}
+}

@@ -1,0 +1,30 @@
+{
+	"schema": 2,
+	"id": "l_fr_conditionnel_present",
+	"name": {
+		"de": "Conditionnel présent – Wünsche und Höflichkeit",
+		"fr": "Le conditionnel présent"
+	},
+	"langs": ["de", "fr"],
+	"lesson": "l_fr_conditionnel_present",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_conditionnel_present_01": {"importance": {"default": 0.5}, "de": ["ich würde sprechen"], "fr": ["je parlerais"]},
+		"l_fr_conditionnel_present_02": {"importance": {"default": 0.5}, "de": ["du würdest sprechen"], "fr": ["tu parlerais"]},
+		"l_fr_conditionnel_present_03": {"importance": {"default": 0.5}, "de": ["er würde sprechen"], "fr": ["il parlerait"]},
+		"l_fr_conditionnel_present_04": {"importance": {"default": 0.5}, "de": ["wir würden sprechen"], "fr": ["nous parlerions"]},
+		"l_fr_conditionnel_present_05": {"importance": {"default": 0.5}, "de": ["ihr würdet sprechen"], "fr": ["vous parleriez"]},
+		"l_fr_conditionnel_present_06": {"importance": {"default": 0.5}, "de": ["sie würden sprechen"], "fr": ["ils parleraient"]},
+		"l_fr_conditionnel_present_07": {"importance": {"default": 0.5}, "de": ["ich würde sein"], "fr": ["je serais"]},
+		"l_fr_conditionnel_present_08": {"importance": {"default": 0.5}, "de": ["ich würde haben"], "fr": ["j'aurais"]},
+		"l_fr_conditionnel_present_09": {"importance": {"default": 0.5}, "de": ["ich würde gehen"], "fr": ["j'irais"]},
+		"l_fr_conditionnel_present_10": {"importance": {"default": 0.5}, "de": ["ich würde machen"], "fr": ["je ferais"]},
+		"l_fr_conditionnel_present_11": {"importance": {"default": 0.5}, "de": ["ich würde kommen"], "fr": ["je viendrais"]},
+		"l_fr_conditionnel_present_12": {"importance": {"default": 0.5}, "de": ["ich würde sehen"], "fr": ["je verrais"]},
+		"l_fr_conditionnel_present_13": {"importance": {"default": 0.5}, "de": ["ich könnte"], "fr": ["je pourrais"]},
+		"l_fr_conditionnel_present_14": {"importance": {"default": 0.5}, "de": ["ich möchte (würde wollen)"], "fr": ["je voudrais"]},
+		"l_fr_conditionnel_present_15": {"importance": {"default": 0.5}, "de": ["ich sollte (würde müssen)"], "fr": ["je devrais"]},
+		"l_fr_conditionnel_present_16": {"importance": {"default": 0.5}, "de": ["Könnten Sie mir helfen?"], "fr": ["Pourriez-vous m'aider ?"]},
+		"l_fr_conditionnel_present_17": {"importance": {"default": 0.5}, "de": ["Ich hätte gern einen Kaffee, bitte."], "fr": ["Je voudrais un café, s'il vous plaît."]}
+	}
+}

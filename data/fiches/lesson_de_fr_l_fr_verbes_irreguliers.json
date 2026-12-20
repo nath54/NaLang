@@ -1,0 +1,31 @@
+{
+	"schema": 2,
+	"id": "l_fr_verbes_irreguliers",
+	"name": {
+		"de": "Wichtige unregelmäßige Verben im Präsens",
+		"fr": "Verbes irréguliers fréquents au présent"
+	},
+	"langs": ["de", "fr"],
+	"lesson": "l_fr_verbes_irreguliers",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_verbes_irreguliers_01": {"importance": {"default": 0.5}, "de": ["ich gehe"], "fr": ["je vais"]},
+		"l_fr_verbes_irreguliers_02": {"importance": {"default": 0.5}, "de": ["wir gehen"], "fr": ["nous allons"]},
+		"l_fr_verbes_irreguliers_03": {"importance": {"default": 0.5}, "de": ["ich mache"], "fr": ["je fais"]},
+		"l_fr_verbes_irreguliers_04": {"importance": {"default": 0.5}, "de": ["wir machen"], "fr": ["nous faisons"]},
+		"l_fr_verbes_irreguliers_05": {"importance": {"default": 0.5}, "de": ["ich nehme"], "fr": ["je prends"]},
+		"l_fr_verbes_irreguliers_06": {"importance": {"default": 0.5}, "de": ["wir nehmen"], "fr": ["nous prenons"]},
+		"l_fr_verbes_irreguliers_07": {"importance": {"default": 0.5}, "de": ["ich komme"], "fr": ["je viens"]},
+		"l_fr_verbes_irreguliers_08": {"importance": {"default": 0.5}, "de": ["wir kommen"], "fr": ["nous venons"]},
+		"l_fr_verbes_irreguliers_09": {"importance": {"default": 0.5}, "de": ["ich kann"], "fr": ["je peux"]},
+		"l_fr_verbes_irreguliers_10": {"importance": {"default": 0.5}, "de": ["wir können"], "fr": ["nous pouvons"]},
+		"l_fr_verbes_irreguliers_11": {"importance": {"default": 0.5}, "de": ["ich will / möchte"], "fr": ["je veux"]},
+		"l_fr_verbes_irreguliers_12": {"importance": {"default": 0.5}, "de": ["wir wollen"], "fr": ["nous voulons"]},
+		"l_fr_verbes_irreguliers_13": {"importance": {"default": 0.5}, "de": ["ich muss"], "fr": ["je dois"]},
+		"l_fr_verbes_irreguliers_14": {"importance": {"default": 0.5}, "de": ["wir müssen"], "fr": ["nous devons"]},
+		"l_fr_verbes_irreguliers_15": {"importance": {"default": 0.5}, "de": ["ich sehe"], "fr": ["je vois"]},
+		"l_fr_verbes_irreguliers_16": {"importance": {"default": 0.5}, "de": ["wir sehen"], "fr": ["nous voyons"]},
+		"l_fr_verbes_irreguliers_17": {"importance": {"default": 0.5}, "de": ["ich sage"], "fr": ["je dis"]},
+		"l_fr_verbes_irreguliers_18": {"importance": {"default": 0.5}, "de": ["wir sagen"], "fr": ["nous disons"]}
+	}
+}

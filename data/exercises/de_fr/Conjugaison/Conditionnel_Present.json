@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_conditionnel_present",
+	"src": "de",
+	"dst": "fr",
+	"title": "Conditionnel présent – Übungen",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Bildung",
+			"exercises": [
+				{
+					"id": "l_fr_conditionnel_present_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich würde sprechen“?",
+					"choices": ["je parlerais", "je parlerai", "je parlais"],
+					"answer": 0,
+					"explanation": "parler im conditionnel présent: je parlerais."
+				},
+				{
+					"id": "l_fr_conditionnel_present_s01_ex02",
+					"type": "cloze",
+					"prompt": "du würdest sprechen = tu ___",
+					"translation": "du würdest sprechen = tu parlerais",
+					"answer": ["parlerais"],
+					"explanation": "tu parlerais = du würdest sprechen."
+				},
+				{
+					"id": "l_fr_conditionnel_present_s01_ex03",
+					"type": "cloze",
+					"prompt": "wir würden sprechen = nous ___",
+					"translation": "wir würden sprechen = nous parlerions",
+					"answer": ["parlerions"],
+					"explanation": "nous parlerions = wir würden sprechen."
+				},
+				{
+					"id": "l_fr_conditionnel_present_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: sie würden sprechen (Mehrzahl)",
+					"answer": ["ils parleraient"],
+					"explanation": "ils parleraient = sie würden sprechen."
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Unregelmäßige Formen",
+			"exercises": [
+				{
+					"id": "l_fr_conditionnel_present_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich könnte“?",
+					"choices": ["je pourrais", "je peux", "je pourrai"],
+					"answer": 0,
+					"explanation": "pouvoir im conditionnel présent: je pourrais."
+				},
+				{
+					"id": "l_fr_conditionnel_present_s02_ex02",
+					"type": "cloze",
+					"prompt": "ich würde sein = je ___",
+					"translation": "ich würde sein = je serais",
+					"answer": ["serais"],
+					"explanation": "être im conditionnel présent: je serais."
+				},
+				{
+					"id": "l_fr_conditionnel_present_s02_ex03",
+					"type": "cloze",
+					"prompt": "ich würde haben = j'___",
+					"translation": "ich würde haben = j'aurais",
+					"answer": ["aurais"],
+					"explanation": "avoir im conditionnel présent: j'aurais."
+				},
+				{
+					"id": "l_fr_conditionnel_present_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ich würde gehen",
+					"answer": ["j'irais"],
+					"explanation": "aller im conditionnel présent: j'irais."
+				}
+			]
+		},
+		{
+			"id": "politesse",
+			"title": "Wünsche und Höflichkeit",
+			"exercises": [
+				{
+					"id": "l_fr_conditionnel_present_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man höflich „Ich hätte gern einen Kaffee“?",
+					"choices": ["Je veux un café.", "Je voudrais un café.", "Je voudrai un café."],
+					"answer": 1,
+					"explanation": "Je voudrais un café, s'il vous plaît. = Ich hätte gern einen Kaffee."
+				},
+				{
+					"id": "l_fr_conditionnel_present_s03_ex02",
+					"type": "cloze",
+					"prompt": "Könnten Sie mir helfen? = ___ -vous m'aider ?",
+					"translation": "Könnten Sie mir helfen? = Pourriez-vous m'aider ?",
+					"answer": ["Pourriez"],
+					"explanation": "Pourriez-vous m'aider ? = Könnten Sie mir helfen?"
+				},
+				{
+					"id": "l_fr_conditionnel_present_s03_ex03",
+					"type": "cloze",
+					"prompt": "Du solltest dich ausruhen. = Tu ___ te reposer.",
+					"translation": "Du solltest dich ausruhen. = Tu devrais te reposer.",
+					"answer": ["devrais"],
+					"explanation": "devoir im conditionnel présent: tu devrais."
+				},
+				{
+					"id": "l_fr_conditionnel_present_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich würde gern Paris besuchen.",
+					"answer": ["J'aimerais visiter Paris."],
+					"explanation": "J'aimerais visiter Paris. = Ich würde gern Paris besuchen."
+				}
+			]
+		}
+	]
+}

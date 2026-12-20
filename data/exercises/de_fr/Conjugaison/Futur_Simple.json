@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_futur_simple",
+	"src": "de",
+	"dst": "fr",
+	"title": "Futur simple – Übungen",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Bildung",
+			"exercises": [
+				{
+					"id": "l_fr_futur_simple_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich werde sprechen“?",
+					"choices": ["je parlerai", "je parlais", "je parle"],
+					"answer": 0,
+					"explanation": "parler im futur simple: je parlerai."
+				},
+				{
+					"id": "l_fr_futur_simple_s01_ex02",
+					"type": "cloze",
+					"prompt": "du wirst sprechen = tu ___",
+					"translation": "du wirst sprechen = tu parleras",
+					"answer": ["parleras"],
+					"explanation": "tu parleras = du wirst sprechen."
+				},
+				{
+					"id": "l_fr_futur_simple_s01_ex03",
+					"type": "cloze",
+					"prompt": "wir werden sprechen = nous ___",
+					"translation": "wir werden sprechen = nous parlerons",
+					"answer": ["parlerons"],
+					"explanation": "nous parlerons = wir werden sprechen."
+				},
+				{
+					"id": "l_fr_futur_simple_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: sie werden sprechen (Mehrzahl)",
+					"answer": ["ils parleront"],
+					"explanation": "ils parleront = sie werden sprechen."
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Unregelmäßige Stämme",
+			"exercises": [
+				{
+					"id": "l_fr_futur_simple_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich werde gehen“?",
+					"choices": ["j'irai", "je vais", "j'allais"],
+					"answer": 0,
+					"explanation": "aller im futur simple: j'irai."
+				},
+				{
+					"id": "l_fr_futur_simple_s02_ex02",
+					"type": "cloze",
+					"prompt": "ich werde sein = je ___",
+					"translation": "ich werde sein = je serai",
+					"answer": ["serai"],
+					"explanation": "être im futur simple: je serai."
+				},
+				{
+					"id": "l_fr_futur_simple_s02_ex03",
+					"type": "cloze",
+					"prompt": "ich werde haben = j'___",
+					"translation": "ich werde haben = j'aurai",
+					"answer": ["aurai"],
+					"explanation": "avoir im futur simple: j'aurai."
+				},
+				{
+					"id": "l_fr_futur_simple_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ich werde können",
+					"answer": ["je pourrai"],
+					"explanation": "pouvoir im futur simple: je pourrai."
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Sätze",
+			"exercises": [
+				{
+					"id": "l_fr_futur_simple_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „Wir werden nach Paris fahren.“?",
+					"choices": ["Nous irons à Paris.", "Nous allons à Paris.", "Nous allions à Paris."],
+					"answer": 0,
+					"explanation": "Nous irons à Paris. = Wir werden nach Paris fahren."
+				},
+				{
+					"id": "l_fr_futur_simple_s03_ex02",
+					"type": "cloze",
+					"prompt": "Das Wetter wird schön sein. = Il ___ beau.",
+					"translation": "Das Wetter wird schön sein. = Il fera beau.",
+					"answer": ["fera"],
+					"explanation": "faire im futur simple: il fera."
+				},
+				{
+					"id": "l_fr_futur_simple_s03_ex03",
+					"type": "cloze",
+					"prompt": "Sie wird morgen kommen. = Elle ___ demain.",
+					"translation": "Sie wird morgen kommen. = Elle viendra demain.",
+					"answer": ["viendra"],
+					"explanation": "venir im futur simple: elle viendra."
+				},
+				{
+					"id": "l_fr_futur_simple_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich werde dir helfen können.",
+					"answer": ["Je pourrai t'aider."],
+					"explanation": "Je pourrai t'aider. = Ich werde dir helfen können."
+				}
+			]
+		}
+	]
+}

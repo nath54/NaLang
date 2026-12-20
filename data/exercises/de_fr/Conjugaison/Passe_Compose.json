@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_passe_compose",
+	"src": "de",
+	"dst": "fr",
+	"title": "Passé composé – Übungen",
+	"subtopics": [
+		{
+			"id": "avoir",
+			"title": "Partizipien und avoir",
+			"exercises": [
+				{
+					"id": "l_fr_passe_compose_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet das Partizip Perfekt von „parler“?",
+					"choices": ["parli", "parlé", "parlu"],
+					"answer": 1,
+					"explanation": "parler → parlé."
+				},
+				{
+					"id": "l_fr_passe_compose_s01_ex02",
+					"type": "cloze",
+					"prompt": "ich habe gesprochen = j'___ parlé",
+					"translation": "ich habe gesprochen = j'ai parlé",
+					"answer": ["ai"],
+					"explanation": "j'ai parlé = ich habe gesprochen."
+				},
+				{
+					"id": "l_fr_passe_compose_s01_ex03",
+					"type": "cloze",
+					"prompt": "du hast beendet = tu ___ fini",
+					"translation": "du hast beendet = tu as fini",
+					"answer": ["as"],
+					"explanation": "tu as fini = du hast beendet."
+				},
+				{
+					"id": "l_fr_passe_compose_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ich habe gesehen",
+					"answer": ["j'ai vu"],
+					"explanation": "voir → vu: j'ai vu."
+				}
+			]
+		},
+		{
+			"id": "participes",
+			"title": "Unregelmäßige Partizipien",
+			"exercises": [
+				{
+					"id": "l_fr_passe_compose_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet das Partizip Perfekt von „faire“?",
+					"choices": ["fait", "faire", "faisu"],
+					"answer": 0,
+					"explanation": "faire → fait."
+				},
+				{
+					"id": "l_fr_passe_compose_s02_ex02",
+					"type": "cloze",
+					"prompt": "ich habe genommen = j'ai ___",
+					"translation": "ich habe genommen = j'ai pris",
+					"answer": ["pris"],
+					"explanation": "prendre → pris."
+				},
+				{
+					"id": "l_fr_passe_compose_s02_ex03",
+					"type": "cloze",
+					"prompt": "ich habe gemacht = j'ai ___",
+					"translation": "ich habe gemacht = j'ai fait",
+					"answer": ["fait"],
+					"explanation": "faire → fait."
+				},
+				{
+					"id": "l_fr_passe_compose_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ich habe einen Apfel gegessen",
+					"answer": ["j'ai mangé une pomme"],
+					"explanation": "j'ai mangé une pomme = ich habe einen Apfel gegessen."
+				}
+			]
+		},
+		{
+			"id": "etre",
+			"title": "être und Angleichung",
+			"exercises": [
+				{
+					"id": "l_fr_passe_compose_s03_ex01",
+					"type": "mcq",
+					"prompt": "Welches Hilfsverb verwendet „aller“ im passé composé?",
+					"choices": ["avoir", "être", "faire"],
+					"answer": 1,
+					"explanation": "aller verwendet être: elle est allée."
+				},
+				{
+					"id": "l_fr_passe_compose_s03_ex02",
+					"type": "cloze",
+					"prompt": "Er ist angekommen. = Il est ___.",
+					"translation": "Er ist angekommen. = Il est arrivé.",
+					"answer": ["arrivé"],
+					"explanation": "arriver → arrivé mit être."
+				},
+				{
+					"id": "l_fr_passe_compose_s03_ex03",
+					"type": "cloze",
+					"prompt": "Sie (Mehrzahl, feminin) sind angekommen. = Elles sont ___.",
+					"translation": "Sie (Mehrzahl, feminin) sind angekommen. = Elles sont arrivées.",
+					"answer": ["arrivées"],
+					"explanation": "Mit être wird das Partizip angeglichen: arrivées."
+				},
+				{
+					"id": "l_fr_passe_compose_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Sie ist nach Paris gefahren.",
+					"answer": ["Elle est partie à Paris."],
+					"explanation": "Elle est partie à Paris. = Sie ist nach Paris gefahren."
+				}
+			]
+		}
+	]
+}

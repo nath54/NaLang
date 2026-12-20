@@ -1,0 +1,30 @@
+{
+	"schema": 2,
+	"id": "l_fr_futur_simple",
+	"name": {
+		"de": "Futur simple – die einfache Zukunft",
+		"fr": "Le futur simple"
+	},
+	"langs": ["de", "fr"],
+	"lesson": "l_fr_futur_simple",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_futur_simple_01": {"importance": {"default": 0.5}, "de": ["ich werde sprechen"], "fr": ["je parlerai"]},
+		"l_fr_futur_simple_02": {"importance": {"default": 0.5}, "de": ["du wirst sprechen"], "fr": ["tu parleras"]},
+		"l_fr_futur_simple_03": {"importance": {"default": 0.5}, "de": ["er wird sprechen"], "fr": ["il parlera"]},
+		"l_fr_futur_simple_04": {"importance": {"default": 0.5}, "de": ["wir werden sprechen"], "fr": ["nous parlerons"]},
+		"l_fr_futur_simple_05": {"importance": {"default": 0.5}, "de": ["ihr werdet sprechen"], "fr": ["vous parlerez"]},
+		"l_fr_futur_simple_06": {"importance": {"default": 0.5}, "de": ["sie werden sprechen"], "fr": ["ils parleront"]},
+		"l_fr_futur_simple_07": {"importance": {"default": 0.5}, "de": ["ich werde gehen"], "fr": ["j'irai"]},
+		"l_fr_futur_simple_08": {"importance": {"default": 0.5}, "de": ["wir werden gehen"], "fr": ["nous irons"]},
+		"l_fr_futur_simple_09": {"importance": {"default": 0.5}, "de": ["ich werde sein"], "fr": ["je serai"]},
+		"l_fr_futur_simple_10": {"importance": {"default": 0.5}, "de": ["du wirst sein"], "fr": ["tu seras"]},
+		"l_fr_futur_simple_11": {"importance": {"default": 0.5}, "de": ["ich werde haben"], "fr": ["j'aurai"]},
+		"l_fr_futur_simple_12": {"importance": {"default": 0.5}, "de": ["ich werde machen"], "fr": ["je ferai"]},
+		"l_fr_futur_simple_13": {"importance": {"default": 0.5}, "de": ["ich werde kommen"], "fr": ["je viendrai"]},
+		"l_fr_futur_simple_14": {"importance": {"default": 0.5}, "de": ["ich werde sehen"], "fr": ["je verrai"]},
+		"l_fr_futur_simple_15": {"importance": {"default": 0.5}, "de": ["ich werde können"], "fr": ["je pourrai"]},
+		"l_fr_futur_simple_16": {"importance": {"default": 0.5}, "de": ["ich werde wollen"], "fr": ["je voudrai"]},
+		"l_fr_futur_simple_17": {"importance": {"default": 0.5}, "de": ["ich werde müssen"], "fr": ["je devrai"]}
+	}
+}

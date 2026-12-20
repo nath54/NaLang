@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_reflechis",
+	"src": "de",
+	"dst": "fr",
+	"title": "Reflexive Verben – Übungen",
+	"subtopics": [
+		{
+			"id": "pronoms",
+			"title": "Reflexivpronomen",
+			"exercises": [
+				{
+					"id": "l_fr_reflechis_s01_ex01",
+					"type": "mcq",
+					"prompt": "Welches Reflexivpronomen gehört zu „nous“?",
+					"choices": ["me", "nous", "se"],
+					"answer": 1,
+					"explanation": "nous nous … = wir … uns."
+				},
+				{
+					"id": "l_fr_reflechis_s01_ex02",
+					"type": "cloze",
+					"prompt": "ich wasche mich = je ___ lave",
+					"translation": "ich wasche mich = je me lave",
+					"answer": ["me"],
+					"explanation": "je me lave = ich wasche mich."
+				},
+				{
+					"id": "l_fr_reflechis_s01_ex03",
+					"type": "cloze",
+					"prompt": "du wäschst dich = tu ___ laves",
+					"translation": "du wäschst dich = tu te laves",
+					"answer": ["te"],
+					"explanation": "tu te laves = du wäschst dich."
+				},
+				{
+					"id": "l_fr_reflechis_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: wir waschen uns",
+					"answer": ["nous nous lavons"],
+					"explanation": "nous nous lavons = wir waschen uns."
+				}
+			]
+		},
+		{
+			"id": "quotidien",
+			"title": "Alltag",
+			"exercises": [
+				{
+					"id": "l_fr_reflechis_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „se lever“?",
+					"choices": ["aufstehen", "sich anziehen", "ins Bett gehen"],
+					"answer": 0,
+					"explanation": "se lever = aufstehen."
+				},
+				{
+					"id": "l_fr_reflechis_s02_ex02",
+					"type": "cloze",
+					"prompt": "ich wache auf = je ___ réveille",
+					"translation": "ich wache auf = je me réveille",
+					"answer": ["me"],
+					"explanation": "se réveiller: je me réveille."
+				},
+				{
+					"id": "l_fr_reflechis_s02_ex03",
+					"type": "cloze",
+					"prompt": "sie zieht sich an = elle ___ habille",
+					"translation": "sie zieht sich an = elle s'habille",
+					"answer": ["s'"],
+					"explanation": "s'habiller: elle s'habille."
+				},
+				{
+					"id": "l_fr_reflechis_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: wir gehen ins Bett",
+					"answer": ["nous nous couchons"],
+					"explanation": "se coucher: nous nous couchons."
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Sätze",
+			"exercises": [
+				{
+					"id": "l_fr_reflechis_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „Du stehst früh auf.“?",
+					"choices": ["Tu te lèves tôt.", "Tu te réveilles tard.", "Tu t'habilles tôt."],
+					"answer": 0,
+					"explanation": "Tu te lèves tôt. = Du stehst früh auf."
+				},
+				{
+					"id": "l_fr_reflechis_s03_ex02",
+					"type": "cloze",
+					"prompt": "Wir gehen spät ins Bett. = Nous ___ couchons tard.",
+					"translation": "Wir gehen spät ins Bett. = Nous nous couchons tard.",
+					"answer": ["nous"],
+					"explanation": "nous nous couchons = wir gehen ins Bett."
+				},
+				{
+					"id": "l_fr_reflechis_s03_ex03",
+					"type": "cloze",
+					"prompt": "Ich heiße Anna. = Je ___ appelle Anna.",
+					"translation": "Ich heiße Anna. = Je m'appelle Anna.",
+					"answer": ["m'"],
+					"explanation": "s'appeler: je m'appelle."
+				},
+				{
+					"id": "l_fr_reflechis_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Sie amüsieren sich gut.",
+					"answer": ["Ils s'amusent bien."],
+					"explanation": "Ils s'amusent bien. = Sie amüsieren sich gut."
+				}
+			]
+		}
+	]
+}

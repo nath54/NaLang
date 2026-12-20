@@ -134,6 +134,73 @@
 					"sheet": "lesson_de_fr_l_fr_present_er.json"
 				}
 			]
+		},
+		{
+			"id": "u2_verbes_et_temps",
+			"title": "Verben und Zeiten",
+			"description": "Unregelmäßige Verben, reflexive Verben, passé composé, imparfait, futur simple und conditionnel présent.",
+			"lessons": [
+				{
+					"id": "l_fr_verbes_irreguliers",
+					"title": "Wichtige unregelmäßige Verben im Präsens",
+					"course": "Conjugaison/Verbes_Irreguliers_Present.txt",
+					"exercises": "Conjugaison/Verbes_Irreguliers_Present.json",
+					"prerequisites": [
+						"l_fr_present_er"
+					],
+					"sheet": "lesson_de_fr_l_fr_verbes_irreguliers.json"
+				},
+				{
+					"id": "l_fr_reflechis",
+					"title": "Reflexive Verben",
+					"course": "Conjugaison/Verbes_Reflechis.txt",
+					"exercises": "Conjugaison/Verbes_Reflechis.json",
+					"prerequisites": [
+						"l_fr_verbes_irreguliers"
+					],
+					"sheet": "lesson_de_fr_l_fr_reflechis.json"
+				},
+				{
+					"id": "l_fr_passe_compose",
+					"title": "Passé composé – die Vergangenheit",
+					"course": "Conjugaison/Passe_Compose.txt",
+					"exercises": "Conjugaison/Passe_Compose.json",
+					"prerequisites": [
+						"l_fr_reflechis"
+					],
+					"sheet": "lesson_de_fr_l_fr_passe_compose.json"
+				},
+				{
+					"id": "l_fr_imparfait",
+					"title": "Imparfait – die Beschreibung der Vergangenheit",
+					"course": "Conjugaison/Imparfait.txt",
+					"exercises": "Conjugaison/Imparfait.json",
+					"prerequisites": [
+						"l_fr_passe_compose"
+					],
+					"sheet": "lesson_de_fr_l_fr_imparfait.json"
+				},
+				{
+					"id": "l_fr_futur_simple",
+					"title": "Futur simple – die einfache Zukunft",
+					"course": "Conjugaison/Futur_Simple.txt",
+					"exercises": "Conjugaison/Futur_Simple.json",
+					"prerequisites": [
+						"l_fr_imparfait"
+					],
+					"sheet": "lesson_de_fr_l_fr_futur_simple.json"
+				},
+				{
+					"id": "l_fr_conditionnel_present",
+					"title": "Conditionnel présent – Wünsche und Höflichkeit",
+					"course": "Conjugaison/Conditionnel_Present.txt",
+					"exercises": "Conjugaison/Conditionnel_Present.json",
+					"prerequisites": [
+						"l_fr_futur_simple"
+					],
+					"sheet": "lesson_de_fr_l_fr_conditionnel_present.json"
+				}
+			]
 		}
 	]
 }

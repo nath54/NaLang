@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_imparfait",
+	"src": "de",
+	"dst": "fr",
+	"title": "Imparfait – Übungen",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Bildung",
+			"exercises": [
+				{
+					"id": "l_fr_imparfait_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich sprach“?",
+					"choices": ["je parlais", "je parle", "je parlerai"],
+					"answer": 0,
+					"explanation": "parler im imparfait: je parlais."
+				},
+				{
+					"id": "l_fr_imparfait_s01_ex02",
+					"type": "cloze",
+					"prompt": "er sprach = il ___",
+					"translation": "er sprach = il parlait",
+					"answer": ["parlait"],
+					"explanation": "il parlait = er sprach."
+				},
+				{
+					"id": "l_fr_imparfait_s01_ex03",
+					"type": "cloze",
+					"prompt": "wir sprachen = nous ___",
+					"translation": "wir sprachen = nous parlions",
+					"answer": ["parlions"],
+					"explanation": "nous parlions = wir sprachen."
+				},
+				{
+					"id": "l_fr_imparfait_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: sie sprachen (Mehrzahl)",
+					"answer": ["ils parlaient"],
+					"explanation": "ils parlaient = sie sprachen."
+				}
+			]
+		},
+		{
+			"id": "etre_avoir",
+			"title": "être und avoir",
+			"exercises": [
+				{
+					"id": "l_fr_imparfait_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich war“?",
+					"choices": ["j'étais", "je suis", "j'avais"],
+					"answer": 0,
+					"explanation": "être im imparfait: j'étais."
+				},
+				{
+					"id": "l_fr_imparfait_s02_ex02",
+					"type": "cloze",
+					"prompt": "er war = il ___",
+					"translation": "er war = il était",
+					"answer": ["était"],
+					"explanation": "il était = er war."
+				},
+				{
+					"id": "l_fr_imparfait_s02_ex03",
+					"type": "cloze",
+					"prompt": "ich hatte = j'___",
+					"translation": "ich hatte = j'avais",
+					"answer": ["avais"],
+					"explanation": "avoir im imparfait: j'avais."
+				},
+				{
+					"id": "l_fr_imparfait_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: wir waren",
+					"answer": ["nous étions"],
+					"explanation": "nous étions = wir waren."
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Verwendung",
+			"exercises": [
+				{
+					"id": "l_fr_imparfait_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wann verwendet man das imparfait?",
+					"choices": ["für abgeschlossene Einzelereignisse", "für Gewohnheiten und Beschreibungen in der Vergangenheit", "für die Zukunft"],
+					"answer": 1,
+					"explanation": "Das imparfait beschreibt Gewohnheiten, Zustände und Hintergründe."
+				},
+				{
+					"id": "l_fr_imparfait_s03_ex02",
+					"type": "cloze",
+					"prompt": "Als ich klein war, spielte ich Fußball. = Quand j'___ petit, je jouais au football.",
+					"translation": "Als ich klein war, spielte ich Fußball. = Quand j'étais petit, je jouais au football.",
+					"answer": ["étais"],
+					"explanation": "j'étais = ich war."
+				},
+				{
+					"id": "l_fr_imparfait_s03_ex03",
+					"type": "cloze",
+					"prompt": "Das Wetter war schön. = Il ___ beau.",
+					"translation": "Das Wetter war schön. = Il faisait beau.",
+					"answer": ["faisait"],
+					"explanation": "faire im imparfait: il faisait."
+				},
+				{
+					"id": "l_fr_imparfait_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Wir wohnten in Lyon.",
+					"answer": ["Nous habitions à Lyon."],
+					"explanation": "Nous habitions à Lyon. = Wir wohnten in Lyon."
+				}
+			]
+		}
+	]
+}
