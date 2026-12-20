@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_relatifs",
+	"src": "de",
+	"dst": "fr",
+	"title": "Relativpronomen – Übungen",
+	"subtopics": [
+		{
+			"id": "qui_que",
+			"title": "qui und que",
+			"exercises": [
+				{
+					"id": "l_fr_relatifs_s01_ex01",
+					"type": "mcq",
+					"prompt": "Welches Relativpronomen steht für das Subjekt?",
+					"choices": ["qui", "que", "dont"],
+					"answer": 0,
+					"explanation": "qui ist das Relativpronomen für das Subjekt."
+				},
+				{
+					"id": "l_fr_relatifs_s01_ex02",
+					"type": "cloze",
+					"prompt": "Der Mann, der spricht, ist mein Nachbar. = L'homme ___ parle est mon voisin.",
+					"translation": "Der Mann, der spricht, ist mein Nachbar. = L'homme qui parle est mon voisin.",
+					"answer": ["qui"],
+					"explanation": "qui = der/die/das (Subjekt)."
+				},
+				{
+					"id": "l_fr_relatifs_s01_ex03",
+					"type": "cloze",
+					"prompt": "Das Buch, das ich lese, ist interessant. = Le livre ___ je lis est intéressant.",
+					"translation": "Das Buch, das ich lese, ist interessant. = Le livre que je lis est intéressant.",
+					"answer": ["que"],
+					"explanation": "que = den/die/das (direktes Objekt)."
+				},
+				{
+					"id": "l_fr_relatifs_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Das Kind, das spielt, ist mein Bruder.",
+					"answer": ["L'enfant qui joue est mon frère."],
+					"explanation": "L'enfant qui joue est mon frère. = Das Kind, das spielt, ist mein Bruder."
+				}
+			]
+		},
+		{
+			"id": "dont",
+			"title": "dont",
+			"exercises": [
+				{
+					"id": "l_fr_relatifs_s02_ex01",
+					"type": "mcq",
+					"prompt": "Welches Relativpronomen ersetzt „de + Substantiv“?",
+					"choices": ["que", "dont", "où"],
+					"answer": 1,
+					"explanation": "dont ersetzt eine Ergänzung mit de."
+				},
+				{
+					"id": "l_fr_relatifs_s02_ex02",
+					"type": "cloze",
+					"prompt": "Die Person, von der ich spreche, ist meine Schwester. = La personne ___ je parle est ma sœur.",
+					"translation": "Die Person, von der ich spreche, ist meine Schwester. = La personne dont je parle est ma sœur.",
+					"answer": ["dont"],
+					"explanation": "dont = von der/von dem."
+				},
+				{
+					"id": "l_fr_relatifs_s02_ex03",
+					"type": "cloze",
+					"prompt": "Das Auto, von dem ich träume, ist rot. = La voiture ___ je rêve est rouge.",
+					"translation": "Das Auto, von dem ich träume, ist rot. = La voiture dont je rêve est rouge.",
+					"answer": ["dont"],
+					"explanation": "rêver de → dont."
+				},
+				{
+					"id": "l_fr_relatifs_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Die Person, von der ich spreche, ist meine Schwester.",
+					"answer": ["La personne dont je parle est ma sœur."],
+					"explanation": "La personne dont je parle est ma sœur."
+				}
+			]
+		},
+		{
+			"id": "ou",
+			"title": "où",
+			"exercises": [
+				{
+					"id": "l_fr_relatifs_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wofür steht „où“ als Relativpronomen?",
+					"choices": ["für Personen", "für Ort oder Zeit", "für Mengen"],
+					"answer": 1,
+					"explanation": "où bezieht sich auf einen Ort oder einen Zeitpunkt."
+				},
+				{
+					"id": "l_fr_relatifs_s03_ex02",
+					"type": "cloze",
+					"prompt": "Die Stadt, in der ich wohne, ist groß. = La ville ___ j'habite est grande.",
+					"translation": "Die Stadt, in der ich wohne, ist groß. = La ville où j'habite est grande.",
+					"answer": ["où"],
+					"explanation": "où = in der/wo."
+				},
+				{
+					"id": "l_fr_relatifs_s03_ex03",
+					"type": "cloze",
+					"prompt": "Der Tag, an dem wir abgereist sind, war schön. = Le jour ___ nous sommes partis était beau.",
+					"translation": "Der Tag, an dem wir abgereist sind, war schön. = Le jour où nous sommes partis était beau.",
+					"answer": ["où"],
+					"explanation": "où kann auch einen Zeitpunkt bezeichnen."
+				},
+				{
+					"id": "l_fr_relatifs_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Der Ort, an dem ich arbeite, ist klein.",
+					"answer": ["Le lieu où je travaille est petit."],
+					"explanation": "Le lieu où je travaille est petit."
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_superlatif",
+	"src": "de",
+	"dst": "fr",
+	"title": "Superlativ – Übungen",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Bildung",
+			"exercises": [
+				{
+					"id": "l_fr_superlatif_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „der größte“?",
+					"choices": ["le plus grand", "le moins grand", "le grand"],
+					"answer": 0,
+					"explanation": "le plus grand = der größte."
+				},
+				{
+					"id": "l_fr_superlatif_s01_ex02",
+					"type": "cloze",
+					"prompt": "die schönste = la ___ belle",
+					"translation": "die schönste = la plus belle",
+					"answer": ["plus"],
+					"explanation": "la plus belle = die schönste."
+				},
+				{
+					"id": "l_fr_superlatif_s01_ex03",
+					"type": "cloze",
+					"prompt": "die billigste = la ___ chère",
+					"translation": "die billigste = la moins chère",
+					"answer": ["moins"],
+					"explanation": "la moins chère = die billigste."
+				},
+				{
+					"id": "l_fr_superlatif_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die größten (maskulin Plural)",
+					"answer": ["les plus grands"],
+					"explanation": "les plus grands = die größten."
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Unregelmäßige Formen",
+			"exercises": [
+				{
+					"id": "l_fr_superlatif_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „der beste“?",
+					"choices": ["le meilleur", "le mieux", "le pire"],
+					"answer": 0,
+					"explanation": "bon → le meilleur."
+				},
+				{
+					"id": "l_fr_superlatif_s02_ex02",
+					"type": "cloze",
+					"prompt": "die beste = la ___",
+					"translation": "die beste = la meilleure",
+					"answer": ["meilleure"],
+					"explanation": "la meilleure = die beste."
+				},
+				{
+					"id": "l_fr_superlatif_s02_ex03",
+					"type": "cloze",
+					"prompt": "die schlechteste = la ___",
+					"translation": "die schlechteste = la pire",
+					"answer": ["pire"],
+					"explanation": "mauvais → pire."
+				},
+				{
+					"id": "l_fr_superlatif_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die besten (maskulin Plural)",
+					"answer": ["les meilleurs"],
+					"explanation": "les meilleurs = die besten."
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Sätze",
+			"exercises": [
+				{
+					"id": "l_fr_superlatif_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „Das ist das größte Museum der Stadt“?",
+					"choices": ["C'est le plus grand musée de la ville.", "C'est la plus grande ville.", "C'est le moins grand musée."],
+					"answer": 0,
+					"explanation": "C'est le plus grand musée de la ville."
+				},
+				{
+					"id": "l_fr_superlatif_s03_ex02",
+					"type": "cloze",
+					"prompt": "Das ist die schönste Stadt Frankreichs. = C'est la plus ___ ville de France.",
+					"translation": "Das ist die schönste Stadt Frankreichs. = C'est la plus belle ville de France.",
+					"answer": ["belle"],
+					"explanation": "la plus belle = die schönste."
+				},
+				{
+					"id": "l_fr_superlatif_s03_ex03",
+					"type": "cloze",
+					"prompt": "Das ist mein bester Freund. = C'est mon ___ ami.",
+					"translation": "Das ist mein bester Freund. = C'est mon meilleur ami.",
+					"answer": ["meilleur"],
+					"explanation": "meilleur = beste/bester."
+				},
+				{
+					"id": "l_fr_superlatif_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Das ist die beste Idee.",
+					"answer": ["C'est la meilleure idée."],
+					"explanation": "C'est la meilleure idée."
+				}
+			]
+		}
+	]
+}

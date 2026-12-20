@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_pronoms_objets",
+	"src": "de",
+	"dst": "fr",
+	"title": "Objektpronomen – Übungen",
+	"subtopics": [
+		{
+			"id": "directs",
+			"title": "Direkte Objektpronomen",
+			"exercises": [
+				{
+					"id": "l_fr_pronoms_objets_s01_ex01",
+					"type": "mcq",
+					"prompt": "Welches Pronomen ersetzt „le film“?",
+					"choices": ["le", "la", "les"],
+					"answer": 0,
+					"explanation": "le film ist maskulin Singular: Je le vois."
+				},
+				{
+					"id": "l_fr_pronoms_objets_s01_ex02",
+					"type": "cloze",
+					"prompt": "Ich sehe sie (Einzahl, feminin). = Je ___ vois.",
+					"translation": "Ich sehe sie (Einzahl, feminin). = Je la vois.",
+					"answer": ["la"],
+					"explanation": "la = sie (Einzahl, feminin)."
+				},
+				{
+					"id": "l_fr_pronoms_objets_s01_ex03",
+					"type": "cloze",
+					"prompt": "Ich sehe sie (Mehrzahl). = Je ___ vois.",
+					"translation": "Ich sehe sie (Mehrzahl). = Je les vois.",
+					"answer": ["les"],
+					"explanation": "les = sie (Mehrzahl)."
+				},
+				{
+					"id": "l_fr_pronoms_objets_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich sehe ihn.",
+					"answer": ["Je le vois."],
+					"explanation": "Je le vois. = Ich sehe ihn."
+				}
+			]
+		},
+		{
+			"id": "indirects",
+			"title": "Indirekte Objektpronomen",
+			"exercises": [
+				{
+					"id": "l_fr_pronoms_objets_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „Ich spreche mit ihm/ihr“?",
+					"choices": ["Je le parle.", "Je lui parle.", "Je leur parle."],
+					"answer": 1,
+					"explanation": "lui = ihm/ihr (indirektes Objekt)."
+				},
+				{
+					"id": "l_fr_pronoms_objets_s02_ex02",
+					"type": "cloze",
+					"prompt": "Ich spreche mit ihnen. = Je ___ parle.",
+					"translation": "Ich spreche mit ihnen. = Je leur parle.",
+					"answer": ["leur"],
+					"explanation": "leur = ihnen (indirektes Objekt)."
+				},
+				{
+					"id": "l_fr_pronoms_objets_s02_ex03",
+					"type": "cloze",
+					"prompt": "Er kennt mich. = Il ___ connaît.",
+					"translation": "Er kennt mich. = Il me connaît.",
+					"answer": ["me"],
+					"explanation": "me = mich."
+				},
+				{
+					"id": "l_fr_pronoms_objets_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich verstehe dich.",
+					"answer": ["Je te comprends."],
+					"explanation": "Je te comprends. = Ich verstehe dich."
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Sätze und Stellung",
+			"exercises": [
+				{
+					"id": "l_fr_pronoms_objets_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „Ich werde ihn sehen“?",
+					"choices": ["Je vais le voir.", "Je le vais voir.", "Je voir le."],
+					"answer": 0,
+					"explanation": "Das Pronomen steht vor dem Infinitiv: Je vais le voir."
+				},
+				{
+					"id": "l_fr_pronoms_objets_s03_ex02",
+					"type": "cloze",
+					"prompt": "Wir helfen euch/Ihnen. = Nous ___ aidons.",
+					"translation": "Wir helfen euch/Ihnen. = Nous vous aidons.",
+					"answer": ["vous"],
+					"explanation": "vous = euch/Ihnen."
+				},
+				{
+					"id": "l_fr_pronoms_objets_s03_ex03",
+					"type": "cloze",
+					"prompt": "Ich habe ihn gesehen. = Je l'___ vu.",
+					"translation": "Ich habe ihn gesehen. = Je l'ai vu.",
+					"answer": ["ai"],
+					"explanation": "Im passé composé steht das Pronomen vor dem Hilfsverb: Je l'ai vu."
+				},
+				{
+					"id": "l_fr_pronoms_objets_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Sie ruft sie (Mehrzahl) an.",
+					"answer": ["Elle leur téléphone."],
+					"explanation": "Elle leur téléphone. = Sie ruft sie an."
+				}
+			]
+		}
+	]
+}

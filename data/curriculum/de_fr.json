@@ -201,6 +201,73 @@
 					"sheet": "lesson_de_fr_l_fr_conditionnel_present.json"
 				}
 			]
+		},
+		{
+			"id": "u3_pronoms_comparaisons",
+			"title": "Pronomen und Vergleiche",
+			"description": "Objektpronomen, y und en, Relativpronomen, Komparativ, Superlativ und Imperativ.",
+			"lessons": [
+				{
+					"id": "l_fr_pronoms_objets",
+					"title": "Objektpronomen",
+					"course": "Grammaire/Pronoms_Objets.txt",
+					"exercises": "Grammaire/Pronoms_Objets.json",
+					"prerequisites": [
+						"l_fr_conditionnel_present"
+					],
+					"sheet": "lesson_de_fr_l_fr_pronoms_objets.json"
+				},
+				{
+					"id": "l_fr_pronoms_y_en",
+					"title": "Die Pronomen y und en",
+					"course": "Grammaire/Pronoms_Y_En.txt",
+					"exercises": "Grammaire/Pronoms_Y_En.json",
+					"prerequisites": [
+						"l_fr_pronoms_objets"
+					],
+					"sheet": "lesson_de_fr_l_fr_pronoms_y_en.json"
+				},
+				{
+					"id": "l_fr_relatifs",
+					"title": "Relativpronomen qui, que, dont, où",
+					"course": "Grammaire/Pronoms_Relatifs.txt",
+					"exercises": "Grammaire/Pronoms_Relatifs.json",
+					"prerequisites": [
+						"l_fr_pronoms_y_en"
+					],
+					"sheet": "lesson_de_fr_l_fr_relatifs.json"
+				},
+				{
+					"id": "l_fr_comparatif",
+					"title": "Komparativ – Vergleiche",
+					"course": "Grammaire/Comparatif.txt",
+					"exercises": "Grammaire/Comparatif.json",
+					"prerequisites": [
+						"l_fr_relatifs"
+					],
+					"sheet": "lesson_de_fr_l_fr_comparatif.json"
+				},
+				{
+					"id": "l_fr_superlatif",
+					"title": "Superlativ – der höchste Grad",
+					"course": "Grammaire/Superlatif.txt",
+					"exercises": "Grammaire/Superlatif.json",
+					"prerequisites": [
+						"l_fr_comparatif"
+					],
+					"sheet": "lesson_de_fr_l_fr_superlatif.json"
+				},
+				{
+					"id": "l_fr_imperatif",
+					"title": "Imperativ – Befehle, Ratschläge, Bitten",
+					"course": "Conjugaison/Imperatif.txt",
+					"exercises": "Conjugaison/Imperatif.json",
+					"prerequisites": [
+						"l_fr_superlatif"
+					],
+					"sheet": "lesson_de_fr_l_fr_imperatif.json"
+				}
+			]
 		}
 	]
 }

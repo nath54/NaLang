@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_imperatif",
+	"src": "de",
+	"dst": "fr",
+	"title": "Imperativ – Übungen",
+	"subtopics": [
+		{
+			"id": "regulier",
+			"title": "Regelmäßige Formen",
+			"exercises": [
+				{
+					"id": "l_fr_imperatif_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „Sprich!“?",
+					"choices": ["Parle !", "Parles !", "Parlez !"],
+					"answer": 0,
+					"explanation": "Bei -er-Verben entfällt in der tu-Form das s: Parle !"
+				},
+				{
+					"id": "l_fr_imperatif_s01_ex02",
+					"type": "cloze",
+					"prompt": "Sprechen wir! = ___ !",
+					"translation": "Sprechen wir! = Parlons !",
+					"answer": ["Parlons"],
+					"explanation": "Parlons ! = Sprechen wir!"
+				},
+				{
+					"id": "l_fr_imperatif_s01_ex03",
+					"type": "cloze",
+					"prompt": "Sprechen Sie! = ___ !",
+					"translation": "Sprechen Sie! = Parlez !",
+					"answer": ["Parlez"],
+					"explanation": "Parlez ! = Sprechen Sie!"
+				},
+				{
+					"id": "l_fr_imperatif_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Sprich nicht!",
+					"answer": ["Ne parle pas !"],
+					"explanation": "Ne parle pas ! = Sprich nicht!"
+				}
+			]
+		},
+		{
+			"id": "irregulier",
+			"title": "Unregelmäßige Formen",
+			"exercises": [
+				{
+					"id": "l_fr_imperatif_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet der Imperativ von „être“ für „du“?",
+					"choices": ["sois", "es", "être"],
+					"answer": 0,
+					"explanation": "être: sois ! = sei!"
+				},
+				{
+					"id": "l_fr_imperatif_s02_ex02",
+					"type": "cloze",
+					"prompt": "Gehen wir! = ___ !",
+					"translation": "Gehen wir! = Allons !",
+					"answer": ["Allons"],
+					"explanation": "aller: allons ! = gehen wir!"
+				},
+				{
+					"id": "l_fr_imperatif_s02_ex03",
+					"type": "cloze",
+					"prompt": "Hab keine Angst! = N'___ pas peur !",
+					"translation": "Hab keine Angst! = N'aie pas peur !",
+					"answer": ["aie"],
+					"explanation": "avoir: aie ! = hab!"
+				},
+				{
+					"id": "l_fr_imperatif_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Mach!",
+					"answer": ["Fais !"],
+					"explanation": "faire: fais ! = mach!"
+				}
+			]
+		},
+		{
+			"id": "reflechis",
+			"title": "Reflexive Verben",
+			"exercises": [
+				{
+					"id": "l_fr_imperatif_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „Steh auf!“?",
+					"choices": ["Lève-toi !", "Tu te lèves !", "Levez-vous !"],
+					"answer": 0,
+					"explanation": "Lève-toi ! = Steh auf!"
+				},
+				{
+					"id": "l_fr_imperatif_s03_ex02",
+					"type": "cloze",
+					"prompt": "Stehen wir auf! = ___ !",
+					"translation": "Stehen wir auf! = Levons-nous !",
+					"answer": ["Levons-nous"],
+					"explanation": "Levons-nous ! = Stehen wir auf!"
+				},
+				{
+					"id": "l_fr_imperatif_s03_ex03",
+					"type": "cloze",
+					"prompt": "Stehen Sie auf! = ___ !",
+					"translation": "Stehen Sie auf! = Levez-vous !",
+					"answer": ["Levez-vous"],
+					"explanation": "Levez-vous ! = Stehen Sie auf!"
+				},
+				{
+					"id": "l_fr_imperatif_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Bitte hilf mir.",
+					"answer": ["S'il te plaît, aide-moi."],
+					"explanation": "S'il te plaît, aide-moi. = Bitte hilf mir."
+				}
+			]
+		}
+	]
+}

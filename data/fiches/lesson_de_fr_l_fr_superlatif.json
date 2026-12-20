@@ -1,0 +1,26 @@
+{
+	"schema": 2,
+	"id": "l_fr_superlatif",
+	"name": {
+		"de": "Superlativ – der höchste Grad",
+		"fr": "Le superlatif"
+	},
+	"langs": ["de", "fr"],
+	"lesson": "l_fr_superlatif",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_superlatif_01": {"importance": {"default": 0.5}, "de": ["der größte"], "fr": ["le plus grand"]},
+		"l_fr_superlatif_02": {"importance": {"default": 0.5}, "de": ["die größte"], "fr": ["la plus grande"]},
+		"l_fr_superlatif_03": {"importance": {"default": 0.5}, "de": ["die größten (maskulin Plural)"], "fr": ["les plus grands"]},
+		"l_fr_superlatif_04": {"importance": {"default": 0.5}, "de": ["der billigste"], "fr": ["le moins cher"]},
+		"l_fr_superlatif_05": {"importance": {"default": 0.5}, "de": ["die billigste"], "fr": ["la moins chère"]},
+		"l_fr_superlatif_06": {"importance": {"default": 0.5}, "de": ["der beste"], "fr": ["le meilleur"]},
+		"l_fr_superlatif_07": {"importance": {"default": 0.5}, "de": ["die beste"], "fr": ["la meilleure"]},
+		"l_fr_superlatif_08": {"importance": {"default": 0.5}, "de": ["die besten (maskulin Plural)"], "fr": ["les meilleurs"]},
+		"l_fr_superlatif_09": {"importance": {"default": 0.5}, "de": ["die schlechteste"], "fr": ["la pire"]},
+		"l_fr_superlatif_10": {"importance": {"default": 0.5}, "de": ["Das ist das größte Museum der Stadt."], "fr": ["C'est le plus grand musée de la ville."]},
+		"l_fr_superlatif_11": {"importance": {"default": 0.5}, "de": ["Das ist die schönste Stadt Frankreichs."], "fr": ["C'est la plus belle ville de France."]},
+		"l_fr_superlatif_12": {"importance": {"default": 0.5}, "de": ["Das ist mein bester Freund."], "fr": ["C'est mon meilleur ami."]},
+		"l_fr_superlatif_13": {"importance": {"default": 0.5}, "de": ["Das ist die beste Idee."], "fr": ["C'est la meilleure idée."]}
+	}
+}

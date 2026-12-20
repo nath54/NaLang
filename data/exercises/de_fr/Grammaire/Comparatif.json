@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_comparatif",
+	"src": "de",
+	"dst": "fr",
+	"title": "Komparativ – Übungen",
+	"subtopics": [
+		{
+			"id": "formes",
+			"title": "Grundformen",
+			"exercises": [
+				{
+					"id": "l_fr_comparatif_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie bildet man „größer als“?",
+					"choices": ["plus grand que", "moins grand que", "aussi grand que"],
+					"answer": 0,
+					"explanation": "plus ... que = mehr ... als."
+				},
+				{
+					"id": "l_fr_comparatif_s01_ex02",
+					"type": "cloze",
+					"prompt": "Paul ist größer als Marie. = Paul est plus grand ___ Marie.",
+					"translation": "Paul ist größer als Marie. = Paul est plus grand que Marie.",
+					"answer": ["que"],
+					"explanation": "plus ... que = größer als."
+				},
+				{
+					"id": "l_fr_comparatif_s01_ex03",
+					"type": "cloze",
+					"prompt": "Dieses Buch ist billiger als das andere. = Ce livre est ___ cher que l'autre.",
+					"translation": "Dieses Buch ist billiger als das andere. = Ce livre est moins cher que l'autre.",
+					"answer": ["moins"],
+					"explanation": "moins ... que = weniger ... als."
+				},
+				{
+					"id": "l_fr_comparatif_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Sie ist genauso intelligent wie ihr Bruder.",
+					"answer": ["Elle est aussi intelligente que son frère."],
+					"explanation": "aussi ... que = genauso ... wie."
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Unregelmäßige Formen",
+			"exercises": [
+				{
+					"id": "l_fr_comparatif_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was ist der Komparativ von „bon“?",
+					"choices": ["meilleur", "mieux", "pire"],
+					"answer": 0,
+					"explanation": "bon → meilleur."
+				},
+				{
+					"id": "l_fr_comparatif_s02_ex02",
+					"type": "cloze",
+					"prompt": "Mein Handy ist besser als deins. = Mon téléphone est ___ que le tien.",
+					"translation": "Mein Handy ist besser als deins. = Mon téléphone est meilleur que le tien.",
+					"answer": ["meilleur"],
+					"explanation": "meilleur = besser (Adjektiv)."
+				},
+				{
+					"id": "l_fr_comparatif_s02_ex03",
+					"type": "cloze",
+					"prompt": "Er singt besser als ich. = Il chante ___ que moi.",
+					"translation": "Er singt besser als ich. = Il chante mieux que moi.",
+					"answer": ["mieux"],
+					"explanation": "mieux = besser (bei Verben)."
+				},
+				{
+					"id": "l_fr_comparatif_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Dieser Film ist schlechter als der erste.",
+					"answer": ["Ce film est pire que le premier."],
+					"explanation": "pire = schlechter."
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Weitere Vergleiche",
+			"exercises": [
+				{
+					"id": "l_fr_comparatif_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „Marie ist kleiner als Paul“?",
+					"choices": ["Marie est plus petite que Paul.", "Marie est plus petit que Paul.", "Marie est moins petite que Paul."],
+					"answer": 0,
+					"explanation": "Marie ist feminin: plus petite que."
+				},
+				{
+					"id": "l_fr_comparatif_s03_ex02",
+					"type": "cloze",
+					"prompt": "Mein Bruder arbeitet mehr als ich. = Mon frère travaille ___ que moi.",
+					"translation": "Mein Bruder arbeitet mehr als ich. = Mon frère travaille plus que moi.",
+					"answer": ["plus"],
+					"explanation": "plus que = mehr als."
+				},
+				{
+					"id": "l_fr_comparatif_s03_ex03",
+					"type": "cloze",
+					"prompt": "Dieses Auto ist weniger schnell als das andere. = Cette voiture est ___ rapide que l'autre.",
+					"translation": "Dieses Auto ist weniger schnell als das andere. = Cette voiture est moins rapide que l'autre.",
+					"answer": ["moins"],
+					"explanation": "moins ... que = weniger ... als."
+				},
+				{
+					"id": "l_fr_comparatif_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Sie spricht besser Französisch als ich.",
+					"answer": ["Elle parle mieux français que moi."],
+					"explanation": "mieux = besser (Adverb)."
+				}
+			]
+		}
+	]
+}

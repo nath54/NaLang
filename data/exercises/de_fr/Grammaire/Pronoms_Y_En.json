@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_pronoms_y_en",
+	"src": "de",
+	"dst": "fr",
+	"title": "Die Pronomen y und en – Übungen",
+	"subtopics": [
+		{
+			"id": "y",
+			"title": "y",
+			"exercises": [
+				{
+					"id": "l_fr_pronoms_y_en_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was ersetzt „y“?",
+					"choices": ["eine Orts- oder Sachergänzung mit à/dans/sur", "eine Mengenangabe", "ein Subjekt"],
+					"answer": 0,
+					"explanation": "y ersetzt Orts- oder Sachergänzungen mit à, dans oder sur."
+				},
+				{
+					"id": "l_fr_pronoms_y_en_s01_ex02",
+					"type": "cloze",
+					"prompt": "Ich gehe nach Paris. = J'___ vais.",
+					"translation": "Ich gehe nach Paris. = J'y vais.",
+					"answer": ["y"],
+					"explanation": "y ersetzt à Paris: J'y vais."
+				},
+				{
+					"id": "l_fr_pronoms_y_en_s01_ex03",
+					"type": "cloze",
+					"prompt": "Er denkt an seine Arbeit. = Il ___ pense.",
+					"translation": "Er denkt an seine Arbeit. = Il y pense.",
+					"answer": ["y"],
+					"explanation": "y ersetzt à son travail: Il y pense."
+				},
+				{
+					"id": "l_fr_pronoms_y_en_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich gehe dorthin.",
+					"answer": ["J'y vais."],
+					"explanation": "J'y vais. = Ich gehe dorthin."
+				}
+			]
+		},
+		{
+			"id": "en",
+			"title": "en",
+			"exercises": [
+				{
+					"id": "l_fr_pronoms_y_en_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was ersetzt „en“?",
+					"choices": ["eine Ergänzung mit de oder eine Menge", "eine Ortsangabe mit à", "ein indirektes Objekt mit lui"],
+					"answer": 0,
+					"explanation": "en ersetzt de-Ergänzungen und Mengenangaben."
+				},
+				{
+					"id": "l_fr_pronoms_y_en_s02_ex02",
+					"type": "cloze",
+					"prompt": "Ich komme aus Paris. = J'___ viens.",
+					"translation": "Ich komme aus Paris. = J'en viens.",
+					"answer": ["en"],
+					"explanation": "en ersetzt de Paris: J'en viens."
+				},
+				{
+					"id": "l_fr_pronoms_y_en_s02_ex03",
+					"type": "cloze",
+					"prompt": "Ich esse Äpfel. = J'___ mange.",
+					"translation": "Ich esse Äpfel. = J'en mange.",
+					"answer": ["en"],
+					"explanation": "en ersetzt des pommes: J'en mange."
+				},
+				{
+					"id": "l_fr_pronoms_y_en_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich habe drei (Bücher).",
+					"answer": ["J'en ai trois."],
+					"explanation": "J'en ai trois. = Ich habe drei."
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Verneinung und Sätze",
+			"exercises": [
+				{
+					"id": "l_fr_pronoms_y_en_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „Ich gehe nicht dorthin“?",
+					"choices": ["Je n'y vais pas.", "Je ne y vais pas.", "Je n'y pas vais."],
+					"answer": 0,
+					"explanation": "Die Verneinung umrahmt das Verb: Je n'y vais pas."
+				},
+				{
+					"id": "l_fr_pronoms_y_en_s03_ex02",
+					"type": "cloze",
+					"prompt": "Ich habe keine (Bücher). = Je n'___ ai pas.",
+					"translation": "Ich habe keine (Bücher). = Je n'en ai pas.",
+					"answer": ["en"],
+					"explanation": "Je n'en ai pas. = Ich habe keine."
+				},
+				{
+					"id": "l_fr_pronoms_y_en_s03_ex03",
+					"type": "cloze",
+					"prompt": "Wir gehen dorthin. = Nous ___ allons.",
+					"translation": "Wir gehen dorthin. = Nous y allons.",
+					"answer": ["y"],
+					"explanation": "Nous y allons. = Wir gehen dorthin."
+				},
+				{
+					"id": "l_fr_pronoms_y_en_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Sie kommen von dort (Mehrzahl, feminin).",
+					"answer": ["Elles en viennent."],
+					"explanation": "Elles en viennent. = Sie kommen von dort."
+				}
+			]
+		}
+	]
+}

@@ -57,6 +57,7 @@ See `docs/dev/CONTENT_GUIDE.md` for the detailed content inventory and expansion
   - [x] `de→fr` starter path: handcrafted beginner unit (6 lessons, exercises, lesson sheets).
   - [x] `de→fr` first grammar unit: 6 additional lessons, exercises and lesson sheets (12 total).
   - [x] `de→fr` verbs and tenses unit: 6 additional lessons, exercises and lesson sheets (18 total).
+  - [x] `de→fr` pronouns and comparisons unit: 6 additional lessons, exercises and lesson sheets (24 total).
 
 ### 4. Statistics follow-ups — P2
 
