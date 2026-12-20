@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_kr_forme_honorifique",
+	"name": {
+		"fr": "La forme honorifique",
+		"kr": "높임말"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_forme_honorifique",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_forme_honorifique_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Grand-mère mange"
+			],
+			"kr": [
+				"할머니께서 밥을 드셔요"
+			]
+		},
+		"l_kr_forme_honorifique_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le professeur parle"
+			],
+			"kr": [
+				"선생님이 말씀하십니다"
+			]
+		},
+		"l_kr_forme_honorifique_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Mes parents sont venus"
+			],
+			"kr": [
+				"부모님이 오셨어요"
+			]
+		},
+		"l_kr_forme_honorifique_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le président dirige la réunion"
+			],
+			"kr": [
+				"회장님께서 회의를 주재하십니다"
+			]
+		},
+		"l_kr_forme_honorifique_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Qui est cette personne ?"
+			],
+			"kr": [
+				"이 분이 누구십니까?"
+			]
+		},
+		"l_kr_forme_honorifique_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le professeur Kim a quelque chose à dire"
+			],
+			"kr": [
+				"김 선생님께서 말씀이 있으십니다"
+			]
+		},
+		"l_kr_forme_honorifique_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Grand-père mange"
+			],
+			"kr": [
+				"할아버지께서 드셔요"
+			]
+		},
+		"l_kr_forme_honorifique_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La grand-mère parle"
+			],
+			"kr": [
+				"할머니께서 말씀하세요"
+			]
+		},
+		"l_kr_forme_honorifique_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le professeur vient"
+			],
+			"kr": [
+				"선생님께서 오세요"
+			]
+		},
+		"l_kr_forme_honorifique_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Les parents mangent"
+			],
+			"kr": [
+				"부모님께서 드세요"
+			]
+		}
+	}
+}

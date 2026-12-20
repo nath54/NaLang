@@ -1,0 +1,104 @@
+{
+	"schema": 2,
+	"id": "l_kr_proverbes",
+	"name": {
+		"fr": "Les proverbes coréens",
+		"kr": "한국 속담"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_proverbes",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_proverbes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Les paroles qui partent doivent être belles pour que celles qui reviennent soient belles"
+			],
+			"kr": [
+				"가는 말이 고와야 오는 말이 곱다"
+			]
+		},
+		"l_kr_proverbes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si l'on parle de quelqu'un, même un tigre arrive"
+			],
+			"kr": [
+				"호랑이도 제 말을 하면 온다"
+			]
+		},
+		"l_kr_proverbes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La connaissance est le pouvoir"
+			],
+			"kr": [
+				"아는 것이 힘이다"
+			]
+		},
+		"l_kr_proverbes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le nombril est plus grand que le ventre"
+			],
+			"kr": [
+				"배보다 배꼽이 더 크다"
+			]
+		},
+		"l_kr_proverbes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Un chien qui poursuivait un poulet regarde le toit"
+			],
+			"kr": [
+				"닭 쫓던 개 지붕 쳐다본다"
+			]
+		},
+		"l_kr_proverbes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Même la vue des Monts Geumgang est meilleure après avoir mangé"
+			],
+			"kr": [
+				"금강산도 식후경"
+			]
+		},
+		"l_kr_proverbes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"proverbe"
+			],
+			"kr": [
+				"속담"
+			]
+		},
+		"l_kr_proverbes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sagesse populaire"
+			],
+			"kr": [
+				"속담"
+			]
+		}
+	}
+}

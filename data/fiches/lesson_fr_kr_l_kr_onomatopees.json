@@ -1,0 +1,137 @@
+{
+	"schema": 2,
+	"id": "l_kr_onomatopees",
+	"name": {
+		"fr": "Les onomatopées coréennes",
+		"kr": "의성어와 의태어"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_onomatopees",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_onomatopees_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a frappé à la porte"
+			],
+			"kr": [
+				"그는 문을 똑똑 두드렸어요"
+			]
+		},
+		"l_kr_onomatopees_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Son cœur battait fort"
+			],
+			"kr": [
+				"그녀의 심장은 두근두근 뛰고 있었어요"
+			]
+		},
+		"l_kr_onomatopees_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Woof! Woof!"
+			],
+			"kr": [
+				"멍멍!"
+			]
+		},
+		"l_kr_onomatopees_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il pleut à verse"
+			],
+			"kr": [
+				"비가 펑펑 내리고 있어요"
+			]
+		},
+		"l_kr_onomatopees_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il essayait de calmer son cœur battant fort"
+			],
+			"kr": [
+				"그는 두근두근 거리는 마음을 진정시키려고 노력했어요"
+			]
+		},
+		"l_kr_onomatopees_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le chat ronronnait dans les bras de son maître"
+			],
+			"kr": [
+				"그 고양이는 가르랑거리며 주인의 품에 안겼어요"
+			]
+		},
+		"l_kr_onomatopees_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La pluie a commencé à tomber fortement"
+			],
+			"kr": [
+				"하늘에서 비 쏴쏴 내리기 시작했어요"
+			]
+		},
+		"l_kr_onomatopees_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La rivière coule en murmurant"
+			],
+			"kr": [
+				"강이 쏴쏴 흘러요"
+			]
+		},
+		"l_kr_onomatopees_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"toc-toc"
+			],
+			"kr": [
+				"똑똑"
+			]
+		},
+		"l_kr_onomatopees_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"battement de cœur"
+			],
+			"kr": [
+				"두근두근"
+			]
+		},
+		"l_kr_onomatopees_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en torrent"
+			],
+			"kr": [
+				"펑펑"
+			]
+		}
+	}
+}

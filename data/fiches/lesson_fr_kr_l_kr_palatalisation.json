@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_kr_palatalisation",
+	"name": {
+		"fr": "La palatalisation",
+		"kr": "구개음화"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_palatalisation",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_palatalisation_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ne pas écouter"
+			],
+			"kr": [
+				"듣지 않다"
+			]
+		},
+		"l_kr_palatalisation_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"es-tu parti ?"
+			],
+			"kr": [
+				"갔어"
+			]
+		},
+		"l_kr_palatalisation_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"être balayé"
+			],
+			"kr": [
+				"불어지다"
+			]
+		},
+		"l_kr_palatalisation_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ne pas recevoir"
+			],
+			"kr": [
+				"받지 않다"
+			]
+		},
+		"l_kr_palatalisation_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ne pas s'asseoir"
+			],
+			"kr": [
+				"앉지 않다"
+			]
+		},
+		"l_kr_palatalisation_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aller ensemble"
+			],
+			"kr": [
+				"같이 가다"
+			]
+		},
+		"l_kr_palatalisation_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avoir de la valeur"
+			],
+			"kr": [
+				"가치 있다"
+			]
+		},
+		"l_kr_palatalisation_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"écouter"
+			],
+			"kr": [
+				"듣다"
+			]
+		},
+		"l_kr_palatalisation_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"recevoir"
+			],
+			"kr": [
+				"받다"
+			]
+		},
+		"l_kr_palatalisation_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"s'asseoir"
+			],
+			"kr": [
+				"앉다"
+			]
+		},
+		"l_kr_palatalisation_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ensemble"
+			],
+			"kr": [
+				"같이"
+			]
+		},
+		"l_kr_palatalisation_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"valeur"
+			],
+			"kr": [
+				"가치"
+			]
+		}
+	}
+}

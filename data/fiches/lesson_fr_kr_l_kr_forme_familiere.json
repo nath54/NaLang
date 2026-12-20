@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_kr_forme_familiere",
+	"name": {
+		"fr": "La forme familière 아요/어요",
+		"kr": "아요/어요 형태"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_forme_familiere",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_forme_familiere_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais à la maison"
+			],
+			"kr": [
+				"나는 집에 가요"
+			]
+		},
+		"l_kr_forme_familiere_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je lis un livre"
+			],
+			"kr": [
+				"나는 책을 읽어요"
+			]
+		},
+		"l_kr_forme_familiere_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Mon ami vient"
+			],
+			"kr": [
+				"내 친구가 와요"
+			]
+		},
+		"l_kr_forme_familiere_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le professeur va à l'école"
+			],
+			"kr": [
+				"선생님이 학교에 가세요"
+			]
+		},
+		"l_kr_forme_familiere_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je bois de l'eau"
+			],
+			"kr": [
+				"나는 물을 마셔요"
+			]
+		},
+		"l_kr_forme_familiere_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il mange du pain"
+			],
+			"kr": [
+				"그는 빵을 먹어요"
+			]
+		},
+		"l_kr_forme_familiere_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous allons à l'école"
+			],
+			"kr": [
+				"우리는 학교에 가요"
+			]
+		},
+		"l_kr_forme_familiere_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle étudie le coréen"
+			],
+			"kr": [
+				"그녀는 한국어를 공부해요"
+			]
+		},
+		"l_kr_forme_familiere_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je regarde la télévision"
+			],
+			"kr": [
+				"나는 TV를 봐요"
+			]
+		},
+		"l_kr_forme_familiere_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tu manges une pomme"
+			],
+			"kr": [
+				"너는 사과를 먹어요"
+			]
+		}
+	}
+}

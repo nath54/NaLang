@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_kr_passives",
+	"name": {
+		"fr": "Les constructions passives",
+		"kr": "피동 표현"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_passives",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_passives_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La porte a été fermée"
+			],
+			"kr": [
+				"문이 닫혔다"
+			]
+		},
+		"l_kr_passives_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La lettre est lue"
+			],
+			"kr": [
+				"편지가 읽히고 있다"
+			]
+		},
+		"l_kr_passives_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La fenêtre a été ouverte"
+			],
+			"kr": [
+				"창문이 열렸다"
+			]
+		},
+		"l_kr_passives_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le livre a été écrit par l'étudiant"
+			],
+			"kr": [
+				"책이 학생에 의해 쓰였다"
+			]
+		},
+		"l_kr_passives_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Toute la nourriture que j'ai préparée a été mangée"
+			],
+			"kr": [
+				"제가 만든 음식이 모두 먹혔어요"
+			]
+		},
+		"l_kr_passives_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le criminel a été arrêté par la police"
+			],
+			"kr": [
+				"범인이 경찰에 체포됐다"
+			]
+		},
+		"l_kr_passives_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le gâteau a été mangé"
+			],
+			"kr": [
+				"케이크가 먹혔다"
+			]
+		},
+		"l_kr_passives_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La maison a été construite"
+			],
+			"kr": [
+				"집이 지어졌다"
+			]
+		},
+		"l_kr_passives_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le message a été envoyé"
+			],
+			"kr": [
+				"메시지가 보내졌다"
+			]
+		},
+		"l_kr_passives_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La voiture a été réparée"
+			],
+			"kr": [
+				"차가 수리되었다"
+			]
+		}
+	}
+}

@@ -1,0 +1,137 @@
+{
+	"schema": 2,
+	"id": "l_kr_verbes_irreguliers",
+	"name": {
+		"fr": "Les verbes irréguliers",
+		"kr": "불규칙 동사"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_verbes_irreguliers",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_verbes_irreguliers_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'écoute de la musique"
+			],
+			"kr": [
+				"음악을 들어요"
+			]
+		},
+		"l_kr_verbes_irreguliers_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"C'est différent"
+			],
+			"kr": [
+				"그것은 달라요"
+			]
+		},
+		"l_kr_verbes_irreguliers_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle donne naissance à un bébé"
+			],
+			"kr": [
+				"그녀는 아이를 낳아요"
+			]
+		},
+		"l_kr_verbes_irreguliers_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il construit une maison"
+			],
+			"kr": [
+				"그는 집을 지어요"
+			]
+		},
+		"l_kr_verbes_irreguliers_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il m'aide"
+			],
+			"kr": [
+				"그는 나를 도와요"
+			]
+		},
+		"l_kr_verbes_irreguliers_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aider"
+			],
+			"kr": [
+				"돕다"
+			]
+		},
+		"l_kr_verbes_irreguliers_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"s'allonger"
+			],
+			"kr": [
+				"눕다"
+			]
+		},
+		"l_kr_verbes_irreguliers_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"écouter"
+			],
+			"kr": [
+				"듣다"
+			]
+		},
+		"l_kr_verbes_irreguliers_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"marcher"
+			],
+			"kr": [
+				"걷다"
+			]
+		},
+		"l_kr_verbes_irreguliers_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"donner naissance"
+			],
+			"kr": [
+				"낳다"
+			]
+		},
+		"l_kr_verbes_irreguliers_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"construire"
+			],
+			"kr": [
+				"짓다"
+			]
+		}
+	}
+}

@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_kr_possibilite",
+	"name": {
+		"fr": "La possibilité (으/ㄹ 수 있다)",
+		"kr": "가능 표현"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_possibilite",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_possibilite_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle peut jouer du piano"
+			],
+			"kr": [
+				"그녀는 피아노를 칠 수 있다"
+			]
+		},
+		"l_kr_possibilite_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous pouvons manger ensemble"
+			],
+			"kr": [
+				"우리는 함께 먹을 수 있다"
+			]
+		},
+		"l_kr_possibilite_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils peuvent lire le livre"
+			],
+			"kr": [
+				"그들은 책을 읽을 수 있다"
+			]
+		},
+		"l_kr_possibilite_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne peux pas y aller"
+			],
+			"kr": [
+				"나는 갈 수 없다"
+			]
+		},
+		"l_kr_possibilite_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle ne peut pas jouer du piano"
+			],
+			"kr": [
+				"그녀는 피아노를 칠 수 없다"
+			]
+		},
+		"l_kr_possibilite_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous ne pouvons pas manger ensemble"
+			],
+			"kr": [
+				"우리는 함께 먹을 수 없다"
+			]
+		},
+		"l_kr_possibilite_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils ne peuvent pas lire le livre"
+			],
+			"kr": [
+				"그들은 책을 읽을 수 없다"
+			]
+		},
+		"l_kr_possibilite_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je peux y aller"
+			],
+			"kr": [
+				"나는 갈 수 있다"
+			]
+		},
+		"l_kr_possibilite_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je peux étudier le coréen"
+			],
+			"kr": [
+				"저는 한국어를 공부할 수 있어요"
+			]
+		},
+		"l_kr_possibilite_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il peut nager"
+			],
+			"kr": [
+				"그는 수영할 수 있어요"
+			]
+		}
+	}
+}

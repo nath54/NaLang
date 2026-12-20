@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_kr_permission",
+	"name": {
+		"fr": "La permission (도 되다)",
+		"kr": "허가 표현"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_permission",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_permission_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Oui, tu peux partir"
+			],
+			"kr": [
+				"네, 가도 돼요"
+			]
+		},
+		"l_kr_permission_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Non, tu ne peux pas partir"
+			],
+			"kr": [
+				"아니요, 가면 안 돼요"
+			]
+		},
+		"l_kr_permission_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Puis-je m'asseoir ici ?"
+			],
+			"kr": [
+				"여기 앉아도 돼요?"
+			]
+		},
+		"l_kr_permission_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Puis-je manger ça ?"
+			],
+			"kr": [
+				"이거 먹어도 돼요?"
+			]
+		},
+		"l_kr_permission_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Puis-je téléphoner ?"
+			],
+			"kr": [
+				"전화해도 돼요?"
+			]
+		},
+		"l_kr_permission_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Puis-je boire de l'eau ?"
+			],
+			"kr": [
+				"물을 마셔도 돼요?"
+			]
+		},
+		"l_kr_permission_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Puis-je ouvrir la fenêtre ?"
+			],
+			"kr": [
+				"창문을 열어도 돼요?"
+			]
+		},
+		"l_kr_permission_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tu peux entrer"
+			],
+			"kr": [
+				"들어가도 돼요"
+			]
+		},
+		"l_kr_permission_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Puis-je utiliser ton stylo ?"
+			],
+			"kr": [
+				"펜을 써도 돼요?"
+			]
+		},
+		"l_kr_permission_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Non, tu ne peux pas fumer ici"
+			],
+			"kr": [
+				"아니요, 여기서 담배를 피우면 안 돼요"
+			]
+		}
+	}
+}

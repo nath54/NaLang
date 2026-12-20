@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_kr_present",
+	"name": {
+		"fr": "Le présent",
+		"kr": "현재 시제"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_present",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_present_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais à l'école"
+			],
+			"kr": [
+				"저는 학교에 갑니다"
+			]
+		},
+		"l_kr_present_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le professeur va à l'école"
+			],
+			"kr": [
+				"선생님께서 학교에 가십니다"
+			]
+		},
+		"l_kr_present_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tu fais quoi ?"
+			],
+			"kr": [
+				"너는 뭐 해?"
+			]
+		},
+		"l_kr_present_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Que faites-vous maintenant ?"
+			],
+			"kr": [
+				"지금 뭐 하세요?"
+			]
+		},
+		"l_kr_present_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Que fait grand-père ?"
+			],
+			"kr": [
+				"할아버지께서 뭘 하십니까?"
+			]
+		},
+		"l_kr_present_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aller"
+			],
+			"kr": [
+				"가다"
+			]
+		},
+		"l_kr_present_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"manger"
+			],
+			"kr": [
+				"먹다"
+			]
+		},
+		"l_kr_present_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"étudier"
+			],
+			"kr": [
+				"공부하다"
+			]
+		},
+		"l_kr_present_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je mange du riz"
+			],
+			"kr": [
+				"나는 밥을 먹어요"
+			]
+		},
+		"l_kr_present_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je lis un livre"
+			],
+			"kr": [
+				"나는 책을 읽어요"
+			]
+		}
+	}
+}

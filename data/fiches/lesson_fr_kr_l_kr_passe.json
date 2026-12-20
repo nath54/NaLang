@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "l_kr_passe",
+	"name": {
+		"fr": "Le passé",
+		"kr": "과거 시제"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_passe",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_passe_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai mangé du riz"
+			],
+			"kr": [
+				"나는 밥을 먹었어요"
+			]
+		},
+		"l_kr_passe_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai regardé un film hier"
+			],
+			"kr": [
+				"어제 영화를 봤어요"
+			]
+		},
+		"l_kr_passe_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis allé(e) en Corée du Sud"
+			],
+			"kr": [
+				"한국에 갔었어요"
+			]
+		},
+		"l_kr_passe_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'étais vraiment heureux(se) à ce moment-là"
+			],
+			"kr": [
+				"그때 정말 행복했어요"
+			]
+		},
+		"l_kr_passe_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne suis pas allé à l'école"
+			],
+			"kr": [
+				"나는 학교에 가지 않았어요"
+			]
+		},
+		"l_kr_passe_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis allé à l'école"
+			],
+			"kr": [
+				"나는 학교에 갔어요"
+			]
+		},
+		"l_kr_passe_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai bu de l'eau"
+			],
+			"kr": [
+				"나는 물을 마셨어요"
+			]
+		},
+		"l_kr_passe_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a mangé une pomme"
+			],
+			"kr": [
+				"그녀는 사과를 먹었어요"
+			]
+		},
+		"l_kr_passe_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous avons regardé la télévision"
+			],
+			"kr": [
+				"우리는 텔레비전을 봤어요"
+			]
+		}
+	}
+}

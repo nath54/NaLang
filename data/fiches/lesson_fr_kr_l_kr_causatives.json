@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_kr_causatives",
+	"name": {
+		"fr": "Les constructions causatives",
+		"kr": "사동 표현"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_causatives",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_causatives_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le professeur a fait étudier les élèves"
+			],
+			"kr": [
+				"선생님이 학생들에게 공부하게 했다"
+			]
+		},
+		"l_kr_causatives_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle m'a fait lire un livre"
+			],
+			"kr": [
+				"그녀가 저에게 책을 읽게 했다"
+			]
+		},
+		"l_kr_causatives_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il l'a forcé à faire cela"
+			],
+			"kr": [
+				"그가 그것을 하게 만들었다"
+			]
+		},
+		"l_kr_causatives_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Un ami m'a fait dessiner"
+			],
+			"kr": [
+				"친구가 나에게 그림을 그리게 했다"
+			]
+		},
+		"l_kr_causatives_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a fait étudier l'enfant à l'école"
+			],
+			"kr": [
+				"그가 아이에게 학교에서 공부하게 했다"
+			]
+		},
+		"l_kr_causatives_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle m'a fait me promener quand il faisait beau"
+			],
+			"kr": [
+				"그녀가 날씨가 좋을 때 산책하게 했다"
+			]
+		},
+		"l_kr_causatives_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a fait manger l'enfant"
+			],
+			"kr": [
+				"그는 아이에게 밥을 먹였다"
+			]
+		},
+		"l_kr_causatives_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a fait lire un livre à l'élève"
+			],
+			"kr": [
+				"그녀는 학생에게 책을 읽게 했다"
+			]
+		},
+		"l_kr_causatives_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a fait dessiner un arbre"
+			],
+			"kr": [
+				"그는 나무를 그리게 했다"
+			]
+		},
+		"l_kr_causatives_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous avons fait chanter les enfants"
+			],
+			"kr": [
+				"우리는 아이들에게 노래하게 했다"
+			]
+		}
+	}
+}

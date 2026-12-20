@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_kr_forme_intime",
+	"name": {
+		"fr": "La forme intime 아/어",
+		"kr": "반말 아/어"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_forme_intime",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_forme_intime_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je mange du riz"
+			],
+			"kr": [
+				"나는 밥을 먹어"
+			]
+		},
+		"l_kr_forme_intime_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'étudie"
+			],
+			"kr": [
+				"나는 공부해"
+			]
+		},
+		"l_kr_forme_intime_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Allons-y ensemble"
+			],
+			"kr": [
+				"우리 같이 가자"
+			]
+		},
+		"l_kr_forme_intime_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Maman, regarde ça"
+			],
+			"kr": [
+				"엄마, 이거 봐"
+			]
+		},
+		"l_kr_forme_intime_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais partir en premier"
+			],
+			"kr": [
+				"나 먼저 갈게"
+			]
+		},
+		"l_kr_forme_intime_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais à l'école"
+			],
+			"kr": [
+				"나는 학교에 가"
+			]
+		},
+		"l_kr_forme_intime_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tu manges"
+			],
+			"kr": [
+				"너는 먹어"
+			]
+		},
+		"l_kr_forme_intime_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il regarde la télévision"
+			],
+			"kr": [
+				"그는 TV를 봐"
+			]
+		},
+		"l_kr_forme_intime_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous étudions"
+			],
+			"kr": [
+				"우리는 공부해"
+			]
+		},
+		"l_kr_forme_intime_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle boit du café"
+			],
+			"kr": [
+				"그녀는 커피를 마셔"
+			]
+		}
+	}
+}

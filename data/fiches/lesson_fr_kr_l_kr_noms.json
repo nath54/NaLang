@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_kr_noms",
+	"name": {
+		"fr": "Les noms coréens",
+		"kr": "명사"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_noms",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_noms_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Les étudiants étudient à l'école"
+			],
+			"kr": [
+				"학생들이 학교에서 공부합니다"
+			]
+		},
+		"l_kr_noms_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vis à Séoul"
+			],
+			"kr": [
+				"저는 서울에 삽니다"
+			]
+		},
+		"l_kr_noms_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cet étudiant est un génie"
+			],
+			"kr": [
+				"그 학생은 천재입니다"
+			]
+		},
+		"l_kr_noms_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'écris un e-mail le soir"
+			],
+			"kr": [
+				"저는 저녁에 이메일을 씁니다"
+			]
+		},
+		"l_kr_noms_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le livre est sur la table"
+			],
+			"kr": [
+				"책이 테이블 위에 있습니다"
+			]
+		},
+		"l_kr_noms_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je lis un livre"
+			],
+			"kr": [
+				"저는 책을 읽습니다"
+			]
+		},
+		"l_kr_noms_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La pomme est rouge"
+			],
+			"kr": [
+				"사과는 빨갛습니다"
+			]
+		},
+		"l_kr_noms_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est une bonne personne"
+			],
+			"kr": [
+				"그는 좋은 사람입니다"
+			]
+		},
+		"l_kr_noms_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis professeur"
+			],
+			"kr": [
+				"저는 선생님입니다"
+			]
+		},
+		"l_kr_noms_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"C'est une école"
+			],
+			"kr": [
+				"그것은 학교입니다"
+			]
+		}
+	}
+}

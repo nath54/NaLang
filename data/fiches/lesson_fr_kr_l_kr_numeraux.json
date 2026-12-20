@@ -1,0 +1,159 @@
+{
+	"schema": 2,
+	"id": "l_kr_numeraux",
+	"name": {
+		"fr": "Les numéraux coréens",
+		"kr": "수사"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_numeraux",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_numeraux_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce livre coûte 25 000 wons"
+			],
+			"kr": [
+				"이 책은 25,000원입니다"
+			]
+		},
+		"l_kr_numeraux_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Donnez-moi cinq pommes, s'il vous plaît"
+			],
+			"kr": [
+				"사과 다섯개 주세요"
+			]
+		},
+		"l_kr_numeraux_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai trente ans"
+			],
+			"kr": [
+				"저는 서른살입니다"
+			]
+		},
+		"l_kr_numeraux_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai acheté trois livres"
+			],
+			"kr": [
+				"책 세권을 샀습니다"
+			]
+		},
+		"l_kr_numeraux_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un (sino-coréen)"
+			],
+			"kr": [
+				"일"
+			]
+		},
+		"l_kr_numeraux_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux (sino-coréen)"
+			],
+			"kr": [
+				"이"
+			]
+		},
+		"l_kr_numeraux_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trois (sino-coréen)"
+			],
+			"kr": [
+				"삼"
+			]
+		},
+		"l_kr_numeraux_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quatre (sino-coréen)"
+			],
+			"kr": [
+				"사"
+			]
+		},
+		"l_kr_numeraux_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cinq (sino-coréen)"
+			],
+			"kr": [
+				"오"
+			]
+		},
+		"l_kr_numeraux_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dix (sino-coréen)"
+			],
+			"kr": [
+				"십"
+			]
+		},
+		"l_kr_numeraux_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un (natif)"
+			],
+			"kr": [
+				"하나"
+			]
+		},
+		"l_kr_numeraux_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux (natif)"
+			],
+			"kr": [
+				"둘"
+			]
+		},
+		"l_kr_numeraux_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trois (natif)"
+			],
+			"kr": [
+				"셋"
+			]
+		}
+	}
+}

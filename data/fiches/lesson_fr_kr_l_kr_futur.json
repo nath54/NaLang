@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_kr_futur",
+	"name": {
+		"fr": "Le futur",
+		"kr": "미래 시제"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_futur",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_futur_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais certainement faire ce travail"
+			],
+			"kr": [
+				"저는 이 일을 꼭 하겠습니다"
+			]
+		},
+		"l_kr_futur_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais faire mes devoirs maintenant"
+			],
+			"kr": [
+				"저는 지금 숙제를 할 것입니다"
+			]
+		},
+		"l_kr_futur_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il semble qu'il va pleuvoir"
+			],
+			"kr": [
+				"비가 올 것 같습니다"
+			]
+		},
+		"l_kr_futur_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous partons en voyage la semaine prochaine"
+			],
+			"kr": [
+				"우리는 다음 주에 여행을 갈 것입니다"
+			]
+		},
+		"l_kr_futur_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'irai à Séoul demain"
+			],
+			"kr": [
+				"저는 내일 서울에 갈 것입니다"
+			]
+		},
+		"l_kr_futur_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais certainement aller à Séoul"
+			],
+			"kr": [
+				"저는 서울에 꼭 가겠습니다"
+			]
+		},
+		"l_kr_futur_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aller (futur)"
+			],
+			"kr": [
+				"갈 것이다"
+			]
+		},
+		"l_kr_futur_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais étudier demain"
+			],
+			"kr": [
+				"저는 내일 공부할 것입니다"
+			]
+		},
+		"l_kr_futur_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle va venir demain"
+			],
+			"kr": [
+				"그녀는 내일 올 것입니다"
+			]
+		},
+		"l_kr_futur_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous allons manger"
+			],
+			"kr": [
+				"우리는 먹을 것입니다"
+			]
+		}
+	}
+}

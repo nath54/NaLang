@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_kr_culture_histoire",
+	"name": {
+		"fr": "Histoire de la langue coréenne",
+		"kr": "한국어의 역사"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_culture_histoire",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_culture_histoire_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"serviteur"
+			],
+			"kr": [
+				"노비"
+			]
+		},
+		"l_kr_culture_histoire_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Roi Sejong le Grand"
+			],
+			"kr": [
+				"세종대왕"
+			]
+		},
+		"l_kr_culture_histoire_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ordinateur"
+			],
+			"kr": [
+				"컴퓨터"
+			]
+		},
+		"l_kr_culture_histoire_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"hangeul"
+			],
+			"kr": [
+				"한글"
+			]
+		},
+		"l_kr_culture_histoire_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Corée"
+			],
+			"kr": [
+				"한국"
+			]
+		},
+		"l_kr_culture_histoire_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"langue coréenne"
+			],
+			"kr": [
+				"한국어"
+			]
+		},
+		"l_kr_culture_histoire_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"caractère hanja"
+			],
+			"kr": [
+				"한자"
+			]
+		},
+		"l_kr_culture_histoire_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"écriture"
+			],
+			"kr": [
+				"글"
+			]
+		},
+		"l_kr_culture_histoire_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mot"
+			],
+			"kr": [
+				"단어"
+			]
+		},
+		"l_kr_culture_histoire_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Hangul Matchumbeop Tongilan"
+			],
+			"kr": [
+				"한글 맞춤법 통일안"
+			]
+		}
+	}
+}

@@ -1,0 +1,159 @@
+{
+	"schema": 2,
+	"id": "l_kr_pronoms",
+	"name": {
+		"fr": "Les pronoms coréens",
+		"kr": "대명사"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_pronoms",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_pronoms_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Es-tu étudiant ? (informel)"
+			],
+			"kr": [
+				"너는 학생이니?"
+			]
+		},
+		"l_kr_pronoms_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est étudiant (formel)"
+			],
+			"kr": [
+				"그는 학생입니다"
+			]
+		},
+		"l_kr_pronoms_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce livre est intéressant (proche du locuteur)"
+			],
+			"kr": [
+				"이 책은 재미있어요"
+			]
+		},
+		"l_kr_pronoms_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce livre est intéressant (proche de l'auditeur)"
+			],
+			"kr": [
+				"그 책은 재미있어요"
+			]
+		},
+		"l_kr_pronoms_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce livre est intéressant (là-bas)"
+			],
+			"kr": [
+				"저 책은 재미있어요"
+			]
+		},
+		"l_kr_pronoms_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ma maison est ici (formel)"
+			],
+			"kr": [
+				"저의 집은 여기입니다"
+			]
+		},
+		"l_kr_pronoms_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis étudiant (formel)"
+			],
+			"kr": [
+				"저는 학생입니다"
+			]
+		},
+		"l_kr_pronoms_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je / moi (formel)"
+			],
+			"kr": [
+				"저"
+			]
+		},
+		"l_kr_pronoms_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je / moi (familier)"
+			],
+			"kr": [
+				"나"
+			]
+		},
+		"l_kr_pronoms_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu (familier)"
+			],
+			"kr": [
+				"너"
+			]
+		},
+		"l_kr_pronoms_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / lui"
+			],
+			"kr": [
+				"그"
+			]
+		},
+		"l_kr_pronoms_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"elle"
+			],
+			"kr": [
+				"그녀"
+			]
+		},
+		"l_kr_pronoms_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous"
+			],
+			"kr": [
+				"우리"
+			]
+		}
+	}
+}

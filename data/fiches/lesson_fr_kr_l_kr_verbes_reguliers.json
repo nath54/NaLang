@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_kr_verbes_reguliers",
+	"name": {
+		"fr": "Les verbes réguliers",
+		"kr": "규칙 동사"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_verbes_reguliers",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_verbes_reguliers_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je mange du riz"
+			],
+			"kr": [
+				"저는 밥을 먹어요"
+			]
+		},
+		"l_kr_verbes_reguliers_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai regardé un film hier"
+			],
+			"kr": [
+				"어제 영화를 봤어요"
+			]
+		},
+		"l_kr_verbes_reguliers_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais rencontrer un ami demain"
+			],
+			"kr": [
+				"내일 친구를 만날 거예요"
+			]
+		},
+		"l_kr_verbes_reguliers_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais à l'école"
+			],
+			"kr": [
+				"저는 학교에 가요"
+			]
+		},
+		"l_kr_verbes_reguliers_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je lis un livre"
+			],
+			"kr": [
+				"저는 책을 읽어요"
+			]
+		},
+		"l_kr_verbes_reguliers_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle chante"
+			],
+			"kr": [
+				"그녀는 노래를 불러요"
+			]
+		},
+		"l_kr_verbes_reguliers_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous étudions"
+			],
+			"kr": [
+				"우리는 공부해요"
+			]
+		},
+		"l_kr_verbes_reguliers_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il boit du café"
+			],
+			"kr": [
+				"그는 커피를 마셔요"
+			]
+		},
+		"l_kr_verbes_reguliers_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'achète une pomme"
+			],
+			"kr": [
+				"나는 사과를 사요"
+			]
+		},
+		"l_kr_verbes_reguliers_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Que fais-tu ?"
+			],
+			"kr": [
+				"너는 무엇을 해요?"
+			]
+		}
+	}
+}

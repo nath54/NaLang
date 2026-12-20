@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_kr_culture_kpop",
+	"name": {
+		"fr": "K-Pop et culture moderne",
+		"kr": "K-팝과 현대 문화"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_culture_kpop",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_culture_kpop_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"BTS"
+			],
+			"kr": [
+				"방탄소년단"
+			]
+		},
+		"l_kr_culture_kpop_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Blackpink"
+			],
+			"kr": [
+				"블랙핑크"
+			]
+		},
+		"l_kr_culture_kpop_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"K-Pop"
+			],
+			"kr": [
+				"K-팝"
+			]
+		},
+		"l_kr_culture_kpop_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fan club"
+			],
+			"kr": [
+				"팬클럽"
+			]
+		},
+		"l_kr_culture_kpop_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"réseaux sociaux"
+			],
+			"kr": [
+				"소셜 미디어"
+			]
+		},
+		"l_kr_culture_kpop_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"drama"
+			],
+			"kr": [
+				"드라마"
+			]
+		},
+		"l_kr_culture_kpop_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"musique"
+			],
+			"kr": [
+				"음악"
+			]
+		},
+		"l_kr_culture_kpop_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"idole"
+			],
+			"kr": [
+				"아이돌"
+			]
+		},
+		"l_kr_culture_kpop_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mode"
+			],
+			"kr": [
+				"패션"
+			]
+		},
+		"l_kr_culture_kpop_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fan"
+			],
+			"kr": [
+				"팬"
+			]
+		},
+		"l_kr_culture_kpop_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Les clips musicaux de Blackpink sont toujours spectaculaires"
+			],
+			"kr": [
+				"블랙핑크의 뮤직비디오는 항상 화려합니다"
+			]
+		},
+		"l_kr_culture_kpop_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce drama était très émouvant"
+			],
+			"kr": [
+				"그 드라마는 매우 감동적이었습니다"
+			]
+		}
+	}
+}

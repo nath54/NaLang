@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_kr_hangul_combinaisons",
+	"name": {
+		"fr": "Les combinaisons du Hangul",
+		"kr": "한글 조합"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_hangul_combinaisons",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_hangul_combinaisons_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la syllabe ga"
+			],
+			"kr": [
+				"가"
+			]
+		},
+		"l_kr_hangul_combinaisons_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la syllabe gang"
+			],
+			"kr": [
+				"강"
+			]
+		},
+		"l_kr_hangul_combinaisons_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la syllabe kka"
+			],
+			"kr": [
+				"까"
+			]
+		},
+		"l_kr_hangul_combinaisons_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la syllabe wae"
+			],
+			"kr": [
+				"왜"
+			]
+		},
+		"l_kr_hangul_combinaisons_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la syllabe han"
+			],
+			"kr": [
+				"한"
+			]
+		},
+		"l_kr_hangul_combinaisons_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"école"
+			],
+			"kr": [
+				"학교"
+			]
+		},
+		"l_kr_hangul_combinaisons_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"hangeul / alphabet coréen"
+			],
+			"kr": [
+				"한글"
+			]
+		},
+		"l_kr_hangul_combinaisons_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Corée"
+			],
+			"kr": [
+				"한국"
+			]
+		},
+		"l_kr_hangul_combinaisons_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"eau"
+			],
+			"kr": [
+				"물"
+			]
+		},
+		"l_kr_hangul_combinaisons_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"feu"
+			],
+			"kr": [
+				"불"
+			]
+		},
+		"l_kr_hangul_combinaisons_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"personne"
+			],
+			"kr": [
+				"사람"
+			]
+		},
+		"l_kr_hangul_combinaisons_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"maison"
+			],
+			"kr": [
+				"집"
+			]
+		}
+	}
+}

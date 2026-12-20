@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_kr_necessite",
+	"name": {
+		"fr": "La nécessité (야 되다)",
+		"kr": "필요 표현"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_necessite",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_necessite_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je dois y aller maintenant"
+			],
+			"kr": [
+				"저는 지금 가야 돼요"
+			]
+		},
+		"l_kr_necessite_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je dois étudier pour l'examen demain"
+			],
+			"kr": [
+				"내일 시험 공부를 해야 돼요"
+			]
+		},
+		"l_kr_necessite_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il faut enlever ses chaussures ici"
+			],
+			"kr": [
+				"여기서 신발을 벗어야 돼요"
+			]
+		},
+		"l_kr_necessite_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je dois prendre des médicaments"
+			],
+			"kr": [
+				"약을 먹어야 돼요"
+			]
+		},
+		"l_kr_necessite_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je dois rentrer rapidement à la maison"
+			],
+			"kr": [
+				"빨리 집에 가야 해요"
+			]
+		},
+		"l_kr_necessite_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je dois boire de l'eau"
+			],
+			"kr": [
+				"물을 마셔야 돼요"
+			]
+		},
+		"l_kr_necessite_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tu dois faire tes devoirs"
+			],
+			"kr": [
+				"숙제를 해야 돼요"
+			]
+		},
+		"l_kr_necessite_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il doit partir maintenant"
+			],
+			"kr": [
+				"그는 지금 가야 돼요"
+			]
+		},
+		"l_kr_necessite_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous devons étudier"
+			],
+			"kr": [
+				"우리는 공부해야 돼요"
+			]
+		},
+		"l_kr_necessite_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle doit dormir"
+			],
+			"kr": [
+				"그녀는 자야 돼요"
+			]
+		}
+	}
+}

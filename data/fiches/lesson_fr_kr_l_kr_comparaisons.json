@@ -1,0 +1,159 @@
+{
+	"schema": 2,
+	"id": "l_kr_comparaisons",
+	"name": {
+		"fr": "Les comparaisons",
+		"kr": "비교 표현"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_comparaisons",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_comparaisons_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le grand frère est plus grand que le petit frère"
+			],
+			"kr": [
+				"형은 동생보다 더 크다"
+			]
+		},
+		"l_kr_comparaisons_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce livre est moins épais que ce livre-là"
+			],
+			"kr": [
+				"이 책은 저 책보다 덜 두껍다"
+			]
+		},
+		"l_kr_comparaisons_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je préfère le thé au café"
+			],
+			"kr": [
+				"커피보다 차를 더 좋아해요"
+			]
+		},
+		"l_kr_comparaisons_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est aussi intelligente que moi"
+			],
+			"kr": [
+				"그녀는 나만큼 똑똑하다"
+			]
+		},
+		"l_kr_comparaisons_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est gentil comme un ange"
+			],
+			"kr": [
+				"그는 천사처럼 친절하다"
+			]
+		},
+		"l_kr_comparaisons_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est la plus jolie"
+			],
+			"kr": [
+				"그녀가 가장 예쁘다"
+			]
+		},
+		"l_kr_comparaisons_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"plus que"
+			],
+			"kr": [
+				"더"
+			]
+		},
+		"l_kr_comparaisons_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"moins que"
+			],
+			"kr": [
+				"덜"
+			]
+		},
+		"l_kr_comparaisons_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que / par rapport à"
+			],
+			"kr": [
+				"보다"
+			]
+		},
+		"l_kr_comparaisons_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aussi que"
+			],
+			"kr": [
+				"만큼"
+			]
+		},
+		"l_kr_comparaisons_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comme"
+			],
+			"kr": [
+				"처럼"
+			]
+		},
+		"l_kr_comparaisons_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le plus"
+			],
+			"kr": [
+				"가장"
+			]
+		},
+		"l_kr_comparaisons_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le plus (variante)"
+			],
+			"kr": [
+				"제일"
+			]
+		}
+	}
+}

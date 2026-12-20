@@ -1,0 +1,159 @@
+{
+	"schema": 2,
+	"id": "l_kr_verbes_composes",
+	"name": {
+		"fr": "Les verbes composés",
+		"kr": "복합 동사"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_verbes_composes",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_verbes_composes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il m'a aidé"
+			],
+			"kr": [
+				"그는 나를 도와줬다"
+			]
+		},
+		"l_kr_verbes_composes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est revenu à la maison (vers moi)"
+			],
+			"kr": [
+				"그는 집에 돌아왔다"
+			]
+		},
+		"l_kr_verbes_composes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est allé en Corée (s'éloignant de moi)"
+			],
+			"kr": [
+				"그는 한국에 나갔다"
+			]
+		},
+		"l_kr_verbes_composes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est entré à l'école (vers moi)"
+			],
+			"kr": [
+				"그는 학교에 들어왔다"
+			]
+		},
+		"l_kr_verbes_composes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est allé à la bibliothèque pour lire un livre"
+			],
+			"kr": [
+				"그는 책을 읽으려고 도서관에 갔다"
+			]
+		},
+		"l_kr_verbes_composes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais à l'école en courant"
+			],
+			"kr": [
+				"나는 학교에 달려가요"
+			]
+		},
+		"l_kr_verbes_composes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il vient à la maison"
+			],
+			"kr": [
+				"그는 집에 와요"
+			]
+		},
+		"l_kr_verbes_composes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle entre dans la classe"
+			],
+			"kr": [
+				"그녀는 교실에 들어와요"
+			]
+		},
+		"l_kr_verbes_composes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il sort de la maison"
+			],
+			"kr": [
+				"그는 집에서 나가요"
+			]
+		},
+		"l_kr_verbes_composes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais à la bibliothèque pour lire"
+			],
+			"kr": [
+				"나는 책을 읽으러 도서관에 가요"
+			]
+		},
+		"l_kr_verbes_composes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"courir + aller = courir vers"
+			],
+			"kr": [
+				"달려가다"
+			]
+		},
+		"l_kr_verbes_composes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"entrer + venir = entrer"
+			],
+			"kr": [
+				"들어오다"
+			]
+		},
+		"l_kr_verbes_composes_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sortir + aller = sortir"
+			],
+			"kr": [
+				"나가다"
+			]
+		}
+	}
+}

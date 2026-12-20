@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_kr_forme_polie",
+	"name": {
+		"fr": "La forme polie ㅂ니다/습니다",
+		"kr": "ㅂ니다/습니다 형태"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_forme_polie",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_forme_polie_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je mange du pain"
+			],
+			"kr": [
+				"저는 빵을 먹습니다"
+			]
+		},
+		"l_kr_forme_polie_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonjour. Je suis Kim Minsu"
+			],
+			"kr": [
+				"안녕하세요. 저는 김민수입니다"
+			]
+		},
+		"l_kr_forme_polie_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce projet est très important"
+			],
+			"kr": [
+				"이 프로젝트는 매우 중요합니다"
+			]
+		},
+		"l_kr_forme_polie_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais à l'école"
+			],
+			"kr": [
+				"저는 학교에 갑니다"
+			]
+		},
+		"l_kr_forme_polie_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je mange du riz"
+			],
+			"kr": [
+				"저는 밥을 먹습니다"
+			]
+		},
+		"l_kr_forme_polie_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il étudie le coréen"
+			],
+			"kr": [
+				"그는 한국어를 공부합니다"
+			]
+		},
+		"l_kr_forme_polie_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous regardons un film"
+			],
+			"kr": [
+				"우리는 영화를 봅니다"
+			]
+		},
+		"l_kr_forme_polie_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle boit de l'eau"
+			],
+			"kr": [
+				"그녀는 물을 마십니다"
+			]
+		},
+		"l_kr_forme_polie_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Grand-mère, où allez-vous ?"
+			],
+			"kr": [
+				"할머니, 어디 가십니까?"
+			]
+		},
+		"l_kr_forme_polie_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Professeur, merci"
+			],
+			"kr": [
+				"선생님, 감사합니다"
+			]
+		}
+	}
+}

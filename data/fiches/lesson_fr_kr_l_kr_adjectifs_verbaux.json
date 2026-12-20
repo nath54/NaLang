@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_kr_adjectifs_verbaux",
+	"name": {
+		"fr": "Les adjectifs verbaux",
+		"kr": "형용사 활용"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_adjectifs_verbaux",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_adjectifs_verbaux_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cette boîte est petite"
+			],
+			"kr": [
+				"이 상자는 작다"
+			]
+		},
+		"l_kr_adjectifs_verbaux_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce bâtiment était grand"
+			],
+			"kr": [
+				"그 건물은 컸다"
+			]
+		},
+		"l_kr_adjectifs_verbaux_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cette boîte était petite"
+			],
+			"kr": [
+				"그 상자는 작았다"
+			]
+		},
+		"l_kr_adjectifs_verbaux_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce bâtiment sera grand"
+			],
+			"kr": [
+				"그 건물은 클 것이다"
+			]
+		},
+		"l_kr_adjectifs_verbaux_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cette boîte sera petite"
+			],
+			"kr": [
+				"그 상자는 작을 것이다"
+			]
+		},
+		"l_kr_adjectifs_verbaux_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce bâtiment est grand (formel/honorifique)"
+			],
+			"kr": [
+				"이 건물은 크십니다"
+			]
+		},
+		"l_kr_adjectifs_verbaux_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cette boîte est petite (formel/honorifique)"
+			],
+			"kr": [
+				"이 상자는 작으십니다"
+			]
+		},
+		"l_kr_adjectifs_verbaux_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce bâtiment est grand (informel)"
+			],
+			"kr": [
+				"이 건물은 커"
+			]
+		},
+		"l_kr_adjectifs_verbaux_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cette boîte est petite (informel)"
+			],
+			"kr": [
+				"이 상자는 작아"
+			]
+		},
+		"l_kr_adjectifs_verbaux_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le ciel est clair"
+			],
+			"kr": [
+				"하늘이 맑다"
+			]
+		},
+		"l_kr_adjectifs_verbaux_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ciel clair"
+			],
+			"kr": [
+				"맑은 하늘"
+			]
+		},
+		"l_kr_adjectifs_verbaux_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"petite maison"
+			],
+			"kr": [
+				"작은 집"
+			]
+		}
+	}
+}

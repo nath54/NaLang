@@ -1,0 +1,137 @@
+{
+	"schema": 2,
+	"id": "l_kr_constructions_seo",
+	"name": {
+		"fr": "Les constructions en -서",
+		"kr": "-서 연결"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_constructions_seo",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_constructions_seo_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je prends le petit-déjeuner et ensuite je vais à l'école"
+			],
+			"kr": [
+				"저는 아침을 먹어서 학교에 가요"
+			]
+		},
+		"l_kr_constructions_seo_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a plu, donc je suis resté à la maison"
+			],
+			"kr": [
+				"비가 와서 집에 있었어요"
+			]
+		},
+		"l_kr_constructions_seo_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est allé à la maison et ensuite il s'est reposé"
+			],
+			"kr": [
+				"그는 집에 가서 쉬었어요"
+			]
+		},
+		"l_kr_constructions_seo_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai rapidement pris le petit-déjeuner, donc je ne suis pas arrivé en retard"
+			],
+			"kr": [
+				"아침을 빨리 먹어서 지각 안 했어요"
+			]
+		},
+		"l_kr_constructions_seo_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais à l'école et j'étudie"
+			],
+			"kr": [
+				"저는 학교에 가서 공부해요"
+			]
+		},
+		"l_kr_constructions_seo_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je me suis dépêché et je suis arrivé à l'heure"
+			],
+			"kr": [
+				"서둘러서 제시간에 도착했어요"
+			]
+		},
+		"l_kr_constructions_seo_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai étudié et j'ai réussi"
+			],
+			"kr": [
+				"공부해서 합격했어요"
+			]
+		},
+		"l_kr_constructions_seo_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a mangé et elle est sortie"
+			],
+			"kr": [
+				"그녀는 먹어서 나갔어요"
+			]
+		},
+		"l_kr_constructions_seo_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous avons travaillé et nous étions fatigués"
+			],
+			"kr": [
+				"우리는 일해서 피곤했어요"
+			]
+		},
+		"l_kr_constructions_seo_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aller et ensuite"
+			],
+			"kr": [
+				"가다 + 서 = 가서"
+			]
+		},
+		"l_kr_constructions_seo_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"manger et ensuite"
+			],
+			"kr": [
+				"먹다 + 서 = 먹어서"
+			]
+		}
+	}
+}

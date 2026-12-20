@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_kr_adverbes",
+	"name": {
+		"fr": "Les adverbes coréens",
+		"kr": "부사"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_adverbes",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_adverbes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le livre est sur la table"
+			],
+			"kr": [
+				"책은 책상 위에 있어요"
+			]
+		},
+		"l_kr_adverbes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il court rapidement"
+			],
+			"kr": [
+				"그는 빨리 달려요"
+			]
+		},
+		"l_kr_adverbes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ceci est très cher"
+			],
+			"kr": [
+				"이것은 매우 비싸요"
+			]
+		},
+		"l_kr_adverbes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais souvent là-bas"
+			],
+			"kr": [
+				"나는 자주 그곳에 가요"
+			]
+		},
+		"l_kr_adverbes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a parlé doucement"
+			],
+			"kr": [
+				"그녀는 조용히 이야기했어요"
+			]
+		},
+		"l_kr_adverbes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a vraiment marché lentement"
+			],
+			"kr": [
+				"그는 정말 천천히 걸었어요"
+			]
+		},
+		"l_kr_adverbes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Prenez votre temps, ne vous dépêchez pas"
+			],
+			"kr": [
+				"천천히 하세요, 서두르지 마세요"
+			]
+		},
+		"l_kr_adverbes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Venez vite maintenant !"
+			],
+			"kr": [
+				"지금 빨리 와요!"
+			]
+		},
+		"l_kr_adverbes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"C'est très bien"
+			],
+			"kr": [
+				"그것은 아주 좋아요"
+			]
+		},
+		"l_kr_adverbes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis en train d'étudier maintenant"
+			],
+			"kr": [
+				"저는 지금 공부하고 있어요"
+			]
+		}
+	}
+}

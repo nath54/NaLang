@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_kr_conditionnelles",
+	"name": {
+		"fr": "Les phrases conditionnelles",
+		"kr": "조건문"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_conditionnelles",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_conditionnelles_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si vous avez terminé, vous pouvez partir"
+			],
+			"kr": [
+				"끝났으면 나가도 됩니다"
+			]
+		},
+		"l_kr_conditionnelles_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"S'il fait beau, j'irai au parc"
+			],
+			"kr": [
+				"날씨가 좋으면 공원에 갈 거예요"
+			]
+		},
+		"l_kr_conditionnelles_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si seulement j'avais beaucoup d'argent"
+			],
+			"kr": [
+				"돈이 많았으면 좋겠어요"
+			]
+		},
+		"l_kr_conditionnelles_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si vous avez le temps, regardons un film ensemble"
+			],
+			"kr": [
+				"시간이 있으면 같이 영화 볼래요"
+			]
+		},
+		"l_kr_conditionnelles_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce serait bien si vous veniez avant le dîner"
+			],
+			"kr": [
+				"저녁 먹기 전에 오면 좋겠어요"
+			]
+		},
+		"l_kr_conditionnelles_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si vous voulez réussir l'examen, vous devez étudier dur"
+			],
+			"kr": [
+				"시험에 합격하려면 열심히 공부해야 돼요"
+			]
+		},
+		"l_kr_conditionnelles_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si tu viens, nous sortirons"
+			],
+			"kr": [
+				"네가 오면 우리는 나갈 거예요"
+			]
+		},
+		"l_kr_conditionnelles_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"S'il pleut, prends un parapluie"
+			],
+			"kr": [
+				"비가 오면 우산을 쓰세요"
+			]
+		},
+		"l_kr_conditionnelles_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si tu étudies, tu réussiras"
+			],
+			"kr": [
+				"공부하면 합격할 거예요"
+			]
+		},
+		"l_kr_conditionnelles_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si j'ai le temps, je te verrai"
+			],
+			"kr": [
+				"시간이 있으면 너를 볼게요"
+			]
+		}
+	}
+}

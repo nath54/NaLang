@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_kr_sons_difficiles",
+	"name": {
+		"fr": "Les sons difficiles",
+		"kr": "어려운 발음"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_sons_difficiles",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_sons_difficiles_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fleuve"
+			],
+			"kr": [
+				"강"
+			]
+		},
+		"l_kr_sons_difficiles_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fermer"
+			],
+			"kr": [
+				"닫다"
+			]
+		},
+		"l_kr_sons_difficiles_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"riz"
+			],
+			"kr": [
+				"밥"
+			]
+		},
+		"l_kr_sons_difficiles_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lune"
+			],
+			"kr": [
+				"달"
+			]
+		},
+		"l_kr_sons_difficiles_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pied"
+			],
+			"kr": [
+				"발"
+			]
+		},
+		"l_kr_sons_difficiles_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"feu"
+			],
+			"kr": [
+				"화"
+			]
+		},
+		"l_kr_sons_difficiles_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonjour"
+			],
+			"kr": [
+				"안녕"
+			]
+		},
+		"l_kr_sons_difficiles_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fleur"
+			],
+			"kr": [
+				"꽃"
+			]
+		},
+		"l_kr_sons_difficiles_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"eau"
+			],
+			"kr": [
+				"물"
+			]
+		},
+		"l_kr_sons_difficiles_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"feu (flamme)"
+			],
+			"kr": [
+				"불"
+			]
+		},
+		"l_kr_sons_difficiles_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"personne"
+			],
+			"kr": [
+				"사람"
+			]
+		},
+		"l_kr_sons_difficiles_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"maison"
+			],
+			"kr": [
+				"집"
+			]
+		}
+	}
+}

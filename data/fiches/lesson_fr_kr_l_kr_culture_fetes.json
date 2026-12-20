@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_kr_culture_fetes",
+	"name": {
+		"fr": "Les fêtes traditionnelles",
+		"kr": "전통 명절"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"lesson": "l_kr_culture_fetes",
+	"curriculum": "fr_kr",
+	"elements": {
+		"l_kr_culture_fetes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vêtements traditionnels"
+			],
+			"kr": [
+				"한복"
+			]
+		},
+		"l_kr_culture_fetes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jeu de société traditionnel"
+			],
+			"kr": [
+				"윷놀이"
+			]
+		},
+		"l_kr_culture_fetes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cerfs-volants"
+			],
+			"kr": [
+				"연"
+			]
+		},
+		"l_kr_culture_fetes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rite ancestral"
+			],
+			"kr": [
+				"차례"
+			]
+		},
+		"l_kr_culture_fetes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"gâteaux de riz en forme de demi-lune"
+			],
+			"kr": [
+				"송편"
+			]
+		},
+		"l_kr_culture_fetes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"danse en cercle"
+			],
+			"kr": [
+				"강강술래"
+			]
+		},
+		"l_kr_culture_fetes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lutte coréenne"
+			],
+			"kr": [
+				"씨름"
+			]
+		},
+		"l_kr_culture_fetes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lanternes de feu"
+			],
+			"kr": [
+				"쥐불놀이"
+			]
+		},
+		"l_kr_culture_fetes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"riz aux cinq céréales"
+			],
+			"kr": [
+				"오곡밥"
+			]
+		},
+		"l_kr_culture_fetes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nouvel An lunaire"
+			],
+			"kr": [
+				"설날"
+			]
+		},
+		"l_kr_culture_fetes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fête des récoltes"
+			],
+			"kr": [
+				"추석"
+			]
+		},
+		"l_kr_culture_fetes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fête de Dano"
+			],
+			"kr": [
+				"단오"
+			]
+		}
+	}
+}

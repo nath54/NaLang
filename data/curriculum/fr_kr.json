@@ -100,7 +100,8 @@
 					"exercises": "Alphabet_et_Ecriture/Hangul/Combinaisons.json",
 					"prerequisites": [
 						"l_kr_hangul_voyelles"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_hangul_combinaisons.json"
 				},
 				{
 					"id": "l_kr_hangul_regles_ecriture",
@@ -176,7 +177,8 @@
 					"exercises": "Prononciation/Regles_Phonologiques/Palatalization.json",
 					"prerequisites": [
 						"l_kr_assimilation"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_palatalisation.json"
 				},
 				{
 					"id": "l_kr_sons_difficiles",
@@ -185,7 +187,8 @@
 					"exercises": "Prononciation/Regles_Phonologiques/Sons_Difficiles.json",
 					"prerequisites": [
 						"l_kr_palatalisation"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_sons_difficiles.json"
 				}
 			]
 		},
@@ -251,7 +254,8 @@
 					"exercises": "Grammaire/Structure_de_Base/Phrases_Simples.json",
 					"prerequisites": [
 						"l_kr_ordre_des_mots"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_phrases_simples.json"
 				},
 				{
 					"id": "l_kr_questions",
@@ -277,7 +281,8 @@
 					"exercises": "Grammaire/Structures_Avancees/Comparaisons.json",
 					"prerequisites": [
 						"l_kr_questions"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_comparaisons.json"
 				},
 				{
 					"id": "l_kr_causatives",
@@ -286,7 +291,8 @@
 					"exercises": "Grammaire/Structures_Avancees/Constructions_Causatives.json",
 					"prerequisites": [
 						"l_kr_comparaisons"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_causatives.json"
 				},
 				{
 					"id": "l_kr_passives",
@@ -295,7 +301,8 @@
 					"exercises": "Grammaire/Structures_Avancees/Constructions_Passives.json",
 					"prerequisites": [
 						"l_kr_causatives"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_passives.json"
 				},
 				{
 					"id": "l_kr_conditionnelles",
@@ -304,7 +311,8 @@
 					"exercises": "Grammaire/Structures_Avancees/Phrases_Conditionnelles.json",
 					"prerequisites": [
 						"l_kr_passives"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_conditionnelles.json"
 				},
 				{
 					"id": "l_kr_aspect_progressif",
@@ -313,7 +321,8 @@
 					"exercises": "Grammaire/Temps_et_Aspect/Aspect_Progressif.json",
 					"prerequisites": [
 						"l_kr_conditionnelles"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_aspect_progressif.json"
 				},
 				{
 					"id": "l_kr_present",
@@ -322,7 +331,8 @@
 					"exercises": "Grammaire/Temps_et_Aspect/Present.json",
 					"prerequisites": [
 						"l_kr_aspect_progressif"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_present.json"
 				},
 				{
 					"id": "l_kr_passe",
@@ -331,7 +341,8 @@
 					"exercises": "Grammaire/Temps_et_Aspect/Passe.json",
 					"prerequisites": [
 						"l_kr_present"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_passe.json"
 				},
 				{
 					"id": "l_kr_futur",
@@ -340,7 +351,8 @@
 					"exercises": "Grammaire/Temps_et_Aspect/Futur.json",
 					"prerequisites": [
 						"l_kr_passe"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_futur.json"
 				}
 			]
 		},
@@ -366,7 +378,8 @@
 					"exercises": "Parties_du_Discours/Adverbes.json",
 					"prerequisites": [
 						"l_kr_adjectifs"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_adverbes.json"
 				},
 				{
 					"id": "l_kr_noms",
@@ -375,7 +388,8 @@
 					"exercises": "Parties_du_Discours/Noms.json",
 					"prerequisites": [
 						"l_kr_adverbes"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_noms.json"
 				},
 				{
 					"id": "l_kr_numeraux",
@@ -384,7 +398,8 @@
 					"exercises": "Parties_du_Discours/Numeraux.json",
 					"prerequisites": [
 						"l_kr_noms"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_numeraux.json"
 				},
 				{
 					"id": "l_kr_pronoms",
@@ -393,7 +408,8 @@
 					"exercises": "Parties_du_Discours/Pronoms.json",
 					"prerequisites": [
 						"l_kr_numeraux"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_pronoms.json"
 				},
 				{
 					"id": "l_kr_verbes",
@@ -419,7 +435,8 @@
 					"exercises": "Verbes_et_Temps/Conjugaisons/Verbes_Reguliers.json",
 					"prerequisites": [
 						"l_kr_verbes"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_verbes_reguliers.json"
 				},
 				{
 					"id": "l_kr_verbes_irreguliers",
@@ -428,7 +445,8 @@
 					"exercises": "Verbes_et_Temps/Conjugaisons/Verbes_Irreguliers.json",
 					"prerequisites": [
 						"l_kr_verbes_reguliers"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_verbes_irreguliers.json"
 				},
 				{
 					"id": "l_kr_adjectifs_verbaux",
@@ -437,7 +455,8 @@
 					"exercises": "Verbes_et_Temps/Conjugaisons/Adjectifs_Verbaux.json",
 					"prerequisites": [
 						"l_kr_verbes_irreguliers"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_adjectifs_verbaux.json"
 				},
 				{
 					"id": "l_kr_capacite",
@@ -446,7 +465,8 @@
 					"exercises": "Verbes_et_Temps/Modalites/Capacite_su_issda.json",
 					"prerequisites": [
 						"l_kr_adjectifs_verbaux"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_capacite.json"
 				},
 				{
 					"id": "l_kr_necessite",
@@ -455,7 +475,8 @@
 					"exercises": "Verbes_et_Temps/Modalites/Necessite_ya_doeda.json",
 					"prerequisites": [
 						"l_kr_capacite"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_necessite.json"
 				},
 				{
 					"id": "l_kr_permission",
@@ -464,7 +485,8 @@
 					"exercises": "Verbes_et_Temps/Modalites/Permission_do_doeda.json",
 					"prerequisites": [
 						"l_kr_necessite"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_permission.json"
 				},
 				{
 					"id": "l_kr_possibilite",
@@ -473,7 +495,8 @@
 					"exercises": "Verbes_et_Temps/Modalites/Possibilite_r_su_issda.json",
 					"prerequisites": [
 						"l_kr_permission"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_possibilite.json"
 				},
 				{
 					"id": "l_kr_forme_familiere",
@@ -482,7 +505,8 @@
 					"exercises": "Verbes_et_Temps/Niveaux_de_Politesse/Forme_Familiere_ayo_eoyo.json",
 					"prerequisites": [
 						"l_kr_possibilite"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_forme_familiere.json"
 				},
 				{
 					"id": "l_kr_forme_honorifique",
@@ -491,7 +515,8 @@
 					"exercises": "Verbes_et_Temps/Niveaux_de_Politesse/Forme_Honorifique.json",
 					"prerequisites": [
 						"l_kr_forme_familiere"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_forme_honorifique.json"
 				},
 				{
 					"id": "l_kr_forme_intime",
@@ -500,7 +525,8 @@
 					"exercises": "Verbes_et_Temps/Niveaux_de_Politesse/Forme_Intime_a_eo.json",
 					"prerequisites": [
 						"l_kr_forme_honorifique"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_forme_intime.json"
 				},
 				{
 					"id": "l_kr_forme_polie",
@@ -509,7 +535,8 @@
 					"exercises": "Verbes_et_Temps/Niveaux_de_Politesse/Forme_Polie_bnida_seubnida.json",
 					"prerequisites": [
 						"l_kr_forme_intime"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_forme_polie.json"
 				},
 				{
 					"id": "l_kr_constructions_go",
@@ -518,7 +545,8 @@
 					"exercises": "Verbes_et_Temps/Structures_Speciales/Constructions_en_go.json",
 					"prerequisites": [
 						"l_kr_forme_polie"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_constructions_go.json"
 				},
 				{
 					"id": "l_kr_constructions_seo",
@@ -527,7 +555,8 @@
 					"exercises": "Verbes_et_Temps/Structures_Speciales/Constructions_en_seo.json",
 					"prerequisites": [
 						"l_kr_constructions_go"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_constructions_seo.json"
 				},
 				{
 					"id": "l_kr_verbes_composes",
@@ -536,7 +565,8 @@
 					"exercises": "Verbes_et_Temps/Structures_Speciales/Verbes_Composes.json",
 					"prerequisites": [
 						"l_kr_constructions_seo"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_verbes_composes.json"
 				}
 			]
 		},
@@ -552,7 +582,8 @@
 					"exercises": "Culture/etiquette.json",
 					"prerequisites": [
 						"l_kr_verbes_composes"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_culture_etiquette.json"
 				},
 				{
 					"id": "l_kr_culture_fetes",
@@ -561,7 +592,8 @@
 					"exercises": "Culture/Fetes_Traditionnelles.json",
 					"prerequisites": [
 						"l_kr_culture_etiquette"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_culture_fetes.json"
 				},
 				{
 					"id": "l_kr_culture_histoire",
@@ -570,7 +602,8 @@
 					"exercises": "Culture/Histoire_de_la_Langue.json",
 					"prerequisites": [
 						"l_kr_culture_fetes"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_culture_histoire.json"
 				},
 				{
 					"id": "l_kr_culture_kpop",
@@ -579,7 +612,8 @@
 					"exercises": "Culture/K-Pop_et_Culture_Moderne.json",
 					"prerequisites": [
 						"l_kr_culture_histoire"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_culture_kpop.json"
 				},
 				{
 					"id": "l_kr_expressions_courantes",
@@ -588,7 +622,8 @@
 					"exercises": "Expressions_Idiomatiques/Expressions_Courantes.json",
 					"prerequisites": [
 						"l_kr_culture_kpop"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_expressions_courantes.json"
 				},
 				{
 					"id": "l_kr_onomatopees",
@@ -597,7 +632,8 @@
 					"exercises": "Expressions_Idiomatiques/Onomatopees.json",
 					"prerequisites": [
 						"l_kr_expressions_courantes"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_onomatopees.json"
 				},
 				{
 					"id": "l_kr_proverbes",
@@ -606,7 +642,8 @@
 					"exercises": "Expressions_Idiomatiques/Proverbes.json",
 					"prerequisites": [
 						"l_kr_onomatopees"
-					]
+					],
+					"sheet": "lesson_fr_kr_l_kr_proverbes.json"
 				}
 			]
 		}
