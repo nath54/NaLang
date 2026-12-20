@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_gerondif",
+	"src": "fr",
+	"dst": "it",
+	"title": "Le gérondif (gerundio) — exercices",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « en parlant » ?",
+					"choices": [
+						"parlando",
+						"parlendo",
+						"parlato"
+					],
+					"answer": 0,
+					"explanation": "parlare → parlando.",
+					"id": "l_it_gerondif_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "en vendant = ___",
+					"translation": "en vendant = vendendo",
+					"answer": [
+						"vendendo"
+					],
+					"explanation": "vendere → vendendo.",
+					"id": "l_it_gerondif_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "en dormant = ___",
+					"translation": "en dormant = dormendo",
+					"answer": [
+						"dormendo"
+					],
+					"explanation": "dormire → dormendo.",
+					"id": "l_it_gerondif_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : en finissant",
+					"answer": [
+						"finendo"
+					],
+					"explanation": "finire → finendo = en finissant.",
+					"id": "l_it_gerondif_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Formes irrégulières",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « en étant » ?",
+					"choices": [
+						"essendo",
+						"siendo",
+						"essendo stato"
+					],
+					"answer": 0,
+					"explanation": "essere → essendo.",
+					"id": "l_it_gerondif_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "en faisant = ___",
+					"translation": "en faisant = facendo",
+					"answer": [
+						"facendo"
+					],
+					"explanation": "fare → facendo.",
+					"id": "l_it_gerondif_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "en lisant = ___",
+					"translation": "en lisant = leggendo",
+					"answer": [
+						"leggendo"
+					],
+					"explanation": "leggere → leggendo.",
+					"id": "l_it_gerondif_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : en allant",
+					"answer": [
+						"andando"
+					],
+					"explanation": "andare → andando = en allant.",
+					"id": "l_it_gerondif_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "progressif",
+			"title": "Forme progressive et exemples",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « je suis en train de parler » ?",
+					"choices": [
+						"sto parlando",
+						"sono parlato",
+						"parlo adesso"
+					],
+					"answer": 0,
+					"explanation": "stare + gérondif : sto parlando.",
+					"id": "l_it_gerondif_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tu es en train d'étudier = ___ studiando",
+					"translation": "tu es en train d'étudier = stai studiando",
+					"answer": [
+						"stai"
+					],
+					"explanation": "stai studiando = tu es en train d'étudier.",
+					"id": "l_it_gerondif_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "en lisant, j'apprends = leggendo ___",
+					"translation": "en lisant, j'apprends = leggendo imparo",
+					"answer": [
+						"imparo"
+					],
+					"explanation": "leggendo imparo = en lisant, j'apprends.",
+					"id": "l_it_gerondif_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : nous étions en train de manger",
+					"answer": [
+						"stavamo mangiando"
+					],
+					"explanation": "stavamo mangiando = nous étions en train de manger.",
+					"id": "l_it_gerondif_s03_ex04"
+				}
+			]
+		}
+	]
+}

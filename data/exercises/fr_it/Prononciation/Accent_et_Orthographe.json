@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_accent_tonique",
+	"src": "fr",
+	"dst": "it",
+	"title": "Accent tonique et orthographe — exercices",
+	"subtopics": [
+		{
+			"id": "accents",
+			"title": "Mots avec accent final",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment écrit-on « ville » ?",
+					"choices": [
+						"città",
+						"citta",
+						"cittá"
+					],
+					"answer": 0,
+					"explanation": "Città s'écrit avec un accent grave final.",
+					"id": "l_it_accent_tonique_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "café = ___",
+					"translation": "café = caffè",
+					"answer": [
+						"caffè"
+					],
+					"explanation": "Caffè avec accent grave.",
+					"id": "l_it_accent_tonique_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "pourquoi = ___",
+					"translation": "pourquoi = perché",
+					"answer": [
+						"perché"
+					],
+					"explanation": "Perché avec accent aigu.",
+					"id": "l_it_accent_tonique_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : université",
+					"answer": [
+						"università"
+					],
+					"explanation": "Università = université.",
+					"id": "l_it_accent_tonique_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "autres_accents",
+			"title": "Autres mots accentués",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « plus » ?",
+					"choices": [
+						"più",
+						"piu",
+						"piùs"
+					],
+					"answer": 0,
+					"explanation": "Più = plus, avec accent grave.",
+					"id": "l_it_accent_tonique_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "déjà = ___",
+					"translation": "déjà = già",
+					"answer": [
+						"già"
+					],
+					"explanation": "Già = déjà.",
+					"id": "l_it_accent_tonique_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ainsi = ___",
+					"translation": "ainsi = così",
+					"answer": [
+						"così"
+					],
+					"explanation": "Così = ainsi.",
+					"id": "l_it_accent_tonique_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : il peut",
+					"answer": [
+						"può"
+					],
+					"explanation": "Può = il peut.",
+					"id": "l_it_accent_tonique_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "sans_accent",
+			"title": "Mots sans accent écrit",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « médecin » ?",
+					"choices": [
+						"medico",
+						"médico",
+						"medicò"
+					],
+					"answer": 0,
+					"explanation": "Medico = médecin, sans accent écrit.",
+					"id": "l_it_accent_tonique_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "téléphone = ___",
+					"translation": "téléphone = telefono",
+					"answer": [
+						"telefono"
+					],
+					"explanation": "Telefono = téléphone.",
+					"id": "l_it_accent_tonique_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "musique = ___",
+					"translation": "musique = musica",
+					"answer": [
+						"musica"
+					],
+					"explanation": "Musica = musique.",
+					"id": "l_it_accent_tonique_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : journal",
+					"answer": [
+						"giornale"
+					],
+					"explanation": "Giornale = journal.",
+					"id": "l_it_accent_tonique_s03_ex04"
+				}
+			]
+		}
+	]
+}

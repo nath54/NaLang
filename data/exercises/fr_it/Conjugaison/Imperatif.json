@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_imperatif",
+	"src": "fr",
+	"dst": "it",
+	"title": "L'impératif (imperativo) — exercices",
+	"subtopics": [
+		{
+			"id": "formes",
+			"title": "Formes régulières",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « parle ! » (tu) ?",
+					"choices": [
+						"parla!",
+						"parli!",
+						"parlate!"
+					],
+					"answer": 0,
+					"explanation": "parlare : parla! pour tu.",
+					"id": "l_it_imperatif_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "parlez ! (vous) = ___",
+					"translation": "parlez ! (vous) = parlate!",
+					"answer": [
+						"parlate"
+					],
+					"explanation": "parlate! = parlez ! (vous).",
+					"id": "l_it_imperatif_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "parlons ! (nous) = ___",
+					"translation": "parlons ! (nous) = parliamo!",
+					"answer": [
+						"parliamo"
+					],
+					"explanation": "parliamo! = parlons !",
+					"id": "l_it_imperatif_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : parle ! (poli, Lei)",
+					"answer": [
+						"parli"
+					],
+					"explanation": "parli! = parle ! (poli, Lei).",
+					"id": "l_it_imperatif_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Formes irrégulières",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « sois gentil ! » ?",
+					"choices": [
+						"sii gentile!",
+						"sei gentile!",
+						"essere gentile!"
+					],
+					"answer": 0,
+					"explanation": "sii gentile! = sois gentil !",
+					"id": "l_it_imperatif_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "aie patience ! = ___ pazienza!",
+					"translation": "aie patience ! = abbi pazienza!",
+					"answer": [
+						"abbi"
+					],
+					"explanation": "abbi pazienza! = aie patience !",
+					"id": "l_it_imperatif_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "fais vite ! = ___ presto!",
+					"translation": "fais vite ! = fa' presto!",
+					"answer": [
+						"fa'"
+					],
+					"explanation": "fa' presto! = fais vite !",
+					"id": "l_it_imperatif_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : viens ici !",
+					"answer": [
+						"vieni qui"
+					],
+					"explanation": "vieni qui! = viens ici !",
+					"id": "l_it_imperatif_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Négation et pronoms",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « ne parle pas ! » (tu) ?",
+					"choices": [
+						"non parlare!",
+						"non parla!",
+						"non parli!"
+					],
+					"answer": 0,
+					"explanation": "Avec tu, la négation utilise l'infinitif : non parlare!",
+					"id": "l_it_imperatif_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ne va pas ! (tu) = non ___",
+					"translation": "ne va pas ! (tu) = non andare!",
+					"answer": [
+						"andare"
+					],
+					"explanation": "non andare! = ne va pas !",
+					"id": "l_it_imperatif_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "donne-moi le livre ! = ___ il libro!",
+					"translation": "donne-moi le livre ! = dammi il libro!",
+					"answer": [
+						"dammi"
+					],
+					"explanation": "dammi il libro! = donne-moi le livre !",
+					"id": "l_it_imperatif_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : lève-toi !",
+					"answer": [
+						"alzati"
+					],
+					"explanation": "alzati! = lève-toi !",
+					"id": "l_it_imperatif_s03_ex04"
+				}
+			]
+		}
+	]
+}

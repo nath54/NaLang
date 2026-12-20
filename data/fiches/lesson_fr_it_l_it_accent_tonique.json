@@ -1,0 +1,214 @@
+{
+	"schema": 2,
+	"id": "l_it_accent_tonique",
+	"name": {
+		"fr": "Accent tonique et orthographe",
+		"it": "Accento tonico e ortografia"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_accent_tonique",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_accent_tonique_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ville"
+			],
+			"it": [
+				"città"
+			]
+		},
+		"l_it_accent_tonique_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"université"
+			],
+			"it": [
+				"università"
+			]
+		},
+		"l_it_accent_tonique_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"café"
+			],
+			"it": [
+				"caffè"
+			]
+		},
+		"l_it_accent_tonique_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pourquoi"
+			],
+			"it": [
+				"perché"
+			]
+		},
+		"l_it_accent_tonique_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jusqu'à ce que"
+			],
+			"it": [
+				"finché"
+			]
+		},
+		"l_it_accent_tonique_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"puisque"
+			],
+			"it": [
+				"poiché"
+			]
+		},
+		"l_it_accent_tonique_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"plus"
+			],
+			"it": [
+				"più"
+			]
+		},
+		"l_it_accent_tonique_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"déjà"
+			],
+			"it": [
+				"già"
+			]
+		},
+		"l_it_accent_tonique_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ainsi"
+			],
+			"it": [
+				"così"
+			]
+		},
+		"l_it_accent_tonique_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il peut"
+			],
+			"it": [
+				"può"
+			]
+		},
+		"l_it_accent_tonique_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ni"
+			],
+			"it": [
+				"né"
+			]
+		},
+		"l_it_accent_tonique_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"soi"
+			],
+			"it": [
+				"sé"
+			]
+		},
+		"l_it_accent_tonique_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"téléphone"
+			],
+			"it": [
+				"telefono"
+			]
+		},
+		"l_it_accent_tonique_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"médecin"
+			],
+			"it": [
+				"medico"
+			]
+		},
+		"l_it_accent_tonique_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"musique"
+			],
+			"it": [
+				"musica"
+			]
+		},
+		"l_it_accent_tonique_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"journal"
+			],
+			"it": [
+				"giornale"
+			]
+		},
+		"l_it_accent_tonique_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"parler"
+			],
+			"it": [
+				"parlare"
+			]
+		},
+		"l_it_accent_tonique_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"partir"
+			],
+			"it": [
+				"partire"
+			]
+		}
+	}
+}

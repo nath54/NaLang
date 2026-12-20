@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_transports",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les transports et se déplacer — exercices",
+	"subtopics": [
+		{
+			"id": "moyens",
+			"title": "Moyens de transport",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « à pied » ?",
+					"choices": [
+						"a piedi",
+						"in piedi",
+						"con piedi"
+					],
+					"answer": 0,
+					"explanation": "A piedi = à pied.",
+					"id": "l_it_transports_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "en train = in ___",
+					"translation": "en train = in treno",
+					"answer": [
+						"treno"
+					],
+					"explanation": "In treno = en train.",
+					"id": "l_it_transports_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "en voiture = in ___",
+					"translation": "en voiture = in macchina",
+					"answer": [
+						"macchina"
+					],
+					"explanation": "In macchina = en voiture.",
+					"id": "l_it_transports_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : en avion",
+					"answer": [
+						"in aereo"
+					],
+					"explanation": "In aereo = en avion.",
+					"id": "l_it_transports_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "gare",
+			"title": "À la gare",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « où est la gare ? » ?",
+					"choices": [
+						"dov'è la stazione?",
+						"dov'è la fermata?",
+						"dov'è l'aeroporto?"
+					],
+					"answer": 0,
+					"explanation": "Dov'è la stazione? = Où est la gare ?",
+					"id": "l_it_transports_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "un billet, s'il vous plaît = un ___, per favore",
+					"translation": "un billet, s'il vous plaît = un biglietto, per favore",
+					"answer": [
+						"biglietto"
+					],
+					"explanation": "Un biglietto = un billet.",
+					"id": "l_it_transports_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le train est en retard = il treno è in ___",
+					"translation": "le train est en retard = il treno è in ritardo",
+					"answer": [
+						"ritardo"
+					],
+					"explanation": "In ritardo = en retard.",
+					"id": "l_it_transports_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : voie cinq",
+					"answer": [
+						"binario cinque"
+					],
+					"explanation": "Binario cinque = voie cinq.",
+					"id": "l_it_transports_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "orienter",
+			"title": "S'orienter",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « tournez à droite » ?",
+					"choices": [
+						"giri a destra",
+						"giri a sinistra",
+						"vada dritto"
+					],
+					"answer": 0,
+					"explanation": "Giri a destra = Tournez à droite.",
+					"id": "l_it_transports_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "allez tout droit = vada ___",
+					"translation": "allez tout droit = vada dritto",
+					"answer": [
+						"dritto"
+					],
+					"explanation": "Vada dritto = Allez tout droit.",
+					"id": "l_it_transports_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tournez à gauche = giri a ___",
+					"translation": "tournez à gauche = giri a sinistra",
+					"answer": [
+						"sinistra"
+					],
+					"explanation": "Giri a sinistra = Tournez à gauche.",
+					"id": "l_it_transports_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : l'aéroport est loin",
+					"answer": [
+						"l'aeroporto è lontano"
+					],
+					"explanation": "L'aeroporto è lontano = L'aéroport est loin.",
+					"id": "l_it_transports_s03_ex04"
+				}
+			]
+		}
+	]
+}

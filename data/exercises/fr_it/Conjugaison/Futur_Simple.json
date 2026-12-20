@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_futur_simple",
+	"src": "fr",
+	"dst": "it",
+	"title": "Le futur simple (futuro semplice) — exercices",
+	"subtopics": [
+		{
+			"id": "reguliers",
+			"title": "Futur régulier",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je parlerai » ?",
+					"choices": [
+						"parlerò",
+						"parlerai",
+						"parlerà"
+					],
+					"answer": 0,
+					"explanation": "parlare : io parlerò.",
+					"id": "l_it_futur_simple_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tu seras = tu ___",
+					"translation": "tu seras = tu sarai",
+					"answer": [
+						"sarai"
+					],
+					"explanation": "essere : tu sarai.",
+					"id": "l_it_futur_simple_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "nous vendrons = noi ___",
+					"translation": "nous vendrons = noi venderemo",
+					"answer": [
+						"venderemo"
+					],
+					"explanation": "vendere : noi venderemo.",
+					"id": "l_it_futur_simple_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ils finiront",
+					"answer": [
+						"loro finiranno"
+					],
+					"explanation": "loro finiranno = ils finiront.",
+					"id": "l_it_futur_simple_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Verbes irréguliers",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « j'irai » ?",
+					"choices": [
+						"andrò",
+						"andrei",
+						"andavo"
+					],
+					"answer": 0,
+					"explanation": "andare : io andrò.",
+					"id": "l_it_futur_simple_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je ferai = io ___",
+					"translation": "je ferai = io farò",
+					"answer": [
+						"farò"
+					],
+					"explanation": "fare : io farò.",
+					"id": "l_it_futur_simple_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je pourrai = io ___",
+					"translation": "je pourrai = io potrò",
+					"answer": [
+						"potrò"
+					],
+					"explanation": "potere : io potrò.",
+					"id": "l_it_futur_simple_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : je voudrai",
+					"answer": [
+						"vorrò"
+					],
+					"explanation": "volere : io vorrò = je voudrai.",
+					"id": "l_it_futur_simple_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "exemples",
+			"title": "Exemples",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « ce sera difficile » ?",
+					"choices": [
+						"sarà difficile",
+						"era difficile",
+						"è difficile"
+					],
+					"answer": 0,
+					"explanation": "sarà difficile = ce sera difficile.",
+					"id": "l_it_futur_simple_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'aurai le temps = ___ tempo",
+					"translation": "j'aurai le temps = avrò tempo",
+					"answer": [
+						"avrò"
+					],
+					"explanation": "avrò tempo = j'aurai le temps.",
+					"id": "l_it_futur_simple_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "demain je parlerai avec Marco = domani ___ con Marco",
+					"translation": "demain je parlerai avec Marco = domani parlerò con Marco",
+					"answer": [
+						"parlerò"
+					],
+					"explanation": "domani parlerò con Marco = demain je parlerai avec Marco.",
+					"id": "l_it_futur_simple_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : nous vivrons à Rome",
+					"answer": [
+						"vivremo a roma"
+					],
+					"explanation": "vivremo a Roma = nous vivrons à Rome.",
+					"id": "l_it_futur_simple_s03_ex04"
+				}
+			]
+		}
+	]
+}

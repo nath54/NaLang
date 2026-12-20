@@ -1,0 +1,291 @@
+{
+	"schema": 2,
+	"id": "l_it_adverbes",
+	"name": {
+		"fr": "Les adverbes",
+		"it": "Gli avverbi"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_adverbes",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_adverbes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lentement"
+			],
+			"it": [
+				"lentamente"
+			]
+		},
+		"l_it_adverbes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"clairement"
+			],
+			"it": [
+				"chiaramente"
+			]
+		},
+		"l_it_adverbes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"heureusement"
+			],
+			"it": [
+				"fortunatamente"
+			]
+		},
+		"l_it_adverbes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"facilement"
+			],
+			"it": [
+				"facilmente"
+			]
+		},
+		"l_it_adverbes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"difficilement"
+			],
+			"it": [
+				"difficilmente"
+			]
+		},
+		"l_it_adverbes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vite"
+			],
+			"it": [
+				"velocemente"
+			]
+		},
+		"l_it_adverbes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bien"
+			],
+			"it": [
+				"bene"
+			]
+		},
+		"l_it_adverbes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mal"
+			],
+			"it": [
+				"male"
+			]
+		},
+		"l_it_adverbes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"beaucoup"
+			],
+			"it": [
+				"molto"
+			]
+		},
+		"l_it_adverbes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"peu"
+			],
+			"it": [
+				"poco"
+			]
+		},
+		"l_it_adverbes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trop"
+			],
+			"it": [
+				"troppo"
+			]
+		},
+		"l_it_adverbes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"assez"
+			],
+			"it": [
+				"abbastanza"
+			]
+		},
+		"l_it_adverbes_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"toujours"
+			],
+			"it": [
+				"sempre"
+			]
+		},
+		"l_it_adverbes_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jamais"
+			],
+			"it": [
+				"mai"
+			]
+		},
+		"l_it_adverbes_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"déjà"
+			],
+			"it": [
+				"già"
+			]
+		},
+		"l_it_adverbes_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"encore"
+			],
+			"it": [
+				"ancora"
+			]
+		},
+		"l_it_adverbes_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ici"
+			],
+			"it": [
+				"qui"
+			]
+		},
+		"l_it_adverbes_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"là"
+			],
+			"it": [
+				"lì"
+			]
+		},
+		"l_it_adverbes_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aujourd'hui"
+			],
+			"it": [
+				"oggi"
+			]
+		},
+		"l_it_adverbes_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"hier"
+			],
+			"it": [
+				"ieri"
+			]
+		},
+		"l_it_adverbes_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"demain"
+			],
+			"it": [
+				"domani"
+			]
+		},
+		"l_it_adverbes_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je parle lentement"
+			],
+			"it": [
+				"parlo lentamente"
+			]
+		},
+		"l_it_adverbes_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il est déjà arrivé"
+			],
+			"it": [
+				"è già arrivato"
+			]
+		},
+		"l_it_adverbes_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je ne vais jamais"
+			],
+			"it": [
+				"non vado mai"
+			]
+		},
+		"l_it_adverbes_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"viens ici !"
+			],
+			"it": [
+				"vieni qui!"
+			]
+		}
+	}
+}

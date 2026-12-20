@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_conditionnel_present",
+	"src": "fr",
+	"dst": "it",
+	"title": "Le conditionnel présent (condizionale presente) — exercices",
+	"subtopics": [
+		{
+			"id": "reguliers",
+			"title": "Conditionnel régulier",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je parlerais » ?",
+					"choices": [
+						"parlerei",
+						"parlerò",
+						"parlavo"
+					],
+					"answer": 0,
+					"explanation": "parlare : io parlerei.",
+					"id": "l_it_conditionnel_present_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tu parlerais = tu ___",
+					"translation": "tu parlerais = tu parleresti",
+					"answer": [
+						"parleresti"
+					],
+					"explanation": "parleresti = tu parlerais.",
+					"id": "l_it_conditionnel_present_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "nous dormirions = noi ___",
+					"translation": "nous dormirions = noi dormiremmo",
+					"answer": [
+						"dormiremmo"
+					],
+					"explanation": "dormiremmo = nous dormirions.",
+					"id": "l_it_conditionnel_present_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ils vendraient",
+					"answer": [
+						"loro venderebbero"
+					],
+					"explanation": "loro venderebbero = ils vendraient.",
+					"id": "l_it_conditionnel_present_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Verbes irréguliers",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je serais » ?",
+					"choices": [
+						"sarei",
+						"sarò",
+						"ero"
+					],
+					"answer": 0,
+					"explanation": "essere : io sarei.",
+					"id": "l_it_conditionnel_present_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je voudrais = io ___",
+					"translation": "je voudrais = io vorrei",
+					"answer": [
+						"vorrei"
+					],
+					"explanation": "volere : io vorrei.",
+					"id": "l_it_conditionnel_present_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tu pourrais = tu ___",
+					"translation": "tu pourrais = tu potresti",
+					"answer": [
+						"potresti"
+					],
+					"explanation": "potere : tu potresti.",
+					"id": "l_it_conditionnel_present_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : j'irais",
+					"answer": [
+						"andrei"
+					],
+					"explanation": "andare : io andrei = j'irais.",
+					"id": "l_it_conditionnel_present_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "politesse",
+			"title": "Politesse et souhaits",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « je voudrais un café » ?",
+					"choices": [
+						"vorrei un caffè",
+						"voglio un caffè",
+						"avevo un caffè"
+					],
+					"answer": 0,
+					"explanation": "vorrei un caffè = je voudrais un café.",
+					"id": "l_it_conditionnel_present_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tu pourrais m'aider ? = ___ aiutarmi ?",
+					"translation": "tu pourrais m'aider ? = potresti aiutarmi ?",
+					"answer": [
+						"potresti"
+					],
+					"explanation": "potresti aiutarmi ? = tu pourrais m'aider ?",
+					"id": "l_it_conditionnel_present_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ce serait bien = ___ bello",
+					"translation": "ce serait bien = sarebbe bello",
+					"answer": [
+						"sarebbe"
+					],
+					"explanation": "sarebbe bello = ce serait bien.",
+					"id": "l_it_conditionnel_present_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : je voudrais un café",
+					"answer": [
+						"vorrei un caffè"
+					],
+					"explanation": "vorrei un caffè = je voudrais un café.",
+					"id": "l_it_conditionnel_present_s03_ex04"
+				}
+			]
+		}
+	]
+}

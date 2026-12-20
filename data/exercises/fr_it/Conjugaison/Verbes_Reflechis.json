@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_verbes_reflechis",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les verbes pronominaux — exercices",
+	"subtopics": [
+		{
+			"id": "present",
+			"title": "Au présent",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je m'appelle » ?",
+					"choices": [
+						"mi chiamo",
+						"ti chiami",
+						"si chiama"
+					],
+					"answer": 0,
+					"explanation": "chiamarsi : io mi chiamo.",
+					"id": "l_it_verbes_reflechis_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tu te lèves = tu ___ alzi",
+					"translation": "tu te lèves = tu ti alzi",
+					"answer": [
+						"ti"
+					],
+					"explanation": "ti alzi = tu te lèves.",
+					"id": "l_it_verbes_reflechis_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "nous nous appelons = ci ___",
+					"translation": "nous nous appelons = ci chiamiamo",
+					"answer": [
+						"chiamiamo"
+					],
+					"explanation": "ci chiamiamo = nous nous appelons.",
+					"id": "l_it_verbes_reflechis_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ils se réveillent",
+					"answer": [
+						"si svegliano"
+					],
+					"explanation": "si svegliano = ils se réveillent.",
+					"id": "l_it_verbes_reflechis_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Emploi et infinitif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « on se voit demain » ?",
+					"choices": [
+						"ci vediamo domani",
+						"vi vediamo domani",
+						"si vediamo domani"
+					],
+					"answer": 0,
+					"explanation": "ci vediamo domani = on se voit demain.",
+					"id": "l_it_verbes_reflechis_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je veux me lever tôt = voglio ___ presto",
+					"translation": "je veux me lever tôt = voglio alzarmi presto",
+					"answer": [
+						"alzarmi"
+					],
+					"explanation": "alzarmi = me lever.",
+					"id": "l_it_verbes_reflechis_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tu te laves les mains = ti ___ le mani",
+					"translation": "tu te laves les mains = ti lavi le mani",
+					"answer": [
+						"lavi"
+					],
+					"explanation": "ti lavi le mani = tu te laves les mains.",
+					"id": "l_it_verbes_reflechis_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : je m'appelle Marco",
+					"answer": [
+						"mi chiamo marco"
+					],
+					"explanation": "mi chiamo Marco = je m'appelle Marco.",
+					"id": "l_it_verbes_reflechis_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "passe",
+			"title": "Au passé composé",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle forme est correcte pour « je me suis levé » ?",
+					"choices": [
+						"mi sono alzato",
+						"mi ho alzato",
+						"mi sono alzata"
+					],
+					"answer": 0,
+					"explanation": "mi sono alzato : auxiliaire essere, accord masculin.",
+					"id": "l_it_verbes_reflechis_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "elle s'est levée = si è ___",
+					"translation": "elle s'est levée = si è alzata",
+					"answer": [
+						"alzata"
+					],
+					"explanation": "si è alzata : accord féminin singulier.",
+					"id": "l_it_verbes_reflechis_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "nous nous sommes levés = ci siamo ___",
+					"translation": "nous nous sommes levés = ci siamo alzati",
+					"answer": [
+						"alzati"
+					],
+					"explanation": "ci siamo alzati : accord masculin pluriel.",
+					"id": "l_it_verbes_reflechis_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ils se sont levés",
+					"answer": [
+						"si sono alzati"
+					],
+					"explanation": "si sono alzati = ils se sont levés.",
+					"id": "l_it_verbes_reflechis_s03_ex04"
+				}
+			]
+		}
+	]
+}

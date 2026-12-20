@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_heure_date",
+	"src": "fr",
+	"dst": "it",
+	"title": "L'heure et la date — exercices",
+	"subtopics": [
+		{
+			"id": "heure",
+			"title": "Dire l'heure",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « quelle heure est-il ? » ?",
+					"choices": [
+						"che ore sono?",
+						"che ora è?",
+						"quando è?"
+					],
+					"answer": 0,
+					"explanation": "Che ore sono? = Quelle heure est-il ?",
+					"id": "l_it_heure_date_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il est une heure = è ___",
+					"translation": "il est une heure = è l'una",
+					"answer": [
+						"l'una"
+					],
+					"explanation": "Au singulier : è l'una.",
+					"id": "l_it_heure_date_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il est trois heures et demie = sono le tre e ___",
+					"translation": "il est trois heures et demie = sono le tre e mezza",
+					"answer": [
+						"mezza"
+					],
+					"explanation": "e mezza = et demie.",
+					"id": "l_it_heure_date_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : il est trois heures moins le quart",
+					"answer": [
+						"sono le tre meno un quarto"
+					],
+					"explanation": "Sono le tre meno un quarto = il est trois heures moins le quart.",
+					"id": "l_it_heure_date_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "jours",
+			"title": "Jours et mois",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « mercredi » ?",
+					"choices": [
+						"mercoledì",
+						"giovedì",
+						"martedì"
+					],
+					"answer": 0,
+					"explanation": "mercoledì = mercredi.",
+					"id": "l_it_heure_date_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "lundi = ___",
+					"translation": "lundi = lunedì",
+					"answer": [
+						"lunedì"
+					],
+					"explanation": "lunedì = lundi.",
+					"id": "l_it_heure_date_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "mai = ___",
+					"translation": "mai = maggio",
+					"answer": [
+						"maggio"
+					],
+					"explanation": "maggio = mai.",
+					"id": "l_it_heure_date_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : dimanche",
+					"answer": [
+						"domenica"
+					],
+					"explanation": "domenica = dimanche.",
+					"id": "l_it_heure_date_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "date",
+			"title": "La date",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « aujourd'hui, c'est lundi » ?",
+					"choices": [
+						"oggi è lunedì",
+						"domani è lunedì",
+						"oggi è il lunedì"
+					],
+					"answer": 0,
+					"explanation": "Oggi è lunedì = Aujourd'hui, c'est lundi.",
+					"id": "l_it_heure_date_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "demain, c'est le trois mai = domani è il tre ___",
+					"translation": "demain, c'est le trois mai = domani è il tre maggio",
+					"answer": [
+						"maggio"
+					],
+					"explanation": "maggio = mai.",
+					"id": "l_it_heure_date_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "en 2026 = ___ 2026",
+					"translation": "en 2026 = nel 2026",
+					"answer": [
+						"nel"
+					],
+					"explanation": "nel 2026 = en 2026.",
+					"id": "l_it_heure_date_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : demain, c'est le trois mai",
+					"answer": [
+						"domani è il tre maggio"
+					],
+					"explanation": "Domani è il tre maggio = demain, c'est le trois mai.",
+					"id": "l_it_heure_date_s03_ex04"
+				}
+			]
+		}
+	]
+}

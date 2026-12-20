@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_expressions_idiomatiques",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les expressions idiomatiques — exercices",
+	"subtopics": [
+		{
+			"id": "souhaits",
+			"title": "Souhaits et émotions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « bonne chance ! » ?",
+					"choices": [
+						"in bocca al lupo!",
+						"buona fortuna!",
+						"acqua in bocca!"
+					],
+					"answer": 0,
+					"explanation": "In bocca al lupo! = bonne chance !",
+					"id": "l_it_expressions_idiomatiques_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'ai hâte = non ___ l'ora",
+					"translation": "j'ai hâte = non vedo l'ora",
+					"answer": [
+						"vedo"
+					],
+					"explanation": "Non vedo l'ora = j'ai hâte.",
+					"id": "l_it_expressions_idiomatiques_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "être au septième ciel = essere al ___ cielo",
+					"translation": "être au septième ciel = essere al settimo cielo",
+					"answer": [
+						"settimo"
+					],
+					"explanation": "Essere al settimo cielo = être au septième ciel.",
+					"id": "l_it_expressions_idiomatiques_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ce n'est pas grave",
+					"answer": [
+						"non fa niente"
+					],
+					"explanation": "Non fa niente = ce n'est pas grave.",
+					"id": "l_it_expressions_idiomatiques_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "situations",
+			"title": "Situations",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « coûter les yeux de la tête » ?",
+					"choices": [
+						"costare un occhio della testa",
+						"costare due occhi",
+						"costare la testa"
+					],
+					"answer": 0,
+					"explanation": "Costare un occhio della testa = coûter les yeux de la tête.",
+					"id": "l_it_expressions_idiomatiques_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "mieux vaut tard que jamais = meglio ___ che mai",
+					"translation": "mieux vaut tard que jamais = meglio tardi che mai",
+					"answer": [
+						"tardi"
+					],
+					"explanation": "Meglio tardi che mai = mieux vaut tard que jamais.",
+					"id": "l_it_expressions_idiomatiques_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "motus et bouche cousue ! = acqua in ___!",
+					"translation": "motus et bouche cousue ! = acqua in bocca!",
+					"answer": [
+						"bocca"
+					],
+					"explanation": "Acqua in bocca! = motus et bouche cousue !",
+					"id": "l_it_expressions_idiomatiques_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : bavarder",
+					"answer": [
+						"fare due chiacchiere"
+					],
+					"explanation": "Fare due chiacchiere = bavarder.",
+					"id": "l_it_expressions_idiomatiques_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "caractere",
+			"title": "Caractère et autres",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « être doué » ?",
+					"choices": [
+						"essere in gamba",
+						"fare il furbo",
+						"avere le mani in pasta"
+					],
+					"answer": 0,
+					"explanation": "Essere in gamba = être doué.",
+					"id": "l_it_expressions_idiomatiques_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "faire le malin = fare il ___",
+					"translation": "faire le malin = fare il furbo",
+					"answer": [
+						"furbo"
+					],
+					"explanation": "Fare il furbo = faire le malin.",
+					"id": "l_it_expressions_idiomatiques_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "être impliqué = avere le mani in ___",
+					"translation": "être impliqué = avere le mani in pasta",
+					"answer": [
+						"pasta"
+					],
+					"explanation": "Avere le mani in pasta = être impliqué.",
+					"id": "l_it_expressions_idiomatiques_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : se moquer de quelqu'un",
+					"answer": [
+						"prendere in giro qualcuno"
+					],
+					"explanation": "Prendere in giro qualcuno = se moquer de quelqu'un.",
+					"id": "l_it_expressions_idiomatiques_s03_ex04"
+				}
+			]
+		}
+	]
+}

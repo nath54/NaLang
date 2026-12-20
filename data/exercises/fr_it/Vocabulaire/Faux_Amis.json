@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_faux_amis",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les faux amis — exercices",
+	"subtopics": [
+		{
+			"id": "noms",
+			"title": "Noms faux amis",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Que signifie « camera » en italien ?",
+					"choices": [
+						"chambre",
+						"caméra",
+						"camion"
+					],
+					"answer": 0,
+					"explanation": "Camera = chambre.",
+					"id": "l_it_faux_amis_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "beurre = ___",
+					"translation": "beurre = burro",
+					"answer": [
+						"burro"
+					],
+					"explanation": "Burro = beurre.",
+					"id": "l_it_faux_amis_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "entrepôt = ___",
+					"translation": "entrepôt = magazzino",
+					"answer": [
+						"magazzino"
+					],
+					"explanation": "Magazzino = entrepôt.",
+					"id": "l_it_faux_amis_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : bibliothèque",
+					"answer": [
+						"biblioteca"
+					],
+					"explanation": "Biblioteca = bibliothèque.",
+					"id": "l_it_faux_amis_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "adjectifs",
+			"title": "Adjectifs et lieux",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Que signifie « morbido » ?",
+					"choices": [
+						"doux / moelleux",
+						"morbide",
+						"malade"
+					],
+					"answer": 0,
+					"explanation": "Morbido = doux / moelleux au toucher.",
+					"id": "l_it_faux_amis_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "sel = ___",
+					"translation": "sel = sale",
+					"answer": [
+						"sale"
+					],
+					"explanation": "Sale = sel.",
+					"id": "l_it_faux_amis_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ferme = ___",
+					"translation": "ferme = fattoria",
+					"answer": [
+						"fattoria"
+					],
+					"explanation": "Fattoria = ferme.",
+					"id": "l_it_faux_amis_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : librairie",
+					"answer": [
+						"libreria"
+					],
+					"explanation": "Libreria = librairie.",
+					"id": "l_it_faux_amis_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "verbes",
+			"title": "Verbes faux amis",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Que signifie « guardare » ?",
+					"choices": [
+						"regarder",
+						"garder",
+						"goûter"
+					],
+					"answer": 0,
+					"explanation": "Guardare = regarder.",
+					"id": "l_it_faux_amis_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "attendre = ___",
+					"translation": "attendre = aspettare",
+					"answer": [
+						"aspettare"
+					],
+					"explanation": "Aspettare = attendre.",
+					"id": "l_it_faux_amis_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "monter = ___",
+					"translation": "monter = salire",
+					"answer": [
+						"salire"
+					],
+					"explanation": "Salire = monter.",
+					"id": "l_it_faux_amis_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : se passer / arriver",
+					"answer": [
+						"succedere"
+					],
+					"explanation": "Succedere = arriver / se passer.",
+					"id": "l_it_faux_amis_s03_ex04"
+				}
+			]
+		}
+	]
+}

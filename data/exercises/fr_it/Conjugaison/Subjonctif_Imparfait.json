@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_subjonctif_imparfait",
+	"src": "fr",
+	"dst": "it",
+	"title": "Le subjonctif imparfait (congiuntivo imperfetto) — exercices",
+	"subtopics": [
+		{
+			"id": "regular",
+			"title": "Formes régulières",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « que je parlasse » ?",
+					"choices": [
+						"che io parlassi",
+						"che io parlavo",
+						"che io parlerei"
+					],
+					"answer": 0,
+					"explanation": "parlare au subjonctif imparfait : che io parlassi.",
+					"id": "l_it_subjonctif_imparfait_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "que tu parlasses = che tu ___",
+					"translation": "que tu parlasses = che tu parlassi",
+					"answer": [
+						"parlassi"
+					],
+					"explanation": "che tu parlassi = que tu parlasses.",
+					"id": "l_it_subjonctif_imparfait_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "que nous parlassions = che noi ___",
+					"translation": "que nous parlassions = che noi parlassimo",
+					"answer": [
+						"parlassimo"
+					],
+					"explanation": "che noi parlassimo = que nous parlassions.",
+					"id": "l_it_subjonctif_imparfait_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : qu'ils parlassent",
+					"answer": [
+						"che loro parlassero"
+					],
+					"explanation": "che loro parlassero = qu'ils parlassent.",
+					"id": "l_it_subjonctif_imparfait_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Verbes irréguliers",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « que je fusse » ?",
+					"choices": [
+						"che io fossi",
+						"che io sia",
+						"che io ero"
+					],
+					"answer": 0,
+					"explanation": "essere au subjonctif imparfait : che io fossi.",
+					"id": "l_it_subjonctif_imparfait_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "que j'eusse = che io ___",
+					"translation": "que j'eusse = che io avessi",
+					"answer": [
+						"avessi"
+					],
+					"explanation": "avere : che io avessi.",
+					"id": "l_it_subjonctif_imparfait_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "que je fisse = che io ___",
+					"translation": "que je fisse = che io facessi",
+					"answer": [
+						"facessi"
+					],
+					"explanation": "fare : che io facessi.",
+					"id": "l_it_subjonctif_imparfait_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : que je puisse (subj. imparfait)",
+					"answer": [
+						"che io potessi"
+					],
+					"explanation": "potere : che io potessi = que je puisse.",
+					"id": "l_it_subjonctif_imparfait_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Emploi",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « je pensais qu'il était malade » ?",
+					"choices": [
+						"pensavo che fosse malato",
+						"pensavo che era malato",
+						"penso che sia malato"
+					],
+					"answer": 0,
+					"explanation": "pensavo che fosse malato = je pensais qu'il était malade.",
+					"id": "l_it_subjonctif_imparfait_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "si j'avais le temps, je voyagerais = se ___ tempo, viaggerei",
+					"translation": "si j'avais le temps, je voyagerais = se avessi tempo, viaggerei",
+					"answer": [
+						"avessi"
+					],
+					"explanation": "se avessi tempo, viaggerei = si j'avais le temps, je voyagerais.",
+					"id": "l_it_subjonctif_imparfait_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je voudrais que tu viennes = vorrei che tu ___",
+					"translation": "je voudrais que tu viennes = vorrei che tu venissi",
+					"answer": [
+						"venissi"
+					],
+					"explanation": "vorrei che tu venissi = je voudrais que tu viennes.",
+					"id": "l_it_subjonctif_imparfait_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : bien qu'il fût tard",
+					"answer": [
+						"benché fosse tardi"
+					],
+					"explanation": "benché fosse tardi = bien qu'il fût tard.",
+					"id": "l_it_subjonctif_imparfait_s03_ex04"
+				}
+			]
+		}
+	]
+}

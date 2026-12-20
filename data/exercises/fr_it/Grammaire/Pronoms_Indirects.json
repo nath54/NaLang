@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_pronoms_indirects",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les pronoms compléments indirects — exercices",
+	"subtopics": [
+		{
+			"id": "formes",
+			"title": "Formes",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel pronom signifie « à elle » ?",
+					"choices": [
+						"le",
+						"gli",
+						"mi"
+					],
+					"answer": 0,
+					"explanation": "le = à elle ; gli = à lui / à eux.",
+					"id": "l_it_pronoms_indirects_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il lui parle (à elle) = ___ parla",
+					"translation": "il lui parle (à elle) = le parla",
+					"answer": [
+						"le"
+					],
+					"explanation": "le parla = il lui parle (à elle).",
+					"id": "l_it_pronoms_indirects_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je leur donne (à eux) = gli ___",
+					"translation": "je leur donne (à eux) = gli do",
+					"answer": [
+						"do"
+					],
+					"explanation": "gli do = je leur donne.",
+					"id": "l_it_pronoms_indirects_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : tu nous aides",
+					"answer": [
+						"ci aiuti"
+					],
+					"explanation": "ci aiuti = tu nous aides.",
+					"id": "l_it_pronoms_indirects_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Emploi",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « je lui écris (à lui) » ?",
+					"choices": [
+						"gli scrivo",
+						"le scrivo",
+						"ci scrivo"
+					],
+					"answer": 0,
+					"explanation": "gli scrivo = je lui écris (à lui).",
+					"id": "l_it_pronoms_indirects_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je vous envoie = vi ___",
+					"translation": "je vous envoie = vi mando",
+					"answer": [
+						"mando"
+					],
+					"explanation": "vi mando = je vous envoie.",
+					"id": "l_it_pronoms_indirects_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ça me plaît = ___ piace",
+					"translation": "ça me plaît = mi piace",
+					"answer": [
+						"mi"
+					],
+					"explanation": "mi piace = ça me plaît / j'aime.",
+					"id": "l_it_pronoms_indirects_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : je lui réponds (à elle)",
+					"answer": [
+						"le rispondo"
+					],
+					"explanation": "le rispondo = je lui réponds (à elle).",
+					"id": "l_it_pronoms_indirects_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "passe",
+			"title": "Au passé composé",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je lui ai répondu (à elle) » ?",
+					"choices": [
+						"le ho risposto",
+						"l'ho risposta",
+						"gli ho risposta"
+					],
+					"answer": 0,
+					"explanation": "Pas d'accord avec le destinataire.",
+					"id": "l_it_pronoms_indirects_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je leur ai donné = gli ___ dato",
+					"translation": "je leur ai donné = gli ho dato",
+					"answer": [
+						"ho"
+					],
+					"explanation": "gli ho dato = je leur ai donné.",
+					"id": "l_it_pronoms_indirects_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je t'ai écrit = ti ___ scritto",
+					"translation": "je t'ai écrit = ti ho scritto",
+					"answer": [
+						"ho"
+					],
+					"explanation": "ti ho scritto = je t'ai écrit.",
+					"id": "l_it_pronoms_indirects_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : je lui ai répondu (à elle)",
+					"answer": [
+						"le ho risposto"
+					],
+					"explanation": "le ho risposto = je lui ai répondu (à elle).",
+					"id": "l_it_pronoms_indirects_s03_ex04"
+				}
+			]
+		}
+	]
+}

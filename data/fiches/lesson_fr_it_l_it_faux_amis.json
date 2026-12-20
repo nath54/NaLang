@@ -1,0 +1,192 @@
+{
+	"schema": 2,
+	"id": "l_it_faux_amis",
+	"name": {
+		"fr": "Les faux amis",
+		"it": "I falsi amici"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_faux_amis",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_faux_amis_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chambre"
+			],
+			"it": [
+				"camera"
+			]
+		},
+		"l_it_faux_amis_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"beurre"
+			],
+			"it": [
+				"burro"
+			]
+		},
+		"l_it_faux_amis_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pain"
+			],
+			"it": [
+				"pane"
+			]
+		},
+		"l_it_faux_amis_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sel"
+			],
+			"it": [
+				"sale"
+			]
+		},
+		"l_it_faux_amis_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"parent (membre de la famille)"
+			],
+			"it": [
+				"parente"
+			]
+		},
+		"l_it_faux_amis_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"parents (père et mère)"
+			],
+			"it": [
+				"genitori"
+			]
+		},
+		"l_it_faux_amis_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"entrepôt"
+			],
+			"it": [
+				"magazzino"
+			]
+		},
+		"l_it_faux_amis_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"doux (au toucher)"
+			],
+			"it": [
+				"morbido"
+			]
+		},
+		"l_it_faux_amis_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"regarder"
+			],
+			"it": [
+				"guardare"
+			]
+		},
+		"l_it_faux_amis_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"attendre"
+			],
+			"it": [
+				"aspettare"
+			]
+		},
+		"l_it_faux_amis_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"monter"
+			],
+			"it": [
+				"salire"
+			]
+		},
+		"l_it_faux_amis_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"assister à"
+			],
+			"it": [
+				"assistere a"
+			]
+		},
+		"l_it_faux_amis_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"se passer / arriver"
+			],
+			"it": [
+				"succedere"
+			]
+		},
+		"l_it_faux_amis_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ferme"
+			],
+			"it": [
+				"fattoria"
+			]
+		},
+		"l_it_faux_amis_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bibliothèque"
+			],
+			"it": [
+				"biblioteca"
+			]
+		},
+		"l_it_faux_amis_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"librairie"
+			],
+			"it": [
+				"libreria"
+			]
+		}
+	}
+}

@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_it_voix_passive",
+	"name": {
+		"fr": "La voix passive (voce passiva)",
+		"it": "La voce passiva"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_voix_passive",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_voix_passive_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la pizza est mangée par Marco"
+			],
+			"it": [
+				"la pizza è mangiata da Marco"
+			]
+		},
+		"l_it_voix_passive_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la lettre a été écrite par les garçons"
+			],
+			"it": [
+				"la lettera è stata scritta dai ragazzi"
+			]
+		},
+		"l_it_voix_passive_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la maison sera vendue"
+			],
+			"it": [
+				"la casa sarà venduta"
+			]
+		},
+		"l_it_voix_passive_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les livres étaient lus"
+			],
+			"it": [
+				"i libri erano letti"
+			]
+		},
+		"l_it_voix_passive_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le film est vu par tous"
+			],
+			"it": [
+				"il film è visto da tutti"
+			]
+		},
+		"l_it_voix_passive_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la porte est ouverte par le professeur"
+			],
+			"it": [
+				"la porta è aperta dal professore"
+			]
+		},
+		"l_it_voix_passive_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la voiture a été réparée"
+			],
+			"it": [
+				"l'auto è stata riparata"
+			]
+		},
+		"l_it_voix_passive_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les lettres ont été envoyées"
+			],
+			"it": [
+				"le lettere sono state inviate"
+			]
+		},
+		"l_it_voix_passive_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la décision a été prise"
+			],
+			"it": [
+				"la decisione è stata presa"
+			]
+		},
+		"l_it_voix_passive_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les maisons seront construites"
+			],
+			"it": [
+				"le case saranno costruite"
+			]
+		},
+		"l_it_voix_passive_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le livre est écrit par un auteur italien"
+			],
+			"it": [
+				"il libro è scritto da un autore italiano"
+			]
+		},
+		"l_it_voix_passive_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"on parle italien ici"
+			],
+			"it": [
+				"qui si parla italiano"
+			]
+		},
+		"l_it_voix_passive_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"on vend des livres"
+			],
+			"it": [
+				"si vendono libri"
+			]
+		},
+		"l_it_voix_passive_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"on mange bien"
+			],
+			"it": [
+				"si mangia bene"
+			]
+		}
+	}
+}

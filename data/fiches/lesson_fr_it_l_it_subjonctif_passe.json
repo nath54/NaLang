@@ -1,0 +1,181 @@
+{
+	"schema": 2,
+	"id": "l_it_subjonctif_passe",
+	"name": {
+		"fr": "Le subjonctif passé (congiuntivo passato)",
+		"it": "Il congiuntivo passato"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_subjonctif_passe",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_subjonctif_passe_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que j'aie mangé"
+			],
+			"it": [
+				"che io abbia mangiato"
+			]
+		},
+		"l_it_subjonctif_passe_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que tu aies fini"
+			],
+			"it": [
+				"che tu abbia finito"
+			]
+		},
+		"l_it_subjonctif_passe_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qu'il ait vu"
+			],
+			"it": [
+				"che lui abbia visto"
+			]
+		},
+		"l_it_subjonctif_passe_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que nous ayons dit"
+			],
+			"it": [
+				"che noi abbiamo detto"
+			]
+		},
+		"l_it_subjonctif_passe_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que vous ayez vendu"
+			],
+			"it": [
+				"che voi abbiate venduto"
+			]
+		},
+		"l_it_subjonctif_passe_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qu'ils aient fait"
+			],
+			"it": [
+				"che loro abbiano fatto"
+			]
+		},
+		"l_it_subjonctif_passe_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que je sois allé"
+			],
+			"it": [
+				"che io sia andato"
+			]
+		},
+		"l_it_subjonctif_passe_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qu'elle soit partie"
+			],
+			"it": [
+				"che lei sia partita"
+			]
+		},
+		"l_it_subjonctif_passe_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que nous soyons arrivés"
+			],
+			"it": [
+				"che noi siamo arrivati"
+			]
+		},
+		"l_it_subjonctif_passe_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qu'ils soient restés"
+			],
+			"it": [
+				"che loro siano rimasti"
+			]
+		},
+		"l_it_subjonctif_passe_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je pense qu'il a déjà mangé"
+			],
+			"it": [
+				"penso che abbia già mangiato"
+			]
+		},
+		"l_it_subjonctif_passe_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'espère que tu as fini"
+			],
+			"it": [
+				"spero che tu abbia finito"
+			]
+		},
+		"l_it_subjonctif_passe_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il est possible qu'elle soit partie"
+			],
+			"it": [
+				"è possibile che sia partita"
+			]
+		},
+		"l_it_subjonctif_passe_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je ne crois pas qu'ils soient arrivés"
+			],
+			"it": [
+				"non credo che siano arrivati"
+			]
+		},
+		"l_it_subjonctif_passe_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bien qu'il ait étudié"
+			],
+			"it": [
+				"benché abbia studiato"
+			]
+		}
+	}
+}

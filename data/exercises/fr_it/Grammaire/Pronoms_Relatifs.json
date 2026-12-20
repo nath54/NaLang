@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_pronoms_relatifs",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les pronoms relatifs — exercices",
+	"subtopics": [
+		{
+			"id": "che",
+			"title": "Che",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel pronom signifie « qui / que » (sujet ou objet direct) ?",
+					"choices": [
+						"che",
+						"cui",
+						"dove"
+					],
+					"answer": 0,
+					"explanation": "che remplace le sujet ou l'objet direct.",
+					"id": "l_it_pronoms_relatifs_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "l'homme qui travaille = l'uomo ___ lavora",
+					"translation": "l'homme qui travaille = l'uomo che lavora",
+					"answer": [
+						"che"
+					],
+					"explanation": "che lavora = qui travaille.",
+					"id": "l_it_pronoms_relatifs_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le livre que je lis = il libro ___ leggo",
+					"translation": "le livre que je lis = il libro che leggo",
+					"answer": [
+						"che"
+					],
+					"explanation": "che leggo = que je lis.",
+					"id": "l_it_pronoms_relatifs_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la jeune fille qui parle",
+					"answer": [
+						"la ragazza che parla"
+					],
+					"explanation": "la ragazza che parla = la jeune fille qui parle.",
+					"id": "l_it_pronoms_relatifs_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "prepositions",
+			"title": "Après une préposition",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle forme signifie « à qui / auquel » ?",
+					"choices": [
+						"a cui",
+						"di cui",
+						"con cui"
+					],
+					"answer": 0,
+					"explanation": "a cui = à qui / auquel.",
+					"id": "l_it_pronoms_relatifs_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la personne à qui je parle = la persona a ___ parlo",
+					"translation": "la personne à qui je parle = la persona a cui parlo",
+					"answer": [
+						"cui"
+					],
+					"explanation": "a cui = à qui.",
+					"id": "l_it_pronoms_relatifs_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la maison dans laquelle j'habite = la casa nella ___ abito",
+					"translation": "la maison dans laquelle j'habite = la casa nella quale abito",
+					"answer": [
+						"quale"
+					],
+					"explanation": "la quale s'accorde avec casa.",
+					"id": "l_it_pronoms_relatifs_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la raison pour laquelle j'étudie",
+					"answer": [
+						"il motivo per cui studio"
+					],
+					"explanation": "il motivo per cui studio = la raison pour laquelle j'étudie.",
+					"id": "l_it_pronoms_relatifs_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "formes",
+			"title": "Formes avec article et dove",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle forme est correcte pour « la maison où j'habite » ?",
+					"choices": [
+						"la casa dove abito",
+						"la casa che abito",
+						"la casa cui abito"
+					],
+					"answer": 0,
+					"explanation": "dove abito = où j'habite.",
+					"id": "l_it_pronoms_relatifs_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "lesquelles (féminin pluriel) = le ___",
+					"translation": "lesquelles (féminin pluriel) = le quali",
+					"answer": [
+						"quali"
+					],
+					"explanation": "le quali = lesquelles.",
+					"id": "l_it_pronoms_relatifs_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le problème dont tu parles = il problema ___ cui parli",
+					"translation": "le problème dont tu parles = il problema di cui parli",
+					"answer": [
+						"di"
+					],
+					"explanation": "di cui = dont.",
+					"id": "l_it_pronoms_relatifs_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : l'ami avec lequel je voyage",
+					"answer": [
+						"l'amico con cui viaggio"
+					],
+					"explanation": "l'amico con cui viaggio = l'ami avec lequel je voyage.",
+					"id": "l_it_pronoms_relatifs_s03_ex04"
+				}
+			]
+		}
+	]
+}

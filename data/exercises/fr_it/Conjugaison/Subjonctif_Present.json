@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_subjonctif_present",
+	"src": "fr",
+	"dst": "it",
+	"title": "Le subjonctif présent (congiuntivo presente) — exercices",
+	"subtopics": [
+		{
+			"id": "formes",
+			"title": "Formes régulières",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « que je parle » ?",
+					"choices": [
+						"che io parli",
+						"che io parlo",
+						"che io parlassi"
+					],
+					"answer": 0,
+					"explanation": "parlare au subjonctif : che io parli.",
+					"id": "l_it_subjonctif_present_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "que tu parles = che tu ___",
+					"translation": "que tu parles = che tu parli",
+					"answer": [
+						"parli"
+					],
+					"explanation": "che tu parli = que tu parles.",
+					"id": "l_it_subjonctif_present_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "que nous parlions = che noi ___",
+					"translation": "que nous parlions = che noi parliamo",
+					"answer": [
+						"parliamo"
+					],
+					"explanation": "che noi parliamo = que nous parlions.",
+					"id": "l_it_subjonctif_present_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : qu'ils parlent",
+					"answer": [
+						"che loro parlino"
+					],
+					"explanation": "che loro parlino = qu'ils parlent.",
+					"id": "l_it_subjonctif_present_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Verbes irréguliers",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « que je sois » ?",
+					"choices": [
+						"che io sia",
+						"che io sono",
+						"che io fossi"
+					],
+					"answer": 0,
+					"explanation": "essere : che io sia.",
+					"id": "l_it_subjonctif_present_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "qu'il aille = che lui ___",
+					"translation": "qu'il aille = che lui vada",
+					"answer": [
+						"vada"
+					],
+					"explanation": "andare : che lui vada.",
+					"id": "l_it_subjonctif_present_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "qu'il fasse = che lui ___",
+					"translation": "qu'il fasse = che lui faccia",
+					"answer": [
+						"faccia"
+					],
+					"explanation": "fare : che lui faccia.",
+					"id": "l_it_subjonctif_present_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : qu'il vienne",
+					"answer": [
+						"che lui venga"
+					],
+					"explanation": "venire : che lui venga = qu'il vienne.",
+					"id": "l_it_subjonctif_present_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Emploi",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « je pense que c'est vrai » ?",
+					"choices": [
+						"penso che sia vero",
+						"penso che è vero",
+						"penso che fosse vero"
+					],
+					"answer": 0,
+					"explanation": "penso che sia vero = je pense que c'est vrai.",
+					"id": "l_it_subjonctif_present_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je veux que tu viennes = voglio che tu ___",
+					"translation": "je veux que tu viennes = voglio che tu venga",
+					"answer": [
+						"venga"
+					],
+					"explanation": "voglio che tu venga = je veux que tu viennes.",
+					"id": "l_it_subjonctif_present_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il faut que j'étudie = è necessario che io ___",
+					"translation": "il faut que j'étudie = è necessario che io studi",
+					"answer": [
+						"studi"
+					],
+					"explanation": "studiare : che io studi.",
+					"id": "l_it_subjonctif_present_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : bien qu'il soit tard",
+					"answer": [
+						"benché sia tardi"
+					],
+					"explanation": "benché sia tardi = bien qu'il soit tard.",
+					"id": "l_it_subjonctif_present_s03_ex04"
+				}
+			]
+		}
+	]
+}

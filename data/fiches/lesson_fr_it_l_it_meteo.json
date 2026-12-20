@@ -1,0 +1,214 @@
+{
+	"schema": 2,
+	"id": "l_it_meteo",
+	"name": {
+		"fr": "La météo",
+		"it": "Il tempo / La meteo"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_meteo",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_meteo_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quel temps fait-il ?"
+			],
+			"it": [
+				"che tempo fa?"
+			]
+		},
+		"l_it_meteo_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il fait chaud"
+			],
+			"it": [
+				"fa caldo"
+			]
+		},
+		"l_it_meteo_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il fait froid"
+			],
+			"it": [
+				"fa freddo"
+			]
+		},
+		"l_it_meteo_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il y a du soleil"
+			],
+			"it": [
+				"c'è il sole"
+			]
+		},
+		"l_it_meteo_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il fait beau / ensoleillé"
+			],
+			"it": [
+				"è soleggiato"
+			]
+		},
+		"l_it_meteo_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il y a des nuages"
+			],
+			"it": [
+				"ci sono nuvole"
+			]
+		},
+		"l_it_meteo_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le ciel est nuageux"
+			],
+			"it": [
+				"è nuvoloso"
+			]
+		},
+		"l_it_meteo_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il pleut"
+			],
+			"it": [
+				"piove"
+			]
+		},
+		"l_it_meteo_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il neige"
+			],
+			"it": [
+				"nevica"
+			]
+		},
+		"l_it_meteo_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il y a du vent"
+			],
+			"it": [
+				"c'è vento"
+			]
+		},
+		"l_it_meteo_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il y a du brouillard"
+			],
+			"it": [
+				"c'è nebbia"
+			]
+		},
+		"l_it_meteo_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"au printemps"
+			],
+			"it": [
+				"in primavera"
+			]
+		},
+		"l_it_meteo_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en été"
+			],
+			"it": [
+				"in estate"
+			]
+		},
+		"l_it_meteo_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en automne"
+			],
+			"it": [
+				"in autunno"
+			]
+		},
+		"l_it_meteo_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en hiver"
+			],
+			"it": [
+				"in inverno"
+			]
+		},
+		"l_it_meteo_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"demain, il pleut"
+			],
+			"it": [
+				"domani piove"
+			]
+		},
+		"l_it_meteo_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en été, il fait chaud"
+			],
+			"it": [
+				"in estate fa caldo"
+			]
+		},
+		"l_it_meteo_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les prévisions météo"
+			],
+			"it": [
+				"le previsioni del tempo"
+			]
+		}
+	}
+}

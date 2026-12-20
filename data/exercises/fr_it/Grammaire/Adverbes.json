@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_adverbes",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les adverbes — exercices",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation en -mente",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « lentement » ?",
+					"choices": [
+						"lentamente",
+						"lento",
+						"lentita"
+					],
+					"answer": 0,
+					"explanation": "lenta + -mente = lentamente.",
+					"id": "l_it_adverbes_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "clairement = ___",
+					"translation": "clairement = chiaramente",
+					"answer": [
+						"chiaramente"
+					],
+					"explanation": "chiara + -mente = chiaramente.",
+					"id": "l_it_adverbes_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "facilement = ___",
+					"translation": "facilement = facilmente",
+					"answer": [
+						"facilmente"
+					],
+					"explanation": "facile → facilmente.",
+					"id": "l_it_adverbes_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : difficilement",
+					"answer": [
+						"difficilmente"
+					],
+					"explanation": "difficile → difficilmente = difficilement.",
+					"id": "l_it_adverbes_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Adverbes fréquents",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « bien » ?",
+					"choices": [
+						"bene",
+						"buono",
+						"bravo"
+					],
+					"answer": 0,
+					"explanation": "bene = bien (adverbe).",
+					"id": "l_it_adverbes_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "mal = ___",
+					"translation": "mal = male",
+					"answer": [
+						"male"
+					],
+					"explanation": "male = mal.",
+					"id": "l_it_adverbes_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "beaucoup = ___",
+					"translation": "beaucoup = molto",
+					"answer": [
+						"molto"
+					],
+					"explanation": "molto = beaucoup.",
+					"id": "l_it_adverbes_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : trop",
+					"answer": [
+						"troppo"
+					],
+					"explanation": "troppo = trop.",
+					"id": "l_it_adverbes_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "temps_lieu",
+			"title": "Temps, lieu et exemples",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « toujours » ?",
+					"choices": [
+						"sempre",
+						"mai",
+						"ancora"
+					],
+					"answer": 0,
+					"explanation": "sempre = toujours ; mai = jamais.",
+					"id": "l_it_adverbes_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je parle lentement = parlo ___",
+					"translation": "je parle lentement = parlo lentamente",
+					"answer": [
+						"lentamente"
+					],
+					"explanation": "parlo lentamente = je parle lentement.",
+					"id": "l_it_adverbes_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il est déjà arrivé = è già ___",
+					"translation": "il est déjà arrivé = è già arrivato",
+					"answer": [
+						"arrivato"
+					],
+					"explanation": "è già arrivato = il est déjà arrivé.",
+					"id": "l_it_adverbes_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : je ne vais jamais",
+					"answer": [
+						"non vado mai"
+					],
+					"explanation": "non vado mai = je ne vais jamais.",
+					"id": "l_it_adverbes_s03_ex04"
+				}
+			]
+		}
+	]
+}

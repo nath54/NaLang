@@ -16,8 +16,9 @@ per-word progress tracking.
 - **In-progress `de→fr` path** — 42 handcrafted lessons across 7 units so far (beginner,
   grammar, verbs/tenses, pronouns/comparisons, everyday life, advanced grammar, compound
   tenses/reported speech).
-- **Starter `fr→it` path** — 12 handcrafted lessons across 2 units (beginner foundations and
-  grammar basics).
+- **In-progress `fr→it` path** — 48 handcrafted lessons across 8 units so far (beginner,
+  grammar basics, pronouns/complements, tenses, modes/forms, advanced grammar, everyday
+  life, and pronunciation/culture).
 - **Lesson practice** — exercises after each lesson, optional quick quiz, and lesson-sheet
   validation whose mastered words feed vocabulary statistics.
 - **Vocabulary sheets** — built-in sheets, frequency-ranked dictionary sheets, and custom
@@ -44,8 +45,8 @@ per-word progress tracking.
 
 **UI locales:** `fr`, `en`, `de`, `es`, `cn`, `jp`, `kr`.
 
-**Learning languages:** French, English, German, Spanish, Chinese/Mandarin, Japanese, and
-Korean.
+**Learning languages:** French, English, German, Spanish, Chinese/Mandarin, Japanese,
+Korean, and Italian.
 
 ### Course coverage
 
@@ -59,7 +60,7 @@ Korean.
 | `fr→cn` | 67 | 8 | Complete |
 | `fr→jp` | 69 | 8 | Complete |
 | `de→fr` | 42 | 7 | In progress |
-| `fr→it` | 12 | 2 | Starter path |
+| `fr→it` | 48 | 8 | In progress |
 
 Every listed lesson currently has a course text, an exercise bank, and a handcrafted lesson
 sheet. `de→fr` will continue to expand in later content packs. See

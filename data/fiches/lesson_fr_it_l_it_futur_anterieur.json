@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_it_futur_anterieur",
+	"name": {
+		"fr": "Le futur antérieur (futuro anteriore)",
+		"it": "Il futuro anteriore"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_futur_anterieur",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_futur_anterieur_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'aurai mangé"
+			],
+			"it": [
+				"avrò mangiato"
+			]
+		},
+		"l_it_futur_anterieur_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu auras fini"
+			],
+			"it": [
+				"avrai finito"
+			]
+		},
+		"l_it_futur_anterieur_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il aura vu"
+			],
+			"it": [
+				"avrà visto"
+			]
+		},
+		"l_it_futur_anterieur_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous aurons dit"
+			],
+			"it": [
+				"avremo detto"
+			]
+		},
+		"l_it_futur_anterieur_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous aurez vendu"
+			],
+			"it": [
+				"avrete venduto"
+			]
+		},
+		"l_it_futur_anterieur_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils auront fait"
+			],
+			"it": [
+				"avranno fatto"
+			]
+		},
+		"l_it_futur_anterieur_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je serai allé"
+			],
+			"it": [
+				"sarò andato"
+			]
+		},
+		"l_it_futur_anterieur_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"elle sera partie"
+			],
+			"it": [
+				"sarà partita"
+			]
+		},
+		"l_it_futur_anterieur_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous serons arrivés"
+			],
+			"it": [
+				"saremo arrivati"
+			]
+		},
+		"l_it_futur_anterieur_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils seront restés"
+			],
+			"it": [
+				"saranno rimasti"
+			]
+		},
+		"l_it_futur_anterieur_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quand j'aurai fini, je t'appellerai"
+			],
+			"it": [
+				"quando avrò finito, ti chiamerò"
+			]
+		},
+		"l_it_futur_anterieur_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"d'ici demain, il sera parti"
+			],
+			"it": [
+				"entro domani, sarà partito"
+			]
+		},
+		"l_it_futur_anterieur_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il a dû oublier les clés"
+			],
+			"it": [
+				"avrà dimenticato le chiavi"
+			]
+		},
+		"l_it_futur_anterieur_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous aurons déjà mangé"
+			],
+			"it": [
+				"avremo già mangiato"
+			]
+		}
+	}
+}

@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_futur_anterieur",
+	"src": "fr",
+	"dst": "it",
+	"title": "Le futur antérieur (futuro anteriore) — exercices",
+	"subtopics": [
+		{
+			"id": "avere",
+			"title": "Avec avere",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « j'aurai mangé » ?",
+					"choices": [
+						"avrò mangiato",
+						"ho mangiato",
+						"avevo mangiato"
+					],
+					"answer": 0,
+					"explanation": "avrò mangiato = j'aurai mangé.",
+					"id": "l_it_futur_anterieur_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tu auras fini = avrai ___",
+					"translation": "tu auras fini = avrai finito",
+					"answer": [
+						"finito"
+					],
+					"explanation": "avrai finito = tu auras fini.",
+					"id": "l_it_futur_anterieur_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ils auront fait = avranno ___",
+					"translation": "ils auront fait = avranno fatto",
+					"answer": [
+						"fatto"
+					],
+					"explanation": "avranno fatto = ils auront fait.",
+					"id": "l_it_futur_anterieur_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : nous aurons dit",
+					"answer": [
+						"avremo detto"
+					],
+					"explanation": "avremo detto = nous aurons dit.",
+					"id": "l_it_futur_anterieur_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "essere",
+			"title": "Avec essere",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle forme signifie « elle sera partie » ?",
+					"choices": [
+						"sarà partita",
+						"sarà partito",
+						"avrà partita"
+					],
+					"answer": 0,
+					"explanation": "sarà partita : accord féminin singulier.",
+					"id": "l_it_futur_anterieur_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je serai allé = ___ andato",
+					"translation": "je serai allé = sarò andato",
+					"answer": [
+						"sarò"
+					],
+					"explanation": "sarò andato = je serai allé.",
+					"id": "l_it_futur_anterieur_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "nous serons arrivés = saremo ___",
+					"translation": "nous serons arrivés = saremo arrivati",
+					"answer": [
+						"arrivati"
+					],
+					"explanation": "saremo arrivati = nous serons arrivés.",
+					"id": "l_it_futur_anterieur_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ils seront restés",
+					"answer": [
+						"saranno rimasti"
+					],
+					"explanation": "saranno rimasti = ils seront restés.",
+					"id": "l_it_futur_anterieur_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Emploi",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « quand j'aurai fini, je t'appellerai » ?",
+					"choices": [
+						"quando avrò finito, ti chiamerò",
+						"quando finisco, ti chiamo",
+						"quando avevo finito, ti chiamavo"
+					],
+					"answer": 0,
+					"explanation": "Quando avrò finito, ti chiamerò.",
+					"id": "l_it_futur_anterieur_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "nous aurons déjà mangé = avremo già ___",
+					"translation": "nous aurons déjà mangé = avremo già mangiato",
+					"answer": [
+						"mangiato"
+					],
+					"explanation": "avremo già mangiato = nous aurons déjà mangé.",
+					"id": "l_it_futur_anterieur_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il a dû oublier les clés = ___ dimenticato le chiavi",
+					"translation": "il a dû oublier les clés = avrà dimenticato le chiavi",
+					"answer": [
+						"avrà"
+					],
+					"explanation": "avrà dimenticato = il a dû oublier.",
+					"id": "l_it_futur_anterieur_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : d'ici demain, il sera parti",
+					"answer": [
+						"entro domani, sarà partito"
+					],
+					"explanation": "entro domani, sarà partito = d'ici demain, il sera parti.",
+					"id": "l_it_futur_anterieur_s03_ex04"
+				}
+			]
+		}
+	]
+}

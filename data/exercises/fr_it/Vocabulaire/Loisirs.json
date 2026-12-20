@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_loisirs",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les loisirs et les activités — exercices",
+	"subtopics": [
+		{
+			"id": "activites",
+			"title": "Activités",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « j'aime lire » ?",
+					"choices": [
+						"mi piace leggere",
+						"mi piacciono leggere",
+						"mi piace libro"
+					],
+					"answer": 0,
+					"explanation": "Mi piace leggere = j'aime lire.",
+					"id": "l_it_loisirs_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "jouer au football = ___ a calcio",
+					"translation": "jouer au football = giocare a calcio",
+					"answer": [
+						"giocare"
+					],
+					"explanation": "Giocare a calcio = jouer au football.",
+					"id": "l_it_loisirs_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "jouer de la guitare = ___ la chitarra",
+					"translation": "jouer de la guitare = suonare la chitarra",
+					"answer": [
+						"suonare"
+					],
+					"explanation": "Suonare la chitarra = jouer de la guitare.",
+					"id": "l_it_loisirs_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : cuisiner",
+					"answer": [
+						"cucinare"
+					],
+					"explanation": "Cucinare = cuisiner.",
+					"id": "l_it_loisirs_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "loisirs",
+			"title": "Passe-temps",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « dessiner » ?",
+					"choices": [
+						"disegnare",
+						"viaggiare",
+						"cucinare"
+					],
+					"answer": 0,
+					"explanation": "Disegnare = dessiner.",
+					"id": "l_it_loisirs_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "voyager = ___",
+					"translation": "voyager = viaggiare",
+					"answer": [
+						"viaggiare"
+					],
+					"explanation": "Viaggiare = voyager.",
+					"id": "l_it_loisirs_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "aller au cinéma = andare al ___",
+					"translation": "aller au cinéma = andare al cinema",
+					"answer": [
+						"cinema"
+					],
+					"explanation": "Andare al cinema = aller au cinéma.",
+					"id": "l_it_loisirs_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : faire du sport",
+					"answer": [
+						"fare sport"
+					],
+					"explanation": "Fare sport = faire du sport.",
+					"id": "l_it_loisirs_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "lieux",
+			"title": "Lieux et passions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la piscine » ?",
+					"choices": [
+						"la piscina",
+						"la palestra",
+						"il mare"
+					],
+					"answer": 0,
+					"explanation": "La piscina = la piscine.",
+					"id": "l_it_loisirs_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la salle de sport = la ___",
+					"translation": "la salle de sport = la palestra",
+					"answer": [
+						"palestra"
+					],
+					"explanation": "La palestra = la salle de sport.",
+					"id": "l_it_loisirs_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la montagne = la ___",
+					"translation": "la montagne = la montagna",
+					"answer": [
+						"montagna"
+					],
+					"explanation": "La montagna = la montagne.",
+					"id": "l_it_loisirs_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la photographie",
+					"answer": [
+						"la fotografia"
+					],
+					"explanation": "La fotografia = la photographie.",
+					"id": "l_it_loisirs_s03_ex04"
+				}
+			]
+		}
+	]
+}

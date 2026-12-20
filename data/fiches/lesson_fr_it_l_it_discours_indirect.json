@@ -1,0 +1,159 @@
+{
+	"schema": 2,
+	"id": "l_it_discours_indirect",
+	"name": {
+		"fr": "Le discours indirect (discorso indiretto)",
+		"it": "Il discorso indiretto"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_discours_indirect",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_discours_indirect_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il dit qu'il est fatigué"
+			],
+			"it": [
+				"dice che è stanco"
+			]
+		},
+		"l_it_discours_indirect_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il a dit qu'il viendrait"
+			],
+			"it": [
+				"ha detto che sarebbe venuto"
+			]
+		},
+		"l_it_discours_indirect_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"elle m'a demandé si j'avais fini"
+			],
+			"it": [
+				"mi ha chiesto se avevo finito"
+			]
+		},
+		"l_it_discours_indirect_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il m'a demandé où j'habitais"
+			],
+			"it": [
+				"mi ha chiesto dove abitavo"
+			]
+		},
+		"l_it_discours_indirect_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il m'a demandé ce que je faisais"
+			],
+			"it": [
+				"mi ha chiesto che cosa facevo"
+			]
+		},
+		"l_it_discours_indirect_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il m'a dit de venir"
+			],
+			"it": [
+				"mi ha detto di venire"
+			]
+		},
+		"l_it_discours_indirect_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il m'a demandé d'attendre"
+			],
+			"it": [
+				"mi ha chiesto di aspettare"
+			]
+		},
+		"l_it_discours_indirect_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il m'a dit de ne pas partir"
+			],
+			"it": [
+				"mi ha detto di non partire"
+			]
+		},
+		"l_it_discours_indirect_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il a dit qu'il arriverait le lendemain"
+			],
+			"it": [
+				"ha detto che sarebbe arrivato il giorno dopo"
+			]
+		},
+		"l_it_discours_indirect_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"elle a dit qu'elle était malade"
+			],
+			"it": [
+				"ha detto che era malata"
+			]
+		},
+		"l_it_discours_indirect_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il a dit qu'il avait vu le film"
+			],
+			"it": [
+				"ha detto che aveva visto il film"
+			]
+		},
+		"l_it_discours_indirect_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il a dit qu'il ne pouvait pas venir"
+			],
+			"it": [
+				"ha detto che non poteva venire"
+			]
+		},
+		"l_it_discours_indirect_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il a promis qu'il appellerait"
+			],
+			"it": [
+				"ha promesso che avrebbe chiamato"
+			]
+		}
+	}
+}

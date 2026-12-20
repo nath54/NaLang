@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_negation",
+	"src": "fr",
+	"dst": "it",
+	"title": "La négation — exercices",
+	"subtopics": [
+		{
+			"id": "simple",
+			"title": "Négation simple",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je ne sais pas » ?",
+					"choices": [
+						"non lo so",
+						"non so lo",
+						"lo non so"
+					],
+					"answer": 0,
+					"explanation": "non lo so = je ne sais pas.",
+					"id": "l_it_negation_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je n'y vais pas = non ___ vado",
+					"translation": "je n'y vais pas = non ci vado",
+					"answer": [
+						"ci"
+					],
+					"explanation": "non ci vado = je n'y vais pas.",
+					"id": "l_it_negation_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je ne lui parle pas = non ___ parlo",
+					"translation": "je ne lui parle pas = non gli parlo",
+					"answer": [
+						"gli"
+					],
+					"explanation": "non gli parlo = je ne lui parle pas.",
+					"id": "l_it_negation_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : je n'en ai pas",
+					"answer": [
+						"non ne ho"
+					],
+					"explanation": "non ne ho = je n'en ai pas.",
+					"id": "l_it_negation_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "renforcee",
+			"title": "Négations renforcées",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je n'ai jamais vu Rome » ?",
+					"choices": [
+						"non ho mai visto Roma",
+						"ho mai non visto Roma",
+						"non ho visto mai Roma"
+					],
+					"answer": 0,
+					"explanation": "non ho mai visto Roma = je n'ai jamais vu Rome.",
+					"id": "l_it_negation_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il n'y a personne = non c'è ___",
+					"translation": "il n'y a personne = non c'è nessuno",
+					"answer": [
+						"nessuno"
+					],
+					"explanation": "non c'è nessuno = il n'y a personne.",
+					"id": "l_it_negation_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je n'ai rien à faire = non ho ___ da fare",
+					"translation": "je n'ai rien à faire = non ho niente da fare",
+					"answer": [
+						"niente"
+					],
+					"explanation": "non ho niente da fare = je n'ai rien à faire.",
+					"id": "l_it_negation_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : je ne veux plus aller",
+					"answer": [
+						"non voglio più andare"
+					],
+					"explanation": "non voglio più andare = je ne veux plus aller.",
+					"id": "l_it_negation_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "autres",
+			"title": "Autres formes",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « ce n'est pas du tout difficile » ?",
+					"choices": [
+						"non è affatto difficile",
+						"non è difficile affatto",
+						"affatto non è difficile"
+					],
+					"answer": 0,
+					"explanation": "non è affatto difficile = ce n'est pas du tout difficile.",
+					"id": "l_it_negation_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je ne mange ni viande ni poisson = non mangio ___ carne né pesce",
+					"translation": "je ne mange ni viande ni poisson = non mangio né carne né pesce",
+					"answer": [
+						"né"
+					],
+					"explanation": "non... né... né = ne... ni... ni.",
+					"id": "l_it_negation_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je n'ai pas encore mangé = non ho ___ mangiato",
+					"translation": "je n'ai pas encore mangé = non ho ancora mangiato",
+					"answer": [
+						"ancora"
+					],
+					"explanation": "non ho ancora mangiato = je n'ai pas encore mangé.",
+					"id": "l_it_negation_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : moi non plus",
+					"answer": [
+						"neanche io"
+					],
+					"explanation": "neanche io = moi non plus.",
+					"id": "l_it_negation_s03_ex04"
+				}
+			]
+		}
+	]
+}

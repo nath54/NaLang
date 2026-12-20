@@ -25,13 +25,13 @@ pairs:
 | `fr→cn` | 67 | 8 units / 67 lessons | 67 lessons | 67 handcrafted | Complete |
 | `fr→jp` | 69 | 8 units / 69 lessons | 69 lessons | 69 handcrafted | Complete |
 | `de→fr` | 42 | 7 units / 42 lessons | 42 lessons | 42 handcrafted | In progress |
-| `fr→it` | 12 | 2 units / 12 lessons | 12 lessons | 12 handcrafted | Starter path |
+| `fr→it` | 48 | 8 units / 48 lessons | 48 lessons | 48 handcrafted | In progress |
 
 `fr→es` (46 lessons), `fr→en` (55 lessons) and `fr→kr` (59 lessons) are now complete
 with beginner units, curricula, exercise banks and handcrafted sheets. `fr→cn` (67 lessons) is now complete with a beginner unit, curricula, exercise banks and
 handcrafted sheets. `fr→jp` (69 lessons) is now complete with a beginner unit, curricula, exercise banks and
 handcrafted sheets. All seven legacy course pairs now have complete curricula, exercise
-banks and lesson sheets. A handcrafted `de→fr` path is in progress with 42 lessons (beginner, grammar, verbs/tenses, pronouns/comparisons, everyday-life, advanced-grammar and compound-tenses/reported-speech units); more units will be added in later packs. A new handcrafted `fr→it` starter path is available with 12 lessons across 2 units.
+banks and lesson sheets. A handcrafted `de→fr` path is in progress with 42 lessons (beginner, grammar, verbs/tenses, pronouns/comparisons, everyday-life, advanced-grammar and compound-tenses/reported-speech units); more units will be added in later packs. A handcrafted `fr→it` path is in progress with 48 lessons across 8 units (beginner, grammar basics, pronouns/complements, tenses, modes/forms, advanced grammar, everyday life, and pronunciation/culture); more units will be added in later packs.
 
 `ru` data has been removed from the source content.
 
@@ -177,6 +177,20 @@ Progress:
   banks and 6 handcrafted lesson sheets (36 lessons total).
 - `de→fr`: Pack C6 done — handcrafted `u6_temps_composes_discours` added with 6 lessons, 6 exercise
   banks and 6 handcrafted lesson sheets (42 lessons total).
+- `fr→it`: Pack B done — handcrafted `u0_debutant` and `u1_grammaire_bases` added with
+  12 lessons, 12 exercise banks and 12 handcrafted lesson sheets.
+- `fr→it`: Pack C1 done — handcrafted `u2_pronoms` added with 6 lessons, 6 exercise
+  banks and 6 handcrafted lesson sheets (18 lessons total).
+- `fr→it`: Pack C2 done — handcrafted `u3_temps` added with 6 lessons, 6 exercise
+  banks and 6 handcrafted lesson sheets (24 lessons total).
+- `fr→it`: Pack C3 done — handcrafted `u4_modes` added with 6 lessons, 6 exercise
+  banks and 6 handcrafted lesson sheets (30 lessons total).
+- `fr→it`: Pack C4 done — handcrafted `u5_grammaire_avancee` added with 6 lessons, 6 exercise
+  banks and 6 handcrafted lesson sheets (36 lessons total).
+- `fr→it`: Pack C5 done — handcrafted `u6_vie_quotidienne` added with 6 lessons, 6 exercise
+  banks and 6 handcrafted lesson sheets (42 lessons total).
+- `fr→it`: Pack C6 done — handcrafted `u7_prononciation_culture` added with 6 lessons, 6 exercise
+  banks and 6 handcrafted lesson sheets (48 lessons total).
 
 ### Phase 2 — Add new source-language pairs
 

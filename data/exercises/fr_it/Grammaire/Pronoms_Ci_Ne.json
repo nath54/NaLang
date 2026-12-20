@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_ci_ne",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les pronoms ci et ne — exercices",
+	"subtopics": [
+		{
+			"id": "ci",
+			"title": "Ci",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « il y a un livre » ?",
+					"choices": [
+						"c'è un libro",
+						"ci sono un libro",
+						"ci è un libro"
+					],
+					"answer": 0,
+					"explanation": "c'è un libro = il y a un livre.",
+					"id": "l_it_ci_ne_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il y a deux livres = ci ___ due libri",
+					"translation": "il y a deux livres = ci sono due libri",
+					"answer": [
+						"sono"
+					],
+					"explanation": "ci sono due libri = il y a deux livres.",
+					"id": "l_it_ci_ne_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'y vais = ci ___",
+					"translation": "j'y vais = ci vado",
+					"answer": [
+						"vado"
+					],
+					"explanation": "ci vado = j'y vais.",
+					"id": "l_it_ci_ne_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : j'y pense",
+					"answer": [
+						"ci penso"
+					],
+					"explanation": "ci penso = j'y pense.",
+					"id": "l_it_ci_ne_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "ne",
+			"title": "Ne",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « j'en ai deux » ?",
+					"choices": [
+						"ne ho due",
+						"ho ne due",
+						"ci ho due"
+					],
+					"answer": 0,
+					"explanation": "ne ho due = j'en ai deux.",
+					"id": "l_it_ci_ne_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tu en parles = ___ parli",
+					"translation": "tu en parles = ne parli",
+					"answer": [
+						"ne"
+					],
+					"explanation": "ne parli = tu en parles.",
+					"id": "l_it_ci_ne_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je n'en ai pas = non ___ ho",
+					"translation": "je n'en ai pas = non ne ho",
+					"answer": [
+						"ne"
+					],
+					"explanation": "non ne ho = je n'en ai pas.",
+					"id": "l_it_ci_ne_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : nous en parlons",
+					"answer": [
+						"ne parliamo"
+					],
+					"explanation": "ne parliamo = nous en parlons.",
+					"id": "l_it_ci_ne_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Emploi",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « je m'en vais » ?",
+					"choices": [
+						"me ne vado",
+						"mi ne vado",
+						"ne me vado"
+					],
+					"answer": 0,
+					"explanation": "me ne vado = je m'en vais.",
+					"id": "l_it_ci_ne_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'en ai assez = ne ho ___",
+					"translation": "j'en ai assez = ne ho abbastanza",
+					"answer": [
+						"abbastanza"
+					],
+					"explanation": "ne ho abbastanza = j'en ai assez.",
+					"id": "l_it_ci_ne_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "nous y sommes = ci ___",
+					"translation": "nous y sommes = ci siamo",
+					"answer": [
+						"siamo"
+					],
+					"explanation": "ci siamo = nous y sommes.",
+					"id": "l_it_ci_ne_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : j'y crois",
+					"answer": [
+						"ci credo"
+					],
+					"explanation": "ci credo = j'y crois.",
+					"id": "l_it_ci_ne_s03_ex04"
+				}
+			]
+		}
+	]
+}

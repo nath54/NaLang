@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_periode_hypothetique",
+	"src": "fr",
+	"dst": "it",
+	"title": "La période hypothétique (periodo ipotetico) — exercices",
+	"subtopics": [
+		{
+			"id": "reel",
+			"title": "Hypothèse réelle",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « s'il pleut, je reste à la maison » ?",
+					"choices": [
+						"se piove, resto a casa",
+						"se piovesse, resterei a casa",
+						"se piovrà, resto a casa"
+					],
+					"answer": 0,
+					"explanation": "Hypothèse réelle : se + présent.",
+					"id": "l_it_periode_hypothetique_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "si tu as le temps, viens = se ___ tempo, vieni",
+					"translation": "si tu as le temps, viens = se hai tempo, vieni",
+					"answer": [
+						"hai"
+					],
+					"explanation": "se hai tempo, vieni = si tu as le temps, viens.",
+					"id": "l_it_periode_hypothetique_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "si vous voulez, nous commençons = se volete, ___",
+					"translation": "si vous voulez, nous commençons = se volete, cominciamo",
+					"answer": [
+						"cominciamo"
+					],
+					"explanation": "se volete, cominciamo = si vous voulez, nous commençons.",
+					"id": "l_it_periode_hypothetique_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : s'il pleut, je reste à la maison",
+					"answer": [
+						"se piove, resto a casa"
+					],
+					"explanation": "se piove, resto a casa = s'il pleut, je reste à la maison.",
+					"id": "l_it_periode_hypothetique_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "present",
+			"title": "Hypothèse dans le présent",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « si j'avais le temps, je voyagerais » ?",
+					"choices": [
+						"se avessi tempo, viaggerei",
+						"se ho tempo, viaggio",
+						"se avrei tempo, viaggerei"
+					],
+					"answer": 0,
+					"explanation": "se + subjonctif imparfait, conditionnel présent.",
+					"id": "l_it_periode_hypothetique_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "si j'étais riche, j'achèterais une maison = se ___ ricco, comprerei una casa",
+					"translation": "si j'étais riche, j'achèterais une maison = se fossi ricco, comprerei una casa",
+					"answer": [
+						"fossi"
+					],
+					"explanation": "se fossi ricco = si j'étais riche.",
+					"id": "l_it_periode_hypothetique_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "si tu voulais, nous pourrions aller au cinéma = se volessi, ___ andare al cinema",
+					"translation": "si tu voulais, nous pourrions aller au cinéma = se volessi, potremmo andare al cinema",
+					"answer": [
+						"potremmo"
+					],
+					"explanation": "potremmo = nous pourrions.",
+					"id": "l_it_periode_hypothetique_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : je serais content si tu venais",
+					"answer": [
+						"sarei contento se tu venissi"
+					],
+					"explanation": "sarei contento se tu venissi = je serais content si tu venais.",
+					"id": "l_it_periode_hypothetique_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "passe",
+			"title": "Hypothèse dans le passé",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « si j'avais étudié, j'aurais réussi l'examen » ?",
+					"choices": [
+						"se avessi studiato, avrei superato l'esame",
+						"se studiassi, supererei l'esame",
+						"se avevo studiato, avevo superato l'esame"
+					],
+					"answer": 0,
+					"explanation": "Irréel passé : subjonctif plus-que-parfait + conditionnel passé.",
+					"id": "l_it_periode_hypothetique_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "s'il était parti plus tôt, il serait arrivé à l'heure = se fosse partito prima, ___ arrivato in orario",
+					"translation": "s'il était parti plus tôt, il serait arrivé à l'heure = se fosse partito prima, sarebbe arrivato in orario",
+					"answer": [
+						"sarebbe"
+					],
+					"explanation": "sarebbe arrivato = il serait arrivé.",
+					"id": "l_it_periode_hypothetique_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "si elle avait su, elle aurait téléphoné = se ___ saputo, avrebbe telefonato",
+					"translation": "si elle avait su, elle aurait téléphoné = se avesse saputo, avrebbe telefonato",
+					"answer": [
+						"avesse"
+					],
+					"explanation": "se avesse saputo = si elle avait su.",
+					"id": "l_it_periode_hypothetique_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : si j'avais su, je serais venu",
+					"answer": [
+						"se avessi saputo, sarei venuto"
+					],
+					"explanation": "se avessi saputo, sarei venuto = si j'avais su, je serais venu.",
+					"id": "l_it_periode_hypothetique_s03_ex04"
+				}
+			]
+		}
+	]
+}

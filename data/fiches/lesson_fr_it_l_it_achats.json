@@ -1,0 +1,214 @@
+{
+	"schema": 2,
+	"id": "l_it_achats",
+	"name": {
+		"fr": "Les achats",
+		"it": "Gli acquisti"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_achats",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_achats_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"puis-je vous aider ?"
+			],
+			"it": [
+				"posso aiutarla?"
+			]
+		},
+		"l_it_achats_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"combien ça coûte ?"
+			],
+			"it": [
+				"quanto costa?"
+			]
+		},
+		"l_it_achats_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ça coûte dix euros"
+			],
+			"it": [
+				"costa dieci euro"
+			]
+		},
+		"l_it_achats_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"c'est trop cher"
+			],
+			"it": [
+				"è troppo caro"
+			]
+		},
+		"l_it_achats_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"c'est en solde"
+			],
+			"it": [
+				"è in saldo"
+			]
+		},
+		"l_it_achats_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"y a-t-il une réduction ?"
+			],
+			"it": [
+				"c'è uno sconto?"
+			]
+		},
+		"l_it_achats_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"puis-je l'essayer ?"
+			],
+			"it": [
+				"posso provarlo?"
+			]
+		},
+		"l_it_achats_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quelle taille faites-vous ?"
+			],
+			"it": [
+				"che taglia porta?"
+			]
+		},
+		"l_it_achats_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je voudrais acheter ceci"
+			],
+			"it": [
+				"vorrei comprare questo"
+			]
+		},
+		"l_it_achats_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je le prends"
+			],
+			"it": [
+				"lo prendo"
+			]
+		},
+		"l_it_achats_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je la prends"
+			],
+			"it": [
+				"la prendo"
+			]
+		},
+		"l_it_achats_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je paie par carte"
+			],
+			"it": [
+				"pago con carta"
+			]
+		},
+		"l_it_achats_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je paie en espèces"
+			],
+			"it": [
+				"pago in contanti"
+			]
+		},
+		"l_it_achats_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"voici la monnaie"
+			],
+			"it": [
+				"ecco il resto"
+			]
+		},
+		"l_it_achats_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le ticket de caisse, s'il vous plaît"
+			],
+			"it": [
+				"lo scontrino, per favore"
+			]
+		},
+		"l_it_achats_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le magasin"
+			],
+			"it": [
+				"il negozio"
+			]
+		},
+		"l_it_achats_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le marché"
+			],
+			"it": [
+				"il mercato"
+			]
+		},
+		"l_it_achats_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la caisse"
+			],
+			"it": [
+				"la cassa"
+			]
+		}
+	}
+}

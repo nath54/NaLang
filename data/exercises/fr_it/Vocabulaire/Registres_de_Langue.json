@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_registres",
+	"src": "fr",
+	"dst": "it",
+	"title": "Registres de langue et politesse — exercices",
+	"subtopics": [
+		{
+			"id": "salutations",
+			"title": "Salutations",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « bonjour » (formel, le matin) ?",
+					"choices": [
+						"buongiorno",
+						"ciao",
+						"buonanotte"
+					],
+					"answer": 0,
+					"explanation": "Buongiorno = bonjour (formel, le matin).",
+					"id": "l_it_registres_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "bonsoir = ___",
+					"translation": "bonsoir = buonasera",
+					"answer": [
+						"buonasera"
+					],
+					"explanation": "Buonasera = bonsoir.",
+					"id": "l_it_registres_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "au revoir = ___",
+					"translation": "au revoir = arrivederci",
+					"answer": [
+						"arrivederci"
+					],
+					"explanation": "Arrivederci = au revoir.",
+					"id": "l_it_registres_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : à bientôt",
+					"answer": [
+						"a presto"
+					],
+					"explanation": "A presto = à bientôt.",
+					"id": "l_it_registres_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "tutoiement",
+			"title": "Tutoiement",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « comment vas-tu ? » ?",
+					"choices": [
+						"come stai?",
+						"come sta?",
+						"come sei?"
+					],
+					"answer": 0,
+					"explanation": "Come stai? = comment vas-tu ?",
+					"id": "l_it_registres_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "excuse-moi = ___",
+					"translation": "excuse-moi = scusa",
+					"answer": [
+						"scusa"
+					],
+					"explanation": "Scusa = excuse-moi.",
+					"id": "l_it_registres_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "peux-tu... ? = ___...?",
+					"translation": "peux-tu... ? = puoi...?",
+					"answer": [
+						"puoi"
+					],
+					"explanation": "Puoi...? = peux-tu... ?",
+					"id": "l_it_registres_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : merci",
+					"answer": [
+						"grazie"
+					],
+					"explanation": "Grazie = merci.",
+					"id": "l_it_registres_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "vouvoiement",
+			"title": "Vouvoiement et politesse",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « excusez-moi » ?",
+					"choices": [
+						"mi scusi",
+						"scusa",
+						"mi scusa"
+					],
+					"answer": 0,
+					"explanation": "Mi scusi = excusez-moi (formel).",
+					"id": "l_it_registres_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "comment allez-vous ? = come ___?",
+					"translation": "comment allez-vous ? = come sta?",
+					"answer": [
+						"sta"
+					],
+					"explanation": "Come sta? = comment allez-vous ?",
+					"id": "l_it_registres_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je vous remercie = la ___",
+					"translation": "je vous remercie = la ringrazio",
+					"answer": [
+						"ringrazio"
+					],
+					"explanation": "La ringrazio = je vous remercie.",
+					"id": "l_it_registres_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : que désirez-vous ?",
+					"answer": [
+						"cosa desidera"
+					],
+					"explanation": "Cosa desidera? = que désirez-vous ?",
+					"id": "l_it_registres_s03_ex04"
+				}
+			]
+		}
+	]
+}

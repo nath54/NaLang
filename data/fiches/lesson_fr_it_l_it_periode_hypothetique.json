@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_it_periode_hypothetique",
+	"name": {
+		"fr": "La période hypothétique (periodo ipotetico)",
+		"it": "Il periodo ipotetico"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_periode_hypothetique",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_periode_hypothetique_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"s'il pleut, je reste à la maison"
+			],
+			"it": [
+				"se piove, resto a casa"
+			]
+		},
+		"l_it_periode_hypothetique_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"si tu as le temps, viens"
+			],
+			"it": [
+				"se hai tempo, vieni"
+			]
+		},
+		"l_it_periode_hypothetique_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"si vous voulez, nous commençons"
+			],
+			"it": [
+				"se volete, cominciamo"
+			]
+		},
+		"l_it_periode_hypothetique_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"si j'avais le temps, je voyagerais"
+			],
+			"it": [
+				"se avessi tempo, viaggerei"
+			]
+		},
+		"l_it_periode_hypothetique_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"si j'étais riche, j'achèterais une maison"
+			],
+			"it": [
+				"se fossi ricco, comprerei una casa"
+			]
+		},
+		"l_it_periode_hypothetique_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"si tu voulais, nous pourrions aller au cinéma"
+			],
+			"it": [
+				"se volessi, potremmo andare al cinema"
+			]
+		},
+		"l_it_periode_hypothetique_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je serais content si tu venais"
+			],
+			"it": [
+				"sarei contento se tu venissi"
+			]
+		},
+		"l_it_periode_hypothetique_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"si j'avais étudié, j'aurais réussi l'examen"
+			],
+			"it": [
+				"se avessi studiato, avrei superato l'esame"
+			]
+		},
+		"l_it_periode_hypothetique_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"s'il était parti plus tôt, il serait arrivé à l'heure"
+			],
+			"it": [
+				"se fosse partito prima, sarebbe arrivato in orario"
+			]
+		},
+		"l_it_periode_hypothetique_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"si elle avait su, elle aurait téléphoné"
+			],
+			"it": [
+				"se avesse saputo, avrebbe telefonato"
+			]
+		},
+		"l_it_periode_hypothetique_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"si nous n'étions pas partis, nous serions restés"
+			],
+			"it": [
+				"se non fossimo partiti, saremmo rimasti"
+			]
+		},
+		"l_it_periode_hypothetique_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"si j'avais su, je serais venu"
+			],
+			"it": [
+				"se avessi saputo, sarei venuto"
+			]
+		}
+	}
+}

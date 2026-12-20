@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_achats",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les achats — exercices",
+	"subtopics": [
+		{
+			"id": "prix",
+			"title": "Demander le prix",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « combien ça coûte ? » ?",
+					"choices": [
+						"quanto costa?",
+						"come costa?",
+						"che prezzo?"
+					],
+					"answer": 0,
+					"explanation": "Quanto costa? = Combien ça coûte ?",
+					"id": "l_it_achats_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ça coûte dix euros = ___ dieci euro",
+					"translation": "ça coûte dix euros = costa dieci euro",
+					"answer": [
+						"costa"
+					],
+					"explanation": "Costa dieci euro = ça coûte dix euros.",
+					"id": "l_it_achats_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "c'est trop cher = è troppo ___",
+					"translation": "c'est trop cher = è troppo caro",
+					"answer": [
+						"caro"
+					],
+					"explanation": "È troppo caro = c'est trop cher.",
+					"id": "l_it_achats_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : c'est en solde",
+					"answer": [
+						"è in saldo"
+					],
+					"explanation": "È in saldo = c'est en solde.",
+					"id": "l_it_achats_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "essayer",
+			"title": "Essayer et choisir",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « puis-je l'essayer ? » ?",
+					"choices": [
+						"posso provarlo?",
+						"posso comprarlo?",
+						"posso pagarlo?"
+					],
+					"answer": 0,
+					"explanation": "Posso provarlo? = Puis-je l'essayer ?",
+					"id": "l_it_achats_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "quelle taille faites-vous ? = che taglia ___?",
+					"translation": "quelle taille faites-vous ? = che taglia porta?",
+					"answer": [
+						"porta"
+					],
+					"explanation": "Che taglia porta? = Quelle taille faites-vous ?",
+					"id": "l_it_achats_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je le prends = lo ___",
+					"translation": "je le prends = lo prendo",
+					"answer": [
+						"prendo"
+					],
+					"explanation": "Lo prendo = je le prends.",
+					"id": "l_it_achats_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : je la prends",
+					"answer": [
+						"la prendo"
+					],
+					"explanation": "La prendo = je la prends.",
+					"id": "l_it_achats_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "payer",
+			"title": "Payer et lieux",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je paie par carte » ?",
+					"choices": [
+						"pago con carta",
+						"pago in contanti",
+						"pago con contanti"
+					],
+					"answer": 0,
+					"explanation": "Pago con carta = je paie par carte.",
+					"id": "l_it_achats_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je paie en espèces = pago in ___",
+					"translation": "je paie en espèces = pago in contanti",
+					"answer": [
+						"contanti"
+					],
+					"explanation": "Pago in contanti = je paie en espèces.",
+					"id": "l_it_achats_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le ticket de caisse, s'il vous plaît = lo ___, per favore",
+					"translation": "le ticket de caisse, s'il vous plaît = lo scontrino, per favore",
+					"answer": [
+						"scontrino"
+					],
+					"explanation": "Lo scontrino = le ticket de caisse.",
+					"id": "l_it_achats_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : le marché",
+					"answer": [
+						"il mercato"
+					],
+					"explanation": "Il mercato = le marché.",
+					"id": "l_it_achats_s03_ex04"
+				}
+			]
+		}
+	]
+}

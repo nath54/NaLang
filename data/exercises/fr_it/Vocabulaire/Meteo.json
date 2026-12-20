@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_meteo",
+	"src": "fr",
+	"dst": "it",
+	"title": "La météo — exercices",
+	"subtopics": [
+		{
+			"id": "temps",
+			"title": "Quel temps fait-il ?",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « il fait chaud » ?",
+					"choices": [
+						"fa caldo",
+						"è caldo",
+						"c'è caldo"
+					],
+					"answer": 0,
+					"explanation": "Fa caldo = il fait chaud.",
+					"id": "l_it_meteo_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il fait froid = ___ freddo",
+					"translation": "il fait froid = fa freddo",
+					"answer": [
+						"fa"
+					],
+					"explanation": "Fa freddo = il fait froid.",
+					"id": "l_it_meteo_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il pleut = ___",
+					"translation": "il pleut = piove",
+					"answer": [
+						"piove"
+					],
+					"explanation": "Piove = il pleut.",
+					"id": "l_it_meteo_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : il neige",
+					"answer": [
+						"nevica"
+					],
+					"explanation": "Nevica = il neige.",
+					"id": "l_it_meteo_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "ci_sono",
+			"title": "C'è / Ci sono",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « il y a du soleil » ?",
+					"choices": [
+						"c'è il sole",
+						"ci sono il sole",
+						"è il sole"
+					],
+					"answer": 0,
+					"explanation": "C'è il sole = il y a du soleil.",
+					"id": "l_it_meteo_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il y a des nuages = ci sono ___",
+					"translation": "il y a des nuages = ci sono nuvole",
+					"answer": [
+						"nuvole"
+					],
+					"explanation": "Ci sono nuvole = il y a des nuages.",
+					"id": "l_it_meteo_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il y a du vent = c'è ___",
+					"translation": "il y a du vent = c'è vento",
+					"answer": [
+						"vento"
+					],
+					"explanation": "C'è vento = il y a du vent.",
+					"id": "l_it_meteo_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : il y a du brouillard",
+					"answer": [
+						"c'è nebbia"
+					],
+					"explanation": "C'è nebbia = il y a du brouillard.",
+					"id": "l_it_meteo_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "saisons",
+			"title": "Les saisons et exemples",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « en été » ?",
+					"choices": [
+						"in estate",
+						"in inverno",
+						"in autunno"
+					],
+					"answer": 0,
+					"explanation": "in estate = en été.",
+					"id": "l_it_meteo_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "au printemps = in ___",
+					"translation": "au printemps = in primavera",
+					"answer": [
+						"primavera"
+					],
+					"explanation": "in primavera = au printemps.",
+					"id": "l_it_meteo_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "en hiver = in ___",
+					"translation": "en hiver = in inverno",
+					"answer": [
+						"inverno"
+					],
+					"explanation": "in inverno = en hiver.",
+					"id": "l_it_meteo_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : demain, il pleut",
+					"answer": [
+						"domani piove"
+					],
+					"explanation": "Domani piove = demain, il pleut.",
+					"id": "l_it_meteo_s03_ex04"
+				}
+			]
+		}
+	]
+}

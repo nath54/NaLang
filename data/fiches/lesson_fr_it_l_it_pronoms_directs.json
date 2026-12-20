@@ -1,0 +1,203 @@
+{
+	"schema": 2,
+	"id": "l_it_pronoms_directs",
+	"name": {
+		"fr": "Les pronoms compléments directs",
+		"it": "I pronomi complemento diretti"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_pronoms_directs",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_pronoms_directs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"me (complément direct)"
+			],
+			"it": [
+				"mi"
+			]
+		},
+		"l_it_pronoms_directs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"te (complément direct)"
+			],
+			"it": [
+				"ti"
+			]
+		},
+		"l_it_pronoms_directs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le (masculin, complément direct)"
+			],
+			"it": [
+				"lo"
+			]
+		},
+		"l_it_pronoms_directs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la (féminin, complément direct)"
+			],
+			"it": [
+				"la"
+			]
+		},
+		"l_it_pronoms_directs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous (complément direct)"
+			],
+			"it": [
+				"ci"
+			]
+		},
+		"l_it_pronoms_directs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous (complément direct)"
+			],
+			"it": [
+				"vi"
+			]
+		},
+		"l_it_pronoms_directs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les (masculin, complément direct)"
+			],
+			"it": [
+				"li"
+			]
+		},
+		"l_it_pronoms_directs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les (féminin, complément direct)"
+			],
+			"it": [
+				"le"
+			]
+		},
+		"l_it_pronoms_directs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je le vois"
+			],
+			"it": [
+				"lo vedo"
+			]
+		},
+		"l_it_pronoms_directs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je la connais"
+			],
+			"it": [
+				"la conosco"
+			]
+		},
+		"l_it_pronoms_directs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu me vois ?"
+			],
+			"it": [
+				"mi vedi ?"
+			]
+		},
+		"l_it_pronoms_directs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu nous invites ?"
+			],
+			"it": [
+				"ci inviti ?"
+			]
+		},
+		"l_it_pronoms_directs_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous vous écoutons"
+			],
+			"it": [
+				"vi ascoltiamo"
+			]
+		},
+		"l_it_pronoms_directs_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai vu l'homme"
+			],
+			"it": [
+				"l'ho visto"
+			]
+		},
+		"l_it_pronoms_directs_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai vu la femme"
+			],
+			"it": [
+				"l'ho vista"
+			]
+		},
+		"l_it_pronoms_directs_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai acheté les livres"
+			],
+			"it": [
+				"li ho comprati"
+			]
+		},
+		"l_it_pronoms_directs_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai pris les fleurs"
+			],
+			"it": [
+				"le ho prese"
+			]
+		}
+	}
+}

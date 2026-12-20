@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_verbes_prepositions",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les verbes et leurs prépositions — exercices",
+	"subtopics": [
+		{
+			"id": "lieu",
+			"title": "Lieu et personne",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je pense à toi » ?",
+					"choices": [
+						"penso a te",
+						"penso di te",
+						"penso su te"
+					],
+					"answer": 0,
+					"explanation": "pensare a : penso a te.",
+					"id": "l_it_verbes_prepositions_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je parle de travail = parlo ___ lavoro",
+					"translation": "je parle de travail = parlo di lavoro",
+					"answer": [
+						"di"
+					],
+					"explanation": "parlare di = parler de.",
+					"id": "l_it_verbes_prepositions_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je vais en Italie = vado ___ Italia",
+					"translation": "je vais en Italie = vado in Italia",
+					"answer": [
+						"in"
+					],
+					"explanation": "andare in + pays : vado in Italia.",
+					"id": "l_it_verbes_prepositions_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ça dépend de toi",
+					"answer": [
+						"dipende da te"
+					],
+					"explanation": "dipende da te = ça dépend de toi.",
+					"id": "l_it_verbes_prepositions_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "infinitif",
+			"title": "Verbes suivis d'un infinitif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je commence à étudier » ?",
+					"choices": [
+						"comincio a studiare",
+						"comincio di studiare",
+						"comincio studiare"
+					],
+					"answer": 0,
+					"explanation": "cominciare a + infinitif : comincio a studiare.",
+					"id": "l_it_verbes_prepositions_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je finis de travailler = finisco ___ lavorare",
+					"translation": "je finis de travailler = finisco di lavorare",
+					"answer": [
+						"di"
+					],
+					"explanation": "finire di + infinitif.",
+					"id": "l_it_verbes_prepositions_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'essaie de dormir = cerco ___ dormire",
+					"translation": "j'essaie de dormir = cerco di dormire",
+					"answer": [
+						"di"
+					],
+					"explanation": "cercare di + infinitif.",
+					"id": "l_it_verbes_prepositions_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : je décide de partir",
+					"answer": [
+						"decido di partire"
+					],
+					"explanation": "decido di partire = je décide de partir.",
+					"id": "l_it_verbes_prepositions_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "autres",
+			"title": "Autres constructions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je compte sur toi » ?",
+					"choices": [
+						"conto su di te",
+						"conto di te",
+						"conto a te"
+					],
+					"answer": 0,
+					"explanation": "contare su di te = compter sur toi.",
+					"id": "l_it_verbes_prepositions_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'essaie d'appeler = provo ___ chiamare",
+					"translation": "j'essaie d'appeler = provo a chiamare",
+					"answer": [
+						"a"
+					],
+					"explanation": "provare a + infinitif.",
+					"id": "l_it_verbes_prepositions_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'arrête de fumer = smetto ___ fumare",
+					"translation": "j'arrête de fumer = smetto di fumare",
+					"answer": [
+						"di"
+					],
+					"explanation": "smettere di + infinitif.",
+					"id": "l_it_verbes_prepositions_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : souviens-toi de m'appeler",
+					"answer": [
+						"ricordati di chiamarmi"
+					],
+					"explanation": "ricordati di chiamarmi = souviens-toi de m'appeler.",
+					"id": "l_it_verbes_prepositions_s03_ex04"
+				}
+			]
+		}
+	]
+}

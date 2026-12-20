@@ -1,0 +1,203 @@
+{
+	"schema": 2,
+	"id": "l_it_transports",
+	"name": {
+		"fr": "Les transports et se déplacer",
+		"it": "I trasporti e spostarsi"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_transports",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_transports_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à pied"
+			],
+			"it": [
+				"a piedi"
+			]
+		},
+		"l_it_transports_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en bus"
+			],
+			"it": [
+				"in autobus"
+			]
+		},
+		"l_it_transports_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en train"
+			],
+			"it": [
+				"in treno"
+			]
+		},
+		"l_it_transports_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en voiture"
+			],
+			"it": [
+				"in macchina"
+			]
+		},
+		"l_it_transports_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à vélo"
+			],
+			"it": [
+				"in bicicletta"
+			]
+		},
+		"l_it_transports_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en métro"
+			],
+			"it": [
+				"in metropolitana"
+			]
+		},
+		"l_it_transports_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en avion"
+			],
+			"it": [
+				"in aereo"
+			]
+		},
+		"l_it_transports_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"où est la gare ?"
+			],
+			"it": [
+				"dov'è la stazione?"
+			]
+		},
+		"l_it_transports_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"où est l'arrêt ?"
+			],
+			"it": [
+				"dov'è la fermata?"
+			]
+		},
+		"l_it_transports_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un billet, s'il vous plaît"
+			],
+			"it": [
+				"un biglietto, per favore"
+			]
+		},
+		"l_it_transports_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"combien de temps dure le trajet ?"
+			],
+			"it": [
+				"quanto dura il viaggio?"
+			]
+		},
+		"l_it_transports_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le train est en retard"
+			],
+			"it": [
+				"il treno è in ritardo"
+			]
+		},
+		"l_it_transports_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"voie cinq"
+			],
+			"it": [
+				"binario cinque"
+			]
+		},
+		"l_it_transports_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"allez tout droit"
+			],
+			"it": [
+				"vada dritto"
+			]
+		},
+		"l_it_transports_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tournez à droite"
+			],
+			"it": [
+				"giri a destra"
+			]
+		},
+		"l_it_transports_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tournez à gauche"
+			],
+			"it": [
+				"giri a sinistra"
+			]
+		},
+		"l_it_transports_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'aéroport est loin"
+			],
+			"it": [
+				"l'aeroporto è lontano"
+			]
+		}
+	}
+}

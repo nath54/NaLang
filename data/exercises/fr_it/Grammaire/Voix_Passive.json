@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_voix_passive",
+	"src": "fr",
+	"dst": "it",
+	"title": "La voix passive (voce passiva) — exercices",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Formation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la pizza est mangée par Marco » ?",
+					"choices": [
+						"la pizza è mangiata da Marco",
+						"la pizza è mangiato da Marco",
+						"la pizza mangia Marco"
+					],
+					"answer": 0,
+					"explanation": "La pizza est le sujet : è mangiata.",
+					"id": "l_it_voix_passive_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la maison sera vendue = la casa ___ venduta",
+					"translation": "la maison sera vendue = la casa sarà venduta",
+					"answer": [
+						"sarà"
+					],
+					"explanation": "futur simple de essere : sarà.",
+					"id": "l_it_voix_passive_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "les livres étaient lus = i libri ___ letti",
+					"translation": "les livres étaient lus = i libri erano letti",
+					"answer": [
+						"erano"
+					],
+					"explanation": "imparfait de essere : erano.",
+					"id": "l_it_voix_passive_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la lettre a été écrite par les garçons",
+					"answer": [
+						"la lettera è stata scritta dai ragazzi"
+					],
+					"explanation": "la lettera è stata scritta dai ragazzi = la lettre a été écrite par les garçons.",
+					"id": "l_it_voix_passive_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "accord",
+			"title": "Accord et agent",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle forme est correcte pour « les maisons seront construites » ?",
+					"choices": [
+						"le case saranno costruite",
+						"le case saranno costruito",
+						"le case sarà costruite"
+					],
+					"answer": 0,
+					"explanation": "Accord féminin pluriel : costruite.",
+					"id": "l_it_voix_passive_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la porte est ouverte par le professeur = la porta è aperta ___ professore",
+					"translation": "la porte est ouverte par le professeur = la porta è aperta dal professore",
+					"answer": [
+						"dal"
+					],
+					"explanation": "da + il = dal.",
+					"id": "l_it_voix_passive_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la décision a été prise = la decisione è stata ___",
+					"translation": "la décision a été prise = la decisione è stata presa",
+					"answer": [
+						"presa"
+					],
+					"explanation": "prendere → preso ; accord avec decisione : presa.",
+					"id": "l_it_voix_passive_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la voiture a été réparée",
+					"answer": [
+						"l'auto è stata riparata"
+					],
+					"explanation": "l'auto è stata riparata = la voiture a été réparée.",
+					"id": "l_it_voix_passive_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "si_passivante",
+			"title": "Le si passivante",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « ici on parle italien » ?",
+					"choices": [
+						"qui si parla italiano",
+						"qui si parlano italiano",
+						"qui parla italiano si"
+					],
+					"answer": 0,
+					"explanation": "si parla italiano = on parle italien.",
+					"id": "l_it_voix_passive_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "on vend des livres = si ___ libri",
+					"translation": "on vend des livres = si vendono libri",
+					"answer": [
+						"vendono"
+					],
+					"explanation": "Le sujet libri est pluriel : si vendono libri.",
+					"id": "l_it_voix_passive_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "on mange bien = si ___ bene",
+					"translation": "on mange bien = si mangia bene",
+					"answer": [
+						"mangia"
+					],
+					"explanation": "si mangia bene = on mange bien.",
+					"id": "l_it_voix_passive_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : le film est vu par tous",
+					"answer": [
+						"il film è visto da tutti"
+					],
+					"explanation": "il film è visto da tutti = le film est vu par tous.",
+					"id": "l_it_voix_passive_s03_ex04"
+				}
+			]
+		}
+	]
+}

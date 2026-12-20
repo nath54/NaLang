@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_plus_que_parfait",
+	"src": "fr",
+	"dst": "it",
+	"title": "Le plus-que-parfait (trapassato prossimo) — exercices",
+	"subtopics": [
+		{
+			"id": "avere",
+			"title": "Avec avere",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « j'avais mangé » ?",
+					"choices": [
+						"avevo mangiato",
+						"ho mangiato",
+						"avevo mangiavo"
+					],
+					"answer": 0,
+					"explanation": "avevo mangiato = j'avais mangé.",
+					"id": "l_it_plus_que_parfait_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tu avais fini = avevi ___",
+					"translation": "tu avais fini = avevi finito",
+					"answer": [
+						"finito"
+					],
+					"explanation": "avevi finito = tu avais fini.",
+					"id": "l_it_plus_que_parfait_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ils avaient fait = avevano ___",
+					"translation": "ils avaient fait = avevano fatto",
+					"answer": [
+						"fatto"
+					],
+					"explanation": "avevano fatto = ils avaient fait.",
+					"id": "l_it_plus_que_parfait_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : nous avions dit",
+					"answer": [
+						"avevamo detto"
+					],
+					"explanation": "avevamo detto = nous avions dit.",
+					"id": "l_it_plus_que_parfait_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "essere",
+			"title": "Avec essere",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle forme signifie « elle était partie » ?",
+					"choices": [
+						"era partita",
+						"era partito",
+						"aveva partita"
+					],
+					"answer": 0,
+					"explanation": "era partita : accord féminin singulier.",
+					"id": "l_it_plus_que_parfait_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'étais allé = ___ andato",
+					"translation": "j'étais allé = ero andato",
+					"answer": [
+						"ero"
+					],
+					"explanation": "essere à l'imparfait : ero andato.",
+					"id": "l_it_plus_que_parfait_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "nous étions arrivés = eravamo ___",
+					"translation": "nous étions arrivés = eravamo arrivati",
+					"answer": [
+						"arrivati"
+					],
+					"explanation": "eravamo arrivati : accord masculin pluriel.",
+					"id": "l_it_plus_que_parfait_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ils étaient restés",
+					"answer": [
+						"erano rimasti"
+					],
+					"explanation": "erano rimasti = ils étaient restés.",
+					"id": "l_it_plus_que_parfait_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Emploi",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « ils avaient déjà mangé » ?",
+					"choices": [
+						"avevano già mangiato",
+						"hanno già mangiato",
+						"avevano già mangiavano"
+					],
+					"answer": 0,
+					"explanation": "avevano già mangiato = ils avaient déjà mangé.",
+					"id": "l_it_plus_que_parfait_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je n'avais pas vu le film = non ___ visto il film",
+					"translation": "je n'avais pas vu le film = non avevo visto il film",
+					"answer": [
+						"avevo"
+					],
+					"explanation": "non avevo visto = je n'avais pas vu.",
+					"id": "l_it_plus_que_parfait_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "nous avions déjà fini = avevamo già ___",
+					"translation": "nous avions déjà fini = avevamo già finito",
+					"answer": [
+						"finito"
+					],
+					"explanation": "avevamo già finito = nous avions déjà fini.",
+					"id": "l_it_plus_que_parfait_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : quand je suis arrivé, ils avaient déjà mangé",
+					"answer": [
+						"quando sono arrivato, avevano già mangiato"
+					],
+					"explanation": "quando sono arrivato, avevano già mangiato.",
+					"id": "l_it_plus_que_parfait_s03_ex04"
+				}
+			]
+		}
+	]
+}

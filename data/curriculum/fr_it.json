@@ -134,6 +134,408 @@
 					"sheet": "lesson_fr_it_l_it_passe_compose.json"
 				}
 			]
+		},
+		{
+			"id": "u2_pronoms",
+			"title": "Pronoms — compléments et relatifs",
+			"description": "Pronoms compléments directs et indirects, pronoms combinés, verbes pronominaux, ci et ne, pronoms relatifs.",
+			"lessons": [
+				{
+					"id": "l_it_pronoms_directs",
+					"title": "Les pronoms compléments directs",
+					"course": "Grammaire/Pronoms_Directs.txt",
+					"exercises": "Grammaire/Pronoms_Directs.json",
+					"prerequisites": [
+						"l_it_passe_compose"
+					],
+					"sheet": "lesson_fr_it_l_it_pronoms_directs.json"
+				},
+				{
+					"id": "l_it_pronoms_indirects",
+					"title": "Les pronoms compléments indirects",
+					"course": "Grammaire/Pronoms_Indirects.txt",
+					"exercises": "Grammaire/Pronoms_Indirects.json",
+					"prerequisites": [
+						"l_it_pronoms_directs"
+					],
+					"sheet": "lesson_fr_it_l_it_pronoms_indirects.json"
+				},
+				{
+					"id": "l_it_pronoms_combines",
+					"title": "Les pronoms combinés",
+					"course": "Grammaire/Pronoms_Combines.txt",
+					"exercises": "Grammaire/Pronoms_Combines.json",
+					"prerequisites": [
+						"l_it_pronoms_indirects"
+					],
+					"sheet": "lesson_fr_it_l_it_pronoms_combines.json"
+				},
+				{
+					"id": "l_it_verbes_reflechis",
+					"title": "Les verbes pronominaux",
+					"course": "Conjugaison/Verbes_Reflechis.txt",
+					"exercises": "Conjugaison/Verbes_Reflechis.json",
+					"prerequisites": [
+						"l_it_pronoms_combines"
+					],
+					"sheet": "lesson_fr_it_l_it_verbes_reflechis.json"
+				},
+				{
+					"id": "l_it_ci_ne",
+					"title": "Les pronoms ci et ne",
+					"course": "Grammaire/Pronoms_Ci_Ne.txt",
+					"exercises": "Grammaire/Pronoms_Ci_Ne.json",
+					"prerequisites": [
+						"l_it_verbes_reflechis"
+					],
+					"sheet": "lesson_fr_it_l_it_ci_ne.json"
+				},
+				{
+					"id": "l_it_pronoms_relatifs",
+					"title": "Les pronoms relatifs",
+					"course": "Grammaire/Pronoms_Relatifs.txt",
+					"exercises": "Grammaire/Pronoms_Relatifs.json",
+					"prerequisites": [
+						"l_it_ci_ne"
+					],
+					"sheet": "lesson_fr_it_l_it_pronoms_relatifs.json"
+				}
+			]
+		},
+		{
+			"id": "u3_temps",
+			"title": "Temps — imparfait, futur et conditionnel",
+			"description": "Imparfait, plus-que-parfait, futur simple, futur antérieur, conditionnel présent et conditionnel passé.",
+			"lessons": [
+				{
+					"id": "l_it_imparfait",
+					"title": "L'imparfait (imperfetto)",
+					"course": "Conjugaison/Imparfait.txt",
+					"exercises": "Conjugaison/Imparfait.json",
+					"prerequisites": [
+						"l_it_pronoms_relatifs"
+					],
+					"sheet": "lesson_fr_it_l_it_imparfait.json"
+				},
+				{
+					"id": "l_it_plus_que_parfait",
+					"title": "Le plus-que-parfait (trapassato prossimo)",
+					"course": "Conjugaison/Plus_Que_Parfait.txt",
+					"exercises": "Conjugaison/Plus_Que_Parfait.json",
+					"prerequisites": [
+						"l_it_imparfait"
+					],
+					"sheet": "lesson_fr_it_l_it_plus_que_parfait.json"
+				},
+				{
+					"id": "l_it_futur_simple",
+					"title": "Le futur simple (futuro semplice)",
+					"course": "Conjugaison/Futur_Simple.txt",
+					"exercises": "Conjugaison/Futur_Simple.json",
+					"prerequisites": [
+						"l_it_plus_que_parfait"
+					],
+					"sheet": "lesson_fr_it_l_it_futur_simple.json"
+				},
+				{
+					"id": "l_it_futur_anterieur",
+					"title": "Le futur antérieur (futuro anteriore)",
+					"course": "Conjugaison/Futur_Anterieur.txt",
+					"exercises": "Conjugaison/Futur_Anterieur.json",
+					"prerequisites": [
+						"l_it_futur_simple"
+					],
+					"sheet": "lesson_fr_it_l_it_futur_anterieur.json"
+				},
+				{
+					"id": "l_it_conditionnel_present",
+					"title": "Le conditionnel présent (condizionale presente)",
+					"course": "Conjugaison/Conditionnel_Present.txt",
+					"exercises": "Conjugaison/Conditionnel_Present.json",
+					"prerequisites": [
+						"l_it_futur_anterieur"
+					],
+					"sheet": "lesson_fr_it_l_it_conditionnel_present.json"
+				},
+				{
+					"id": "l_it_conditionnel_passe",
+					"title": "Le conditionnel passé (condizionale passato)",
+					"course": "Conjugaison/Conditionnel_Passe.txt",
+					"exercises": "Conjugaison/Conditionnel_Passe.json",
+					"prerequisites": [
+						"l_it_conditionnel_present"
+					],
+					"sheet": "lesson_fr_it_l_it_conditionnel_passe.json"
+				}
+			]
+		},
+		{
+			"id": "u4_modes",
+			"title": "Modes et formes verbales",
+			"description": "Subjonctif présent, passé et imparfait, impératif, gérondif et voix passive.",
+			"lessons": [
+				{
+					"id": "l_it_subjonctif_present",
+					"title": "Le subjonctif présent (congiuntivo presente)",
+					"course": "Conjugaison/Subjonctif_Present.txt",
+					"exercises": "Conjugaison/Subjonctif_Present.json",
+					"prerequisites": [
+						"l_it_conditionnel_passe"
+					],
+					"sheet": "lesson_fr_it_l_it_subjonctif_present.json"
+				},
+				{
+					"id": "l_it_subjonctif_passe",
+					"title": "Le subjonctif passé (congiuntivo passato)",
+					"course": "Conjugaison/Subjonctif_Passe.txt",
+					"exercises": "Conjugaison/Subjonctif_Passe.json",
+					"prerequisites": [
+						"l_it_subjonctif_present"
+					],
+					"sheet": "lesson_fr_it_l_it_subjonctif_passe.json"
+				},
+				{
+					"id": "l_it_subjonctif_imparfait",
+					"title": "Le subjonctif imparfait (congiuntivo imperfetto)",
+					"course": "Conjugaison/Subjonctif_Imparfait.txt",
+					"exercises": "Conjugaison/Subjonctif_Imparfait.json",
+					"prerequisites": [
+						"l_it_subjonctif_passe"
+					],
+					"sheet": "lesson_fr_it_l_it_subjonctif_imparfait.json"
+				},
+				{
+					"id": "l_it_imperatif",
+					"title": "L'impératif (imperativo)",
+					"course": "Conjugaison/Imperatif.txt",
+					"exercises": "Conjugaison/Imperatif.json",
+					"prerequisites": [
+						"l_it_subjonctif_imparfait"
+					],
+					"sheet": "lesson_fr_it_l_it_imperatif.json"
+				},
+				{
+					"id": "l_it_gerondif",
+					"title": "Le gérondif (gerundio)",
+					"course": "Conjugaison/Gerondif.txt",
+					"exercises": "Conjugaison/Gerondif.json",
+					"prerequisites": [
+						"l_it_imperatif"
+					],
+					"sheet": "lesson_fr_it_l_it_gerondif.json"
+				},
+				{
+					"id": "l_it_voix_passive",
+					"title": "La voix passive (voce passiva)",
+					"course": "Grammaire/Voix_Passive.txt",
+					"exercises": "Grammaire/Voix_Passive.json",
+					"prerequisites": [
+						"l_it_gerondif"
+					],
+					"sheet": "lesson_fr_it_l_it_voix_passive.json"
+				}
+			]
+		},
+		{
+			"id": "u5_grammaire_avancee",
+			"title": "Grammaire avancée",
+			"description": "Comparatifs et superlatifs, adverbes, négation, discours indirect, période hypothétique et verbes avec préposition.",
+			"lessons": [
+				{
+					"id": "l_it_comparatifs_superlatifs",
+					"title": "Comparatifs et superlatifs",
+					"course": "Grammaire/Comparatifs_Superlatifs.txt",
+					"exercises": "Grammaire/Comparatifs_Superlatifs.json",
+					"prerequisites": [
+						"l_it_voix_passive"
+					],
+					"sheet": "lesson_fr_it_l_it_comparatifs_superlatifs.json"
+				},
+				{
+					"id": "l_it_adverbes",
+					"title": "Les adverbes",
+					"course": "Grammaire/Adverbes.txt",
+					"exercises": "Grammaire/Adverbes.json",
+					"prerequisites": [
+						"l_it_comparatifs_superlatifs"
+					],
+					"sheet": "lesson_fr_it_l_it_adverbes.json"
+				},
+				{
+					"id": "l_it_negation",
+					"title": "La négation",
+					"course": "Grammaire/Negation.txt",
+					"exercises": "Grammaire/Negation.json",
+					"prerequisites": [
+						"l_it_adverbes"
+					],
+					"sheet": "lesson_fr_it_l_it_negation.json"
+				},
+				{
+					"id": "l_it_discours_indirect",
+					"title": "Le discours indirect (discorso indiretto)",
+					"course": "Grammaire/Discours_Indirect.txt",
+					"exercises": "Grammaire/Discours_Indirect.json",
+					"prerequisites": [
+						"l_it_negation"
+					],
+					"sheet": "lesson_fr_it_l_it_discours_indirect.json"
+				},
+				{
+					"id": "l_it_periode_hypothetique",
+					"title": "La période hypothétique (periodo ipotetico)",
+					"course": "Grammaire/Periode_Hypothetique.txt",
+					"exercises": "Grammaire/Periode_Hypothetique.json",
+					"prerequisites": [
+						"l_it_discours_indirect"
+					],
+					"sheet": "lesson_fr_it_l_it_periode_hypothetique.json"
+				},
+				{
+					"id": "l_it_verbes_prepositions",
+					"title": "Les verbes et leurs prépositions",
+					"course": "Grammaire/Verbes_Prepositions.txt",
+					"exercises": "Grammaire/Verbes_Prepositions.json",
+					"prerequisites": [
+						"l_it_periode_hypothetique"
+					],
+					"sheet": "lesson_fr_it_l_it_verbes_prepositions.json"
+				}
+			]
+		},
+		{
+			"id": "u6_vie_quotidienne",
+			"title": "Vie quotidienne",
+			"description": "Heure et date, météo, achats, restaurant, transports et loisirs.",
+			"lessons": [
+				{
+					"id": "l_it_heure_date",
+					"title": "L'heure et la date",
+					"course": "Vocabulaire/Heure_et_Date.txt",
+					"exercises": "Vocabulaire/Heure_et_Date.json",
+					"prerequisites": [
+						"l_it_verbes_prepositions"
+					],
+					"sheet": "lesson_fr_it_l_it_heure_date.json"
+				},
+				{
+					"id": "l_it_meteo",
+					"title": "La météo",
+					"course": "Vocabulaire/Meteo.txt",
+					"exercises": "Vocabulaire/Meteo.json",
+					"prerequisites": [
+						"l_it_heure_date"
+					],
+					"sheet": "lesson_fr_it_l_it_meteo.json"
+				},
+				{
+					"id": "l_it_achats",
+					"title": "Les achats",
+					"course": "Vocabulaire/Achats.txt",
+					"exercises": "Vocabulaire/Achats.json",
+					"prerequisites": [
+						"l_it_meteo"
+					],
+					"sheet": "lesson_fr_it_l_it_achats.json"
+				},
+				{
+					"id": "l_it_restaurant",
+					"title": "Au restaurant",
+					"course": "Vocabulaire/Restaurant.txt",
+					"exercises": "Vocabulaire/Restaurant.json",
+					"prerequisites": [
+						"l_it_achats"
+					],
+					"sheet": "lesson_fr_it_l_it_restaurant.json"
+				},
+				{
+					"id": "l_it_transports",
+					"title": "Les transports et se déplacer",
+					"course": "Vocabulaire/Transports.txt",
+					"exercises": "Vocabulaire/Transports.json",
+					"prerequisites": [
+						"l_it_restaurant"
+					],
+					"sheet": "lesson_fr_it_l_it_transports.json"
+				},
+				{
+					"id": "l_it_loisirs",
+					"title": "Les loisirs et les activités",
+					"course": "Vocabulaire/Loisirs.txt",
+					"exercises": "Vocabulaire/Loisirs.json",
+					"prerequisites": [
+						"l_it_transports"
+					],
+					"sheet": "lesson_fr_it_l_it_loisirs.json"
+				}
+			]
+		},
+		{
+			"id": "u7_prononciation_culture",
+			"title": "Prononciation, expressions et culture",
+			"description": "Accent et orthographe, consonnes et sons, faux amis, expressions idiomatiques, registres et culture italienne.",
+			"lessons": [
+				{
+					"id": "l_it_accent_tonique",
+					"title": "Accent tonique et orthographe",
+					"course": "Prononciation/Accent_et_Orthographe.txt",
+					"exercises": "Prononciation/Accent_et_Orthographe.json",
+					"prerequisites": [
+						"l_it_loisirs"
+					],
+					"sheet": "lesson_fr_it_l_it_accent_tonique.json"
+				},
+				{
+					"id": "l_it_consonnes_sons",
+					"title": "Consonnes doubles et sons difficiles",
+					"course": "Prononciation/Consonnes_et_Sons.txt",
+					"exercises": "Prononciation/Consonnes_et_Sons.json",
+					"prerequisites": [
+						"l_it_accent_tonique"
+					],
+					"sheet": "lesson_fr_it_l_it_consonnes_sons.json"
+				},
+				{
+					"id": "l_it_faux_amis",
+					"title": "Les faux amis",
+					"course": "Vocabulaire/Faux_Amis.txt",
+					"exercises": "Vocabulaire/Faux_Amis.json",
+					"prerequisites": [
+						"l_it_consonnes_sons"
+					],
+					"sheet": "lesson_fr_it_l_it_faux_amis.json"
+				},
+				{
+					"id": "l_it_expressions_idiomatiques",
+					"title": "Les expressions idiomatiques",
+					"course": "Vocabulaire/Expressions_Idiomatiques.txt",
+					"exercises": "Vocabulaire/Expressions_Idiomatiques.json",
+					"prerequisites": [
+						"l_it_faux_amis"
+					],
+					"sheet": "lesson_fr_it_l_it_expressions_idiomatiques.json"
+				},
+				{
+					"id": "l_it_registres",
+					"title": "Registres de langue et politesse",
+					"course": "Vocabulaire/Registres_de_Langue.txt",
+					"exercises": "Vocabulaire/Registres_de_Langue.json",
+					"prerequisites": [
+						"l_it_expressions_idiomatiques"
+					],
+					"sheet": "lesson_fr_it_l_it_registres.json"
+				},
+				{
+					"id": "l_it_culture_geographie",
+					"title": "Culture et géographie de l'Italie",
+					"course": "Culture/Geographie_et_Culture.txt",
+					"exercises": "Culture/Geographie_et_Culture.json",
+					"prerequisites": [
+						"l_it_registres"
+					],
+					"sheet": "lesson_fr_it_l_it_culture_geographie.json"
+				}
+			]
 		}
 	]
 }

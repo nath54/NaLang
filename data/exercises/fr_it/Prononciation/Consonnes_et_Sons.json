@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_consonnes_sons",
+	"src": "fr",
+	"dst": "it",
+	"title": "Consonnes doubles et sons difficiles — exercices",
+	"subtopics": [
+		{
+			"id": "doubles",
+			"title": "Consonnes doubles",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « balle » ?",
+					"choices": [
+						"palla",
+						"pala",
+						"palla?"
+					],
+					"answer": 0,
+					"explanation": "Palla = balle ; pala = pelle.",
+					"id": "l_it_consonnes_sons_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "maison = ___",
+					"translation": "maison = casa",
+					"answer": [
+						"casa"
+					],
+					"explanation": "Casa = maison ; cassa = caisse.",
+					"id": "l_it_consonnes_sons_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "sommeil = ___",
+					"translation": "sommeil = sonno",
+					"answer": [
+						"sonno"
+					],
+					"explanation": "Sonno = sommeil ; sono = je suis.",
+					"id": "l_it_consonnes_sons_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : char",
+					"answer": [
+						"carro"
+					],
+					"explanation": "Carro = char ; caro = cher.",
+					"id": "l_it_consonnes_sons_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "c_g",
+			"title": "Sons de c et g",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « chien » ?",
+					"choices": [
+						"cane",
+						"cena",
+						"gatto"
+					],
+					"answer": 0,
+					"explanation": "Cane = chien, avec c dur.",
+					"id": "l_it_consonnes_sons_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "dîner = ___",
+					"translation": "dîner = cena",
+					"answer": [
+						"cena"
+					],
+					"explanation": "Cena = dîner, avec c doux.",
+					"id": "l_it_consonnes_sons_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "chat = ___",
+					"translation": "chat = gatto",
+					"answer": [
+						"gatto"
+					],
+					"explanation": "Gatto = chat, avec g dur.",
+					"id": "l_it_consonnes_sons_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : glace",
+					"answer": [
+						"gelato"
+					],
+					"explanation": "Gelato = glace, avec g doux.",
+					"id": "l_it_consonnes_sons_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "autres_sons",
+			"title": "Autres sons",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « famille » ?",
+					"choices": [
+						"famiglia",
+						"famillia",
+						"famiglia?"
+					],
+					"answer": 0,
+					"explanation": "Famiglia = famille, avec gli.",
+					"id": "l_it_consonnes_sons_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "salle de bain = ___",
+					"translation": "salle de bain = bagno",
+					"answer": [
+						"bagno"
+					],
+					"explanation": "Bagno = salle de bain, avec gn.",
+					"id": "l_it_consonnes_sons_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "poisson = ___",
+					"translation": "poisson = pesce",
+					"answer": [
+						"pesce"
+					],
+					"explanation": "Pesce = poisson, avec sc doux.",
+					"id": "l_it_consonnes_sons_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : pizza",
+					"answer": [
+						"pizza"
+					],
+					"explanation": "Pizza = pizza.",
+					"id": "l_it_consonnes_sons_s03_ex04"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_conditionnel_passe",
+	"src": "fr",
+	"dst": "it",
+	"title": "Le conditionnel passé (condizionale passato) — exercices",
+	"subtopics": [
+		{
+			"id": "avere",
+			"title": "Avec avere",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « j'aurais mangé » ?",
+					"choices": [
+						"avrei mangiato",
+						"avrò mangiato",
+						"avevo mangiato"
+					],
+					"answer": 0,
+					"explanation": "avrei mangiato = j'aurais mangé.",
+					"id": "l_it_conditionnel_passe_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tu aurais fini = avresti ___",
+					"translation": "tu aurais fini = avresti finito",
+					"answer": [
+						"finito"
+					],
+					"explanation": "avresti finito = tu aurais fini.",
+					"id": "l_it_conditionnel_passe_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ils auraient fait = avrebbero ___",
+					"translation": "ils auraient fait = avrebbero fatto",
+					"answer": [
+						"fatto"
+					],
+					"explanation": "avrebbero fatto = ils auraient fait.",
+					"id": "l_it_conditionnel_passe_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : nous aurions dit",
+					"answer": [
+						"avremmo detto"
+					],
+					"explanation": "avremmo detto = nous aurions dit.",
+					"id": "l_it_conditionnel_passe_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "essere",
+			"title": "Avec essere",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle forme signifie « elle serait partie » ?",
+					"choices": [
+						"sarebbe partita",
+						"sarebbe partito",
+						"avrebbe partita"
+					],
+					"answer": 0,
+					"explanation": "sarebbe partita : accord féminin singulier.",
+					"id": "l_it_conditionnel_passe_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je serais allé = ___ andato",
+					"translation": "je serais allé = sarei andato",
+					"answer": [
+						"sarei"
+					],
+					"explanation": "sarei andato = je serais allé.",
+					"id": "l_it_conditionnel_passe_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "nous serions arrivés = saremmo ___",
+					"translation": "nous serions arrivés = saremmo arrivati",
+					"answer": [
+						"arrivati"
+					],
+					"explanation": "saremmo arrivati = nous serions arrivés.",
+					"id": "l_it_conditionnel_passe_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ils seraient restés",
+					"answer": [
+						"sarebbero rimasti"
+					],
+					"explanation": "sarebbero rimasti = ils seraient restés.",
+					"id": "l_it_conditionnel_passe_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Emploi",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « j'aurais voulu venir » ?",
+					"choices": [
+						"avrei voluto venire",
+						"voglio venire",
+						"avrò voluto venire"
+					],
+					"answer": 0,
+					"explanation": "avrei voluto venire = j'aurais voulu venir.",
+					"id": "l_it_conditionnel_passe_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il aurait dû étudier = avrebbe ___ studiare",
+					"translation": "il aurait dû étudier = avrebbe dovuto studiare",
+					"answer": [
+						"dovuto"
+					],
+					"explanation": "avrebbe dovuto studiare = il aurait dû étudier.",
+					"id": "l_it_conditionnel_passe_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je n'aurais pas dit ça = non ___ detto questo",
+					"translation": "je n'aurais pas dit ça = non avrei detto questo",
+					"answer": [
+						"avrei"
+					],
+					"explanation": "non avrei detto questo = je n'aurais pas dit ça.",
+					"id": "l_it_conditionnel_passe_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : nous serions partis plus tôt",
+					"answer": [
+						"saremmo partiti prima"
+					],
+					"explanation": "saremmo partiti prima = nous serions partis plus tôt.",
+					"id": "l_it_conditionnel_passe_s03_ex04"
+				}
+			]
+		}
+	]
+}

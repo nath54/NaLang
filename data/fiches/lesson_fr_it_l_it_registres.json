@@ -1,0 +1,214 @@
+{
+	"schema": 2,
+	"id": "l_it_registres",
+	"name": {
+		"fr": "Registres de langue et politesse",
+		"it": "Registri di lingua e cortesia"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_registres",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_registres_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonjour (formel, le matin)"
+			],
+			"it": [
+				"buongiorno"
+			]
+		},
+		"l_it_registres_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonsoir"
+			],
+			"it": [
+				"buonasera"
+			]
+		},
+		"l_it_registres_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"salut (familier)"
+			],
+			"it": [
+				"ciao"
+			]
+		},
+		"l_it_registres_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonne nuit"
+			],
+			"it": [
+				"buonanotte"
+			]
+		},
+		"l_it_registres_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonjour (neutre)"
+			],
+			"it": [
+				"salve"
+			]
+		},
+		"l_it_registres_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"au revoir"
+			],
+			"it": [
+				"arrivederci"
+			]
+		},
+		"l_it_registres_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à bientôt"
+			],
+			"it": [
+				"a presto"
+			]
+		},
+		"l_it_registres_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment allez-vous ?"
+			],
+			"it": [
+				"come sta?"
+			]
+		},
+		"l_it_registres_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment vas-tu ?"
+			],
+			"it": [
+				"come stai?"
+			]
+		},
+		"l_it_registres_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"excusez-moi"
+			],
+			"it": [
+				"mi scusi"
+			]
+		},
+		"l_it_registres_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"excuse-moi"
+			],
+			"it": [
+				"scusa"
+			]
+		},
+		"l_it_registres_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je vous remercie"
+			],
+			"it": [
+				"la ringrazio"
+			]
+		},
+		"l_it_registres_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"merci"
+			],
+			"it": [
+				"grazie"
+			]
+		},
+		"l_it_registres_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pourriez-vous... ?"
+			],
+			"it": [
+				"potrebbe...?"
+			]
+		},
+		"l_it_registres_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"peux-tu... ?"
+			],
+			"it": [
+				"puoi...?"
+			]
+		},
+		"l_it_registres_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que désirez-vous ?"
+			],
+			"it": [
+				"cosa desidera?"
+			]
+		},
+		"l_it_registres_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"enchanté de vous connaître"
+			],
+			"it": [
+				"piacere di conoscerla"
+			]
+		},
+		"l_it_registres_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je vous présente..."
+			],
+			"it": [
+				"le presento..."
+			]
+		}
+	}
+}

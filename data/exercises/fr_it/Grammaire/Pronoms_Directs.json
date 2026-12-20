@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_pronoms_directs",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les pronoms compléments directs — exercices",
+	"subtopics": [
+		{
+			"id": "formes",
+			"title": "Formes",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel pronom remplace « me » comme complément direct ?",
+					"choices": [
+						"mi",
+						"ti",
+						"ci"
+					],
+					"answer": 0,
+					"explanation": "mi = me, complément direct.",
+					"id": "l_it_pronoms_directs_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je le vois = ___ vedo",
+					"translation": "je le vois = lo vedo",
+					"answer": [
+						"lo"
+					],
+					"explanation": "lo remplace un nom masculin singulier.",
+					"id": "l_it_pronoms_directs_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tu nous invites = ci ___",
+					"translation": "tu nous invites = ci inviti",
+					"answer": [
+						"inviti"
+					],
+					"explanation": "ci inviti = tu nous invites.",
+					"id": "l_it_pronoms_directs_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : je la connais",
+					"answer": [
+						"la conosco"
+					],
+					"explanation": "la conosco = je la connais.",
+					"id": "l_it_pronoms_directs_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "placement",
+			"title": "Placement et élision",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Où se place le pronom dans « nous vous écoutons » ?",
+					"choices": [
+						"Avant le verbe : vi ascoltiamo",
+						"Après le verbe : ascoltiamo vi",
+						"Sans pronom"
+					],
+					"answer": 0,
+					"explanation": "Le pronom précède le verbe.",
+					"id": "l_it_pronoms_directs_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "nous vous écoutons = ___ ascoltiamo",
+					"translation": "nous vous écoutons = vi ascoltiamo",
+					"answer": [
+						"vi"
+					],
+					"explanation": "vi ascoltiamo = nous vous écoutons.",
+					"id": "l_it_pronoms_directs_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'ai vu l'homme = ___ visto",
+					"translation": "j'ai vu l'homme = l'ho visto",
+					"answer": [
+						"l'ho"
+					],
+					"explanation": "lo s'élide devant ho.",
+					"id": "l_it_pronoms_directs_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : je les prends (les fleurs)",
+					"answer": [
+						"le prendo"
+					],
+					"explanation": "le prendo = je les prends (fleurs).",
+					"id": "l_it_pronoms_directs_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "passe",
+			"title": "Au passé composé",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle forme est correcte pour « je les ai achetés » (les livres) ?",
+					"choices": [
+						"li ho comprati",
+						"li ho comprato",
+						"le ho comprati"
+					],
+					"answer": 0,
+					"explanation": "Accord masculin pluriel avec li.",
+					"id": "l_it_pronoms_directs_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je l'ai vue (elle) = ___ vista",
+					"translation": "je l'ai vue (elle) = l'ho vista",
+					"answer": [
+						"l'ho"
+					],
+					"explanation": "l'ho vista : lo/la s'élide et le participe s'accorde.",
+					"id": "l_it_pronoms_directs_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je les ai prises (les fleurs) = ___ prese",
+					"translation": "je les ai prises (les fleurs) = le ho prese",
+					"answer": [
+						"le ho"
+					],
+					"explanation": "Accord féminin pluriel avec le.",
+					"id": "l_it_pronoms_directs_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : j'ai vu la femme",
+					"answer": [
+						"l'ho vista"
+					],
+					"explanation": "l'ho vista = j'ai vu la femme.",
+					"id": "l_it_pronoms_directs_s03_ex04"
+				}
+			]
+		}
+	]
+}

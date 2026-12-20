@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_imparfait",
+	"src": "fr",
+	"dst": "it",
+	"title": "L'imparfait (imperfetto) — exercices",
+	"subtopics": [
+		{
+			"id": "are",
+			"title": "Verbes en -are",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je parlais » ?",
+					"choices": [
+						"parlavo",
+						"parlavi",
+						"parlava"
+					],
+					"answer": 0,
+					"explanation": "parlare : io parlavo.",
+					"id": "l_it_imparfait_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tu parlais = tu ___",
+					"translation": "tu parlais = tu parlavi",
+					"answer": [
+						"parlavi"
+					],
+					"explanation": "tu parlavi = tu parlais.",
+					"id": "l_it_imparfait_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "nous parlions = noi ___",
+					"translation": "nous parlions = noi parlavamo",
+					"answer": [
+						"parlavamo"
+					],
+					"explanation": "noi parlavamo = nous parlions.",
+					"id": "l_it_imparfait_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ils parlaient",
+					"answer": [
+						"loro parlavano"
+					],
+					"explanation": "loro parlavano = ils parlaient.",
+					"id": "l_it_imparfait_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "ere_ire",
+			"title": "Verbes en -ere et -ire",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je vendais » ?",
+					"choices": [
+						"vendevo",
+						"vendeva",
+						"vendivo"
+					],
+					"answer": 0,
+					"explanation": "vendere : io vendevo.",
+					"id": "l_it_imparfait_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je dormais = io ___",
+					"translation": "je dormais = io dormivo",
+					"answer": [
+						"dormivo"
+					],
+					"explanation": "dormire : io dormivo.",
+					"id": "l_it_imparfait_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "vous vendiez = voi ___",
+					"translation": "vous vendiez = voi vendevate",
+					"answer": [
+						"vendevate"
+					],
+					"explanation": "voi vendevate = vous vendiez.",
+					"id": "l_it_imparfait_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ils dormaient",
+					"answer": [
+						"loro dormivano"
+					],
+					"explanation": "loro dormivano = ils dormaient.",
+					"id": "l_it_imparfait_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Verbes irréguliers et emploi",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « j'étais » ?",
+					"choices": [
+						"ero",
+						"avevo",
+						"facevo"
+					],
+					"answer": 0,
+					"explanation": "essere : io ero.",
+					"id": "l_it_imparfait_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'avais = io ___",
+					"translation": "j'avais = io avevo",
+					"answer": [
+						"avevo"
+					],
+					"explanation": "avere : io avevo.",
+					"id": "l_it_imparfait_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il pleuvait = ___",
+					"translation": "il pleuvait = pioveva",
+					"answer": [
+						"pioveva"
+					],
+					"explanation": "piovere : pioveva.",
+					"id": "l_it_imparfait_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : quand j'étais enfant",
+					"answer": [
+						"quando ero bambino"
+					],
+					"explanation": "quando ero bambino = quand j'étais enfant.",
+					"id": "l_it_imparfait_s03_ex04"
+				}
+			]
+		}
+	]
+}

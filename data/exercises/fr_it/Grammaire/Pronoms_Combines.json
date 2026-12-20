@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_pronoms_combines",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les pronoms combinés — exercices",
+	"subtopics": [
+		{
+			"id": "combinaisons",
+			"title": "Combinaisons",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle est la forme combinée de « à moi + le » ?",
+					"choices": [
+						"me lo",
+						"mi lo",
+						"lo me"
+					],
+					"answer": 0,
+					"explanation": "mi devient me devant lo.",
+					"id": "l_it_pronoms_combines_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je te l'explique (la règle) = te ___ spiego",
+					"translation": "je te l'explique (la règle) = te la spiego",
+					"answer": [
+						"la"
+					],
+					"explanation": "te la spiego = je te l'explique.",
+					"id": "l_it_pronoms_combines_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tu me le donnes = me ___ dai",
+					"translation": "tu me le donnes = me lo dai",
+					"answer": [
+						"lo"
+					],
+					"explanation": "me lo dai = tu me le donnes.",
+					"id": "l_it_pronoms_combines_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : je le lui dis",
+					"answer": [
+						"glielo dico"
+					],
+					"explanation": "glielo dico = je le lui dis.",
+					"id": "l_it_pronoms_combines_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "glielo",
+			"title": "Formes en gliel-",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle forme signifie « je la lui envoie » ?",
+					"choices": [
+						"gliela mando",
+						"glielo mando",
+						"le la mando"
+					],
+					"answer": 0,
+					"explanation": "gliela mando = je la lui envoie.",
+					"id": "l_it_pronoms_combines_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je les lui porte (les livres) = glieli ___",
+					"translation": "je les lui porte (les livres) = glieli porto",
+					"answer": [
+						"porto"
+					],
+					"explanation": "glieli porto = je les lui porte.",
+					"id": "l_it_pronoms_combines_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je les lui achète (les fleurs) = ___ compro",
+					"translation": "je les lui achète (les fleurs) = gliele compro",
+					"answer": [
+						"gliele"
+					],
+					"explanation": "gliele compro = je les lui achète.",
+					"id": "l_it_pronoms_combines_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : je le lui ai dit",
+					"answer": [
+						"gliel'ho detto"
+					],
+					"explanation": "gliel'ho detto = je le lui ai dit.",
+					"id": "l_it_pronoms_combines_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "pronominal",
+			"title": "Avec un verbe pronominal",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « il se lave les mains » ?",
+					"choices": [
+						"se le lava",
+						"si le lava",
+						"le se lava"
+					],
+					"answer": 0,
+					"explanation": "se le lava : se + le.",
+					"id": "l_it_pronoms_combines_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il se les lave (les mains) = ___ le lava",
+					"translation": "il se les lave (les mains) = se le lava",
+					"answer": [
+						"se"
+					],
+					"explanation": "se le lava = il se les lave.",
+					"id": "l_it_pronoms_combines_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "nous vous les envoyons = ve ___ mandiamo",
+					"translation": "nous vous les envoyons = ve li mandiamo",
+					"answer": [
+						"li"
+					],
+					"explanation": "ve li mandiamo = nous vous les envoyons.",
+					"id": "l_it_pronoms_combines_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : il nous les envoie (les livres)",
+					"answer": [
+						"ce li manda"
+					],
+					"explanation": "ce li manda = il nous les envoie.",
+					"id": "l_it_pronoms_combines_s03_ex04"
+				}
+			]
+		}
+	]
+}

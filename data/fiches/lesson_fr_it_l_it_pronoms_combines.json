@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_it_pronoms_combines",
+	"name": {
+		"fr": "Les pronoms combinés",
+		"it": "I pronomi combinati"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_pronoms_combines",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_pronoms_combines_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à moi + le"
+			],
+			"it": [
+				"me lo"
+			]
+		},
+		"l_it_pronoms_combines_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à moi + la"
+			],
+			"it": [
+				"me la"
+			]
+		},
+		"l_it_pronoms_combines_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à moi + les (masculin)"
+			],
+			"it": [
+				"me li"
+			]
+		},
+		"l_it_pronoms_combines_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à moi + les (féminin)"
+			],
+			"it": [
+				"me le"
+			]
+		},
+		"l_it_pronoms_combines_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu me le donnes"
+			],
+			"it": [
+				"me lo dai"
+			]
+		},
+		"l_it_pronoms_combines_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je te l'explique (la règle)"
+			],
+			"it": [
+				"te la spiego"
+			]
+		},
+		"l_it_pronoms_combines_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il nous les envoie (les livres)"
+			],
+			"it": [
+				"ce li manda"
+			]
+		},
+		"l_it_pronoms_combines_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je vous les prends (les fleurs)"
+			],
+			"it": [
+				"ve le prendo"
+			]
+		},
+		"l_it_pronoms_combines_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je le lui dis"
+			],
+			"it": [
+				"glielo dico"
+			]
+		},
+		"l_it_pronoms_combines_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je la lui envoie"
+			],
+			"it": [
+				"gliela mando"
+			]
+		},
+		"l_it_pronoms_combines_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je les lui porte (les livres)"
+			],
+			"it": [
+				"glieli porto"
+			]
+		},
+		"l_it_pronoms_combines_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je les lui achète (les fleurs)"
+			],
+			"it": [
+				"gliele compro"
+			]
+		},
+		"l_it_pronoms_combines_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je le lui ai dit"
+			],
+			"it": [
+				"gliel'ho detto"
+			]
+		},
+		"l_it_pronoms_combines_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il se les lave (les mains)"
+			],
+			"it": [
+				"se le lava"
+			]
+		}
+	}
+}

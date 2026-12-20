@@ -1,0 +1,192 @@
+{
+	"schema": 2,
+	"id": "l_it_imperatif",
+	"name": {
+		"fr": "L'impératif (imperativo)",
+		"it": "L'imperativo"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_imperatif",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_imperatif_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"parle ! (tu)"
+			],
+			"it": [
+				"parla!"
+			]
+		},
+		"l_it_imperatif_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"parlez ! (vous)"
+			],
+			"it": [
+				"parlate!"
+			]
+		},
+		"l_it_imperatif_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"parlons ! (nous)"
+			],
+			"it": [
+				"parliamo!"
+			]
+		},
+		"l_it_imperatif_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"parle ! (poli, Lei)"
+			],
+			"it": [
+				"parli!"
+			]
+		},
+		"l_it_imperatif_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ne parle pas ! (tu)"
+			],
+			"it": [
+				"non parlare!"
+			]
+		},
+		"l_it_imperatif_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sois gentil !"
+			],
+			"it": [
+				"sii gentile!"
+			]
+		},
+		"l_it_imperatif_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aie patience !"
+			],
+			"it": [
+				"abbi pazienza!"
+			]
+		},
+		"l_it_imperatif_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"va à la maison !"
+			],
+			"it": [
+				"vai a casa!"
+			]
+		},
+		"l_it_imperatif_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fais vite !"
+			],
+			"it": [
+				"fa' presto!"
+			]
+		},
+		"l_it_imperatif_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dis la vérité !"
+			],
+			"it": [
+				"di' la verità!"
+			]
+		},
+		"l_it_imperatif_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"viens ici !"
+			],
+			"it": [
+				"vieni qui!"
+			]
+		},
+		"l_it_imperatif_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"donne-moi le livre !"
+			],
+			"it": [
+				"dammi il libro!"
+			]
+		},
+		"l_it_imperatif_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aide-moi !"
+			],
+			"it": [
+				"aiutami!"
+			]
+		},
+		"l_it_imperatif_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lève-toi !"
+			],
+			"it": [
+				"alzati!"
+			]
+		},
+		"l_it_imperatif_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ne va pas ! (tu)"
+			],
+			"it": [
+				"non andare!"
+			]
+		},
+		"l_it_imperatif_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ne le dis pas ! (tu)"
+			],
+			"it": [
+				"non dirlo!"
+			]
+		}
+	}
+}

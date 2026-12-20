@@ -1,0 +1,159 @@
+{
+	"schema": 2,
+	"id": "l_it_plus_que_parfait",
+	"name": {
+		"fr": "Le plus-que-parfait (trapassato prossimo)",
+		"it": "Il trapassato prossimo"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_plus_que_parfait",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_plus_que_parfait_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'avais mangé"
+			],
+			"it": [
+				"avevo mangiato"
+			]
+		},
+		"l_it_plus_que_parfait_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu avais fini"
+			],
+			"it": [
+				"avevi finito"
+			]
+		},
+		"l_it_plus_que_parfait_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il avait vu"
+			],
+			"it": [
+				"aveva visto"
+			]
+		},
+		"l_it_plus_que_parfait_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous avions dit"
+			],
+			"it": [
+				"avevamo detto"
+			]
+		},
+		"l_it_plus_que_parfait_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous aviez vendu"
+			],
+			"it": [
+				"avevate venduto"
+			]
+		},
+		"l_it_plus_que_parfait_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils avaient fait"
+			],
+			"it": [
+				"avevano fatto"
+			]
+		},
+		"l_it_plus_que_parfait_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'étais allé"
+			],
+			"it": [
+				"ero andato"
+			]
+		},
+		"l_it_plus_que_parfait_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"elle était partie"
+			],
+			"it": [
+				"era partita"
+			]
+		},
+		"l_it_plus_que_parfait_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous étions arrivés"
+			],
+			"it": [
+				"eravamo arrivati"
+			]
+		},
+		"l_it_plus_que_parfait_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils étaient restés"
+			],
+			"it": [
+				"erano rimasti"
+			]
+		},
+		"l_it_plus_que_parfait_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je n'avais pas vu le film"
+			],
+			"it": [
+				"non avevo visto il film"
+			]
+		},
+		"l_it_plus_que_parfait_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous avions déjà fini"
+			],
+			"it": [
+				"avevamo già finito"
+			]
+		},
+		"l_it_plus_que_parfait_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quand je suis arrivé, ils avaient déjà mangé"
+			],
+			"it": [
+				"quando sono arrivato, avevano già mangiato"
+			]
+		}
+	}
+}

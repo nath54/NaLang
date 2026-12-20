@@ -1,0 +1,203 @@
+{
+	"schema": 2,
+	"id": "l_it_pronoms_relatifs",
+	"name": {
+		"fr": "Les pronoms relatifs",
+		"it": "I pronomi relativi"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_pronoms_relatifs",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_pronoms_relatifs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qui / que (sujet ou objet direct)"
+			],
+			"it": [
+				"che"
+			]
+		},
+		"l_it_pronoms_relatifs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lequel (après préposition, masculin singulier)"
+			],
+			"it": [
+				"il quale"
+			]
+		},
+		"l_it_pronoms_relatifs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"laquelle (après préposition)"
+			],
+			"it": [
+				"la quale"
+			]
+		},
+		"l_it_pronoms_relatifs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lesquels (masculin pluriel)"
+			],
+			"it": [
+				"i quali"
+			]
+		},
+		"l_it_pronoms_relatifs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lesquelles (féminin pluriel)"
+			],
+			"it": [
+				"le quali"
+			]
+		},
+		"l_it_pronoms_relatifs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à qui / auquel"
+			],
+			"it": [
+				"a cui"
+			]
+		},
+		"l_it_pronoms_relatifs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dont / duquel"
+			],
+			"it": [
+				"di cui"
+			]
+		},
+		"l_it_pronoms_relatifs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avec lequel / avec qui"
+			],
+			"it": [
+				"con cui"
+			]
+		},
+		"l_it_pronoms_relatifs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pour lequel / pour laquelle"
+			],
+			"it": [
+				"per cui"
+			]
+		},
+		"l_it_pronoms_relatifs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"où (lieu)"
+			],
+			"it": [
+				"dove"
+			]
+		},
+		"l_it_pronoms_relatifs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'homme qui travaille"
+			],
+			"it": [
+				"l'uomo che lavora"
+			]
+		},
+		"l_it_pronoms_relatifs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la jeune fille qui parle"
+			],
+			"it": [
+				"la ragazza che parla"
+			]
+		},
+		"l_it_pronoms_relatifs_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le livre que je lis"
+			],
+			"it": [
+				"il libro che leggo"
+			]
+		},
+		"l_it_pronoms_relatifs_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la maison où j'habite"
+			],
+			"it": [
+				"la casa dove abito"
+			]
+		},
+		"l_it_pronoms_relatifs_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la personne à qui je parle"
+			],
+			"it": [
+				"la persona a cui parlo"
+			]
+		},
+		"l_it_pronoms_relatifs_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la raison pour laquelle j'étudie"
+			],
+			"it": [
+				"il motivo per cui studio"
+			]
+		},
+		"l_it_pronoms_relatifs_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'ami avec lequel je voyage"
+			],
+			"it": [
+				"l'amico con cui viaggio"
+			]
+		}
+	}
+}

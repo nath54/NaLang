@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_discours_indirect",
+	"src": "fr",
+	"dst": "it",
+	"title": "Le discours indirect (discorso indiretto) — exercices",
+	"subtopics": [
+		{
+			"id": "affirmations",
+			"title": "Affirmations",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « il dit qu'il est fatigué » ?",
+					"choices": [
+						"dice che è stanco",
+						"dice che era stanco",
+						"dice se è stanco"
+					],
+					"answer": 0,
+					"explanation": "dice che è stanco = il dit qu'il est fatigué.",
+					"id": "l_it_discours_indirect_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il a dit qu'il viendrait = ha detto che ___ venuto",
+					"translation": "il a dit qu'il viendrait = ha detto che sarebbe venuto",
+					"answer": [
+						"sarebbe"
+					],
+					"explanation": "futur dans le passé : sarebbe venuto.",
+					"id": "l_it_discours_indirect_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "elle a dit qu'elle était malade = ha detto che era ___",
+					"translation": "elle a dit qu'elle était malade = ha detto che era malata",
+					"answer": [
+						"malata"
+					],
+					"explanation": "era malata = elle était malade.",
+					"id": "l_it_discours_indirect_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : il a dit qu'il avait vu le film",
+					"answer": [
+						"ha detto che aveva visto il film"
+					],
+					"explanation": "ha detto che aveva visto il film = il a dit qu'il avait vu le film.",
+					"id": "l_it_discours_indirect_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "questions",
+			"title": "Questions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « il m'a demandé où j'habitais » ?",
+					"choices": [
+						"mi ha chiesto dove abitavo",
+						"mi ha chiesto dove abito",
+						"mi ha chiesto se abitavo"
+					],
+					"answer": 0,
+					"explanation": "mi ha chiesto dove abitavo = il m'a demandé où j'habitais.",
+					"id": "l_it_discours_indirect_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "elle m'a demandé si j'avais fini = mi ha chiesto ___ avevo finito",
+					"translation": "elle m'a demandé si j'avais fini = mi ha chiesto se avevo finito",
+					"answer": [
+						"se"
+					],
+					"explanation": "se = si (question indirecte).",
+					"id": "l_it_discours_indirect_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il m'a demandé ce que je faisais = mi ha chiesto che cosa ___",
+					"translation": "il m'a demandé ce que je faisais = mi ha chiesto che cosa facevo",
+					"answer": [
+						"facevo"
+					],
+					"explanation": "facevo = je faisais.",
+					"id": "l_it_discours_indirect_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : il m'a demandé si j'avais fini",
+					"answer": [
+						"mi ha chiesto se avevo finito"
+					],
+					"explanation": "mi ha chiesto se avevo finito = il m'a demandé si j'avais fini.",
+					"id": "l_it_discours_indirect_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "ordres",
+			"title": "Ordres et demandes",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « il m'a dit de venir » ?",
+					"choices": [
+						"mi ha detto di venire",
+						"mi ha detto che venire",
+						"mi ha detto venire"
+					],
+					"answer": 0,
+					"explanation": "mi ha detto di venire = il m'a dit de venir.",
+					"id": "l_it_discours_indirect_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il m'a demandé d'attendre = mi ha chiesto di ___",
+					"translation": "il m'a demandé d'attendre = mi ha chiesto di aspettare",
+					"answer": [
+						"aspettare"
+					],
+					"explanation": "mi ha chiesto di aspettare = il m'a demandé d'attendre.",
+					"id": "l_it_discours_indirect_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il m'a dit de ne pas partir = mi ha detto di non ___",
+					"translation": "il m'a dit de ne pas partir = mi ha detto di non partire",
+					"answer": [
+						"partire"
+					],
+					"explanation": "di non partire = de ne pas partir.",
+					"id": "l_it_discours_indirect_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : il a promis qu'il appellerait",
+					"answer": [
+						"ha promesso che avrebbe chiamato"
+					],
+					"explanation": "ha promesso che avrebbe chiamato = il a promis qu'il appellerait.",
+					"id": "l_it_discours_indirect_s03_ex04"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,225 @@
+{
+	"schema": 2,
+	"id": "l_it_heure_date",
+	"name": {
+		"fr": "L'heure et la date",
+		"it": "L'ora e la data"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_heure_date",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_heure_date_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quelle heure est-il ?"
+			],
+			"it": [
+				"che ore sono?"
+			]
+		},
+		"l_it_heure_date_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il est une heure"
+			],
+			"it": [
+				"è l'una"
+			]
+		},
+		"l_it_heure_date_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il est trois heures"
+			],
+			"it": [
+				"sono le tre"
+			]
+		},
+		"l_it_heure_date_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il est trois heures et demie"
+			],
+			"it": [
+				"sono le tre e mezza"
+			]
+		},
+		"l_it_heure_date_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il est trois heures et quart"
+			],
+			"it": [
+				"sono le tre e un quarto"
+			]
+		},
+		"l_it_heure_date_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il est trois heures moins le quart"
+			],
+			"it": [
+				"sono le tre meno un quarto"
+			]
+		},
+		"l_it_heure_date_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il est cinq heures dix"
+			],
+			"it": [
+				"sono le cinque e dieci"
+			]
+		},
+		"l_it_heure_date_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à quelle heure ?"
+			],
+			"it": [
+				"a che ora?"
+			]
+		},
+		"l_it_heure_date_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lundi"
+			],
+			"it": [
+				"lunedì"
+			]
+		},
+		"l_it_heure_date_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mardi"
+			],
+			"it": [
+				"martedì"
+			]
+		},
+		"l_it_heure_date_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mercredi"
+			],
+			"it": [
+				"mercoledì"
+			]
+		},
+		"l_it_heure_date_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jeudi"
+			],
+			"it": [
+				"giovedì"
+			]
+		},
+		"l_it_heure_date_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vendredi"
+			],
+			"it": [
+				"venerdì"
+			]
+		},
+		"l_it_heure_date_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"samedi"
+			],
+			"it": [
+				"sabato"
+			]
+		},
+		"l_it_heure_date_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dimanche"
+			],
+			"it": [
+				"domenica"
+			]
+		},
+		"l_it_heure_date_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mai"
+			],
+			"it": [
+				"maggio"
+			]
+		},
+		"l_it_heure_date_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aujourd'hui, c'est lundi"
+			],
+			"it": [
+				"oggi è lunedì"
+			]
+		},
+		"l_it_heure_date_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"demain, c'est le trois mai"
+			],
+			"it": [
+				"domani è il tre maggio"
+			]
+		},
+		"l_it_heure_date_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en 2026"
+			],
+			"it": [
+				"nel 2026"
+			]
+		}
+	}
+}

@@ -62,6 +62,12 @@ See `docs/dev/CONTENT_GUIDE.md` for the detailed content inventory and expansion
   - [x] `de→fr` advanced-grammar unit: 6 additional lessons, exercises and lesson sheets (36 total).
   - [x] `de→fr` compound tenses/reported speech unit: 6 additional lessons, exercises and lesson sheets (42 total).
   - [x] `fr→it` starter path: handcrafted beginner and grammar-basics units (12 lessons, exercises, lesson sheets).
+  - [x] `fr→it` pronouns/complements unit: 6 additional lessons, exercises and lesson sheets (18 total).
+  - [x] `fr→it` past/future/conditional tenses unit: 6 additional lessons, exercises and lesson sheets (24 total).
+  - [x] `fr→it` modes and forms unit: subjonctif, impératif, gérondif et voix passive (30 total).
+  - [x] `fr→it` advanced grammar unit: comparatifs, adverbes, négation, discours indirect, hypothèse et verbes avec préposition (36 total).
+  - [x] `fr→it` everyday-life unit: heure/date, météo, achats, restaurant, transports et loisirs (42 total).
+  - [x] `fr→it` pronunciation/culture unit: accents, sons, faux amis, expressions, registres et culture (48 total).
 
 ### 4. Statistics follow-ups — P2
 

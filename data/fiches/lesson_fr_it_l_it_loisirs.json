@@ -1,0 +1,203 @@
+{
+	"schema": 2,
+	"id": "l_it_loisirs",
+	"name": {
+		"fr": "Les loisirs et les activités",
+		"it": "Il tempo libero e le attività"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_loisirs",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_loisirs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pendant le temps libre"
+			],
+			"it": [
+				"nel tempo libero"
+			]
+		},
+		"l_it_loisirs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'aime lire"
+			],
+			"it": [
+				"mi piace leggere"
+			]
+		},
+		"l_it_loisirs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'aime faire du vélo"
+			],
+			"it": [
+				"mi piace andare in bicicletta"
+			]
+		},
+		"l_it_loisirs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jouer au football"
+			],
+			"it": [
+				"giocare a calcio"
+			]
+		},
+		"l_it_loisirs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jouer de la guitare"
+			],
+			"it": [
+				"suonare la chitarra"
+			]
+		},
+		"l_it_loisirs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dessiner"
+			],
+			"it": [
+				"disegnare"
+			]
+		},
+		"l_it_loisirs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cuisiner"
+			],
+			"it": [
+				"cucinare"
+			]
+		},
+		"l_it_loisirs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"voyager"
+			],
+			"it": [
+				"viaggiare"
+			]
+		},
+		"l_it_loisirs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aller au cinéma"
+			],
+			"it": [
+				"andare al cinema"
+			]
+		},
+		"l_it_loisirs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"faire du sport"
+			],
+			"it": [
+				"fare sport"
+			]
+		},
+		"l_it_loisirs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la salle de sport"
+			],
+			"it": [
+				"la palestra"
+			]
+		},
+		"l_it_loisirs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la piscine"
+			],
+			"it": [
+				"la piscina"
+			]
+		},
+		"l_it_loisirs_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la montagne"
+			],
+			"it": [
+				"la montagna"
+			]
+		},
+		"l_it_loisirs_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la mer"
+			],
+			"it": [
+				"il mare"
+			]
+		},
+		"l_it_loisirs_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la photographie"
+			],
+			"it": [
+				"la fotografia"
+			]
+		},
+		"l_it_loisirs_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la musique"
+			],
+			"it": [
+				"la musica"
+			]
+		},
+		"l_it_loisirs_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la passion"
+			],
+			"it": [
+				"la passione"
+			]
+		}
+	}
+}

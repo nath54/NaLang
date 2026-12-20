@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_restaurant",
+	"src": "fr",
+	"dst": "it",
+	"title": "Au restaurant — exercices",
+	"subtopics": [
+		{
+			"id": "commander",
+			"title": "S'installer et commander",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « une table pour deux, s'il vous plaît » ?",
+					"choices": [
+						"un tavolo per due, per favore",
+						"un tavolo per tre, per favore",
+						"una tavola per due, per favore"
+					],
+					"answer": 0,
+					"explanation": "Un tavolo per due, per favore.",
+					"id": "l_it_restaurant_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le menu, s'il vous plaît = il ___, per favore",
+					"translation": "le menu, s'il vous plaît = il menù, per favore",
+					"answer": [
+						"menù"
+					],
+					"explanation": "Il menù, per favore = le menu, s'il vous plaît.",
+					"id": "l_it_restaurant_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je voudrais un dessert = vorrei un ___",
+					"translation": "je voudrais un dessert = vorrei un dolce",
+					"answer": [
+						"dolce"
+					],
+					"explanation": "Vorrei un dolce = je voudrais un dessert.",
+					"id": "l_it_restaurant_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : que conseillez-vous ?",
+					"answer": [
+						"cosa consiglia"
+					],
+					"explanation": "Cosa consiglia? = Que conseillez-vous ?",
+					"id": "l_it_restaurant_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "boissons",
+			"title": "Boissons et repas",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « eau plate ou gazeuse ? » ?",
+					"choices": [
+						"acqua naturale o frizzante?",
+						"acqua rossa o bianca?",
+						"acqua calda o fredda?"
+					],
+					"answer": 0,
+					"explanation": "Acqua naturale o frizzante? = Eau plate ou gazeuse ?",
+					"id": "l_it_restaurant_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "vin rouge = vino ___",
+					"translation": "vin rouge = vino rosso",
+					"answer": [
+						"rosso"
+					],
+					"explanation": "Vino rosso = vin rouge.",
+					"id": "l_it_restaurant_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "c'est délicieux = è ___",
+					"translation": "c'est délicieux = è delizioso",
+					"answer": [
+						"delizioso"
+					],
+					"explanation": "È delizioso! = C'est délicieux !",
+					"id": "l_it_restaurant_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : bon appétit !",
+					"answer": [
+						"buon appetito"
+					],
+					"explanation": "Buon appetito! = Bon appétit !",
+					"id": "l_it_restaurant_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "conclusion",
+			"title": "Fin du repas",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « l'addition, s'il vous plaît » ?",
+					"choices": [
+						"il conto, per favore",
+						"il menù, per favore",
+						"il tavolo, per favore"
+					],
+					"answer": 0,
+					"explanation": "Il conto, per favore = L'addition, s'il vous plaît.",
+					"id": "l_it_restaurant_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le pourboire = la ___",
+					"translation": "le pourboire = la mancia",
+					"answer": [
+						"mancia"
+					],
+					"explanation": "La mancia = le pourboire.",
+					"id": "l_it_restaurant_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "réserver une table = ___ un tavolo",
+					"translation": "réserver une table = prenotare un tavolo",
+					"answer": [
+						"prenotare"
+					],
+					"explanation": "Prenotare un tavolo = réserver une table.",
+					"id": "l_it_restaurant_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : je suis végétarien",
+					"answer": [
+						"sono vegetariano"
+					],
+					"explanation": "Sono vegetariano = je suis végétarien.",
+					"id": "l_it_restaurant_s03_ex04"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_it_negation",
+	"name": {
+		"fr": "La négation",
+		"it": "La negazione"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_negation",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_negation_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je ne sais pas"
+			],
+			"it": [
+				"non lo so"
+			]
+		},
+		"l_it_negation_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je n'y vais pas"
+			],
+			"it": [
+				"non ci vado"
+			]
+		},
+		"l_it_negation_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je ne lui parle pas"
+			],
+			"it": [
+				"non gli parlo"
+			]
+		},
+		"l_it_negation_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je n'en ai pas"
+			],
+			"it": [
+				"non ne ho"
+			]
+		},
+		"l_it_negation_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je n'ai jamais vu Rome"
+			],
+			"it": [
+				"non ho mai visto Roma"
+			]
+		},
+		"l_it_negation_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il n'y a personne"
+			],
+			"it": [
+				"non c'è nessuno"
+			]
+		},
+		"l_it_negation_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"personne ne vient"
+			],
+			"it": [
+				"non viene nessuno"
+			]
+		},
+		"l_it_negation_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je n'ai rien à faire"
+			],
+			"it": [
+				"non ho niente da fare"
+			]
+		},
+		"l_it_negation_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je ne veux plus aller"
+			],
+			"it": [
+				"non voglio più andare"
+			]
+		},
+		"l_it_negation_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je n'ai pas encore mangé"
+			],
+			"it": [
+				"non ho ancora mangiato"
+			]
+		},
+		"l_it_negation_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je ne mange ni viande ni poisson"
+			],
+			"it": [
+				"non mangio né carne né pesce"
+			]
+		},
+		"l_it_negation_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ce n'est pas du tout difficile"
+			],
+			"it": [
+				"non è affatto difficile"
+			]
+		},
+		"l_it_negation_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"moi non plus"
+			],
+			"it": [
+				"neanche io"
+			]
+		},
+		"l_it_negation_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"même lui ne le sait pas"
+			],
+			"it": [
+				"nemmeno lui lo sa"
+			]
+		}
+	}
+}

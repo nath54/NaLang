@@ -1,0 +1,214 @@
+{
+	"schema": 2,
+	"id": "l_it_restaurant",
+	"name": {
+		"fr": "Au restaurant",
+		"it": "Al ristorante"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_restaurant",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_restaurant_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une table pour deux, s'il vous plaît"
+			],
+			"it": [
+				"un tavolo per due, per favore"
+			]
+		},
+		"l_it_restaurant_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le menu, s'il vous plaît"
+			],
+			"it": [
+				"il menù, per favore"
+			]
+		},
+		"l_it_restaurant_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que conseillez-vous ?"
+			],
+			"it": [
+				"cosa consiglia?"
+			]
+		},
+		"l_it_restaurant_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je voudrais une entrée"
+			],
+			"it": [
+				"vorrei un antipasto"
+			]
+		},
+		"l_it_restaurant_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je voudrais un plat principal"
+			],
+			"it": [
+				"vorrei un secondo"
+			]
+		},
+		"l_it_restaurant_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je voudrais un dessert"
+			],
+			"it": [
+				"vorrei un dolce"
+			]
+		},
+		"l_it_restaurant_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis végétarien"
+			],
+			"it": [
+				"sono vegetariano"
+			]
+		},
+		"l_it_restaurant_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis végétarienne"
+			],
+			"it": [
+				"sono vegetariana"
+			]
+		},
+		"l_it_restaurant_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sans gluten, s'il vous plaît"
+			],
+			"it": [
+				"senza glutine, per favore"
+			]
+		},
+		"l_it_restaurant_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"eau plate ou gazeuse ?"
+			],
+			"it": [
+				"acqua naturale o frizzante?"
+			]
+		},
+		"l_it_restaurant_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vin rouge"
+			],
+			"it": [
+				"vino rosso"
+			]
+		},
+		"l_it_restaurant_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vin blanc"
+			],
+			"it": [
+				"vino bianco"
+			]
+		},
+		"l_it_restaurant_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à boire"
+			],
+			"it": [
+				"da bere"
+			]
+		},
+		"l_it_restaurant_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'addition, s'il vous plaît"
+			],
+			"it": [
+				"il conto, per favore"
+			]
+		},
+		"l_it_restaurant_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le pourboire"
+			],
+			"it": [
+				"la mancia"
+			]
+		},
+		"l_it_restaurant_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"c'est délicieux !"
+			],
+			"it": [
+				"è delizioso!"
+			]
+		},
+		"l_it_restaurant_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bon appétit !"
+			],
+			"it": [
+				"buon appetito!"
+			]
+		},
+		"l_it_restaurant_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"réserver une table"
+			],
+			"it": [
+				"prenotare un tavolo"
+			]
+		}
+	}
+}

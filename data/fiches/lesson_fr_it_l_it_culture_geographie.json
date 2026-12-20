@@ -1,0 +1,313 @@
+{
+	"schema": 2,
+	"id": "l_it_culture_geographie",
+	"name": {
+		"fr": "Culture et géographie de l'Italie",
+		"it": "Cultura e geografia dell'Italia"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_culture_geographie",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_culture_geographie_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Rome"
+			],
+			"it": [
+				"Roma"
+			]
+		},
+		"l_it_culture_geographie_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Florence"
+			],
+			"it": [
+				"Firenze"
+			]
+		},
+		"l_it_culture_geographie_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Venise"
+			],
+			"it": [
+				"Venezia"
+			]
+		},
+		"l_it_culture_geographie_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Milan"
+			],
+			"it": [
+				"Milano"
+			]
+		},
+		"l_it_culture_geographie_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Naples"
+			],
+			"it": [
+				"Napoli"
+			]
+		},
+		"l_it_culture_geographie_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Turin"
+			],
+			"it": [
+				"Torino"
+			]
+		},
+		"l_it_culture_geographie_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bologne"
+			],
+			"it": [
+				"Bologna"
+			]
+		},
+		"l_it_culture_geographie_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Palerme"
+			],
+			"it": [
+				"Palermo"
+			]
+		},
+		"l_it_culture_geographie_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le Colisée"
+			],
+			"it": [
+				"il Colosseo"
+			]
+		},
+		"l_it_culture_geographie_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la tour de Pise"
+			],
+			"it": [
+				"la Torre di Pisa"
+			]
+		},
+		"l_it_culture_geographie_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le Duomo de Milan"
+			],
+			"it": [
+				"il Duomo di Milano"
+			]
+		},
+		"l_it_culture_geographie_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le Vatican"
+			],
+			"it": [
+				"il Vaticano"
+			]
+		},
+		"l_it_culture_geographie_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Sicile"
+			],
+			"it": [
+				"la Sicilia"
+			]
+		},
+		"l_it_culture_geographie_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Sardaigne"
+			],
+			"it": [
+				"la Sardegna"
+			]
+		},
+		"l_it_culture_geographie_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les Alpes"
+			],
+			"it": [
+				"le Alpi"
+			]
+		},
+		"l_it_culture_geographie_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les Apennins"
+			],
+			"it": [
+				"gli Appennini"
+			]
+		},
+		"l_it_culture_geographie_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la mer Tyrrhénienne"
+			],
+			"it": [
+				"il Mar Tirreno"
+			]
+		},
+		"l_it_culture_geographie_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la mer Adriatique"
+			],
+			"it": [
+				"il Mar Adriatico"
+			]
+		},
+		"l_it_culture_geographie_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Noël"
+			],
+			"it": [
+				"Natale"
+			]
+		},
+		"l_it_culture_geographie_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pâques"
+			],
+			"it": [
+				"Pasqua"
+			]
+		},
+		"l_it_culture_geographie_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le carnaval"
+			],
+			"it": [
+				"il Carnevale"
+			]
+		},
+		"l_it_culture_geographie_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la fête du 15 août"
+			],
+			"it": [
+				"Ferragosto"
+			]
+		},
+		"l_it_culture_geographie_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la fête de l'Épiphanie"
+			],
+			"it": [
+				"la Befana"
+			]
+		},
+		"l_it_culture_geographie_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le musée"
+			],
+			"it": [
+				"il museo"
+			]
+		},
+		"l_it_culture_geographie_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la place"
+			],
+			"it": [
+				"la piazza"
+			]
+		},
+		"l_it_culture_geographie_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le centre historique"
+			],
+			"it": [
+				"il centro storico"
+			]
+		},
+		"l_it_culture_geographie_27": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le château"
+			],
+			"it": [
+				"il castello"
+			]
+		}
+	}
+}

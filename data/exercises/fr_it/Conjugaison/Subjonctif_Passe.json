@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_subjonctif_passe",
+	"src": "fr",
+	"dst": "it",
+	"title": "Le subjonctif passé (congiuntivo passato) — exercices",
+	"subtopics": [
+		{
+			"id": "avere",
+			"title": "Avec avere",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « que j'aie mangé » ?",
+					"choices": [
+						"che io abbia mangiato",
+						"che io ho mangiato",
+						"che io mangiassi"
+					],
+					"answer": 0,
+					"explanation": "che io abbia mangiato = que j'aie mangé.",
+					"id": "l_it_subjonctif_passe_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "que tu aies fini = che tu ___ finito",
+					"translation": "que tu aies fini = che tu abbia finito",
+					"answer": [
+						"abbia"
+					],
+					"explanation": "subjonctif présent de avere : abbia.",
+					"id": "l_it_subjonctif_passe_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "qu'ils aient fait = che loro ___ fatto",
+					"translation": "qu'ils aient fait = che loro abbiano fatto",
+					"answer": [
+						"abbiano"
+					],
+					"explanation": "che loro abbiano fatto = qu'ils aient fait.",
+					"id": "l_it_subjonctif_passe_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : que nous ayons dit",
+					"answer": [
+						"che noi abbiamo detto"
+					],
+					"explanation": "che noi abbiamo detto = que nous ayons dit.",
+					"id": "l_it_subjonctif_passe_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "essere",
+			"title": "Avec essere",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle forme signifie « qu'elle soit partie » ?",
+					"choices": [
+						"che lei sia partita",
+						"che lei sia partito",
+						"che lei abbia partita"
+					],
+					"answer": 0,
+					"explanation": "che lei sia partita : accord féminin singulier.",
+					"id": "l_it_subjonctif_passe_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "que je sois allé = che io ___ andato",
+					"translation": "que je sois allé = che io sia andato",
+					"answer": [
+						"sia"
+					],
+					"explanation": "subjonctif présent de essere : sia.",
+					"id": "l_it_subjonctif_passe_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "que nous soyons arrivés = che noi siamo ___",
+					"translation": "que nous soyons arrivés = che noi siamo arrivati",
+					"answer": [
+						"arrivati"
+					],
+					"explanation": "che noi siamo arrivati : accord masculin pluriel.",
+					"id": "l_it_subjonctif_passe_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : qu'ils soient restés",
+					"answer": [
+						"che loro siano rimasti"
+					],
+					"explanation": "che loro siano rimasti = qu'ils soient restés.",
+					"id": "l_it_subjonctif_passe_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Emploi",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « je pense qu'il a déjà mangé » ?",
+					"choices": [
+						"penso che abbia già mangiato",
+						"penso che ha già mangiato",
+						"pensavo che avesse già mangiato"
+					],
+					"answer": 0,
+					"explanation": "penso che abbia già mangiato = je pense qu'il a déjà mangé.",
+					"id": "l_it_subjonctif_passe_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'espère que tu as fini = spero che tu ___ finito",
+					"translation": "j'espère que tu as fini = spero che tu abbia finito",
+					"answer": [
+						"abbia"
+					],
+					"explanation": "spero che tu abbia finito = j'espère que tu as fini.",
+					"id": "l_it_subjonctif_passe_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je ne crois pas qu'ils soient arrivés = non credo che ___ arrivati",
+					"translation": "je ne crois pas qu'ils soient arrivés = non credo che siano arrivati",
+					"answer": [
+						"siano"
+					],
+					"explanation": "non credo che siano arrivati = je ne crois pas qu'ils soient arrivés.",
+					"id": "l_it_subjonctif_passe_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : il est possible qu'elle soit partie",
+					"answer": [
+						"è possibile che sia partita"
+					],
+					"explanation": "è possibile che sia partita = il est possible qu'elle soit partie.",
+					"id": "l_it_subjonctif_passe_s03_ex04"
+				}
+			]
+		}
+	]
+}

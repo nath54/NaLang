@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_comparatifs_superlatifs",
+	"src": "fr",
+	"dst": "it",
+	"title": "Comparatifs et superlatifs — exercices",
+	"subtopics": [
+		{
+			"id": "comparatif",
+			"title": "Comparatif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « plus grand que » ?",
+					"choices": [
+						"più grande di",
+						"più grande che",
+						"più grande quanto"
+					],
+					"answer": 0,
+					"explanation": "Devant un nom ou un pronom : più grande di.",
+					"id": "l_it_comparatifs_superlatifs_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "moins cher que = meno caro ___",
+					"translation": "moins cher que = meno caro di",
+					"answer": [
+						"di"
+					],
+					"explanation": "meno caro di = moins cher que.",
+					"id": "l_it_comparatifs_superlatifs_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "plus grand que moi = più grande di ___",
+					"translation": "plus grand que moi = più grande di me",
+					"answer": [
+						"me"
+					],
+					"explanation": "di me = que moi.",
+					"id": "l_it_comparatifs_superlatifs_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : aussi intelligent que",
+					"answer": [
+						"tanto intelligente quanto"
+					],
+					"explanation": "tanto intelligente quanto = aussi intelligent que.",
+					"id": "l_it_comparatifs_superlatifs_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Comparatifs irréguliers",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel est le comparatif de « buono » ?",
+					"choices": [
+						"migliore",
+						"più buono",
+						"meglio"
+					],
+					"answer": 0,
+					"explanation": "buono → migliore (meilleur).",
+					"id": "l_it_comparatifs_superlatifs_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "pire que = ___ di",
+					"translation": "pire que = peggiore di",
+					"answer": [
+						"peggiore"
+					],
+					"explanation": "cattivo → peggiore di.",
+					"id": "l_it_comparatifs_superlatifs_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ce vin est meilleur que celui-là = questo vino è ___ di quello",
+					"translation": "ce vin est meilleur que celui-là = questo vino è migliore di quello",
+					"answer": [
+						"migliore"
+					],
+					"explanation": "migliore di = meilleur que.",
+					"id": "l_it_comparatifs_superlatifs_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : le pire",
+					"answer": [
+						"il peggiore"
+					],
+					"explanation": "il peggiore = le pire.",
+					"id": "l_it_comparatifs_superlatifs_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "superlatif",
+			"title": "Superlatif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la plus belle » ?",
+					"choices": [
+						"la più bella",
+						"la più bello",
+						"il più bella"
+					],
+					"answer": 0,
+					"explanation": "Accord féminin singulier : la più bella.",
+					"id": "l_it_comparatifs_superlatifs_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "les plus chers = i più ___",
+					"translation": "les plus chers = i più cari",
+					"answer": [
+						"cari"
+					],
+					"explanation": "i più cari = les plus chers.",
+					"id": "l_it_comparatifs_superlatifs_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "très gentille = ___",
+					"translation": "très gentille = gentilissima",
+					"answer": [
+						"gentilissima"
+					],
+					"explanation": "gentile → gentilissima.",
+					"id": "l_it_comparatifs_superlatifs_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : c'est le plus beau",
+					"answer": [
+						"è il più bello"
+					],
+					"explanation": "è il più bello = c'est le plus beau.",
+					"id": "l_it_comparatifs_superlatifs_s03_ex04"
+				}
+			]
+		}
+	]
+}

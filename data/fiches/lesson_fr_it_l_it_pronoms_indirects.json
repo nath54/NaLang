@@ -1,0 +1,192 @@
+{
+	"schema": 2,
+	"id": "l_it_pronoms_indirects",
+	"name": {
+		"fr": "Les pronoms compléments indirects",
+		"it": "I pronomi complemento indiretti"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_pronoms_indirects",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_pronoms_indirects_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à moi"
+			],
+			"it": [
+				"mi"
+			]
+		},
+		"l_it_pronoms_indirects_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à toi"
+			],
+			"it": [
+				"ti"
+			]
+		},
+		"l_it_pronoms_indirects_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à lui"
+			],
+			"it": [
+				"gli"
+			]
+		},
+		"l_it_pronoms_indirects_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à elle"
+			],
+			"it": [
+				"le"
+			]
+		},
+		"l_it_pronoms_indirects_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à nous"
+			],
+			"it": [
+				"ci"
+			]
+		},
+		"l_it_pronoms_indirects_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à vous"
+			],
+			"it": [
+				"vi"
+			]
+		},
+		"l_it_pronoms_indirects_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à eux / à elles"
+			],
+			"it": [
+				"gli"
+			]
+		},
+		"l_it_pronoms_indirects_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il lui parle (à elle)"
+			],
+			"it": [
+				"le parla"
+			]
+		},
+		"l_it_pronoms_indirects_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu nous aides"
+			],
+			"it": [
+				"ci aiuti"
+			]
+		},
+		"l_it_pronoms_indirects_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je vous envoie"
+			],
+			"it": [
+				"vi mando"
+			]
+		},
+		"l_it_pronoms_indirects_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je leur dis (à eux)"
+			],
+			"it": [
+				"gli dico"
+			]
+		},
+		"l_it_pronoms_indirects_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je lui ai répondu (à elle)"
+			],
+			"it": [
+				"le ho risposto"
+			]
+		},
+		"l_it_pronoms_indirects_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je leur ai donné (à eux)"
+			],
+			"it": [
+				"gli ho dato"
+			]
+		},
+		"l_it_pronoms_indirects_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je t'ai écrit"
+			],
+			"it": [
+				"ti ho scritto"
+			]
+		},
+		"l_it_pronoms_indirects_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ça me plaît"
+			],
+			"it": [
+				"mi piace"
+			]
+		},
+		"l_it_pronoms_indirects_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu aimes la musique ?"
+			],
+			"it": [
+				"ti piace la musica ?"
+			]
+		}
+	}
+}

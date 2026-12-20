@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_culture_geographie",
+	"src": "fr",
+	"dst": "it",
+	"title": "Culture et géographie de l'Italie — exercices",
+	"subtopics": [
+		{
+			"id": "villes",
+			"title": "Villes",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « Rome » ?",
+					"choices": [
+						"Roma",
+						"Rome",
+						"Roma?"
+					],
+					"answer": 0,
+					"explanation": "Rome = Roma en italien.",
+					"id": "l_it_culture_geographie_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Venise = ___",
+					"translation": "Venise = Venezia",
+					"answer": [
+						"Venezia"
+					],
+					"explanation": "Venise = Venezia.",
+					"id": "l_it_culture_geographie_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Florence = ___",
+					"translation": "Florence = Firenze",
+					"answer": [
+						"Firenze"
+					],
+					"explanation": "Florence = Firenze.",
+					"id": "l_it_culture_geographie_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Naples",
+					"answer": [
+						"Napoli"
+					],
+					"explanation": "Naples = Napoli.",
+					"id": "l_it_culture_geographie_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "monuments",
+			"title": "Monuments et géographie",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « le Colisée » ?",
+					"choices": [
+						"il Colosseo",
+						"la Torre di Pisa",
+						"il Duomo"
+					],
+					"answer": 0,
+					"explanation": "Le Colisée = il Colosseo.",
+					"id": "l_it_culture_geographie_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la tour de Pise = la ___ di Pisa",
+					"translation": "la tour de Pise = la Torre di Pisa",
+					"answer": [
+						"Torre"
+					],
+					"explanation": "La Torre di Pisa = la tour de Pise.",
+					"id": "l_it_culture_geographie_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la Sicile = la ___",
+					"translation": "la Sicile = la Sicilia",
+					"answer": [
+						"Sicilia"
+					],
+					"explanation": "La Sicilia = la Sicile.",
+					"id": "l_it_culture_geographie_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : les Alpes",
+					"answer": [
+						"le Alpi"
+					],
+					"explanation": "Les Alpes = le Alpi.",
+					"id": "l_it_culture_geographie_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "fetes",
+			"title": "Fêtes et lieux",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « Noël » ?",
+					"choices": [
+						"Natale",
+						"Pasqua",
+						"Carnevale"
+					],
+					"answer": 0,
+					"explanation": "Noël = Natale.",
+					"id": "l_it_culture_geographie_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Pâques = ___",
+					"translation": "Pâques = Pasqua",
+					"answer": [
+						"Pasqua"
+					],
+					"explanation": "Pâques = Pasqua.",
+					"id": "l_it_culture_geographie_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le musée = il ___",
+					"translation": "le musée = il museo",
+					"answer": [
+						"museo"
+					],
+					"explanation": "Le musée = il museo.",
+					"id": "l_it_culture_geographie_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la place",
+					"answer": [
+						"la piazza"
+					],
+					"explanation": "La place = la piazza.",
+					"id": "l_it_culture_geographie_s03_ex04"
+				}
+			]
+		}
+	]
+}
