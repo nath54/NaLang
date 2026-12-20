@@ -283,6 +283,26 @@ func _apply_stats(stats: Dictionary) -> void:
 	_populate_hardest(stats.get("hardest", []));
 	_populate_mastered(stats.get("mastered_words", []));
 	_apply_fun_facts(overview);
+	_configure_scroll_touch();
+
+
+func _configure_scroll_touch() -> void:
+	var scroll: ScrollContainer = $MarginContainer/ScrollContainer;
+	for child in scroll.get_children():
+		_set_decorative_mouse_filter(child)
+
+
+func _set_decorative_mouse_filter(node: Node) -> void:
+	if node is Control:
+		var control: Control = node;
+		if not (
+			control is BaseButton
+			or control is LineEdit
+			or control is TextEdit
+		):
+			control.mouse_filter = Control.MOUSE_FILTER_IGNORE;
+	for child in node.get_children():
+		_set_decorative_mouse_filter(child)
 
 
 func _populate_half_mastered(entries: Array) -> void:

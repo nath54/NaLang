@@ -2580,7 +2580,32 @@ func _test_stats_page_and_templates() -> void:
 		ScrollContainer.SCROLL_MODE_DISABLED,
 		"stats page disables horizontal scroll"
 	);
+	_eq(
+		(page.get_node("%OverviewGrid") as Control).mouse_filter,
+		Control.MOUSE_FILTER_IGNORE,
+		"stats overview grid lets touch scroll pass through"
+	);
+	var mastered_card: Control = page.get_node("%CardMastered") as Control;
+	_eq(
+		mastered_card.mouse_filter,
+		Control.MOUSE_FILTER_IGNORE,
+		"stats card lets touch scroll pass through"
+	);
+	_eq(
+		(mastered_card.get_node("%TitleLabel") as Label).mouse_filter,
+		Control.MOUSE_FILTER_IGNORE,
+		"stats card label lets touch scroll pass through"
+	);
+	_eq(
+		(page.get_node("%StatsCurve") as Control).mouse_filter,
+		Control.MOUSE_FILTER_IGNORE,
+		"stats curve lets touch scroll pass through"
+	);
 	var pair_option: OptionButton = page.get_node("%OptPair") as OptionButton;
+	_check(
+		pair_option.mouse_filter != Control.MOUSE_FILTER_IGNORE,
+		"stats filter option remains interactive"
+	);
 	_eq(pair_option.item_count, 2, "stats page pair filter item count");
 	_eq(
 		pair_option.get_item_text(0),
@@ -2613,6 +2638,27 @@ func _test_stats_page_and_templates() -> void:
 	_check(
 		(page.get_node("%NoDataHint") as Label).visible,
 		"stats page shows empty hint without data"
+	);
+	var row_stats: Dictionary = empty_stats.duplicate(true);
+	row_stats["half_mastered"] = [{
+		"word": "Haus",
+		"score": 0.5,
+		"recall": 0.5,
+		"recognition": 0.5,
+	}];
+	page._apply_stats(row_stats);
+	var half_list: VBoxContainer = page.get_node("%HalfMasteredList") as VBoxContainer;
+	_eq(half_list.get_child_count(), 1, "stats page populates word rows");
+	var half_row: Control = half_list.get_child(0) as Control;
+	_eq(
+		half_row.mouse_filter,
+		Control.MOUSE_FILTER_IGNORE,
+		"dynamic stats word row lets touch scroll pass through"
+	);
+	_eq(
+		(half_row.get_node("%WordLabel") as Label).mouse_filter,
+		Control.MOUSE_FILTER_IGNORE,
+		"dynamic stats word label lets touch scroll pass through"
 	);
 	var page_curve: StatsCurve = page.get_node("%StatsCurve") as StatsCurve;
 	var page_empty_label: Label = page_curve.get_node("%EmptyLabel") as Label;
