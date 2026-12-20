@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_cn_grammaire_temps_et_aspect_futur",
+	"name": {
+		"fr": "Futur",
+		"cn": "Futur（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_grammaire_temps_et_aspect_futur",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_grammaire_temps_et_aspect_futur_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais aller / J'irai"
+			],
+			"cn": [
+				"我会去"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_futur_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il saura parler chinois / Il saura parler chinois"
+			],
+			"cn": [
+				"他会说中文"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_futur_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il va étudier / Il va étudier"
+			],
+			"cn": [
+				"他要学习"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_futur_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il viendra"
+			],
+			"cn": [
+				"他将来"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_futur_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous ferons"
+			],
+			"cn": [
+				"我们将会"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_futur_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"demain"
+			],
+			"cn": [
+				"明天"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_futur_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la semaine prochaine"
+			],
+			"cn": [
+				"下周"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_futur_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"après / plus tard"
+			],
+			"cn": [
+				"以后"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_futur_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à l'avenir"
+			],
+			"cn": [
+				"将来"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_futur_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je n'irai pas"
+			],
+			"cn": [
+				"我不会去"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_futur_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il ne va pas étudier"
+			],
+			"cn": [
+				"他不要学习"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_futur_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La compétition n'aura pas lieu"
+			],
+			"cn": [
+				"比赛将不会"
+			]
+		}
+	}
+}

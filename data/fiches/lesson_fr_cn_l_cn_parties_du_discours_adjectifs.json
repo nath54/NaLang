@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_cn_parties_du_discours_adjectifs",
+	"name": {
+		"fr": "Adjectifs",
+		"cn": "Adjectifs（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_parties_du_discours_adjectifs",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_parties_du_discours_adjectifs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce livre est extrêmement intéressant"
+			],
+			"cn": [
+				"这本书非常有趣。"
+			]
+		},
+		"l_cn_parties_du_discours_adjectifs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est particulièrement intelligent"
+			],
+			"cn": [
+				"他特别聪明。"
+			]
+		},
+		"l_cn_parties_du_discours_adjectifs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce plat est très épicé"
+			],
+			"cn": [
+				"这道菜很辣。"
+			]
+		},
+		"l_cn_parties_du_discours_adjectifs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est plus grande que moi"
+			],
+			"cn": [
+				"她比我高。"
+			]
+		},
+		"l_cn_parties_du_discours_adjectifs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est encore plus intelligent"
+			],
+			"cn": [
+				"他更聪明。"
+			]
+		},
+		"l_cn_parties_du_discours_adjectifs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jolie"
+			],
+			"cn": [
+				"美丽的"
+			]
+		},
+		"l_cn_parties_du_discours_adjectifs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"grand"
+			],
+			"cn": [
+				"大的"
+			]
+		},
+		"l_cn_parties_du_discours_adjectifs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"petit"
+			],
+			"cn": [
+				"小的"
+			]
+		},
+		"l_cn_parties_du_discours_adjectifs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vieux"
+			],
+			"cn": [
+				"老的"
+			]
+		},
+		"l_cn_parties_du_discours_adjectifs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jeune"
+			],
+			"cn": [
+				"年轻的"
+			]
+		},
+		"l_cn_parties_du_discours_adjectifs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est jolie"
+			],
+			"cn": [
+				"她很漂亮。"
+			]
+		},
+		"l_cn_parties_du_discours_adjectifs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est grand"
+			],
+			"cn": [
+				"他很高。"
+			]
+		}
+	}
+}

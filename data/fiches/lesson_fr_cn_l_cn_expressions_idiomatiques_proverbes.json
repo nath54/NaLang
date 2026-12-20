@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "l_cn_expressions_idiomatiques_proverbes",
+	"name": {
+		"fr": "Proverbes",
+		"cn": "Proverbes（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_expressions_idiomatiques_proverbes",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_expressions_idiomatiques_proverbes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jouer de la cithare pour un bœuf, parler à un mur"
+			],
+			"cn": [
+				"对牛弹琴"
+			]
+		},
+		"l_cn_expressions_idiomatiques_proverbes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"emprunter des flèches avec des bateaux de paille, utiliser les ressources de l'ennemi contre lui"
+			],
+			"cn": [
+				"草船借箭"
+			]
+		},
+		"l_cn_expressions_idiomatiques_proverbes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"se contredire soi-même, être inconsistant"
+			],
+			"cn": [
+				"自相矛盾"
+			]
+		},
+		"l_cn_expressions_idiomatiques_proverbes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les gouttes d'eau percent la pierre, la persévérance vient à bout de tout"
+			],
+			"cn": [
+				"滴水穿石"
+			]
+		},
+		"l_cn_expressions_idiomatiques_proverbes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les bonnes choses prennent du temps, la patience est une vertu"
+			],
+			"cn": [
+				"好事多磨"
+			]
+		},
+		"l_cn_expressions_idiomatiques_proverbes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mieux vaut voir une fois que d'entendre cent fois"
+			],
+			"cn": [
+				"百闻不如一见"
+			]
+		},
+		"l_cn_expressions_idiomatiques_proverbes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Allez! Bonne chance!"
+			],
+			"cn": [
+				"加油"
+			]
+		},
+		"l_cn_expressions_idiomatiques_proverbes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il n'y a rien que l'on puisse faire"
+			],
+			"cn": [
+				"没有办法"
+			]
+		},
+		"l_cn_expressions_idiomatiques_proverbes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Comme tu veux, peu importe"
+			],
+			"cn": [
+				"随便"
+			]
+		}
+	}
+}

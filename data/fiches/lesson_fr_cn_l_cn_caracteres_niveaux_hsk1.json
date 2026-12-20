@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_cn_caracteres_niveaux_hsk1",
+	"name": {
+		"fr": "HSK1",
+		"cn": "HSK1（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_caracteres_niveaux_hsk1",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_caracteres_niveaux_hsk1_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un"
+			],
+			"cn": [
+				"一"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk1_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux"
+			],
+			"cn": [
+				"二"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk1_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trois"
+			],
+			"cn": [
+				"三"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk1_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quatre"
+			],
+			"cn": [
+				"四"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk1_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cinq"
+			],
+			"cn": [
+				"五"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk1_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dix"
+			],
+			"cn": [
+				"十"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk1_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je / moi"
+			],
+			"cn": [
+				"我"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk1_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu / toi"
+			],
+			"cn": [
+				"你"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk1_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il"
+			],
+			"cn": [
+				"他"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk1_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"elle"
+			],
+			"cn": [
+				"她"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk1_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous"
+			],
+			"cn": [
+				"我们"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk1_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous"
+			],
+			"cn": [
+				"你们"
+			]
+		}
+	}
+}

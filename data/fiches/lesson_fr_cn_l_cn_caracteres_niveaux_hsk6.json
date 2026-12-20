@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_cn_caracteres_niveaux_hsk6",
+	"name": {
+		"fr": "HSK6",
+		"cn": "HSK6（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_caracteres_niveaux_hsk6",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_caracteres_niveaux_hsk6_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pensée"
+			],
+			"cn": [
+				"思维"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk6_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"logique"
+			],
+			"cn": [
+				"逻辑"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk6_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qualité"
+			],
+			"cn": [
+				"素质"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk6_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"conquérir"
+			],
+			"cn": [
+				"征服"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk6_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"débat"
+			],
+			"cn": [
+				"辩论"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk6_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vaste / étendu"
+			],
+			"cn": [
+				"广泛"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk6_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"explorer / discuter"
+			],
+			"cn": [
+				"探讨"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk6_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"présider / animer"
+			],
+			"cn": [
+				"主持"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk6_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"promouvoir"
+			],
+			"cn": [
+				"促进"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk6_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sérieux / grave"
+			],
+			"cn": [
+				"严肃"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk6_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bon / bien"
+			],
+			"cn": [
+				"好"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk6_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"montagne"
+			],
+			"cn": [
+				"山"
+			]
+		}
+	}
+}

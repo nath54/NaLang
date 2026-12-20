@@ -1,0 +1,104 @@
+{
+	"schema": 2,
+	"id": "l_cn_grammaire_temps_et_aspect_aspect_perfectif",
+	"name": {
+		"fr": "Aspect Perfectif",
+		"cn": "Aspect Perfectif（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_grammaire_temps_et_aspect_aspect_perfectif",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_grammaire_temps_et_aspect_aspect_perfectif_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tā kàn le shū"
+			],
+			"cn": [
+				"他看了书。"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_aspect_perfectif_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"wǒmen zuótiān qù le shànghǎi le"
+			],
+			"cn": [
+				"我们昨天去了上海了。"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_aspect_perfectif_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"wǒ yǐjīng chī le"
+			],
+			"cn": [
+				"我已经吃了。"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_aspect_perfectif_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tā gānggāng dào le"
+			],
+			"cn": [
+				"他刚刚到了。"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_aspect_perfectif_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"měitiān wǒ liù diǎn qǐchuáng"
+			],
+			"cn": [
+				"每天我六点起床。"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_aspect_perfectif_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tā chángcháng qù gōngyuán"
+			],
+			"cn": [
+				"他常常去公园。"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_aspect_perfectif_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"wǒ méi chī fàn"
+			],
+			"cn": [
+				"我没吃饭。"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_aspect_perfectif_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tā hái méi dào"
+			],
+			"cn": [
+				"他还没到。"
+			]
+		}
+	}
+}

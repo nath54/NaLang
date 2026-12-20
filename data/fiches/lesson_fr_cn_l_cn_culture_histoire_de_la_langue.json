@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_cn_culture_histoire_de_la_langue",
+	"name": {
+		"fr": "Histoire de la Langue",
+		"cn": "Histoire de la Langue（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_culture_histoire_de_la_langue",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_culture_histoire_de_la_langue_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"inscriptions sur os oraculaires"
+			],
+			"cn": [
+				"甲骨文"
+			]
+		},
+		"l_cn_culture_histoire_de_la_langue_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"écriture sigillaire"
+			],
+			"cn": [
+				"篆书"
+			]
+		},
+		"l_cn_culture_histoire_de_la_langue_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"écriture cléricale"
+			],
+			"cn": [
+				"隶书"
+			]
+		},
+		"l_cn_culture_histoire_de_la_langue_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"écriture courante"
+			],
+			"cn": [
+				"行书"
+			]
+		},
+		"l_cn_culture_histoire_de_la_langue_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"écriture cursive"
+			],
+			"cn": [
+				"草书"
+			]
+		},
+		"l_cn_culture_histoire_de_la_langue_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mandarin standard"
+			],
+			"cn": [
+				"普通话"
+			]
+		},
+		"l_cn_culture_histoire_de_la_langue_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cantonais"
+			],
+			"cn": [
+				"广东话"
+			]
+		},
+		"l_cn_culture_histoire_de_la_langue_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"shanghaïen"
+			],
+			"cn": [
+				"上海话"
+			]
+		},
+		"l_cn_culture_histoire_de_la_langue_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"hakka"
+			],
+			"cn": [
+				"客家话"
+			]
+		},
+		"l_cn_culture_histoire_de_la_langue_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"caractères simplifiés"
+			],
+			"cn": [
+				"简体字"
+			]
+		},
+		"l_cn_culture_histoire_de_la_langue_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"caractères traditionnels"
+			],
+			"cn": [
+				"繁体字"
+			]
+		},
+		"l_cn_culture_histoire_de_la_langue_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pinyin"
+			],
+			"cn": [
+				"拼音"
+			]
+		}
+	}
+}

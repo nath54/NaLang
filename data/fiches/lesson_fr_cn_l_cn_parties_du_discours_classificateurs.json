@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_cn_parties_du_discours_classificateurs",
+	"name": {
+		"fr": "Classificateurs",
+		"cn": "Classificateurs（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_parties_du_discours_classificateurs",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_parties_du_discours_classificateurs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce livre est très intéressant"
+			],
+			"cn": [
+				"这本书很有趣。"
+			]
+		},
+		"l_cn_parties_du_discours_classificateurs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Combien de personnes sont ici ?"
+			],
+			"cn": [
+				"几个人在这里？"
+			]
+		},
+		"l_cn_parties_du_discours_classificateurs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un poisson"
+			],
+			"cn": [
+				"一条鱼"
+			]
+		},
+		"l_cn_parties_du_discours_classificateurs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une table"
+			],
+			"cn": [
+				"一张桌子"
+			]
+		},
+		"l_cn_parties_du_discours_classificateurs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une paire de chaussures"
+			],
+			"cn": [
+				"一双鞋"
+			]
+		},
+		"l_cn_parties_du_discours_classificateurs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une personne"
+			],
+			"cn": [
+				"一 (yī) 个 (gè) 人"
+			]
+		},
+		"l_cn_parties_du_discours_classificateurs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux pommes"
+			],
+			"cn": [
+				"两 (liǎng) 个 (gè) 苹果"
+			]
+		},
+		"l_cn_parties_du_discours_classificateurs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un chien"
+			],
+			"cn": [
+				"一 (yī) 只 (zhī) 狗"
+			]
+		},
+		"l_cn_parties_du_discours_classificateurs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trois chats"
+			],
+			"cn": [
+				"三 (sān) 只 (zhī) 猫"
+			]
+		},
+		"l_cn_parties_du_discours_classificateurs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un livre"
+			],
+			"cn": [
+				"一 (yī) 本 (běn) 书"
+			]
+		},
+		"l_cn_parties_du_discours_classificateurs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux magazines"
+			],
+			"cn": [
+				"两 (liǎng) 本 (běn) 杂志"
+			]
+		},
+		"l_cn_parties_du_discours_classificateurs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pour les objets longs comme les poissons, les routes, les rivières"
+			],
+			"cn": [
+				"条"
+			]
+		}
+	}
+}

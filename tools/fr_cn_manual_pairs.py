@@ -112,3 +112,25 @@ MANUAL_PAIRS = {
         ("l'an dernier", "去年"),
     ],
 }
+
+MANUAL_PAIRS.update({
+    "l_cn_caracteres_niveaux_hsk4": [
+        ("expérience", "经验"), ("plan / projet", "计划"),
+        ("résoudre", "解决"), ("améliorer", "提高"),
+        ("influence / affecter", "影响"), ("environnement", "环境"),
+        ("responsabilité", "责任"), ("succès", "成功"),
+        ("persévérer", "坚持"), ("développer", "发展"),
+    ],
+    "l_cn_grammaire_structures_avancees_phrases_conditionnelles": [
+        ("Si j'étais toi, j'accepterais ce travail.", "如果我是你，我会接受那个工作。"),
+        ("S'il fait beau, j'irai au parc.", "如果天气好，我去公园。"),
+        ("Si tu veux, nous pouvons y aller ensemble.", "如果你愿意，我们可以一起去。"),
+        ("Si j'avais de l'argent, j'achèterais une voiture.", "如果我有钱，我会买车。"),
+        ("S'il pleut, nous resterons à la maison.", "如果下雨，我们就待在家里。"),
+        ("Si tu étudies, tu réussiras.", "如果你学习，你会成功。"),
+        ("Si elle vient, je serai content.", "如果她来，我会很高兴。"),
+        ("Si j'avais su, je serais venu.", "如果我知道，我就来了。"),
+        ("Si tu as le temps, appelle-moi.", "如果你有时间，给我打电话。"),
+        ("Si nous partons maintenant, nous arriverons à l'heure.", "如果我们现在出发，我们会准时到。"),
+    ],
+})

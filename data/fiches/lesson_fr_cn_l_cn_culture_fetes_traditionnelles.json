@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "l_cn_culture_fetes_traditionnelles",
+	"name": {
+		"fr": "Fetes Traditionnelles",
+		"cn": "Fetes Traditionnelles（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_culture_fetes_traditionnelles",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_culture_fetes_traditionnelles_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a deviné correctement l'énigme sur la lanterne"
+			],
+			"cn": [
+				"他猜对了灯谜。"
+			]
+		},
+		"l_cn_culture_fetes_traditionnelles_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils sont en train de nettoyer la tombe"
+			],
+			"cn": [
+				"他们在扫墓。"
+			]
+		},
+		"l_cn_culture_fetes_traditionnelles_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils mangent des zongzi"
+			],
+			"cn": [
+				"他们在吃粽子。"
+			]
+		},
+		"l_cn_culture_fetes_traditionnelles_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonne fête de la mi-automne !"
+			],
+			"cn": [
+				"中秋节快乐！"
+			]
+		},
+		"l_cn_culture_fetes_traditionnelles_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Chūn Jié Kuài Lè!"
+			],
+			"cn": [
+				"春节快乐！"
+			]
+		},
+		"l_cn_culture_fetes_traditionnelles_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tā cāi duìle dēngmí"
+			],
+			"cn": [
+				"他猜对了灯谜。"
+			]
+		},
+		"l_cn_culture_fetes_traditionnelles_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tāmen zài sǎomù"
+			],
+			"cn": [
+				"他们在扫墓。"
+			]
+		},
+		"l_cn_culture_fetes_traditionnelles_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tāmen zài chī zòngzi"
+			],
+			"cn": [
+				"他们在吃粽子。"
+			]
+		},
+		"l_cn_culture_fetes_traditionnelles_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Zhōng Qiū Jié Kuài Lè!"
+			],
+			"cn": [
+				"中秋节快乐！"
+			]
+		}
+	}
+}

@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_cn_parties_du_discours_noms",
+	"name": {
+		"fr": "Noms",
+		"cn": "Noms（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_parties_du_discours_noms",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_parties_du_discours_noms_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle travaille à l'école"
+			],
+			"cn": [
+				"她在学校工作。"
+			]
+		},
+		"l_cn_parties_du_discours_noms_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a un nouvel ordinateur"
+			],
+			"cn": [
+				"他有一台新电脑。"
+			]
+		},
+		"l_cn_parties_du_discours_noms_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le bonheur est le plus important"
+			],
+			"cn": [
+				"幸福是最重要的。"
+			]
+		},
+		"l_cn_parties_du_discours_noms_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai deux livres et trois chats"
+			],
+			"cn": [
+				"我有两本书和三只猫。"
+			]
+		},
+		"l_cn_parties_du_discours_noms_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est allée à la piscine"
+			],
+			"cn": [
+				"她去游泳池了。"
+			]
+		},
+		"l_cn_parties_du_discours_noms_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"papa"
+			],
+			"cn": [
+				"爸爸"
+			]
+		},
+		"l_cn_parties_du_discours_noms_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"maman"
+			],
+			"cn": [
+				"妈妈"
+			]
+		},
+		"l_cn_parties_du_discours_noms_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ami"
+			],
+			"cn": [
+				"朋友"
+			]
+		},
+		"l_cn_parties_du_discours_noms_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"enseignant"
+			],
+			"cn": [
+				"老师"
+			]
+		},
+		"l_cn_parties_du_discours_noms_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"étudiant"
+			],
+			"cn": [
+				"学生"
+			]
+		},
+		"l_cn_parties_du_discours_noms_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"école"
+			],
+			"cn": [
+				"学校"
+			]
+		},
+		"l_cn_parties_du_discours_noms_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"hôpital"
+			],
+			"cn": [
+				"医院"
+			]
+		}
+	}
+}

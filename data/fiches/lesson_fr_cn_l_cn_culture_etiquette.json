@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_cn_culture_etiquette",
+	"name": {
+		"fr": "etiquette",
+		"cn": "etiquette（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_culture_etiquette",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_culture_etiquette_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"poignée de main"
+			],
+			"cn": [
+				"握手"
+			]
+		},
+		"l_cn_culture_etiquette_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"hochement de tête"
+			],
+			"cn": [
+				"点头"
+			]
+		},
+		"l_cn_culture_etiquette_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"révérence"
+			],
+			"cn": [
+				"鞠躬"
+			]
+		},
+		"l_cn_culture_etiquette_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonjour"
+			],
+			"cn": [
+				"你好"
+			]
+		},
+		"l_cn_culture_etiquette_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"au revoir"
+			],
+			"cn": [
+				"再见"
+			]
+		},
+		"l_cn_culture_etiquette_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bon matin"
+			],
+			"cn": [
+				"早上好"
+			]
+		},
+		"l_cn_culture_etiquette_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonsoir"
+			],
+			"cn": [
+				"晚上好"
+			]
+		},
+		"l_cn_culture_etiquette_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"professeur"
+			],
+			"cn": [
+				"老师"
+			]
+		},
+		"l_cn_culture_etiquette_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"monsieur"
+			],
+			"cn": [
+				"先生"
+			]
+		},
+		"l_cn_culture_etiquette_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"madame"
+			],
+			"cn": [
+				"女士"
+			]
+		},
+		"l_cn_culture_etiquette_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mademoiselle"
+			],
+			"cn": [
+				"小姐"
+			]
+		},
+		"l_cn_culture_etiquette_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"offrir avec deux mains"
+			],
+			"cn": [
+				"双手递送"
+			]
+		}
+	}
+}

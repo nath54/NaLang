@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_cn_parties_du_discours_adverbes",
+	"name": {
+		"fr": "Adverbes",
+		"cn": "Adverbes（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_parties_du_discours_adverbes",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_parties_du_discours_adverbes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle parle rapidement"
+			],
+			"cn": [
+				"她说得很快。"
+			]
+		},
+		"l_cn_parties_du_discours_adverbes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce livre est extrêmement intéressant"
+			],
+			"cn": [
+				"这本书非常好看。"
+			]
+		},
+		"l_cn_parties_du_discours_adverbes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis en train d'étudier maintenant"
+			],
+			"cn": [
+				"我现在在学习。"
+			]
+		},
+		"l_cn_parties_du_discours_adverbes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il travaille là-bas"
+			],
+			"cn": [
+				"他在那里工作。"
+			]
+		},
+		"l_cn_parties_du_discours_adverbes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"toujours"
+			],
+			"cn": [
+				"总是"
+			]
+		},
+		"l_cn_parties_du_discours_adverbes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"souvent"
+			],
+			"cn": [
+				"经常"
+			]
+		},
+		"l_cn_parties_du_discours_adverbes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"d'habitude"
+			],
+			"cn": [
+				"平时"
+			]
+		},
+		"l_cn_parties_du_discours_adverbes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"parfois"
+			],
+			"cn": [
+				"有时"
+			]
+		},
+		"l_cn_parties_du_discours_adverbes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rarement"
+			],
+			"cn": [
+				"很少"
+			]
+		},
+		"l_cn_parties_du_discours_adverbes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jamais"
+			],
+			"cn": [
+				"从不"
+			]
+		},
+		"l_cn_parties_du_discours_adverbes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rapidement"
+			],
+			"cn": [
+				"快"
+			]
+		},
+		"l_cn_parties_du_discours_adverbes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lentement"
+			],
+			"cn": [
+				"慢"
+			]
+		}
+	}
+}

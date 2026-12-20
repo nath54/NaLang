@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_cn_caracteres_niveaux_hsk4",
+	"name": {
+		"fr": "HSK4",
+		"cn": "HSK4（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_caracteres_niveaux_hsk4",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_caracteres_niveaux_hsk4_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"expérience"
+			],
+			"cn": [
+				"经验"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk4_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"plan / projet"
+			],
+			"cn": [
+				"计划"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk4_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"résoudre"
+			],
+			"cn": [
+				"解决"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk4_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"améliorer"
+			],
+			"cn": [
+				"提高"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk4_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"influence / affecter"
+			],
+			"cn": [
+				"影响"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk4_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"environnement"
+			],
+			"cn": [
+				"环境"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk4_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"responsabilité"
+			],
+			"cn": [
+				"责任"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk4_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"succès"
+			],
+			"cn": [
+				"成功"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk4_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"persévérer"
+			],
+			"cn": [
+				"坚持"
+			]
+		},
+		"l_cn_caracteres_niveaux_hsk4_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"développer"
+			],
+			"cn": [
+				"发展"
+			]
+		}
+	}
+}

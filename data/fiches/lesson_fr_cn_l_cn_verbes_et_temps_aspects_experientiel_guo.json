@@ -1,0 +1,104 @@
+{
+	"schema": 2,
+	"id": "l_cn_verbes_et_temps_aspects_experientiel_guo",
+	"name": {
+		"fr": "Experientiel guo",
+		"cn": "Experientiel guo（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_verbes_et_temps_aspects_experientiel_guo",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_verbes_et_temps_aspects_experientiel_guo_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avoir mangé"
+			],
+			"cn": [
+				"吃过"
+			]
+		},
+		"l_cn_verbes_et_temps_aspects_experientiel_guo_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"être allé"
+			],
+			"cn": [
+				"去过"
+			]
+		},
+		"l_cn_verbes_et_temps_aspects_experientiel_guo_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avoir vu"
+			],
+			"cn": [
+				"看过"
+			]
+		},
+		"l_cn_verbes_et_temps_aspects_experientiel_guo_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avoir bu"
+			],
+			"cn": [
+				"喝过"
+			]
+		},
+		"l_cn_verbes_et_temps_aspects_experientiel_guo_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avoir étudié"
+			],
+			"cn": [
+				"学习过"
+			]
+		},
+		"l_cn_verbes_et_temps_aspects_experientiel_guo_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avoir rencontré / vu"
+			],
+			"cn": [
+				"见过"
+			]
+		},
+		"l_cn_verbes_et_temps_aspects_experientiel_guo_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avoir entendu"
+			],
+			"cn": [
+				"听过"
+			]
+		},
+		"l_cn_verbes_et_temps_aspects_experientiel_guo_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avoir acheté"
+			],
+			"cn": [
+				"买过"
+			]
+		}
+	}
+}

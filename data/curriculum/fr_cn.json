@@ -100,7 +100,8 @@
 					"exercises": "Caracteres/Bases/Traits_Fondamentaux.json",
 					"prerequisites": [
 						"l_cn_caracteres_bases_radicaux_communs"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_caracteres_bases_traits_fondamentaux.json"
 				},
 				{
 					"id": "l_cn_caracteres_niveaux_hsk1",
@@ -109,7 +110,8 @@
 					"exercises": "Caracteres/Niveaux/HSK1.json",
 					"prerequisites": [
 						"l_cn_caracteres_bases_traits_fondamentaux"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk1.json"
 				},
 				{
 					"id": "l_cn_caracteres_niveaux_hsk2",
@@ -138,7 +140,8 @@
 					"exercises": "Caracteres/Niveaux/HSK4.json",
 					"prerequisites": [
 						"l_cn_caracteres_niveaux_hsk3"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk4.json"
 				},
 				{
 					"id": "l_cn_caracteres_niveaux_hsk5",
@@ -157,7 +160,8 @@
 					"exercises": "Caracteres/Niveaux/HSK6.json",
 					"prerequisites": [
 						"l_cn_caracteres_niveaux_hsk5"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk6.json"
 				}
 			]
 		},
@@ -230,7 +234,8 @@
 					"exercises": "Grammaire/Particules/Ba_ba.json",
 					"prerequisites": [
 						"l_cn_prononciation_sons_specifiques_sons_difficiles"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_grammaire_particules_ba_ba.json"
 				},
 				{
 					"id": "l_cn_grammaire_particules_de_de",
@@ -299,7 +304,8 @@
 					"exercises": "Grammaire/Structures_Avancees/Comparaisons.json",
 					"prerequisites": [
 						"l_cn_grammaire_structure_de_base_questions"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_grammaire_structures_avancees_comparaisons.json"
 				},
 				{
 					"id": "l_cn_grammaire_structures_avancees_complement_de_direction",
@@ -308,7 +314,8 @@
 					"exercises": "Grammaire/Structures_Avancees/Complement_de_Direction.json",
 					"prerequisites": [
 						"l_cn_grammaire_structures_avancees_comparaisons"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_grammaire_structures_avancees_complement_de_direction.json"
 				},
 				{
 					"id": "l_cn_grammaire_structures_avancees_complement_de_resultat",
@@ -317,7 +324,8 @@
 					"exercises": "Grammaire/Structures_Avancees/Complement_de_Resultat.json",
 					"prerequisites": [
 						"l_cn_grammaire_structures_avancees_complement_de_direction"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_grammaire_structures_avancees_complement_de_resultat.json"
 				},
 				{
 					"id": "l_cn_grammaire_structures_avancees_phrases_conditionnelles",
@@ -326,7 +334,8 @@
 					"exercises": "Grammaire/Structures_Avancees/Phrases_Conditionnelles.json",
 					"prerequisites": [
 						"l_cn_grammaire_structures_avancees_complement_de_resultat"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_grammaire_structures_avancees_phrases_conditionnelles.json"
 				},
 				{
 					"id": "l_cn_grammaire_temps_et_aspect_aspect_perfectif",
@@ -335,7 +344,8 @@
 					"exercises": "Grammaire/Temps_et_Aspect/Aspect_Perfectif.json",
 					"prerequisites": [
 						"l_cn_grammaire_structures_avancees_phrases_conditionnelles"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_grammaire_temps_et_aspect_aspect_perfectif.json"
 				},
 				{
 					"id": "l_cn_grammaire_temps_et_aspect_aspect_progressif",
@@ -344,7 +354,8 @@
 					"exercises": "Grammaire/Temps_et_Aspect/Aspect_Progressif.json",
 					"prerequisites": [
 						"l_cn_grammaire_temps_et_aspect_aspect_perfectif"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_grammaire_temps_et_aspect_aspect_progressif.json"
 				},
 				{
 					"id": "l_cn_grammaire_temps_et_aspect_futur",
@@ -353,7 +364,8 @@
 					"exercises": "Grammaire/Temps_et_Aspect/Futur.json",
 					"prerequisites": [
 						"l_cn_grammaire_temps_et_aspect_aspect_progressif"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_grammaire_temps_et_aspect_futur.json"
 				},
 				{
 					"id": "l_cn_grammaire_temps_et_aspect_passe",
@@ -362,7 +374,8 @@
 					"exercises": "Grammaire/Temps_et_Aspect/Passe.json",
 					"prerequisites": [
 						"l_cn_grammaire_temps_et_aspect_futur"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_grammaire_temps_et_aspect_passe.json"
 				},
 				{
 					"id": "l_cn_grammaire_temps_et_aspect_present",
@@ -371,7 +384,8 @@
 					"exercises": "Grammaire/Temps_et_Aspect/Present.json",
 					"prerequisites": [
 						"l_cn_grammaire_temps_et_aspect_passe"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_grammaire_temps_et_aspect_present.json"
 				}
 			]
 		},
@@ -387,7 +401,8 @@
 					"exercises": "Parties_du_Discours/Adjectifs.json",
 					"prerequisites": [
 						"l_cn_grammaire_temps_et_aspect_present"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_adjectifs.json"
 				},
 				{
 					"id": "l_cn_parties_du_discours_adverbes",
@@ -396,7 +411,8 @@
 					"exercises": "Parties_du_Discours/Adverbes.json",
 					"prerequisites": [
 						"l_cn_parties_du_discours_adjectifs"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_adverbes.json"
 				},
 				{
 					"id": "l_cn_parties_du_discours_classificateurs",
@@ -405,7 +421,8 @@
 					"exercises": "Parties_du_Discours/Classificateurs.json",
 					"prerequisites": [
 						"l_cn_parties_du_discours_adverbes"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_classificateurs.json"
 				},
 				{
 					"id": "l_cn_parties_du_discours_noms",
@@ -414,7 +431,8 @@
 					"exercises": "Parties_du_Discours/Noms.json",
 					"prerequisites": [
 						"l_cn_parties_du_discours_classificateurs"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_noms.json"
 				},
 				{
 					"id": "l_cn_parties_du_discours_pronoms",
@@ -423,7 +441,8 @@
 					"exercises": "Parties_du_Discours/Pronoms.json",
 					"prerequisites": [
 						"l_cn_parties_du_discours_noms"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_pronoms.json"
 				},
 				{
 					"id": "l_cn_parties_du_discours_verbes",
@@ -432,7 +451,8 @@
 					"exercises": "Parties_du_Discours/Verbes.json",
 					"prerequisites": [
 						"l_cn_parties_du_discours_pronoms"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_verbes.json"
 				}
 			]
 		},
@@ -448,7 +468,8 @@
 					"exercises": "Verbes_et_Temps/Aspects/Continuatif_zhe.json",
 					"prerequisites": [
 						"l_cn_parties_du_discours_verbes"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_aspects_continuatif_zhe.json"
 				},
 				{
 					"id": "l_cn_verbes_et_temps_aspects_experientiel_guo",
@@ -457,7 +478,8 @@
 					"exercises": "Verbes_et_Temps/Aspects/Experientiel_guo.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_aspects_continuatif_zhe"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_aspects_experientiel_guo.json"
 				},
 				{
 					"id": "l_cn_verbes_et_temps_aspects_perfectif_le",
@@ -466,7 +488,8 @@
 					"exercises": "Verbes_et_Temps/Aspects/Perfectif_le.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_aspects_experientiel_guo"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_aspects_perfectif_le.json"
 				},
 				{
 					"id": "l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai",
@@ -475,7 +498,8 @@
 					"exercises": "Verbes_et_Temps/Aspects/Progressif_zai_zhengzai.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_aspects_perfectif_le"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai.json"
 				},
 				{
 					"id": "l_cn_verbes_et_temps_expressions_temporelles_futur",
@@ -484,7 +508,8 @@
 					"exercises": "Verbes_et_Temps/Expressions_Temporelles/Futur.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_expressions_temporelles_futur.json"
 				},
 				{
 					"id": "l_cn_verbes_et_temps_expressions_temporelles_habitude",
@@ -493,7 +518,8 @@
 					"exercises": "Verbes_et_Temps/Expressions_Temporelles/Habitude.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_expressions_temporelles_futur"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_expressions_temporelles_habitude.json"
 				},
 				{
 					"id": "l_cn_verbes_et_temps_expressions_temporelles_passe",
@@ -502,7 +528,8 @@
 					"exercises": "Verbes_et_Temps/Expressions_Temporelles/Passe.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_expressions_temporelles_habitude"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_expressions_temporelles_passe.json"
 				},
 				{
 					"id": "l_cn_verbes_et_temps_expressions_temporelles_present",
@@ -511,7 +538,8 @@
 					"exercises": "Verbes_et_Temps/Expressions_Temporelles/Present.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_expressions_temporelles_passe"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_expressions_temporelles_present.json"
 				},
 				{
 					"id": "l_cn_verbes_et_temps_modalites_capacite_neng_ke_yi",
@@ -520,7 +548,8 @@
 					"exercises": "Verbes_et_Temps/Modalites/Capacite_Neng_Ke_Yi.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_expressions_temporelles_present"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_modalites_capacite_neng_ke_yi.json"
 				},
 				{
 					"id": "l_cn_verbes_et_temps_modalites_necessite_yao_de",
@@ -529,7 +558,8 @@
 					"exercises": "Verbes_et_Temps/Modalites/Necessite_Yao_De.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_modalites_capacite_neng_ke_yi"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_modalites_necessite_yao_de.json"
 				},
 				{
 					"id": "l_cn_verbes_et_temps_modalites_permission_ke_yi",
@@ -538,7 +568,8 @@
 					"exercises": "Verbes_et_Temps/Modalites/Permission_Ke_Yi.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_modalites_necessite_yao_de"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_modalites_permission_ke_yi.json"
 				},
 				{
 					"id": "l_cn_verbes_et_temps_modalites_possibilite_hui",
@@ -547,7 +578,8 @@
 					"exercises": "Verbes_et_Temps/Modalites/Possibilite_Hui.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_modalites_permission_ke_yi"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_modalites_possibilite_hui.json"
 				},
 				{
 					"id": "l_cn_verbes_et_temps_structure_de_base_marqueurs_de_temps",
@@ -556,7 +588,8 @@
 					"exercises": "Verbes_et_Temps/Structure_de_Base/Marqueurs_de_Temps.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_modalites_possibilite_hui"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structure_de_base_marqueurs_de_temps.json"
 				},
 				{
 					"id": "l_cn_verbes_et_temps_structure_de_base_verbes_invariables",
@@ -565,7 +598,8 @@
 					"exercises": "Verbes_et_Temps/Structure_de_Base/Verbes_Invariables.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_structure_de_base_marqueurs_de_temps"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structure_de_base_verbes_invariables.json"
 				},
 				{
 					"id": "l_cn_verbes_et_temps_structures_speciales_complement_de_potentialite",
@@ -574,7 +608,8 @@
 					"exercises": "Verbes_et_Temps/Structures_Speciales/Complement_de_Potentialite.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_structure_de_base_verbes_invariables"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structures_speciales_complement_de_potentialite.json"
 				},
 				{
 					"id": "l_cn_verbes_et_temps_structures_speciales_verbes_directionnels",
@@ -583,7 +618,8 @@
 					"exercises": "Verbes_et_Temps/Structures_Speciales/Verbes_Directionnels.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_structures_speciales_complement_de_potentialite"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structures_speciales_verbes_directionnels.json"
 				},
 				{
 					"id": "l_cn_verbes_et_temps_structures_speciales_verbes_en_serie",
@@ -592,7 +628,8 @@
 					"exercises": "Verbes_et_Temps/Structures_Speciales/Verbes_en_Serie.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_structures_speciales_verbes_directionnels"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structures_speciales_verbes_en_serie.json"
 				},
 				{
 					"id": "l_cn_verbes_et_temps_structures_speciales_verbes_resultatifs",
@@ -601,7 +638,8 @@
 					"exercises": "Verbes_et_Temps/Structures_Speciales/Verbes_Resultatifs.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_structures_speciales_verbes_en_serie"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structures_speciales_verbes_resultatifs.json"
 				}
 			]
 		},
@@ -617,7 +655,8 @@
 					"exercises": "Culture/Calendrier_Chinois.json",
 					"prerequisites": [
 						"l_cn_verbes_et_temps_structures_speciales_verbes_resultatifs"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_culture_calendrier_chinois.json"
 				},
 				{
 					"id": "l_cn_culture_etiquette",
@@ -626,7 +665,8 @@
 					"exercises": "Culture/etiquette.json",
 					"prerequisites": [
 						"l_cn_culture_calendrier_chinois"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_culture_etiquette.json"
 				},
 				{
 					"id": "l_cn_culture_fetes_traditionnelles",
@@ -635,7 +675,8 @@
 					"exercises": "Culture/Fetes_Traditionnelles.json",
 					"prerequisites": [
 						"l_cn_culture_etiquette"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_culture_fetes_traditionnelles.json"
 				},
 				{
 					"id": "l_cn_culture_histoire_de_la_langue",
@@ -644,7 +685,8 @@
 					"exercises": "Culture/Histoire_de_la_Langue.json",
 					"prerequisites": [
 						"l_cn_culture_fetes_traditionnelles"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_culture_histoire_de_la_langue.json"
 				}
 			]
 		},
@@ -660,7 +702,8 @@
 					"exercises": "Expressions_Idiomatiques/Chengyu.json",
 					"prerequisites": [
 						"l_cn_culture_histoire_de_la_langue"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_expressions_idiomatiques_chengyu.json"
 				},
 				{
 					"id": "l_cn_expressions_idiomatiques_expressions_courantes",
@@ -669,7 +712,8 @@
 					"exercises": "Expressions_Idiomatiques/Expressions_Courantes.json",
 					"prerequisites": [
 						"l_cn_expressions_idiomatiques_chengyu"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_expressions_idiomatiques_expressions_courantes.json"
 				},
 				{
 					"id": "l_cn_expressions_idiomatiques_proverbes",
@@ -678,7 +722,8 @@
 					"exercises": "Expressions_Idiomatiques/Proverbes.json",
 					"prerequisites": [
 						"l_cn_expressions_idiomatiques_expressions_courantes"
-					]
+					],
+					"sheet": "lesson_fr_cn_l_cn_expressions_idiomatiques_proverbes.json"
 				}
 			]
 		}

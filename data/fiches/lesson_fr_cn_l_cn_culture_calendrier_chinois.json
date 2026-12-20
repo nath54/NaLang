@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_cn_culture_calendrier_chinois",
+	"name": {
+		"fr": "Calendrier Chinois",
+		"cn": "Calendrier Chinois（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_culture_calendrier_chinois",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_culture_calendrier_chinois_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Rat"
+			],
+			"cn": [
+				"鼠"
+			]
+		},
+		"l_cn_culture_calendrier_chinois_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bœuf"
+			],
+			"cn": [
+				"牛"
+			]
+		},
+		"l_cn_culture_calendrier_chinois_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tigre"
+			],
+			"cn": [
+				"虎"
+			]
+		},
+		"l_cn_culture_calendrier_chinois_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Lapin"
+			],
+			"cn": [
+				"兔"
+			]
+		},
+		"l_cn_culture_calendrier_chinois_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Dragon"
+			],
+			"cn": [
+				"龙"
+			]
+		},
+		"l_cn_culture_calendrier_chinois_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Serpent"
+			],
+			"cn": [
+				"蛇"
+			]
+		},
+		"l_cn_culture_calendrier_chinois_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cheval"
+			],
+			"cn": [
+				"马"
+			]
+		},
+		"l_cn_culture_calendrier_chinois_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Chèvre"
+			],
+			"cn": [
+				"羊"
+			]
+		},
+		"l_cn_culture_calendrier_chinois_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Singe"
+			],
+			"cn": [
+				"猴"
+			]
+		},
+		"l_cn_culture_calendrier_chinois_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Coq"
+			],
+			"cn": [
+				"鸡"
+			]
+		},
+		"l_cn_culture_calendrier_chinois_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Chien"
+			],
+			"cn": [
+				"狗"
+			]
+		},
+		"l_cn_culture_calendrier_chinois_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cochon"
+			],
+			"cn": [
+				"猪"
+			]
+		}
+	}
+}

@@ -1,0 +1,137 @@
+{
+	"schema": 2,
+	"id": "l_cn_grammaire_temps_et_aspect_passe",
+	"name": {
+		"fr": "Passe",
+		"cn": "Passe（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_grammaire_temps_et_aspect_passe",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_grammaire_temps_et_aspect_passe_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"wo kan le zhe bu dian ying"
+			],
+			"cn": [
+				"我看了这部电影。"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_passe_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ni mei kan guo na bu dian ying"
+			],
+			"cn": [
+				"你没看过那部电影。"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_passe_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"wo chi le wan fan"
+			],
+			"cn": [
+				"我吃了晚饭。"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_passe_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"wo chi guo wan fan"
+			],
+			"cn": [
+				"我吃过晚饭。"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_passe_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ta qu le Ri ben"
+			],
+			"cn": [
+				"他去了日本。"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_passe_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ta qu guo Ri ben"
+			],
+			"cn": [
+				"他去过日本。"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_passe_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ta yi qian zhu zai Shang hai"
+			],
+			"cn": [
+				"他以前住在上海。"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_passe_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Avant, précédemment"
+			],
+			"cn": [
+				"以前"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_passe_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Une fois, déjà"
+			],
+			"cn": [
+				"曾经"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_passe_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"À ce moment-là"
+			],
+			"cn": [
+				"当时"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_passe_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"À cette époque"
+			],
+			"cn": [
+				"那时候"
+			]
+		}
+	}
+}

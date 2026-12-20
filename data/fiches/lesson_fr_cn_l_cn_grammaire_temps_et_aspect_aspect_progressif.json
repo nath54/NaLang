@@ -1,0 +1,104 @@
+{
+	"schema": 2,
+	"id": "l_cn_grammaire_temps_et_aspect_aspect_progressif",
+	"name": {
+		"fr": "Aspect Progressif",
+		"cn": "Aspect Progressif（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_grammaire_temps_et_aspect_aspect_progressif",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_grammaire_temps_et_aspect_aspect_progressif_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en train de lire un livre"
+			],
+			"cn": [
+				"正在看书"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_aspect_progressif_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en train de cuisiner"
+			],
+			"cn": [
+				"正在做饭"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_aspect_progressif_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en train d'écrire"
+			],
+			"cn": [
+				"正在写字"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_aspect_progressif_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Que fais-tu (en ce moment) ?"
+			],
+			"cn": [
+				"你在做什么呢？"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_aspect_progressif_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est en train de dormir"
+			],
+			"cn": [
+				"他正在睡觉呢。"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_aspect_progressif_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis en train de chercher une solution"
+			],
+			"cn": [
+				"我正在想办法呢。"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_aspect_progressif_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est en train de regarder la télévision"
+			],
+			"cn": [
+				"他在看电视。"
+			]
+		},
+		"l_cn_grammaire_temps_et_aspect_aspect_progressif_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il regarde la télévision (habituellement)"
+			],
+			"cn": [
+				"他看电视。"
+			]
+		}
+	}
+}

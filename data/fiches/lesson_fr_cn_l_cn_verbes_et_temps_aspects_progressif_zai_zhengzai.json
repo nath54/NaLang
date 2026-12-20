@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai",
+	"name": {
+		"fr": "Progressif zai zhengzai",
+		"cn": "Progressif zai zhengzai（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis en train de manger"
+			],
+			"cn": [
+				"我在吃饭。"
+			]
+		},
+		"l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Hier après-midi, il était en train de faire ses devoirs"
+			],
+			"cn": [
+				"昨天下午他在写作业。"
+			]
+		},
+		"l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis en train de regarder la télévision"
+			],
+			"cn": [
+				"我正在看电视。"
+			]
+		},
+		"l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est en train d'apprendre le chinois"
+			],
+			"cn": [
+				"他正在学习中文。"
+			]
+		},
+		"l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis en train de travailler maintenant"
+			],
+			"cn": [
+				"现在我在工作。"
+			]
+		},
+		"l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis précisément en train de travailler maintenant"
+			],
+			"cn": [
+				"现在我正在工作。"
+			]
+		},
+		"l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis en train de lire un livre"
+			],
+			"cn": [
+				"我在看书。"
+			]
+		},
+		"l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis en train de lire un livre (insistance)"
+			],
+			"cn": [
+				"我正在看书。"
+			]
+		},
+		"l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"marqueur progressif"
+			],
+			"cn": [
+				"在"
+			]
+		}
+	}
+}

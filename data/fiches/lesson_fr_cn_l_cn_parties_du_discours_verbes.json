@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_cn_parties_du_discours_verbes",
+	"name": {
+		"fr": "Verbes",
+		"cn": "Verbes（中文）"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"lesson": "l_cn_parties_du_discours_verbes",
+	"curriculum": "fr_cn",
+	"elements": {
+		"l_cn_parties_du_discours_verbes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il mange une pomme"
+			],
+			"cn": [
+				"他吃苹果。"
+			]
+		},
+		"l_cn_parties_du_discours_verbes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il ne mange pas de pomme"
+			],
+			"cn": [
+				"他不吃苹果。"
+			]
+		},
+		"l_cn_parties_du_discours_verbes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il n'a pas mangé de pomme"
+			],
+			"cn": [
+				"他没吃苹果。"
+			]
+		},
+		"l_cn_parties_du_discours_verbes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Manges-tu une pomme ?"
+			],
+			"cn": [
+				"你吃苹果吗？"
+			]
+		},
+		"l_cn_parties_du_discours_verbes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'aime apprendre le chinois"
+			],
+			"cn": [
+				"我喜欢学习中文。"
+			]
+		},
+		"l_cn_parties_du_discours_verbes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"être"
+			],
+			"cn": [
+				"是"
+			]
+		},
+		"l_cn_parties_du_discours_verbes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avoir"
+			],
+			"cn": [
+				"有"
+			]
+		},
+		"l_cn_parties_du_discours_verbes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"faire"
+			],
+			"cn": [
+				"做"
+			]
+		},
+		"l_cn_parties_du_discours_verbes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aller"
+			],
+			"cn": [
+				"去"
+			]
+		},
+		"l_cn_parties_du_discours_verbes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"venir"
+			],
+			"cn": [
+				"来"
+			]
+		},
+		"l_cn_parties_du_discours_verbes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"manger"
+			],
+			"cn": [
+				"吃"
+			]
+		},
+		"l_cn_parties_du_discours_verbes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"boire"
+			],
+			"cn": [
+				"喝"
+			]
+		}
+	}
+}
