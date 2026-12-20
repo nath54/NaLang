@@ -268,6 +268,73 @@
 					"sheet": "lesson_de_fr_l_fr_imperatif.json"
 				}
 			]
+		},
+		{
+			"id": "u4_vie_quotidienne",
+			"title": "Alltag und Kommunikation",
+			"description": "Uhrzeit und Datum, Wetter, Einkaufen, Restaurant, Verkehr und Freizeit.",
+			"lessons": [
+				{
+					"id": "l_fr_heure_date",
+					"title": "Uhrzeit und Datum",
+					"course": "Vocabulaire/Heure_et_Date.txt",
+					"exercises": "Vocabulaire/Heure_et_Date.json",
+					"prerequisites": [
+						"l_fr_imperatif"
+					],
+					"sheet": "lesson_de_fr_l_fr_heure_date.json"
+				},
+				{
+					"id": "l_fr_meteo",
+					"title": "Wetter und Jahreszeiten",
+					"course": "Vocabulaire/Meteo.txt",
+					"exercises": "Vocabulaire/Meteo.json",
+					"prerequisites": [
+						"l_fr_heure_date"
+					],
+					"sheet": "lesson_de_fr_l_fr_meteo.json"
+				},
+				{
+					"id": "l_fr_achats",
+					"title": "Einkaufen und Preise",
+					"course": "Vocabulaire/Achats.txt",
+					"exercises": "Vocabulaire/Achats.json",
+					"prerequisites": [
+						"l_fr_meteo"
+					],
+					"sheet": "lesson_de_fr_l_fr_achats.json"
+				},
+				{
+					"id": "l_fr_restaurant",
+					"title": "Im Restaurant",
+					"course": "Vocabulaire/Restaurant.txt",
+					"exercises": "Vocabulaire/Restaurant.json",
+					"prerequisites": [
+						"l_fr_achats"
+					],
+					"sheet": "lesson_de_fr_l_fr_restaurant.json"
+				},
+				{
+					"id": "l_fr_transports",
+					"title": "Unterwegs und Verkehr",
+					"course": "Vocabulaire/Transports.txt",
+					"exercises": "Vocabulaire/Transports.json",
+					"prerequisites": [
+						"l_fr_restaurant"
+					],
+					"sheet": "lesson_de_fr_l_fr_transports.json"
+				},
+				{
+					"id": "l_fr_loisirs",
+					"title": "Freizeit und Hobbys",
+					"course": "Vocabulaire/Loisirs.txt",
+					"exercises": "Vocabulaire/Loisirs.json",
+					"prerequisites": [
+						"l_fr_transports"
+					],
+					"sheet": "lesson_de_fr_l_fr_loisirs.json"
+				}
+			]
 		}
 	]
 }

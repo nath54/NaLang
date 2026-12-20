@@ -1,0 +1,31 @@
+{
+	"schema": 2,
+	"id": "l_fr_meteo",
+	"name": {
+		"de": "Wetter und Jahreszeiten",
+		"fr": "Le temps et les saisons"
+	},
+	"langs": ["de", "fr"],
+	"lesson": "l_fr_meteo",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_meteo_01": {"importance": {"default": 0.5}, "de": ["Wie ist das Wetter?"], "fr": ["Quel temps fait-il ?"]},
+		"l_fr_meteo_02": {"importance": {"default": 0.5}, "de": ["Das Wetter ist schön."], "fr": ["Il fait beau."]},
+		"l_fr_meteo_03": {"importance": {"default": 0.5}, "de": ["Es ist kalt."], "fr": ["Il fait froid."]},
+		"l_fr_meteo_04": {"importance": {"default": 0.5}, "de": ["Es ist warm."], "fr": ["Il fait chaud."]},
+		"l_fr_meteo_05": {"importance": {"default": 0.5}, "de": ["Es regnet."], "fr": ["Il pleut."]},
+		"l_fr_meteo_06": {"importance": {"default": 0.5}, "de": ["Es schneit."], "fr": ["Il neige."]},
+		"l_fr_meteo_07": {"importance": {"default": 0.5}, "de": ["Es ist sonnig."], "fr": ["Il y a du soleil."]},
+		"l_fr_meteo_08": {"importance": {"default": 0.5}, "de": ["Es ist windig."], "fr": ["Il y a du vent."]},
+		"l_fr_meteo_09": {"importance": {"default": 0.5}, "de": ["Es ist bewölkt."], "fr": ["Il y a des nuages."]},
+		"l_fr_meteo_10": {"importance": {"default": 0.5}, "de": ["der Regen"], "fr": ["la pluie"]},
+		"l_fr_meteo_11": {"importance": {"default": 0.5}, "de": ["der Schnee"], "fr": ["la neige"]},
+		"l_fr_meteo_12": {"importance": {"default": 0.5}, "de": ["die Sonne"], "fr": ["le soleil"]},
+		"l_fr_meteo_13": {"importance": {"default": 0.5}, "de": ["der Wind"], "fr": ["le vent"]},
+		"l_fr_meteo_14": {"importance": {"default": 0.5}, "de": ["der Frühling"], "fr": ["le printemps"]},
+		"l_fr_meteo_15": {"importance": {"default": 0.5}, "de": ["der Sommer"], "fr": ["l'été"]},
+		"l_fr_meteo_16": {"importance": {"default": 0.5}, "de": ["der Herbst"], "fr": ["l'automne"]},
+		"l_fr_meteo_17": {"importance": {"default": 0.5}, "de": ["der Winter"], "fr": ["l'hiver"]},
+		"l_fr_meteo_18": {"importance": {"default": 0.5}, "de": ["Im Sommer ist es heiß."], "fr": ["En été, il fait chaud."]}
+	}
+}

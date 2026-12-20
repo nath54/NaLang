@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_transports",
+	"src": "de",
+	"dst": "fr",
+	"title": "Unterwegs und Verkehr – Übungen",
+	"subtopics": [
+		{
+			"id": "transports",
+			"title": "Verkehrsmittel",
+			"exercises": [
+				{
+					"id": "l_fr_transports_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la gare“?",
+					"choices": ["der Flughafen", "der Bahnhof", "die Haltestelle"],
+					"answer": 1,
+					"explanation": "la gare = der Bahnhof."
+				},
+				{
+					"id": "l_fr_transports_s01_ex02",
+					"type": "cloze",
+					"prompt": "der Zug = un ___",
+					"translation": "der Zug = un train",
+					"answer": ["train"],
+					"explanation": "un train = der Zug."
+				},
+				{
+					"id": "l_fr_transports_s01_ex03",
+					"type": "cloze",
+					"prompt": "das Fahrrad = un ___",
+					"translation": "das Fahrrad = un vélo",
+					"answer": ["vélo"],
+					"explanation": "un vélo = das Fahrrad."
+				},
+				{
+					"id": "l_fr_transports_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Flughafen",
+					"answer": ["un aéroport"],
+					"explanation": "un aéroport = der Flughafen."
+				}
+			]
+		},
+		{
+			"id": "chemin",
+			"title": "Nach dem Weg fragen",
+			"exercises": [
+				{
+					"id": "l_fr_transports_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie fragt man „Wo ist der Bahnhof?“",
+					"choices": ["Où est la gare ?", "Quand part le train ?", "C'est combien ?"],
+					"answer": 0,
+					"explanation": "Où est la gare ? = Wo ist der Bahnhof?"
+				},
+				{
+					"id": "l_fr_transports_s02_ex02",
+					"type": "cloze",
+					"prompt": "Biegen Sie rechts ab. = Tournez à ___.",
+					"translation": "Biegen Sie rechts ab. = Tournez à droite.",
+					"answer": ["droite"],
+					"explanation": "à droite = rechts."
+				},
+				{
+					"id": "l_fr_transports_s02_ex03",
+					"type": "cloze",
+					"prompt": "Es ist geradeaus. = C'est tout ___.",
+					"translation": "Es ist geradeaus. = C'est tout droit.",
+					"answer": ["droit"],
+					"explanation": "tout droit = geradeaus."
+				},
+				{
+					"id": "l_fr_transports_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ist es weit?",
+					"answer": ["C'est loin ?"],
+					"explanation": "C'est loin ? = Ist es weit?"
+				}
+			]
+		},
+		{
+			"id": "voyager",
+			"title": "Mit Verkehrsmitteln fahren",
+			"exercises": [
+				{
+					"id": "l_fr_transports_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „Je vais à pied“?",
+					"choices": ["Ich nehme die U-Bahn.", "Ich gehe zu Fuß.", "Ich fahre mit dem Zug."],
+					"answer": 1,
+					"explanation": "Je vais à pied. = Ich gehe zu Fuß."
+				},
+				{
+					"id": "l_fr_transports_s03_ex02",
+					"type": "cloze",
+					"prompt": "Wann fährt der Zug ab? = À quelle heure ___ le train ?",
+					"translation": "Wann fährt der Zug ab? = À quelle heure part le train ?",
+					"answer": ["part"],
+					"explanation": "partir: il part = er fährt ab."
+				},
+				{
+					"id": "l_fr_transports_s03_ex03",
+					"type": "cloze",
+					"prompt": "Ich nehme die U-Bahn. = Je prends le ___.",
+					"translation": "Ich nehme die U-Bahn. = Je prends le métro.",
+					"answer": ["métro"],
+					"explanation": "le métro = die U-Bahn."
+				},
+				{
+					"id": "l_fr_transports_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Eine Fahrkarte nach Paris, bitte.",
+					"answer": ["Un billet pour Paris, s'il vous plaît."],
+					"explanation": "Un billet pour Paris, s'il vous plaît. = Eine Fahrkarte nach Paris, bitte."
+				}
+			]
+		}
+	]
+}

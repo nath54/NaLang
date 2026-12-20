@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_heure_date",
+	"src": "de",
+	"dst": "fr",
+	"title": "Uhrzeit und Datum – Übungen",
+	"subtopics": [
+		{
+			"id": "heure",
+			"title": "Uhrzeit",
+			"exercises": [
+				{
+					"id": "l_fr_heure_date_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie fragt man „Wie spät ist es?“",
+					"choices": ["Quel temps fait-il ?", "Quelle heure est-il ?", "Quel âge as-tu ?"],
+					"answer": 1,
+					"explanation": "Quelle heure est-il ? = Wie spät ist es?"
+				},
+				{
+					"id": "l_fr_heure_date_s01_ex02",
+					"type": "cloze",
+					"prompt": "Es ist zwei Uhr. = Il est ___ heures.",
+					"translation": "Es ist zwei Uhr. = Il est deux heures.",
+					"answer": ["deux"],
+					"explanation": "Il est deux heures. = Es ist zwei Uhr."
+				},
+				{
+					"id": "l_fr_heure_date_s01_ex03",
+					"type": "cloze",
+					"prompt": "Viertel nach zwei = Il est deux heures et ___.",
+					"translation": "Viertel nach zwei = Il est deux heures et quart.",
+					"answer": ["quart"],
+					"explanation": "et quart = Viertel nach."
+				},
+				{
+					"id": "l_fr_heure_date_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: halb drei",
+					"answer": ["Il est deux heures et demie."],
+					"explanation": "Il est deux heures et demie. = halb drei."
+				}
+			]
+		},
+		{
+			"id": "jours_mois",
+			"title": "Wochentage und Monate",
+			"exercises": [
+				{
+					"id": "l_fr_heure_date_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „mercredi“?",
+					"choices": ["Montag", "Mittwoch", "Freitag"],
+					"answer": 1,
+					"explanation": "mercredi = Mittwoch."
+				},
+				{
+					"id": "l_fr_heure_date_s02_ex02",
+					"type": "cloze",
+					"prompt": "Montag = ___",
+					"translation": "Montag = lundi",
+					"answer": ["lundi"],
+					"explanation": "lundi = Montag."
+				},
+				{
+					"id": "l_fr_heure_date_s02_ex03",
+					"type": "cloze",
+					"prompt": "Januar = ___",
+					"translation": "Januar = janvier",
+					"answer": ["janvier"],
+					"explanation": "janvier = Januar."
+				},
+				{
+					"id": "l_fr_heure_date_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Mai",
+					"answer": ["mai"],
+					"explanation": "mai = Mai."
+				}
+			]
+		},
+		{
+			"id": "date",
+			"title": "Datum und Zeitangaben",
+			"exercises": [
+				{
+					"id": "l_fr_heure_date_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „Wir haben den 5. Mai“?",
+					"choices": ["Nous sommes le 5 mai.", "Il est cinq mai.", "C'est le cinq heures."],
+					"answer": 0,
+					"explanation": "Nous sommes le 5 mai. = Wir haben den 5. Mai."
+				},
+				{
+					"id": "l_fr_heure_date_s03_ex02",
+					"type": "cloze",
+					"prompt": "heute = ___",
+					"translation": "heute = aujourd'hui",
+					"answer": ["aujourd'hui"],
+					"explanation": "aujourd'hui = heute."
+				},
+				{
+					"id": "l_fr_heure_date_s03_ex03",
+					"type": "cloze",
+					"prompt": "morgen = ___",
+					"translation": "morgen = demain",
+					"answer": ["demain"],
+					"explanation": "demain = morgen."
+				},
+				{
+					"id": "l_fr_heure_date_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: gestern",
+					"answer": ["hier"],
+					"explanation": "hier = gestern."
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_loisirs",
+	"src": "de",
+	"dst": "fr",
+	"title": "Freizeit und Hobbys – Übungen",
+	"subtopics": [
+		{
+			"id": "hobbys",
+			"title": "Hobbys",
+			"exercises": [
+				{
+					"id": "l_fr_loisirs_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la lecture“?",
+					"choices": ["das Lesen", "die Musik", "das Kino"],
+					"answer": 0,
+					"explanation": "la lecture = das Lesen."
+				},
+				{
+					"id": "l_fr_loisirs_s01_ex02",
+					"type": "cloze",
+					"prompt": "die Musik = la ___",
+					"translation": "die Musik = la musique",
+					"answer": ["musique"],
+					"explanation": "la musique = die Musik."
+				},
+				{
+					"id": "l_fr_loisirs_s01_ex03",
+					"type": "cloze",
+					"prompt": "das Schwimmen = la ___",
+					"translation": "das Schwimmen = la natation",
+					"answer": ["natation"],
+					"explanation": "la natation = das Schwimmen."
+				},
+				{
+					"id": "l_fr_loisirs_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Fotografie",
+					"answer": ["la photographie"],
+					"explanation": "la photographie = die Fotografie."
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Über Hobbys sprechen",
+			"exercises": [
+				{
+					"id": "l_fr_loisirs_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie fragt man „Was machst du in deiner Freizeit?“",
+					"choices": ["Qu'est-ce que tu manges ?", "Qu'est-ce que tu fais pendant ton temps libre ?", "Où vas-tu ?"],
+					"answer": 1,
+					"explanation": "Qu'est-ce que tu fais pendant ton temps libre ? = Was machst du in deiner Freizeit?"
+				},
+				{
+					"id": "l_fr_loisirs_s02_ex02",
+					"type": "cloze",
+					"prompt": "Ich spiele Fußball. = Je joue ___ football.",
+					"translation": "Ich spiele Fußball. = Je joue au football.",
+					"answer": ["au"],
+					"explanation": "jouer au football = Fußball spielen."
+				},
+				{
+					"id": "l_fr_loisirs_s02_ex03",
+					"type": "cloze",
+					"prompt": "Ich schwimme. = Je fais de la ___.",
+					"translation": "Ich schwimme. = Je fais de la natation.",
+					"answer": ["natation"],
+					"explanation": "faire de la natation = schwimmen."
+				},
+				{
+					"id": "l_fr_loisirs_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich lese sehr gern.",
+					"answer": ["J'aime beaucoup lire."],
+					"explanation": "J'aime beaucoup lire. = Ich lese sehr gern."
+				}
+			]
+		},
+		{
+			"id": "activites",
+			"title": "Weitere Aktivitäten",
+			"exercises": [
+				{
+					"id": "l_fr_loisirs_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „Je vais au cinéma“?",
+					"choices": ["Ich gehe ins Kino.", "Ich sehe fern.", "Ich gehe schwimmen."],
+					"answer": 0,
+					"explanation": "Je vais au cinéma. = Ich gehe ins Kino."
+				},
+				{
+					"id": "l_fr_loisirs_s03_ex02",
+					"type": "cloze",
+					"prompt": "Ich gehe ins Kino. = Je vais ___ cinéma.",
+					"translation": "Ich gehe ins Kino. = Je vais au cinéma.",
+					"answer": ["au"],
+					"explanation": "au cinéma = ins Kino."
+				},
+				{
+					"id": "l_fr_loisirs_s03_ex03",
+					"type": "cloze",
+					"prompt": "Am Wochenende erhole ich mich. = Le week-end, je me ___.",
+					"translation": "Am Wochenende erhole ich mich. = Le week-end, je me repose.",
+					"answer": ["repose"],
+					"explanation": "se reposer = sich erholen."
+				},
+				{
+					"id": "l_fr_loisirs_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich mag Musik lieber.",
+					"answer": ["Je préfère la musique."],
+					"explanation": "Je préfère la musique. = Ich mag Musik lieber."
+				}
+			]
+		}
+	]
+}

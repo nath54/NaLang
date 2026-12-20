@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_achats",
+	"src": "de",
+	"dst": "fr",
+	"title": "Einkaufen und Preise – Übungen",
+	"subtopics": [
+		{
+			"id": "magasins",
+			"title": "Läden und Produkte",
+			"exercises": [
+				{
+					"id": "l_fr_achats_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „une boulangerie“?",
+					"choices": ["eine Apotheke", "eine Bäckerei", "ein Markt"],
+					"answer": 1,
+					"explanation": "une boulangerie = eine Bäckerei."
+				},
+				{
+					"id": "l_fr_achats_s01_ex02",
+					"type": "cloze",
+					"prompt": "der Käse = le ___",
+					"translation": "der Käse = le fromage",
+					"answer": ["fromage"],
+					"explanation": "le fromage = der Käse."
+				},
+				{
+					"id": "l_fr_achats_s01_ex03",
+					"type": "cloze",
+					"prompt": "das Gemüse = les ___",
+					"translation": "das Gemüse = les légumes",
+					"answer": ["légumes"],
+					"explanation": "les légumes = das Gemüse."
+				},
+				{
+					"id": "l_fr_achats_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: das Brot",
+					"answer": ["le pain"],
+					"explanation": "le pain = das Brot."
+				}
+			]
+		},
+		{
+			"id": "prix",
+			"title": "Preise",
+			"exercises": [
+				{
+					"id": "l_fr_achats_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie fragt man „Wie viel kostet das?“",
+					"choices": ["Combien ça coûte ?", "Où est-ce ?", "Quelle heure est-il ?"],
+					"answer": 0,
+					"explanation": "Combien ça coûte ? = Wie viel kostet das?"
+				},
+				{
+					"id": "l_fr_achats_s02_ex02",
+					"type": "cloze",
+					"prompt": "Das kostet zehn Euro. = Ça coûte ___ euros.",
+					"translation": "Das kostet zehn Euro. = Ça coûte dix euros.",
+					"answer": ["dix"],
+					"explanation": "dix euros = zehn Euro."
+				},
+				{
+					"id": "l_fr_achats_s02_ex03",
+					"type": "cloze",
+					"prompt": "Das ist zu teuer. = C'est trop ___.",
+					"translation": "Das ist zu teuer. = C'est trop cher.",
+					"answer": ["cher"],
+					"explanation": "trop cher = zu teuer."
+				},
+				{
+					"id": "l_fr_achats_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Das ist billig.",
+					"answer": ["C'est bon marché."],
+					"explanation": "C'est bon marché. = Das ist billig."
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Im Geschäft",
+			"exercises": [
+				{
+					"id": "l_fr_achats_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man höflich „Ich hätte gern ein Brot“?",
+					"choices": ["Je prends un pain.", "Je voudrais un pain, s'il vous plaît.", "Je cherche un pain."],
+					"answer": 1,
+					"explanation": "Je voudrais un pain, s'il vous plaît. = Ich hätte gern ein Brot, bitte."
+				},
+				{
+					"id": "l_fr_achats_s03_ex02",
+					"type": "cloze",
+					"prompt": "Ich suche eine Bäckerei. = Je ___ une boulangerie.",
+					"translation": "Ich suche eine Bäckerei. = Je cherche une boulangerie.",
+					"answer": ["cherche"],
+					"explanation": "chercher = suchen."
+				},
+				{
+					"id": "l_fr_achats_s03_ex03",
+					"type": "cloze",
+					"prompt": "Haben Sie Äpfel? = Avez-vous des ___ ?",
+					"translation": "Haben Sie Äpfel? = Avez-vous des pommes ?",
+					"answer": ["pommes"],
+					"explanation": "des pommes = Äpfel."
+				},
+				{
+					"id": "l_fr_achats_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich nehme das.",
+					"answer": ["Je prends ceci."],
+					"explanation": "Je prends ceci. = Ich nehme das."
+				}
+			]
+		}
+	]
+}

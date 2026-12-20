@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_restaurant",
+	"src": "de",
+	"dst": "fr",
+	"title": "Im Restaurant – Übungen",
+	"subtopics": [
+		{
+			"id": "vocabulaire",
+			"title": "Im Restaurant",
+			"exercises": [
+				{
+					"id": "l_fr_restaurant_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „l'addition“?",
+					"choices": ["die Speisekarte", "die Rechnung", "das Frühstück"],
+					"answer": 1,
+					"explanation": "l'addition = die Rechnung."
+				},
+				{
+					"id": "l_fr_restaurant_s01_ex02",
+					"type": "cloze",
+					"prompt": "die Speisekarte = la ___",
+					"translation": "die Speisekarte = la carte",
+					"answer": ["carte"],
+					"explanation": "la carte = die Speisekarte."
+				},
+				{
+					"id": "l_fr_restaurant_s01_ex03",
+					"type": "cloze",
+					"prompt": "der Kellner = un ___",
+					"translation": "der Kellner = un serveur",
+					"answer": ["serveur"],
+					"explanation": "un serveur = der Kellner."
+				},
+				{
+					"id": "l_fr_restaurant_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ein Tisch",
+					"answer": ["une table"],
+					"explanation": "une table = ein Tisch."
+				}
+			]
+		},
+		{
+			"id": "repas",
+			"title": "Mahlzeiten und Gänge",
+			"exercises": [
+				{
+					"id": "l_fr_restaurant_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „le petit déjeuner“?",
+					"choices": ["das Abendessen", "das Frühstück", "das Mittagessen"],
+					"answer": 1,
+					"explanation": "le petit déjeuner = das Frühstück."
+				},
+				{
+					"id": "l_fr_restaurant_s02_ex02",
+					"type": "cloze",
+					"prompt": "die Vorspeise = l'___",
+					"translation": "die Vorspeise = l'entrée",
+					"answer": ["entrée"],
+					"explanation": "l'entrée = die Vorspeise."
+				},
+				{
+					"id": "l_fr_restaurant_s02_ex03",
+					"type": "cloze",
+					"prompt": "das Hauptgericht = le plat ___",
+					"translation": "das Hauptgericht = le plat principal",
+					"answer": ["principal"],
+					"explanation": "le plat principal = das Hauptgericht."
+				},
+				{
+					"id": "l_fr_restaurant_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Nachspeise",
+					"answer": ["le dessert"],
+					"explanation": "le dessert = die Nachspeise."
+				}
+			]
+		},
+		{
+			"id": "commander",
+			"title": "Bestellen und bezahlen",
+			"exercises": [
+				{
+					"id": "l_fr_restaurant_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „Die Rechnung, bitte“?",
+					"choices": ["L'addition, s'il vous plaît.", "Une table pour deux, s'il vous plaît.", "C'était délicieux."],
+					"answer": 0,
+					"explanation": "L'addition, s'il vous plaît. = Die Rechnung, bitte."
+				},
+				{
+					"id": "l_fr_restaurant_s03_ex02",
+					"type": "cloze",
+					"prompt": "Ich möchte bestellen. = Je voudrais ___.",
+					"translation": "Ich möchte bestellen. = Je voudrais commander.",
+					"answer": ["commander"],
+					"explanation": "commander = bestellen."
+				},
+				{
+					"id": "l_fr_restaurant_s03_ex03",
+					"type": "cloze",
+					"prompt": "Einen Tisch für zwei, bitte. = Une table pour ___ , s'il vous plaît.",
+					"translation": "Einen Tisch für zwei, bitte. = Une table pour deux, s'il vous plaît.",
+					"answer": ["deux"],
+					"explanation": "pour deux = für zwei."
+				},
+				{
+					"id": "l_fr_restaurant_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Es war köstlich.",
+					"answer": ["C'était délicieux."],
+					"explanation": "C'était délicieux. = Es war köstlich."
+				}
+			]
+		}
+	]
+}

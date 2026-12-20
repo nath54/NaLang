@@ -1,0 +1,32 @@
+{
+	"schema": 2,
+	"id": "l_fr_heure_date",
+	"name": {
+		"de": "Uhrzeit und Datum",
+		"fr": "L'heure et la date"
+	},
+	"langs": ["de", "fr"],
+	"lesson": "l_fr_heure_date",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_heure_date_01": {"importance": {"default": 0.5}, "de": ["Wie spät ist es?"], "fr": ["Quelle heure est-il ?"]},
+		"l_fr_heure_date_02": {"importance": {"default": 0.5}, "de": ["Es ist ein Uhr."], "fr": ["Il est une heure."]},
+		"l_fr_heure_date_03": {"importance": {"default": 0.5}, "de": ["Es ist zwei Uhr."], "fr": ["Il est deux heures."]},
+		"l_fr_heure_date_04": {"importance": {"default": 0.5}, "de": ["Viertel nach zwei"], "fr": ["Il est deux heures et quart."]},
+		"l_fr_heure_date_05": {"importance": {"default": 0.5}, "de": ["halb drei"], "fr": ["Il est deux heures et demie."]},
+		"l_fr_heure_date_06": {"importance": {"default": 0.5}, "de": ["Viertel vor drei"], "fr": ["Il est trois heures moins le quart."]},
+		"l_fr_heure_date_07": {"importance": {"default": 0.5}, "de": ["Es ist Mittag."], "fr": ["Il est midi."]},
+		"l_fr_heure_date_08": {"importance": {"default": 0.5}, "de": ["Es ist Mitternacht."], "fr": ["Il est minuit."]},
+		"l_fr_heure_date_09": {"importance": {"default": 0.5}, "de": ["8 Uhr morgens"], "fr": ["Il est huit heures du matin."]},
+		"l_fr_heure_date_10": {"importance": {"default": 0.5}, "de": ["8 Uhr abends"], "fr": ["Il est huit heures du soir."]},
+		"l_fr_heure_date_11": {"importance": {"default": 0.5}, "de": ["um sieben Uhr"], "fr": ["à sept heures"]},
+		"l_fr_heure_date_12": {"importance": {"default": 0.5}, "de": ["Montag"], "fr": ["lundi"]},
+		"l_fr_heure_date_13": {"importance": {"default": 0.5}, "de": ["Mittwoch"], "fr": ["mercredi"]},
+		"l_fr_heure_date_14": {"importance": {"default": 0.5}, "de": ["Januar"], "fr": ["janvier"]},
+		"l_fr_heure_date_15": {"importance": {"default": 0.5}, "de": ["Mai"], "fr": ["mai"]},
+		"l_fr_heure_date_16": {"importance": {"default": 0.5}, "de": ["Wir haben den 5. Mai."], "fr": ["Nous sommes le 5 mai."]},
+		"l_fr_heure_date_17": {"importance": {"default": 0.5}, "de": ["heute"], "fr": ["aujourd'hui"]},
+		"l_fr_heure_date_18": {"importance": {"default": 0.5}, "de": ["morgen"], "fr": ["demain"]},
+		"l_fr_heure_date_19": {"importance": {"default": 0.5}, "de": ["gestern"], "fr": ["hier"]}
+	}
+}

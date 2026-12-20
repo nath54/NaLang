@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_meteo",
+	"src": "de",
+	"dst": "fr",
+	"title": "Wetter und Jahreszeiten – Übungen",
+	"subtopics": [
+		{
+			"id": "temps",
+			"title": "Wetter",
+			"exercises": [
+				{
+					"id": "l_fr_meteo_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie fragt man „Wie ist das Wetter?“",
+					"choices": ["Quelle heure est-il ?", "Quel temps fait-il ?", "Comment ça va ?"],
+					"answer": 1,
+					"explanation": "Quel temps fait-il ? = Wie ist das Wetter?"
+				},
+				{
+					"id": "l_fr_meteo_s01_ex02",
+					"type": "cloze",
+					"prompt": "Es regnet. = Il ___.",
+					"translation": "Es regnet. = Il pleut.",
+					"answer": ["pleut"],
+					"explanation": "Il pleut. = Es regnet."
+				},
+				{
+					"id": "l_fr_meteo_s01_ex03",
+					"type": "cloze",
+					"prompt": "Es ist kalt. = Il fait ___.",
+					"translation": "Es ist kalt. = Il fait froid.",
+					"answer": ["froid"],
+					"explanation": "Il fait froid. = Es ist kalt."
+				},
+				{
+					"id": "l_fr_meteo_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Es ist sonnig.",
+					"answer": ["Il y a du soleil."],
+					"explanation": "Il y a du soleil. = Es ist sonnig."
+				}
+			]
+		},
+		{
+			"id": "noms",
+			"title": "Wetterwörter",
+			"exercises": [
+				{
+					"id": "l_fr_meteo_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la pluie“?",
+					"choices": ["der Schnee", "der Regen", "der Wind"],
+					"answer": 1,
+					"explanation": "la pluie = der Regen."
+				},
+				{
+					"id": "l_fr_meteo_s02_ex02",
+					"type": "cloze",
+					"prompt": "die Sonne = ___ soleil",
+					"translation": "die Sonne = le soleil",
+					"answer": ["le"],
+					"explanation": "le soleil = die Sonne."
+				},
+				{
+					"id": "l_fr_meteo_s02_ex03",
+					"type": "cloze",
+					"prompt": "der Schnee = la ___",
+					"translation": "der Schnee = la neige",
+					"answer": ["neige"],
+					"explanation": "la neige = der Schnee."
+				},
+				{
+					"id": "l_fr_meteo_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Wind",
+					"answer": ["le vent"],
+					"explanation": "le vent = der Wind."
+				}
+			]
+		},
+		{
+			"id": "saisons",
+			"title": "Jahreszeiten",
+			"exercises": [
+				{
+					"id": "l_fr_meteo_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „l'été“?",
+					"choices": ["der Winter", "der Sommer", "der Herbst"],
+					"answer": 1,
+					"explanation": "l'été = der Sommer."
+				},
+				{
+					"id": "l_fr_meteo_s03_ex02",
+					"type": "cloze",
+					"prompt": "der Frühling = le ___",
+					"translation": "der Frühling = le printemps",
+					"answer": ["printemps"],
+					"explanation": "le printemps = der Frühling."
+				},
+				{
+					"id": "l_fr_meteo_s03_ex03",
+					"type": "cloze",
+					"prompt": "Im Sommer ist es heiß. = En ___ , il fait chaud.",
+					"translation": "Im Sommer ist es heiß. = En été, il fait chaud.",
+					"answer": ["été"],
+					"explanation": "en été = im Sommer."
+				},
+				{
+					"id": "l_fr_meteo_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Winter",
+					"answer": ["l'hiver"],
+					"explanation": "l'hiver = der Winter."
+				}
+			]
+		}
+	]
+}

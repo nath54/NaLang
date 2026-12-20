@@ -24,13 +24,13 @@ pairs:
 | `fr→kr` | 59 | 8 units / 59 lessons | 59 lessons | 59 handcrafted | Complete |
 | `fr→cn` | 67 | 8 units / 67 lessons | 67 lessons | 67 handcrafted | Complete |
 | `fr→jp` | 69 | 8 units / 69 lessons | 69 lessons | 69 handcrafted | Complete |
-| `de→fr` | 24 | 4 units / 24 lessons | 24 lessons | 24 handcrafted | In progress |
+| `de→fr` | 30 | 5 units / 30 lessons | 30 lessons | 30 handcrafted | In progress |
 
 `fr→es` (46 lessons), `fr→en` (55 lessons) and `fr→kr` (59 lessons) are now complete
 with beginner units, curricula, exercise banks and handcrafted sheets. `fr→cn` (67 lessons) is now complete with a beginner unit, curricula, exercise banks and
 handcrafted sheets. `fr→jp` (69 lessons) is now complete with a beginner unit, curricula, exercise banks and
 handcrafted sheets. All seven legacy course pairs now have complete curricula, exercise
-banks and lesson sheets. A handcrafted `de→fr` path is in progress with 24 lessons (beginner, grammar, verbs/tenses and pronouns/comparisons units); more units will be added in later packs.
+banks and lesson sheets. A handcrafted `de→fr` path is in progress with 30 lessons (beginner, grammar, verbs/tenses, pronouns/comparisons and everyday-life units); more units will be added in later packs.
 
 `ru` data has been removed from the source content.
 
@@ -170,6 +170,8 @@ Progress:
   banks and 6 handcrafted lesson sheets (18 lessons total).
 - `de→fr`: Pack C3 done — handcrafted `u3_pronoms_comparaisons` added with 6 lessons, 6 exercise
   banks and 6 handcrafted lesson sheets (24 lessons total).
+- `de→fr`: Pack C4 done — handcrafted `u4_vie_quotidienne` added with 6 lessons, 6 exercise
+  banks and 6 handcrafted lesson sheets (30 lessons total).
 
 ### Phase 2 — Add new source-language pairs
 
