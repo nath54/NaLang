@@ -76,8 +76,8 @@ handcrafted lesson sheets currently exist for `fr→de` (68 lessons), `en→fr` 
 units for the newer paths. `fr→cn` now has a 67-lesson curriculum (including a beginner unit), exercise banks and
 67 handcrafted lesson sheets. `fr→jp` now has a 69-lesson curriculum (including a beginner unit), exercise banks and
 69 handcrafted lesson sheets. All seven legacy course pairs now have complete curricula,
-exercise banks and lesson sheets. A handcrafted `de→fr` path is in progress (30 lessons: beginner unit,
-grammar unit, verbs/tenses unit, pronouns/comparisons unit and everyday-life unit) and will be expanded in later packs. Sheets
+exercise banks and lesson sheets. A handcrafted `de→fr` path is in progress (36 lessons: beginner unit,
+grammar unit, verbs/tenses unit, pronouns/comparisons unit, everyday-life unit and advanced-grammar unit) and will be expanded in later packs. Sheets
 support arbitrary language pairs, so quizzes work for other source languages as soon as
 matching sheets exist. Adding a new source language requires:
 
@@ -184,6 +184,9 @@ gdlint global pages tests
 
 # Everything at once
 make check
+
+# Local pre-push webapp check: tests + headless boot + real Web export
+make check-webapp GODOT="D:/path/to/Godot_v4.7.2-stable_win64.exe"
 ```
 
 CI runs the same checks on every push and pull request (`.github/workflows/ci.yml`).

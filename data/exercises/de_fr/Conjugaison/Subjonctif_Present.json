@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_subjonctif_present",
+	"src": "de",
+	"dst": "fr",
+	"title": "Subjonctif présent – Übungen",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Regelmäßige Bildung",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_present_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „dass ich spreche“?",
+					"choices": ["que je parle", "que je parles", "que je parlions"],
+					"answer": 0,
+					"explanation": "parler im subjonctif: que je parle."
+				},
+				{
+					"id": "l_fr_subjonctif_present_s01_ex02",
+					"type": "cloze",
+					"prompt": "dass du sprichst = que tu ___",
+					"translation": "dass du sprichst = que tu parles",
+					"answer": ["parles"],
+					"explanation": "que tu parles = dass du sprichst."
+				},
+				{
+					"id": "l_fr_subjonctif_present_s01_ex03",
+					"type": "cloze",
+					"prompt": "dass wir sprechen = que nous ___",
+					"translation": "dass wir sprechen = que nous parlions",
+					"answer": ["parlions"],
+					"explanation": "que nous parlions = dass wir sprechen."
+				},
+				{
+					"id": "l_fr_subjonctif_present_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: dass sie sprechen (Mehrzahl)",
+					"answer": ["qu'ils parlent"],
+					"explanation": "qu'ils parlent = dass sie sprechen."
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Unregelmäßige Formen",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_present_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „dass ich bin“?",
+					"choices": ["que je suis", "que je sois", "que j'étais"],
+					"answer": 1,
+					"explanation": "être im subjonctif: que je sois."
+				},
+				{
+					"id": "l_fr_subjonctif_present_s02_ex02",
+					"type": "cloze",
+					"prompt": "dass er ist = qu'il ___",
+					"translation": "dass er ist = qu'il soit",
+					"answer": ["soit"],
+					"explanation": "qu'il soit = dass er ist."
+				},
+				{
+					"id": "l_fr_subjonctif_present_s02_ex03",
+					"type": "cloze",
+					"prompt": "dass ich habe = que j'___",
+					"translation": "dass ich habe = que j'aie",
+					"answer": ["aie"],
+					"explanation": "avoir im subjonctif: que j'aie."
+				},
+				{
+					"id": "l_fr_subjonctif_present_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: dass ich gehe",
+					"answer": ["que j'aille"],
+					"explanation": "aller im subjonctif: que j'aille."
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Verwendung",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_present_s03_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Ausdruck verlangt den subjonctif?",
+					"choices": ["Il faut que", "Je sais que", "Parce que"],
+					"answer": 0,
+					"explanation": "Nach il faut que steht der subjonctif."
+				},
+				{
+					"id": "l_fr_subjonctif_present_s03_ex02",
+					"type": "cloze",
+					"prompt": "Du musst kommen. = Il faut que tu ___.",
+					"translation": "Du musst kommen. = Il faut que tu viennes.",
+					"answer": ["viennes"],
+					"explanation": "venir im subjonctif: que tu viennes."
+				},
+				{
+					"id": "l_fr_subjonctif_present_s03_ex03",
+					"type": "cloze",
+					"prompt": "Ich bin froh, dass es dir gut geht. = Je suis content que tu ___ bien.",
+					"translation": "Ich bin froh, dass es dir gut geht. = Je suis content que tu ailles bien.",
+					"answer": ["ailles"],
+					"explanation": "aller im subjonctif: que tu ailles."
+				},
+				{
+					"id": "l_fr_subjonctif_present_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Obwohl es regnet, gehen wir raus.",
+					"answer": ["Bien qu'il pleuve, nous sortons."],
+					"explanation": "Bien qu'il pleuve, nous sortons."
+				}
+			]
+		}
+	]
+}

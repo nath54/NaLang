@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_voix_passive",
+	"src": "de",
+	"dst": "fr",
+	"title": "Passiv – Übungen",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Bildung",
+			"exercises": [
+				{
+					"id": "l_fr_voix_passive_s01_ex01",
+					"type": "mcq",
+					"prompt": "Mit welchem Verb wird das Passiv gebildet?",
+					"choices": ["avoir", "être", "aller"],
+					"answer": 1,
+					"explanation": "Das Passiv wird mit être + Partizip Perfekt gebildet."
+				},
+				{
+					"id": "l_fr_voix_passive_s01_ex02",
+					"type": "cloze",
+					"prompt": "Das Haus ist gebaut. = La maison est ___.",
+					"translation": "Das Haus ist gebaut. = La maison est construite.",
+					"answer": ["construite"],
+					"explanation": "construire → construit; Angleichung an maison (feminin): construite."
+				},
+				{
+					"id": "l_fr_voix_passive_s01_ex03",
+					"type": "cloze",
+					"prompt": "Die Briefe werden geschickt. = Les lettres sont ___.",
+					"translation": "Die Briefe werden geschickt. = Les lettres sont envoyées.",
+					"answer": ["envoyées"],
+					"explanation": "envoyer → envoyé; Angleichung an lettres (feminin Plural): envoyées."
+				},
+				{
+					"id": "l_fr_voix_passive_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Die Tür ist geöffnet.",
+					"answer": ["La porte est ouverte."],
+					"explanation": "La porte est ouverte. = Die Tür ist geöffnet."
+				}
+			]
+		},
+		{
+			"id": "agents",
+			"title": "Handelnder mit par",
+			"exercises": [
+				{
+					"id": "l_fr_voix_passive_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „Das Buch wird von Victor Hugo geschrieben“?",
+					"choices": ["Le livre est écrit par Victor Hugo.", "Le livre écrit Victor Hugo.", "Le livre est écrit de Victor Hugo."],
+					"answer": 0,
+					"explanation": "Der Handelnde wird mit par angeschlossen: par Victor Hugo."
+				},
+				{
+					"id": "l_fr_voix_passive_s02_ex02",
+					"type": "cloze",
+					"prompt": "Das Essen wurde vom Koch zubereitet. = Le repas a été préparé ___ le chef.",
+					"translation": "Das Essen wurde vom Koch zubereitet. = Le repas a été préparé par le chef.",
+					"answer": ["par"],
+					"explanation": "par le chef = vom Koch."
+				},
+				{
+					"id": "l_fr_voix_passive_s02_ex03",
+					"type": "cloze",
+					"prompt": "Französisch wird in mehreren Ländern gesprochen. = Le français est ___ dans plusieurs pays.",
+					"translation": "Französisch wird in mehreren Ländern gesprochen. = Le français est parlé dans plusieurs pays.",
+					"answer": ["parlé"],
+					"explanation": "parler → parlé."
+				},
+				{
+					"id": "l_fr_voix_passive_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Die Kinder werden von ihren Eltern begleitet.",
+					"answer": ["Les enfants sont accompagnés par leurs parents."],
+					"explanation": "Les enfants sont accompagnés par leurs parents."
+				}
+			]
+		},
+		{
+			"id": "temps",
+			"title": "Passiv in verschiedenen Zeiten",
+			"exercises": [
+				{
+					"id": "l_fr_voix_passive_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „Das Auto wird morgen repariert“?",
+					"choices": ["La voiture sera réparée demain.", "La voiture est réparée demain.", "La voiture a été réparée demain."],
+					"answer": 0,
+					"explanation": "Futur simple Passiv: La voiture sera réparée demain."
+				},
+				{
+					"id": "l_fr_voix_passive_s03_ex02",
+					"type": "cloze",
+					"prompt": "Das Haus wurde 1900 gebaut. = La maison est construite ___ 1900.",
+					"translation": "Das Haus wurde 1900 gebaut. = La maison est construite en 1900.",
+					"answer": ["en"],
+					"explanation": "en 1900 = im Jahr 1900."
+				},
+				{
+					"id": "l_fr_voix_passive_s03_ex03",
+					"type": "cloze",
+					"prompt": "Das Buch wurde gestern verkauft. = Le livre a été ___ hier.",
+					"translation": "Das Buch wurde gestern verkauft. = Le livre a été vendu hier.",
+					"answer": ["vendu"],
+					"explanation": "vendre → vendu."
+				},
+				{
+					"id": "l_fr_voix_passive_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Die Entscheidung wurde getroffen.",
+					"answer": ["La décision a été prise."],
+					"explanation": "La décision a été prise."
+				}
+			]
+		}
+	]
+}

@@ -59,6 +59,7 @@ See `docs/dev/CONTENT_GUIDE.md` for the detailed content inventory and expansion
   - [x] `de→fr` verbs and tenses unit: 6 additional lessons, exercises and lesson sheets (18 total).
   - [x] `de→fr` pronouns and comparisons unit: 6 additional lessons, exercises and lesson sheets (24 total).
   - [x] `de→fr` everyday-life unit: 6 additional lessons, exercises and lesson sheets (30 total).
+  - [x] `de→fr` advanced-grammar unit: 6 additional lessons, exercises and lesson sheets (36 total).
 
 ### 4. Statistics follow-ups — P2
 

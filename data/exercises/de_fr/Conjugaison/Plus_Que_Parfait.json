@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_plus_que_parfait",
+	"src": "de",
+	"dst": "fr",
+	"title": "Plus-que-parfait – Übungen",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Bildung",
+			"exercises": [
+				{
+					"id": "l_fr_plus_que_parfait_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich hatte gegessen“?",
+					"choices": ["j'avais mangé", "j'ai mangé", "je mangeais"],
+					"answer": 0,
+					"explanation": "avoir im imparfait + Partizip: j'avais mangé."
+				},
+				{
+					"id": "l_fr_plus_que_parfait_s01_ex02",
+					"type": "cloze",
+					"prompt": "du hattest gegessen = tu ___ mangé",
+					"translation": "du hattest gegessen = tu avais mangé",
+					"answer": ["avais"],
+					"explanation": "tu avais mangé = du hattest gegessen."
+				},
+				{
+					"id": "l_fr_plus_que_parfait_s01_ex03",
+					"type": "cloze",
+					"prompt": "wir hatten gegessen = nous ___ mangé",
+					"translation": "wir hatten gegessen = nous avions mangé",
+					"answer": ["avions"],
+					"explanation": "nous avions mangé = wir hatten gegessen."
+				},
+				{
+					"id": "l_fr_plus_que_parfait_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: er hatte gegessen",
+					"answer": ["il avait mangé"],
+					"explanation": "il avait mangé = er hatte gegessen."
+				}
+			]
+		},
+		{
+			"id": "etre",
+			"title": "Mit être",
+			"exercises": [
+				{
+					"id": "l_fr_plus_que_parfait_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „sie war gegangen“?",
+					"choices": ["elle était allée", "elle avait allé", "elle est allée"],
+					"answer": 0,
+					"explanation": "aller verwendet être: elle était allée."
+				},
+				{
+					"id": "l_fr_plus_que_parfait_s02_ex02",
+					"type": "cloze",
+					"prompt": "er war angekommen = il ___ arrivé",
+					"translation": "er war angekommen = il était arrivé",
+					"answer": ["était"],
+					"explanation": "il était arrivé = er war angekommen."
+				},
+				{
+					"id": "l_fr_plus_que_parfait_s02_ex03",
+					"type": "cloze",
+					"prompt": "sie (Mehrzahl) waren gegangen = ils ___ partis",
+					"translation": "sie (Mehrzahl) waren gegangen = ils étaient partis",
+					"answer": ["étaient"],
+					"explanation": "ils étaient partis = sie waren gegangen."
+				},
+				{
+					"id": "l_fr_plus_que_parfait_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: wir waren geblieben",
+					"answer": ["nous étions restés"],
+					"explanation": "nous étions restés = wir waren geblieben."
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Sätze",
+			"exercises": [
+				{
+					"id": "l_fr_plus_que_parfait_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „Ich hatte schon gegessen, als er ankam“?",
+					"choices": ["J'avais déjà mangé quand il est arrivé.", "J'ai déjà mangé quand il est arrivé.", "Je mangeais quand il est arrivé."],
+					"answer": 0,
+					"explanation": "J'avais déjà mangé quand il est arrivé."
+				},
+				{
+					"id": "l_fr_plus_que_parfait_s03_ex02",
+					"type": "cloze",
+					"prompt": "Sie war vor meiner Ankunft gegangen. = Elle était ___ avant mon arrivée.",
+					"translation": "Sie war vor meiner Ankunft gegangen. = Elle était partie avant mon arrivée.",
+					"answer": ["partie"],
+					"explanation": "partir → partie (feminin)."
+				},
+				{
+					"id": "l_fr_plus_que_parfait_s03_ex03",
+					"type": "cloze",
+					"prompt": "Wir hatten die Arbeit beendet. = Nous ___ fini le travail.",
+					"translation": "Wir hatten die Arbeit beendet. = Nous avions fini le travail.",
+					"answer": ["avions"],
+					"explanation": "nous avions fini = wir hatten beendet."
+				},
+				{
+					"id": "l_fr_plus_que_parfait_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Sie waren früh aufgestanden.",
+					"answer": ["Ils s'étaient levés tôt."],
+					"explanation": "Ils s'étaient levés tôt. = Sie waren früh aufgestanden."
+				}
+			]
+		}
+	]
+}

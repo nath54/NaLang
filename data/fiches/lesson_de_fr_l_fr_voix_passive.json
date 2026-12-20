@@ -1,0 +1,25 @@
+{
+	"schema": 2,
+	"id": "l_fr_voix_passive",
+	"name": {
+		"de": "Passiv",
+		"fr": "La voix passive"
+	},
+	"langs": ["de", "fr"],
+	"lesson": "l_fr_voix_passive",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_voix_passive_01": {"importance": {"default": 0.5}, "de": ["Das Buch wird von Victor Hugo geschrieben."], "fr": ["Le livre est écrit par Victor Hugo."]},
+		"l_fr_voix_passive_02": {"importance": {"default": 0.5}, "de": ["Das Haus wurde 1900 gebaut."], "fr": ["La maison est construite en 1900."]},
+		"l_fr_voix_passive_03": {"importance": {"default": 0.5}, "de": ["Die Briefe werden mit der Post geschickt."], "fr": ["Les lettres sont envoyées par la poste."]},
+		"l_fr_voix_passive_04": {"importance": {"default": 0.5}, "de": ["Das Essen wurde vom Koch zubereitet."], "fr": ["Le repas a été préparé par le chef."]},
+		"l_fr_voix_passive_05": {"importance": {"default": 0.5}, "de": ["Das Auto wird morgen repariert."], "fr": ["La voiture sera réparée demain."]},
+		"l_fr_voix_passive_06": {"importance": {"default": 0.5}, "de": ["Französisch wird in mehreren Ländern gesprochen."], "fr": ["Le français est parlé dans plusieurs pays."]},
+		"l_fr_voix_passive_07": {"importance": {"default": 0.5}, "de": ["Die Kinder werden von ihren Eltern begleitet."], "fr": ["Les enfants sont accompagnés par leurs parents."]},
+		"l_fr_voix_passive_08": {"importance": {"default": 0.5}, "de": ["Das Haus ist gebaut."], "fr": ["La maison est construite."]},
+		"l_fr_voix_passive_09": {"importance": {"default": 0.5}, "de": ["Die Briefe werden geschickt."], "fr": ["Les lettres sont envoyées."]},
+		"l_fr_voix_passive_10": {"importance": {"default": 0.5}, "de": ["Das Buch wurde gestern verkauft."], "fr": ["Le livre a été vendu hier."]},
+		"l_fr_voix_passive_11": {"importance": {"default": 0.5}, "de": ["Die Entscheidung wurde getroffen."], "fr": ["La décision a été prise."]},
+		"l_fr_voix_passive_12": {"importance": {"default": 0.5}, "de": ["Die Tür ist geöffnet."], "fr": ["La porte est ouverte."]}
+	}
+}

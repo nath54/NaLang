@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_temps_prepositions",
+	"src": "de",
+	"dst": "fr",
+	"title": "Zeitangaben: depuis, pendant, il y a, dans – Übungen",
+	"subtopics": [
+		{
+			"id": "depuis_pendant",
+			"title": "depuis und pendant",
+			"exercises": [
+				{
+					"id": "l_fr_temps_prepositions_s01_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Ausdruck bedeutet „seit“ und dauert noch an?",
+					"choices": ["pendant", "depuis", "il y a"],
+					"answer": 1,
+					"explanation": "depuis = seit (die Handlung dauert noch an)."
+				},
+				{
+					"id": "l_fr_temps_prepositions_s01_ex02",
+					"type": "cloze",
+					"prompt": "Ich wohne seit zwei Jahren hier. = J'habite ici ___ deux ans.",
+					"translation": "Ich wohne seit zwei Jahren hier. = J'habite ici depuis deux ans.",
+					"answer": ["depuis"],
+					"explanation": "depuis deux ans = seit zwei Jahren."
+				},
+				{
+					"id": "l_fr_temps_prepositions_s01_ex03",
+					"type": "cloze",
+					"prompt": "Ich habe drei Stunden gearbeitet. = J'ai travaillé ___ trois heures.",
+					"translation": "Ich habe drei Stunden gearbeitet. = J'ai travaillé pendant trois heures.",
+					"answer": ["pendant"],
+					"explanation": "pendant trois heures = drei Stunden lang."
+				},
+				{
+					"id": "l_fr_temps_prepositions_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: während der Ferien",
+					"answer": ["pendant les vacances"],
+					"explanation": "pendant les vacances = während der Ferien."
+				}
+			]
+		},
+		{
+			"id": "ilya_dans",
+			"title": "il y a und dans",
+			"exercises": [
+				{
+					"id": "l_fr_temps_prepositions_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „il y a deux jours“?",
+					"choices": ["in zwei Tagen", "vor zwei Tagen", "seit zwei Tagen"],
+					"answer": 1,
+					"explanation": "il y a deux jours = vor zwei Tagen."
+				},
+				{
+					"id": "l_fr_temps_prepositions_s02_ex02",
+					"type": "cloze",
+					"prompt": "Er ist vor zwei Tagen gegangen. = Il est parti ___ deux jours.",
+					"translation": "Er ist vor zwei Tagen gegangen. = Il est parti il y a deux jours.",
+					"answer": ["il y a"],
+					"explanation": "il y a zwei jours = vor zwei Tagen."
+				},
+				{
+					"id": "l_fr_temps_prepositions_s02_ex03",
+					"type": "cloze",
+					"prompt": "Ich komme in einer Stunde zurück. = Je reviens ___ une heure.",
+					"translation": "Ich komme in einer Stunde zurück. = Je reviens dans une heure.",
+					"answer": ["dans"],
+					"explanation": "dans une heure = in einer Stunde."
+				},
+				{
+					"id": "l_fr_temps_prepositions_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: in zehn Minuten",
+					"answer": ["dans dix minutes"],
+					"explanation": "dans dix minutes = in zehn Minuten."
+				}
+			]
+		},
+		{
+			"id": "en_pour",
+			"title": "en, pour, avant, après",
+			"exercises": [
+				{
+					"id": "l_fr_temps_prepositions_s03_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Ausdruck beschreibt die benötigte Zeit?",
+					"choices": ["pour", "en", "depuis"],
+					"answer": 1,
+					"explanation": "en dix minutes = in zehn Minuten."
+				},
+				{
+					"id": "l_fr_temps_prepositions_s03_ex02",
+					"type": "cloze",
+					"prompt": "Er hat in zehn Minuten fertig. = Il a fini ___ dix minutes.",
+					"translation": "Er hat in zehn Minuten fertig. = Il a fini en dix minutes.",
+					"answer": ["en"],
+					"explanation": "fini en dix minutes = in zehn Minuten fertig."
+				},
+				{
+					"id": "l_fr_temps_prepositions_s03_ex03",
+					"type": "cloze",
+					"prompt": "Ich fahre für zwei Wochen. = Je pars ___ deux semaines.",
+					"translation": "Ich fahre für zwei Wochen. = Je pars pour deux semaines.",
+					"answer": ["pour"],
+					"explanation": "pour deux semaines = für zwei Wochen."
+				},
+				{
+					"id": "l_fr_temps_prepositions_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: nach dem Abendessen",
+					"answer": ["après le dîner"],
+					"explanation": "après le dîner = nach dem Abendessen."
+				}
+			]
+		}
+	]
+}

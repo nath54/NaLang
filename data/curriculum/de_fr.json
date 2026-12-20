@@ -335,6 +335,73 @@
 					"sheet": "lesson_de_fr_l_fr_loisirs.json"
 				}
 			]
+		},
+		{
+			"id": "u5_grammaire_avancee",
+			"title": "Grammatik – Vertiefung",
+			"description": "Adverbien, Zeitangaben, plus-que-parfait, Bedingungssätze mit si, subjonctif présent und Passiv.",
+			"lessons": [
+				{
+					"id": "l_fr_adverbes",
+					"title": "Adverbien",
+					"course": "Grammaire/Adverbes.txt",
+					"exercises": "Grammaire/Adverbes.json",
+					"prerequisites": [
+						"l_fr_loisirs"
+					],
+					"sheet": "lesson_de_fr_l_fr_adverbes.json"
+				},
+				{
+					"id": "l_fr_temps_prepositions",
+					"title": "Zeitangaben: depuis, pendant, il y a, dans",
+					"course": "Grammaire/Temps_Prepositions.txt",
+					"exercises": "Grammaire/Temps_Prepositions.json",
+					"prerequisites": [
+						"l_fr_adverbes"
+					],
+					"sheet": "lesson_de_fr_l_fr_temps_prepositions.json"
+				},
+				{
+					"id": "l_fr_plus_que_parfait",
+					"title": "Plus-que-parfait – die Vorvergangenheit",
+					"course": "Conjugaison/Plus_Que_Parfait.txt",
+					"exercises": "Conjugaison/Plus_Que_Parfait.json",
+					"prerequisites": [
+						"l_fr_temps_prepositions"
+					],
+					"sheet": "lesson_de_fr_l_fr_plus_que_parfait.json"
+				},
+				{
+					"id": "l_fr_si_conditions",
+					"title": "Bedingungssätze mit si",
+					"course": "Grammaire/Si_Conditions.txt",
+					"exercises": "Grammaire/Si_Conditions.json",
+					"prerequisites": [
+						"l_fr_plus_que_parfait"
+					],
+					"sheet": "lesson_de_fr_l_fr_si_conditions.json"
+				},
+				{
+					"id": "l_fr_subjonctif_present",
+					"title": "Subjonctif présent – Wünsche, Gefühle, Zweifel",
+					"course": "Conjugaison/Subjonctif_Present.txt",
+					"exercises": "Conjugaison/Subjonctif_Present.json",
+					"prerequisites": [
+						"l_fr_si_conditions"
+					],
+					"sheet": "lesson_de_fr_l_fr_subjonctif_present.json"
+				},
+				{
+					"id": "l_fr_voix_passive",
+					"title": "Passiv",
+					"course": "Grammaire/Voix_Passive.txt",
+					"exercises": "Grammaire/Voix_Passive.json",
+					"prerequisites": [
+						"l_fr_subjonctif_present"
+					],
+					"sheet": "lesson_de_fr_l_fr_voix_passive.json"
+				}
+			]
 		}
 	]
 }

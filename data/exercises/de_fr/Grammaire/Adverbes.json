@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_adverbes",
+	"src": "de",
+	"dst": "fr",
+	"title": "Adverbien – Übungen",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Bildung",
+			"exercises": [
+				{
+					"id": "l_fr_adverbes_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet das Adverb zu „lent“?",
+					"choices": ["lentement", "lentment", "lente"],
+					"answer": 0,
+					"explanation": "lent → lente → lentement."
+				},
+				{
+					"id": "l_fr_adverbes_s01_ex02",
+					"type": "cloze",
+					"prompt": "glücklicherweise = ___",
+					"translation": "glücklicherweise = heureusement",
+					"answer": ["heureusement"],
+					"explanation": "heureux → heureuse → heureusement."
+				},
+				{
+					"id": "l_fr_adverbes_s01_ex03",
+					"type": "cloze",
+					"prompt": "einfach / leicht = ___",
+					"translation": "einfach / leicht = facilement",
+					"answer": ["facilement"],
+					"explanation": "facile → facilement."
+				},
+				{
+					"id": "l_fr_adverbes_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: wirklich",
+					"answer": ["vraiment"],
+					"explanation": "vrai → vraiment."
+				}
+			]
+		},
+		{
+			"id": "frequents",
+			"title": "Häufige Adverbien",
+			"exercises": [
+				{
+					"id": "l_fr_adverbes_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „beaucoup“?",
+					"choices": ["wenig", "viel", "sehr"],
+					"answer": 1,
+					"explanation": "beaucoup = viel."
+				},
+				{
+					"id": "l_fr_adverbes_s02_ex02",
+					"type": "cloze",
+					"prompt": "oft = ___",
+					"translation": "oft = souvent",
+					"answer": ["souvent"],
+					"explanation": "souvent = oft."
+				},
+				{
+					"id": "l_fr_adverbes_s02_ex03",
+					"type": "cloze",
+					"prompt": "immer = ___",
+					"translation": "immer = toujours",
+					"answer": ["toujours"],
+					"explanation": "toujours = immer."
+				},
+				{
+					"id": "l_fr_adverbes_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: nie",
+					"answer": ["jamais"],
+					"explanation": "jamais = nie."
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Sätze",
+			"exercises": [
+				{
+					"id": "l_fr_adverbes_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „Er spricht langsam“?",
+					"choices": ["Il parle lentement.", "Il lentement parle.", "Il est lentement."],
+					"answer": 0,
+					"explanation": "Il parle lentement. = Er spricht langsam."
+				},
+				{
+					"id": "l_fr_adverbes_s03_ex02",
+					"type": "cloze",
+					"prompt": "Sie hat viel gearbeitet. = Elle a ___ travaillé.",
+					"translation": "Sie hat viel gearbeitet. = Elle a beaucoup travaillé.",
+					"answer": ["beaucoup"],
+					"explanation": "beaucoup = viel."
+				},
+				{
+					"id": "l_fr_adverbes_s03_ex03",
+					"type": "cloze",
+					"prompt": "Wir kommen immer pünktlich an. = Nous arrivons ___ à l'heure.",
+					"translation": "Wir kommen immer pünktlich an. = Nous arrivons toujours à l'heure.",
+					"answer": ["toujours"],
+					"explanation": "toujours = immer."
+				},
+				{
+					"id": "l_fr_adverbes_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich esse nie spät.",
+					"answer": ["Je ne mange jamais tard."],
+					"explanation": "Je ne mange jamais tard. = Ich esse nie spät."
+				}
+			]
+		}
+	]
+}

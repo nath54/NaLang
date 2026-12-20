@@ -1,0 +1,32 @@
+{
+	"schema": 2,
+	"id": "l_fr_subjonctif_present",
+	"name": {
+		"de": "Subjonctif présent – Wünsche, Gefühle, Zweifel",
+		"fr": "Le subjonctif présent"
+	},
+	"langs": ["de", "fr"],
+	"lesson": "l_fr_subjonctif_present",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_subjonctif_present_01": {"importance": {"default": 0.5}, "de": ["dass ich spreche"], "fr": ["que je parle"]},
+		"l_fr_subjonctif_present_02": {"importance": {"default": 0.5}, "de": ["dass du sprichst"], "fr": ["que tu parles"]},
+		"l_fr_subjonctif_present_03": {"importance": {"default": 0.5}, "de": ["dass er spricht"], "fr": ["qu'il parle"]},
+		"l_fr_subjonctif_present_04": {"importance": {"default": 0.5}, "de": ["dass wir sprechen"], "fr": ["que nous parlions"]},
+		"l_fr_subjonctif_present_05": {"importance": {"default": 0.5}, "de": ["dass ihr sprecht"], "fr": ["que vous parliez"]},
+		"l_fr_subjonctif_present_06": {"importance": {"default": 0.5}, "de": ["dass sie sprechen"], "fr": ["qu'ils parlent"]},
+		"l_fr_subjonctif_present_07": {"importance": {"default": 0.5}, "de": ["dass ich bin"], "fr": ["que je sois"]},
+		"l_fr_subjonctif_present_08": {"importance": {"default": 0.5}, "de": ["dass du bist"], "fr": ["que tu sois"]},
+		"l_fr_subjonctif_present_09": {"importance": {"default": 0.5}, "de": ["dass er ist"], "fr": ["qu'il soit"]},
+		"l_fr_subjonctif_present_10": {"importance": {"default": 0.5}, "de": ["dass ich habe"], "fr": ["que j'aie"]},
+		"l_fr_subjonctif_present_11": {"importance": {"default": 0.5}, "de": ["dass wir haben"], "fr": ["que nous ayons"]},
+		"l_fr_subjonctif_present_12": {"importance": {"default": 0.5}, "de": ["dass ich gehe"], "fr": ["que j'aille"]},
+		"l_fr_subjonctif_present_13": {"importance": {"default": 0.5}, "de": ["dass ich mache"], "fr": ["que je fasse"]},
+		"l_fr_subjonctif_present_14": {"importance": {"default": 0.5}, "de": ["dass ich kann"], "fr": ["que je puisse"]},
+		"l_fr_subjonctif_present_15": {"importance": {"default": 0.5}, "de": ["dass ich will"], "fr": ["que je veuille"]},
+		"l_fr_subjonctif_present_16": {"importance": {"default": 0.5}, "de": ["dass ich muss"], "fr": ["que je doive"]},
+		"l_fr_subjonctif_present_17": {"importance": {"default": 0.5}, "de": ["dass ich komme"], "fr": ["que je vienne"]},
+		"l_fr_subjonctif_present_18": {"importance": {"default": 0.5}, "de": ["Du musst kommen."], "fr": ["Il faut que tu viennes."]},
+		"l_fr_subjonctif_present_19": {"importance": {"default": 0.5}, "de": ["Ich bin froh, dass es dir gut geht."], "fr": ["Je suis content que tu ailles bien."]}
+	}
+}

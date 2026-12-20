@@ -1,0 +1,120 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_si_conditions",
+	"src": "de",
+	"dst": "fr",
+	"title": "Bedingungssätze mit si – Übungen",
+	"subtopics": [
+		{
+			"id": "reel",
+			"title": "Reale Bedingung",
+			"exercises": [
+				{
+					"id": "l_fr_si_conditions_s01_ex01",
+					"type": "mcq",
+					"prompt": "Welche Zeitform steht nach „si“ für eine reale Bedingung?",
+					"choices": ["Présent", "Futur simple", "Conditionnel présent"],
+					"answer": 0,
+					"explanation": "Nach si steht im realen Bedingungssatz das Präsens."
+				},
+				{
+					"id": "l_fr_si_conditions_s01_ex02",
+					"type": "cloze",
+					"prompt": "Wenn du Zeit hast, ruf mich an. = Si tu ___ le temps, appelle-moi.",
+					"translation": "Wenn du Zeit hast, ruf mich an. = Si tu as le temps, appelle-moi.",
+					"answer": ["as"],
+					"explanation": "avoir: tu as = du hast."
+				},
+				{
+					"id": "l_fr_si_conditions_s01_ex03",
+					"type": "cloze",
+					"prompt": "Wenn das Wetter schön ist, fahren wir an den Strand. = S'il ___ beau, nous irons à la plage.",
+					"translation": "Wenn das Wetter schön ist, fahren wir an den Strand. = S'il fait beau, nous irons à la plage.",
+					"answer": ["fait"],
+					"explanation": "faire: il fait = es ist."
+				},
+				{
+					"id": "l_fr_si_conditions_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Wenn du nicht kommst, bin ich traurig.",
+					"answer": ["Si tu ne viens pas, je suis triste."],
+					"explanation": "Si tu ne viens pas, je suis triste."
+				}
+			]
+		},
+		{
+			"id": "hypothese",
+			"title": "Hypothetische Bedingung",
+			"exercises": [
+				{
+					"id": "l_fr_si_conditions_s02_ex01",
+					"type": "mcq",
+					"prompt": "Welche Zeitform folgt auf „si + imparfait“?",
+					"choices": ["Conditionnel présent", "Futur simple", "Passé composé"],
+					"answer": 0,
+					"explanation": "Auf si + imparfait folgt das conditionnel présent."
+				},
+				{
+					"id": "l_fr_si_conditions_s02_ex02",
+					"type": "cloze",
+					"prompt": "Wenn ich mehr Zeit hätte, würde ich reisen. = Si j'___ plus de temps, je voyagerais.",
+					"translation": "Wenn ich mehr Zeit hätte, würde ich reisen. = Si j'avais plus de temps, je voyagerais.",
+					"answer": ["avais"],
+					"explanation": "avoir im imparfait: j'avais."
+				},
+				{
+					"id": "l_fr_si_conditions_s02_ex03",
+					"type": "cloze",
+					"prompt": "Wenn es regnen würde, würden wir zu Hause bleiben. = S'il ___ , nous resterions à la maison.",
+					"translation": "Wenn es regnen würde, würden wir zu Hause bleiben. = S'il pleuvait, nous resterions à la maison.",
+					"answer": ["pleuvait"],
+					"explanation": "pleuvoir im imparfait: il pleuvait."
+				},
+				{
+					"id": "l_fr_si_conditions_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Wenn ich reich wäre, würde ich ein Haus kaufen.",
+					"answer": ["Si j'étais riche, j'achèterais une maison."],
+					"explanation": "Si j'étais riche, j'achèterais une maison."
+				}
+			]
+		},
+		{
+			"id": "passe",
+			"title": "Irreale Vergangenheit",
+			"exercises": [
+				{
+					"id": "l_fr_si_conditions_s03_ex01",
+					"type": "mcq",
+					"prompt": "Welche Zeitform folgt auf „si + plus-que-parfait“?",
+					"choices": ["Conditionnel passé", "Conditionnel présent", "Présent"],
+					"answer": 0,
+					"explanation": "Auf si + plus-que-parfait folgt das conditionnel passé."
+				},
+				{
+					"id": "l_fr_si_conditions_s03_ex02",
+					"type": "cloze",
+					"prompt": "Wenn ich es gewusst hätte, wäre ich gekommen. = Si j'___ su, je serais venu.",
+					"translation": "Wenn ich es gewusst hätte, wäre ich gekommen. = Si j'avais su, je serais venu.",
+					"answer": ["avais"],
+					"explanation": "avoir im plus-que-parfait: j'avais."
+				},
+				{
+					"id": "l_fr_si_conditions_s03_ex03",
+					"type": "cloze",
+					"prompt": "Wenn sie gelernt hätte, hätte sie bestanden. = Si elle avait étudié, elle ___ réussi.",
+					"translation": "Wenn sie gelernt hätte, hätte sie bestanden. = Si elle avait étudié, elle aurait réussi.",
+					"answer": ["aurait"],
+					"explanation": "avoir im conditionnel passé: elle aurait."
+				},
+				{
+					"id": "l_fr_si_conditions_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich hätte dir geholfen, wenn ich es gewusst hätte.",
+					"answer": ["Je t'aurais aidé si j'avais su."],
+					"explanation": "Je t'aurais aidé si j'avais su."
+				}
+			]
+		}
+	]
+}

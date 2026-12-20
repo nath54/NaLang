@@ -1,0 +1,31 @@
+{
+	"schema": 2,
+	"id": "l_fr_temps_prepositions",
+	"name": {
+		"de": "Zeitangaben: depuis, pendant, il y a, dans",
+		"fr": "Les expressions de temps"
+	},
+	"langs": ["de", "fr"],
+	"lesson": "l_fr_temps_prepositions",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_temps_prepositions_01": {"importance": {"default": 0.5}, "de": ["seit zwei Jahren"], "fr": ["depuis deux ans"]},
+		"l_fr_temps_prepositions_02": {"importance": {"default": 0.5}, "de": ["Ich wohne seit zwei Jahren hier."], "fr": ["J'habite ici depuis deux ans."]},
+		"l_fr_temps_prepositions_03": {"importance": {"default": 0.5}, "de": ["während der Ferien"], "fr": ["pendant les vacances"]},
+		"l_fr_temps_prepositions_04": {"importance": {"default": 0.5}, "de": ["Ich habe drei Stunden gearbeitet."], "fr": ["J'ai travaillé pendant trois heures."]},
+		"l_fr_temps_prepositions_05": {"importance": {"default": 0.5}, "de": ["vor zwei Tagen"], "fr": ["il y a deux jours"]},
+		"l_fr_temps_prepositions_06": {"importance": {"default": 0.5}, "de": ["Er ist vor zwei Tagen gegangen."], "fr": ["Il est parti il y a deux jours."]},
+		"l_fr_temps_prepositions_07": {"importance": {"default": 0.5}, "de": ["in einer Stunde"], "fr": ["dans une heure"]},
+		"l_fr_temps_prepositions_08": {"importance": {"default": 0.5}, "de": ["Ich komme in einer Stunde zurück."], "fr": ["Je reviens dans une heure."]},
+		"l_fr_temps_prepositions_09": {"importance": {"default": 0.5}, "de": ["in zehn Minuten"], "fr": ["en dix minutes"]},
+		"l_fr_temps_prepositions_10": {"importance": {"default": 0.5}, "de": ["Er hat in zehn Minuten fertig."], "fr": ["Il a fini en dix minutes."]},
+		"l_fr_temps_prepositions_11": {"importance": {"default": 0.5}, "de": ["für zwei Wochen"], "fr": ["pour deux semaines"]},
+		"l_fr_temps_prepositions_12": {"importance": {"default": 0.5}, "de": ["Ich fahre für zwei Wochen."], "fr": ["Je pars pour deux semaines."]},
+		"l_fr_temps_prepositions_13": {"importance": {"default": 0.5}, "de": ["vor dem Abendessen"], "fr": ["avant le dîner"]},
+		"l_fr_temps_prepositions_14": {"importance": {"default": 0.5}, "de": ["nach dem Abendessen"], "fr": ["après le dîner"]},
+		"l_fr_temps_prepositions_15": {"importance": {"default": 0.5}, "de": ["heute Morgen"], "fr": ["ce matin"]},
+		"l_fr_temps_prepositions_16": {"importance": {"default": 0.5}, "de": ["gestern Abend"], "fr": ["hier soir"]},
+		"l_fr_temps_prepositions_17": {"importance": {"default": 0.5}, "de": ["nächste Woche"], "fr": ["la semaine prochaine"]},
+		"l_fr_temps_prepositions_18": {"importance": {"default": 0.5}, "de": ["letzten Monat"], "fr": ["le mois dernier"]}
+	}
+}
