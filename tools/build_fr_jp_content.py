@@ -4,13 +4,16 @@
 from __future__ import annotations
 
 import argparse
+import copy
 import json
 import re
 from pathlib import Path
 
 try:
+    from fr_jp_debutant_content import BEGINNER_LESSONS, BEGINNER_UNIT
     from fr_jp_manual_pairs import MANUAL_PAIRS
 except ModuleNotFoundError:  # when run as ``python -m tools.build_fr_jp_content``
+    from tools.fr_jp_debutant_content import BEGINNER_LESSONS, BEGINNER_UNIT
     from tools.fr_jp_manual_pairs import MANUAL_PAIRS
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -22,6 +25,7 @@ CURRICULUM = DATA / "curriculum" / "fr_jp.json"
 MAX_EXERCISES_PER_LESSON = 12
 
 UNITS = [
+    ("Debutant", BEGINNER_UNIT["id"], BEGINNER_UNIT["title"], BEGINNER_UNIT["description"]),
     ("Adjectifs", "u1_adjectifs", "Adjectifs japonais", "Adjectifs en i, en na et conjugaison."),
     ("Ecriture", "u2_ecriture", "Écriture", "Hiragana, katakana, kanji, radicaux, JLPT et romaji."),
     ("Prononciation", "u3_prononciation", "Prononciation", "Sons de base, sons combinés, sons longs et accent tonique."),
@@ -33,9 +37,33 @@ UNITS = [
 ]
 
 
+BEGINNER_LESSON_ROWS = [
+    (
+        BEGINNER_UNIT["id"],
+        lesson["id"],
+        lesson["title"],
+        lesson["course"],
+    )
+    for lesson in BEGINNER_LESSONS
+]
+BEGINNER_EXERCISES = {
+    lesson["id"]: {
+        "schema": 1,
+        "lesson": lesson["id"],
+        "src": "fr",
+        "dst": "jp",
+        "title": f"{lesson['title']} — exercices",
+        "subtopics": lesson["subtopics"],
+    }
+    for lesson in BEGINNER_LESSONS
+}
+
+
 def discover_lessons() -> list[tuple[str, str, str, str]]:
-    rows: list[tuple[str, str, str, str]] = []
+    rows: list[tuple[str, str, str, str]] = list(BEGINNER_LESSON_ROWS)
     for folder, unit_id, _title, _desc in UNITS:
+        if folder == "Debutant":
+            continue
         root = COURSES / folder
         if not root.is_dir():
             continue
@@ -155,6 +183,20 @@ def lesson_pairs(lesson_id: str, course: str) -> list[tuple[str, str]]:
 
 
 def make_exercise_file(lesson_id: str, title: str, course: str) -> dict:
+    if lesson_id in BEGINNER_EXERCISES:
+        payload = copy.deepcopy(BEGINNER_EXERCISES[lesson_id])
+        for subtopic_index, subtopic in enumerate(
+            payload["subtopics"],
+            start=1,
+        ):
+            for exercise_index, exercise in enumerate(
+                subtopic["exercises"],
+                start=1,
+            ):
+                exercise["id"] = (
+                    f"{lesson_id}_s{subtopic_index:02d}_ex{exercise_index:02d}"
+                )
+        return payload
     pairs = lesson_pairs(lesson_id, course)
     if not pairs:
         raise SystemExit(f"{lesson_id}: no usable French/Japanese pairs")
@@ -223,6 +265,13 @@ def main() -> int:
     print(f"{len(lessons)} lessons in {len(UNITS)} units")
     for _unit_id, lesson_id, title, course in lessons:
         del title
+        if lesson_id in BEGINNER_EXERCISES:
+            count = sum(
+                len(subtopic["exercises"])
+                for subtopic in BEGINNER_EXERCISES[lesson_id]["subtopics"]
+            )
+            print(f"  {lesson_id}: manual beginner exercises ({count})")
+            continue
         pairs = lesson_pairs(lesson_id, course)
         print(f"  {lesson_id}: {len(pairs)} pairs, {min(len(pairs), MAX_EXERCISES_PER_LESSON)} exercises")
 

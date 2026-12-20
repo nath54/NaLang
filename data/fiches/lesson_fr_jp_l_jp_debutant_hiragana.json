@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_jp_debutant_hiragana",
+	"name": {
+		"fr": "Hiragana et sons de base",
+		"jp": "ひらがなと基本の音"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_debutant_hiragana",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_debutant_hiragana_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"a"
+			],
+			"jp": [
+				"あ"
+			]
+		},
+		"l_jp_debutant_hiragana_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"i"
+			],
+			"jp": [
+				"い"
+			]
+		},
+		"l_jp_debutant_hiragana_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"u"
+			],
+			"jp": [
+				"う"
+			]
+		},
+		"l_jp_debutant_hiragana_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"e"
+			],
+			"jp": [
+				"え"
+			]
+		},
+		"l_jp_debutant_hiragana_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"o"
+			],
+			"jp": [
+				"お"
+			]
+		},
+		"l_jp_debutant_hiragana_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ka"
+			],
+			"jp": [
+				"か"
+			]
+		},
+		"l_jp_debutant_hiragana_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ku"
+			],
+			"jp": [
+				"く"
+			]
+		},
+		"l_jp_debutant_hiragana_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"shi"
+			],
+			"jp": [
+				"し"
+			]
+		},
+		"l_jp_debutant_hiragana_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"su"
+			],
+			"jp": [
+				"す"
+			]
+		},
+		"l_jp_debutant_hiragana_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"merci"
+			],
+			"jp": [
+				"ありがとう"
+			]
+		},
+		"l_jp_debutant_hiragana_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonjour"
+			],
+			"jp": [
+				"こんにちは"
+			]
+		},
+		"l_jp_debutant_hiragana_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"école"
+			],
+			"jp": [
+				"がっこう"
+			]
+		},
+		"l_jp_debutant_hiragana_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"télévision"
+			],
+			"jp": [
+				"テレビ"
+			]
+		},
+		"l_jp_debutant_hiragana_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"professeur"
+			],
+			"jp": [
+				"先生"
+			]
+		}
+	}
+}

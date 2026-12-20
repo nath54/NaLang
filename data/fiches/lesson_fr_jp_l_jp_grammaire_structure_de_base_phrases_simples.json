@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_jp_grammaire_structure_de_base_phrases_simples",
+	"name": {
+		"fr": "Phrases simples",
+		"jp": "簡単な文"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_grammaire_structure_de_base_phrases_simples",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_grammaire_structure_de_base_phrases_simples_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le chien court dans le parc."
+			],
+			"jp": [
+				"犬は公園を走ります。"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_phrases_simples_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il conduit une voiture."
+			],
+			"jp": [
+				"彼は車を運転します。"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_phrases_simples_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il y a une belle fleur."
+			],
+			"jp": [
+				"美しい花があります。"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_phrases_simples_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne lis pas de livre."
+			],
+			"jp": [
+				"私は本を読みません。"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_phrases_simples_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Es-tu étudiant ?"
+			],
+			"jp": [
+				"あなたは学生ですか？"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_phrases_simples_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Mange-t-il de la viande ?"
+			],
+			"jp": [
+				"彼は肉を食べますか？"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_phrases_simples_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le chat mange du poisson."
+			],
+			"jp": [
+				"猫が魚を食べます。"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_phrases_simples_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je lis un livre."
+			],
+			"jp": [
+				"私は本を読みます。"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_phrases_simples_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je bois de l'eau."
+			],
+			"jp": [
+				"私は水を飲みます。"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_phrases_simples_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle chante une chanson."
+			],
+			"jp": [
+				"彼女は歌を歌います。"
+			]
+		}
+	}
+}

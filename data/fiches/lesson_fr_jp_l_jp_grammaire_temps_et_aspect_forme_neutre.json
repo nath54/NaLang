@@ -1,0 +1,159 @@
+{
+	"schema": 2,
+	"id": "l_jp_grammaire_temps_et_aspect_forme_neutre",
+	"name": {
+		"fr": "Forme neutre",
+		"jp": "普通形"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_grammaire_temps_et_aspect_forme_neutre",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_grammaire_temps_et_aspect_forme_neutre_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est amusant."
+			],
+			"jp": [
+				"彼は楽しい。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_neutre_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ceci est un livre."
+			],
+			"jp": [
+				"これは本。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_neutre_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je rentre."
+			],
+			"jp": [
+				"私は帰る。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_neutre_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Aujourd'hui, c'était amusant."
+			],
+			"jp": [
+				"今日は楽しかった。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_neutre_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quand je parle avec le directeur, j'utilise la forme polie."
+			],
+			"jp": [
+				"社長と話す時は、丁寧形を使う。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_neutre_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il va."
+			],
+			"jp": [
+				"彼は行く。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_neutre_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est allé."
+			],
+			"jp": [
+				"彼は行った。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_neutre_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il ne va pas."
+			],
+			"jp": [
+				"彼は行かない。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_neutre_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il n'est pas allé."
+			],
+			"jp": [
+				"彼は行かなかった。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_neutre_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"manger (neutre)"
+			],
+			"jp": [
+				"食べる"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_neutre_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aller (neutre)"
+			],
+			"jp": [
+				"行く"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_neutre_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"venir (neutre)"
+			],
+			"jp": [
+				"来る"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_neutre_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lire (neutre)"
+			],
+			"jp": [
+				"読む"
+			]
+		}
+	}
+}

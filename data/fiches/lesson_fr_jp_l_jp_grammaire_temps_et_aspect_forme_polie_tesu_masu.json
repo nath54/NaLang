@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu",
+	"name": {
+		"fr": "Forme polie です/ます",
+		"jp": "丁寧形 です・ます"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il ne va pas à l'école."
+			],
+			"jp": [
+				"彼は学校へ行きません。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai écrit une lettre."
+			],
+			"jp": [
+				"私は手紙を書きました。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il n'est pas allé à l'école hier."
+			],
+			"jp": [
+				"彼は昨日学校へ行きませんでした。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je mange des sushis."
+			],
+			"jp": [
+				"私は寿司を食べます。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ceci est un livre."
+			],
+			"jp": [
+				"これは本です。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis étudiant(e)."
+			],
+			"jp": [
+				"私は学生です。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est en bonne santé."
+			],
+			"jp": [
+				"彼は元気です。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"écrire (poli)"
+			],
+			"jp": [
+				"書きます"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"manger (poli)"
+			],
+			"jp": [
+				"食べます"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aller (poli)"
+			],
+			"jp": [
+				"行きます"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"venir (poli)"
+			],
+			"jp": [
+				"来ます"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lire (poli)"
+			],
+			"jp": [
+				"読みます"
+			]
+		}
+	}
+}

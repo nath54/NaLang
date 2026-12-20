@@ -1,0 +1,159 @@
+{
+	"schema": 2,
+	"id": "l_jp_debutant_salutations",
+	"name": {
+		"fr": "Salutations et se présenter",
+		"jp": "挨拶と自己紹介"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_debutant_salutations",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_debutant_salutations_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonjour"
+			],
+			"jp": [
+				"こんにちは"
+			]
+		},
+		"l_jp_debutant_salutations_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonsoir"
+			],
+			"jp": [
+				"こんばんは"
+			]
+		},
+		"l_jp_debutant_salutations_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"merci"
+			],
+			"jp": [
+				"ありがとう"
+			]
+		},
+		"l_jp_debutant_salutations_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"au revoir"
+			],
+			"jp": [
+				"さようなら"
+			]
+		},
+		"l_jp_debutant_salutations_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment vous appelez-vous ?"
+			],
+			"jp": [
+				"お名前は何ですか？"
+			]
+		},
+		"l_jp_debutant_salutations_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je m'appelle Anna"
+			],
+			"jp": [
+				"私はアンナです。"
+			]
+		},
+		"l_jp_debutant_salutations_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"enchanté(e)"
+			],
+			"jp": [
+				"はじめまして。"
+			]
+		},
+		"l_jp_debutant_salutations_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis français(e)"
+			],
+			"jp": [
+				"私はフランス人です。"
+			]
+		},
+		"l_jp_debutant_salutations_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"s'il vous plaît"
+			],
+			"jp": [
+				"お願いします"
+			]
+		},
+		"l_jp_debutant_salutations_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"excusez-moi / désolé"
+			],
+			"jp": [
+				"すみません"
+			]
+		},
+		"l_jp_debutant_salutations_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis désolé(e)"
+			],
+			"jp": [
+				"ごめんなさい"
+			]
+		},
+		"l_jp_debutant_salutations_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment allez-vous ?"
+			],
+			"jp": [
+				"お元気ですか？"
+			]
+		},
+		"l_jp_debutant_salutations_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je vais bien"
+			],
+			"jp": [
+				"元気です。"
+			]
+		}
+	}
+}

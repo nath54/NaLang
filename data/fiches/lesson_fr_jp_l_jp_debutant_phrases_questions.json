@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_debutant_phrases_questions",
+	"name": {
+		"fr": "Phrases simples et questions",
+		"jp": "簡単な文と質問"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_debutant_phrases_questions",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_debutant_phrases_questions_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je mange une pomme"
+			],
+			"jp": [
+				"私はリンゴを食べます。"
+			]
+		},
+		"l_jp_debutant_phrases_questions_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je vais à l'école"
+			],
+			"jp": [
+				"私は学校へ行きます。"
+			]
+		},
+		"l_jp_debutant_phrases_questions_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il lit un livre"
+			],
+			"jp": [
+				"彼は本を読みます。"
+			]
+		},
+		"l_jp_debutant_phrases_questions_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'aime le café"
+			],
+			"jp": [
+				"私はコーヒーが好きです。"
+			]
+		},
+		"l_jp_debutant_phrases_questions_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je ne mange pas"
+			],
+			"jp": [
+				"食べません。"
+			]
+		},
+		"l_jp_debutant_phrases_questions_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je n'ai pas de temps"
+			],
+			"jp": [
+				"時間がありません。"
+			]
+		},
+		"l_jp_debutant_phrases_questions_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il ne vient pas aujourd'hui"
+			],
+			"jp": [
+				"彼は今日来ません。"
+			]
+		},
+		"l_jp_debutant_phrases_questions_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je ne comprends pas"
+			],
+			"jp": [
+				"わかりません。"
+			]
+		},
+		"l_jp_debutant_phrases_questions_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"où vas-tu ?"
+			],
+			"jp": [
+				"どこへ行きますか？"
+			]
+		},
+		"l_jp_debutant_phrases_questions_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que fais-tu ?"
+			],
+			"jp": [
+				"何をしますか？"
+			]
+		},
+		"l_jp_debutant_phrases_questions_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quand viens-tu ?"
+			],
+			"jp": [
+				"いつ来ますか？"
+			]
+		},
+		"l_jp_debutant_phrases_questions_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qui es-tu ?"
+			],
+			"jp": [
+				"あなたはだれですか？"
+			]
+		}
+	}
+}

@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_jp_debutant_phrases_questions",
+	"src": "fr",
+	"dst": "jp",
+	"title": "Phrases simples et questions — exercices",
+	"subtopics": [
+		{
+			"id": "affirmatif",
+			"title": "Phrases affirmatives",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « Je mange une pomme » ?",
+					"choices": [
+						"私はリンゴを食べます。",
+						"リンゴは私を食べます。",
+						"食べます私はリンゴを。"
+					],
+					"answer": 0,
+					"explanation": "Ordre japonais : sujet + complément + verbe.",
+					"id": "l_jp_debutant_phrases_questions_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je vais à l'école. = 私は学校へ___。",
+					"translation": "Je vais à l'école. = 私は学校へ行きます。",
+					"answer": [
+						"行きます"
+					],
+					"explanation": "行きます = aller.",
+					"id": "l_jp_debutant_phrases_questions_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il lit un livre. = 彼は本を___。",
+					"translation": "Il lit un livre. = 彼は本を読みます。",
+					"answer": [
+						"読みます"
+					],
+					"explanation": "読みます = lire.",
+					"id": "l_jp_debutant_phrases_questions_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : J'aime le café.",
+					"answer": [
+						"私はコーヒーが好きです"
+					],
+					"explanation": "私はコーヒーが好きです = j'aime le café.",
+					"id": "l_jp_debutant_phrases_questions_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Négation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Je ne mange pas. = ___",
+					"choices": [
+						"食べません。",
+						"食べますない。",
+						"ない食べます。"
+					],
+					"answer": 0,
+					"explanation": "Négation polie : -ません.",
+					"id": "l_jp_debutant_phrases_questions_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je n'ai pas de temps. = 時間が___。",
+					"translation": "Je n'ai pas de temps. = 時間がありません。",
+					"answer": [
+						"ありません"
+					],
+					"explanation": "ありません = il n'y a pas.",
+					"id": "l_jp_debutant_phrases_questions_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il ne vient pas aujourd'hui. = 彼は今日___。",
+					"translation": "Il ne vient pas aujourd'hui. = 彼は今日来ません。",
+					"answer": [
+						"来ません"
+					],
+					"explanation": "来ません = ne vient pas.",
+					"id": "l_jp_debutant_phrases_questions_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je ne comprends pas.",
+					"answer": [
+						"わかりません"
+					],
+					"explanation": "わかりません = je ne comprends pas.",
+					"id": "l_jp_debutant_phrases_questions_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "questions",
+			"title": "Questions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment demander « Où vas-tu ? »",
+					"choices": [
+						"どこへ行きますか？",
+						"何をしますか？",
+						"だれですか？"
+					],
+					"answer": 0,
+					"explanation": "どこ = où.",
+					"id": "l_jp_debutant_phrases_questions_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Que fais-tu ? = 何を___か？",
+					"translation": "Que fais-tu ? = 何をしますか？",
+					"answer": [
+						"します"
+					],
+					"explanation": "何をしますか？ = que fais-tu ?",
+					"id": "l_jp_debutant_phrases_questions_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Quand viens-tu ? = いつ___か？",
+					"translation": "Quand viens-tu ? = いつ来ますか？",
+					"answer": [
+						"来ます"
+					],
+					"explanation": "いつ来ますか？ = quand viens-tu ?",
+					"id": "l_jp_debutant_phrases_questions_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Qui es-tu ?",
+					"answer": [
+						"あなたはだれですか？"
+					],
+					"explanation": "だれ = qui.",
+					"id": "l_jp_debutant_phrases_questions_s03_ex04"
+				}
+			]
+		}
+	]
+}

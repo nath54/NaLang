@@ -86,7 +86,7 @@
 					"type": "typing",
 					"prompt": "jour, soleil",
 					"answer": [
-						"日"
+						"日 (にち, に, ひ, び (nich, ni, hi, bi))"
 					],
 					"explanation": "Traduire en japonais."
 				},
@@ -95,7 +95,7 @@
 					"type": "typing",
 					"prompt": "mois, lune",
 					"answer": [
-						"月"
+						"月 (がつ, げつ, つき (gatsu, getsu, tsuki))"
 					],
 					"explanation": "Traduire en japonais."
 				},
@@ -104,7 +104,7 @@
 					"type": "typing",
 					"prompt": "arbre, bois",
 					"answer": [
-						"木"
+						"木 (き, もく (ki, moku))"
 					],
 					"explanation": "Traduire en japonais."
 				},
@@ -113,7 +113,7 @@
 					"type": "typing",
 					"prompt": "montagne",
 					"answer": [
-						"山"
+						"山 (やま, さん (yama, san))"
 					],
 					"explanation": "Traduire en japonais."
 				}

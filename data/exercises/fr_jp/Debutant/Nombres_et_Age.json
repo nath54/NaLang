@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_jp_debutant_nombres",
+	"src": "fr",
+	"dst": "jp",
+	"title": "Nombres et âge — exercices",
+	"subtopics": [
+		{
+			"id": "0_10",
+			"title": "De 0 à 10",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "3 en japonais = ___",
+					"choices": [
+						"三",
+						"四",
+						"二"
+					],
+					"answer": 0,
+					"explanation": "三 = trois (san).",
+					"id": "l_jp_debutant_nombres_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "5 = ___.",
+					"translation": "5 = 五.",
+					"answer": [
+						"五"
+					],
+					"explanation": "五 = cinq (go).",
+					"id": "l_jp_debutant_nombres_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "10 = ___.",
+					"translation": "10 = 十.",
+					"answer": [
+						"十"
+					],
+					"explanation": "十 = dix (juu).",
+					"id": "l_jp_debutant_nombres_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : sept.",
+					"answer": [
+						"七"
+					],
+					"explanation": "七 = sept (nana).",
+					"id": "l_jp_debutant_nombres_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "11_100",
+			"title": "De 11 à 100",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "11 en japonais = ___",
+					"choices": [
+						"十一",
+						"十二",
+						"二十"
+					],
+					"answer": 0,
+					"explanation": "十一 = juuichi = onze.",
+					"id": "l_jp_debutant_nombres_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "20 = ___.",
+					"translation": "20 = 二十.",
+					"answer": [
+						"二十"
+					],
+					"explanation": "二十 = nijuu = vingt.",
+					"id": "l_jp_debutant_nombres_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "100 = ___.",
+					"translation": "100 = 百.",
+					"answer": [
+						"百"
+					],
+					"explanation": "百 = hyaku = cent.",
+					"id": "l_jp_debutant_nombres_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : trente-cinq.",
+					"answer": [
+						"三十五"
+					],
+					"explanation": "三十五 = sanjuugo.",
+					"id": "l_jp_debutant_nombres_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "age",
+			"title": "L'âge",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel âge as-tu ? = ___?",
+					"choices": [
+						"何歳ですか",
+						"お名前は",
+						"どこへ"
+					],
+					"answer": 0,
+					"explanation": "何歳ですか？ = quel âge as-tu ?",
+					"id": "l_jp_debutant_nombres_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai vingt ans. = 私は二十___です。",
+					"translation": "J'ai vingt ans. = 私は二十歳です。",
+					"answer": [
+						"歳"
+					],
+					"explanation": "歳 = âge / ans.",
+					"id": "l_jp_debutant_nombres_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Mon frère a huit ans. = 兄は八___です。",
+					"translation": "Mon frère a huit ans. = 兄は八歳です。",
+					"answer": [
+						"歳"
+					],
+					"explanation": "八歳 = huit ans.",
+					"id": "l_jp_debutant_nombres_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : J'ai quinze ans.",
+					"answer": [
+						"私は十五歳です"
+					],
+					"explanation": "私は十五歳です = j'ai quinze ans.",
+					"id": "l_jp_debutant_nombres_s03_ex04"
+				}
+			]
+		}
+	]
+}

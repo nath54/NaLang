@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_adjectifs_conjugaison_des_adjectifs",
+	"name": {
+		"fr": "Conjugaison des adjectifs",
+		"jp": "形容詞の活用"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_adjectifs_conjugaison_des_adjectifs",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_adjectifs_conjugaison_des_adjectifs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce livre n'est pas nouveau."
+			],
+			"jp": [
+				"この本は新しくないです。"
+			]
+		},
+		"l_jp_adjectifs_conjugaison_des_adjectifs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce livre était nouveau."
+			],
+			"jp": [
+				"この本は新しかったです。"
+			]
+		},
+		"l_jp_adjectifs_conjugaison_des_adjectifs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce livre n'était pas nouveau."
+			],
+			"jp": [
+				"この本は新しくなかったです。"
+			]
+		},
+		"l_jp_adjectifs_conjugaison_des_adjectifs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cette ville est calme."
+			],
+			"jp": [
+				"この町は静かです。"
+			]
+		},
+		"l_jp_adjectifs_conjugaison_des_adjectifs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cette ville n'est pas calme."
+			],
+			"jp": [
+				"この町は静かじゃないです。"
+			]
+		},
+		"l_jp_adjectifs_conjugaison_des_adjectifs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cette ville était calme."
+			],
+			"jp": [
+				"この町は静かでした。"
+			]
+		},
+		"l_jp_adjectifs_conjugaison_des_adjectifs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cette ville n'était pas calme."
+			],
+			"jp": [
+				"この町は静かじゃなかったです。"
+			]
+		},
+		"l_jp_adjectifs_conjugaison_des_adjectifs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nouveau (forme de base)"
+			],
+			"jp": [
+				"新しい"
+			]
+		},
+		"l_jp_adjectifs_conjugaison_des_adjectifs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pas nouveau"
+			],
+			"jp": [
+				"新しくない"
+			]
+		},
+		"l_jp_adjectifs_conjugaison_des_adjectifs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"était nouveau"
+			],
+			"jp": [
+				"新しかった"
+			]
+		},
+		"l_jp_adjectifs_conjugaison_des_adjectifs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"calme (forme de base)"
+			],
+			"jp": [
+				"静か"
+			]
+		},
+		"l_jp_adjectifs_conjugaison_des_adjectifs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pas calme"
+			],
+			"jp": [
+				"静かじゃない"
+			]
+		}
+	}
+}

@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_jp_debutant_salutations",
+	"src": "fr",
+	"dst": "jp",
+	"title": "Salutations et se présenter — exercices",
+	"subtopics": [
+		{
+			"id": "salutations",
+			"title": "Salutations",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dire « bonjour » ?",
+					"choices": [
+						"こんにちは",
+						"ありがとう",
+						"さようなら"
+					],
+					"answer": 0,
+					"explanation": "こんにちは = bonjour.",
+					"id": "l_jp_debutant_salutations_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Merci = ___.",
+					"translation": "Merci = ありがとう.",
+					"answer": [
+						"ありがとう"
+					],
+					"explanation": "ありがとう = merci.",
+					"id": "l_jp_debutant_salutations_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Au revoir = ___.",
+					"translation": "Au revoir = さようなら.",
+					"answer": [
+						"さようなら"
+					],
+					"explanation": "さようなら = au revoir.",
+					"id": "l_jp_debutant_salutations_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : bonsoir.",
+					"answer": [
+						"こんばんは"
+					],
+					"explanation": "こんばんは = bonsoir.",
+					"id": "l_jp_debutant_salutations_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "presentation",
+			"title": "Se présenter",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment demander son nom (poli) ?",
+					"choices": [
+						"お名前は何ですか？",
+						"お元気ですか？",
+						"どこへ行きますか？"
+					],
+					"answer": 0,
+					"explanation": "お名前は何ですか？ = comment vous appelez-vous ?",
+					"id": "l_jp_debutant_salutations_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je m'appelle Anna. = 私はアンナ___。",
+					"translation": "Je m'appelle Anna. = 私はアンナです。",
+					"answer": [
+						"です"
+					],
+					"explanation": "です = forme polie de être.",
+					"id": "l_jp_debutant_salutations_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Enchanté(e). = ___はじめまして。",
+					"translation": "Enchanté(e). = はじめまして。",
+					"answer": [
+						"初めまして"
+					],
+					"explanation": "はじめまして = enchanté(e).",
+					"id": "l_jp_debutant_salutations_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je suis français(e).",
+					"answer": [
+						"私はフランス人です"
+					],
+					"explanation": "私はフランス人です = je suis français(e).",
+					"id": "l_jp_debutant_salutations_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "politesse",
+			"title": "Politesse",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dire « s'il vous plaît » ?",
+					"choices": [
+						"お願いします",
+						"ありがとう",
+						"すみません"
+					],
+					"answer": 0,
+					"explanation": "お願いします = s'il vous plaît.",
+					"id": "l_jp_debutant_salutations_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Excusez-moi = ___.",
+					"translation": "Excusez-moi = すみません.",
+					"answer": [
+						"すみません"
+					],
+					"explanation": "すみません = excusez-moi.",
+					"id": "l_jp_debutant_salutations_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Comment allez-vous ? = お元気___？",
+					"translation": "Comment allez-vous ? = お元気ですか？",
+					"answer": [
+						"ですか"
+					],
+					"explanation": "お元気ですか？ = comment allez-vous ?",
+					"id": "l_jp_debutant_salutations_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je vais bien.",
+					"answer": [
+						"元気です"
+					],
+					"explanation": "元気です = je vais bien.",
+					"id": "l_jp_debutant_salutations_s03_ex04"
+				}
+			]
+		}
+	]
+}

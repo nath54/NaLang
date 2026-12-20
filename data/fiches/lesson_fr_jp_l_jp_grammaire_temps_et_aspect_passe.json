@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_grammaire_temps_et_aspect_passe",
+	"name": {
+		"fr": "Le passé",
+		"jp": "過去形"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_grammaire_temps_et_aspect_passe",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_grammaire_temps_et_aspect_passe_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a écrit une lettre."
+			],
+			"jp": [
+				"彼女は手紙を書いた。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_passe_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a vu un film."
+			],
+			"jp": [
+				"彼は映画を見た。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_passe_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a travaillé."
+			],
+			"jp": [
+				"彼は仕事をした。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_passe_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai mangé des sushis hier."
+			],
+			"jp": [
+				"私は昨日、寿司を食べた。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_passe_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis allé au Japon l'année dernière."
+			],
+			"jp": [
+				"去年、日本に行った。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_passe_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a déjà grimpé une montagne."
+			],
+			"jp": [
+				"彼は山に登ったことがある。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_passe_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est allé à l'école avant-hier."
+			],
+			"jp": [
+				"彼はおととい学校に行った。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_passe_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"L'été dernier, je suis aussi allé à la mer."
+			],
+			"jp": [
+				"去年の夏、海にも行った。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_passe_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"a écrit"
+			],
+			"jp": [
+				"書いた"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_passe_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"a vu"
+			],
+			"jp": [
+				"見た"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_passe_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"a mangé"
+			],
+			"jp": [
+				"食べた"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_passe_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"est allé"
+			],
+			"jp": [
+				"行った"
+			]
+		}
+	}
+}

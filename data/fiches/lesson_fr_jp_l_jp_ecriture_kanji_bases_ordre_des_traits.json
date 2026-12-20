@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_ecriture_kanji_bases_ordre_des_traits",
+	"name": {
+		"fr": "Ordre des traits",
+		"jp": "漢字の筆順"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_ecriture_kanji_bases_ordre_des_traits",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_ecriture_kanji_bases_ordre_des_traits_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"milieu"
+			],
+			"jp": [
+				"中"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_ordre_des_traits_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"soleil / jour"
+			],
+			"jp": [
+				"日"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_ordre_des_traits_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un"
+			],
+			"jp": [
+				"一"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_ordre_des_traits_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux"
+			],
+			"jp": [
+				"二"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_ordre_des_traits_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trois"
+			],
+			"jp": [
+				"三"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_ordre_des_traits_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dix"
+			],
+			"jp": [
+				"十"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_ordre_des_traits_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bouche"
+			],
+			"jp": [
+				"口"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_ordre_des_traits_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le même"
+			],
+			"jp": [
+				"同"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_ordre_des_traits_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pays"
+			],
+			"jp": [
+				"国"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_ordre_des_traits_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"montagne"
+			],
+			"jp": [
+				"山"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_ordre_des_traits_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rivière"
+			],
+			"jp": [
+				"川"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_ordre_des_traits_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"personne"
+			],
+			"jp": [
+				"人"
+			]
+		}
+	}
+}

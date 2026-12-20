@@ -1,0 +1,192 @@
+{
+	"schema": 2,
+	"id": "l_jp_debutant_particules_politesse",
+	"name": {
+		"fr": "Particules et politesse",
+		"jp": "助詞と敬語"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_debutant_particules_politesse",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_debutant_particules_politesse_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule de thème"
+			],
+			"jp": [
+				"は"
+			]
+		},
+		"l_jp_debutant_particules_politesse_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule de sujet"
+			],
+			"jp": [
+				"が"
+			]
+		},
+		"l_jp_debutant_particules_politesse_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule d'objet direct"
+			],
+			"jp": [
+				"を"
+			]
+		},
+		"l_jp_debutant_particules_politesse_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule de direction"
+			],
+			"jp": [
+				"へ"
+			]
+		},
+		"l_jp_debutant_particules_politesse_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule de lieu / destination / temps"
+			],
+			"jp": [
+				"に"
+			]
+		},
+		"l_jp_debutant_particules_politesse_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"particule de lieu d'action / moyen"
+			],
+			"jp": [
+				"で"
+			]
+		},
+		"l_jp_debutant_particules_politesse_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je mange une pomme"
+			],
+			"jp": [
+				"私はリンゴを食べます。"
+			]
+		},
+		"l_jp_debutant_particules_politesse_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je vais à l'école"
+			],
+			"jp": [
+				"学校へ行きます。"
+			]
+		},
+		"l_jp_debutant_particules_politesse_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'étudie dans la chambre"
+			],
+			"jp": [
+				"部屋で勉強します。"
+			]
+		},
+		"l_jp_debutant_particules_politesse_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"manger (forme polie)"
+			],
+			"jp": [
+				"食べます"
+			]
+		},
+		"l_jp_debutant_particules_politesse_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"manger (forme neutre)"
+			],
+			"jp": [
+				"食べる"
+			]
+		},
+		"l_jp_debutant_particules_politesse_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"excusez-moi / désolé"
+			],
+			"jp": [
+				"すみません"
+			]
+		},
+		"l_jp_debutant_particules_politesse_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis désolé(e)"
+			],
+			"jp": [
+				"ごめんなさい"
+			]
+		},
+		"l_jp_debutant_particules_politesse_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment allez-vous ?"
+			],
+			"jp": [
+				"お元気ですか？"
+			]
+		},
+		"l_jp_debutant_particules_politesse_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"s'il vous plaît"
+			],
+			"jp": [
+				"お願いします"
+			]
+		},
+		"l_jp_debutant_particules_politesse_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"merci beaucoup"
+			],
+			"jp": [
+				"どうもありがとうございます"
+			]
+		}
+	}
+}

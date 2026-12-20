@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_jp_debutant_hiragana",
+	"src": "fr",
+	"dst": "jp",
+	"title": "Hiragana et sons de base — exercices",
+	"subtopics": [
+		{
+			"id": "voyelles",
+			"title": "Voyelles de base",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Combien de voyelles de base compte le japonais ?",
+					"choices": [
+						"5",
+						"4",
+						"6"
+					],
+					"answer": 0,
+					"explanation": "Les cinq voyelles sont a, i, u, e, o.",
+					"id": "l_jp_debutant_hiragana_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Le son « a » s'écrit ___ en hiragana.",
+					"translation": "Le son « a » s'écrit あ.",
+					"answer": [
+						"あ"
+					],
+					"explanation": "あ = a.",
+					"id": "l_jp_debutant_hiragana_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Le son « i » s'écrit ___ en hiragana.",
+					"translation": "Le son « i » s'écrit い.",
+					"answer": [
+						"い"
+					],
+					"explanation": "い = i.",
+					"id": "l_jp_debutant_hiragana_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Écrire « e » en hiragana.",
+					"answer": [
+						"え"
+					],
+					"explanation": "え = e.",
+					"id": "l_jp_debutant_hiragana_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "consonnes",
+			"title": "Quelques consonnes",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment s'écrit « ka » en hiragana ?",
+					"choices": [
+						"か",
+						"き",
+						"こ"
+					],
+					"answer": 0,
+					"explanation": "か = ka.",
+					"id": "l_jp_debutant_hiragana_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« ku » s'écrit ___.",
+					"translation": "« ku » s'écrit く.",
+					"answer": [
+						"く"
+					],
+					"explanation": "く = ku.",
+					"id": "l_jp_debutant_hiragana_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« shi » s'écrit ___.",
+					"translation": "« shi » s'écrit し.",
+					"answer": [
+						"し"
+					],
+					"explanation": "し = shi.",
+					"id": "l_jp_debutant_hiragana_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Écrire « su » en hiragana.",
+					"answer": [
+						"す"
+					],
+					"explanation": "す = su.",
+					"id": "l_jp_debutant_hiragana_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "mots",
+			"title": "Mots d'exemple",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "« ありがとう » signifie ___",
+					"choices": [
+						"merci",
+						"bonjour",
+						"au revoir"
+					],
+					"answer": 0,
+					"explanation": "ありがとう = merci.",
+					"id": "l_jp_debutant_hiragana_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« école » se dit ___ en japonais.",
+					"translation": "« école » se dit がっこう.",
+					"answer": [
+						"がっこう"
+					],
+					"explanation": "がっこう = école.",
+					"id": "l_jp_debutant_hiragana_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« こんにちは » signifie ___.",
+					"translation": "« こんにちは » signifie bonjour.",
+					"answer": [
+						"bonjour"
+					],
+					"explanation": "こんにちは = bonjour.",
+					"id": "l_jp_debutant_hiragana_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : télévision (katakana).",
+					"answer": [
+						"テレビ"
+					],
+					"explanation": "テレビ = télévision.",
+					"id": "l_jp_debutant_hiragana_s03_ex04"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_grammaire_structure_de_base_questions",
+	"name": {
+		"fr": "Les questions",
+		"jp": "質問"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_grammaire_structure_de_base_questions",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_grammaire_structure_de_base_questions_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Qui est-il ?"
+			],
+			"jp": [
+				"彼は誰ですか？"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_questions_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Est-il professeur ?"
+			],
+			"jp": [
+				"彼は先生ですか？"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_questions_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Va-t-elle manger ?"
+			],
+			"jp": [
+				"彼女は食べますか？"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_questions_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Dites-moi si vous l'aimez ou non."
+			],
+			"jp": [
+				"彼女が好きかどうか教えてください。"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_questions_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Qu'est-ce que c'est ?"
+			],
+			"jp": [
+				"これは何ですか？"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_questions_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Est-il étudiant ?"
+			],
+			"jp": [
+				"彼は学生ですか？"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_questions_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quoi"
+			],
+			"jp": [
+				"何"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_questions_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qui"
+			],
+			"jp": [
+				"誰"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_questions_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"où"
+			],
+			"jp": [
+				"どこ"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_questions_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quand"
+			],
+			"jp": [
+				"いつ"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_questions_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pourquoi"
+			],
+			"jp": [
+				"なぜ"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_questions_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment"
+			],
+			"jp": [
+				"どうやって"
+			]
+		}
+	}
+}

@@ -1,0 +1,159 @@
+{
+	"schema": 2,
+	"id": "l_jp_ecriture_romaji_systeme_hepburn",
+	"name": {
+		"fr": "Système Hepburn",
+		"jp": "ヘボン式ローマ字"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_ecriture_romaji_systeme_hepburn",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_ecriture_romaji_systeme_hepburn_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonjour / bon après-midi."
+			],
+			"jp": [
+				"こんにちは。"
+			]
+		},
+		"l_jp_ecriture_romaji_systeme_hepburn_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"livre"
+			],
+			"jp": [
+				"ほん"
+			]
+		},
+		"l_jp_ecriture_romaji_systeme_hepburn_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"promenade"
+			],
+			"jp": [
+				"さんぽ"
+			]
+		},
+		"l_jp_ecriture_romaji_systeme_hepburn_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"école"
+			],
+			"jp": [
+				"がっこう"
+			]
+		},
+		"l_jp_ecriture_romaji_systeme_hepburn_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aujourd'hui"
+			],
+			"jp": [
+				"きょう"
+			]
+		},
+		"l_jp_ecriture_romaji_systeme_hepburn_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Voici Monsieur Tanaka."
+			],
+			"jp": [
+				"こちらは田中さんです。"
+			]
+		},
+		"l_jp_ecriture_romaji_systeme_hepburn_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonjour (le matin)."
+			],
+			"jp": [
+				"おはようございます。"
+			]
+		},
+		"l_jp_ecriture_romaji_systeme_hepburn_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tokyo"
+			],
+			"jp": [
+				"とうきょう"
+			]
+		},
+		"l_jp_ecriture_romaji_systeme_hepburn_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Osaka"
+			],
+			"jp": [
+				"おおさか"
+			]
+		},
+		"l_jp_ecriture_romaji_systeme_hepburn_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"journal"
+			],
+			"jp": [
+				"しんぶん"
+			]
+		},
+		"l_jp_ecriture_romaji_systeme_hepburn_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"train"
+			],
+			"jp": [
+				"でんしゃ"
+			]
+		},
+		"l_jp_ecriture_romaji_systeme_hepburn_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avion"
+			],
+			"jp": [
+				"ひこうき"
+			]
+		},
+		"l_jp_ecriture_romaji_systeme_hepburn_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"manger (poli)"
+			],
+			"jp": [
+				"たべます"
+			]
+		}
+	}
+}

@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_ecriture_kana_katakana",
+	"name": {
+		"fr": "Katakana",
+		"jp": "カタカナ"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_ecriture_kana_katakana",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_ecriture_kana_katakana_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"télévision"
+			],
+			"jp": [
+				"テレビ"
+			]
+		},
+		"l_jp_ecriture_kana_katakana_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Amérique"
+			],
+			"jp": [
+				"アメリカ"
+			]
+		},
+		"l_jp_ecriture_kana_katakana_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bruit de chien aboyant"
+			],
+			"jp": [
+				"ワンワン"
+			]
+		},
+		"l_jp_ecriture_kana_katakana_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Newton"
+			],
+			"jp": [
+				"ニュートン"
+			]
+		},
+		"l_jp_ecriture_kana_katakana_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bière"
+			],
+			"jp": [
+				"ビール"
+			]
+		},
+		"l_jp_ecriture_kana_katakana_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"marque Gucci"
+			],
+			"jp": [
+				"グッチ"
+			]
+		},
+		"l_jp_ecriture_kana_katakana_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ordinateur"
+			],
+			"jp": [
+				"コンピューター"
+			]
+		},
+		"l_jp_ecriture_kana_katakana_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"café"
+			],
+			"jp": [
+				"コーヒー"
+			]
+		},
+		"l_jp_ecriture_kana_katakana_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"restaurant"
+			],
+			"jp": [
+				"レストラン"
+			]
+		},
+		"l_jp_ecriture_kana_katakana_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"hôtel"
+			],
+			"jp": [
+				"ホテル"
+			]
+		},
+		"l_jp_ecriture_kana_katakana_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"taxi"
+			],
+			"jp": [
+				"タクシー"
+			]
+		},
+		"l_jp_ecriture_kana_katakana_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pain (emprunt)"
+			],
+			"jp": [
+				"パン"
+			]
+		}
+	}
+}

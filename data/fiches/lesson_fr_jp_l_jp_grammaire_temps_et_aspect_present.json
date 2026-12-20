@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_grammaire_temps_et_aspect_present",
+	"name": {
+		"fr": "Le présent",
+		"jp": "現在形"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_grammaire_temps_et_aspect_present",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_grammaire_temps_et_aspect_present_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je mange du riz."
+			],
+			"jp": [
+				"私はご飯を食べます。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_present_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le soleil se lève à l'est."
+			],
+			"jp": [
+				"太陽は東から昇ります。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_present_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je fais de l'exercice tous les jours."
+			],
+			"jp": [
+				"毎日運動します。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_present_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais rencontrer un ami demain."
+			],
+			"jp": [
+				"明日、友達に会います。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_present_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je regarde des films de temps en temps."
+			],
+			"jp": [
+				"時々映画を見ます。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_present_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je mange le petit déjeuner maintenant."
+			],
+			"jp": [
+				"今、朝ご飯を食べます。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_present_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je parle japonais."
+			],
+			"jp": [
+				"私は日本語を話します。"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_present_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"manger"
+			],
+			"jp": [
+				"食べます"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_present_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aller"
+			],
+			"jp": [
+				"行きます"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_present_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"regarder"
+			],
+			"jp": [
+				"見ます"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_present_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"parler"
+			],
+			"jp": [
+				"話します"
+			]
+		},
+		"l_jp_grammaire_temps_et_aspect_present_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lire"
+			],
+			"jp": [
+				"読みます"
+			]
+		}
+	}
+}

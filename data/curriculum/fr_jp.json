@@ -4,6 +4,71 @@
 	"dst": "jp",
 	"units": [
 		{
+			"id": "u0_debutant",
+			"title": "Débutant — les vraies bases",
+			"description": "Hiragana et sons de base, salutations, pronoms et verbes essentiels, nombres, phrases simples, particules et politesse.",
+			"lessons": [
+				{
+					"id": "l_jp_debutant_hiragana",
+					"title": "Hiragana et sons de base",
+					"course": "Debutant/Hiragana_et_Sons_de_Base.txt",
+					"exercises": "Debutant/Hiragana_et_Sons_de_Base.json",
+					"prerequisites": [],
+					"sheet": "lesson_fr_jp_l_jp_debutant_hiragana.json"
+				},
+				{
+					"id": "l_jp_debutant_salutations",
+					"title": "Salutations et se présenter",
+					"course": "Debutant/Salutations_et_Se_Presenter.txt",
+					"exercises": "Debutant/Salutations_et_Se_Presenter.json",
+					"prerequisites": [
+						"l_jp_debutant_hiragana"
+					],
+					"sheet": "lesson_fr_jp_l_jp_debutant_salutations.json"
+				},
+				{
+					"id": "l_jp_debutant_pronoms_verbes",
+					"title": "Pronoms et verbes essentiels",
+					"course": "Debutant/Pronoms_et_Verbes_Essentiels.txt",
+					"exercises": "Debutant/Pronoms_et_Verbes_Essentiels.json",
+					"prerequisites": [
+						"l_jp_debutant_salutations"
+					],
+					"sheet": "lesson_fr_jp_l_jp_debutant_pronoms_verbes.json"
+				},
+				{
+					"id": "l_jp_debutant_nombres",
+					"title": "Nombres et âge",
+					"course": "Debutant/Nombres_et_Age.txt",
+					"exercises": "Debutant/Nombres_et_Age.json",
+					"prerequisites": [
+						"l_jp_debutant_pronoms_verbes"
+					],
+					"sheet": "lesson_fr_jp_l_jp_debutant_nombres.json"
+				},
+				{
+					"id": "l_jp_debutant_phrases_questions",
+					"title": "Phrases simples et questions",
+					"course": "Debutant/Phrases_Simples_et_Questions.txt",
+					"exercises": "Debutant/Phrases_Simples_et_Questions.json",
+					"prerequisites": [
+						"l_jp_debutant_nombres"
+					],
+					"sheet": "lesson_fr_jp_l_jp_debutant_phrases_questions.json"
+				},
+				{
+					"id": "l_jp_debutant_particules_politesse",
+					"title": "Particules et politesse",
+					"course": "Debutant/Particules_et_Politesse.txt",
+					"exercises": "Debutant/Particules_et_Politesse.json",
+					"prerequisites": [
+						"l_jp_debutant_phrases_questions"
+					],
+					"sheet": "lesson_fr_jp_l_jp_debutant_particules_politesse.json"
+				}
+			]
+		},
+		{
 			"id": "u1_adjectifs",
 			"title": "Adjectifs japonais",
 			"description": "Adjectifs en i, en na et conjugaison.",
@@ -13,7 +78,10 @@
 					"title": "Adjectifs en i",
 					"course": "Adjectifs/Adjectifs_en_i.txt",
 					"exercises": "Adjectifs/Adjectifs_en_i.json",
-					"prerequisites": []
+					"prerequisites": [
+						"l_jp_debutant_particules_politesse"
+					],
+					"sheet": "lesson_fr_jp_l_jp_adjectifs_adjectifs_en_i.json"
 				},
 				{
 					"id": "l_jp_adjectifs_adjectifs_en_na",
@@ -22,7 +90,8 @@
 					"exercises": "Adjectifs/Adjectifs_en_na.json",
 					"prerequisites": [
 						"l_jp_adjectifs_adjectifs_en_i"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_adjectifs_adjectifs_en_na.json"
 				},
 				{
 					"id": "l_jp_adjectifs_conjugaison_des_adjectifs",
@@ -31,7 +100,8 @@
 					"exercises": "Adjectifs/Conjugaison_des_Adjectifs.json",
 					"prerequisites": [
 						"l_jp_adjectifs_adjectifs_en_na"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_adjectifs_conjugaison_des_adjectifs.json"
 				}
 			]
 		},
@@ -47,7 +117,8 @@
 					"exercises": "Ecriture/Kana/Hiragana.json",
 					"prerequisites": [
 						"l_jp_adjectifs_conjugaison_des_adjectifs"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kana_hiragana.json"
 				},
 				{
 					"id": "l_jp_ecriture_kana_katakana",
@@ -56,7 +127,8 @@
 					"exercises": "Ecriture/Kana/Katakana.json",
 					"prerequisites": [
 						"l_jp_ecriture_kana_hiragana"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kana_katakana.json"
 				},
 				{
 					"id": "l_jp_ecriture_kanji_bases_ordre_des_traits",
@@ -65,7 +137,8 @@
 					"exercises": "Ecriture/Kanji/Bases/Ordre_des_Traits.json",
 					"prerequisites": [
 						"l_jp_ecriture_kana_katakana"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_bases_ordre_des_traits.json"
 				},
 				{
 					"id": "l_jp_ecriture_kanji_bases_radicaux_communs",
@@ -119,7 +192,8 @@
 					"exercises": "Ecriture/Kanji/Niveaux/JLPT_N4.json",
 					"prerequisites": [
 						"l_jp_ecriture_kanji_niveaux_jlpt_n3"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_niveaux_jlpt_n4.json"
 				},
 				{
 					"id": "l_jp_ecriture_kanji_niveaux_jlpt_n5",
@@ -128,7 +202,8 @@
 					"exercises": "Ecriture/Kanji/Niveaux/JLPT_N5.json",
 					"prerequisites": [
 						"l_jp_ecriture_kanji_niveaux_jlpt_n4"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_niveaux_jlpt_n5.json"
 				},
 				{
 					"id": "l_jp_ecriture_romaji_systeme_hepburn",
@@ -137,7 +212,8 @@
 					"exercises": "Ecriture/Romaji/Systeme_Hepburn.json",
 					"prerequisites": [
 						"l_jp_ecriture_kanji_niveaux_jlpt_n5"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_ecriture_romaji_systeme_hepburn.json"
 				}
 			]
 		},
@@ -250,7 +326,8 @@
 					"exercises": "Grammaire/Structure_de_Base/Phrases_Simples.json",
 					"prerequisites": [
 						"l_jp_grammaire_structure_de_base_ordre_des_mots"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_grammaire_structure_de_base_phrases_simples.json"
 				},
 				{
 					"id": "l_jp_grammaire_structure_de_base_questions",
@@ -259,7 +336,8 @@
 					"exercises": "Grammaire/Structure_de_Base/Questions.json",
 					"prerequisites": [
 						"l_jp_grammaire_structure_de_base_phrases_simples"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_grammaire_structure_de_base_questions.json"
 				},
 				{
 					"id": "l_jp_grammaire_structures_avancees_comparaisons",
@@ -313,7 +391,8 @@
 					"exercises": "Grammaire/Temps_et_Aspect/Forme_Neutre.json",
 					"prerequisites": [
 						"l_jp_grammaire_structures_avancees_phrases_conditionnelles"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_grammaire_temps_et_aspect_forme_neutre.json"
 				},
 				{
 					"id": "l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu",
@@ -322,7 +401,8 @@
 					"exercises": "Grammaire/Temps_et_Aspect/Forme_Polie_tesu_masu.json",
 					"prerequisites": [
 						"l_jp_grammaire_temps_et_aspect_forme_neutre"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu.json"
 				},
 				{
 					"id": "l_jp_grammaire_temps_et_aspect_futur",
@@ -340,7 +420,8 @@
 					"exercises": "Grammaire/Temps_et_Aspect/Passe.json",
 					"prerequisites": [
 						"l_jp_grammaire_temps_et_aspect_futur"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_grammaire_temps_et_aspect_passe.json"
 				},
 				{
 					"id": "l_jp_grammaire_temps_et_aspect_present",
@@ -349,7 +430,8 @@
 					"exercises": "Grammaire/Temps_et_Aspect/Present.json",
 					"prerequisites": [
 						"l_jp_grammaire_temps_et_aspect_passe"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_grammaire_temps_et_aspect_present.json"
 				}
 			]
 		},
@@ -602,7 +684,8 @@
 					"exercises": "Expressions_Idiomatiques/Expressions_Courantes.json",
 					"prerequisites": [
 						"l_jp_culture_histoire_de_la_langue"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_expressions_idiomatiques_expressions_courantes.json"
 				},
 				{
 					"id": "l_jp_expressions_idiomatiques_kotowaza_proverbes",

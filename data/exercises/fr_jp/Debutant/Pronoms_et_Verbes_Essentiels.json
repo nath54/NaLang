@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_jp_debutant_pronoms_verbes",
+	"src": "fr",
+	"dst": "jp",
+	"title": "Pronoms et verbes essentiels — exercices",
+	"subtopics": [
+		{
+			"id": "pronoms",
+			"title": "Pronoms personnels",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel pronom signifie « je » ?",
+					"choices": [
+						"私",
+						"あなた",
+						"彼"
+					],
+					"answer": 0,
+					"explanation": "私 = je.",
+					"id": "l_jp_debutant_pronoms_verbes_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« tu / vous » = ___.",
+					"translation": "« tu / vous » = あなた.",
+					"answer": [
+						"あなた"
+					],
+					"explanation": "あなた = tu / vous.",
+					"id": "l_jp_debutant_pronoms_verbes_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« il » = ___.",
+					"translation": "« il » = 彼.",
+					"answer": [
+						"彼"
+					],
+					"explanation": "彼 = il.",
+					"id": "l_jp_debutant_pronoms_verbes_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : nous.",
+					"answer": [
+						"私たち"
+					],
+					"explanation": "私たち = nous.",
+					"id": "l_jp_debutant_pronoms_verbes_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "verbes_base",
+			"title": "Verbes essentiels",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "« 食べます » signifie ___",
+					"choices": [
+						"manger",
+						"boire",
+						"aller"
+					],
+					"answer": 0,
+					"explanation": "食べます = manger (poli).",
+					"id": "l_jp_debutant_pronoms_verbes_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je vais à l'école. = 学校へ___。",
+					"translation": "Je vais à l'école. = 学校へ行きます。",
+					"answer": [
+						"行きます"
+					],
+					"explanation": "行きます = aller (poli).",
+					"id": "l_jp_debutant_pronoms_verbes_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je bois de l'eau. = 水を___。",
+					"translation": "Je bois de l'eau. = 水を飲みます。",
+					"answer": [
+						"飲みます"
+					],
+					"explanation": "飲みます = boire (poli).",
+					"id": "l_jp_debutant_pronoms_verbes_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : lire.",
+					"answer": [
+						"読みます"
+					],
+					"explanation": "読みます = lire (poli).",
+					"id": "l_jp_debutant_pronoms_verbes_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "etre_avoir",
+			"title": "Être et avoir",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Je suis étudiant. = 私は学生___。",
+					"choices": [
+						"です",
+						"があります",
+						"を"
+					],
+					"answer": 0,
+					"explanation": "です = être (poli).",
+					"id": "l_jp_debutant_pronoms_verbes_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai un livre. = 本___あります。",
+					"translation": "J'ai un livre. = 本があります。",
+					"answer": [
+						"が"
+					],
+					"explanation": "があります = il y a / j'ai.",
+					"id": "l_jp_debutant_pronoms_verbes_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il est à la maison. = 彼は家___います。",
+					"translation": "Il est à la maison. = 彼は家にいます。",
+					"answer": [
+						"に"
+					],
+					"explanation": "にいます = être quelque part.",
+					"id": "l_jp_debutant_pronoms_verbes_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je m'appelle Anna.",
+					"answer": [
+						"私はアンナです"
+					],
+					"explanation": "私はアンナです = je m'appelle Anna.",
+					"id": "l_jp_debutant_pronoms_verbes_s03_ex04"
+				}
+			]
+		}
+	]
+}

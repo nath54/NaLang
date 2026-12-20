@@ -1,0 +1,214 @@
+{
+	"schema": 2,
+	"id": "l_jp_debutant_pronoms_verbes",
+	"name": {
+		"fr": "Pronoms et verbes essentiels",
+		"jp": "代名詞と基本動詞"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_debutant_pronoms_verbes",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_debutant_pronoms_verbes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je / moi"
+			],
+			"jp": [
+				"私"
+			]
+		},
+		"l_jp_debutant_pronoms_verbes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu / vous"
+			],
+			"jp": [
+				"あなた"
+			]
+		},
+		"l_jp_debutant_pronoms_verbes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il"
+			],
+			"jp": [
+				"彼"
+			]
+		},
+		"l_jp_debutant_pronoms_verbes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"elle"
+			],
+			"jp": [
+				"彼女"
+			]
+		},
+		"l_jp_debutant_pronoms_verbes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous"
+			],
+			"jp": [
+				"私たち"
+			]
+		},
+		"l_jp_debutant_pronoms_verbes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils"
+			],
+			"jp": [
+				"彼ら"
+			]
+		},
+		"l_jp_debutant_pronoms_verbes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"être (poli)"
+			],
+			"jp": [
+				"です"
+			]
+		},
+		"l_jp_debutant_pronoms_verbes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il y a / avoir (inanimé)"
+			],
+			"jp": [
+				"あります"
+			]
+		},
+		"l_jp_debutant_pronoms_verbes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"être / il y a (animé)"
+			],
+			"jp": [
+				"います"
+			]
+		},
+		"l_jp_debutant_pronoms_verbes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"manger"
+			],
+			"jp": [
+				"食べます"
+			]
+		},
+		"l_jp_debutant_pronoms_verbes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"boire"
+			],
+			"jp": [
+				"飲みます"
+			]
+		},
+		"l_jp_debutant_pronoms_verbes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aller"
+			],
+			"jp": [
+				"行きます"
+			]
+		},
+		"l_jp_debutant_pronoms_verbes_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"venir"
+			],
+			"jp": [
+				"来ます"
+			]
+		},
+		"l_jp_debutant_pronoms_verbes_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lire"
+			],
+			"jp": [
+				"読みます"
+			]
+		},
+		"l_jp_debutant_pronoms_verbes_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis étudiant"
+			],
+			"jp": [
+				"私は学生です。"
+			]
+		},
+		"l_jp_debutant_pronoms_verbes_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai un livre"
+			],
+			"jp": [
+				"本があります。"
+			]
+		},
+		"l_jp_debutant_pronoms_verbes_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je bois de l'eau"
+			],
+			"jp": [
+				"水を飲みます。"
+			]
+		},
+		"l_jp_debutant_pronoms_verbes_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je vais à l'école"
+			],
+			"jp": [
+				"学校へ行きます。"
+			]
+		}
+	}
+}
