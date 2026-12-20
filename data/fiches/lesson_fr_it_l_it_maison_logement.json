@@ -1,0 +1,368 @@
+{
+	"schema": 2,
+	"id": "l_it_maison_logement",
+	"name": {
+		"fr": "La maison et le logement",
+		"it": "La casa e l'abitazione"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_maison_logement",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_maison_logement_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la maison"
+			],
+			"it": [
+				"la casa"
+			]
+		},
+		"l_it_maison_logement_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'appartement"
+			],
+			"it": [
+				"l'appartamento"
+			]
+		},
+		"l_it_maison_logement_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la pièce"
+			],
+			"it": [
+				"la stanza"
+			]
+		},
+		"l_it_maison_logement_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la chambre"
+			],
+			"it": [
+				"la camera"
+			]
+		},
+		"l_it_maison_logement_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le salon"
+			],
+			"it": [
+				"il soggiorno"
+			]
+		},
+		"l_it_maison_logement_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la cuisine"
+			],
+			"it": [
+				"la cucina"
+			]
+		},
+		"l_it_maison_logement_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la salle de bain"
+			],
+			"it": [
+				"il bagno"
+			]
+		},
+		"l_it_maison_logement_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le lit"
+			],
+			"it": [
+				"il letto"
+			]
+		},
+		"l_it_maison_logement_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la table"
+			],
+			"it": [
+				"il tavolo"
+			]
+		},
+		"l_it_maison_logement_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la chaise"
+			],
+			"it": [
+				"la sedia"
+			]
+		},
+		"l_it_maison_logement_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le canapé"
+			],
+			"it": [
+				"il divano"
+			]
+		},
+		"l_it_maison_logement_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la fenêtre"
+			],
+			"it": [
+				"la finestra"
+			]
+		},
+		"l_it_maison_logement_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la porte"
+			],
+			"it": [
+				"la porta"
+			]
+		},
+		"l_it_maison_logement_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la clé"
+			],
+			"it": [
+				"la chiave"
+			]
+		},
+		"l_it_maison_logement_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le jardin"
+			],
+			"it": [
+				"il giardino"
+			]
+		},
+		"l_it_maison_logement_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le balcon"
+			],
+			"it": [
+				"il balcone"
+			]
+		},
+		"l_it_maison_logement_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le loyer"
+			],
+			"it": [
+				"l'affitto"
+			]
+		},
+		"l_it_maison_logement_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les factures"
+			],
+			"it": [
+				"le bollette"
+			]
+		},
+		"l_it_maison_logement_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le locataire"
+			],
+			"it": [
+				"l'inquilino"
+			]
+		},
+		"l_it_maison_logement_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le propriétaire"
+			],
+			"it": [
+				"il padrone di casa"
+			]
+		},
+		"l_it_maison_logement_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"meublé"
+			],
+			"it": [
+				"ammobiliato"
+			]
+		},
+		"l_it_maison_logement_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'étage"
+			],
+			"it": [
+				"il piano"
+			]
+		},
+		"l_it_maison_logement_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"déménager"
+			],
+			"it": [
+				"trasferirsi"
+			]
+		},
+		"l_it_maison_logement_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"meubler"
+			],
+			"it": [
+				"arredare"
+			]
+		},
+		"l_it_maison_logement_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nettoyer"
+			],
+			"it": [
+				"pulire"
+			]
+		},
+		"l_it_maison_logement_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je cherche un appartement à louer"
+			],
+			"it": [
+				"cerco un appartamento in affitto"
+			]
+		},
+		"l_it_maison_logement_27": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"combien est le loyer ?"
+			],
+			"it": [
+				"quanto è l'affitto?"
+			]
+		},
+		"l_it_maison_logement_28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"est-ce meublé ?"
+			],
+			"it": [
+				"è ammobiliato?"
+			]
+		},
+		"l_it_maison_logement_29": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les factures sont-elles incluses ?"
+			],
+			"it": [
+				"le bollette sono incluse?"
+			]
+		},
+		"l_it_maison_logement_30": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à quel étage habites-tu ?"
+			],
+			"it": [
+				"a che piano abiti?"
+			]
+		},
+		"l_it_maison_logement_31": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai perdu les clés"
+			],
+			"it": [
+				"ho perso le chiavi"
+			]
+		},
+		"l_it_maison_logement_32": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai déménagé à Milan"
+			],
+			"it": [
+				"mi sono trasferito a Milano"
+			]
+		}
+	}
+}

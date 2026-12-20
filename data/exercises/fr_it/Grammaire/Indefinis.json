@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_indefinis",
+	"src": "fr",
+	"dst": "it",
+	"title": "Adjectifs et pronoms indéfinis — exercices",
+	"subtopics": [
+		{
+			"id": "quelque",
+			"title": "Quelque et aucun",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « quelque livre » ?",
+					"choices": [
+						"qualche libro",
+						"qualche libri",
+						"alcuni libro"
+					],
+					"answer": 0,
+					"explanation": "Qualche + singulier : qualche libro.",
+					"id": "l_it_indefinis_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "quelquefois = qualche ___",
+					"translation": "quelquefois = qualche volta",
+					"answer": [
+						"volta"
+					],
+					"explanation": "Qualche volta = quelquefois.",
+					"id": "l_it_indefinis_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "quelques étudiants = ___ studenti",
+					"translation": "quelques étudiants = alcuni studenti",
+					"answer": [
+						"alcuni"
+					],
+					"explanation": "Alcuni studenti = quelques étudiants.",
+					"id": "l_it_indefinis_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : aucune maison",
+					"answer": [
+						"nessuna casa"
+					],
+					"explanation": "Nessuna casa = aucune maison.",
+					"id": "l_it_indefinis_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "chaque",
+			"title": "Chaque et chacun",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « chaque jour » ?",
+					"choices": [
+						"ogni giorno",
+						"tutti i giorni",
+						"qualche giorno"
+					],
+					"answer": 0,
+					"explanation": "Ogni giorno = chaque jour.",
+					"id": "l_it_indefinis_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "chaque personne = ogni ___",
+					"translation": "chaque personne = ogni persona",
+					"answer": [
+						"persona"
+					],
+					"explanation": "Ogni persona = chaque personne.",
+					"id": "l_it_indefinis_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "chacun = ___",
+					"translation": "chacun = ciascuno",
+					"answer": [
+						"ciascuno"
+					],
+					"explanation": "Ciascuno = chacun.",
+					"id": "l_it_indefinis_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : chacune",
+					"answer": [
+						"ciascuna"
+					],
+					"explanation": "Ciascuna = chacune.",
+					"id": "l_it_indefinis_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "tout",
+			"title": "Tout, autre, même",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « tous les jours » ?",
+					"choices": [
+						"tutti i giorni",
+						"tutto il giorno",
+						"tutte le case"
+					],
+					"answer": 0,
+					"explanation": "Tutti i giorni = tous les jours.",
+					"id": "l_it_indefinis_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "toutes les maisons = ___ le case",
+					"translation": "toutes les maisons = tutte le case",
+					"answer": [
+						"tutte"
+					],
+					"explanation": "Tutte le case = toutes les maisons.",
+					"id": "l_it_indefinis_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "un autre livre = un ___ libro",
+					"translation": "un autre livre = un altro libro",
+					"answer": [
+						"altro"
+					],
+					"explanation": "Un altro libro = un autre livre.",
+					"id": "l_it_indefinis_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la même chose",
+					"answer": [
+						"la stessa cosa"
+					],
+					"explanation": "La stessa cosa = la même chose.",
+					"id": "l_it_indefinis_s03_ex04"
+				}
+			]
+		}
+	]
+}

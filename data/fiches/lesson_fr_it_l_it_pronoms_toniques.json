@@ -1,0 +1,203 @@
+{
+	"schema": 2,
+	"id": "l_it_pronoms_toniques",
+	"name": {
+		"fr": "Pronoms toniques et disjoints",
+		"it": "I pronomi tonici"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_pronoms_toniques",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_pronoms_toniques_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avec moi"
+			],
+			"it": [
+				"con me"
+			]
+		},
+		"l_it_pronoms_toniques_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avec toi"
+			],
+			"it": [
+				"con te"
+			]
+		},
+		"l_it_pronoms_toniques_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avec lui"
+			],
+			"it": [
+				"con lui"
+			]
+		},
+		"l_it_pronoms_toniques_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avec elle"
+			],
+			"it": [
+				"con lei"
+			]
+		},
+		"l_it_pronoms_toniques_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avec nous"
+			],
+			"it": [
+				"con noi"
+			]
+		},
+		"l_it_pronoms_toniques_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avec vous"
+			],
+			"it": [
+				"con voi"
+			]
+		},
+		"l_it_pronoms_toniques_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avec eux"
+			],
+			"it": [
+				"con loro"
+			]
+		},
+		"l_it_pronoms_toniques_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à moi (tonique)"
+			],
+			"it": [
+				"a me"
+			]
+		},
+		"l_it_pronoms_toniques_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à toi (tonique)"
+			],
+			"it": [
+				"a te"
+			]
+		},
+		"l_it_pronoms_toniques_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pense à lui"
+			],
+			"it": [
+				"pensa a lui"
+			]
+		},
+		"l_it_pronoms_toniques_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"viens avec moi"
+			],
+			"it": [
+				"vieni con me"
+			]
+		},
+		"l_it_pronoms_toniques_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"entre toi et moi"
+			],
+			"it": [
+				"tra te e me"
+			]
+		},
+		"l_it_pronoms_toniques_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"selon moi"
+			],
+			"it": [
+				"secondo me"
+			]
+		},
+		"l_it_pronoms_toniques_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"c'est moi"
+			],
+			"it": [
+				"sono io"
+			]
+		},
+		"l_it_pronoms_toniques_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"c'est toi"
+			],
+			"it": [
+				"sei tu"
+			]
+		},
+		"l_it_pronoms_toniques_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sans moi"
+			],
+			"it": [
+				"senza di me"
+			]
+		},
+		"l_it_pronoms_toniques_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pour eux"
+			],
+			"it": [
+				"per loro"
+			]
+		}
+	}
+}

@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_prepositions_avancees",
+	"src": "fr",
+	"dst": "it",
+	"title": "Prépositions de temps et de lieu — exercices",
+	"subtopics": [
+		{
+			"id": "da",
+			"title": "Da",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « j'habite ici depuis trois ans » ?",
+					"choices": [
+						"abito qui da tre anni",
+						"abito qui per tre anni",
+						"abito qui in tre anni"
+					],
+					"answer": 0,
+					"explanation": "Da = depuis avec une durée.",
+					"id": "l_it_prepositions_avancees_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'étudie l'italien depuis deux ans = studio italiano ___ due anni",
+					"translation": "j'étudie l'italien depuis deux ans = studio italiano da due anni",
+					"answer": [
+						"da"
+					],
+					"explanation": "Da due anni = depuis deux ans.",
+					"id": "l_it_prepositions_avancees_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "depuis quand ? = da quanto ___?",
+					"translation": "depuis quand ? = da quanto tempo?",
+					"answer": [
+						"tempo"
+					],
+					"explanation": "Da quanto tempo? = depuis quand ?",
+					"id": "l_it_prepositions_avancees_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : de Rome à Milan",
+					"answer": [
+						"da roma a milano"
+					],
+					"explanation": "Da Roma a Milano = de Rome à Milan.",
+					"id": "l_it_prepositions_avancees_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "tra_entro",
+			"title": "Tra / fra et entro",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je pars dans deux jours » ?",
+					"choices": [
+						"parto tra due giorni",
+						"parto da due giorni",
+						"parto per due giorni"
+					],
+					"answer": 0,
+					"explanation": "Tra due giorni = dans deux jours.",
+					"id": "l_it_prepositions_avancees_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'arrive dans une heure = arrivo fra ___",
+					"translation": "j'arrive dans une heure = arrivo fra un'ora",
+					"answer": [
+						"un'ora"
+					],
+					"explanation": "Fra un'ora = dans une heure.",
+					"id": "l_it_prepositions_avancees_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "d'ici demain = ___ domani",
+					"translation": "d'ici demain = entro domani",
+					"answer": [
+						"entro"
+					],
+					"explanation": "Entro domani = d'ici demain.",
+					"id": "l_it_prepositions_avancees_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : pendant l'été",
+					"answer": [
+						"durante l'estate"
+					],
+					"explanation": "Durante l'estate = pendant l'été.",
+					"id": "l_it_prepositions_avancees_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "temps",
+			"title": "Avant, après, lieux",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « avant de partir » ?",
+					"choices": [
+						"prima di partire",
+						"dopo partire",
+						"prima partire"
+					],
+					"answer": 0,
+					"explanation": "Prima di + infinitif : prima di partire.",
+					"id": "l_it_prepositions_avancees_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "après le cours = ___ la lezione",
+					"translation": "après le cours = dopo la lezione",
+					"answer": [
+						"dopo"
+					],
+					"explanation": "Dopo la lezione = après le cours.",
+					"id": "l_it_prepositions_avancees_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "du lundi au vendredi = dal lunedì ___ venerdì",
+					"translation": "du lundi au vendredi = dal lunedì al venerdì",
+					"answer": [
+						"al"
+					],
+					"explanation": "Dal... al... = du... au...",
+					"id": "l_it_prepositions_avancees_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : jusqu'à tard",
+					"answer": [
+						"fino a tardi"
+					],
+					"explanation": "Fino a tardi = jusqu'à tard.",
+					"id": "l_it_prepositions_avancees_s03_ex04"
+				}
+			]
+		}
+	]
+}

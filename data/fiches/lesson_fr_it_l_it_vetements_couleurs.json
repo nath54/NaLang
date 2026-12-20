@@ -1,0 +1,368 @@
+{
+	"schema": 2,
+	"id": "l_it_vetements_couleurs",
+	"name": {
+		"fr": "Vêtements et couleurs",
+		"it": "Vestiti e colori"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_vetements_couleurs",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_vetements_couleurs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la chemise"
+			],
+			"it": [
+				"la camicia"
+			]
+		},
+		"l_it_vetements_couleurs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le t-shirt"
+			],
+			"it": [
+				"la maglietta"
+			]
+		},
+		"l_it_vetements_couleurs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le pull"
+			],
+			"it": [
+				"il maglione"
+			]
+		},
+		"l_it_vetements_couleurs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la veste"
+			],
+			"it": [
+				"la giacca"
+			]
+		},
+		"l_it_vetements_couleurs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le manteau"
+			],
+			"it": [
+				"il cappotto"
+			]
+		},
+		"l_it_vetements_couleurs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le pantalon"
+			],
+			"it": [
+				"i pantaloni"
+			]
+		},
+		"l_it_vetements_couleurs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la jupe"
+			],
+			"it": [
+				"la gonna"
+			]
+		},
+		"l_it_vetements_couleurs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la robe"
+			],
+			"it": [
+				"il vestito"
+			]
+		},
+		"l_it_vetements_couleurs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les chaussures"
+			],
+			"it": [
+				"le scarpe"
+			]
+		},
+		"l_it_vetements_couleurs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les bottes"
+			],
+			"it": [
+				"gli stivali"
+			]
+		},
+		"l_it_vetements_couleurs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les chaussettes"
+			],
+			"it": [
+				"i calzini"
+			]
+		},
+		"l_it_vetements_couleurs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le chapeau"
+			],
+			"it": [
+				"il cappello"
+			]
+		},
+		"l_it_vetements_couleurs_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'écharpe"
+			],
+			"it": [
+				"la sciarpa"
+			]
+		},
+		"l_it_vetements_couleurs_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les gants"
+			],
+			"it": [
+				"i guanti"
+			]
+		},
+		"l_it_vetements_couleurs_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les lunettes"
+			],
+			"it": [
+				"gli occhiali"
+			]
+		},
+		"l_it_vetements_couleurs_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la ceinture"
+			],
+			"it": [
+				"la cintura"
+			]
+		},
+		"l_it_vetements_couleurs_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"blanc"
+			],
+			"it": [
+				"bianco"
+			]
+		},
+		"l_it_vetements_couleurs_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"noir"
+			],
+			"it": [
+				"nero"
+			]
+		},
+		"l_it_vetements_couleurs_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rouge"
+			],
+			"it": [
+				"rosso"
+			]
+		},
+		"l_it_vetements_couleurs_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bleu"
+			],
+			"it": [
+				"blu"
+			]
+		},
+		"l_it_vetements_couleurs_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vert"
+			],
+			"it": [
+				"verde"
+			]
+		},
+		"l_it_vetements_couleurs_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jaune"
+			],
+			"it": [
+				"giallo"
+			]
+		},
+		"l_it_vetements_couleurs_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"orange"
+			],
+			"it": [
+				"arancione"
+			]
+		},
+		"l_it_vetements_couleurs_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rose"
+			],
+			"it": [
+				"rosa"
+			]
+		},
+		"l_it_vetements_couleurs_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"violet"
+			],
+			"it": [
+				"viola"
+			]
+		},
+		"l_it_vetements_couleurs_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"marron"
+			],
+			"it": [
+				"marrone"
+			]
+		},
+		"l_it_vetements_couleurs_27": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"gris"
+			],
+			"it": [
+				"grigio"
+			]
+		},
+		"l_it_vetements_couleurs_28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bleu clair"
+			],
+			"it": [
+				"azzurro"
+			]
+		},
+		"l_it_vetements_couleurs_29": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"puis-je l'essayer ?"
+			],
+			"it": [
+				"posso provarlo?"
+			]
+		},
+		"l_it_vetements_couleurs_30": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"c'est trop serré"
+			],
+			"it": [
+				"è troppo stretto"
+			]
+		},
+		"l_it_vetements_couleurs_31": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"c'est en coton"
+			],
+			"it": [
+				"è di cotone"
+			]
+		},
+		"l_it_vetements_couleurs_32": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le rouge te va bien"
+			],
+			"it": [
+				"il rosso ti sta bene"
+			]
+		}
+	}
+}

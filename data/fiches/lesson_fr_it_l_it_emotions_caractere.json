@@ -1,0 +1,368 @@
+{
+	"schema": 2,
+	"id": "l_it_emotions_caractere",
+	"name": {
+		"fr": "Émotions et caractère",
+		"it": "Emozioni e carattere"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_emotions_caractere",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_emotions_caractere_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"heureux / heureuse"
+			],
+			"it": [
+				"felice"
+			]
+		},
+		"l_it_emotions_caractere_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"triste"
+			],
+			"it": [
+				"triste"
+			]
+		},
+		"l_it_emotions_caractere_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en colère (masculin)"
+			],
+			"it": [
+				"arrabbiato"
+			]
+		},
+		"l_it_emotions_caractere_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fatigué (masculin)"
+			],
+			"it": [
+				"stanco"
+			]
+		},
+		"l_it_emotions_caractere_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ennuyé (masculin)"
+			],
+			"it": [
+				"annoiato"
+			]
+		},
+		"l_it_emotions_caractere_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"content (masculin)"
+			],
+			"it": [
+				"contento"
+			]
+		},
+		"l_it_emotions_caractere_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"inquiet (masculin)"
+			],
+			"it": [
+				"preoccupato"
+			]
+		},
+		"l_it_emotions_caractere_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"effrayé (masculin)"
+			],
+			"it": [
+				"spaventato"
+			]
+		},
+		"l_it_emotions_caractere_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"surpris (masculin)"
+			],
+			"it": [
+				"sorpreso"
+			]
+		},
+		"l_it_emotions_caractere_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ému (masculin)"
+			],
+			"it": [
+				"commosso"
+			]
+		},
+		"l_it_emotions_caractere_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"calme (masculin)"
+			],
+			"it": [
+				"tranquillo"
+			]
+		},
+		"l_it_emotions_caractere_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nerveux (masculin)"
+			],
+			"it": [
+				"nervoso"
+			]
+		},
+		"l_it_emotions_caractere_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"amoureux (masculin)"
+			],
+			"it": [
+				"innamorato"
+			]
+		},
+		"l_it_emotions_caractere_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jaloux (masculin)"
+			],
+			"it": [
+				"geloso"
+			]
+		},
+		"l_it_emotions_caractere_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sympathique"
+			],
+			"it": [
+				"simpatico"
+			]
+		},
+		"l_it_emotions_caractere_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"gentil"
+			],
+			"it": [
+				"gentile"
+			]
+		},
+		"l_it_emotions_caractere_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"généreux"
+			],
+			"it": [
+				"generoso"
+			]
+		},
+		"l_it_emotions_caractere_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"égoïste"
+			],
+			"it": [
+				"egoista"
+			]
+		},
+		"l_it_emotions_caractere_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"timide"
+			],
+			"it": [
+				"timido"
+			]
+		},
+		"l_it_emotions_caractere_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"extraverti"
+			],
+			"it": [
+				"estroverso"
+			]
+		},
+		"l_it_emotions_caractere_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sérieux"
+			],
+			"it": [
+				"serio"
+			]
+		},
+		"l_it_emotions_caractere_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"drôle"
+			],
+			"it": [
+				"divertente"
+			]
+		},
+		"l_it_emotions_caractere_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"patient"
+			],
+			"it": [
+				"paziente"
+			]
+		},
+		"l_it_emotions_caractere_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"impatient"
+			],
+			"it": [
+				"impaziente"
+			]
+		},
+		"l_it_emotions_caractere_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"honnête"
+			],
+			"it": [
+				"onesto"
+			]
+		},
+		"l_it_emotions_caractere_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"paresseux"
+			],
+			"it": [
+				"pigro"
+			]
+		},
+		"l_it_emotions_caractere_27": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"travailleur"
+			],
+			"it": [
+				"lavoratore"
+			]
+		},
+		"l_it_emotions_caractere_28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"curieux"
+			],
+			"it": [
+				"curioso"
+			]
+		},
+		"l_it_emotions_caractere_29": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"têtu"
+			],
+			"it": [
+				"testardo"
+			]
+		},
+		"l_it_emotions_caractere_30": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je me sens fatigué"
+			],
+			"it": [
+				"mi sento stanco"
+			]
+		},
+		"l_it_emotions_caractere_31": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il est de bonne humeur"
+			],
+			"it": [
+				"è di buon umore"
+			]
+		},
+		"l_it_emotions_caractere_32": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il a un caractère ouvert"
+			],
+			"it": [
+				"ha un carattere aperto"
+			]
+		}
+	}
+}

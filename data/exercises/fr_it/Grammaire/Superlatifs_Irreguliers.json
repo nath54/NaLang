@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_superlatifs_irreguliers",
+	"src": "fr",
+	"dst": "it",
+	"title": "Superlatifs irréguliers et nuances — exercices",
+	"subtopics": [
+		{
+			"id": "absolu",
+			"title": "Superlatif absolu",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « très bon / excellent » ?",
+					"choices": [
+						"ottimo",
+						"buonissimo",
+						"migliore"
+					],
+					"answer": 0,
+					"explanation": "Buono → ottimo = très bon / excellent.",
+					"id": "l_it_superlatifs_irreguliers_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "très mauvais = ___",
+					"translation": "très mauvais = pessimo",
+					"answer": [
+						"pessimo"
+					],
+					"explanation": "Cattivo → pessimo = très mauvais.",
+					"id": "l_it_superlatifs_irreguliers_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "très grand = ___",
+					"translation": "très grand = grandissimo",
+					"answer": [
+						"grandissimo"
+					],
+					"explanation": "Grande → grandissimo.",
+					"id": "l_it_superlatifs_irreguliers_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "issimo",
+			"title": "Suffixe -issimo",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « très facile » ?",
+					"choices": [
+						"facilissimo",
+						"facilmente",
+						"più facile"
+					],
+					"answer": 0,
+					"explanation": "Facile → facilissimo = très facile.",
+					"id": "l_it_superlatifs_irreguliers_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "très difficile = ___",
+					"translation": "très difficile = difficilissimo",
+					"answer": [
+						"difficilissimo"
+					],
+					"explanation": "Difficile → difficilissimo.",
+					"id": "l_it_superlatifs_irreguliers_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "très beau = ___",
+					"translation": "très beau = bellissimo",
+					"answer": [
+						"bellissimo"
+					],
+					"explanation": "Bello → bellissimo.",
+					"id": "l_it_superlatifs_irreguliers_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "relatif",
+			"title": "Superlatif relatif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « le meilleur » ?",
+					"choices": [
+						"il migliore",
+						"il più buono",
+						"ottimo"
+					],
+					"answer": 0,
+					"explanation": "Il migliore = le meilleur.",
+					"id": "l_it_superlatifs_irreguliers_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le pire = il ___",
+					"translation": "le pire = il peggiore",
+					"answer": [
+						"peggiore"
+					],
+					"explanation": "Il peggiore = le pire.",
+					"id": "l_it_superlatifs_irreguliers_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le meilleur ami = il ___ amico",
+					"translation": "le meilleur ami = il migliore amico",
+					"answer": [
+						"migliore"
+					],
+					"explanation": "Il migliore amico = le meilleur ami.",
+					"id": "l_it_superlatifs_irreguliers_s03_ex03"
+				}
+			]
+		}
+	]
+}

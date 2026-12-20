@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_infinitif_gerondif_composes",
+	"src": "fr",
+	"dst": "it",
+	"title": "Infinitif passé et gérondif composé — exercices",
+	"subtopics": [
+		{
+			"id": "infinitif",
+			"title": "Infinitif passé",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « après avoir mangé » ?",
+					"choices": [
+						"dopo aver mangiato",
+						"dopo mangiando",
+						"dopo mangiare"
+					],
+					"answer": 0,
+					"explanation": "Dopo aver mangiato = après avoir mangé.",
+					"id": "l_it_infinitif_gerondif_composes_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "après être allé = dopo ___ andato",
+					"translation": "après être allé = dopo essere andato",
+					"answer": [
+						"essere"
+					],
+					"explanation": "Essere à l'infinitif + participe.",
+					"id": "l_it_infinitif_gerondif_composes_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "après s'être levé = dopo ___ alzato",
+					"translation": "après s'être levé = dopo essersi alzato",
+					"answer": [
+						"essersi"
+					],
+					"explanation": "Dopo essersi alzato = après s'être levé.",
+					"id": "l_it_infinitif_gerondif_composes_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "gerondif",
+			"title": "Gérondif composé",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « ayant fini » ?",
+					"choices": [
+						"avendo finito",
+						"aver finito",
+						"finendo"
+					],
+					"answer": 0,
+					"explanation": "Avendo finito = ayant fini.",
+					"id": "l_it_infinitif_gerondif_composes_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "étant partie = ___ partita",
+					"translation": "étant partie = essendo partita",
+					"answer": [
+						"essendo"
+					],
+					"explanation": "Essere au gérondif : essendo.",
+					"id": "l_it_infinitif_gerondif_composes_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "s'étant levé = ___ alzato",
+					"translation": "s'étant levé = essendosi alzato",
+					"answer": [
+						"essendosi"
+					],
+					"explanation": "Essendosi alzato = s'étant levé.",
+					"id": "l_it_infinitif_gerondif_composes_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "exemples",
+			"title": "Exemples",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « après avoir mangé, je suis sorti » ?",
+					"choices": [
+						"dopo aver mangiato, sono uscito",
+						"dopo mangio, sono uscito",
+						"dopo aver mangiato, esco"
+					],
+					"answer": 0,
+					"explanation": "Dopo aver mangiato, sono uscito.",
+					"id": "l_it_infinitif_gerondif_composes_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ayant fini le travail, il est rentré = avendo finito il lavoro, è ___ a casa",
+					"translation": "ayant fini le travail, il est rentré = avendo finito il lavoro, è tornato a casa",
+					"answer": [
+						"tornato"
+					],
+					"explanation": "È tornato a casa = il est rentré.",
+					"id": "l_it_infinitif_gerondif_composes_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "s'étant réveillé tard, il a raté le train = essendosi svegliato tardi, ha ___ il treno",
+					"translation": "s'étant réveillé tard, il a raté le train = essendosi svegliato tardi, ha perso il treno",
+					"answer": [
+						"perso"
+					],
+					"explanation": "Ha perso il treno = il a raté le train.",
+					"id": "l_it_infinitif_gerondif_composes_s03_ex03"
+				}
+			]
+		}
+	]
+}

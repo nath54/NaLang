@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_sante_corps",
+	"src": "fr",
+	"dst": "it",
+	"title": "La santé et le corps — exercices",
+	"subtopics": [
+		{
+			"id": "corps",
+			"title": "Le corps",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la tête » ?",
+					"choices": [
+						"la testa",
+						"la mano",
+						"la gola"
+					],
+					"answer": 0,
+					"explanation": "La testa = la tête.",
+					"id": "l_it_sante_corps_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la main = la ___",
+					"translation": "la main = la mano",
+					"answer": [
+						"mano"
+					],
+					"explanation": "La mano = la main.",
+					"id": "l_it_sante_corps_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le dos = la ___",
+					"translation": "le dos = la schiena",
+					"answer": [
+						"schiena"
+					],
+					"explanation": "La schiena = le dos.",
+					"id": "l_it_sante_corps_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : le cœur",
+					"answer": [
+						"il cuore"
+					],
+					"explanation": "Il cuore = le cœur.",
+					"id": "l_it_sante_corps_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "symptomes",
+			"title": "Symptômes et soins",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la fièvre » ?",
+					"choices": [
+						"la febbre",
+						"la tosse",
+						"il dolore"
+					],
+					"answer": 0,
+					"explanation": "La febbre = la fièvre.",
+					"id": "l_it_sante_corps_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le rhume = il ___",
+					"translation": "le rhume = il raffreddore",
+					"answer": [
+						"raffreddore"
+					],
+					"explanation": "Il raffreddore = le rhume.",
+					"id": "l_it_sante_corps_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "l'hôpital = l'___",
+					"translation": "l'hôpital = l'ospedale",
+					"answer": [
+						"ospedale"
+					],
+					"explanation": "L'ospedale = l'hôpital.",
+					"id": "l_it_sante_corps_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la pharmacie",
+					"answer": [
+						"la farmacia"
+					],
+					"explanation": "La farmacia = la pharmacie.",
+					"id": "l_it_sante_corps_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Phrases utiles",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « j'ai mal à la tête » ?",
+					"choices": [
+						"mi fa male la testa",
+						"ho mal di testa",
+						"mi sento male la testa"
+					],
+					"answer": 0,
+					"explanation": "Mi fa male la testa = j'ai mal à la tête.",
+					"id": "l_it_sante_corps_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'ai de la fièvre = ___ la febbre",
+					"translation": "j'ai de la fièvre = ho la febbre",
+					"answer": [
+						"ho"
+					],
+					"explanation": "Ho la febbre = j'ai de la fièvre.",
+					"id": "l_it_sante_corps_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je vais mieux = sto ___",
+					"translation": "je vais mieux = sto meglio",
+					"answer": [
+						"meglio"
+					],
+					"explanation": "Sto meglio = je vais mieux.",
+					"id": "l_it_sante_corps_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : j'ai besoin d'un médecin",
+					"answer": [
+						"ho bisogno di un medico"
+					],
+					"explanation": "Ho bisogno di un medico = j'ai besoin d'un médecin.",
+					"id": "l_it_sante_corps_s03_ex04"
+				}
+			]
+		}
+	]
+}

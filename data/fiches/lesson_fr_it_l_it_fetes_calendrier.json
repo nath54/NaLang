@@ -1,0 +1,335 @@
+{
+	"schema": 2,
+	"id": "l_it_fetes_calendrier",
+	"name": {
+		"fr": "Fêtes et calendrier culturel",
+		"it": "Feste e calendario culturale"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_fetes_calendrier",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_fetes_calendrier_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le Nouvel An"
+			],
+			"it": [
+				"Capodanno"
+			]
+		},
+		"l_it_fetes_calendrier_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'Épiphanie / la Befana"
+			],
+			"it": [
+				"Epifania / la Befana"
+			]
+		},
+		"l_it_fetes_calendrier_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le carnaval"
+			],
+			"it": [
+				"Carnevale"
+			]
+		},
+		"l_it_fetes_calendrier_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pâques"
+			],
+			"it": [
+				"Pasqua"
+			]
+		},
+		"l_it_fetes_calendrier_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le lundi de Pâques"
+			],
+			"it": [
+				"Pasquetta"
+			]
+		},
+		"l_it_fetes_calendrier_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la fête de la Libération"
+			],
+			"it": [
+				"Festa della Liberazione"
+			]
+		},
+		"l_it_fetes_calendrier_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la fête du Travail"
+			],
+			"it": [
+				"Festa dei Lavoratori"
+			]
+		},
+		"l_it_fetes_calendrier_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la fête de la République"
+			],
+			"it": [
+				"Festa della Repubblica"
+			]
+		},
+		"l_it_fetes_calendrier_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'Assomption (15 août)"
+			],
+			"it": [
+				"Ferragosto"
+			]
+		},
+		"l_it_fetes_calendrier_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Toussaint"
+			],
+			"it": [
+				"Ognissanti"
+			]
+		},
+		"l_it_fetes_calendrier_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'Immaculée Conception"
+			],
+			"it": [
+				"Immacolata Concezione"
+			]
+		},
+		"l_it_fetes_calendrier_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Noël"
+			],
+			"it": [
+				"Natale"
+			]
+		},
+		"l_it_fetes_calendrier_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Saint-Étienne"
+			],
+			"it": [
+				"Santo Stefano"
+			]
+		},
+		"l_it_fetes_calendrier_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Saint-Sylvestre"
+			],
+			"it": [
+				"San Silvestro"
+			]
+		},
+		"l_it_fetes_calendrier_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la crèche"
+			],
+			"it": [
+				"il presepe"
+			]
+		},
+		"l_it_fetes_calendrier_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la brioche de Noël"
+			],
+			"it": [
+				"il panettone"
+			]
+		},
+		"l_it_fetes_calendrier_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les œufs de Pâques"
+			],
+			"it": [
+				"le uova di Pasqua"
+			]
+		},
+		"l_it_fetes_calendrier_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la colombe de Pâques"
+			],
+			"it": [
+				"la colomba"
+			]
+		},
+		"l_it_fetes_calendrier_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les confettis"
+			],
+			"it": [
+				"i coriandoli"
+			]
+		},
+		"l_it_fetes_calendrier_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le masque"
+			],
+			"it": [
+				"la maschera"
+			]
+		},
+		"l_it_fetes_calendrier_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les feux d'artifice"
+			],
+			"it": [
+				"i fuochi d'artificio"
+			]
+		},
+		"l_it_fetes_calendrier_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le déjeuner en famille"
+			],
+			"it": [
+				"il pranzo in famiglia"
+			]
+		},
+		"l_it_fetes_calendrier_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les cadeaux"
+			],
+			"it": [
+				"i regali"
+			]
+		},
+		"l_it_fetes_calendrier_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les vœux"
+			],
+			"it": [
+				"gli auguri"
+			]
+		},
+		"l_it_fetes_calendrier_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"joyeux Noël !"
+			],
+			"it": [
+				"buon Natale!"
+			]
+		},
+		"l_it_fetes_calendrier_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"joyeuses Pâques !"
+			],
+			"it": [
+				"buona Pasqua!"
+			]
+		},
+		"l_it_fetes_calendrier_27": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonne année !"
+			],
+			"it": [
+				"buon anno!"
+			]
+		},
+		"l_it_fetes_calendrier_28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"meilleurs vœux !"
+			],
+			"it": [
+				"auguri!"
+			]
+		},
+		"l_it_fetes_calendrier_29": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que fais-tu à Ferragosto ?"
+			],
+			"it": [
+				"cosa fai a Ferragosto?"
+			]
+		}
+	}
+}

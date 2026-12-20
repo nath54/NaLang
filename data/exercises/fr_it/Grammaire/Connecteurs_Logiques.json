@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_connecteurs",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les connecteurs logiques — exercices",
+	"subtopics": [
+		{
+			"id": "opposition",
+			"title": "Opposition",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « mais » ?",
+					"choices": [
+						"ma",
+						"cioè",
+						"quindi"
+					],
+					"answer": 0,
+					"explanation": "Ma = mais.",
+					"id": "l_it_connecteurs_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "mais / toutefois = ___",
+					"translation": "mais / toutefois = però",
+					"answer": [
+						"però"
+					],
+					"explanation": "Però = mais / toutefois.",
+					"id": "l_it_connecteurs_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "en revanche = ___",
+					"translation": "en revanche = invece",
+					"answer": [
+						"invece"
+					],
+					"explanation": "Invece = en revanche.",
+					"id": "l_it_connecteurs_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : même si",
+					"answer": [
+						"anche se"
+					],
+					"explanation": "Anche se = même si.",
+					"id": "l_it_connecteurs_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "cause",
+			"title": "Cause et conséquence",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « donc » ?",
+					"choices": [
+						"quindi",
+						"perché",
+						"mentre"
+					],
+					"answer": 0,
+					"explanation": "Quindi = donc.",
+					"id": "l_it_connecteurs_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "parce que = ___",
+					"translation": "parce que = perché",
+					"answer": [
+						"perché"
+					],
+					"explanation": "Perché = parce que.",
+					"id": "l_it_connecteurs_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "puisque = ___",
+					"translation": "puisque = siccome",
+					"answer": [
+						"siccome"
+					],
+					"explanation": "Siccome = puisque.",
+					"id": "l_it_connecteurs_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : c'est pourquoi",
+					"answer": [
+						"perciò"
+					],
+					"explanation": "Perciò = c'est pourquoi.",
+					"id": "l_it_connecteurs_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "temps",
+			"title": "Addition, explication et temps",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « pendant que » ?",
+					"choices": [
+						"mentre",
+						"appena",
+						"quando"
+					],
+					"answer": 0,
+					"explanation": "Mentre = pendant que.",
+					"id": "l_it_connecteurs_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "en outre = ___",
+					"translation": "en outre = inoltre",
+					"answer": [
+						"inoltre"
+					],
+					"explanation": "Inoltre = en outre.",
+					"id": "l_it_connecteurs_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "c'est-à-dire = ___",
+					"translation": "c'est-à-dire = cioè",
+					"answer": [
+						"cioè"
+					],
+					"explanation": "Cioè = c'est-à-dire.",
+					"id": "l_it_connecteurs_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : dès que",
+					"answer": [
+						"appena"
+					],
+					"explanation": "Appena = dès que.",
+					"id": "l_it_connecteurs_s03_ex04"
+				}
+			]
+		}
+	]
+}

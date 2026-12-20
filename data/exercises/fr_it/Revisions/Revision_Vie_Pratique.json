@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_revision_vie_pratique",
+	"src": "fr",
+	"dst": "it",
+	"title": "Révision — vie pratique — exercices",
+	"subtopics": [
+		{
+			"id": "recit",
+			"title": "Organiser et santé",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « d'abord » ?",
+					"choices": [
+						"prima",
+						"poi",
+						"infine"
+					],
+					"answer": 0,
+					"explanation": "Prima = d'abord.",
+					"id": "l_it_revision_vie_pratique_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ensuite = ___",
+					"translation": "ensuite = poi",
+					"answer": [
+						"poi"
+					],
+					"explanation": "Poi = ensuite.",
+					"id": "l_it_revision_vie_pratique_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "enfin = ___",
+					"translation": "enfin = infine",
+					"answer": [
+						"infine"
+					],
+					"explanation": "Infine = enfin.",
+					"id": "l_it_revision_vie_pratique_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "sante",
+			"title": "Santé et logement",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « j'ai mal à la tête » ?",
+					"choices": [
+						"mi fa male la testa",
+						"ho la febbre",
+						"mi sento male"
+					],
+					"answer": 0,
+					"explanation": "Mi fa male la testa = j'ai mal à la tête.",
+					"id": "l_it_revision_vie_pratique_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'ai de la fièvre = ho la ___",
+					"translation": "j'ai de la fièvre = ho la febbre",
+					"answer": [
+						"febbre"
+					],
+					"explanation": "Ho la febbre = j'ai de la fièvre.",
+					"id": "l_it_revision_vie_pratique_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le loyer = l'___",
+					"translation": "le loyer = l'affitto",
+					"answer": [
+						"affitto"
+					],
+					"explanation": "L'affitto = le loyer.",
+					"id": "l_it_revision_vie_pratique_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "pratique",
+			"title": "Travail et cuisine",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « le bureau » ?",
+					"choices": [
+						"l'ufficio",
+						"la riunione",
+						"il colloquio"
+					],
+					"answer": 0,
+					"explanation": "L'ufficio = le bureau.",
+					"id": "l_it_revision_vie_pratique_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "les devoirs = i ___",
+					"translation": "les devoirs = i compiti",
+					"answer": [
+						"compiti"
+					],
+					"explanation": "I compiti = les devoirs.",
+					"id": "l_it_revision_vie_pratique_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ajouter = ___",
+					"translation": "ajouter = aggiungere",
+					"answer": [
+						"aggiungere"
+					],
+					"explanation": "Aggiungere = ajouter.",
+					"id": "l_it_revision_vie_pratique_s03_ex03"
+				}
+			]
+		}
+	]
+}

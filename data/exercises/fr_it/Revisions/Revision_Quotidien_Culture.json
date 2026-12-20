@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_revision_quotidien_culture",
+	"src": "fr",
+	"dst": "it",
+	"title": "Révision — vie quotidienne et culture — exercices",
+	"subtopics": [
+		{
+			"id": "quotidien",
+			"title": "Vie quotidienne",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « quelle heure est-il ? » ?",
+					"choices": [
+						"che ore sono?",
+						"che tempo fa?",
+						"quanto costa?"
+					],
+					"answer": 0,
+					"explanation": "Che ore sono? = Quelle heure est-il ?",
+					"id": "l_it_revision_quotidien_culture_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il pleut = ___",
+					"translation": "il pleut = piove",
+					"answer": [
+						"piove"
+					],
+					"explanation": "Piove = il pleut.",
+					"id": "l_it_revision_quotidien_culture_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "l'addition, s'il vous plaît = il ___, per favore",
+					"translation": "l'addition, s'il vous plaît = il conto, per favore",
+					"answer": [
+						"conto"
+					],
+					"explanation": "Il conto = l'addition.",
+					"id": "l_it_revision_quotidien_culture_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "expressions",
+			"title": "Expressions et faux amis",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « j'ai hâte » ?",
+					"choices": [
+						"non vedo l'ora",
+						"in bocca al lupo",
+						"non fa niente"
+					],
+					"answer": 0,
+					"explanation": "Non vedo l'ora = j'ai hâte.",
+					"id": "l_it_revision_quotidien_culture_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "bonne chance ! = in bocca al ___!",
+					"translation": "bonne chance ! = in bocca al lupo!",
+					"answer": [
+						"lupo"
+					],
+					"explanation": "In bocca al lupo! = bonne chance !",
+					"id": "l_it_revision_quotidien_culture_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la bibliothèque = la ___",
+					"translation": "la bibliothèque = la biblioteca",
+					"answer": [
+						"biblioteca"
+					],
+					"explanation": "Biblioteca = bibliothèque (pas librairie).",
+					"id": "l_it_revision_quotidien_culture_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "culture",
+			"title": "Culture et phrases",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « Noël » ?",
+					"choices": [
+						"Natale",
+						"Pasqua",
+						"Ferragosto"
+					],
+					"answer": 0,
+					"explanation": "Natale = Noël.",
+					"id": "l_it_revision_quotidien_culture_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ça dépend de toi = dipende ___ te",
+					"translation": "ça dépend de toi = dipende da te",
+					"answer": [
+						"da"
+					],
+					"explanation": "Dipendere da = dépendre de.",
+					"id": "l_it_revision_quotidien_culture_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je vais en Italie = vado ___ Italia",
+					"translation": "je vais en Italie = vado in Italia",
+					"answer": [
+						"in"
+					],
+					"explanation": "Andare in Italia = aller en Italie.",
+					"id": "l_it_revision_quotidien_culture_s03_ex03"
+				}
+			]
+		}
+	]
+}

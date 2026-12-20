@@ -1,0 +1,390 @@
+{
+	"schema": 2,
+	"id": "l_it_italie_contemporaine",
+	"name": {
+		"fr": "L'Italie contemporaine",
+		"it": "L'Italia contemporanea"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_italie_contemporaine",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_italie_contemporaine_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le drapeau tricolore"
+			],
+			"it": [
+				"la bandiera tricolore"
+			]
+		},
+		"l_it_italie_contemporaine_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la République"
+			],
+			"it": [
+				"la Repubblica"
+			]
+		},
+		"l_it_italie_contemporaine_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Constitution"
+			],
+			"it": [
+				"la Costituzione"
+			]
+		},
+		"l_it_italie_contemporaine_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'hymne national"
+			],
+			"it": [
+				"l'inno nazionale"
+			]
+		},
+		"l_it_italie_contemporaine_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le président de la République"
+			],
+			"it": [
+				"il presidente della Repubblica"
+			]
+		},
+		"l_it_italie_contemporaine_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le Parlement"
+			],
+			"it": [
+				"il Parlamento"
+			]
+		},
+		"l_it_italie_contemporaine_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le gouvernement"
+			],
+			"it": [
+				"il governo"
+			]
+		},
+		"l_it_italie_contemporaine_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le Premier ministre"
+			],
+			"it": [
+				"il primo ministro"
+			]
+		},
+		"l_it_italie_contemporaine_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'euro"
+			],
+			"it": [
+				"l'euro"
+			]
+		},
+		"l_it_italie_contemporaine_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la monnaie"
+			],
+			"it": [
+				"la moneta"
+			]
+		},
+		"l_it_italie_contemporaine_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les habitants"
+			],
+			"it": [
+				"gli abitanti"
+			]
+		},
+		"l_it_italie_contemporaine_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la population"
+			],
+			"it": [
+				"la popolazione"
+			]
+		},
+		"l_it_italie_contemporaine_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la ville"
+			],
+			"it": [
+				"la città"
+			]
+		},
+		"l_it_italie_contemporaine_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la campagne"
+			],
+			"it": [
+				"la campagna"
+			]
+		},
+		"l_it_italie_contemporaine_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'immigration"
+			],
+			"it": [
+				"l'immigrazione"
+			]
+		},
+		"l_it_italie_contemporaine_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la famille"
+			],
+			"it": [
+				"la famiglia"
+			]
+		},
+		"l_it_italie_contemporaine_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les jeunes"
+			],
+			"it": [
+				"i giovani"
+			]
+		},
+		"l_it_italie_contemporaine_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les personnes âgées"
+			],
+			"it": [
+				"gli anziani"
+			]
+		},
+		"l_it_italie_contemporaine_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'école"
+			],
+			"it": [
+				"la scuola"
+			]
+		},
+		"l_it_italie_contemporaine_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la santé / le système de santé"
+			],
+			"it": [
+				"la sanità"
+			]
+		},
+		"l_it_italie_contemporaine_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les transports"
+			],
+			"it": [
+				"i trasporti"
+			]
+		},
+		"l_it_italie_contemporaine_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le tourisme"
+			],
+			"it": [
+				"il turismo"
+			]
+		},
+		"l_it_italie_contemporaine_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'économie"
+			],
+			"it": [
+				"l'economia"
+			]
+		},
+		"l_it_italie_contemporaine_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'industrie"
+			],
+			"it": [
+				"l'industria"
+			]
+		},
+		"l_it_italie_contemporaine_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'agriculture"
+			],
+			"it": [
+				"l'agricoltura"
+			]
+		},
+		"l_it_italie_contemporaine_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la mode"
+			],
+			"it": [
+				"la moda"
+			]
+		},
+		"l_it_italie_contemporaine_27": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le design"
+			],
+			"it": [
+				"il design"
+			]
+		},
+		"l_it_italie_contemporaine_28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les automobiles"
+			],
+			"it": [
+				"le automobili"
+			]
+		},
+		"l_it_italie_contemporaine_29": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le café"
+			],
+			"it": [
+				"il caffè"
+			]
+		},
+		"l_it_italie_contemporaine_30": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'apéritif"
+			],
+			"it": [
+				"l'aperitivo"
+			]
+		},
+		"l_it_italie_contemporaine_31": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'Italie est une république"
+			],
+			"it": [
+				"l'Italia è una repubblica"
+			]
+		},
+		"l_it_italie_contemporaine_32": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la capitale est Rome"
+			],
+			"it": [
+				"la capitale è Roma"
+			]
+		},
+		"l_it_italie_contemporaine_33": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'euro est la monnaie"
+			],
+			"it": [
+				"l'euro è la moneta"
+			]
+		},
+		"l_it_italie_contemporaine_34": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'Italie est célèbre pour la mode et le design"
+			],
+			"it": [
+				"l'Italia è famosa per la moda e il design"
+			]
+		}
+	}
+}

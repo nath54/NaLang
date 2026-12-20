@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_revision_avance",
+	"src": "fr",
+	"dst": "it",
+	"title": "Révision — grammaire avancée 2 et vocabulaire — exercices",
+	"subtopics": [
+		{
+			"id": "grammaire",
+			"title": "Pronoms et formes composées",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « avec moi » ?",
+					"choices": [
+						"con me",
+						"con mi",
+						"con io"
+					],
+					"answer": 0,
+					"explanation": "Con me = avec moi.",
+					"id": "l_it_revision_avance_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "c'est moi = sono ___",
+					"translation": "c'est moi = sono io",
+					"answer": [
+						"io"
+					],
+					"explanation": "Sono io = c'est moi.",
+					"id": "l_it_revision_avance_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Dante naquit à Florence = Dante ___ a Firenze",
+					"translation": "Dante naquit à Florence = Dante nacque a Firenze",
+					"answer": [
+						"nacque"
+					],
+					"explanation": "Nacque = naquit.",
+					"id": "l_it_revision_avance_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "superlatifs",
+			"title": "Superlatifs et pronoms",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « très bon / excellent » ?",
+					"choices": [
+						"ottimo",
+						"migliore",
+						"buono"
+					],
+					"answer": 0,
+					"explanation": "Ottimo = très bon / excellent.",
+					"id": "l_it_revision_avance_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'aime les livres = mi ___ i libri",
+					"translation": "j'aime les livres = mi piacciono i libri",
+					"answer": [
+						"piacciono"
+					],
+					"explanation": "Mi piacciono i libri : accord pluriel.",
+					"id": "l_it_revision_avance_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "donne-le-moi ! = ___!",
+					"translation": "donne-le-moi ! = dammelo!",
+					"answer": [
+						"dammelo"
+					],
+					"explanation": "Dammelo! = donne-le-moi !",
+					"id": "l_it_revision_avance_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "vocabulaire",
+			"title": "Vocabulaire et culture",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la chemise » ?",
+					"choices": [
+						"la camicia",
+						"la valigia",
+						"la gonna"
+					],
+					"answer": 0,
+					"explanation": "La camicia = la chemise.",
+					"id": "l_it_revision_avance_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le chien = il ___",
+					"translation": "le chien = il cane",
+					"answer": [
+						"cane"
+					],
+					"explanation": "Il cane = le chien.",
+					"id": "l_it_revision_avance_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la pollution = l'___",
+					"translation": "la pollution = l'inquinamento",
+					"answer": [
+						"inquinamento"
+					],
+					"explanation": "L'inquinamento = la pollution.",
+					"id": "l_it_revision_avance_s03_ex03"
+				}
+			]
+		}
+	]
+}

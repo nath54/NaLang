@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_maison_logement",
+	"src": "fr",
+	"dst": "it",
+	"title": "La maison et le logement — exercices",
+	"subtopics": [
+		{
+			"id": "pieces",
+			"title": "Les pièces",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la chambre » ?",
+					"choices": [
+						"la camera",
+						"la cucina",
+						"la stanza"
+					],
+					"answer": 0,
+					"explanation": "La camera = la chambre.",
+					"id": "l_it_maison_logement_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la salle de bain = il ___",
+					"translation": "la salle de bain = il bagno",
+					"answer": [
+						"bagno"
+					],
+					"explanation": "Il bagno = la salle de bain.",
+					"id": "l_it_maison_logement_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le salon = il ___",
+					"translation": "le salon = il soggiorno",
+					"answer": [
+						"soggiorno"
+					],
+					"explanation": "Il soggiorno = le salon.",
+					"id": "l_it_maison_logement_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la fenêtre",
+					"answer": [
+						"la finestra"
+					],
+					"explanation": "La finestra = la fenêtre.",
+					"id": "l_it_maison_logement_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "objets",
+			"title": "Objets et extérieurs",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la clé » ?",
+					"choices": [
+						"la chiave",
+						"la porta",
+						"la sedia"
+					],
+					"answer": 0,
+					"explanation": "La chiave = la clé.",
+					"id": "l_it_maison_logement_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le lit = il ___",
+					"translation": "le lit = il letto",
+					"answer": [
+						"letto"
+					],
+					"explanation": "Il letto = le lit.",
+					"id": "l_it_maison_logement_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le jardin = il ___",
+					"translation": "le jardin = il giardino",
+					"answer": [
+						"giardino"
+					],
+					"explanation": "Il giardino = le jardin.",
+					"id": "l_it_maison_logement_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : le balcon",
+					"answer": [
+						"il balcone"
+					],
+					"explanation": "Il balcone = le balcon.",
+					"id": "l_it_maison_logement_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "location",
+			"title": "Location et déménagement",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « le loyer » ?",
+					"choices": [
+						"l'affitto",
+						"le bollette",
+						"il piano"
+					],
+					"answer": 0,
+					"explanation": "L'affitto = le loyer.",
+					"id": "l_it_maison_logement_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "les factures = le ___",
+					"translation": "les factures = le bollette",
+					"answer": [
+						"bollette"
+					],
+					"explanation": "Le bollette = les factures.",
+					"id": "l_it_maison_logement_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "meublé = ___",
+					"translation": "meublé = ammobiliato",
+					"answer": [
+						"ammobiliato"
+					],
+					"explanation": "Ammobiliato = meublé.",
+					"id": "l_it_maison_logement_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : j'ai perdu les clés",
+					"answer": [
+						"ho perso le chiavi"
+					],
+					"explanation": "Ho perso le chiavi = j'ai perdu les clés.",
+					"id": "l_it_maison_logement_s03_ex04"
+				}
+			]
+		}
+	]
+}

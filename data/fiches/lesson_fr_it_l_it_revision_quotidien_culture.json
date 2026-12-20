@@ -1,0 +1,214 @@
+{
+	"schema": 2,
+	"id": "l_it_revision_quotidien_culture",
+	"name": {
+		"fr": "Révision — vie quotidienne et culture",
+		"it": "Ripasso — vita quotidiana e cultura"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_revision_quotidien_culture",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_revision_quotidien_culture_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quelle heure est-il ?"
+			],
+			"it": [
+				"che ore sono?"
+			]
+		},
+		"l_it_revision_quotidien_culture_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il pleut"
+			],
+			"it": [
+				"piove"
+			]
+		},
+		"l_it_revision_quotidien_culture_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"combien ça coûte ?"
+			],
+			"it": [
+				"quanto costa?"
+			]
+		},
+		"l_it_revision_quotidien_culture_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'addition, s'il vous plaît"
+			],
+			"it": [
+				"il conto, per favore"
+			]
+		},
+		"l_it_revision_quotidien_culture_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en train"
+			],
+			"it": [
+				"in treno"
+			]
+		},
+		"l_it_revision_quotidien_culture_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'aime lire"
+			],
+			"it": [
+				"mi piace leggere"
+			]
+		},
+		"l_it_revision_quotidien_culture_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai hâte"
+			],
+			"it": [
+				"non vedo l'ora"
+			]
+		},
+		"l_it_revision_quotidien_culture_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonne chance !"
+			],
+			"it": [
+				"in bocca al lupo!"
+			]
+		},
+		"l_it_revision_quotidien_culture_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chambre"
+			],
+			"it": [
+				"camera"
+			]
+		},
+		"l_it_revision_quotidien_culture_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bibliothèque"
+			],
+			"it": [
+				"biblioteca"
+			]
+		},
+		"l_it_revision_quotidien_culture_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ville"
+			],
+			"it": [
+				"città"
+			]
+		},
+		"l_it_revision_quotidien_culture_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Noël"
+			],
+			"it": [
+				"Natale"
+			]
+		},
+		"l_it_revision_quotidien_culture_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Rome"
+			],
+			"it": [
+				"Roma"
+			]
+		},
+		"l_it_revision_quotidien_culture_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le Colisée"
+			],
+			"it": [
+				"il Colosseo"
+			]
+		},
+		"l_it_revision_quotidien_culture_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ça dépend de toi"
+			],
+			"it": [
+				"dipende da te"
+			]
+		},
+		"l_it_revision_quotidien_culture_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je vais en Italie"
+			],
+			"it": [
+				"vado in Italia"
+			]
+		},
+		"l_it_revision_quotidien_culture_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment dit-on... ?"
+			],
+			"it": [
+				"come si dice...?"
+			]
+		},
+		"l_it_revision_quotidien_culture_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bon appétit !"
+			],
+			"it": [
+				"buon appetito!"
+			]
+		}
+	}
+}

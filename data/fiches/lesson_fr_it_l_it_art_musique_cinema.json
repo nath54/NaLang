@@ -1,0 +1,401 @@
+{
+	"schema": 2,
+	"id": "l_it_art_musique_cinema",
+	"name": {
+		"fr": "Art, musique et cinéma",
+		"it": "Arte, musica e cinema"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_art_musique_cinema",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_art_musique_cinema_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'art"
+			],
+			"it": [
+				"l'arte"
+			]
+		},
+		"l_it_art_musique_cinema_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'artiste"
+			],
+			"it": [
+				"l'artista"
+			]
+		},
+		"l_it_art_musique_cinema_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le peintre"
+			],
+			"it": [
+				"il pittore"
+			]
+		},
+		"l_it_art_musique_cinema_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le sculpteur"
+			],
+			"it": [
+				"lo scultore"
+			]
+		},
+		"l_it_art_musique_cinema_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le tableau"
+			],
+			"it": [
+				"il quadro"
+			]
+		},
+		"l_it_art_musique_cinema_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la peinture / le tableau"
+			],
+			"it": [
+				"il dipinto"
+			]
+		},
+		"l_it_art_musique_cinema_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la fresque"
+			],
+			"it": [
+				"l'affresco"
+			]
+		},
+		"l_it_art_musique_cinema_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la galerie"
+			],
+			"it": [
+				"la galleria"
+			]
+		},
+		"l_it_art_musique_cinema_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'œuvre"
+			],
+			"it": [
+				"l'opera"
+			]
+		},
+		"l_it_art_musique_cinema_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'architecture"
+			],
+			"it": [
+				"l'architettura"
+			]
+		},
+		"l_it_art_musique_cinema_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Renaissance"
+			],
+			"it": [
+				"il Rinascimento"
+			]
+		},
+		"l_it_art_musique_cinema_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la musique"
+			],
+			"it": [
+				"la musica"
+			]
+		},
+		"l_it_art_musique_cinema_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le chanteur"
+			],
+			"it": [
+				"il cantante"
+			]
+		},
+		"l_it_art_musique_cinema_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la chanson"
+			],
+			"it": [
+				"la canzone"
+			]
+		},
+		"l_it_art_musique_cinema_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'opéra lyrique"
+			],
+			"it": [
+				"l'opera lirica"
+			]
+		},
+		"l_it_art_musique_cinema_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le compositeur"
+			],
+			"it": [
+				"il compositore"
+			]
+		},
+		"l_it_art_musique_cinema_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la guitare"
+			],
+			"it": [
+				"la chitarra"
+			]
+		},
+		"l_it_art_musique_cinema_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le violon"
+			],
+			"it": [
+				"il violino"
+			]
+		},
+		"l_it_art_musique_cinema_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le piano"
+			],
+			"it": [
+				"il pianoforte"
+			]
+		},
+		"l_it_art_musique_cinema_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le concert"
+			],
+			"it": [
+				"il concerto"
+			]
+		},
+		"l_it_art_musique_cinema_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'orchestre"
+			],
+			"it": [
+				"l'orchestra"
+			]
+		},
+		"l_it_art_musique_cinema_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le cinéma"
+			],
+			"it": [
+				"il cinema"
+			]
+		},
+		"l_it_art_musique_cinema_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le film"
+			],
+			"it": [
+				"il film"
+			]
+		},
+		"l_it_art_musique_cinema_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le réalisateur"
+			],
+			"it": [
+				"il regista"
+			]
+		},
+		"l_it_art_musique_cinema_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'acteur"
+			],
+			"it": [
+				"l'attore"
+			]
+		},
+		"l_it_art_musique_cinema_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'actrice"
+			],
+			"it": [
+				"l'attrice"
+			]
+		},
+		"l_it_art_musique_cinema_27": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le scénario"
+			],
+			"it": [
+				"la sceneggiatura"
+			]
+		},
+		"l_it_art_musique_cinema_28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le festival"
+			],
+			"it": [
+				"il festival"
+			]
+		},
+		"l_it_art_musique_cinema_29": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'exposition"
+			],
+			"it": [
+				"la mostra"
+			]
+		},
+		"l_it_art_musique_cinema_30": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la comédie"
+			],
+			"it": [
+				"la commedia"
+			]
+		},
+		"l_it_art_musique_cinema_31": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le drame"
+			],
+			"it": [
+				"il dramma"
+			]
+		},
+		"l_it_art_musique_cinema_32": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le doublage"
+			],
+			"it": [
+				"il doppiaggio"
+			]
+		},
+		"l_it_art_musique_cinema_33": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ce tableau est de Léonard"
+			],
+			"it": [
+				"questo quadro è di Leonardo"
+			]
+		},
+		"l_it_art_musique_cinema_34": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le film raconte une histoire vraie"
+			],
+			"it": [
+				"il film racconta una storia vera"
+			]
+		},
+		"l_it_art_musique_cinema_35": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Mostra de Venise"
+			],
+			"it": [
+				"la Mostra del Cinema di Venezia"
+			]
+		}
+	}
+}

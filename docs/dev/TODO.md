@@ -5,7 +5,7 @@
 > This is the current, prioritized roadmap. Completed release history is in git;
 > finished implementation checklists are intentionally not kept here.
 
-## Current state (0.9.8.10)
+## Current state (0.9.9.0)
 
 - `fr→de` and `en→fr` courses are complete with exercises and handcrafted lesson sheets.
 - Lesson sheet validation is wired into quiz results and counts toward mastery statistics.
@@ -68,6 +68,13 @@ See `docs/dev/CONTENT_GUIDE.md` for the detailed content inventory and expansion
   - [x] `fr→it` advanced grammar unit: comparatifs, adverbes, négation, discours indirect, hypothèse et verbes avec préposition (36 total).
   - [x] `fr→it` everyday-life unit: heure/date, météo, achats, restaurant, transports et loisirs (42 total).
   - [x] `fr→it` pronunciation/culture unit: accents, sons, faux amis, expressions, registres et culture (48 total).
+  - [x] `fr→it` grammar refinements unit: possessifs, démonstratifs, indéfinis, ordinaux, prépositions et constructions impersonnelles (54 total).
+  - [x] `fr→it` practical life unit: connecteurs, récit, santé, logement, travail/études et cuisine (60 total).
+  - [x] `fr→it` advanced grammar unit 2: pronoms toniques, passato remoto, formes composées, superlatifs, verbes indirects et ordre des pronoms (66 total).
+  - [x] `fr→it` thematic vocabulary unit: vêtements/couleurs, animaux, ville/tourisme, hôtel/voyage, émotions/caractère et médias/technologie/environnement (72 total).
+  - [x] `fr→it` culture and situations unit: études/formalités, régions, cuisine, art/musique/cinéma, fêtes et Italie contemporaine (78 total).
+  - [x] `fr→it` revision unit: 6 leçons de révision transversales (84 total).
+  - [x] `fr→it` bilingual dialogues: 6 dialogues pratiques (restaurant, gare, médecin, logement, entretien, achats).
 
 ### 4. Statistics follow-ups — P2
 

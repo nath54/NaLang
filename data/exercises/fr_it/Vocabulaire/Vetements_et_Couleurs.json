@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_vetements_couleurs",
+	"src": "fr",
+	"dst": "it",
+	"title": "Vêtements et couleurs — exercices",
+	"subtopics": [
+		{
+			"id": "vetements",
+			"title": "Vêtements",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la chemise » ?",
+					"choices": [
+						"la camicia",
+						"la gonna",
+						"la giacca"
+					],
+					"answer": 0,
+					"explanation": "La camicia = la chemise.",
+					"id": "l_it_vetements_couleurs_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le pull = il ___",
+					"translation": "le pull = il maglione",
+					"answer": [
+						"maglione"
+					],
+					"explanation": "Il maglione = le pull.",
+					"id": "l_it_vetements_couleurs_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "les chaussures = le ___",
+					"translation": "les chaussures = le scarpe",
+					"answer": [
+						"scarpe"
+					],
+					"explanation": "Le scarpe = les chaussures.",
+					"id": "l_it_vetements_couleurs_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "couleurs",
+			"title": "Couleurs",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « rouge » ?",
+					"choices": [
+						"rosso",
+						"verde",
+						"nero"
+					],
+					"answer": 0,
+					"explanation": "Rosso = rouge.",
+					"id": "l_it_vetements_couleurs_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "jaune = ___",
+					"translation": "jaune = giallo",
+					"answer": [
+						"giallo"
+					],
+					"explanation": "Giallo = jaune.",
+					"id": "l_it_vetements_couleurs_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "gris = ___",
+					"translation": "gris = grigio",
+					"answer": [
+						"grigio"
+					],
+					"explanation": "Grigio = gris.",
+					"id": "l_it_vetements_couleurs_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Phrases utiles",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « c'est trop serré » ?",
+					"choices": [
+						"è troppo stretto",
+						"è troppo largo",
+						"è di cotone"
+					],
+					"answer": 0,
+					"explanation": "È troppo stretto = c'est trop serré.",
+					"id": "l_it_vetements_couleurs_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "c'est en coton = è di ___",
+					"translation": "c'est en coton = è di cotone",
+					"answer": [
+						"cotone"
+					],
+					"explanation": "È di cotone = c'est en coton.",
+					"id": "l_it_vetements_couleurs_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le rouge te va bien = il rosso ti ___ bene",
+					"translation": "le rouge te va bien = il rosso ti sta bene",
+					"answer": [
+						"sta"
+					],
+					"explanation": "Stare bene = aller bien.",
+					"id": "l_it_vetements_couleurs_s03_ex03"
+				}
+			]
+		}
+	]
+}

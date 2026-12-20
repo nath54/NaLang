@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_passe_remoto",
+	"src": "fr",
+	"dst": "it",
+	"title": "Le passé simple et le plus-que-parfait littéraires — exercices",
+	"subtopics": [
+		{
+			"id": "regular",
+			"title": "Passato remoto régulier",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je parlai » (passé simple) ?",
+					"choices": [
+						"parlai",
+						"parlavo",
+						"ho parlato"
+					],
+					"answer": 0,
+					"explanation": "Parlare au passato remoto : parlai.",
+					"id": "l_it_passe_remoto_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il parla (passé simple) = ___",
+					"translation": "il parla (passé simple) = parlò",
+					"answer": [
+						"parlò"
+					],
+					"explanation": "Parlò = il parla (passé simple).",
+					"id": "l_it_passe_remoto_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ils parlèrent = ___",
+					"translation": "ils parlèrent = parlarono",
+					"answer": [
+						"parlarono"
+					],
+					"explanation": "Parlarono = ils parlèrent.",
+					"id": "l_it_passe_remoto_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Verbes irréguliers",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je fus » ?",
+					"choices": [
+						"fui",
+						"ero",
+						"sono stato"
+					],
+					"answer": 0,
+					"explanation": "Essere au passato remoto : fui.",
+					"id": "l_it_passe_remoto_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il eut = ___",
+					"translation": "il eut = ebbe",
+					"answer": [
+						"ebbe"
+					],
+					"explanation": "Avere : ebbe = il eut.",
+					"id": "l_it_passe_remoto_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je fis = ___",
+					"translation": "je fis = feci",
+					"answer": [
+						"feci"
+					],
+					"explanation": "Fare : feci = je fis.",
+					"id": "l_it_passe_remoto_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "trapassato",
+			"title": "Trapassato remoto",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « Dante naquit à Florence » ?",
+					"choices": [
+						"Dante nacque a Firenze",
+						"Dante nasceva a Firenze",
+						"Dante è nato a Firenze"
+					],
+					"answer": 0,
+					"explanation": "Nacque = naquit (passato remoto).",
+					"id": "l_it_passe_remoto_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "dès qu'il eut fini, il sortit = appena ___ finito, uscì",
+					"translation": "dès qu'il eut fini, il sortit = appena ebbe finito, uscì",
+					"answer": [
+						"ebbe"
+					],
+					"explanation": "Trapassato remoto : ebbe finito.",
+					"id": "l_it_passe_remoto_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "après qu'il fut arrivé, nous partîmes = dopo che fu ___ , partimmo",
+					"translation": "après qu'il fut arrivé, nous partîmes = dopo che fu arrivato, partimmo",
+					"answer": [
+						"arrivato"
+					],
+					"explanation": "Fu arrivato = fut arrivé.",
+					"id": "l_it_passe_remoto_s03_ex03"
+				}
+			]
+		}
+	]
+}

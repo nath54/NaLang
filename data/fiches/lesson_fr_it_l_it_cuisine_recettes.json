@@ -1,0 +1,412 @@
+{
+	"schema": 2,
+	"id": "l_it_cuisine_recettes",
+	"name": {
+		"fr": "La cuisine et les recettes",
+		"it": "La cucina e le ricette"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_cuisine_recettes",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_cuisine_recettes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la recette"
+			],
+			"it": [
+				"la ricetta"
+			]
+		},
+		"l_it_cuisine_recettes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'ingrédient"
+			],
+			"it": [
+				"l'ingrediente"
+			]
+		},
+		"l_it_cuisine_recettes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le sel"
+			],
+			"it": [
+				"il sale"
+			]
+		},
+		"l_it_cuisine_recettes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le poivre"
+			],
+			"it": [
+				"il pepe"
+			]
+		},
+		"l_it_cuisine_recettes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'huile d'olive"
+			],
+			"it": [
+				"l'olio d'oliva"
+			]
+		},
+		"l_it_cuisine_recettes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'ail"
+			],
+			"it": [
+				"l'aglio"
+			]
+		},
+		"l_it_cuisine_recettes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'oignon"
+			],
+			"it": [
+				"la cipolla"
+			]
+		},
+		"l_it_cuisine_recettes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la tomate"
+			],
+			"it": [
+				"il pomodoro"
+			]
+		},
+		"l_it_cuisine_recettes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la farine"
+			],
+			"it": [
+				"la farina"
+			]
+		},
+		"l_it_cuisine_recettes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le sucre"
+			],
+			"it": [
+				"lo zucchero"
+			]
+		},
+		"l_it_cuisine_recettes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le riz"
+			],
+			"it": [
+				"il riso"
+			]
+		},
+		"l_it_cuisine_recettes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le pain"
+			],
+			"it": [
+				"il pane"
+			]
+		},
+		"l_it_cuisine_recettes_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le fromage"
+			],
+			"it": [
+				"il formaggio"
+			]
+		},
+		"l_it_cuisine_recettes_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la viande"
+			],
+			"it": [
+				"la carne"
+			]
+		},
+		"l_it_cuisine_recettes_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le poisson"
+			],
+			"it": [
+				"il pesce"
+			]
+		},
+		"l_it_cuisine_recettes_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les légumes"
+			],
+			"it": [
+				"la verdura"
+			]
+		},
+		"l_it_cuisine_recettes_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les fruits"
+			],
+			"it": [
+				"la frutta"
+			]
+		},
+		"l_it_cuisine_recettes_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la casserole"
+			],
+			"it": [
+				"la pentola"
+			]
+		},
+		"l_it_cuisine_recettes_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la poêle"
+			],
+			"it": [
+				"la padella"
+			]
+		},
+		"l_it_cuisine_recettes_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le four"
+			],
+			"it": [
+				"il forno"
+			]
+		},
+		"l_it_cuisine_recettes_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le couteau"
+			],
+			"it": [
+				"il coltello"
+			]
+		},
+		"l_it_cuisine_recettes_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la cuillère"
+			],
+			"it": [
+				"il cucchiaio"
+			]
+		},
+		"l_it_cuisine_recettes_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la fourchette"
+			],
+			"it": [
+				"la forchetta"
+			]
+		},
+		"l_it_cuisine_recettes_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'assiette"
+			],
+			"it": [
+				"il piatto"
+			]
+		},
+		"l_it_cuisine_recettes_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le verre"
+			],
+			"it": [
+				"il bicchiere"
+			]
+		},
+		"l_it_cuisine_recettes_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"couper"
+			],
+			"it": [
+				"tagliare"
+			]
+		},
+		"l_it_cuisine_recettes_27": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mélanger"
+			],
+			"it": [
+				"mescolare"
+			]
+		},
+		"l_it_cuisine_recettes_28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"faire frire"
+			],
+			"it": [
+				"friggere"
+			]
+		},
+		"l_it_cuisine_recettes_29": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mettre au four"
+			],
+			"it": [
+				"infornare"
+			]
+		},
+		"l_it_cuisine_recettes_30": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ajouter"
+			],
+			"it": [
+				"aggiungere"
+			]
+		},
+		"l_it_cuisine_recettes_31": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"goûter"
+			],
+			"it": [
+				"assaggiare"
+			]
+		},
+		"l_it_cuisine_recettes_32": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"servir"
+			],
+			"it": [
+				"servire"
+			]
+		},
+		"l_it_cuisine_recettes_33": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"coupe les légumes"
+			],
+			"it": [
+				"taglia le verdure"
+			]
+		},
+		"l_it_cuisine_recettes_34": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ajoute un peu de sel"
+			],
+			"it": [
+				"aggiungi un po' di sale"
+			]
+		},
+		"l_it_cuisine_recettes_35": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fais bouillir l'eau"
+			],
+			"it": [
+				"fai bollire l'acqua"
+			]
+		},
+		"l_it_cuisine_recettes_36": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cuis au four pendant vingt minutes"
+			],
+			"it": [
+				"cuoci in forno per venti minuti"
+			]
+		}
+	}
+}

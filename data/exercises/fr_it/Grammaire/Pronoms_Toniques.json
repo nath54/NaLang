@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_pronoms_toniques",
+	"src": "fr",
+	"dst": "it",
+	"title": "Pronoms toniques et disjoints — exercices",
+	"subtopics": [
+		{
+			"id": "formes",
+			"title": "Formes",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel pronom tonique signifie « moi » ?",
+					"choices": [
+						"me",
+						"mi",
+						"io"
+					],
+					"answer": 0,
+					"explanation": "Me = moi (pronom tonique).",
+					"id": "l_it_pronoms_toniques_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "avec toi = con ___",
+					"translation": "avec toi = con te",
+					"answer": [
+						"te"
+					],
+					"explanation": "Con te = avec toi.",
+					"id": "l_it_pronoms_toniques_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "avec nous = con ___",
+					"translation": "avec nous = con noi",
+					"answer": [
+						"noi"
+					],
+					"explanation": "Con noi = avec nous.",
+					"id": "l_it_pronoms_toniques_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "prepositions",
+			"title": "Après une préposition",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « avec eux » ?",
+					"choices": [
+						"con loro",
+						"con li",
+						"con essi"
+					],
+					"answer": 0,
+					"explanation": "Con loro = avec eux.",
+					"id": "l_it_pronoms_toniques_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "pense à lui = pensa a ___",
+					"translation": "pense à lui = pensa a lui",
+					"answer": [
+						"lui"
+					],
+					"explanation": "Pensa a lui = pense à lui.",
+					"id": "l_it_pronoms_toniques_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "entre toi et moi = tra te e ___",
+					"translation": "entre toi et moi = tra te e me",
+					"answer": [
+						"me"
+					],
+					"explanation": "Tra te e me = entre toi et moi.",
+					"id": "l_it_pronoms_toniques_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Emploi emphatique",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « c'est moi » ?",
+					"choices": [
+						"sono io",
+						"sono me",
+						"è me"
+					],
+					"answer": 0,
+					"explanation": "Sono io = c'est moi.",
+					"id": "l_it_pronoms_toniques_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "viens avec moi = vieni con ___",
+					"translation": "viens avec moi = vieni con me",
+					"answer": [
+						"me"
+					],
+					"explanation": "Vieni con me = viens avec moi.",
+					"id": "l_it_pronoms_toniques_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "selon moi = secondo ___",
+					"translation": "selon moi = secondo me",
+					"answer": [
+						"me"
+					],
+					"explanation": "Secondo me = selon moi.",
+					"id": "l_it_pronoms_toniques_s03_ex03"
+				}
+			]
+		}
+	]
+}

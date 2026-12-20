@@ -1,0 +1,390 @@
+{
+	"schema": 2,
+	"id": "l_it_ville_tourisme",
+	"name": {
+		"fr": "Ville, itinéraires et tourisme",
+		"it": "La città, gli itinerari e il turismo"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_ville_tourisme",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_ville_tourisme_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le centre"
+			],
+			"it": [
+				"il centro"
+			]
+		},
+		"l_it_ville_tourisme_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la place"
+			],
+			"it": [
+				"la piazza"
+			]
+		},
+		"l_it_ville_tourisme_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la rue"
+			],
+			"it": [
+				"la strada"
+			]
+		},
+		"l_it_ville_tourisme_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'église"
+			],
+			"it": [
+				"la chiesa"
+			]
+		},
+		"l_it_ville_tourisme_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le musée"
+			],
+			"it": [
+				"il museo"
+			]
+		},
+		"l_it_ville_tourisme_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le théâtre"
+			],
+			"it": [
+				"il teatro"
+			]
+		},
+		"l_it_ville_tourisme_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la bibliothèque"
+			],
+			"it": [
+				"la biblioteca"
+			]
+		},
+		"l_it_ville_tourisme_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le marché"
+			],
+			"it": [
+				"il mercato"
+			]
+		},
+		"l_it_ville_tourisme_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le parc"
+			],
+			"it": [
+				"il parco"
+			]
+		},
+		"l_it_ville_tourisme_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le pont"
+			],
+			"it": [
+				"il ponte"
+			]
+		},
+		"l_it_ville_tourisme_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le fleuve"
+			],
+			"it": [
+				"il fiume"
+			]
+		},
+		"l_it_ville_tourisme_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la gare"
+			],
+			"it": [
+				"la stazione"
+			]
+		},
+		"l_it_ville_tourisme_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'aéroport"
+			],
+			"it": [
+				"l'aeroporto"
+			]
+		},
+		"l_it_ville_tourisme_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la mairie"
+			],
+			"it": [
+				"il comune"
+			]
+		},
+		"l_it_ville_tourisme_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la banque"
+			],
+			"it": [
+				"la banca"
+			]
+		},
+		"l_it_ville_tourisme_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la poste"
+			],
+			"it": [
+				"la posta"
+			]
+		},
+		"l_it_ville_tourisme_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le magasin"
+			],
+			"it": [
+				"il negozio"
+			]
+		},
+		"l_it_ville_tourisme_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'hôtel"
+			],
+			"it": [
+				"l'albergo"
+			]
+		},
+		"l_it_ville_tourisme_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à droite"
+			],
+			"it": [
+				"a destra"
+			]
+		},
+		"l_it_ville_tourisme_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à gauche"
+			],
+			"it": [
+				"a sinistra"
+			]
+		},
+		"l_it_ville_tourisme_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tout droit"
+			],
+			"it": [
+				"dritto"
+			]
+		},
+		"l_it_ville_tourisme_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"près"
+			],
+			"it": [
+				"vicino"
+			]
+		},
+		"l_it_ville_tourisme_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"loin"
+			],
+			"it": [
+				"lontano"
+			]
+		},
+		"l_it_ville_tourisme_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tourner"
+			],
+			"it": [
+				"girare"
+			]
+		},
+		"l_it_ville_tourisme_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"traverser"
+			],
+			"it": [
+				"attraversare"
+			]
+		},
+		"l_it_ville_tourisme_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"prendre"
+			],
+			"it": [
+				"prendere"
+			]
+		},
+		"l_it_ville_tourisme_27": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la première rue"
+			],
+			"it": [
+				"la prima strada"
+			]
+		},
+		"l_it_ville_tourisme_28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le feu"
+			],
+			"it": [
+				"il semaforo"
+			]
+		},
+		"l_it_ville_tourisme_29": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le carrefour"
+			],
+			"it": [
+				"l'incrocio"
+			]
+		},
+		"l_it_ville_tourisme_30": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment j'arrive au musée ?"
+			],
+			"it": [
+				"come arrivo al museo?"
+			]
+		},
+		"l_it_ville_tourisme_31": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"c'est loin ?"
+			],
+			"it": [
+				"è lontano?"
+			]
+		},
+		"l_it_ville_tourisme_32": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ça se trouve place Roma"
+			],
+			"it": [
+				"si trova in piazza Roma"
+			]
+		},
+		"l_it_ville_tourisme_33": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"prends le métro"
+			],
+			"it": [
+				"prendi la metro"
+			]
+		},
+		"l_it_ville_tourisme_34": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"où est l'arrêt ?"
+			],
+			"it": [
+				"dov'è la fermata?"
+			]
+		}
+	}
+}

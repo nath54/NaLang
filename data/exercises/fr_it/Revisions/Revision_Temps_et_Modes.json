@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_revision_temps_modes",
+	"src": "fr",
+	"dst": "it",
+	"title": "Révision — temps et modes — exercices",
+	"subtopics": [
+		{
+			"id": "indicatif",
+			"title": "Indicatif et conditionnel",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je parlais » ?",
+					"choices": [
+						"parlavo",
+						"parlai",
+						"parlerei"
+					],
+					"answer": 0,
+					"explanation": "Parlavo = je parlais (imparfait).",
+					"id": "l_it_revision_temps_modes_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je parlerai = ___",
+					"translation": "je parlerai = parlerò",
+					"answer": [
+						"parlerò"
+					],
+					"explanation": "Futur simple : parlerò.",
+					"id": "l_it_revision_temps_modes_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'aurais voulu = ___ voluto",
+					"translation": "j'aurais voulu = avrei voluto",
+					"answer": [
+						"avrei"
+					],
+					"explanation": "Conditionnel passé : avrei voluto.",
+					"id": "l_it_revision_temps_modes_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "subjonctif",
+			"title": "Subjonctif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « que je sois » ?",
+					"choices": [
+						"che io sia",
+						"che io sono",
+						"che io fossi"
+					],
+					"answer": 0,
+					"explanation": "Che io sia = que je sois.",
+					"id": "l_it_revision_temps_modes_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "que j'aie fini = che io ___ finito",
+					"translation": "que j'aie fini = che io abbia finito",
+					"answer": [
+						"abbia"
+					],
+					"explanation": "Subjonctif passé : abbia finito.",
+					"id": "l_it_revision_temps_modes_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "que je fusse = che io ___",
+					"translation": "que je fusse = che io fossi",
+					"answer": [
+						"fossi"
+					],
+					"explanation": "Subjonctif imparfait : fossi.",
+					"id": "l_it_revision_temps_modes_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "formes",
+			"title": "Gérondif et passif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « en parlant » ?",
+					"choices": [
+						"parlando",
+						"parlato",
+						"parlendo"
+					],
+					"answer": 0,
+					"explanation": "Parlando = en parlant.",
+					"id": "l_it_revision_temps_modes_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la pizza est mangée = la pizza è ___",
+					"translation": "la pizza est mangée = la pizza è mangiata",
+					"answer": [
+						"mangiata"
+					],
+					"explanation": "Passif : essere + participe accordé.",
+					"id": "l_it_revision_temps_modes_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "si j'avais le temps, je voyagerais = se avessi tempo, ___",
+					"translation": "si j'avais le temps, je voyagerais = se avessi tempo, viaggerei",
+					"answer": [
+						"viaggerei"
+					],
+					"explanation": "Conditionnel présent dans l'hypothèse.",
+					"id": "l_it_revision_temps_modes_s03_ex03"
+				}
+			]
+		}
+	]
+}

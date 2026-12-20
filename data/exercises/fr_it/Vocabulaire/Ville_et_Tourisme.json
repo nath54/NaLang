@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_ville_tourisme",
+	"src": "fr",
+	"dst": "it",
+	"title": "Ville, itinéraires et tourisme — exercices",
+	"subtopics": [
+		{
+			"id": "lieux",
+			"title": "Lieux de la ville",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la place » ?",
+					"choices": [
+						"la piazza",
+						"la strada",
+						"la chiesa"
+					],
+					"answer": 0,
+					"explanation": "La piazza = la place.",
+					"id": "l_it_ville_tourisme_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le musée = il ___",
+					"translation": "le musée = il museo",
+					"answer": [
+						"museo"
+					],
+					"explanation": "Il museo = le musée.",
+					"id": "l_it_ville_tourisme_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la mairie = il ___",
+					"translation": "la mairie = il comune",
+					"answer": [
+						"comune"
+					],
+					"explanation": "Il comune = la mairie.",
+					"id": "l_it_ville_tourisme_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "orienter",
+			"title": "S'orienter",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « à droite » ?",
+					"choices": [
+						"a destra",
+						"a sinistra",
+						"dritto"
+					],
+					"answer": 0,
+					"explanation": "A destra = à droite.",
+					"id": "l_it_ville_tourisme_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tout droit = ___",
+					"translation": "tout droit = dritto",
+					"answer": [
+						"dritto"
+					],
+					"explanation": "Dritto = tout droit.",
+					"id": "l_it_ville_tourisme_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "traverser = ___",
+					"translation": "traverser = attraversare",
+					"answer": [
+						"attraversare"
+					],
+					"explanation": "Attraversare = traverser.",
+					"id": "l_it_ville_tourisme_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Phrases",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « où est l'arrêt ? » ?",
+					"choices": [
+						"dov'è la fermata?",
+						"dov'è la stazione?",
+						"dov'è il museo?"
+					],
+					"answer": 0,
+					"explanation": "Dov'è la fermata? = où est l'arrêt ?",
+					"id": "l_it_ville_tourisme_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "c'est loin ? = è ___?",
+					"translation": "c'est loin ? = è lontano?",
+					"answer": [
+						"lontano"
+					],
+					"explanation": "È lontano? = c'est loin ?",
+					"id": "l_it_ville_tourisme_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tourne à droite = gira a ___",
+					"translation": "tourne à droite = gira a destra",
+					"answer": [
+						"destra"
+					],
+					"explanation": "Gira a destra = tourne à droite.",
+					"id": "l_it_ville_tourisme_s03_ex03"
+				}
+			]
+		}
+	]
+}

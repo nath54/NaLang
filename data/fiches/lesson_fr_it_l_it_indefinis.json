@@ -1,0 +1,225 @@
+{
+	"schema": 2,
+	"id": "l_it_indefinis",
+	"name": {
+		"fr": "Adjectifs et pronoms indéfinis",
+		"it": "Aggettivi e pronomi indefiniti"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_indefinis",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_indefinis_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quelque livre"
+			],
+			"it": [
+				"qualche libro"
+			]
+		},
+		"l_it_indefinis_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quelquefois"
+			],
+			"it": [
+				"qualche volta"
+			]
+		},
+		"l_it_indefinis_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quelques étudiants"
+			],
+			"it": [
+				"alcuni studenti"
+			]
+		},
+		"l_it_indefinis_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quelques filles"
+			],
+			"it": [
+				"alcune ragazze"
+			]
+		},
+		"l_it_indefinis_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aucun livre"
+			],
+			"it": [
+				"nessun libro"
+			]
+		},
+		"l_it_indefinis_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aucune maison"
+			],
+			"it": [
+				"nessuna casa"
+			]
+		},
+		"l_it_indefinis_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"personne"
+			],
+			"it": [
+				"nessuno"
+			]
+		},
+		"l_it_indefinis_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chaque jour"
+			],
+			"it": [
+				"ogni giorno"
+			]
+		},
+		"l_it_indefinis_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chaque personne"
+			],
+			"it": [
+				"ogni persona"
+			]
+		},
+		"l_it_indefinis_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tout le jour"
+			],
+			"it": [
+				"tutto il giorno"
+			]
+		},
+		"l_it_indefinis_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tous les jours"
+			],
+			"it": [
+				"tutti i giorni"
+			]
+		},
+		"l_it_indefinis_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"toutes les maisons"
+			],
+			"it": [
+				"tutte le case"
+			]
+		},
+		"l_it_indefinis_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un autre livre"
+			],
+			"it": [
+				"un altro libro"
+			]
+		},
+		"l_it_indefinis_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une autre maison"
+			],
+			"it": [
+				"un'altra casa"
+			]
+		},
+		"l_it_indefinis_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les autres étudiants"
+			],
+			"it": [
+				"gli altri studenti"
+			]
+		},
+		"l_it_indefinis_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le même livre"
+			],
+			"it": [
+				"lo stesso libro"
+			]
+		},
+		"l_it_indefinis_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la même chose"
+			],
+			"it": [
+				"la stessa cosa"
+			]
+		},
+		"l_it_indefinis_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chacun"
+			],
+			"it": [
+				"ciascuno"
+			]
+		},
+		"l_it_indefinis_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chacune"
+			],
+			"it": [
+				"ciascuna"
+			]
+		}
+	}
+}

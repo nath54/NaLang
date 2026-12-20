@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_emotions_caractere",
+	"src": "fr",
+	"dst": "it",
+	"title": "Émotions et caractère — exercices",
+	"subtopics": [
+		{
+			"id": "emotions",
+			"title": "Émotions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « heureux » ?",
+					"choices": [
+						"felice",
+						"contento",
+						"tranquillo"
+					],
+					"answer": 0,
+					"explanation": "Felice = heureux / heureuse.",
+					"id": "l_it_emotions_caractere_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "triste = ___",
+					"translation": "triste = triste",
+					"answer": [
+						"triste"
+					],
+					"explanation": "Triste = triste.",
+					"id": "l_it_emotions_caractere_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "en colère = ___",
+					"translation": "en colère = arrabbiato",
+					"answer": [
+						"arrabbiato"
+					],
+					"explanation": "Arrabbiato = en colère.",
+					"id": "l_it_emotions_caractere_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "caractere",
+			"title": "Caractère",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « gentil » ?",
+					"choices": [
+						"gentile",
+						"generoso",
+						"simpatico"
+					],
+					"answer": 0,
+					"explanation": "Gentile = gentil.",
+					"id": "l_it_emotions_caractere_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "égoïste = ___",
+					"translation": "égoïste = egoista",
+					"answer": [
+						"egoista"
+					],
+					"explanation": "Egoista = égoïste.",
+					"id": "l_it_emotions_caractere_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "têtu = ___",
+					"translation": "têtu = testardo",
+					"answer": [
+						"testardo"
+					],
+					"explanation": "Testardo = têtu.",
+					"id": "l_it_emotions_caractere_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Phrases",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je me sens fatigué » ?",
+					"choices": [
+						"mi sento stanco",
+						"sono felice",
+						"mi sembra stanco"
+					],
+					"answer": 0,
+					"explanation": "Mi sento stanco = je me sens fatigué.",
+					"id": "l_it_emotions_caractere_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il est de bonne humeur = è di buon ___",
+					"translation": "il est de bonne humeur = è di buon umore",
+					"answer": [
+						"umore"
+					],
+					"explanation": "Di buon umore = de bonne humeur.",
+					"id": "l_it_emotions_caractere_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il a un caractère ouvert = ha un carattere ___",
+					"translation": "il a un caractère ouvert = ha un carattere aperto",
+					"answer": [
+						"aperto"
+					],
+					"explanation": "Carattere aperto = caractère ouvert.",
+					"id": "l_it_emotions_caractere_s03_ex03"
+				}
+			]
+		}
+	]
+}

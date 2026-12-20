@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_cuisine_recettes",
+	"src": "fr",
+	"dst": "it",
+	"title": "La cuisine et les recettes — exercices",
+	"subtopics": [
+		{
+			"id": "ingredients",
+			"title": "Ingrédients",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la recette » ?",
+					"choices": [
+						"la ricetta",
+						"l'ingrediente",
+						"la padella"
+					],
+					"answer": 0,
+					"explanation": "La ricetta = la recette.",
+					"id": "l_it_cuisine_recettes_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le sel = il ___",
+					"translation": "le sel = il sale",
+					"answer": [
+						"sale"
+					],
+					"explanation": "Il sale = le sel.",
+					"id": "l_it_cuisine_recettes_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "l'huile d'olive = l'___ d'oliva",
+					"translation": "l'huile d'olive = l'olio d'oliva",
+					"answer": [
+						"olio"
+					],
+					"explanation": "L'olio d'oliva = l'huile d'olive.",
+					"id": "l_it_cuisine_recettes_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : le fromage",
+					"answer": [
+						"il formaggio"
+					],
+					"explanation": "Il formaggio = le fromage.",
+					"id": "l_it_cuisine_recettes_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "ustensiles",
+			"title": "Ustensiles et actions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « le four » ?",
+					"choices": [
+						"il forno",
+						"la pentola",
+						"la padella"
+					],
+					"answer": 0,
+					"explanation": "Il forno = le four.",
+					"id": "l_it_cuisine_recettes_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la casserole = la ___",
+					"translation": "la casserole = la pentola",
+					"answer": [
+						"pentola"
+					],
+					"explanation": "La pentola = la casserole.",
+					"id": "l_it_cuisine_recettes_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "mélanger = ___",
+					"translation": "mélanger = mescolare",
+					"answer": [
+						"mescolare"
+					],
+					"explanation": "Mescolare = mélanger.",
+					"id": "l_it_cuisine_recettes_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ajouter",
+					"answer": [
+						"aggiungere"
+					],
+					"explanation": "Aggiungere = ajouter.",
+					"id": "l_it_cuisine_recettes_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "pret",
+			"title": "Préparation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « comment le prépare-t-on ? » ?",
+					"choices": [
+						"come si prepara?",
+						"come si mangia?",
+						"cosa si prepara?"
+					],
+					"answer": 0,
+					"explanation": "Come si prepara? = comment le prépare-t-on ?",
+					"id": "l_it_cuisine_recettes_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "coupe les légumes = ___ le verdure",
+					"translation": "coupe les légumes = taglia le verdure",
+					"answer": [
+						"taglia"
+					],
+					"explanation": "Taglia le verdure = coupe les légumes.",
+					"id": "l_it_cuisine_recettes_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "fais bouillir l'eau = fai ___ l'acqua",
+					"translation": "fais bouillir l'eau = fai bollire l'acqua",
+					"answer": [
+						"bollire"
+					],
+					"explanation": "Fai bollire l'acqua = fais bouillir l'eau.",
+					"id": "l_it_cuisine_recettes_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : cuis au four pendant vingt minutes",
+					"answer": [
+						"cuoci in forno per venti minuti"
+					],
+					"explanation": "Cuoci in forno per venti minuti = cuisine au four pendant vingt minutes.",
+					"id": "l_it_cuisine_recettes_s03_ex04"
+				}
+			]
+		}
+	]
+}

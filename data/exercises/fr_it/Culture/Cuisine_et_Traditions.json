@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_cuisine_traditions",
+	"src": "fr",
+	"dst": "it",
+	"title": "Cuisine et traditions régionales — exercices",
+	"subtopics": [
+		{
+			"id": "plats",
+			"title": "Plats",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « les pâtes » ?",
+					"choices": [
+						"la pasta",
+						"la pizza",
+						"il risotto"
+					],
+					"answer": 0,
+					"explanation": "La pasta = les pâtes.",
+					"id": "l_it_cuisine_traditions_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le risotto = il ___",
+					"translation": "le risotto = il risotto",
+					"answer": [
+						"risotto"
+					],
+					"explanation": "Il risotto = le risotto.",
+					"id": "l_it_cuisine_traditions_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "les lasagnes = le ___",
+					"translation": "les lasagnes = le lasagne",
+					"answer": [
+						"lasagne"
+					],
+					"explanation": "Le lasagne = les lasagnes.",
+					"id": "l_it_cuisine_traditions_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "produits",
+			"title": "Produits",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « le parmesan » ?",
+					"choices": [
+						"il parmigiano",
+						"il prosciutto",
+						"il panettone"
+					],
+					"answer": 0,
+					"explanation": "Il parmigiano = le parmesan.",
+					"id": "l_it_cuisine_traditions_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la mozzarella = la ___",
+					"translation": "la mozzarella = la mozzarella",
+					"answer": [
+						"mozzarella"
+					],
+					"explanation": "La mozzarella = la mozzarella.",
+					"id": "l_it_cuisine_traditions_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le vinaigre balsamique = l'aceto ___",
+					"translation": "le vinaigre balsamique = l'aceto balsamico",
+					"answer": [
+						"balsamico"
+					],
+					"explanation": "L'aceto balsamico = le vinaigre balsamique.",
+					"id": "l_it_cuisine_traditions_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "traditions",
+			"title": "Traditions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « l'apéritif » ?",
+					"choices": [
+						"l'aperitivo",
+						"la sagra",
+						"la focaccia"
+					],
+					"answer": 0,
+					"explanation": "L'aperitivo = l'apéritif.",
+					"id": "l_it_cuisine_traditions_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la fête locale = la ___",
+					"translation": "la fête locale = la sagra",
+					"answer": [
+						"sagra"
+					],
+					"explanation": "La sagra = la fête locale.",
+					"id": "l_it_cuisine_traditions_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la cuisine maison = la cucina ___",
+					"translation": "la cuisine maison = la cucina casalinga",
+					"answer": [
+						"casalinga"
+					],
+					"explanation": "La cucina casalinga = la cuisine maison.",
+					"id": "l_it_cuisine_traditions_s03_ex03"
+				}
+			]
+		}
+	]
+}

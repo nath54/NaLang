@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_recit_passe",
+	"src": "fr",
+	"dst": "it",
+	"title": "Raconter au passé — exercices",
+	"subtopics": [
+		{
+			"id": "temps",
+			"title": "Indicateurs de temps",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « dimanche dernier » ?",
+					"choices": [
+						"domenica scorsa",
+						"la settimana scorsa",
+						"l'anno scorso"
+					],
+					"answer": 0,
+					"explanation": "Domenica scorsa = dimanche dernier.",
+					"id": "l_it_recit_passe_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "l'année dernière = l'anno ___",
+					"translation": "l'année dernière = l'anno scorso",
+					"answer": [
+						"scorso"
+					],
+					"explanation": "L'anno scorso = l'année dernière.",
+					"id": "l_it_recit_passe_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il y a deux ans = due anni ___",
+					"translation": "il y a deux ans = due anni fa",
+					"answer": [
+						"fa"
+					],
+					"explanation": "Due anni fa = il y a deux ans.",
+					"id": "l_it_recit_passe_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : tout à coup",
+					"answer": [
+						"all'improvviso"
+					],
+					"explanation": "All'improvviso = tout à coup.",
+					"id": "l_it_recit_passe_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "recit",
+			"title": "Récit",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase signifie « le train était déjà parti » ?",
+					"choices": [
+						"il treno era già partito",
+						"il treno è già partito",
+						"il treno era già partiva"
+					],
+					"answer": 0,
+					"explanation": "Plus-que-parfait : era già partito.",
+					"id": "l_it_recit_passe_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "pendant que j'attendais = mentre ___",
+					"translation": "pendant que j'attendais = mentre aspettavo",
+					"answer": [
+						"aspettavo"
+					],
+					"explanation": "Mentre aspettavo = pendant que j'attendais.",
+					"id": "l_it_recit_passe_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'ai acheté un café = ___ comprato un caffè",
+					"translation": "j'ai acheté un café = ho comprato un caffè",
+					"answer": [
+						"ho"
+					],
+					"explanation": "Passé composé : ho comprato.",
+					"id": "l_it_recit_passe_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : dimanche dernier, je suis allé à Florence",
+					"answer": [
+						"domenica scorsa sono andato a firenze"
+					],
+					"explanation": "Domenica scorsa sono andato a Firenze.",
+					"id": "l_it_recit_passe_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "autres",
+			"title": "Autres expressions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « pas encore » ?",
+					"choices": [
+						"non ancora",
+						"già",
+						"più tardi"
+					],
+					"answer": 0,
+					"explanation": "Non ancora = pas encore.",
+					"id": "l_it_recit_passe_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "déjà = ___",
+					"translation": "déjà = già",
+					"answer": [
+						"già"
+					],
+					"explanation": "Già = déjà.",
+					"id": "l_it_recit_passe_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "quand je suis arrivé = ___ sono arrivato",
+					"translation": "quand je suis arrivé = quando sono arrivato",
+					"answer": [
+						"quando"
+					],
+					"explanation": "Quando sono arrivato = quand je suis arrivé.",
+					"id": "l_it_recit_passe_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : pendant ce temps",
+					"answer": [
+						"nel frattempo"
+					],
+					"explanation": "Nel frattempo = pendant ce temps.",
+					"id": "l_it_recit_passe_s03_ex04"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_pronoms_imperatif_infinitif",
+	"src": "fr",
+	"dst": "it",
+	"title": "Ordre des pronoms avec impératif et infinitif — exercices",
+	"subtopics": [
+		{
+			"id": "imperatif",
+			"title": "Impératif affirmatif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « aide-moi ! » ?",
+					"choices": [
+						"aiutami!",
+						"mi aiuta!",
+						"aiuta me!"
+					],
+					"answer": 0,
+					"explanation": "Aiutami! = aide-moi !",
+					"id": "l_it_pronoms_imperatif_infinitif_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "dis-moi ! = ___!",
+					"translation": "dis-moi ! = dimmi!",
+					"answer": [
+						"dimmi"
+					],
+					"explanation": "Dimmi! = dis-moi !",
+					"id": "l_it_pronoms_imperatif_infinitif_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "donne-le-moi ! = ___!",
+					"translation": "donne-le-moi ! = dammelo!",
+					"answer": [
+						"dammelo"
+					],
+					"explanation": "Dammelo! = donne-le-moi !",
+					"id": "l_it_pronoms_imperatif_infinitif_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Impératif négatif",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « ne le dis pas ! » (tu) ?",
+					"choices": [
+						"non dirlo!",
+						"non lo dire!",
+						"non dirlo tu!"
+					],
+					"answer": 0,
+					"explanation": "Non dirlo! = ne le dis pas !",
+					"id": "l_it_pronoms_imperatif_infinitif_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ne me le dis pas ! = non ___!",
+					"translation": "ne me le dis pas ! = non dirmelo!",
+					"answer": [
+						"dirmelo"
+					],
+					"explanation": "Non dirmelo! = ne me le dis pas !",
+					"id": "l_it_pronoms_imperatif_infinitif_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ne le fais pas ! = non ___!",
+					"translation": "ne le fais pas ! = non farlo!",
+					"answer": [
+						"farlo"
+					],
+					"explanation": "Non farlo! = ne le fais pas !",
+					"id": "l_it_pronoms_imperatif_infinitif_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "infinitif",
+			"title": "Infinitif et modaux",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je veux te voir » ?",
+					"choices": [
+						"voglio vederti",
+						"voglio vedere te",
+						"ti voglio vedere"
+					],
+					"answer": 0,
+					"explanation": "Voglio vederti = je veux te voir (pronom attaché à l'infinitif).",
+					"id": "l_it_pronoms_imperatif_infinitif_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je peux t'aider = posso ___",
+					"translation": "je peux t'aider = posso aiutarti",
+					"answer": [
+						"aiutarti"
+					],
+					"explanation": "Posso aiutarti = je peux t'aider.",
+					"id": "l_it_pronoms_imperatif_infinitif_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je dois te le dire = devo ___",
+					"translation": "je dois te le dire = devo dirtelo",
+					"answer": [
+						"dirtelo"
+					],
+					"explanation": "Devo dirtelo = je dois te le dire.",
+					"id": "l_it_pronoms_imperatif_infinitif_s03_ex03"
+				}
+			]
+		}
+	]
+}

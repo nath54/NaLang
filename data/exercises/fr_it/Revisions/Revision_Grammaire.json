@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_revision_grammaire",
+	"src": "fr",
+	"dst": "it",
+	"title": "Révision — grammaire avancée — exercices",
+	"subtopics": [
+		{
+			"id": "comparaison",
+			"title": "Comparaison et adverbes",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « plus grand que » ?",
+					"choices": [
+						"più grande di",
+						"più grande che",
+						"grande più di"
+					],
+					"answer": 0,
+					"explanation": "Plus grand que = più grande di.",
+					"id": "l_it_revision_grammaire_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le meilleur = il ___",
+					"translation": "le meilleur = il migliore",
+					"answer": [
+						"migliore"
+					],
+					"explanation": "Il migliore = le meilleur.",
+					"id": "l_it_revision_grammaire_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "lentement = ___",
+					"translation": "lentement = lentamente",
+					"answer": [
+						"lentamente"
+					],
+					"explanation": "Lenta + -mente = lentamente.",
+					"id": "l_it_revision_grammaire_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Négation et hypothèse",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je ne sais pas » ?",
+					"choices": [
+						"non lo so",
+						"non so lo",
+						"lo non so"
+					],
+					"answer": 0,
+					"explanation": "Non lo so = je ne sais pas.",
+					"id": "l_it_revision_grammaire_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il m'a dit de venir = mi ha detto di ___",
+					"translation": "il m'a dit de venir = mi ha detto di venire",
+					"answer": [
+						"venire"
+					],
+					"explanation": "Di venire = de venir.",
+					"id": "l_it_revision_grammaire_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "si j'avais étudié, j'aurais réussi = se avessi studiato, avrei ___ l'esame",
+					"translation": "si j'avais étudié, j'aurais réussi = se avessi studiato, avrei superato l'esame",
+					"answer": [
+						"superato"
+					],
+					"explanation": "Avrei superato = j'aurais réussi.",
+					"id": "l_it_revision_grammaire_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "indefinis",
+			"title": "Possessifs, indéfinis et prépositions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « mon livre » ?",
+					"choices": [
+						"il mio libro",
+						"mio libro",
+						"il me libro"
+					],
+					"answer": 0,
+					"explanation": "Il mio libro = mon livre.",
+					"id": "l_it_revision_grammaire_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "chaque jour = ogni ___",
+					"translation": "chaque jour = ogni giorno",
+					"answer": [
+						"giorno"
+					],
+					"explanation": "Ogni giorno = chaque jour.",
+					"id": "l_it_revision_grammaire_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il faut étudier = ___ studiare",
+					"translation": "il faut étudier = bisogna studiare",
+					"answer": [
+						"bisogna"
+					],
+					"explanation": "Bisogna studiare = il faut étudier.",
+					"id": "l_it_revision_grammaire_s03_ex03"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,302 @@
+{
+	"schema": 2,
+	"id": "l_it_regions_italiennes",
+	"name": {
+		"fr": "Les régions italiennes",
+		"it": "Le regioni italiane"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_regions_italiennes",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_regions_italiennes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Lombardie"
+			],
+			"it": [
+				"la Lombardia"
+			]
+		},
+		"l_it_regions_italiennes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le Latium"
+			],
+			"it": [
+				"il Lazio"
+			]
+		},
+		"l_it_regions_italiennes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Toscane"
+			],
+			"it": [
+				"la Toscana"
+			]
+		},
+		"l_it_regions_italiennes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Campanie"
+			],
+			"it": [
+				"la Campania"
+			]
+		},
+		"l_it_regions_italiennes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Sicile"
+			],
+			"it": [
+				"la Sicilia"
+			]
+		},
+		"l_it_regions_italiennes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Sardaigne"
+			],
+			"it": [
+				"la Sardegna"
+			]
+		},
+		"l_it_regions_italiennes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Vénétie"
+			],
+			"it": [
+				"il Veneto"
+			]
+		},
+		"l_it_regions_italiennes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le Piémont"
+			],
+			"it": [
+				"il Piemonte"
+			]
+		},
+		"l_it_regions_italiennes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'Émilie-Romagne"
+			],
+			"it": [
+				"l'Emilia-Romagna"
+			]
+		},
+		"l_it_regions_italiennes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les Pouilles"
+			],
+			"it": [
+				"la Puglia"
+			]
+		},
+		"l_it_regions_italiennes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Calabre"
+			],
+			"it": [
+				"la Calabria"
+			]
+		},
+		"l_it_regions_italiennes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Ligurie"
+			],
+			"it": [
+				"la Liguria"
+			]
+		},
+		"l_it_regions_italiennes_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'Ombrie"
+			],
+			"it": [
+				"l'Umbria"
+			]
+		},
+		"l_it_regions_italiennes_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les Marches"
+			],
+			"it": [
+				"le Marche"
+			]
+		},
+		"l_it_regions_italiennes_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les Abruzzes"
+			],
+			"it": [
+				"l'Abruzzo"
+			]
+		},
+		"l_it_regions_italiennes_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le Trentin-Haut-Adige"
+			],
+			"it": [
+				"il Trentino-Alto Adige"
+			]
+		},
+		"l_it_regions_italiennes_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le Frioul-Vénétie Julienne"
+			],
+			"it": [
+				"il Friuli-Venezia Giulia"
+			]
+		},
+		"l_it_regions_italiennes_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Vallée d'Aoste"
+			],
+			"it": [
+				"la Valle d'Aosta"
+			]
+		},
+		"l_it_regions_italiennes_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le Molise"
+			],
+			"it": [
+				"il Molise"
+			]
+		},
+		"l_it_regions_italiennes_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la Basilicate"
+			],
+			"it": [
+				"la Basilicata"
+			]
+		},
+		"l_it_regions_italiennes_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chef-lieu de la Toscane"
+			],
+			"it": [
+				"Firenze"
+			]
+		},
+		"l_it_regions_italiennes_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chef-lieu de la Lombardie"
+			],
+			"it": [
+				"Milano"
+			]
+		},
+		"l_it_regions_italiennes_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chef-lieu de la Campanie"
+			],
+			"it": [
+				"Napoli"
+			]
+		},
+		"l_it_regions_italiennes_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chef-lieu de la Sicile"
+			],
+			"it": [
+				"Palermo"
+			]
+		},
+		"l_it_regions_italiennes_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chef-lieu de la Vénétie"
+			],
+			"it": [
+				"Venezia"
+			]
+		},
+		"l_it_regions_italiennes_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le chef-lieu"
+			],
+			"it": [
+				"il capoluogo"
+			]
+		}
+	}
+}

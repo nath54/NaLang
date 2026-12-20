@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_animaux",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les animaux — exercices",
+	"subtopics": [
+		{
+			"id": "domestiques",
+			"title": "Animaux domestiques",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « le chien » ?",
+					"choices": [
+						"il cane",
+						"il gatto",
+						"il cavallo"
+					],
+					"answer": 0,
+					"explanation": "Il cane = le chien.",
+					"id": "l_it_animaux_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le chat = il ___",
+					"translation": "le chat = il gatto",
+					"answer": [
+						"gatto"
+					],
+					"explanation": "Il gatto = le chat.",
+					"id": "l_it_animaux_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la vache = la ___",
+					"translation": "la vache = la mucca",
+					"answer": [
+						"mucca"
+					],
+					"explanation": "La mucca = la vache.",
+					"id": "l_it_animaux_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "sauvages",
+			"title": "Animaux sauvages",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « le lion » ?",
+					"choices": [
+						"il leone",
+						"la tigre",
+						"l'orso"
+					],
+					"answer": 0,
+					"explanation": "Il leone = le lion.",
+					"id": "l_it_animaux_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "l'éléphant = l'___",
+					"translation": "l'éléphant = l'elefante",
+					"answer": [
+						"elefante"
+					],
+					"explanation": "L'elefante = l'éléphant.",
+					"id": "l_it_animaux_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le papillon = la ___",
+					"translation": "le papillon = la farfalla",
+					"answer": [
+						"farfalla"
+					],
+					"explanation": "La farfalla = le papillon.",
+					"id": "l_it_animaux_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Phrases",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « j'ai un chien » ?",
+					"choices": [
+						"ho un cane",
+						"sono un cane",
+						"ho il cane"
+					],
+					"answer": 0,
+					"explanation": "Ho un cane = j'ai un chien.",
+					"id": "l_it_animaux_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le chat dort = il gatto ___",
+					"translation": "le chat dort = il gatto dorme",
+					"answer": [
+						"dorme"
+					],
+					"explanation": "Il gatto dorme = le chat dort.",
+					"id": "l_it_animaux_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "faire du cheval = andare a ___",
+					"translation": "faire du cheval = andare a cavallo",
+					"answer": [
+						"cavallo"
+					],
+					"explanation": "Andare a cavallo = faire du cheval.",
+					"id": "l_it_animaux_s03_ex03"
+				}
+			]
+		}
+	]
+}

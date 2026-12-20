@@ -1,0 +1,445 @@
+{
+	"schema": 2,
+	"id": "l_it_medias_environnement",
+	"name": {
+		"fr": "Médias, technologie et environnement",
+		"it": "Media, tecnologia e ambiente"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_medias_environnement",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_medias_environnement_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la télévision"
+			],
+			"it": [
+				"la televisione"
+			]
+		},
+		"l_it_medias_environnement_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le journal"
+			],
+			"it": [
+				"il giornale"
+			]
+		},
+		"l_it_medias_environnement_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le magazine"
+			],
+			"it": [
+				"la rivista"
+			]
+		},
+		"l_it_medias_environnement_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"internet"
+			],
+			"it": [
+				"internet"
+			]
+		},
+		"l_it_medias_environnement_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le site web"
+			],
+			"it": [
+				"il sito"
+			]
+		},
+		"l_it_medias_environnement_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le smartphone"
+			],
+			"it": [
+				"lo smartphone"
+			]
+		},
+		"l_it_medias_environnement_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'ordinateur"
+			],
+			"it": [
+				"il computer"
+			]
+		},
+		"l_it_medias_environnement_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'écran"
+			],
+			"it": [
+				"lo schermo"
+			]
+		},
+		"l_it_medias_environnement_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le clavier"
+			],
+			"it": [
+				"la tastiera"
+			]
+		},
+		"l_it_medias_environnement_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'application"
+			],
+			"it": [
+				"l'applicazione"
+			]
+		},
+		"l_it_medias_environnement_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le message"
+			],
+			"it": [
+				"il messaggio"
+			]
+		},
+		"l_it_medias_environnement_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'e-mail"
+			],
+			"it": [
+				"l'email"
+			]
+		},
+		"l_it_medias_environnement_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le mot de passe"
+			],
+			"it": [
+				"la password"
+			]
+		},
+		"l_it_medias_environnement_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le profil"
+			],
+			"it": [
+				"il profilo"
+			]
+		},
+		"l_it_medias_environnement_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la publicité"
+			],
+			"it": [
+				"la pubblicità"
+			]
+		},
+		"l_it_medias_environnement_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la photo"
+			],
+			"it": [
+				"la foto"
+			]
+		},
+		"l_it_medias_environnement_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le podcast"
+			],
+			"it": [
+				"il podcast"
+			]
+		},
+		"l_it_medias_environnement_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'intelligence artificielle"
+			],
+			"it": [
+				"l'intelligenza artificiale"
+			]
+		},
+		"l_it_medias_environnement_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'environnement"
+			],
+			"it": [
+				"l'ambiente"
+			]
+		},
+		"l_it_medias_environnement_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la nature"
+			],
+			"it": [
+				"la natura"
+			]
+		},
+		"l_it_medias_environnement_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le climat"
+			],
+			"it": [
+				"il clima"
+			]
+		},
+		"l_it_medias_environnement_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la pollution"
+			],
+			"it": [
+				"l'inquinamento"
+			]
+		},
+		"l_it_medias_environnement_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les déchets"
+			],
+			"it": [
+				"i rifiuti"
+			]
+		},
+		"l_it_medias_environnement_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le recyclage"
+			],
+			"it": [
+				"il riciclaggio"
+			]
+		},
+		"l_it_medias_environnement_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'énergie"
+			],
+			"it": [
+				"l'energia"
+			]
+		},
+		"l_it_medias_environnement_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'eau"
+			],
+			"it": [
+				"l'acqua"
+			]
+		},
+		"l_it_medias_environnement_27": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'air"
+			],
+			"it": [
+				"l'aria"
+			]
+		},
+		"l_it_medias_environnement_28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'arbre"
+			],
+			"it": [
+				"l'albero"
+			]
+		},
+		"l_it_medias_environnement_29": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la forêt"
+			],
+			"it": [
+				"la foresta"
+			]
+		},
+		"l_it_medias_environnement_30": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le changement climatique"
+			],
+			"it": [
+				"il cambiamento climatico"
+			]
+		},
+		"l_it_medias_environnement_31": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"protéger"
+			],
+			"it": [
+				"proteggere"
+			]
+		},
+		"l_it_medias_environnement_32": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"recycler"
+			],
+			"it": [
+				"riciclare"
+			]
+		},
+		"l_it_medias_environnement_33": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"polluer"
+			],
+			"it": [
+				"inquinare"
+			]
+		},
+		"l_it_medias_environnement_34": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le tri sélectif"
+			],
+			"it": [
+				"la raccolta differenziata"
+			]
+		},
+		"l_it_medias_environnement_35": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je regarde une vidéo"
+			],
+			"it": [
+				"guardo un video"
+			]
+		},
+		"l_it_medias_environnement_36": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je dois recharger le téléphone"
+			],
+			"it": [
+				"devo ricaricare il telefono"
+			]
+		},
+		"l_it_medias_environnement_37": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous devons protéger l'environnement"
+			],
+			"it": [
+				"dobbiamo proteggere l'ambiente"
+			]
+		},
+		"l_it_medias_environnement_38": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je fais le tri sélectif"
+			],
+			"it": [
+				"faccio la raccolta differenziata"
+			]
+		},
+		"l_it_medias_environnement_39": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'utilise l'intelligence artificielle"
+			],
+			"it": [
+				"uso l'intelligenza artificiale"
+			]
+		}
+	}
+}

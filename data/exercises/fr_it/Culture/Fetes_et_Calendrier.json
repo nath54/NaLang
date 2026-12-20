@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_fetes_calendrier",
+	"src": "fr",
+	"dst": "it",
+	"title": "Fêtes et calendrier culturel — exercices",
+	"subtopics": [
+		{
+			"id": "fetes",
+			"title": "Fêtes et dates",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « Noël » ?",
+					"choices": [
+						"Natale",
+						"Pasqua",
+						"Carnevale"
+					],
+					"answer": 0,
+					"explanation": "Natale = Noël.",
+					"id": "l_it_fetes_calendrier_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Pâques = ___",
+					"translation": "Pâques = Pasqua",
+					"answer": [
+						"Pasqua"
+					],
+					"explanation": "Pasqua = Pâques.",
+					"id": "l_it_fetes_calendrier_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le Nouvel An = ___",
+					"translation": "le Nouvel An = Capodanno",
+					"answer": [
+						"Capodanno"
+					],
+					"explanation": "Capodanno = le Nouvel An.",
+					"id": "l_it_fetes_calendrier_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "traditions",
+			"title": "Traditions et symboles",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la crèche » ?",
+					"choices": [
+						"il presepe",
+						"la colomba",
+						"il pandoro"
+					],
+					"answer": 0,
+					"explanation": "Il presepe = la crèche.",
+					"id": "l_it_fetes_calendrier_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "les œufs de Pâques = le uova di ___",
+					"translation": "les œufs de Pâques = le uova di Pasqua",
+					"answer": [
+						"Pasqua"
+					],
+					"explanation": "Le uova di Pasqua = les œufs de Pâques.",
+					"id": "l_it_fetes_calendrier_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "les feux d'artifice = i fuochi d'___",
+					"translation": "les feux d'artifice = i fuochi d'artificio",
+					"answer": [
+						"artificio"
+					],
+					"explanation": "I fuochi d'artificio = les feux d'artifice.",
+					"id": "l_it_fetes_calendrier_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Phrases",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « joyeux Noël ! » ?",
+					"choices": [
+						"buon Natale!",
+						"buona Pasqua!",
+						"buon anno!"
+					],
+					"answer": 0,
+					"explanation": "Buon Natale! = Joyeux Noël !",
+					"id": "l_it_fetes_calendrier_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "bonne année ! = buon ___!",
+					"translation": "bonne année ! = buon anno!",
+					"answer": [
+						"anno"
+					],
+					"explanation": "Buon anno! = Bonne année !",
+					"id": "l_it_fetes_calendrier_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "meilleurs vœux ! = ___!",
+					"translation": "meilleurs vœux ! = auguri!",
+					"answer": [
+						"auguri"
+					],
+					"explanation": "Auguri! = Meilleurs vœux !",
+					"id": "l_it_fetes_calendrier_s03_ex03"
+				}
+			]
+		}
+	]
+}

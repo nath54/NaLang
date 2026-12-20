@@ -1,0 +1,291 @@
+{
+	"schema": 2,
+	"id": "l_it_animaux",
+	"name": {
+		"fr": "Les animaux",
+		"it": "Gli animali"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_animaux",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_animaux_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le chien"
+			],
+			"it": [
+				"il cane"
+			]
+		},
+		"l_it_animaux_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le chat"
+			],
+			"it": [
+				"il gatto"
+			]
+		},
+		"l_it_animaux_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le cheval"
+			],
+			"it": [
+				"il cavallo"
+			]
+		},
+		"l_it_animaux_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la vache"
+			],
+			"it": [
+				"la mucca"
+			]
+		},
+		"l_it_animaux_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le mouton"
+			],
+			"it": [
+				"la pecora"
+			]
+		},
+		"l_it_animaux_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le cochon"
+			],
+			"it": [
+				"il maiale"
+			]
+		},
+		"l_it_animaux_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le poulet"
+			],
+			"it": [
+				"il pollo"
+			]
+		},
+		"l_it_animaux_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'oiseau"
+			],
+			"it": [
+				"l'uccello"
+			]
+		},
+		"l_it_animaux_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le poisson"
+			],
+			"it": [
+				"il pesce"
+			]
+		},
+		"l_it_animaux_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le lapin"
+			],
+			"it": [
+				"il coniglio"
+			]
+		},
+		"l_it_animaux_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la souris"
+			],
+			"it": [
+				"il topo"
+			]
+		},
+		"l_it_animaux_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le lion"
+			],
+			"it": [
+				"il leone"
+			]
+		},
+		"l_it_animaux_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le tigre"
+			],
+			"it": [
+				"la tigre"
+			]
+		},
+		"l_it_animaux_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'éléphant"
+			],
+			"it": [
+				"l'elefante"
+			]
+		},
+		"l_it_animaux_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'ours"
+			],
+			"it": [
+				"l'orso"
+			]
+		},
+		"l_it_animaux_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le loup"
+			],
+			"it": [
+				"il lupo"
+			]
+		},
+		"l_it_animaux_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le serpent"
+			],
+			"it": [
+				"il serpente"
+			]
+		},
+		"l_it_animaux_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'insecte"
+			],
+			"it": [
+				"l'insetto"
+			]
+		},
+		"l_it_animaux_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'abeille"
+			],
+			"it": [
+				"l'ape"
+			]
+		},
+		"l_it_animaux_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le papillon"
+			],
+			"it": [
+				"la farfalla"
+			]
+		},
+		"l_it_animaux_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai un chien"
+			],
+			"it": [
+				"ho un cane"
+			]
+		},
+		"l_it_animaux_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le chat dort"
+			],
+			"it": [
+				"il gatto dorme"
+			]
+		},
+		"l_it_animaux_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"faire du cheval"
+			],
+			"it": [
+				"andare a cavallo"
+			]
+		},
+		"l_it_animaux_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la ferme"
+			],
+			"it": [
+				"la fattoria"
+			]
+		},
+		"l_it_animaux_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le zoo"
+			],
+			"it": [
+				"lo zoo"
+			]
+		}
+	}
+}

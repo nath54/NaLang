@@ -11,14 +11,14 @@ per-word progress tracking.
 
 - **Structured courses** — grammar, conjugation, vocabulary, culture, and pronunciation
   lessons stored as BBCode documents and organized into curricula and units.
-- **Complete learning paths** — `fr→de`, `en→fr`, `fr→es`, `fr→en`, `fr→kr`, `fr→cn`, and
-  `fr→jp` are complete with curricula, exercises, and handcrafted lesson sheets.
+- **Complete learning paths** — `fr→de`, `en→fr`, `fr→es`, `fr→en`, `fr→kr`, `fr→cn`,
+  `fr→jp`, and `fr→it` are complete with curricula, exercises, and handcrafted lesson sheets.
 - **In-progress `de→fr` path** — 42 handcrafted lessons across 7 units so far (beginner,
   grammar, verbs/tenses, pronouns/comparisons, everyday life, advanced grammar, compound
   tenses/reported speech).
-- **In-progress `fr→it` path** — 48 handcrafted lessons across 8 units so far (beginner,
-  grammar basics, pronouns/complements, tenses, modes/forms, advanced grammar, everyday
-  life, and pronunciation/culture).
+- **Enriched `fr→it` path** — 84 handcrafted lessons across 14 units plus 6 bilingual
+  dialogues, covering foundations, advanced grammar, thematic vocabulary, culture, and
+  revision.
 - **Lesson practice** — exercises after each lesson, optional quick quiz, and lesson-sheet
   validation whose mastered words feed vocabulary statistics.
 - **Vocabulary sheets** — built-in sheets, frequency-ranked dictionary sheets, and custom
@@ -60,7 +60,7 @@ Korean, and Italian.
 | `fr→cn` | 67 | 8 | Complete |
 | `fr→jp` | 69 | 8 | Complete |
 | `de→fr` | 42 | 7 | In progress |
-| `fr→it` | 48 | 8 | In progress |
+| `fr→it` | 84 | 14 | Complete |
 
 Every listed lesson currently has a course text, an exercise bank, and a handcrafted lesson
 sheet. `de→fr` will continue to expand in later content packs. See

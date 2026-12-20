@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_etudes_formalites",
+	"src": "fr",
+	"dst": "it",
+	"title": "Études supérieures et formalités administratives — exercices",
+	"subtopics": [
+		{
+			"id": "universite",
+			"title": "L'université",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « l'inscription » ?",
+					"choices": [
+						"l'iscrizione",
+						"la tesi",
+						"la segreteria"
+					],
+					"answer": 0,
+					"explanation": "L'iscrizione = l'inscription.",
+					"id": "l_it_etudes_formalites_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le secrétariat = la ___",
+					"translation": "le secrétariat = la segreteria",
+					"answer": [
+						"segreteria"
+					],
+					"explanation": "La segreteria = le secrétariat.",
+					"id": "l_it_etudes_formalites_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la thèse = la ___",
+					"translation": "la thèse = la tesi",
+					"answer": [
+						"tesi"
+					],
+					"explanation": "La tesi = la thèse.",
+					"id": "l_it_etudes_formalites_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "documents",
+			"title": "Documents et démarches",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « le code fiscal » ?",
+					"choices": [
+						"il codice fiscale",
+						"il certificato",
+						"il modulo"
+					],
+					"answer": 0,
+					"explanation": "Il codice fiscale = le code fiscal.",
+					"id": "l_it_etudes_formalites_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le formulaire = il ___",
+					"translation": "le formulaire = il modulo",
+					"answer": [
+						"modulo"
+					],
+					"explanation": "Il modulo = le formulaire.",
+					"id": "l_it_etudes_formalites_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la carte d'identité = la ___ d'identità",
+					"translation": "la carte d'identité = la carta d'identità",
+					"answer": [
+						"carta"
+					],
+					"explanation": "La carta d'identità = la carte d'identité.",
+					"id": "l_it_etudes_formalites_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Phrases",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « remplissez le formulaire » ?",
+					"choices": [
+						"compili il modulo",
+						"firmi il modulo",
+						"compra il modulo"
+					],
+					"answer": 0,
+					"explanation": "Compili il modulo = remplissez le formulaire.",
+					"id": "l_it_etudes_formalites_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "signez ici = ___ qui",
+					"translation": "signez ici = firmi qui",
+					"answer": [
+						"firmi"
+					],
+					"explanation": "Firmi qui = signez ici.",
+					"id": "l_it_etudes_formalites_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'ai besoin du code fiscal = ho bisogno ___ codice fiscale",
+					"translation": "j'ai besoin du code fiscal = ho bisogno del codice fiscale",
+					"answer": [
+						"del"
+					],
+					"explanation": "Ho bisogno del codice fiscale.",
+					"id": "l_it_etudes_formalites_s03_ex03"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,291 @@
+{
+	"schema": 2,
+	"id": "l_it_etudes_formalites",
+	"name": {
+		"fr": "Études supérieures et formalités administratives",
+		"it": "Studi universitari e pratiche amministrative"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_etudes_formalites",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_etudes_formalites_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'inscription"
+			],
+			"it": [
+				"l'iscrizione"
+			]
+		},
+		"l_it_etudes_formalites_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le cursus universitaire"
+			],
+			"it": [
+				"il corso di laurea"
+			]
+		},
+		"l_it_etudes_formalites_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le secrétariat"
+			],
+			"it": [
+				"la segreteria"
+			]
+		},
+		"l_it_etudes_formalites_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la thèse"
+			],
+			"it": [
+				"la tesi"
+			]
+		},
+		"l_it_etudes_formalites_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le master"
+			],
+			"it": [
+				"il master"
+			]
+		},
+		"l_it_etudes_formalites_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le doctorat"
+			],
+			"it": [
+				"il dottorato"
+			]
+		},
+		"l_it_etudes_formalites_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le document"
+			],
+			"it": [
+				"il documento"
+			]
+		},
+		"l_it_etudes_formalites_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la carte d'identité"
+			],
+			"it": [
+				"la carta d'identità"
+			]
+		},
+		"l_it_etudes_formalites_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le permis de séjour"
+			],
+			"it": [
+				"il permesso di soggiorno"
+			]
+		},
+		"l_it_etudes_formalites_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le code fiscal"
+			],
+			"it": [
+				"il codice fiscale"
+			]
+		},
+		"l_it_etudes_formalites_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le certificat"
+			],
+			"it": [
+				"il certificato"
+			]
+		},
+		"l_it_etudes_formalites_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le formulaire"
+			],
+			"it": [
+				"il modulo"
+			]
+		},
+		"l_it_etudes_formalites_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la signature"
+			],
+			"it": [
+				"la firma"
+			]
+		},
+		"l_it_etudes_formalites_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le guichet"
+			],
+			"it": [
+				"lo sportello"
+			]
+		},
+		"l_it_etudes_formalites_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'état civil / la mairie"
+			],
+			"it": [
+				"l'anagrafe"
+			]
+		},
+		"l_it_etudes_formalites_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le compte bancaire"
+			],
+			"it": [
+				"il conto corrente"
+			]
+		},
+		"l_it_etudes_formalites_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le bureau de poste"
+			],
+			"it": [
+				"l'ufficio postale"
+			]
+		},
+		"l_it_etudes_formalites_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la banque"
+			],
+			"it": [
+				"la banca"
+			]
+		},
+		"l_it_etudes_formalites_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je dois faire mon inscription à l'université"
+			],
+			"it": [
+				"devo fare l'iscrizione all'università"
+			]
+		},
+		"l_it_etudes_formalites_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai besoin du code fiscal"
+			],
+			"it": [
+				"ho bisogno del codice fiscale"
+			]
+		},
+		"l_it_etudes_formalites_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je dois ouvrir un compte en banque"
+			],
+			"it": [
+				"devo aprire un conto in banca"
+			]
+		},
+		"l_it_etudes_formalites_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai pris un rendez-vous à la mairie"
+			],
+			"it": [
+				"ho preso un appuntamento in comune"
+			]
+		},
+		"l_it_etudes_formalites_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"remplissez le formulaire"
+			],
+			"it": [
+				"compili il modulo"
+			]
+		},
+		"l_it_etudes_formalites_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"signez ici"
+			],
+			"it": [
+				"firmi qui"
+			]
+		},
+		"l_it_etudes_formalites_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quels documents faut-il ?"
+			],
+			"it": [
+				"quali documenti servono?"
+			]
+		}
+	}
+}

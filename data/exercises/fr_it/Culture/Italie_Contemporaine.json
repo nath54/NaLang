@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_italie_contemporaine",
+	"src": "fr",
+	"dst": "it",
+	"title": "L'Italie contemporaine — exercices",
+	"subtopics": [
+		{
+			"id": "institutions",
+			"title": "Institutions et symboles",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la République » ?",
+					"choices": [
+						"la Repubblica",
+						"la monarchia",
+						"la città"
+					],
+					"answer": 0,
+					"explanation": "La Repubblica = la République.",
+					"id": "l_it_italie_contemporaine_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le Parlement = il ___",
+					"translation": "le Parlement = il Parlamento",
+					"answer": [
+						"Parlamento"
+					],
+					"explanation": "Il Parlamento = le Parlement.",
+					"id": "l_it_italie_contemporaine_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "l'euro = l'___",
+					"translation": "l'euro = l'euro",
+					"answer": [
+						"euro"
+					],
+					"explanation": "L'euro = l'euro.",
+					"id": "l_it_italie_contemporaine_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "societe",
+			"title": "Société",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « les habitants » ?",
+					"choices": [
+						"gli abitanti",
+						"i giovani",
+						"i trasporti"
+					],
+					"answer": 0,
+					"explanation": "Gli abitanti = les habitants.",
+					"id": "l_it_italie_contemporaine_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la population = la ___",
+					"translation": "la population = la popolazione",
+					"answer": [
+						"popolazione"
+					],
+					"explanation": "La popolazione = la population.",
+					"id": "l_it_italie_contemporaine_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "les personnes âgées = gli ___",
+					"translation": "les personnes âgées = gli anziani",
+					"answer": [
+						"anziani"
+					],
+					"explanation": "Gli anziani = les personnes âgées.",
+					"id": "l_it_italie_contemporaine_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "economie",
+			"title": "Économie",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « le tourisme » ?",
+					"choices": [
+						"il turismo",
+						"l'industria",
+						"l'agricoltura"
+					],
+					"answer": 0,
+					"explanation": "Il turismo = le tourisme.",
+					"id": "l_it_italie_contemporaine_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la mode = la ___",
+					"translation": "la mode = la moda",
+					"answer": [
+						"moda"
+					],
+					"explanation": "La moda = la mode.",
+					"id": "l_it_italie_contemporaine_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le design = il ___",
+					"translation": "le design = il design",
+					"answer": [
+						"design"
+					],
+					"explanation": "Il design = le design.",
+					"id": "l_it_italie_contemporaine_s03_ex03"
+				}
+			]
+		}
+	]
+}

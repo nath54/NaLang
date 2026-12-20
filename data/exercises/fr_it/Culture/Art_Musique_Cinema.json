@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_art_musique_cinema",
+	"src": "fr",
+	"dst": "it",
+	"title": "Art, musique et cinéma — exercices",
+	"subtopics": [
+		{
+			"id": "art",
+			"title": "Art",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « le tableau » ?",
+					"choices": [
+						"il quadro",
+						"il pittore",
+						"l'affresco"
+					],
+					"answer": 0,
+					"explanation": "Il quadro = le tableau.",
+					"id": "l_it_art_musique_cinema_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la Renaissance = il ___",
+					"translation": "la Renaissance = il Rinascimento",
+					"answer": [
+						"Rinascimento"
+					],
+					"explanation": "Il Rinascimento = la Renaissance.",
+					"id": "l_it_art_musique_cinema_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la fresque = l'___",
+					"translation": "la fresque = l'affresco",
+					"answer": [
+						"affresco"
+					],
+					"explanation": "L'affresco = la fresque.",
+					"id": "l_it_art_musique_cinema_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "musique",
+			"title": "Musique",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « l'opéra lyrique » ?",
+					"choices": [
+						"l'opera lirica",
+						"la canzone",
+						"il concerto"
+					],
+					"answer": 0,
+					"explanation": "L'opera lirica = l'opéra lyrique.",
+					"id": "l_it_art_musique_cinema_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le compositeur = il ___",
+					"translation": "le compositeur = il compositore",
+					"answer": [
+						"compositore"
+					],
+					"explanation": "Il compositore = le compositeur.",
+					"id": "l_it_art_musique_cinema_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "l'orchestre = l'___",
+					"translation": "l'orchestre = l'orchestra",
+					"answer": [
+						"orchestra"
+					],
+					"explanation": "L'orchestra = l'orchestre.",
+					"id": "l_it_art_musique_cinema_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "cinema",
+			"title": "Cinéma",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « le réalisateur » ?",
+					"choices": [
+						"il regista",
+						"l'attore",
+						"il film"
+					],
+					"answer": 0,
+					"explanation": "Il regista = le réalisateur.",
+					"id": "l_it_art_musique_cinema_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le scénario = la ___",
+					"translation": "le scénario = la sceneggiatura",
+					"answer": [
+						"sceneggiatura"
+					],
+					"explanation": "La sceneggiatura = le scénario.",
+					"id": "l_it_art_musique_cinema_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le doublage = il ___",
+					"translation": "le doublage = il doppiaggio",
+					"answer": [
+						"doppiaggio"
+					],
+					"explanation": "Il doppiaggio = le doublage.",
+					"id": "l_it_art_musique_cinema_s03_ex03"
+				}
+			]
+		}
+	]
+}

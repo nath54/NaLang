@@ -1,0 +1,324 @@
+{
+	"schema": 2,
+	"id": "l_it_travail_etudes",
+	"name": {
+		"fr": "Le travail et les études",
+		"it": "Il lavoro e gli studi"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_travail_etudes",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_travail_etudes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le travail"
+			],
+			"it": [
+				"il lavoro"
+			]
+		},
+		"l_it_travail_etudes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le bureau"
+			],
+			"it": [
+				"l'ufficio"
+			]
+		},
+		"l_it_travail_etudes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'entreprise"
+			],
+			"it": [
+				"l'azienda"
+			]
+		},
+		"l_it_travail_etudes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le collègue"
+			],
+			"it": [
+				"il collega"
+			]
+		},
+		"l_it_travail_etudes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le chef"
+			],
+			"it": [
+				"il capo"
+			]
+		},
+		"l_it_travail_etudes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la réunion"
+			],
+			"it": [
+				"la riunione"
+			]
+		},
+		"l_it_travail_etudes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le salaire"
+			],
+			"it": [
+				"lo stipendio"
+			]
+		},
+		"l_it_travail_etudes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'entretien"
+			],
+			"it": [
+				"il colloquio"
+			]
+		},
+		"l_it_travail_etudes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le CV"
+			],
+			"it": [
+				"il curriculum"
+			]
+		},
+		"l_it_travail_etudes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le contrat"
+			],
+			"it": [
+				"il contratto"
+			]
+		},
+		"l_it_travail_etudes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'employeur"
+			],
+			"it": [
+				"il datore di lavoro"
+			]
+		},
+		"l_it_travail_etudes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'employé"
+			],
+			"it": [
+				"il dipendente"
+			]
+		},
+		"l_it_travail_etudes_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'université"
+			],
+			"it": [
+				"l'università"
+			]
+		},
+		"l_it_travail_etudes_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la faculté"
+			],
+			"it": [
+				"la facoltà"
+			]
+		},
+		"l_it_travail_etudes_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le cours"
+			],
+			"it": [
+				"il corso"
+			]
+		},
+		"l_it_travail_etudes_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'examen"
+			],
+			"it": [
+				"l'esame"
+			]
+		},
+		"l_it_travail_etudes_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le diplôme"
+			],
+			"it": [
+				"la laurea"
+			]
+		},
+		"l_it_travail_etudes_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'étudiant"
+			],
+			"it": [
+				"lo studente"
+			]
+		},
+		"l_it_travail_etudes_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'étudiante"
+			],
+			"it": [
+				"la studentessa"
+			]
+		},
+		"l_it_travail_etudes_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le professeur"
+			],
+			"it": [
+				"il professore"
+			]
+		},
+		"l_it_travail_etudes_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'enseignant"
+			],
+			"it": [
+				"l'insegnante"
+			]
+		},
+		"l_it_travail_etudes_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'école"
+			],
+			"it": [
+				"la scuola"
+			]
+		},
+		"l_it_travail_etudes_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les devoirs"
+			],
+			"it": [
+				"i compiti"
+			]
+		},
+		"l_it_travail_etudes_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la bourse d'études"
+			],
+			"it": [
+				"la borsa di studio"
+			]
+		},
+		"l_it_travail_etudes_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je cherche du travail"
+			],
+			"it": [
+				"cerco lavoro"
+			]
+		},
+		"l_it_travail_etudes_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai un entretien d'embauche"
+			],
+			"it": [
+				"ho un colloquio di lavoro"
+			]
+		},
+		"l_it_travail_etudes_27": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je dois préparer un examen"
+			],
+			"it": [
+				"devo preparare un esame"
+			]
+		},
+		"l_it_travail_etudes_28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je passe mon diplôme cette année"
+			],
+			"it": [
+				"prendo la laurea quest'anno"
+			]
+		}
+	}
+}

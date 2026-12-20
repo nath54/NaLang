@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_ordinaux_quantites",
+	"src": "fr",
+	"dst": "it",
+	"title": "Nombres ordinaux et expressions de quantité — exercices",
+	"subtopics": [
+		{
+			"id": "ordinaux",
+			"title": "Ordinaux",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « premier » ?",
+					"choices": [
+						"primo",
+						"uno",
+						"prima"
+					],
+					"answer": 0,
+					"explanation": "Primo = premier (masculin singulier).",
+					"id": "l_it_ordinaux_quantites_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "deuxième = ___",
+					"translation": "deuxième = secondo",
+					"answer": [
+						"secondo"
+					],
+					"explanation": "Secondo = deuxième.",
+					"id": "l_it_ordinaux_quantites_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "cinquième = ___",
+					"translation": "cinquième = quinto",
+					"answer": [
+						"quinto"
+					],
+					"explanation": "Quinto = cinquième.",
+					"id": "l_it_ordinaux_quantites_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : dixième",
+					"answer": [
+						"decimo"
+					],
+					"explanation": "Decimo = dixième.",
+					"id": "l_it_ordinaux_quantites_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "accord",
+			"title": "Emploi des ordinaux",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la première fois » ?",
+					"choices": [
+						"la prima volta",
+						"la primo volta",
+						"il prima volta"
+					],
+					"answer": 0,
+					"explanation": "Accord féminin : la prima volta.",
+					"id": "l_it_ordinaux_quantites_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le troisième étage = il ___ piano",
+					"translation": "le troisième étage = il terzo piano",
+					"answer": [
+						"terzo"
+					],
+					"explanation": "Il terzo piano = le troisième étage.",
+					"id": "l_it_ordinaux_quantites_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "vingtième siècle = ___ secolo",
+					"translation": "vingtième siècle = ventesimo secolo",
+					"answer": [
+						"ventesimo"
+					],
+					"explanation": "Ventesimo secolo = vingtième siècle.",
+					"id": "l_it_ordinaux_quantites_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : huitième",
+					"answer": [
+						"ottavo"
+					],
+					"explanation": "Ottavo = huitième.",
+					"id": "l_it_ordinaux_quantites_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "quantites",
+			"title": "Quantités",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « un kilo de » ?",
+					"choices": [
+						"un chilo di",
+						"un chilo a",
+						"un chilo per"
+					],
+					"answer": 0,
+					"explanation": "Un chilo di = un kilo de.",
+					"id": "l_it_ordinaux_quantites_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "une bouteille de = una ___ di",
+					"translation": "une bouteille de = una bottiglia di",
+					"answer": [
+						"bottiglia"
+					],
+					"explanation": "Una bottiglia di = une bouteille de.",
+					"id": "l_it_ordinaux_quantites_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "un peu de = un po' ___",
+					"translation": "un peu de = un po' di",
+					"answer": [
+						"di"
+					],
+					"explanation": "Un po' di = un peu de.",
+					"id": "l_it_ordinaux_quantites_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : environ",
+					"answer": [
+						"circa"
+					],
+					"explanation": "Circa = environ.",
+					"id": "l_it_ordinaux_quantites_s03_ex04"
+				}
+			]
+		}
+	]
+}

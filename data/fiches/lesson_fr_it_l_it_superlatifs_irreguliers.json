@@ -1,0 +1,203 @@
+{
+	"schema": 2,
+	"id": "l_it_superlatifs_irreguliers",
+	"name": {
+		"fr": "Superlatifs irréguliers et nuances",
+		"it": "Superlativi irregolari e sfumature"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_superlatifs_irreguliers",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_superlatifs_irreguliers_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"très bon / excellent"
+			],
+			"it": [
+				"ottimo"
+			]
+		},
+		"l_it_superlatifs_irreguliers_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"très mauvais"
+			],
+			"it": [
+				"pessimo"
+			]
+		},
+		"l_it_superlatifs_irreguliers_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"très grand"
+			],
+			"it": [
+				"grandissimo"
+			]
+		},
+		"l_it_superlatifs_irreguliers_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"très petit"
+			],
+			"it": [
+				"piccolissimo"
+			]
+		},
+		"l_it_superlatifs_irreguliers_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"très beau"
+			],
+			"it": [
+				"bellissimo"
+			]
+		},
+		"l_it_superlatifs_irreguliers_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"très facile"
+			],
+			"it": [
+				"facilissimo"
+			]
+		},
+		"l_it_superlatifs_irreguliers_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"très difficile"
+			],
+			"it": [
+				"difficilissimo"
+			]
+		},
+		"l_it_superlatifs_irreguliers_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le meilleur"
+			],
+			"it": [
+				"il migliore"
+			]
+		},
+		"l_it_superlatifs_irreguliers_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le pire"
+			],
+			"it": [
+				"il peggiore"
+			]
+		},
+		"l_it_superlatifs_irreguliers_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le plus grand (âge/importance)"
+			],
+			"it": [
+				"il maggiore"
+			]
+		},
+		"l_it_superlatifs_irreguliers_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le plus petit (âge/importance)"
+			],
+			"it": [
+				"il minore"
+			]
+		},
+		"l_it_superlatifs_irreguliers_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le meilleur ami"
+			],
+			"it": [
+				"il migliore amico"
+			]
+		},
+		"l_it_superlatifs_irreguliers_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le pire ennemi"
+			],
+			"it": [
+				"il peggiore nemico"
+			]
+		},
+		"l_it_superlatifs_irreguliers_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un très bon repas"
+			],
+			"it": [
+				"un ottimo pasto"
+			]
+		},
+		"l_it_superlatifs_irreguliers_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un très mauvais film"
+			],
+			"it": [
+				"un pessimo film"
+			]
+		},
+		"l_it_superlatifs_irreguliers_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"c'est très facile"
+			],
+			"it": [
+				"è facilissimo"
+			]
+		},
+		"l_it_superlatifs_irreguliers_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"c'est très difficile"
+			],
+			"it": [
+				"è difficilissimo"
+			]
+		}
+	}
+}

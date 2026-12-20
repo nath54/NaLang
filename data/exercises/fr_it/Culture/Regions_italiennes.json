@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_regions_italiennes",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les régions italiennes — exercices",
+	"subtopics": [
+		{
+			"id": "regions_nord",
+			"title": "Régions du Nord",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la Lombardie » ?",
+					"choices": [
+						"la Lombardia",
+						"il Lazio",
+						"la Toscana"
+					],
+					"answer": 0,
+					"explanation": "La Lombardia = la Lombardie.",
+					"id": "l_it_regions_italiennes_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le Piémont = il ___",
+					"translation": "le Piémont = il Piemonte",
+					"answer": [
+						"Piemonte"
+					],
+					"explanation": "Il Piemonte = le Piémont.",
+					"id": "l_it_regions_italiennes_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la Vénétie = il ___",
+					"translation": "la Vénétie = il Veneto",
+					"answer": [
+						"Veneto"
+					],
+					"explanation": "Il Veneto = la Vénétie.",
+					"id": "l_it_regions_italiennes_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "regions_centre_sud",
+			"title": "Régions du Centre et du Sud",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la Campanie » ?",
+					"choices": [
+						"la Campania",
+						"la Calabria",
+						"la Puglia"
+					],
+					"answer": 0,
+					"explanation": "La Campania = la Campanie.",
+					"id": "l_it_regions_italiennes_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "les Pouilles = la ___",
+					"translation": "les Pouilles = la Puglia",
+					"answer": [
+						"Puglia"
+					],
+					"explanation": "La Puglia = les Pouilles.",
+					"id": "l_it_regions_italiennes_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "la Basilicate = la ___",
+					"translation": "la Basilicate = la Basilicata",
+					"answer": [
+						"Basilicata"
+					],
+					"explanation": "La Basilicata = la Basilicate.",
+					"id": "l_it_regions_italiennes_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "capitales",
+			"title": "Chefs-lieux",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel est le chef-lieu de la Toscane ?",
+					"choices": [
+						"Firenze",
+						"Milano",
+						"Napoli"
+					],
+					"answer": 0,
+					"explanation": "Firenze = chef-lieu de la Toscane.",
+					"id": "l_it_regions_italiennes_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le chef-lieu de la Lombardie = ___",
+					"translation": "le chef-lieu de la Lombardie = Milano",
+					"answer": [
+						"Milano"
+					],
+					"explanation": "Milano = Milan.",
+					"id": "l_it_regions_italiennes_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le chef-lieu de la Sicile = ___",
+					"translation": "le chef-lieu de la Sicile = Palermo",
+					"answer": [
+						"Palermo"
+					],
+					"explanation": "Palermo = Palerme.",
+					"id": "l_it_regions_italiennes_s03_ex03"
+				}
+			]
+		}
+	]
+}

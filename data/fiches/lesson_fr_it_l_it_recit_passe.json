@@ -1,0 +1,225 @@
+{
+	"schema": 2,
+	"id": "l_it_recit_passe",
+	"name": {
+		"fr": "Raconter au passé",
+		"it": "Raccontare al passato"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_recit_passe",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_recit_passe_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dimanche dernier"
+			],
+			"it": [
+				"domenica scorsa"
+			]
+		},
+		"l_it_recit_passe_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la semaine dernière"
+			],
+			"it": [
+				"la settimana scorsa"
+			]
+		},
+		"l_it_recit_passe_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'année dernière"
+			],
+			"it": [
+				"l'anno scorso"
+			]
+		},
+		"l_it_recit_passe_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il y a deux ans"
+			],
+			"it": [
+				"due anni fa"
+			]
+		},
+		"l_it_recit_passe_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ce matin"
+			],
+			"it": [
+				"stamattina"
+			]
+		},
+		"l_it_recit_passe_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"hier soir"
+			],
+			"it": [
+				"ieri sera"
+			]
+		},
+		"l_it_recit_passe_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une fois"
+			],
+			"it": [
+				"una volta"
+			]
+		},
+		"l_it_recit_passe_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"d'abord"
+			],
+			"it": [
+				"prima"
+			]
+		},
+		"l_it_recit_passe_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ensuite"
+			],
+			"it": [
+				"poi"
+			]
+		},
+		"l_it_recit_passe_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"enfin"
+			],
+			"it": [
+				"infine"
+			]
+		},
+		"l_it_recit_passe_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tout à coup"
+			],
+			"it": [
+				"all'improvviso"
+			]
+		},
+		"l_it_recit_passe_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pendant ce temps"
+			],
+			"it": [
+				"nel frattempo"
+			]
+		},
+		"l_it_recit_passe_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"plus tard"
+			],
+			"it": [
+				"più tardi"
+			]
+		},
+		"l_it_recit_passe_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"finalement"
+			],
+			"it": [
+				"alla fine"
+			]
+		},
+		"l_it_recit_passe_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"déjà"
+			],
+			"it": [
+				"già"
+			]
+		},
+		"l_it_recit_passe_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pas encore"
+			],
+			"it": [
+				"non ancora"
+			]
+		},
+		"l_it_recit_passe_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dimanche dernier, je suis allé à Florence"
+			],
+			"it": [
+				"domenica scorsa sono andato a Firenze"
+			]
+		},
+		"l_it_recit_passe_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le train était déjà parti"
+			],
+			"it": [
+				"il treno era già partito"
+			]
+		},
+		"l_it_recit_passe_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pendant que j'attendais, j'ai acheté un café"
+			],
+			"it": [
+				"mentre aspettavo, ho comprato un caffè"
+			]
+		}
+	}
+}

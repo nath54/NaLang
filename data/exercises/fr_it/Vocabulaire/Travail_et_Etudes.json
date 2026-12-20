@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_travail_etudes",
+	"src": "fr",
+	"dst": "it",
+	"title": "Le travail et les études — exercices",
+	"subtopics": [
+		{
+			"id": "travail",
+			"title": "Le travail",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « le bureau » ?",
+					"choices": [
+						"l'ufficio",
+						"l'azienda",
+						"la riunione"
+					],
+					"answer": 0,
+					"explanation": "L'ufficio = le bureau.",
+					"id": "l_it_travail_etudes_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "l'entreprise = l'___",
+					"translation": "l'entreprise = l'azienda",
+					"answer": [
+						"azienda"
+					],
+					"explanation": "L'azienda = l'entreprise.",
+					"id": "l_it_travail_etudes_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le salaire = lo ___",
+					"translation": "le salaire = lo stipendio",
+					"answer": [
+						"stipendio"
+					],
+					"explanation": "Lo stipendio = le salaire.",
+					"id": "l_it_travail_etudes_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la réunion",
+					"answer": [
+						"la riunione"
+					],
+					"explanation": "La riunione = la réunion.",
+					"id": "l_it_travail_etudes_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "etudes",
+			"title": "Les études",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « l'université » ?",
+					"choices": [
+						"l'università",
+						"la facoltà",
+						"la scuola"
+					],
+					"answer": 0,
+					"explanation": "L'università = l'université.",
+					"id": "l_it_travail_etudes_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "l'examen = l'___",
+					"translation": "l'examen = l'esame",
+					"answer": [
+						"esame"
+					],
+					"explanation": "L'esame = l'examen.",
+					"id": "l_it_travail_etudes_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le diplôme = la ___",
+					"translation": "le diplôme = la laurea",
+					"answer": [
+						"laurea"
+					],
+					"explanation": "La laurea = le diplôme.",
+					"id": "l_it_travail_etudes_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : les devoirs",
+					"answer": [
+						"i compiti"
+					],
+					"explanation": "I compiti = les devoirs.",
+					"id": "l_it_travail_etudes_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Phrases utiles",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je cherche du travail » ?",
+					"choices": [
+						"cerco lavoro",
+						"ho un lavoro",
+						"faccio il lavoro"
+					],
+					"answer": 0,
+					"explanation": "Cerco lavoro = je cherche du travail.",
+					"id": "l_it_travail_etudes_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'ai un entretien d'embauche = ho un ___ di lavoro",
+					"translation": "j'ai un entretien d'embauche = ho un colloquio di lavoro",
+					"answer": [
+						"colloquio"
+					],
+					"explanation": "Colloquio di lavoro = entretien d'embauche.",
+					"id": "l_it_travail_etudes_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je dois préparer un examen = devo ___ un esame",
+					"translation": "je dois préparer un examen = devo preparare un esame",
+					"answer": [
+						"preparare"
+					],
+					"explanation": "Preparare un esame = préparer un examen.",
+					"id": "l_it_travail_etudes_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : il étudie la médecine à l'université",
+					"answer": [
+						"studia medicina all'università"
+					],
+					"explanation": "Studia medicina all'università = il étudie la médecine à l'université.",
+					"id": "l_it_travail_etudes_s03_ex04"
+				}
+			]
+		}
+	]
+}

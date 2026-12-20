@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_verbes_indirects",
+	"src": "fr",
+	"dst": "it",
+	"title": "Verbes à construction indirecte — exercices",
+	"subtopics": [
+		{
+			"id": "piacere",
+			"title": "Piacere",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « j'aime les livres » ?",
+					"choices": [
+						"mi piacciono i libri",
+						"mi piace i libri",
+						"mi piacciono il libro"
+					],
+					"answer": 0,
+					"explanation": "Mi piacciono i libri : accord avec le sujet pluriel.",
+					"id": "l_it_verbes_indirects_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "tu aimes la musique ? = ___ piace la musica?",
+					"translation": "tu aimes la musique ? = ti piace la musica?",
+					"answer": [
+						"ti"
+					],
+					"explanation": "Ti piace la musica? = tu aimes la musique ?",
+					"id": "l_it_verbes_indirects_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le film m'a plu = mi è ___ il film",
+					"translation": "le film m'a plu = mi è piaciuto il film",
+					"answer": [
+						"piaciuto"
+					],
+					"explanation": "Mi è piaciuto il film = le film m'a plu.",
+					"id": "l_it_verbes_indirects_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "mancare",
+			"title": "Mancare et servire",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « Rome me manque » ?",
+					"choices": [
+						"mi manca Roma",
+						"mi mancano Roma",
+						"Roma mi piace"
+					],
+					"answer": 0,
+					"explanation": "Mi manca Roma = Rome me manque.",
+					"id": "l_it_verbes_indirects_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "mes amis me manquent = mi ___ i miei amici",
+					"translation": "mes amis me manquent = mi mancano i miei amici",
+					"answer": [
+						"mancano"
+					],
+					"explanation": "Mi mancano i miei amici = mes amis me manquent.",
+					"id": "l_it_verbes_indirects_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'ai besoin d'un dictionnaire = mi ___ un dizionario",
+					"translation": "j'ai besoin d'un dictionnaire = mi serve un dizionario",
+					"answer": [
+						"serve"
+					],
+					"explanation": "Mi serve un dizionario = j'ai besoin d'un dictionnaire.",
+					"id": "l_it_verbes_indirects_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "autres",
+			"title": "Interessare et sembrare",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « l'histoire m'intéresse » ?",
+					"choices": [
+						"mi interessa la storia",
+						"mi interessano la storia",
+						"mi interessa le storia"
+					],
+					"answer": 0,
+					"explanation": "Mi interessa la storia = l'histoire m'intéresse.",
+					"id": "l_it_verbes_indirects_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "les langues m'intéressent = mi ___ le lingue",
+					"translation": "les langues m'intéressent = mi interessano le lingue",
+					"answer": [
+						"interessano"
+					],
+					"explanation": "Mi interessano le lingue = les langues m'intéressent.",
+					"id": "l_it_verbes_indirects_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "cela me semble étrange = mi ___ strano",
+					"translation": "cela me semble étrange = mi sembra strano",
+					"answer": [
+						"sembra"
+					],
+					"explanation": "Mi sembra strano = cela me semble étrange.",
+					"id": "l_it_verbes_indirects_s03_ex03"
+				}
+			]
+		}
+	]
+}

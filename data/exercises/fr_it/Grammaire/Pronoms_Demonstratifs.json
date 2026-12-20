@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_pronoms_demonstratifs",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les pronoms démonstratifs — exercices",
+	"subtopics": [
+		{
+			"id": "questo",
+			"title": "Questo",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « ce livre-ci » ?",
+					"choices": [
+						"questo libro",
+						"quel libro",
+						"quello libro"
+					],
+					"answer": 0,
+					"explanation": "Questo libro = ce livre-ci.",
+					"id": "l_it_pronoms_demonstratifs_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "cette maison-ci = ___ casa",
+					"translation": "cette maison-ci = questa casa",
+					"answer": [
+						"questa"
+					],
+					"explanation": "Questa casa = cette maison-ci.",
+					"id": "l_it_pronoms_demonstratifs_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ces livres-ci = ___ libri",
+					"translation": "ces livres-ci = questi libri",
+					"answer": [
+						"questi"
+					],
+					"explanation": "Questi libri = ces livres-ci.",
+					"id": "l_it_pronoms_demonstratifs_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ces maisons-ci",
+					"answer": [
+						"queste case"
+					],
+					"explanation": "Queste case = ces maisons-ci.",
+					"id": "l_it_pronoms_demonstratifs_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "quello",
+			"title": "Quello",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « ce livre-là » ?",
+					"choices": [
+						"quel libro",
+						"quello libro",
+						"quell libro"
+					],
+					"answer": 0,
+					"explanation": "Quel libro = ce livre-là.",
+					"id": "l_it_pronoms_demonstratifs_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "cette maison-là = ___ casa",
+					"translation": "cette maison-là = quella casa",
+					"answer": [
+						"quella"
+					],
+					"explanation": "Quella casa = cette maison-là.",
+					"id": "l_it_pronoms_demonstratifs_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "cet homme-là = ___ uomo",
+					"translation": "cet homme-là = quell'uomo",
+					"answer": [
+						"quell'"
+					],
+					"explanation": "Quell'uomo = cet homme-là.",
+					"id": "l_it_pronoms_demonstratifs_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ces amis-là",
+					"answer": [
+						"quegli amici"
+					],
+					"explanation": "Quegli amici = ces amis-là.",
+					"id": "l_it_pronoms_demonstratifs_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "pronoms",
+			"title": "Emploi comme pronom",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je préfère celui-ci » ?",
+					"choices": [
+						"preferisco questo",
+						"preferisco quello",
+						"preferisco questa"
+					],
+					"answer": 0,
+					"explanation": "Preferisco questo = je préfère celui-ci.",
+					"id": "l_it_pronoms_demonstratifs_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "celui-là est ton livre = ___ è il tuo libro",
+					"translation": "celui-là est ton livre = quello è il tuo libro",
+					"answer": [
+						"quello"
+					],
+					"explanation": "Quello è il tuo libro = celui-là est ton livre.",
+					"id": "l_it_pronoms_demonstratifs_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ce qui est important = ___ che è importante",
+					"translation": "ce qui est important = ciò che è importante",
+					"answer": [
+						"ciò"
+					],
+					"explanation": "Ciò che è importante = ce qui est important.",
+					"id": "l_it_pronoms_demonstratifs_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ce que tu dis est vrai",
+					"answer": [
+						"ciò che dici è vero"
+					],
+					"explanation": "Ciò che dici è vero = ce que tu dis est vrai.",
+					"id": "l_it_pronoms_demonstratifs_s03_ex04"
+				}
+			]
+		}
+	]
+}

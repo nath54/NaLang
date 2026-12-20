@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_medias_environnement",
+	"src": "fr",
+	"dst": "it",
+	"title": "Médias, technologie et environnement — exercices",
+	"subtopics": [
+		{
+			"id": "medias",
+			"title": "Médias et technologie",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « l'ordinateur » ?",
+					"choices": [
+						"il computer",
+						"lo schermo",
+						"il sito"
+					],
+					"answer": 0,
+					"explanation": "Il computer = l'ordinateur.",
+					"id": "l_it_medias_environnement_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le mot de passe = la ___",
+					"translation": "le mot de passe = la password",
+					"answer": [
+						"password"
+					],
+					"explanation": "La password = le mot de passe.",
+					"id": "l_it_medias_environnement_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "l'intelligence artificielle = l'___ artificiale",
+					"translation": "l'intelligence artificielle = l'intelligenza artificiale",
+					"answer": [
+						"intelligenza"
+					],
+					"explanation": "L'intelligenza artificiale = l'intelligence artificielle.",
+					"id": "l_it_medias_environnement_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "environnement",
+			"title": "Environnement",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la pollution » ?",
+					"choices": [
+						"l'inquinamento",
+						"il riciclaggio",
+						"la natura"
+					],
+					"answer": 0,
+					"explanation": "L'inquinamento = la pollution.",
+					"id": "l_it_medias_environnement_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "les déchets = i ___",
+					"translation": "les déchets = i rifiuti",
+					"answer": [
+						"rifiuti"
+					],
+					"explanation": "I rifiuti = les déchets.",
+					"id": "l_it_medias_environnement_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le changement climatique = il cambiamento ___",
+					"translation": "le changement climatique = il cambiamento climatico",
+					"answer": [
+						"climatico"
+					],
+					"explanation": "Il cambiamento climatico = le changement climatique.",
+					"id": "l_it_medias_environnement_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Phrases",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « nous devons protéger l'environnement » ?",
+					"choices": [
+						"dobbiamo proteggere l'ambiente",
+						"dobbiamo inquinare l'ambiente",
+						"vogliamo l'ambiente"
+					],
+					"answer": 0,
+					"explanation": "Dobbiamo proteggere l'ambiente = nous devons protéger l'environnement.",
+					"id": "l_it_medias_environnement_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je fais le tri sélectif = faccio la raccolta ___",
+					"translation": "je fais le tri sélectif = faccio la raccolta differenziata",
+					"answer": [
+						"differenziata"
+					],
+					"explanation": "La raccolta differenziata = le tri sélectif.",
+					"id": "l_it_medias_environnement_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je navigue sur internet = navigo ___ internet",
+					"translation": "je navigue sur internet = navigo su internet",
+					"answer": [
+						"su"
+					],
+					"explanation": "Navigare su internet = naviguer sur internet.",
+					"id": "l_it_medias_environnement_s03_ex03"
+				}
+			]
+		}
+	]
+}

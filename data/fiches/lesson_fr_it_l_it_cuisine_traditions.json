@@ -1,0 +1,335 @@
+{
+	"schema": 2,
+	"id": "l_it_cuisine_traditions",
+	"name": {
+		"fr": "Cuisine et traditions régionales",
+		"it": "Cucina e tradizioni regionali"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_cuisine_traditions",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_cuisine_traditions_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les pâtes"
+			],
+			"it": [
+				"la pasta"
+			]
+		},
+		"l_it_cuisine_traditions_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le risotto"
+			],
+			"it": [
+				"il risotto"
+			]
+		},
+		"l_it_cuisine_traditions_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la polenta"
+			],
+			"it": [
+				"la polenta"
+			]
+		},
+		"l_it_cuisine_traditions_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les lasagnes"
+			],
+			"it": [
+				"le lasagne"
+			]
+		},
+		"l_it_cuisine_traditions_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les raviolis"
+			],
+			"it": [
+				"i ravioli"
+			]
+		},
+		"l_it_cuisine_traditions_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les gnocchis"
+			],
+			"it": [
+				"gli gnocchi"
+			]
+		},
+		"l_it_cuisine_traditions_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le pesto"
+			],
+			"it": [
+				"il pesto"
+			]
+		},
+		"l_it_cuisine_traditions_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le ragù"
+			],
+			"it": [
+				"il ragù"
+			]
+		},
+		"l_it_cuisine_traditions_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la carbonara"
+			],
+			"it": [
+				"la carbonara"
+			]
+		},
+		"l_it_cuisine_traditions_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la parmigiana"
+			],
+			"it": [
+				"la parmigiana"
+			]
+		},
+		"l_it_cuisine_traditions_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le tiramisu"
+			],
+			"it": [
+				"il tiramisù"
+			]
+		},
+		"l_it_cuisine_traditions_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la glace"
+			],
+			"it": [
+				"il gelato"
+			]
+		},
+		"l_it_cuisine_traditions_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'espresso"
+			],
+			"it": [
+				"l'espresso"
+			]
+		},
+		"l_it_cuisine_traditions_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le cappuccino"
+			],
+			"it": [
+				"il cappuccino"
+			]
+		},
+		"l_it_cuisine_traditions_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le jambon"
+			],
+			"it": [
+				"il prosciutto"
+			]
+		},
+		"l_it_cuisine_traditions_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le parmesan"
+			],
+			"it": [
+				"il parmigiano"
+			]
+		},
+		"l_it_cuisine_traditions_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la mozzarella"
+			],
+			"it": [
+				"la mozzarella"
+			]
+		},
+		"l_it_cuisine_traditions_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'huile d'olive"
+			],
+			"it": [
+				"l'olio d'oliva"
+			]
+		},
+		"l_it_cuisine_traditions_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le vinaigre balsamique"
+			],
+			"it": [
+				"l'aceto balsamico"
+			]
+		},
+		"l_it_cuisine_traditions_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la focaccia"
+			],
+			"it": [
+				"la focaccia"
+			]
+		},
+		"l_it_cuisine_traditions_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la bruschetta"
+			],
+			"it": [
+				"la bruschetta"
+			]
+		},
+		"l_it_cuisine_traditions_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le panettone"
+			],
+			"it": [
+				"il panettone"
+			]
+		},
+		"l_it_cuisine_traditions_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le pandoro"
+			],
+			"it": [
+				"il pandoro"
+			]
+		},
+		"l_it_cuisine_traditions_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le déjeuner du dimanche"
+			],
+			"it": [
+				"il pranzo della domenica"
+			]
+		},
+		"l_it_cuisine_traditions_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'apéritif"
+			],
+			"it": [
+				"l'aperitivo"
+			]
+		},
+		"l_it_cuisine_traditions_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la fête locale"
+			],
+			"it": [
+				"la sagra"
+			]
+		},
+		"l_it_cuisine_traditions_27": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la cuisine maison"
+			],
+			"it": [
+				"la cucina casalinga"
+			]
+		},
+		"l_it_cuisine_traditions_28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en Émilie, on mange du ragù"
+			],
+			"it": [
+				"in Emilia si mangia il ragù"
+			]
+		},
+		"l_it_cuisine_traditions_29": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en Campanie, il y a la pizza"
+			],
+			"it": [
+				"in Campania c'è la pizza"
+			]
+		}
+	}
+}

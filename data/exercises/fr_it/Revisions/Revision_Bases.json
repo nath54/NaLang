@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_revision_bases",
+	"src": "fr",
+	"dst": "it",
+	"title": "Révision — débutant et bases — exercices",
+	"subtopics": [
+		{
+			"id": "base",
+			"title": "Se présenter et verbes",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « bonjour » (matin) ?",
+					"choices": [
+						"buongiorno",
+						"buonasera",
+						"buonanotte"
+					],
+					"answer": 0,
+					"explanation": "Buongiorno = bonjour (le matin).",
+					"id": "l_it_revision_bases_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je m'appelle = mi ___",
+					"translation": "je m'appelle = mi chiamo",
+					"answer": [
+						"chiamo"
+					],
+					"explanation": "Mi chiamo = je m'appelle.",
+					"id": "l_it_revision_bases_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'ai vingt ans = ho ___ anni",
+					"translation": "j'ai vingt ans = ho venti anni",
+					"answer": [
+						"venti"
+					],
+					"explanation": "Ho venti anni = j'ai vingt ans.",
+					"id": "l_it_revision_bases_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "articles",
+			"title": "Articles et verbes",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « les livres » ?",
+					"choices": [
+						"i libri",
+						"il libro",
+						"le libro"
+					],
+					"answer": 0,
+					"explanation": "I libri = les livres.",
+					"id": "l_it_revision_bases_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "je vais = ___",
+					"translation": "je vais = vado",
+					"answer": [
+						"vado"
+					],
+					"explanation": "Andare : io vado.",
+					"id": "l_it_revision_bases_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "nous finissons = ___",
+					"translation": "nous finissons = finiamo",
+					"answer": [
+						"finiamo"
+					],
+					"explanation": "Finire : noi finiamo.",
+					"id": "l_it_revision_bases_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "pronoms",
+			"title": "Pronoms",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « je le vois » ?",
+					"choices": [
+						"lo vedo",
+						"le vedo",
+						"vedo lo"
+					],
+					"answer": 0,
+					"explanation": "Lo vedo = je le vois.",
+					"id": "l_it_revision_bases_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il y a = ___",
+					"translation": "il y a = c'è",
+					"answer": [
+						"c'è"
+					],
+					"explanation": "C'è = il y a (singulier).",
+					"id": "l_it_revision_bases_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "j'en ai deux = ne ho ___",
+					"translation": "j'en ai deux = ne ho due",
+					"answer": [
+						"due"
+					],
+					"explanation": "Ne ho due = j'en ai deux.",
+					"id": "l_it_revision_bases_s03_ex03"
+				}
+			]
+		}
+	]
+}

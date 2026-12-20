@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_pronoms_possessifs",
+	"src": "fr",
+	"dst": "it",
+	"title": "Les pronoms possessifs — exercices",
+	"subtopics": [
+		{
+			"id": "formes",
+			"title": "Formes avec article",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « mon livre » ?",
+					"choices": [
+						"il mio libro",
+						"il mio libri",
+						"la mia libro"
+					],
+					"answer": 0,
+					"explanation": "Il mio libro = mon livre.",
+					"id": "l_it_pronoms_possessifs_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ma maison = la ___ casa",
+					"translation": "ma maison = la mia casa",
+					"answer": [
+						"mia"
+					],
+					"explanation": "La mia casa = ma maison.",
+					"id": "l_it_pronoms_possessifs_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "mes amis = i ___ amici",
+					"translation": "mes amis = i miei amici",
+					"answer": [
+						"miei"
+					],
+					"explanation": "I miei amici = mes amis.",
+					"id": "l_it_pronoms_possessifs_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : leur maison",
+					"answer": [
+						"la loro casa"
+					],
+					"explanation": "La loro casa = leur maison.",
+					"id": "l_it_pronoms_possessifs_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "pronoms",
+			"title": "Emploi comme pronom",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « ce livre est le mien » ?",
+					"choices": [
+						"questo libro è il mio",
+						"questo libro è mio libro",
+						"questo libro è il me"
+					],
+					"answer": 0,
+					"explanation": "Questo libro è il mio = ce livre est le mien.",
+					"id": "l_it_pronoms_possessifs_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "cette maison est la mienne = questa casa è la ___",
+					"translation": "cette maison est la mienne = questa casa è la mia",
+					"answer": [
+						"mia"
+					],
+					"explanation": "La mia = la mienne.",
+					"id": "l_it_pronoms_possessifs_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "un ami à moi = un amico ___",
+					"translation": "un ami à moi = un amico mio",
+					"answer": [
+						"mio"
+					],
+					"explanation": "Un amico mio = un ami à moi.",
+					"id": "l_it_pronoms_possessifs_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : le livre est à moi",
+					"answer": [
+						"il libro è mio"
+					],
+					"explanation": "Il libro è mio = le livre est à moi.",
+					"id": "l_it_pronoms_possessifs_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "exemples",
+			"title": "Exemples",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « mes amis arrivent aujourd'hui » ?",
+					"choices": [
+						"i miei amici arrivano oggi",
+						"i miei amico arrivano oggi",
+						"le mie amici arrivano oggi"
+					],
+					"answer": 0,
+					"explanation": "I miei amici = mes amis.",
+					"id": "l_it_pronoms_possessifs_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "ta maison = la ___ casa",
+					"translation": "ta maison = la tua casa",
+					"answer": [
+						"tua"
+					],
+					"explanation": "La tua casa = ta maison.",
+					"id": "l_it_pronoms_possessifs_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "vos amis = i ___ amici",
+					"translation": "vos amis = i vostri amici",
+					"answer": [
+						"vostri"
+					],
+					"explanation": "I vostri amici = vos amis.",
+					"id": "l_it_pronoms_possessifs_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : leurs livres",
+					"answer": [
+						"i loro libri"
+					],
+					"explanation": "I loro libri = leurs livres.",
+					"id": "l_it_pronoms_possessifs_s03_ex04"
+				}
+			]
+		}
+	]
+}

@@ -536,6 +536,408 @@
 					"sheet": "lesson_fr_it_l_it_culture_geographie.json"
 				}
 			]
+		},
+		{
+			"id": "u8_grammaire_precisions",
+			"title": "Grammaire — précisions",
+			"description": "Possessifs, démonstratifs, indéfinis, ordinaux et quantités, prépositions avancées, constructions impersonnelles.",
+			"lessons": [
+				{
+					"id": "l_it_pronoms_possessifs",
+					"title": "Les pronoms possessifs",
+					"course": "Grammaire/Pronoms_Possessifs.txt",
+					"exercises": "Grammaire/Pronoms_Possessifs.json",
+					"prerequisites": [
+						"l_it_culture_geographie"
+					],
+					"sheet": "lesson_fr_it_l_it_pronoms_possessifs.json"
+				},
+				{
+					"id": "l_it_pronoms_demonstratifs",
+					"title": "Les pronoms démonstratifs",
+					"course": "Grammaire/Pronoms_Demonstratifs.txt",
+					"exercises": "Grammaire/Pronoms_Demonstratifs.json",
+					"prerequisites": [
+						"l_it_pronoms_possessifs"
+					],
+					"sheet": "lesson_fr_it_l_it_pronoms_demonstratifs.json"
+				},
+				{
+					"id": "l_it_indefinis",
+					"title": "Adjectifs et pronoms indéfinis",
+					"course": "Grammaire/Indefinis.txt",
+					"exercises": "Grammaire/Indefinis.json",
+					"prerequisites": [
+						"l_it_pronoms_demonstratifs"
+					],
+					"sheet": "lesson_fr_it_l_it_indefinis.json"
+				},
+				{
+					"id": "l_it_ordinaux_quantites",
+					"title": "Nombres ordinaux et expressions de quantité",
+					"course": "Nombres/Ordinaux_et_Quantites.txt",
+					"exercises": "Nombres/Ordinaux_et_Quantites.json",
+					"prerequisites": [
+						"l_it_indefinis"
+					],
+					"sheet": "lesson_fr_it_l_it_ordinaux_quantites.json"
+				},
+				{
+					"id": "l_it_prepositions_avancees",
+					"title": "Prépositions de temps et de lieu",
+					"course": "Grammaire/Prepositions_Temps_Lieu.txt",
+					"exercises": "Grammaire/Prepositions_Temps_Lieu.json",
+					"prerequisites": [
+						"l_it_ordinaux_quantites"
+					],
+					"sheet": "lesson_fr_it_l_it_prepositions_avancees.json"
+				},
+				{
+					"id": "l_it_impersonnels_si",
+					"title": "Verbes impersonnels et constructions avec si",
+					"course": "Grammaire/Impersonnels_et_Si.txt",
+					"exercises": "Grammaire/Impersonnels_et_Si.json",
+					"prerequisites": [
+						"l_it_prepositions_avancees"
+					],
+					"sheet": "lesson_fr_it_l_it_impersonnels_si.json"
+				}
+			]
+		},
+		{
+			"id": "u9_vie_pratique",
+			"title": "Vie pratique — santé, logement, travail, cuisine",
+			"description": "Connecteurs logiques, récit au passé, santé et corps, maison et logement, travail et études, cuisine et recettes.",
+			"lessons": [
+				{
+					"id": "l_it_connecteurs",
+					"title": "Les connecteurs logiques",
+					"course": "Grammaire/Connecteurs_Logiques.txt",
+					"exercises": "Grammaire/Connecteurs_Logiques.json",
+					"prerequisites": [
+						"l_it_impersonnels_si"
+					],
+					"sheet": "lesson_fr_it_l_it_connecteurs.json"
+				},
+				{
+					"id": "l_it_recit_passe",
+					"title": "Raconter au passé",
+					"course": "Grammaire/Recit_Passe.txt",
+					"exercises": "Grammaire/Recit_Passe.json",
+					"prerequisites": [
+						"l_it_connecteurs"
+					],
+					"sheet": "lesson_fr_it_l_it_recit_passe.json"
+				},
+				{
+					"id": "l_it_sante_corps",
+					"title": "La santé et le corps",
+					"course": "Vocabulaire/Sante_et_Corps.txt",
+					"exercises": "Vocabulaire/Sante_et_Corps.json",
+					"prerequisites": [
+						"l_it_recit_passe"
+					],
+					"sheet": "lesson_fr_it_l_it_sante_corps.json"
+				},
+				{
+					"id": "l_it_maison_logement",
+					"title": "La maison et le logement",
+					"course": "Vocabulaire/Maison_et_Logement.txt",
+					"exercises": "Vocabulaire/Maison_et_Logement.json",
+					"prerequisites": [
+						"l_it_sante_corps"
+					],
+					"sheet": "lesson_fr_it_l_it_maison_logement.json"
+				},
+				{
+					"id": "l_it_travail_etudes",
+					"title": "Le travail et les études",
+					"course": "Vocabulaire/Travail_et_Etudes.txt",
+					"exercises": "Vocabulaire/Travail_et_Etudes.json",
+					"prerequisites": [
+						"l_it_maison_logement"
+					],
+					"sheet": "lesson_fr_it_l_it_travail_etudes.json"
+				},
+				{
+					"id": "l_it_cuisine_recettes",
+					"title": "La cuisine et les recettes",
+					"course": "Vocabulaire/Cuisine_et_Recettes.txt",
+					"exercises": "Vocabulaire/Cuisine_et_Recettes.json",
+					"prerequisites": [
+						"l_it_travail_etudes"
+					],
+					"sheet": "lesson_fr_it_l_it_cuisine_recettes.json"
+				}
+			]
+		},
+		{
+			"id": "u10_grammaire_avancee_2",
+			"title": "Grammaire avancée — pronoms, récit et formes composées",
+			"description": "Pronoms toniques, passato remoto et trapassato remoto, infinitif passé et gérondif composé, superlatifs irréguliers, verbes à construction indirecte, ordre des pronoms.",
+			"lessons": [
+				{
+					"id": "l_it_pronoms_toniques",
+					"title": "Pronoms toniques et disjoints",
+					"course": "Grammaire/Pronoms_Toniques.txt",
+					"exercises": "Grammaire/Pronoms_Toniques.json",
+					"prerequisites": [
+						"l_it_impersonnels_si"
+					],
+					"sheet": "lesson_fr_it_l_it_pronoms_toniques.json"
+				},
+				{
+					"id": "l_it_passe_remoto",
+					"title": "Le passé simple et le plus-que-parfait littéraires",
+					"course": "Conjugaison/Passe_Remoto.txt",
+					"exercises": "Conjugaison/Passe_Remoto.json",
+					"prerequisites": [
+						"l_it_pronoms_toniques"
+					],
+					"sheet": "lesson_fr_it_l_it_passe_remoto.json"
+				},
+				{
+					"id": "l_it_infinitif_gerondif_composes",
+					"title": "Infinitif passé et gérondif composé",
+					"course": "Conjugaison/Formes_Composees.txt",
+					"exercises": "Conjugaison/Formes_Composees.json",
+					"prerequisites": [
+						"l_it_passe_remoto"
+					],
+					"sheet": "lesson_fr_it_l_it_infinitif_gerondif_composes.json"
+				},
+				{
+					"id": "l_it_superlatifs_irreguliers",
+					"title": "Superlatifs irréguliers et nuances",
+					"course": "Grammaire/Superlatifs_Irreguliers.txt",
+					"exercises": "Grammaire/Superlatifs_Irreguliers.json",
+					"prerequisites": [
+						"l_it_infinitif_gerondif_composes"
+					],
+					"sheet": "lesson_fr_it_l_it_superlatifs_irreguliers.json"
+				},
+				{
+					"id": "l_it_verbes_indirects",
+					"title": "Verbes à construction indirecte",
+					"course": "Grammaire/Verbes_Indirects.txt",
+					"exercises": "Grammaire/Verbes_Indirects.json",
+					"prerequisites": [
+						"l_it_superlatifs_irreguliers"
+					],
+					"sheet": "lesson_fr_it_l_it_verbes_indirects.json"
+				},
+				{
+					"id": "l_it_pronoms_imperatif_infinitif",
+					"title": "Ordre des pronoms avec impératif et infinitif",
+					"course": "Grammaire/Pronoms_Imperatif_Infinitif.txt",
+					"exercises": "Grammaire/Pronoms_Imperatif_Infinitif.json",
+					"prerequisites": [
+						"l_it_verbes_indirects"
+					],
+					"sheet": "lesson_fr_it_l_it_pronoms_imperatif_infinitif.json"
+				}
+			]
+		},
+		{
+			"id": "u11_vocabulaire_thematique",
+			"title": "Vocabulaire thématique",
+			"description": "Vêtements et couleurs, animaux, ville et tourisme, hôtel et voyage, émotions et caractère, médias/technologie/environnement.",
+			"lessons": [
+				{
+					"id": "l_it_vetements_couleurs",
+					"title": "Vêtements et couleurs",
+					"course": "Vocabulaire/Vetements_et_Couleurs.txt",
+					"exercises": "Vocabulaire/Vetements_et_Couleurs.json",
+					"prerequisites": [
+						"l_it_pronoms_imperatif_infinitif"
+					],
+					"sheet": "lesson_fr_it_l_it_vetements_couleurs.json"
+				},
+				{
+					"id": "l_it_animaux",
+					"title": "Les animaux",
+					"course": "Vocabulaire/Animaux.txt",
+					"exercises": "Vocabulaire/Animaux.json",
+					"prerequisites": [
+						"l_it_vetements_couleurs"
+					],
+					"sheet": "lesson_fr_it_l_it_animaux.json"
+				},
+				{
+					"id": "l_it_ville_tourisme",
+					"title": "Ville, itinéraires et tourisme",
+					"course": "Vocabulaire/Ville_et_Tourisme.txt",
+					"exercises": "Vocabulaire/Ville_et_Tourisme.json",
+					"prerequisites": [
+						"l_it_animaux"
+					],
+					"sheet": "lesson_fr_it_l_it_ville_tourisme.json"
+				},
+				{
+					"id": "l_it_hotel_voyage",
+					"title": "Hôtel et voyage",
+					"course": "Vocabulaire/Hotel_et_Voyage.txt",
+					"exercises": "Vocabulaire/Hotel_et_Voyage.json",
+					"prerequisites": [
+						"l_it_ville_tourisme"
+					],
+					"sheet": "lesson_fr_it_l_it_hotel_voyage.json"
+				},
+				{
+					"id": "l_it_emotions_caractere",
+					"title": "Émotions et caractère",
+					"course": "Vocabulaire/Emotions_et_Caractere.txt",
+					"exercises": "Vocabulaire/Emotions_et_Caractere.json",
+					"prerequisites": [
+						"l_it_hotel_voyage"
+					],
+					"sheet": "lesson_fr_it_l_it_emotions_caractere.json"
+				},
+				{
+					"id": "l_it_medias_environnement",
+					"title": "Médias, technologie et environnement",
+					"course": "Vocabulaire/Medias_Technologie_Environnement.txt",
+					"exercises": "Vocabulaire/Medias_Technologie_Environnement.json",
+					"prerequisites": [
+						"l_it_emotions_caractere"
+					],
+					"sheet": "lesson_fr_it_l_it_medias_environnement.json"
+				}
+			]
+		},
+		{
+			"id": "u12_culture_et_situations",
+			"title": "Culture, études et société italiennes",
+			"description": "Études et formalités, régions, cuisine et traditions, art/musique/cinéma, fêtes et calendrier, Italie contemporaine.",
+			"lessons": [
+				{
+					"id": "l_it_etudes_formalites",
+					"title": "Études supérieures et formalités administratives",
+					"course": "Culture/Etudes_et_Formalites.txt",
+					"exercises": "Culture/Etudes_et_Formalites.json",
+					"prerequisites": [
+						"l_it_medias_environnement"
+					],
+					"sheet": "lesson_fr_it_l_it_etudes_formalites.json"
+				},
+				{
+					"id": "l_it_regions_italiennes",
+					"title": "Les régions italiennes",
+					"course": "Culture/Regions_italiennes.txt",
+					"exercises": "Culture/Regions_italiennes.json",
+					"prerequisites": [
+						"l_it_etudes_formalites"
+					],
+					"sheet": "lesson_fr_it_l_it_regions_italiennes.json"
+				},
+				{
+					"id": "l_it_cuisine_traditions",
+					"title": "Cuisine et traditions régionales",
+					"course": "Culture/Cuisine_et_Traditions.txt",
+					"exercises": "Culture/Cuisine_et_Traditions.json",
+					"prerequisites": [
+						"l_it_regions_italiennes"
+					],
+					"sheet": "lesson_fr_it_l_it_cuisine_traditions.json"
+				},
+				{
+					"id": "l_it_art_musique_cinema",
+					"title": "Art, musique et cinéma",
+					"course": "Culture/Art_Musique_Cinema.txt",
+					"exercises": "Culture/Art_Musique_Cinema.json",
+					"prerequisites": [
+						"l_it_cuisine_traditions"
+					],
+					"sheet": "lesson_fr_it_l_it_art_musique_cinema.json"
+				},
+				{
+					"id": "l_it_fetes_calendrier",
+					"title": "Fêtes et calendrier culturel",
+					"course": "Culture/Fetes_et_Calendrier.txt",
+					"exercises": "Culture/Fetes_et_Calendrier.json",
+					"prerequisites": [
+						"l_it_art_musique_cinema"
+					],
+					"sheet": "lesson_fr_it_l_it_fetes_calendrier.json"
+				},
+				{
+					"id": "l_it_italie_contemporaine",
+					"title": "L'Italie contemporaine",
+					"course": "Culture/Italie_Contemporaine.txt",
+					"exercises": "Culture/Italie_Contemporaine.json",
+					"prerequisites": [
+						"l_it_fetes_calendrier"
+					],
+					"sheet": "lesson_fr_it_l_it_italie_contemporaine.json"
+				}
+			]
+		},
+		{
+			"id": "u13_revisions",
+			"title": "Révisions générales",
+			"description": "Six leçons de révision transversales couvrant les bases, les temps et modes, la grammaire avancée, la vie quotidienne/culture, la vie pratique et les points avancés.",
+			"lessons": [
+				{
+					"id": "l_it_revision_bases",
+					"title": "Révision — débutant et bases",
+					"course": "Revisions/Revision_Bases.txt",
+					"exercises": "Revisions/Revision_Bases.json",
+					"prerequisites": [
+						"l_it_italie_contemporaine"
+					],
+					"sheet": "lesson_fr_it_l_it_revision_bases.json"
+				},
+				{
+					"id": "l_it_revision_temps_modes",
+					"title": "Révision — temps et modes",
+					"course": "Revisions/Revision_Temps_et_Modes.txt",
+					"exercises": "Revisions/Revision_Temps_et_Modes.json",
+					"prerequisites": [
+						"l_it_revision_bases"
+					],
+					"sheet": "lesson_fr_it_l_it_revision_temps_modes.json"
+				},
+				{
+					"id": "l_it_revision_grammaire",
+					"title": "Révision — grammaire avancée",
+					"course": "Revisions/Revision_Grammaire.txt",
+					"exercises": "Revisions/Revision_Grammaire.json",
+					"prerequisites": [
+						"l_it_revision_temps_modes"
+					],
+					"sheet": "lesson_fr_it_l_it_revision_grammaire.json"
+				},
+				{
+					"id": "l_it_revision_quotidien_culture",
+					"title": "Révision — vie quotidienne et culture",
+					"course": "Revisions/Revision_Quotidien_Culture.txt",
+					"exercises": "Revisions/Revision_Quotidien_Culture.json",
+					"prerequisites": [
+						"l_it_revision_grammaire"
+					],
+					"sheet": "lesson_fr_it_l_it_revision_quotidien_culture.json"
+				},
+				{
+					"id": "l_it_revision_vie_pratique",
+					"title": "Révision — vie pratique",
+					"course": "Revisions/Revision_Vie_Pratique.txt",
+					"exercises": "Revisions/Revision_Vie_Pratique.json",
+					"prerequisites": [
+						"l_it_revision_quotidien_culture"
+					],
+					"sheet": "lesson_fr_it_l_it_revision_vie_pratique.json"
+				},
+				{
+					"id": "l_it_revision_avance",
+					"title": "Révision — grammaire avancée 2 et vocabulaire",
+					"course": "Revisions/Revision_Avance.txt",
+					"exercises": "Revisions/Revision_Avance.json",
+					"prerequisites": [
+						"l_it_revision_vie_pratique"
+					],
+					"sheet": "lesson_fr_it_l_it_revision_avance.json"
+				}
+			]
 		}
 	]
 }

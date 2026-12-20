@@ -1,0 +1,123 @@
+{
+	"schema": 1,
+	"lesson": "l_it_hotel_voyage",
+	"src": "fr",
+	"dst": "it",
+	"title": "Hôtel et voyage — exercices",
+	"subtopics": [
+		{
+			"id": "hotel",
+			"title": "À l'hôtel",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la chambre double » ?",
+					"choices": [
+						"la camera doppia",
+						"la camera singola",
+						"la prenotazione"
+					],
+					"answer": 0,
+					"explanation": "La camera doppia = la chambre double.",
+					"id": "l_it_hotel_voyage_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le petit-déjeuner = la ___",
+					"translation": "le petit-déjeuner = la colazione",
+					"answer": [
+						"colazione"
+					],
+					"explanation": "La colazione = le petit-déjeuner.",
+					"id": "l_it_hotel_voyage_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "l'ascenseur = l'___",
+					"translation": "l'ascenseur = l'ascensore",
+					"answer": [
+						"ascensore"
+					],
+					"explanation": "L'ascensore = l'ascenseur.",
+					"id": "l_it_hotel_voyage_s01_ex03"
+				}
+			]
+		},
+		{
+			"id": "voyage",
+			"title": "Voyage",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « la valise » ?",
+					"choices": [
+						"la valigia",
+						"il bagaglio",
+						"il biglietto"
+					],
+					"answer": 0,
+					"explanation": "La valigia = la valise.",
+					"id": "l_it_hotel_voyage_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le passeport = il ___",
+					"translation": "le passeport = il passaporto",
+					"answer": [
+						"passaporto"
+					],
+					"explanation": "Il passaporto = le passeport.",
+					"id": "l_it_hotel_voyage_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le retard = il ___",
+					"translation": "le retard = il ritardo",
+					"answer": [
+						"ritardo"
+					],
+					"explanation": "Il ritardo = le retard.",
+					"id": "l_it_hotel_voyage_s02_ex03"
+				}
+			]
+		},
+		{
+			"id": "phrases",
+			"title": "Phrases",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « j'ai réservé une chambre » ?",
+					"choices": [
+						"ho prenotato una camera",
+						"ho comprato una camera",
+						"sono in camera"
+					],
+					"answer": 0,
+					"explanation": "Ho prenotato una camera = j'ai réservé une chambre.",
+					"id": "l_it_hotel_voyage_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "le vol est en retard = il volo è in ___",
+					"translation": "le vol est en retard = il volo è in ritardo",
+					"answer": [
+						"ritardo"
+					],
+					"explanation": "In ritardo = en retard.",
+					"id": "l_it_hotel_voyage_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "à quelle heure est le petit-déjeuner ? = a che ora è la ___?",
+					"translation": "à quelle heure est le petit-déjeuner ? = a che ora è la colazione?",
+					"answer": [
+						"colazione"
+					],
+					"explanation": "La colazione = le petit-déjeuner.",
+					"id": "l_it_hotel_voyage_s03_ex03"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,192 @@
+{
+	"schema": 2,
+	"id": "l_it_pronoms_possessifs",
+	"name": {
+		"fr": "Les pronoms possessifs",
+		"it": "I pronomi possessivi"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_pronoms_possessifs",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_pronoms_possessifs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mon livre"
+			],
+			"it": [
+				"il mio libro"
+			]
+		},
+		"l_it_pronoms_possessifs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ma maison"
+			],
+			"it": [
+				"la mia casa"
+			]
+		},
+		"l_it_pronoms_possessifs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mes amis"
+			],
+			"it": [
+				"i miei amici"
+			]
+		},
+		"l_it_pronoms_possessifs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ton livre"
+			],
+			"it": [
+				"il tuo libro"
+			]
+		},
+		"l_it_pronoms_possessifs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ta maison"
+			],
+			"it": [
+				"la tua casa"
+			]
+		},
+		"l_it_pronoms_possessifs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"son livre (à lui/elle)"
+			],
+			"it": [
+				"il suo libro"
+			]
+		},
+		"l_it_pronoms_possessifs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sa maison (à lui/elle)"
+			],
+			"it": [
+				"la sua casa"
+			]
+		},
+		"l_it_pronoms_possessifs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"notre maison"
+			],
+			"it": [
+				"la nostra casa"
+			]
+		},
+		"l_it_pronoms_possessifs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vos amis"
+			],
+			"it": [
+				"i vostri amici"
+			]
+		},
+		"l_it_pronoms_possessifs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"leur maison"
+			],
+			"it": [
+				"la loro casa"
+			]
+		},
+		"l_it_pronoms_possessifs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"leurs livres"
+			],
+			"it": [
+				"i loro libri"
+			]
+		},
+		"l_it_pronoms_possessifs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ce livre est le mien"
+			],
+			"it": [
+				"questo libro è il mio"
+			]
+		},
+		"l_it_pronoms_possessifs_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cette maison est la mienne"
+			],
+			"it": [
+				"questa casa è la mia"
+			]
+		},
+		"l_it_pronoms_possessifs_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un ami à moi"
+			],
+			"it": [
+				"un amico mio"
+			]
+		},
+		"l_it_pronoms_possessifs_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le livre est à moi"
+			],
+			"it": [
+				"il libro è mio"
+			]
+		},
+		"l_it_pronoms_possessifs_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mes amis arrivent aujourd'hui"
+			],
+			"it": [
+				"i miei amici arrivano oggi"
+			]
+		}
+	}
+}

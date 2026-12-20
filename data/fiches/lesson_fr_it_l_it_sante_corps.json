@@ -1,0 +1,302 @@
+{
+	"schema": 2,
+	"id": "l_it_sante_corps",
+	"name": {
+		"fr": "La santé et le corps",
+		"it": "La salute e il corpo"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_sante_corps",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_sante_corps_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la tête"
+			],
+			"it": [
+				"la testa"
+			]
+		},
+		"l_it_sante_corps_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le bras"
+			],
+			"it": [
+				"il braccio"
+			]
+		},
+		"l_it_sante_corps_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la jambe"
+			],
+			"it": [
+				"la gamba"
+			]
+		},
+		"l_it_sante_corps_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le pied"
+			],
+			"it": [
+				"il piede"
+			]
+		},
+		"l_it_sante_corps_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la main"
+			],
+			"it": [
+				"la mano"
+			]
+		},
+		"l_it_sante_corps_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'estomac"
+			],
+			"it": [
+				"lo stomaco"
+			]
+		},
+		"l_it_sante_corps_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le dos"
+			],
+			"it": [
+				"la schiena"
+			]
+		},
+		"l_it_sante_corps_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le cœur"
+			],
+			"it": [
+				"il cuore"
+			]
+		},
+		"l_it_sante_corps_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la gorge"
+			],
+			"it": [
+				"la gola"
+			]
+		},
+		"l_it_sante_corps_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le rhume"
+			],
+			"it": [
+				"il raffreddore"
+			]
+		},
+		"l_it_sante_corps_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la toux"
+			],
+			"it": [
+				"la tosse"
+			]
+		},
+		"l_it_sante_corps_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la fièvre"
+			],
+			"it": [
+				"la febbre"
+			]
+		},
+		"l_it_sante_corps_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le mal de tête"
+			],
+			"it": [
+				"il mal di testa"
+			]
+		},
+		"l_it_sante_corps_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le mal d'estomac"
+			],
+			"it": [
+				"il mal di stomaco"
+			]
+		},
+		"l_it_sante_corps_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la douleur"
+			],
+			"it": [
+				"il dolore"
+			]
+		},
+		"l_it_sante_corps_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le médicament"
+			],
+			"it": [
+				"la medicina"
+			]
+		},
+		"l_it_sante_corps_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'ordonnance"
+			],
+			"it": [
+				"la ricetta"
+			]
+		},
+		"l_it_sante_corps_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la pharmacie"
+			],
+			"it": [
+				"la farmacia"
+			]
+		},
+		"l_it_sante_corps_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'hôpital"
+			],
+			"it": [
+				"l'ospedale"
+			]
+		},
+		"l_it_sante_corps_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le médecin"
+			],
+			"it": [
+				"il medico"
+			]
+		},
+		"l_it_sante_corps_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la consultation"
+			],
+			"it": [
+				"la visita medica"
+			]
+		},
+		"l_it_sante_corps_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai mal à la tête"
+			],
+			"it": [
+				"mi fa male la testa"
+			]
+		},
+		"l_it_sante_corps_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai de la fièvre"
+			],
+			"it": [
+				"ho la febbre"
+			]
+		},
+		"l_it_sante_corps_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis enrhumé"
+			],
+			"it": [
+				"sono raffreddato"
+			]
+		},
+		"l_it_sante_corps_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je me sens mal"
+			],
+			"it": [
+				"mi sento male"
+			]
+		},
+		"l_it_sante_corps_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je vais mieux"
+			],
+			"it": [
+				"sto meglio"
+			]
+		}
+	}
+}

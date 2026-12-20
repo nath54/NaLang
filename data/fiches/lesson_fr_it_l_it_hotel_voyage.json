@@ -1,0 +1,390 @@
+{
+	"schema": 2,
+	"id": "l_it_hotel_voyage",
+	"name": {
+		"fr": "Hôtel et voyage",
+		"it": "Albergo e viaggio"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"lesson": "l_it_hotel_voyage",
+	"curriculum": "fr_it",
+	"elements": {
+		"l_it_hotel_voyage_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'hôtel"
+			],
+			"it": [
+				"l'albergo"
+			]
+		},
+		"l_it_hotel_voyage_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la chambre simple"
+			],
+			"it": [
+				"la camera singola"
+			]
+		},
+		"l_it_hotel_voyage_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la chambre double"
+			],
+			"it": [
+				"la camera doppia"
+			]
+		},
+		"l_it_hotel_voyage_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la réservation"
+			],
+			"it": [
+				"la prenotazione"
+			]
+		},
+		"l_it_hotel_voyage_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la réception"
+			],
+			"it": [
+				"la reception"
+			]
+		},
+		"l_it_hotel_voyage_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la clé"
+			],
+			"it": [
+				"la chiave"
+			]
+		},
+		"l_it_hotel_voyage_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le petit-déjeuner"
+			],
+			"it": [
+				"la colazione"
+			]
+		},
+		"l_it_hotel_voyage_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la demi-pension"
+			],
+			"it": [
+				"la mezza pensione"
+			]
+		},
+		"l_it_hotel_voyage_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la pension complète"
+			],
+			"it": [
+				"la pensione completa"
+			]
+		},
+		"l_it_hotel_voyage_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la salle de bain privée"
+			],
+			"it": [
+				"il bagno privato"
+			]
+		},
+		"l_it_hotel_voyage_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les serviettes"
+			],
+			"it": [
+				"gli asciugamani"
+			]
+		},
+		"l_it_hotel_voyage_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le wifi"
+			],
+			"it": [
+				"il wifi"
+			]
+		},
+		"l_it_hotel_voyage_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'étage"
+			],
+			"it": [
+				"il piano"
+			]
+		},
+		"l_it_hotel_voyage_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'ascenseur"
+			],
+			"it": [
+				"l'ascensore"
+			]
+		},
+		"l_it_hotel_voyage_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'addition"
+			],
+			"it": [
+				"il conto"
+			]
+		},
+		"l_it_hotel_voyage_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la valise"
+			],
+			"it": [
+				"la valigia"
+			]
+		},
+		"l_it_hotel_voyage_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le passeport"
+			],
+			"it": [
+				"il passaporto"
+			]
+		},
+		"l_it_hotel_voyage_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le billet"
+			],
+			"it": [
+				"il biglietto"
+			]
+		},
+		"l_it_hotel_voyage_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le vol"
+			],
+			"it": [
+				"il volo"
+			]
+		},
+		"l_it_hotel_voyage_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le bagage"
+			],
+			"it": [
+				"il bagaglio"
+			]
+		},
+		"l_it_hotel_voyage_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le retard"
+			],
+			"it": [
+				"il ritardo"
+			]
+		},
+		"l_it_hotel_voyage_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le départ"
+			],
+			"it": [
+				"la partenza"
+			]
+		},
+		"l_it_hotel_voyage_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'arrivée"
+			],
+			"it": [
+				"l'arrivo"
+			]
+		},
+		"l_it_hotel_voyage_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la correspondance"
+			],
+			"it": [
+				"la coincidenza"
+			]
+		},
+		"l_it_hotel_voyage_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le voyage"
+			],
+			"it": [
+				"il viaggio"
+			]
+		},
+		"l_it_hotel_voyage_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les vacances"
+			],
+			"it": [
+				"la vacanza"
+			]
+		},
+		"l_it_hotel_voyage_27": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la croisière"
+			],
+			"it": [
+				"la crociera"
+			]
+		},
+		"l_it_hotel_voyage_28": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le lac"
+			],
+			"it": [
+				"il lago"
+			]
+		},
+		"l_it_hotel_voyage_29": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai réservé une chambre"
+			],
+			"it": [
+				"ho prenotato una camera"
+			]
+		},
+		"l_it_hotel_voyage_30": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à quelle heure est le petit-déjeuner ?"
+			],
+			"it": [
+				"a che ora è la colazione?"
+			]
+		},
+		"l_it_hotel_voyage_31": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le vol est en retard"
+			],
+			"it": [
+				"il volo è in ritardo"
+			]
+		},
+		"l_it_hotel_voyage_32": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je voudrais faire le check-in"
+			],
+			"it": [
+				"vorrei fare il check-in"
+			]
+		},
+		"l_it_hotel_voyage_33": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"puis-je laisser le bagage ?"
+			],
+			"it": [
+				"posso lasciare il bagaglio?"
+			]
+		},
+		"l_it_hotel_voyage_34": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"combien coûte la chambre ?"
+			],
+			"it": [
+				"quanto costa la camera?"
+			]
+		}
+	}
+}

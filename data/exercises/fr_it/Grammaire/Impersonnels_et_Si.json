@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_it_impersonnels_si",
+	"src": "fr",
+	"dst": "it",
+	"title": "Verbes impersonnels et constructions avec si — exercices",
+	"subtopics": [
+		{
+			"id": "bisogna",
+			"title": "Bisogna, ci vuole, basta",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « il faut étudier » ?",
+					"choices": [
+						"bisogna studiare",
+						"bisogna studiato",
+						"ci vuole studiare"
+					],
+					"answer": 0,
+					"explanation": "Bisogna + infinitif : bisogna studiare.",
+					"id": "l_it_impersonnels_si_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il faut se dépêcher = bisogna ___ presto",
+					"translation": "il faut se dépêcher = bisogna fare presto",
+					"answer": [
+						"fare"
+					],
+					"explanation": "Bisogna fare presto = il faut se dépêcher.",
+					"id": "l_it_impersonnels_si_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il faut de la patience = ci ___ pazienza",
+					"translation": "il faut de la patience = ci vuole pazienza",
+					"answer": [
+						"vuole"
+					],
+					"explanation": "Ci vuole pazienza = il faut de la patience.",
+					"id": "l_it_impersonnels_si_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : il faut deux heures",
+					"answer": [
+						"ci vogliono due ore"
+					],
+					"explanation": "Ci vogliono due ore = il faut deux heures.",
+					"id": "l_it_impersonnels_si_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "basta",
+			"title": "Basta et autres",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « ça suffit » ?",
+					"choices": [
+						"basta così",
+						"basta un minuto",
+						"non basta"
+					],
+					"answer": 0,
+					"explanation": "Basta così = ça suffit comme ça.",
+					"id": "l_it_impersonnels_si_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il suffit d'une minute = basta un ___",
+					"translation": "il suffit d'une minute = basta un minuto",
+					"answer": [
+						"minuto"
+					],
+					"explanation": "Basta un minuto = il suffit d'une minute.",
+					"id": "l_it_impersonnels_si_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "on dit que... = si dice ___...",
+					"translation": "on dit que... = si dice che...",
+					"answer": [
+						"che"
+					],
+					"explanation": "Si dice che... = on dit que...",
+					"id": "l_it_impersonnels_si_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : on ne sait pas",
+					"answer": [
+						"non si sa"
+					],
+					"explanation": "Non si sa = on ne sait pas.",
+					"id": "l_it_impersonnels_si_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "si",
+			"title": "Si impersonnel",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dit-on « on voit qu'il est fatigué » ?",
+					"choices": [
+						"si vede che è stanco",
+						"si vede che sia stanco",
+						"si guarda che è stanco"
+					],
+					"answer": 0,
+					"explanation": "Si vede che è stanco = on voit qu'il est fatigué.",
+					"id": "l_it_impersonnels_si_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "on peut = si ___",
+					"translation": "on peut = si può",
+					"answer": [
+						"può"
+					],
+					"explanation": "Si può = on peut.",
+					"id": "l_it_impersonnels_si_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "il est interdit de fumer = non si può ___",
+					"translation": "il est interdit de fumer = non si può fumare",
+					"answer": [
+						"fumare"
+					],
+					"explanation": "Non si può fumare = il est interdit de fumer.",
+					"id": "l_it_impersonnels_si_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : comment dit-on... ?",
+					"answer": [
+						"come si dice"
+					],
+					"explanation": "Come si dice...? = comment dit-on... ?",
+					"id": "l_it_impersonnels_si_s03_ex04"
+				}
+			]
+		}
+	]
+}
