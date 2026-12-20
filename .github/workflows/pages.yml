@@ -1,0 +1,65 @@
+name: Deploy HTML5 to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  web:
+    name: Export Web and publish gh-pages
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Godot 4.7.2 and Web export templates
+        run: |
+          set -e
+          VERSION=4.7.2
+          BASE="https://github.com/godotengine/godot/releases/download/${VERSION}-stable"
+          wget -q "${BASE}/Godot_v${VERSION}-stable_linux.x86_64.zip"
+          unzip -q "Godot_v${VERSION}-stable_linux.x86_64.zip"
+          chmod +x "Godot_v${VERSION}-stable_linux.x86_64"
+          sudo mv "Godot_v${VERSION}-stable_linux.x86_64" /usr/local/bin/godot
+
+          wget -q "${BASE}/Godot_v${VERSION}-stable_export_templates.tpz"
+          mkdir -p "$HOME/.local/share/godot/export_templates/${VERSION}.stable"
+          unzip -q "Godot_v${VERSION}-stable_export_templates.tpz" -d /tmp/godot-templates
+          cp /tmp/godot-templates/templates/web_* "$HOME/.local/share/godot/export_templates/${VERSION}.stable/"
+
+      - name: Import project
+        run: |
+          godot --headless --editor --quit-after 5000 --path . || true
+          godot --headless --editor --quit-after 5000 --path . || true
+
+      - name: Export Web
+        run: |
+          mkdir -p build/web
+          godot --headless --path . --export-release "Web" build/web/index.html
+
+      - name: Deploy to gh-pages branch
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin gh-pages
+          rm -rf /tmp/gh-pages
+          git worktree add --detach /tmp/gh-pages origin/gh-pages
+          find /tmp/gh-pages -mindepth 1 -maxdepth 1 ! -name privacy.html -exec rm -rf {} +
+          cp -a build/web/. /tmp/gh-pages/
+          touch /tmp/gh-pages/.nojekyll
+          cd /tmp/gh-pages
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No gh-pages changes to publish."
+          else
+            git commit -m "Deploy web build from ${GITHUB_SHA::7}"
+            git push origin HEAD:gh-pages
+          fi

@@ -149,6 +149,8 @@ See `docs/dev/TODO.md` for the localization roadmap.
 - **Godot 4.7.2** (GL Compatibility renderer).
 - For Android exports: Android SDK Platform 37, Build-Tools 37.0.0, JDK 17, and the
   Godot Android build template installed in `android/`.
+- For Web exports: the Godot 4.7.2 Web export templates installed in the editor
+  (Editor → Manage Export Templates).
 - Python 3.9+ for the data-maintenance scripts (optional).
 
 ## Running
@@ -188,6 +190,29 @@ CI runs the same checks on every push and pull request (`.github/workflows/ci.ym
 On a fresh clone, let Godot import the project once (open the editor, or run
 `godot --headless --editor --quit-after 5000 --path .`) before the boot smoke test.
 The GDScript tests themselves do not need imported textures or fonts.
+
+## Web export and GitHub Pages
+
+The **Web** export preset writes an HTML5 build to `build/web/index.html`. It uses
+`variant/thread_support=false`, so the game runs on static hosts such as GitHub Pages
+without requiring COOP/COEP headers.
+
+```bash
+# Local HTML5 export (requires the Godot Web export templates)
+godot --headless --path . --export-release "Web" build/web/index.html
+```
+
+Pushing to `main` also runs `.github/workflows/pages.yml`: it exports the Web build and
+publishes it to the `gh-pages` branch while preserving `privacy.html`. In the repository
+settings, set **Pages → Build and deployment → Source** to **Deploy from a branch**,
+branch **gh-pages**, folder **/(root)**. The app is then available at
+<https://nath54.github.io/NaLang/> and the privacy policy remains at
+<https://nath54.github.io/NaLang/privacy.html>.
+
+```bash
+# Export every preset (Windows, Linux, Android APK/AAB and Web)
+python tools/export_all.py --godot "D:/path/to/Godot_v4.7.2-stable_win64.exe"
+```
 
 ## Project structure
 
@@ -231,7 +256,7 @@ res/
   Merriweather/         UI font (SIL OFL)
 tools/                  Python maintenance scripts (incl. ascii_paths.py)
 tests/                  Headless GDScript tests + pytest suite
-.github/workflows/      CI (lint, pytest, headless Godot tests)
+.github/workflows/      CI (lint, pytest, headless Godot tests) and Pages deployment
 Makefile                Local check targets
 docs/dev/               Technical roadmap, content guide and codebase inventory
 ```
@@ -383,7 +408,7 @@ python tools/compute_importance.py --dry-run
 # Validate BBCode tags in generated courses
 python data/verify_errors.py
 
-# Export every preset and write build/SHA256SUMS-<version>.txt
+# Export every preset (including Web) and write build/SHA256SUMS-<version>.txt
 python tools/export_all.py --godot "D:/path/to/Godot_v4.7.2-stable_win64.exe"
 
 # Publish the release and upload build artifacts to GitHub

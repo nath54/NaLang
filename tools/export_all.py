@@ -76,6 +76,10 @@ def find_godot(explicit: str | None) -> str:
 
 def run_export(godot: str, name: str, export_path: str) -> None:
     target = ROOT / export_path
+    if target.suffix.lower() == ".html":
+        # Web exports produce a bundle of files next to index.html. Clear the
+        # directory so stale files from a previous export are not published.
+        shutil.rmtree(target.parent, ignore_errors=True)
     target.parent.mkdir(parents=True, exist_ok=True)
     command = [
         godot,
@@ -112,6 +116,19 @@ def write_checksums(paths: list[Path], version: str) -> Path:
     return checksum_path
 
 
+def artifact_files(presets: list[tuple[str, str]]) -> list[Path]:
+    files: list[Path] = []
+    for _, export_path in presets:
+        target = ROOT / export_path
+        if not target.is_file():
+            raise RuntimeError(f"missing export: {target}")
+        if target.suffix.lower() == ".html":
+            files.extend(sorted(path for path in target.parent.rglob("*") if path.is_file()))
+        else:
+            files.append(target)
+    return files
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Export all Godot presets and write checksums.")
     parser.add_argument("--godot", help="Path to the Godot executable (or set GODOT).")
@@ -136,11 +153,7 @@ def main() -> int:
     if args.dry_run:
         return 0
 
-    exported_paths = [ROOT / export_path for _, export_path in presets]
-    missing = [path for path in exported_paths if not path.is_file()]
-    if missing:
-        raise RuntimeError("missing export(s): " + ", ".join(str(path) for path in missing))
-
+    exported_paths = artifact_files(presets)
     checksum_path = write_checksums(exported_paths, version)
     print(f"\nChecksums: {checksum_path.relative_to(ROOT)}")
     for path in exported_paths:

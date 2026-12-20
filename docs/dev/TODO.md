@@ -5,7 +5,7 @@
 > This is the current, prioritized roadmap. Completed release history is in git;
 > finished implementation checklists are intentionally not kept here.
 
-## Current state (0.9.8.7)
+## Current state (0.9.8.8)
 
 - `fr→de` and `en→fr` courses are complete with exercises and handcrafted lesson sheets.
 - Lesson sheet validation is wired into quiz results and counts toward mastery statistics.
@@ -14,6 +14,7 @@
 - Android touch scrolling is fixed on statistics, progression, sheet and course pages.
 - Exports and GitHub releases are scripted through `tools/export_all.py` and
   `tools/publish_release.py`.
+- HTML5 export and GitHub Pages deployment are available (`Web` preset, `pages.yml`).
 
 ## Next priorities
 
