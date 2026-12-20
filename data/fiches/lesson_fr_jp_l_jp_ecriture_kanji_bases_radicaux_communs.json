@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_ecriture_kanji_bases_radicaux_communs",
+	"name": {
+		"fr": "Radicaux Communs",
+		"jp": "Radicaux Communs（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_ecriture_kanji_bases_radicaux_communs",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_ecriture_kanji_bases_radicaux_communs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"personne"
+			],
+			"jp": [
+				"人"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_radicaux_communs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bouche"
+			],
+			"jp": [
+				"口"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_radicaux_communs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"montagne"
+			],
+			"jp": [
+				"山"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_radicaux_communs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rivière"
+			],
+			"jp": [
+				"川"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_radicaux_communs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"soleil"
+			],
+			"jp": [
+				"日"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_radicaux_communs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lune"
+			],
+			"jp": [
+				"月"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_radicaux_communs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"arbre"
+			],
+			"jp": [
+				"木"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_radicaux_communs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"eau"
+			],
+			"jp": [
+				"水"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_radicaux_communs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"feu"
+			],
+			"jp": [
+				"火"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_radicaux_communs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cœur"
+			],
+			"jp": [
+				"心"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_radicaux_communs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"main"
+			],
+			"jp": [
+				"手"
+			]
+		},
+		"l_jp_ecriture_kanji_bases_radicaux_communs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"œil"
+			],
+			"jp": [
+				"目"
+			]
+		}
+	}
+}

@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "l_jp_grammaire_structures_avancees_forme_passive",
+	"name": {
+		"fr": "Forme Passive",
+		"jp": "Forme Passive（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_grammaire_structures_avancees_forme_passive",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_grammaire_structures_avancees_forme_passive_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a été félicité par le professeur"
+			],
+			"jp": [
+				"彼は先生に褒められました"
+			]
+		},
+		"l_jp_grammaire_structures_avancees_forme_passive_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Une nouvelle entreprise a été construite hier"
+			],
+			"jp": [
+				"会社は昨日新しいビルが建てられました"
+			]
+		},
+		"l_jp_grammaire_structures_avancees_forme_passive_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Son téléphone a été cassé par son petit frère"
+			],
+			"jp": [
+				"彼は弟に携帯を壊されました"
+			]
+		},
+		"l_jp_grammaire_structures_avancees_forme_passive_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le président a assisté à la réunion ce matin"
+			],
+			"jp": [
+				"社長は今朝会議に出席されました"
+			]
+		},
+		"l_jp_grammaire_structures_avancees_forme_passive_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kono hon wa ooku no hito ni yomareteimasu"
+			],
+			"jp": [
+				"この本は多くの人に読まれています"
+			]
+		},
+		"l_jp_grammaire_structures_avancees_forme_passive_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kare wa sensei ni homeraremashita"
+			],
+			"jp": [
+				"彼は先生に褒められました"
+			]
+		},
+		"l_jp_grammaire_structures_avancees_forme_passive_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kaisha wa kinou atarashii biru ga tateraremashita"
+			],
+			"jp": [
+				"会社は昨日新しいビルが建てられました"
+			]
+		},
+		"l_jp_grammaire_structures_avancees_forme_passive_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kare wa otouto ni keitai wo kowasaremashita"
+			],
+			"jp": [
+				"彼は弟に携帯を壊されました"
+			]
+		},
+		"l_jp_grammaire_structures_avancees_forme_passive_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Shachou wa kesa kaigi ni shusseki saremashita"
+			],
+			"jp": [
+				"社長は今朝会議に出席されました"
+			]
+		}
+	}
+}

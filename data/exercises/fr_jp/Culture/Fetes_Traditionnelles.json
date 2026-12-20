@@ -12,63 +12,90 @@
 				{
 					"id": "l_jp_culture_fetes_traditionnelles_ex_01",
 					"type": "typing",
-					"prompt": "Nous avons fait flotter des lanternes avec ma famille",
+					"prompt": "hanami",
 					"answer": [
-						"家族と一緒に灯篭流しをしました。"
+						"花見"
 					],
 					"explanation": "Traduire en japonais."
 				},
 				{
 					"id": "l_jp_culture_fetes_traditionnelles_ex_02",
 					"type": "typing",
-					"prompt": "Pour la Fête des Enfants, nous décorons avec des carpes en tissu",
+					"prompt": "fête des filles",
 					"answer": [
-						"こどもの日には鯉のぼりを飾ります。"
+						"ひな祭り"
 					],
 					"explanation": "Traduire en japonais."
 				},
 				{
 					"id": "l_jp_culture_fetes_traditionnelles_ex_03",
 					"type": "typing",
-					"prompt": "Lors de la fête de Tanabata, nous écrivons nos souhaits et les accrochons à des branches de bambou",
+					"prompt": "fête des garçons",
 					"answer": [
-						"七夕に願い事を書いて竹に飾ります。"
+						"端午の節句"
 					],
 					"explanation": "Traduire en japonais."
 				},
 				{
 					"id": "l_jp_culture_fetes_traditionnelles_ex_04",
 					"type": "typing",
-					"prompt": "Shinnen akemashite omedetō gozaimasu",
+					"prompt": "fête de l'étoile",
 					"answer": [
-						"新年明けましておめでとうございます。"
+						"七夕"
 					],
 					"explanation": "Traduire en japonais."
 				},
 				{
 					"id": "l_jp_culture_fetes_traditionnelles_ex_05",
 					"type": "typing",
-					"prompt": "Kazoku to issho ni tōrō nagashi o shimashita",
+					"prompt": "lanternes flottantes",
 					"answer": [
-						"家族と一緒に灯篭流しをしました。"
+						"灯籠流し"
 					],
 					"explanation": "Traduire en japonais."
 				},
 				{
 					"id": "l_jp_culture_fetes_traditionnelles_ex_06",
 					"type": "typing",
-					"prompt": "Kodomo no hi ni wa koinobori o kazarimasu",
+					"prompt": "Nouvel An",
 					"answer": [
-						"こどもの日には鯉のぼりを飾ります。"
+						"お正月"
 					],
 					"explanation": "Traduire en japonais."
 				},
 				{
 					"id": "l_jp_culture_fetes_traditionnelles_ex_07",
 					"type": "typing",
-					"prompt": "Tanabata ni negaigoto o kaite take ni kazarimasu",
+					"prompt": "matsuri",
 					"answer": [
-						"七夕に願い事を書いて竹に飾ります。"
+						"祭り"
+					],
+					"explanation": "Traduire en japonais."
+				},
+				{
+					"id": "l_jp_culture_fetes_traditionnelles_ex_08",
+					"type": "typing",
+					"prompt": "feux d'artifice",
+					"answer": [
+						"花火"
+					],
+					"explanation": "Traduire en japonais."
+				},
+				{
+					"id": "l_jp_culture_fetes_traditionnelles_ex_09",
+					"type": "typing",
+					"prompt": "fête des morts",
+					"answer": [
+						"お盆"
+					],
+					"explanation": "Traduire en japonais."
+				},
+				{
+					"id": "l_jp_culture_fetes_traditionnelles_ex_10",
+					"type": "typing",
+					"prompt": "Shichi-Go-San",
+					"answer": [
+						"七五三"
 					],
 					"explanation": "Traduire en japonais."
 				}

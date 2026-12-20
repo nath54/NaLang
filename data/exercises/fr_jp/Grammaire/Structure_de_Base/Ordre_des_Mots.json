@@ -21,54 +21,81 @@
 				{
 					"id": "l_jp_grammaire_structure_de_base_ordre_des_mots_ex_02",
 					"type": "typing",
-					"prompt": "Il lit un livre",
+					"prompt": "Il boit de l'eau",
 					"answer": [
-						"彼は本を読みます。"
+						"彼は水を飲みます。"
 					],
 					"explanation": "Traduire en japonais."
 				},
 				{
 					"id": "l_jp_grammaire_structure_de_base_ordre_des_mots_ex_03",
 					"type": "typing",
-					"prompt": "Je suis étudiant",
+					"prompt": "Elle lit un livre",
 					"answer": [
-						"私は学生です。"
+						"彼女は本を読みます。"
 					],
 					"explanation": "Traduire en japonais."
 				},
 				{
 					"id": "l_jp_grammaire_structure_de_base_ordre_des_mots_ex_04",
 					"type": "typing",
-					"prompt": "Le chat mange du poisson",
+					"prompt": "Nous allons à l'école",
 					"answer": [
-						"猫が魚を食べます。"
+						"私たちは学校へ行きます。"
 					],
 					"explanation": "Traduire en japonais."
 				},
 				{
 					"id": "l_jp_grammaire_structure_de_base_ordre_des_mots_ex_05",
 					"type": "typing",
-					"prompt": "Je joue dans le parc",
+					"prompt": "Le chat mange du poisson",
 					"answer": [
-						"公園で遊びます。"
+						"猫は魚を食べます。"
 					],
 					"explanation": "Traduire en japonais."
 				},
 				{
 					"id": "l_jp_grammaire_structure_de_base_ordre_des_mots_ex_06",
 					"type": "typing",
-					"prompt": "Je vais à l'école",
+					"prompt": "Je regarde la télévision",
 					"answer": [
-						"学校に行きます。"
+						"私はテレビを見ます。"
 					],
 					"explanation": "Traduire en japonais."
 				},
 				{
 					"id": "l_jp_grammaire_structure_de_base_ordre_des_mots_ex_07",
 					"type": "typing",
-					"prompt": "J'étudie le japonais à l'école tous les matins à 7 heures",
+					"prompt": "Il écrit une lettre",
 					"answer": [
-						"私は毎朝7時に学校で日本語を勉強します。"
+						"彼は手紙を書きます。"
+					],
+					"explanation": "Traduire en japonais."
+				},
+				{
+					"id": "l_jp_grammaire_structure_de_base_ordre_des_mots_ex_08",
+					"type": "typing",
+					"prompt": "Elle écoute de la musique",
+					"answer": [
+						"彼女は音楽を聞きます。"
+					],
+					"explanation": "Traduire en japonais."
+				},
+				{
+					"id": "l_jp_grammaire_structure_de_base_ordre_des_mots_ex_09",
+					"type": "typing",
+					"prompt": "Je parle japonais",
+					"answer": [
+						"私は日本語を話します。"
+					],
+					"explanation": "Traduire en japonais."
+				},
+				{
+					"id": "l_jp_grammaire_structure_de_base_ordre_des_mots_ex_10",
+					"type": "typing",
+					"prompt": "Le chien court dans le parc",
+					"answer": [
+						"犬は公園を走ります。"
 					],
 					"explanation": "Traduire en japonais."
 				}

@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_jp_expressions_idiomatiques_kotowaza_proverbes",
+	"name": {
+		"fr": "Kotowaza Proverbes",
+		"jp": "Kotowaza Proverbes（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_expressions_idiomatiques_kotowaza_proverbes",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_expressions_idiomatiques_kotowaza_proverbes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Même le singe tombe de l'arbre"
+			],
+			"jp": [
+				"猿も木から落ちる"
+			]
+		},
+		"l_jp_expressions_idiomatiques_kotowaza_proverbes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Avec de la patience, on vient à bout de tout"
+			],
+			"jp": [
+				"石の上にも三年"
+			]
+		},
+		"l_jp_expressions_idiomatiques_kotowaza_proverbes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tomber sept fois et se relever huit fois"
+			],
+			"jp": [
+				"七転び八起き"
+			]
+		},
+		"l_jp_expressions_idiomatiques_kotowaza_proverbes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Préférer le concret aux apparences"
+			],
+			"jp": [
+				"花より団子"
+			]
+		},
+		"l_jp_expressions_idiomatiques_kotowaza_proverbes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La grenouille au fond du puits ne connaît pas la mer"
+			],
+			"jp": [
+				"井の中の蛙大海を知らず"
+			]
+		},
+		"l_jp_expressions_idiomatiques_kotowaza_proverbes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Plus on se dépêche, plus il faut prendre son temps"
+			],
+			"jp": [
+				"急がば回れ"
+			]
+		},
+		"l_jp_expressions_idiomatiques_kotowaza_proverbes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La persévérance est une force"
+			],
+			"jp": [
+				"継続は力なり"
+			]
+		},
+		"l_jp_expressions_idiomatiques_kotowaza_proverbes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Un voyage de mille lieues commence par un pas"
+			],
+			"jp": [
+				"千里の道も一歩から"
+			]
+		},
+		"l_jp_expressions_idiomatiques_kotowaza_proverbes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Chaque rencontre est unique"
+			],
+			"jp": [
+				"一期一会"
+			]
+		},
+		"l_jp_expressions_idiomatiques_kotowaza_proverbes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ne pas oublier ses débuts"
+			],
+			"jp": [
+				"初心忘るべからず"
+			]
+		}
+	}
+}

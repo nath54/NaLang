@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_culture_etiquette",
+	"name": {
+		"fr": "Etiquette",
+		"jp": "Etiquette（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_culture_etiquette",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_culture_etiquette_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a fait une révérence profonde"
+			],
+			"jp": [
+				"彼は深いお辞儀をしました。"
+			]
+		},
+		"l_jp_culture_etiquette_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai rencontré M. Tanaka"
+			],
+			"jp": [
+				"田中さんに会いました。"
+			]
+		},
+		"l_jp_culture_etiquette_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis désolé d'être en retard"
+			],
+			"jp": [
+				"遅れてすみませんでした。"
+			]
+		},
+		"l_jp_culture_etiquette_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Merci pour le repas"
+			],
+			"jp": [
+				"ごちそうさまでした。"
+			]
+		},
+		"l_jp_culture_etiquette_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Faites attention lorsque vous utilisez les baguettes"
+			],
+			"jp": [
+				"箸を使うときは注意してください。"
+			]
+		},
+		"l_jp_culture_etiquette_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ohayou gozaimasu"
+			],
+			"jp": [
+				"おはようございます。"
+			]
+		},
+		"l_jp_culture_etiquette_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kare wa fukai ojigi o shimashita"
+			],
+			"jp": [
+				"彼は深いお辞儀をしました。"
+			]
+		},
+		"l_jp_culture_etiquette_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tanaka-san ni aimashita"
+			],
+			"jp": [
+				"田中さんに会いました。"
+			]
+		},
+		"l_jp_culture_etiquette_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Okurete sumimasen deshita"
+			],
+			"jp": [
+				"遅れてすみませんでした。"
+			]
+		},
+		"l_jp_culture_etiquette_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Gochisousama deshita"
+			],
+			"jp": [
+				"ごちそうさまでした。"
+			]
+		},
+		"l_jp_culture_etiquette_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Hashi o tsukau toki wa chuui shite kudasai"
+			],
+			"jp": [
+				"箸を使うときは注意してください。"
+			]
+		},
+		"l_jp_culture_etiquette_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonjour"
+			],
+			"jp": [
+				"こんにちは"
+			]
+		}
+	}
+}

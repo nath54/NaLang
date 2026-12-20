@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_parties_du_discours_verbes",
+	"name": {
+		"fr": "Verbes",
+		"jp": "Verbes（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_parties_du_discours_verbes",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_parties_du_discours_verbes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle mange des sushis"
+			],
+			"jp": [
+				"彼女は寿司を食べる。"
+			]
+		},
+		"l_jp_parties_du_discours_verbes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il fait du sport"
+			],
+			"jp": [
+				"彼はスポーツをする。"
+			]
+		},
+		"l_jp_parties_du_discours_verbes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je peux parler japonais"
+			],
+			"jp": [
+				"日本語を話すことができる。"
+			]
+		},
+		"l_jp_parties_du_discours_verbes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si j'ai le temps, j'irai"
+			],
+			"jp": [
+				"もし時間があれば、行きます。"
+			]
+		},
+		"l_jp_parties_du_discours_verbes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kare wa mainichi tegami o kaku"
+			],
+			"jp": [
+				"彼は毎日手紙を書く。"
+			]
+		},
+		"l_jp_parties_du_discours_verbes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kanojo wa sushi o taberu"
+			],
+			"jp": [
+				"彼女は寿司を食べる。"
+			]
+		},
+		"l_jp_parties_du_discours_verbes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kare wa supootsu o suru"
+			],
+			"jp": [
+				"彼はスポーツをする。"
+			]
+		},
+		"l_jp_parties_du_discours_verbes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'écris"
+			],
+			"jp": [
+				"書きます"
+			]
+		},
+		"l_jp_parties_du_discours_verbes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je mange"
+			],
+			"jp": [
+				"食べます"
+			]
+		},
+		"l_jp_parties_du_discours_verbes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je fais"
+			],
+			"jp": [
+				"します"
+			]
+		},
+		"l_jp_parties_du_discours_verbes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je viens"
+			],
+			"jp": [
+				"来ます"
+			]
+		},
+		"l_jp_parties_du_discours_verbes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je n'écris pas"
+			],
+			"jp": [
+				"書きません"
+			]
+		}
+	}
+}

@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_parties_du_discours_pronoms",
+	"name": {
+		"fr": "Pronoms",
+		"jp": "Pronoms（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_parties_du_discours_pronoms",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_parties_du_discours_pronoms_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous sommes amis"
+			],
+			"jp": [
+				"私たちは友達です。"
+			]
+		},
+		"l_jp_parties_du_discours_pronoms_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ceci est mon livre"
+			],
+			"jp": [
+				"これは私の本です。"
+			]
+		},
+		"l_jp_parties_du_discours_pronoms_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ceci est notre maison"
+			],
+			"jp": [
+				"これは私たちの家です。"
+			]
+		},
+		"l_jp_parties_du_discours_pronoms_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Qu'est-ce que c'est ?"
+			],
+			"jp": [
+				"これは何ですか？"
+			]
+		},
+		"l_jp_parties_du_discours_pronoms_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Qui est cette personne ?"
+			],
+			"jp": [
+				"この人は誰ですか？"
+			]
+		},
+		"l_jp_parties_du_discours_pronoms_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Watashi wa gakusei desu"
+			],
+			"jp": [
+				"私は学生です。"
+			]
+		},
+		"l_jp_parties_du_discours_pronoms_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Watashitachi wa tomodachi desu"
+			],
+			"jp": [
+				"私たちは友達です。"
+			]
+		},
+		"l_jp_parties_du_discours_pronoms_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kore wa watashi no hon desu"
+			],
+			"jp": [
+				"これは私の本です。"
+			]
+		},
+		"l_jp_parties_du_discours_pronoms_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kore wa watashitachi no ie desu"
+			],
+			"jp": [
+				"これは私たちの家です。"
+			]
+		},
+		"l_jp_parties_du_discours_pronoms_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kore wa nan desu ka?"
+			],
+			"jp": [
+				"これは何ですか？"
+			]
+		},
+		"l_jp_parties_du_discours_pronoms_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kono hito wa dare desu ka?"
+			],
+			"jp": [
+				"この人は誰ですか？"
+			]
+		},
+		"l_jp_parties_du_discours_pronoms_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je - neutre/formel"
+			],
+			"jp": [
+				"私"
+			]
+		}
+	}
+}

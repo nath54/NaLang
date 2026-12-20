@@ -1,0 +1,104 @@
+{
+	"schema": 2,
+	"id": "l_jp_grammaire_particules_particules_direction_he_ni",
+	"name": {
+		"fr": "Particules Direction he ni",
+		"jp": "Particules Direction he ni（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_grammaire_particules_particules_direction_he_ni",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_grammaire_particules_particules_direction_he_ni_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais à la bibliothèque"
+			],
+			"jp": [
+				"図書館に行きます。"
+			]
+		},
+		"l_jp_grammaire_particules_particules_direction_he_ni_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je me lève à 7 heures"
+			],
+			"jp": [
+				"7時に起きます。"
+			]
+		},
+		"l_jp_grammaire_particules_particules_direction_he_ni_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je donne un livre à lui"
+			],
+			"jp": [
+				"彼に本をあげます。"
+			]
+		},
+		"l_jp_grammaire_particules_particules_direction_he_ni_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ni"
+			],
+			"jp": [
+				"Les Particules de Direction en Japonais : へ (e) et に"
+			]
+		},
+		"l_jp_grammaire_particules_particules_direction_he_ni_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Watashi wa gakkō e ikimasu"
+			],
+			"jp": [
+				"私は学校へ行きます。"
+			]
+		},
+		"l_jp_grammaire_particules_particules_direction_he_ni_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Toshokan ni ikimasu"
+			],
+			"jp": [
+				"図書館に行きます。"
+			]
+		},
+		"l_jp_grammaire_particules_particules_direction_he_ni_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Shichi-ji ni okimasu"
+			],
+			"jp": [
+				"7時に起きます。"
+			]
+		},
+		"l_jp_grammaire_particules_particules_direction_he_ni_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kare ni hon wo agemasu"
+			],
+			"jp": [
+				"彼に本をあげます。"
+			]
+		}
+	}
+}

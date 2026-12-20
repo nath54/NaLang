@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_ecriture_kanji_niveaux_jlpt_n3",
+	"name": {
+		"fr": "JLPT N3",
+		"jp": "JLPT N3（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_ecriture_kanji_niveaux_jlpt_n3",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_ecriture_kanji_niveaux_jlpt_n3_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"montagne"
+			],
+			"jp": [
+				"山"
+			]
+		},
+		"l_jp_ecriture_kanji_niveaux_jlpt_n3_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rivière"
+			],
+			"jp": [
+				"川"
+			]
+		},
+		"l_jp_ecriture_kanji_niveaux_jlpt_n3_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"forêt"
+			],
+			"jp": [
+				"森"
+			]
+		},
+		"l_jp_ecriture_kanji_niveaux_jlpt_n3_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bois"
+			],
+			"jp": [
+				"林"
+			]
+		},
+		"l_jp_ecriture_kanji_niveaux_jlpt_n3_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"population"
+			],
+			"jp": [
+				"人口"
+			]
+		},
+		"l_jp_ecriture_kanji_niveaux_jlpt_n3_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"volcan"
+			],
+			"jp": [
+				"火山"
+			]
+		},
+		"l_jp_ecriture_kanji_niveaux_jlpt_n3_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mercredi"
+			],
+			"jp": [
+				"水曜日"
+			]
+		},
+		"l_jp_ecriture_kanji_niveaux_jlpt_n3_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lundi"
+			],
+			"jp": [
+				"月曜日"
+			]
+		},
+		"l_jp_ecriture_kanji_niveaux_jlpt_n3_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mardi"
+			],
+			"jp": [
+				"火曜日"
+			]
+		},
+		"l_jp_ecriture_kanji_niveaux_jlpt_n3_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jeudi"
+			],
+			"jp": [
+				"木曜日"
+			]
+		},
+		"l_jp_ecriture_kanji_niveaux_jlpt_n3_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vendredi"
+			],
+			"jp": [
+				"金曜日"
+			]
+		},
+		"l_jp_ecriture_kanji_niveaux_jlpt_n3_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"samedi"
+			],
+			"jp": [
+				"土曜日"
+			]
+		}
+	}
+}

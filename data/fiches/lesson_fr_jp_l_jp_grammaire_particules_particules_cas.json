@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "l_jp_grammaire_particules_particules_cas",
+	"name": {
+		"fr": "Particules Cas",
+		"jp": "Particules Cas（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_grammaire_particules_particules_cas",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_grammaire_particules_particules_cas_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'aime les chats"
+			],
+			"jp": [
+				"猫が好きです。"
+			]
+		},
+		"l_jp_grammaire_particules_particules_cas_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le ciel est bleu"
+			],
+			"jp": [
+				"空が青いです。"
+			]
+		},
+		"l_jp_grammaire_particules_particules_cas_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je lis un livre"
+			],
+			"jp": [
+				"本を読みます。"
+			]
+		},
+		"l_jp_grammaire_particules_particules_cas_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je mange une pomme"
+			],
+			"jp": [
+				"りんごを食べます。"
+			]
+		},
+		"l_jp_grammaire_particules_particules_cas_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais à l'école"
+			],
+			"jp": [
+				"学校に行きます。"
+			]
+		},
+		"l_jp_grammaire_particules_particules_cas_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis dans la chambre"
+			],
+			"jp": [
+				"部屋にいます。"
+			]
+		},
+		"l_jp_grammaire_particules_particules_cas_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je me lève à trois heures"
+			],
+			"jp": [
+				"三時に起きます。"
+			]
+		},
+		"l_jp_grammaire_particules_particules_cas_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'étudie à la bibliothèque"
+			],
+			"jp": [
+				"図書館で勉強します。"
+			]
+		},
+		"l_jp_grammaire_particules_particules_cas_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'y vais en voiture"
+			],
+			"jp": [
+				"車で行きます。"
+			]
+		}
+	}
+}

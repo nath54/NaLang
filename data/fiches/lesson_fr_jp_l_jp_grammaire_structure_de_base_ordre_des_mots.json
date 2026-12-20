@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_jp_grammaire_structure_de_base_ordre_des_mots",
+	"name": {
+		"fr": "Ordre des Mots",
+		"jp": "Ordre des Mots（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_grammaire_structure_de_base_ordre_des_mots",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_grammaire_structure_de_base_ordre_des_mots_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je mange une pomme"
+			],
+			"jp": [
+				"私はリンゴを食べます。"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_ordre_des_mots_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il boit de l'eau"
+			],
+			"jp": [
+				"彼は水を飲みます。"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_ordre_des_mots_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle lit un livre"
+			],
+			"jp": [
+				"彼女は本を読みます。"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_ordre_des_mots_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous allons à l'école"
+			],
+			"jp": [
+				"私たちは学校へ行きます。"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_ordre_des_mots_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le chat mange du poisson"
+			],
+			"jp": [
+				"猫は魚を食べます。"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_ordre_des_mots_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je regarde la télévision"
+			],
+			"jp": [
+				"私はテレビを見ます。"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_ordre_des_mots_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il écrit une lettre"
+			],
+			"jp": [
+				"彼は手紙を書きます。"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_ordre_des_mots_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle écoute de la musique"
+			],
+			"jp": [
+				"彼女は音楽を聞きます。"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_ordre_des_mots_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je parle japonais"
+			],
+			"jp": [
+				"私は日本語を話します。"
+			]
+		},
+		"l_jp_grammaire_structure_de_base_ordre_des_mots_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le chien court dans le parc"
+			],
+			"jp": [
+				"犬は公園を走ります。"
+			]
+		}
+	}
+}

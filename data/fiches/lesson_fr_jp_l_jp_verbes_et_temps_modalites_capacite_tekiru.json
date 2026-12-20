@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_verbes_et_temps_modalites_capacite_tekiru",
+	"name": {
+		"fr": "Capacite tekiru",
+		"jp": "Capacite tekiru（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_verbes_et_temps_modalites_capacite_tekiru",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_verbes_et_temps_modalites_capacite_tekiru_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne peux pas jouer de la guitare"
+			],
+			"jp": [
+				"ギターを弾くことができない。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_capacite_tekiru_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je peux conduire une voiture"
+			],
+			"jp": [
+				"車を運転することができる。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_capacite_tekiru_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Aujourd'hui, je ne peux pas sortir"
+			],
+			"jp": [
+				"今日は外に出かけることができない。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_capacite_tekiru_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Vous pouvez prendre des photos ici"
+			],
+			"jp": [
+				"ここで写真を撮ることができます。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_capacite_tekiru_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je peux parler japonais"
+			],
+			"jp": [
+				"日本語が話せる。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_capacite_tekiru_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nihongo o hanasu koto ga dekiru"
+			],
+			"jp": [
+				"日本語を話すことができる。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_capacite_tekiru_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Gitā o hiku koto ga dekinai"
+			],
+			"jp": [
+				"ギターを弾くことができない。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_capacite_tekiru_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kuruma o unten suru koto ga dekiru"
+			],
+			"jp": [
+				"車を運転することができる。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_capacite_tekiru_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kyō wa soto ni dekakeru koto ga dekinai"
+			],
+			"jp": [
+				"今日は外に出かけることができない。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_capacite_tekiru_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Koko de shashin o toru koto ga dekimasu"
+			],
+			"jp": [
+				"ここで写真を撮ることができます。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_capacite_tekiru_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nihongo ga hanaseru"
+			],
+			"jp": [
+				"日本語が話せる。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_capacite_tekiru_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Gitā ga hikenai"
+			],
+			"jp": [
+				"ギターが弾けない。"
+			]
+		}
+	}
+}

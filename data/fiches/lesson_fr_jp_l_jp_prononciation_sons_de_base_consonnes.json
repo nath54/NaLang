@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_prononciation_sons_de_base_consonnes",
+	"name": {
+		"fr": "Consonnes",
+		"jp": "Consonnes（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_prononciation_sons_de_base_consonnes",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_prononciation_sons_de_base_consonnes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ka"
+			],
+			"jp": [
+				"か"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_consonnes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ki"
+			],
+			"jp": [
+				"き"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_consonnes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ku"
+			],
+			"jp": [
+				"く"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_consonnes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ke"
+			],
+			"jp": [
+				"け"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_consonnes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ko"
+			],
+			"jp": [
+				"こ"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_consonnes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sa"
+			],
+			"jp": [
+				"さ"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_consonnes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"shi"
+			],
+			"jp": [
+				"し"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_consonnes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"su"
+			],
+			"jp": [
+				"す"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_consonnes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"se"
+			],
+			"jp": [
+				"せ"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_consonnes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"so"
+			],
+			"jp": [
+				"そ"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_consonnes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ta"
+			],
+			"jp": [
+				"た"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_consonnes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chi"
+			],
+			"jp": [
+				"ち"
+			]
+		}
+	}
+}

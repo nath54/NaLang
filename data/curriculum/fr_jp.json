@@ -147,7 +147,8 @@
 					"exercises": "Ecriture/Kanji/Bases/Radicaux_Communs.json",
 					"prerequisites": [
 						"l_jp_ecriture_kanji_bases_ordre_des_traits"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_bases_radicaux_communs.json"
 				},
 				{
 					"id": "l_jp_ecriture_kanji_bases_traits_fondamentaux",
@@ -156,7 +157,8 @@
 					"exercises": "Ecriture/Kanji/Bases/Traits_Fondamentaux.json",
 					"prerequisites": [
 						"l_jp_ecriture_kanji_bases_radicaux_communs"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_bases_traits_fondamentaux.json"
 				},
 				{
 					"id": "l_jp_ecriture_kanji_niveaux_jlpt_n1",
@@ -165,7 +167,8 @@
 					"exercises": "Ecriture/Kanji/Niveaux/JLPT_N1.json",
 					"prerequisites": [
 						"l_jp_ecriture_kanji_bases_traits_fondamentaux"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_niveaux_jlpt_n1.json"
 				},
 				{
 					"id": "l_jp_ecriture_kanji_niveaux_jlpt_n2",
@@ -174,7 +177,8 @@
 					"exercises": "Ecriture/Kanji/Niveaux/JLPT_N2.json",
 					"prerequisites": [
 						"l_jp_ecriture_kanji_niveaux_jlpt_n1"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_niveaux_jlpt_n2.json"
 				},
 				{
 					"id": "l_jp_ecriture_kanji_niveaux_jlpt_n3",
@@ -183,7 +187,8 @@
 					"exercises": "Ecriture/Kanji/Niveaux/JLPT_N3.json",
 					"prerequisites": [
 						"l_jp_ecriture_kanji_niveaux_jlpt_n2"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_niveaux_jlpt_n3.json"
 				},
 				{
 					"id": "l_jp_ecriture_kanji_niveaux_jlpt_n4",
@@ -229,7 +234,8 @@
 					"exercises": "Prononciation/Particularites/Accent_Tonique.json",
 					"prerequisites": [
 						"l_jp_ecriture_romaji_systeme_hepburn"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_prononciation_particularites_accent_tonique.json"
 				},
 				{
 					"id": "l_jp_prononciation_particularites_sons_combines",
@@ -238,7 +244,8 @@
 					"exercises": "Prononciation/Particularites/Sons_Combines.json",
 					"prerequisites": [
 						"l_jp_prononciation_particularites_accent_tonique"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_prononciation_particularites_sons_combines.json"
 				},
 				{
 					"id": "l_jp_prononciation_particularites_sons_longs",
@@ -247,7 +254,8 @@
 					"exercises": "Prononciation/Particularites/Sons_Longs.json",
 					"prerequisites": [
 						"l_jp_prononciation_particularites_sons_combines"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_prononciation_particularites_sons_longs.json"
 				},
 				{
 					"id": "l_jp_prononciation_sons_de_base_consonnes",
@@ -256,7 +264,8 @@
 					"exercises": "Prononciation/Sons_de_Base/Consonnes.json",
 					"prerequisites": [
 						"l_jp_prononciation_particularites_sons_longs"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_prononciation_sons_de_base_consonnes.json"
 				},
 				{
 					"id": "l_jp_prononciation_sons_de_base_voyelles",
@@ -265,7 +274,8 @@
 					"exercises": "Prononciation/Sons_de_Base/Voyelles.json",
 					"prerequisites": [
 						"l_jp_prononciation_sons_de_base_consonnes"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_prononciation_sons_de_base_voyelles.json"
 				}
 			]
 		},
@@ -281,7 +291,8 @@
 					"exercises": "Grammaire/Particules/Particules_Cas.json",
 					"prerequisites": [
 						"l_jp_prononciation_sons_de_base_voyelles"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_grammaire_particules_particules_cas.json"
 				},
 				{
 					"id": "l_jp_grammaire_particules_particules_direction_he_ni",
@@ -290,7 +301,8 @@
 					"exercises": "Grammaire/Particules/Particules_Direction_he_ni.json",
 					"prerequisites": [
 						"l_jp_grammaire_particules_particules_cas"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_grammaire_particules_particules_direction_he_ni.json"
 				},
 				{
 					"id": "l_jp_grammaire_particules_particules_temps_ni_te",
@@ -299,7 +311,8 @@
 					"exercises": "Grammaire/Particules/Particules_Temps_ni_te.json",
 					"prerequisites": [
 						"l_jp_grammaire_particules_particules_direction_he_ni"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_grammaire_particules_particules_temps_ni_te.json"
 				},
 				{
 					"id": "l_jp_grammaire_particules_particules_theme_ha_ka",
@@ -308,7 +321,8 @@
 					"exercises": "Grammaire/Particules/Particules_Theme_ha_ka.json",
 					"prerequisites": [
 						"l_jp_grammaire_particules_particules_temps_ni_te"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_grammaire_particules_particules_theme_ha_ka.json"
 				},
 				{
 					"id": "l_jp_grammaire_structure_de_base_ordre_des_mots",
@@ -317,7 +331,8 @@
 					"exercises": "Grammaire/Structure_de_Base/Ordre_des_Mots.json",
 					"prerequisites": [
 						"l_jp_grammaire_particules_particules_theme_ha_ka"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_grammaire_structure_de_base_ordre_des_mots.json"
 				},
 				{
 					"id": "l_jp_grammaire_structure_de_base_phrases_simples",
@@ -346,7 +361,8 @@
 					"exercises": "Grammaire/Structures_Avancees/Comparaisons.json",
 					"prerequisites": [
 						"l_jp_grammaire_structure_de_base_questions"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_grammaire_structures_avancees_comparaisons.json"
 				},
 				{
 					"id": "l_jp_grammaire_structures_avancees_forme_causative",
@@ -355,7 +371,8 @@
 					"exercises": "Grammaire/Structures_Avancees/Forme_Causative.json",
 					"prerequisites": [
 						"l_jp_grammaire_structures_avancees_comparaisons"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_grammaire_structures_avancees_forme_causative.json"
 				},
 				{
 					"id": "l_jp_grammaire_structures_avancees_forme_passive",
@@ -364,7 +381,8 @@
 					"exercises": "Grammaire/Structures_Avancees/Forme_Passive.json",
 					"prerequisites": [
 						"l_jp_grammaire_structures_avancees_forme_causative"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_grammaire_structures_avancees_forme_passive.json"
 				},
 				{
 					"id": "l_jp_grammaire_structures_avancees_forme_potentielle",
@@ -373,7 +391,8 @@
 					"exercises": "Grammaire/Structures_Avancees/Forme_Potentielle.json",
 					"prerequisites": [
 						"l_jp_grammaire_structures_avancees_forme_passive"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_grammaire_structures_avancees_forme_potentielle.json"
 				},
 				{
 					"id": "l_jp_grammaire_structures_avancees_phrases_conditionnelles",
@@ -382,7 +401,8 @@
 					"exercises": "Grammaire/Structures_Avancees/Phrases_Conditionnelles.json",
 					"prerequisites": [
 						"l_jp_grammaire_structures_avancees_forme_potentielle"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_grammaire_structures_avancees_phrases_conditionnelles.json"
 				},
 				{
 					"id": "l_jp_grammaire_temps_et_aspect_forme_neutre",
@@ -411,7 +431,8 @@
 					"exercises": "Grammaire/Temps_et_Aspect/Futur.json",
 					"prerequisites": [
 						"l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_grammaire_temps_et_aspect_futur.json"
 				},
 				{
 					"id": "l_jp_grammaire_temps_et_aspect_passe",
@@ -447,7 +468,8 @@
 					"exercises": "Parties_du_Discours/Adjectifs.json",
 					"prerequisites": [
 						"l_jp_grammaire_temps_et_aspect_present"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_adjectifs.json"
 				},
 				{
 					"id": "l_jp_parties_du_discours_adverbes",
@@ -456,7 +478,8 @@
 					"exercises": "Parties_du_Discours/Adverbes.json",
 					"prerequisites": [
 						"l_jp_parties_du_discours_adjectifs"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_adverbes.json"
 				},
 				{
 					"id": "l_jp_parties_du_discours_compteurs",
@@ -465,7 +488,8 @@
 					"exercises": "Parties_du_Discours/Compteurs.json",
 					"prerequisites": [
 						"l_jp_parties_du_discours_adverbes"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_compteurs.json"
 				},
 				{
 					"id": "l_jp_parties_du_discours_noms",
@@ -474,7 +498,8 @@
 					"exercises": "Parties_du_Discours/Noms.json",
 					"prerequisites": [
 						"l_jp_parties_du_discours_compteurs"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_noms.json"
 				},
 				{
 					"id": "l_jp_parties_du_discours_pronoms",
@@ -483,7 +508,8 @@
 					"exercises": "Parties_du_Discours/Pronoms.json",
 					"prerequisites": [
 						"l_jp_parties_du_discours_noms"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_pronoms.json"
 				},
 				{
 					"id": "l_jp_parties_du_discours_verbes",
@@ -492,7 +518,8 @@
 					"exercises": "Parties_du_Discours/Verbes.json",
 					"prerequisites": [
 						"l_jp_parties_du_discours_pronoms"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_verbes.json"
 				}
 			]
 		},
@@ -508,7 +535,8 @@
 					"exercises": "Verbes_et_Temps/Aspects/Experientiel_takotokaaru.json",
 					"prerequisites": [
 						"l_jp_parties_du_discours_verbes"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_aspects_experientiel_takotokaaru.json"
 				},
 				{
 					"id": "l_jp_verbes_et_temps_aspects_habituel_teiru",
@@ -517,7 +545,8 @@
 					"exercises": "Verbes_et_Temps/Aspects/Habituel_teiru.json",
 					"prerequisites": [
 						"l_jp_verbes_et_temps_aspects_experientiel_takotokaaru"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_aspects_habituel_teiru.json"
 				},
 				{
 					"id": "l_jp_verbes_et_temps_aspects_progressif_teiru",
@@ -526,7 +555,8 @@
 					"exercises": "Verbes_et_Temps/Aspects/Progressif_teiru.json",
 					"prerequisites": [
 						"l_jp_verbes_et_temps_aspects_habituel_teiru"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_aspects_progressif_teiru.json"
 				},
 				{
 					"id": "l_jp_verbes_et_temps_aspects_resultatif_tearu",
@@ -535,7 +565,8 @@
 					"exercises": "Verbes_et_Temps/Aspects/Resultatif_tearu.json",
 					"prerequisites": [
 						"l_jp_verbes_et_temps_aspects_progressif_teiru"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_aspects_resultatif_tearu.json"
 				},
 				{
 					"id": "l_jp_verbes_et_temps_conjugaisons_verbes_groupe_1",
@@ -544,7 +575,8 @@
 					"exercises": "Verbes_et_Temps/Conjugaisons/Verbes_Groupe_1.json",
 					"prerequisites": [
 						"l_jp_verbes_et_temps_aspects_resultatif_tearu"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_conjugaisons_verbes_groupe_1.json"
 				},
 				{
 					"id": "l_jp_verbes_et_temps_conjugaisons_verbes_groupe_2",
@@ -553,7 +585,8 @@
 					"exercises": "Verbes_et_Temps/Conjugaisons/Verbes_Groupe_2.json",
 					"prerequisites": [
 						"l_jp_verbes_et_temps_conjugaisons_verbes_groupe_1"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_conjugaisons_verbes_groupe_2.json"
 				},
 				{
 					"id": "l_jp_verbes_et_temps_conjugaisons_verbes_irreguliers",
@@ -562,7 +595,8 @@
 					"exercises": "Verbes_et_Temps/Conjugaisons/Verbes_Irreguliers.json",
 					"prerequisites": [
 						"l_jp_verbes_et_temps_conjugaisons_verbes_groupe_2"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_conjugaisons_verbes_irreguliers.json"
 				},
 				{
 					"id": "l_jp_verbes_et_temps_formes_verbales_forme_conditionnelle",
@@ -571,7 +605,8 @@
 					"exercises": "Verbes_et_Temps/Formes_Verbales/Forme_Conditionnelle.json",
 					"prerequisites": [
 						"l_jp_verbes_et_temps_conjugaisons_verbes_irreguliers"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_formes_verbales_forme_conditionnelle.json"
 				},
 				{
 					"id": "l_jp_verbes_et_temps_formes_verbales_forme_en_te",
@@ -580,7 +615,8 @@
 					"exercises": "Verbes_et_Temps/Formes_Verbales/Forme_en_te.json",
 					"prerequisites": [
 						"l_jp_verbes_et_temps_formes_verbales_forme_conditionnelle"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_formes_verbales_forme_en_te.json"
 				},
 				{
 					"id": "l_jp_verbes_et_temps_formes_verbales_forme_imperative",
@@ -589,7 +625,8 @@
 					"exercises": "Verbes_et_Temps/Formes_Verbales/Forme_Imperative.json",
 					"prerequisites": [
 						"l_jp_verbes_et_temps_formes_verbales_forme_en_te"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_formes_verbales_forme_imperative.json"
 				},
 				{
 					"id": "l_jp_verbes_et_temps_formes_verbales_forme_volitive",
@@ -598,7 +635,8 @@
 					"exercises": "Verbes_et_Temps/Formes_Verbales/Forme_Volitive.json",
 					"prerequisites": [
 						"l_jp_verbes_et_temps_formes_verbales_forme_imperative"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_formes_verbales_forme_volitive.json"
 				},
 				{
 					"id": "l_jp_verbes_et_temps_modalites_capacite_tekiru",
@@ -607,7 +645,8 @@
 					"exercises": "Verbes_et_Temps/Modalites/Capacite_tekiru.json",
 					"prerequisites": [
 						"l_jp_verbes_et_temps_formes_verbales_forme_volitive"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_modalites_capacite_tekiru.json"
 				},
 				{
 					"id": "l_jp_verbes_et_temps_modalites_interdiction_tehaikenai",
@@ -616,7 +655,8 @@
 					"exercises": "Verbes_et_Temps/Modalites/Interdiction_tehaikenai.json",
 					"prerequisites": [
 						"l_jp_verbes_et_temps_modalites_capacite_tekiru"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_modalites_interdiction_tehaikenai.json"
 				},
 				{
 					"id": "l_jp_verbes_et_temps_modalites_necessite_nakerehanaranai",
@@ -625,7 +665,8 @@
 					"exercises": "Verbes_et_Temps/Modalites/Necessite_nakerehanaranai.json",
 					"prerequisites": [
 						"l_jp_verbes_et_temps_modalites_interdiction_tehaikenai"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_modalites_necessite_nakerehanaranai.json"
 				},
 				{
 					"id": "l_jp_verbes_et_temps_modalites_permission_temoii",
@@ -634,7 +675,8 @@
 					"exercises": "Verbes_et_Temps/Modalites/Permission_temoii.json",
 					"prerequisites": [
 						"l_jp_verbes_et_temps_modalites_necessite_nakerehanaranai"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_modalites_permission_temoii.json"
 				}
 			]
 		},
@@ -650,7 +692,8 @@
 					"exercises": "Culture/Etiquette.json",
 					"prerequisites": [
 						"l_jp_verbes_et_temps_modalites_permission_temoii"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_culture_etiquette.json"
 				},
 				{
 					"id": "l_jp_culture_fetes_traditionnelles",
@@ -659,7 +702,8 @@
 					"exercises": "Culture/Fetes_Traditionnelles.json",
 					"prerequisites": [
 						"l_jp_culture_etiquette"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_culture_fetes_traditionnelles.json"
 				},
 				{
 					"id": "l_jp_culture_histoire_de_la_langue",
@@ -668,7 +712,8 @@
 					"exercises": "Culture/Histoire_de_la_Langue.json",
 					"prerequisites": [
 						"l_jp_culture_fetes_traditionnelles"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_culture_histoire_de_la_langue.json"
 				}
 			]
 		},
@@ -694,7 +739,8 @@
 					"exercises": "Expressions_Idiomatiques/Kotowaza_Proverbes.json",
 					"prerequisites": [
 						"l_jp_expressions_idiomatiques_expressions_courantes"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_expressions_idiomatiques_kotowaza_proverbes.json"
 				},
 				{
 					"id": "l_jp_expressions_idiomatiques_yojijukugo_expressions_4_caracteres",
@@ -703,7 +749,8 @@
 					"exercises": "Expressions_Idiomatiques/Yojijukugo_Expressions_4_Caracteres.json",
 					"prerequisites": [
 						"l_jp_expressions_idiomatiques_kotowaza_proverbes"
-					]
+					],
+					"sheet": "lesson_fr_jp_l_jp_expressions_idiomatiques_yojijukugo_expressions_4_caracteres.json"
 				}
 			]
 		}

@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_prononciation_particularites_sons_longs",
+	"name": {
+		"fr": "Sons Longs",
+		"jp": "Sons Longs（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_prononciation_particularites_sons_longs",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_prononciation_particularites_sons_longs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"grand-mère"
+			],
+			"jp": [
+				"おばあさん"
+			]
+		},
+		"l_jp_prononciation_particularites_sons_longs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a mangé une pomme"
+			],
+			"jp": [
+				"彼はりんごを食べました (かれはりんごをたべました)"
+			]
+		},
+		"l_jp_prononciation_particularites_sons_longs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est professeur"
+			],
+			"jp": [
+				"彼は先生です (かれはせんせいです)"
+			]
+		},
+		"l_jp_prononciation_particularites_sons_longs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce livre est long"
+			],
+			"jp": [
+				"この本は長い (このほんはながい)"
+			]
+		},
+		"l_jp_prononciation_particularites_sons_longs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Grand-père habite loin"
+			],
+			"jp": [
+				"おじいさんはとおい所に住んでいます (おじいさんはとおいところにすんでいます)"
+			]
+		},
+		"l_jp_prononciation_particularites_sons_longs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'adore les avions"
+			],
+			"jp": [
+				"飛行機が大好きです (ひこうきがだいすきです)"
+			]
+		},
+		"l_jp_prononciation_particularites_sons_longs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"obasan"
+			],
+			"jp": [
+				"おばさん"
+			]
+		},
+		"l_jp_prononciation_particularites_sons_longs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"obaasan"
+			],
+			"jp": [
+				"おばあさん"
+			]
+		},
+		"l_jp_prononciation_particularites_sons_longs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"kare wa ringo o tabemashita"
+			],
+			"jp": [
+				"彼はりんごを食べました"
+			]
+		},
+		"l_jp_prononciation_particularites_sons_longs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"kare wa sensei desu"
+			],
+			"jp": [
+				"彼は先生です"
+			]
+		},
+		"l_jp_prononciation_particularites_sons_longs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"kono hon wa nagai"
+			],
+			"jp": [
+				"この本は長い"
+			]
+		},
+		"l_jp_prononciation_particularites_sons_longs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ojiisan wa tooi tokoro ni sundeimasu"
+			],
+			"jp": [
+				"おじいさんはとおい所に住んでいます"
+			]
+		}
+	}
+}

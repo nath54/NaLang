@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_verbes_et_temps_modalites_permission_temoii",
+	"name": {
+		"fr": "Permission temoii",
+		"jp": "Permission temoii（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_verbes_et_temps_modalites_permission_temoii",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_verbes_et_temps_modalites_permission_temoii_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Puis-je m'asseoir ici ?"
+			],
+			"jp": [
+				"ここに座ってもいいですか。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_permission_temoii_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Puis-je lire ce livre ?"
+			],
+			"jp": [
+				"この本を読んでもいいですか。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_permission_temoii_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Oui, vous pouvez l'utiliser"
+			],
+			"jp": [
+				"はい、使ってもいいです。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_permission_temoii_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est interdit de fumer ici"
+			],
+			"jp": [
+				"ここでタバコを吸ってはいけません。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_permission_temoii_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Puis-je partir maintenant ?"
+			],
+			"jp": [
+				"今、帰ってもいいですか。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_permission_temoii_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Puis-je emprunter ce stylo ?"
+			],
+			"jp": [
+				"このペンを借りてもいいですか。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_permission_temoii_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Puis-je poser une question ?"
+			],
+			"jp": [
+				"質問してもいいですか。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_permission_temoii_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Koko ni suwatte mo ii desu ka"
+			],
+			"jp": [
+				"ここに座ってもいいですか。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_permission_temoii_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kono hon wo yonde mo ii desu ka"
+			],
+			"jp": [
+				"この本を読んでもいいですか。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_permission_temoii_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Hai, tsukatte mo ii desu"
+			],
+			"jp": [
+				"はい、使ってもいいです。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_permission_temoii_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Koko de tabako wo sutte wa ikemasen"
+			],
+			"jp": [
+				"ここでタバコを吸ってはいけません。"
+			]
+		},
+		"l_jp_verbes_et_temps_modalites_permission_temoii_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ima, kaette mo ii desu ka"
+			],
+			"jp": [
+				"今、帰ってもいいですか。"
+			]
+		}
+	}
+}

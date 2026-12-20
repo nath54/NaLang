@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_parties_du_discours_noms",
+	"name": {
+		"fr": "Noms",
+		"jp": "Noms（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_parties_du_discours_noms",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_parties_du_discours_noms_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais à l'entreprise"
+			],
+			"jp": [
+				"私は会社に行きます。"
+			]
+		},
+		"l_jp_parties_du_discours_noms_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"M. Tanaka vit au Japon"
+			],
+			"jp": [
+				"田中さんは日本に住んでいます。"
+			]
+		},
+		"l_jp_parties_du_discours_noms_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est professeur"
+			],
+			"jp": [
+				"彼は先生です。"
+			]
+		},
+		"l_jp_parties_du_discours_noms_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis étudiant"
+			],
+			"jp": [
+				"私は学生です。"
+			]
+		},
+		"l_jp_parties_du_discours_noms_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il y a un chat"
+			],
+			"jp": [
+				"猫がいます。"
+			]
+		},
+		"l_jp_parties_du_discours_noms_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je lis un livre"
+			],
+			"jp": [
+				"本を読みます。"
+			]
+		},
+		"l_jp_parties_du_discours_noms_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je vais à l'école"
+			],
+			"jp": [
+				"学校に行きます。"
+			]
+		},
+		"l_jp_parties_du_discours_noms_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Watashi wa neko ga suki desu"
+			],
+			"jp": [
+				"私は猫が好きです。"
+			]
+		},
+		"l_jp_parties_du_discours_noms_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Watashi wa kaisha ni ikimasu"
+			],
+			"jp": [
+				"私は会社に行きます。"
+			]
+		},
+		"l_jp_parties_du_discours_noms_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tanaka-san wa Nihon ni sundeimasu"
+			],
+			"jp": [
+				"田中さんは日本に住んでいます。"
+			]
+		},
+		"l_jp_parties_du_discours_noms_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kare wa sensei desu"
+			],
+			"jp": [
+				"彼は先生です。"
+			]
+		},
+		"l_jp_parties_du_discours_noms_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Watashi wa gakusei desu"
+			],
+			"jp": [
+				"私は学生です。"
+			]
+		}
+	}
+}

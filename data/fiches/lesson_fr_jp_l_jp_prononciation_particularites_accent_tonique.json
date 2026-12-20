@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "l_jp_prononciation_particularites_accent_tonique",
+	"name": {
+		"fr": "Accent Tonique",
+		"jp": "Accent Tonique（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_prononciation_particularites_accent_tonique",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_prononciation_particularites_accent_tonique_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"baguettes) (H-L-H"
+			],
+			"jp": [
+				"箸"
+			]
+		},
+		"l_jp_prononciation_particularites_accent_tonique_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pluie) Tokyo (L-H), Kansai (H-L"
+			],
+			"jp": [
+				"雨"
+			]
+		},
+		"l_jp_prononciation_particularites_accent_tonique_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pont"
+			],
+			"jp": [
+				"はし"
+			]
+		},
+		"l_jp_prononciation_particularites_accent_tonique_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"étudiant"
+			],
+			"jp": [
+				"がくせい"
+			]
+		},
+		"l_jp_prononciation_particularites_accent_tonique_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"étudiants) (L-H-L-H"
+			],
+			"jp": [
+				"がくせい"
+			]
+		},
+		"l_jp_prononciation_particularites_accent_tonique_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"hashi"
+			],
+			"jp": [
+				"橋"
+			]
+		},
+		"l_jp_prononciation_particularites_accent_tonique_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ame"
+			],
+			"jp": [
+				"雨"
+			]
+		},
+		"l_jp_prononciation_particularites_accent_tonique_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"gakusei"
+			],
+			"jp": [
+				"がくせい"
+			]
+		},
+		"l_jp_prononciation_particularites_accent_tonique_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"forvo.com"
+			],
+			"jp": [
+				"Forvo"
+			]
+		}
+	}
+}

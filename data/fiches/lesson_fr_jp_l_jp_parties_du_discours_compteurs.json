@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_jp_parties_du_discours_compteurs",
+	"name": {
+		"fr": "Compteurs",
+		"jp": "Compteurs（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_parties_du_discours_compteurs",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_parties_du_discours_compteurs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"formel"
+			],
+			"jp": [
+				"五名様 (goméisama) - cinq personnes"
+			]
+		},
+		"l_jp_parties_du_discours_compteurs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"objets longs comme les crayons, les bouteilles"
+			],
+			"jp": [
+				"本"
+			]
+		},
+		"l_jp_parties_du_discours_compteurs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"objets plats comme les feuilles de papier, les assiettes"
+			],
+			"jp": [
+				"枚"
+			]
+		},
+		"l_jp_parties_du_discours_compteurs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"personnes"
+			],
+			"jp": [
+				"人"
+			]
+		},
+		"l_jp_parties_du_discours_compteurs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"petits animaux comme les chats, les chiens"
+			],
+			"jp": [
+				"匹"
+			]
+		},
+		"l_jp_parties_du_discours_compteurs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"livres"
+			],
+			"jp": [
+				"冊"
+			]
+		},
+		"l_jp_parties_du_discours_compteurs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"machines comme les voitures, les ordinateurs"
+			],
+			"jp": [
+				"台"
+			]
+		},
+		"l_jp_parties_du_discours_compteurs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"formel pour les personnes"
+			],
+			"jp": [
+				"名"
+			]
+		},
+		"l_jp_parties_du_discours_compteurs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"petits animaux"
+			],
+			"jp": [
+				"匹"
+			]
+		},
+		"l_jp_parties_du_discours_compteurs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"grands animaux"
+			],
+			"jp": [
+				"頭"
+			]
+		}
+	}
+}

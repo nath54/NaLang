@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_culture_histoire_de_la_langue",
+	"name": {
+		"fr": "Histoire de la Langue",
+		"jp": "Histoire de la Langue（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_culture_histoire_de_la_langue",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_culture_histoire_de_la_langue_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Les hiragana et katakana sont les deux syllabaires du japonais"
+			],
+			"jp": [
+				"ひらがなとカタカナは日本語の二つの仮名文字です。"
+			]
+		},
+		"l_jp_culture_histoire_de_la_langue_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il lit un nouveau journal"
+			],
+			"jp": [
+				"彼は新しい新聞を読みます。"
+			]
+		},
+		"l_jp_culture_histoire_de_la_langue_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il fait des achats sur Internet"
+			],
+			"jp": [
+				"彼はインターネットで買い物をします。"
+			]
+		},
+		"l_jp_culture_histoire_de_la_langue_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Man'yōshū wa Nihon saiko no shiika-shū desu"
+			],
+			"jp": [
+				"万葉集は日本最古の詩歌集です。"
+			]
+		},
+		"l_jp_culture_histoire_de_la_langue_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Hiragana to katakana wa Nihongo no futatsu no kana moji desu"
+			],
+			"jp": [
+				"ひらがなとカタカナは日本語の二つの仮名文字です。"
+			]
+		},
+		"l_jp_culture_histoire_de_la_langue_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kare wa atarashii shinbun o yomimasu"
+			],
+			"jp": [
+				"彼は新しい新聞を読みます。"
+			]
+		},
+		"l_jp_culture_histoire_de_la_langue_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kare wa intānetto de kaimono o shimasu"
+			],
+			"jp": [
+				"彼はインターネットで買い物をします。"
+			]
+		},
+		"l_jp_culture_histoire_de_la_langue_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"poèmes chinois"
+			],
+			"jp": [
+				"漢詩"
+			]
+		},
+		"l_jp_culture_histoire_de_la_langue_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Collection de Dix Mille Feuilles"
+			],
+			"jp": [
+				"万葉集"
+			]
+		},
+		"l_jp_culture_histoire_de_la_langue_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"syllabaire japonais cursif"
+			],
+			"jp": [
+				"ひらがな"
+			]
+		},
+		"l_jp_culture_histoire_de_la_langue_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"syllabaire japonais angulaire"
+			],
+			"jp": [
+				"カタカナ"
+			]
+		},
+		"l_jp_culture_histoire_de_la_langue_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"électricité, de l'anglais \"electricity\""
+			],
+			"jp": [
+				"電気"
+			]
+		}
+	}
+}

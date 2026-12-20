@@ -55,3 +55,43 @@ MANUAL_PAIRS = {
         ("dimanche", "日曜日"),
     ],
 }
+
+MANUAL_PAIRS.update({
+    "l_jp_prononciation_particularites_sons_combines": [
+        ("sha", "しゃ"), ("shu", "しゅ"), ("sho", "しょ"),
+        ("cha", "ちゃ"), ("chu", "ちゅ"), ("cho", "ちょ"),
+        ("kya", "きゃ"), ("kyu", "きゅ"), ("kyo", "きょ"),
+        ("rya", "りゃ"), ("ryu", "りゅ"), ("ryo", "りょ"),
+    ],
+    "l_jp_grammaire_structure_de_base_ordre_des_mots": [
+        ("Je mange une pomme.", "私はリンゴを食べます。"),
+        ("Il boit de l'eau.", "彼は水を飲みます。"),
+        ("Elle lit un livre.", "彼女は本を読みます。"),
+        ("Nous allons à l'école.", "私たちは学校へ行きます。"),
+        ("Le chat mange du poisson.", "猫は魚を食べます。"),
+        ("Je regarde la télévision.", "私はテレビを見ます。"),
+        ("Il écrit une lettre.", "彼は手紙を書きます。"),
+        ("Elle écoute de la musique.", "彼女は音楽を聞きます。"),
+        ("Je parle japonais.", "私は日本語を話します。"),
+        ("Le chien court dans le parc.", "犬は公園を走ります。"),
+    ],
+    "l_jp_verbes_et_temps_modalites_interdiction_tehaikenai": [
+        ("Il est interdit d'entrer sans permission.", "許可なく入ってはいけない。"),
+        ("Il est interdit de fumer ici.", "ここでタバコを吸ってはいけない。"),
+        ("Il ne faut pas manger en classe.", "教室で食べてはいけない。"),
+        ("Tu ne dois pas entrer.", "入ってはいけない。"),
+        ("On ne doit pas courir dans le couloir.", "廊下を走ってはいけない。"),
+        ("Il ne faut pas oublier ses devoirs.", "宿題を忘れてはいけない。"),
+        ("Il est interdit de photographier.", "写真を撮ってはいけない。"),
+        ("Tu ne peux pas boire ici.", "ここで飲んではいけない。"),
+        ("Il ne faut pas mentir.", "嘘をついてはいけない。"),
+        ("Il est interdit de stationner.", "駐車してはいけない。"),
+    ],
+    "l_jp_culture_fetes_traditionnelles": [
+        ("hanami", "花見"), ("fête des filles", "ひな祭り"),
+        ("fête des garçons", "端午の節句"), ("fête de l'étoile", "七夕"),
+        ("lanternes flottantes", "灯籠流し"), ("Nouvel An", "お正月"),
+        ("matsuri", "祭り"), ("feux d'artifice", "花火"),
+        ("fête des morts", "お盆"), ("Shichi-Go-San", "七五三"),
+    ],
+})

@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_parties_du_discours_adjectifs",
+	"name": {
+		"fr": "Adjectifs",
+		"jp": "Adjectifs（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_parties_du_discours_adjectifs",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_parties_du_discours_adjectifs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il aime les endroits calmes"
+			],
+			"jp": [
+				"彼は静かな場所が好きだ。"
+			]
+		},
+		"l_jp_parties_du_discours_adjectifs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce bâtiment n'était pas grand"
+			],
+			"jp": [
+				"その建物は大きくなかった。"
+			]
+		},
+		"l_jp_parties_du_discours_adjectifs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cette pièce n'était pas calme"
+			],
+			"jp": [
+				"その部屋は静かじゃなかった。"
+			]
+		},
+		"l_jp_parties_du_discours_adjectifs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kare wa atarashii kuruma o katta"
+			],
+			"jp": [
+				"彼は新しい車を買った。"
+			]
+		},
+		"l_jp_parties_du_discours_adjectifs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Kare wa shizuka na basho ga suki da"
+			],
+			"jp": [
+				"彼は静かな場所が好きだ。"
+			]
+		},
+		"l_jp_parties_du_discours_adjectifs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Sono tatemono wa ookiku nakatta"
+			],
+			"jp": [
+				"その建物は大きくなかった。"
+			]
+		},
+		"l_jp_parties_du_discours_adjectifs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Sono heya wa shizuka janakatta"
+			],
+			"jp": [
+				"その部屋は静かじゃなかった。"
+			]
+		},
+		"l_jp_parties_du_discours_adjectifs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nouveau"
+			],
+			"jp": [
+				"新しい"
+			]
+		},
+		"l_jp_parties_du_discours_adjectifs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ancien"
+			],
+			"jp": [
+				"古い"
+			]
+		},
+		"l_jp_parties_du_discours_adjectifs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"grand"
+			],
+			"jp": [
+				"大きい"
+			]
+		},
+		"l_jp_parties_du_discours_adjectifs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"petit"
+			],
+			"jp": [
+				"小さい"
+			]
+		},
+		"l_jp_parties_du_discours_adjectifs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cher; haut"
+			],
+			"jp": [
+				"高い"
+			]
+		}
+	}
+}

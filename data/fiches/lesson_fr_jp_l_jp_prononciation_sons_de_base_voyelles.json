@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_jp_prononciation_sons_de_base_voyelles",
+	"name": {
+		"fr": "Voyelles",
+		"jp": "Voyelles（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_prononciation_sons_de_base_voyelles",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_prononciation_sons_de_base_voyelles_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"merci"
+			],
+			"jp": [
+				"ありがとう"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_voyelles_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aller"
+			],
+			"jp": [
+				"いきます"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_voyelles_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"incroyable"
+			],
+			"jp": [
+				"すごい"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_voyelles_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"gare"
+			],
+			"jp": [
+				"えき"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_voyelles_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonjour"
+			],
+			"jp": [
+				"おはよう"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_voyelles_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"grand-père"
+			],
+			"jp": [
+				"おじいさん"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_voyelles_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"professeur"
+			],
+			"jp": [
+				"せんせい"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_voyelles_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bureau de poste"
+			],
+			"jp": [
+				"ゆうびんきょく"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_voyelles_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ai"
+			],
+			"jp": [
+				"あい"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_voyelles_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"arigatou"
+			],
+			"jp": [
+				"ありがとう"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_voyelles_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ikimasu"
+			],
+			"jp": [
+				"いきます"
+			]
+		},
+		"l_jp_prononciation_sons_de_base_voyelles_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sugoi"
+			],
+			"jp": [
+				"すごい"
+			]
+		}
+	}
+}

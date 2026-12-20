@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_jp_culture_fetes_traditionnelles",
+	"name": {
+		"fr": "Fetes Traditionnelles",
+		"jp": "Fetes Traditionnelles（日本語）"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"lesson": "l_jp_culture_fetes_traditionnelles",
+	"curriculum": "fr_jp",
+	"elements": {
+		"l_jp_culture_fetes_traditionnelles_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"hanami"
+			],
+			"jp": [
+				"花見"
+			]
+		},
+		"l_jp_culture_fetes_traditionnelles_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fête des filles"
+			],
+			"jp": [
+				"ひな祭り"
+			]
+		},
+		"l_jp_culture_fetes_traditionnelles_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fête des garçons"
+			],
+			"jp": [
+				"端午の節句"
+			]
+		},
+		"l_jp_culture_fetes_traditionnelles_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fête de l'étoile"
+			],
+			"jp": [
+				"七夕"
+			]
+		},
+		"l_jp_culture_fetes_traditionnelles_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lanternes flottantes"
+			],
+			"jp": [
+				"灯籠流し"
+			]
+		},
+		"l_jp_culture_fetes_traditionnelles_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nouvel An"
+			],
+			"jp": [
+				"お正月"
+			]
+		},
+		"l_jp_culture_fetes_traditionnelles_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"matsuri"
+			],
+			"jp": [
+				"祭り"
+			]
+		},
+		"l_jp_culture_fetes_traditionnelles_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"feux d'artifice"
+			],
+			"jp": [
+				"花火"
+			]
+		},
+		"l_jp_culture_fetes_traditionnelles_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fête des morts"
+			],
+			"jp": [
+				"お盆"
+			]
+		},
+		"l_jp_culture_fetes_traditionnelles_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Shichi-Go-San"
+			],
+			"jp": [
+				"七五三"
+			]
+		}
+	}
+}

@@ -75,8 +75,8 @@ handcrafted lesson sheets currently exist for `fr→de` (68 lessons), `en→fr` 
 `fr→es` (46 lessons), `fr→en` (55 lessons) and `fr→kr` (59 lessons), including beginner
 units for the newer paths. `fr→cn` now has a 67-lesson curriculum (including a beginner unit), exercise banks and
 67 handcrafted lesson sheets. `fr→jp` now has a 69-lesson curriculum (including a beginner unit), exercise banks and
-22 handcrafted lesson sheets; the remaining sheets are being authored as the final
-legacy-pair content task. Sheets
+69 handcrafted lesson sheets. All seven shipped course pairs now have complete curricula,
+exercise banks and lesson sheets. Sheets
 support arbitrary language pairs, so quizzes work for other source languages as soon as
 matching sheets exist. Adding a new source language requires:
 
