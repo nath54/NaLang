@@ -164,6 +164,25 @@ static func record_confusion_penalty(
 		return;
 	#
 	var pair: Array[String] = QuizLib.get_current_quiz_pair();
+	var extra: Dictionary = {};
+	var current_ref: Dictionary = Global.quiz_all_element_refs.get(
+		Global.current_quiz_element,
+		{}
+	);
+	if not current_ref.is_empty():
+		var current_element: Dictionary = Global.quiz_all_elements.get(
+			Global.current_quiz_element,
+			{}
+		);
+		extra["confusion"] = {
+			"source_sheet": str(current_ref.get("sheet", "")),
+			"source_element": str(current_ref.get("element", "")),
+			"source_word": QuizLib._join_words(
+				current_element,
+				Global.current_lang_src
+			),
+			"matched_word": str(confusion.get("matched_word", "")),
+		};
 	Tracking.record_answer(
 		sheet_id,
 		element_id,
@@ -171,8 +190,20 @@ static func record_confusion_penalty(
 		pair[1],
 		quiz_type,
 		0.0,
-		0
+		0,
+		extra
 	);
+
+static func _join_words(element: Dictionary, lang: String) -> String:
+	var raw_words: Variant = element.get(lang, []);
+	if typeof(raw_words) != TYPE_ARRAY:
+		return "";
+	var words: PackedStringArray = [];
+	for raw_word in raw_words:
+		var word: String = str(raw_word);
+		if not word.is_empty():
+			words.append(word);
+	return "; ".join(words);
 
 static func roll_question_direction() -> int:
 	if Global.quiz_sens == Global.QUIZ_SENS_DST_SRC:

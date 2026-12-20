@@ -22,6 +22,13 @@ const DEFAULT_IMPORTANCE: float = 0.5;
 #
 var ouverture_fiche: String = "";
 var ouverture_fiche_readonly: bool = true;
+var ouverture_fiche_page: int = -1;
+var fiche_return_scene: String = "";
+
+# Page de progression locale (leçon, fiche ou mot)
+var progression_target: Dictionary = {};
+var progression_return_scene: String = "";
+var progression_back_target: Dictionary = {};
 
 #
 var ouverture_discussion: String = "";

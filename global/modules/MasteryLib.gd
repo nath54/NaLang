@@ -79,6 +79,13 @@ static func _combine_masteries(first: Dictionary, second: Dictionary) -> Diction
 	};
 
 
+static func get_lesson_exercise_mastery(
+	lesson: Dictionary,
+	src: String,
+	dst: String
+) -> Dictionary:
+	return MasteryLib._get_lesson_exercise_mastery(lesson, src, dst);
+
 static func _get_lesson_exercise_mastery(
 	lesson: Dictionary,
 	src: String,

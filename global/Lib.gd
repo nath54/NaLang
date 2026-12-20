@@ -145,6 +145,13 @@ func get_curriculum_lesson_mastery(
 ) -> Dictionary:
 	return MasteryLib.get_curriculum_lesson_mastery(lesson, src, dst);
 
+func get_lesson_exercise_mastery(
+	lesson: Dictionary,
+	src: String,
+	dst: String
+) -> Dictionary:
+	return MasteryLib.get_lesson_exercise_mastery(lesson, src, dst);
+
 # ---------------------------------------------------------------------------
 # Curriculum and exercises
 # ---------------------------------------------------------------------------
@@ -369,6 +376,33 @@ func resolve_stat_word_label(
 	dst: String
 ) -> String:
 	return StatsLib.resolve_word_label(sheet_id, element_id, src, dst);
+
+func build_lesson_progression(
+	lesson: Dictionary,
+	src: String,
+	dst: String
+) -> Dictionary:
+	return ProgressionLib.build_lesson_progression(lesson, src, dst);
+
+func build_sheet_progression(
+	fiche_path: String,
+	src: String,
+	dst: String
+) -> Dictionary:
+	return ProgressionLib.build_sheet_progression(fiche_path, src, dst);
+
+func build_word_progression(
+	fiche_path: String,
+	element_id: String,
+	src: String,
+	dst: String
+) -> Dictionary:
+	return ProgressionLib.build_word_progression(
+		fiche_path,
+		element_id,
+		src,
+		dst
+	);
 
 # ---------------------------------------------------------------------------
 # Text

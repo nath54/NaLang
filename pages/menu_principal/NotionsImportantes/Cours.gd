@@ -312,6 +312,7 @@ func _build_roadmap() -> void:
 			);
 			row.lesson_pressed.connect(_on_roadmap_file_pressed);
 			%Roadmap_Container.add_child(row);
+	UiLib.configure_scroll_touch(%RoadmapScroll);
 
 func _lesson_tooltip(mastery: Dictionary) -> String:
 	var threshold_pct: int = int(round(Lib.get_green_threshold() * 100.0));
@@ -435,6 +436,7 @@ func update_display() -> void:
 				bt.bt_pressed.connect(on_directory_bt_pressed);
 				%Directories_Files_Listing.add_child(bt);
 		%Directories_Files_Listing.visible = true;
+	UiLib.configure_scroll_touch(%FileExplorerScroll);
 
 func _add_parent_folder_button() -> void:
 	var bt: ButtonFile = BT_FILE_SCENE.instantiate();
@@ -452,6 +454,9 @@ func _update_train_button(course_path: String) -> void:
 	%Bt_QuizFiche.visible = false;
 	%Bt_QuizFiche.disabled = false;
 	%Bt_QuizFiche.text = tr("Quick quiz");
+	%Bt_Progression.visible = false;
+	%Bt_Progression.disabled = false;
+	%Bt_Progression.text = tr("View progression");
 	%BottomBar.visible = false;
 	%LessonHintLabel.text = "";
 	%LessonStatusLabel.text = "";
@@ -501,6 +506,8 @@ func _update_train_button(course_path: String) -> void:
 		%Bt_Entrainer.text = tr("Practice");
 	%Bt_QuizFiche.visible = has_sheet_quiz;
 	%Bt_QuizFiche.disabled = not has_sheet_quiz;
+	%Bt_Progression.visible = true;
+	%Bt_Progression.disabled = false;
 	%BottomBar.visible = not exercise_data.is_empty() or has_sheet_quiz;
 	Global.exercise_lesson_id = lesson_id;
 	Global.exercise_course_path = course_path;
@@ -524,6 +531,23 @@ func _on_bt_quiz_fiche_pressed() -> void:
 	):
 		return;
 	get_tree().change_scene_to_file("res://pages/menu_principal/Quiz/Quiz_ecrire.tscn");
+
+func _on_bt_progression_pressed() -> void:
+	if Global.exercise_lesson_id.is_empty():
+		return;
+	Global.progression_target = {
+		"type": "lesson",
+		"lesson_id": Global.exercise_lesson_id,
+		"course_path": Global.exercise_course_path,
+		"title": Global.exercise_title,
+	};
+	Global.progression_return_scene = (
+		"res://pages/menu_principal/NotionsImportantes/Cours.tscn"
+	);
+	Global.progression_back_target = {};
+	get_tree().change_scene_to_file(
+		"res://pages/menu_principal/Progression/Progression.tscn"
+	);
 
 #
 func _on_bt_retour_pressed() -> void:

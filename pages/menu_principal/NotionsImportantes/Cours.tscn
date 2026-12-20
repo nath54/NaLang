@@ -293,23 +293,31 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="TrainCenter" type="HBoxContainer" parent="MarginContainer/CenterContainer/Container/VBoxContainer/BottomBar" unique_id=1393812972]
+[node name="TrainCenter" type="HFlowContainer" parent="MarginContainer/CenterContainer/Container/VBoxContainer/BottomBar" unique_id=1393812972]
 layout_mode = 2
-theme_override_constants/separation = 12
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 8
 alignment = 1
 
 [node name="Bt_Entrainer" type="Button" parent="MarginContainer/CenterContainer/Container/VBoxContainer/BottomBar/TrainCenter" unique_id=919975809]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(220, 44)
+custom_minimum_size = Vector2(160, 44)
 layout_mode = 2
 text = "Practice"
 
 [node name="Bt_QuizFiche" type="Button" parent="MarginContainer/CenterContainer/Container/VBoxContainer/BottomBar/TrainCenter" unique_id=1938475621]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(180, 44)
+custom_minimum_size = Vector2(150, 44)
 layout_mode = 2
 text = "Quick quiz"
+
+[node name="Bt_Progression" type="Button" parent="MarginContainer/CenterContainer/Container/VBoxContainer/BottomBar/TrainCenter" unique_id=1938475622]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(170, 44)
+layout_mode = 2
+text = "View progression"
 
 [connection signal="pressed" from="MarginContainer/CenterContainer/Container/VBoxContainer/HBoxContainer/Bt_Retour" to="." method="_on_bt_retour_pressed"]
 [connection signal="pressed" from="MarginContainer/CenterContainer/Container/VBoxContainer/BottomBar/TrainCenter/Bt_Entrainer" to="." method="_on_bt_entrainer_pressed"]
 [connection signal="pressed" from="MarginContainer/CenterContainer/Container/VBoxContainer/BottomBar/TrainCenter/Bt_QuizFiche" to="." method="_on_bt_quiz_fiche_pressed"]
+[connection signal="pressed" from="MarginContainer/CenterContainer/Container/VBoxContainer/BottomBar/TrainCenter/Bt_Progression" to="." method="_on_bt_progression_pressed"]

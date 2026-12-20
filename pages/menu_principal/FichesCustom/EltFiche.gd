@@ -1,6 +1,10 @@
 extends PanelContainer
 class_name EltFiche
 
+signal element_pressed(element_id: String);
+
+const TAP_MAX_DISTANCE: float = 12.0;
+
 @export var words_1: Array = [];
 @export var words_2: Array = [];
 @export var sheet_id: String = "";
@@ -8,6 +12,8 @@ class_name EltFiche
 @export var lang_src: String = "";
 @export var lang_dst: String = "";
 var readonly: bool = false;
+var _press_active: bool = false;
+var _press_position: Vector2 = Vector2.ZERO;
 
 const MOT_SCENE: PackedScene = preload("res://pages/menu_principal/FichesCustom/Mot.tscn");
 const VIDE_SCENE: PackedScene = preload("res://pages/menu_principal/FichesCustom/Vide.tscn");
@@ -80,3 +86,27 @@ func _on_bt_edit_ready() -> void:
 
 func _on_bt_supr_ready() -> void:
 	%Bt_supr.visible = false;
+
+
+
+func _gui_input(event: InputEvent) -> void:
+	if event is InputEventMouseButton:
+		var mouse_event: InputEventMouseButton = event as InputEventMouseButton;
+		if mouse_event.button_index != MOUSE_BUTTON_LEFT:
+			return;
+		if mouse_event.pressed:
+			_press_active = true;
+			_press_position = mouse_event.position;
+		elif _press_active:
+			_press_active = false;
+			if mouse_event.position.distance_to(_press_position) <= TAP_MAX_DISTANCE:
+				element_pressed.emit(element_id);
+	elif event is InputEventScreenTouch:
+		var touch_event: InputEventScreenTouch = event as InputEventScreenTouch;
+		if touch_event.pressed:
+			_press_active = true;
+			_press_position = touch_event.position;
+		elif _press_active:
+			_press_active = false;
+			if touch_event.position.distance_to(_press_position) <= TAP_MAX_DISTANCE:
+				element_pressed.emit(element_id);

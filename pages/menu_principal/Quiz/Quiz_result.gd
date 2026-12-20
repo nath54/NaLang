@@ -1,6 +1,7 @@
 extends Control
 
 @onready var _title_label: Label = %Titre;
+@onready var _review_button: Button = %Bt_review_sheet;
 
 
 # Called when the node enters the scene tree for the first time.
@@ -19,7 +20,52 @@ func _ready() -> void:
 		%HintLabel.text = tr(
 			"Practice again to improve your mastery; perfect answers earn a bonus in course exercises."
 		);
+	_configure_review_button();
 	%Bt_redo_Quiz.grab_focus();
+
+
+func _configure_review_button() -> void:
+	_review_button.visible = false;
+	_review_button.text = tr("Review sheet");
+	var sheet_path: String = _review_sheet_path();
+	_review_button.visible = not sheet_path.is_empty();
+
+
+func _review_sheet_path() -> String:
+	if Global.lesson_validation_active:
+		if Global.lesson_validation_sheet_path.is_empty():
+			return "";
+		if not FileAccess.file_exists(Global.lesson_validation_sheet_path):
+			return "";
+		return Global.lesson_validation_sheet_path;
+	if Global.quiz_selected_fiches.size() != 1:
+		return "";
+	var sheet_path: String = Global.quiz_selected_fiches[0];
+	if not FileAccess.file_exists(sheet_path):
+		return "";
+	return sheet_path;
+
+
+func _on_bt_review_sheet_pressed() -> void:
+	var sheet_path: String = _review_sheet_path();
+	if sheet_path.is_empty():
+		return;
+	Global.ouverture_fiche = sheet_path;
+	Global.ouverture_fiche_readonly = true;
+	Global.ouverture_fiche_page = -1;
+	if Global.lesson_validation_active:
+		var course_path: String = Lib.finish_lesson_sheet_validation();
+		Global.course_return_path = course_path;
+		Global.fiche_return_scene = (
+			"res://pages/menu_principal/NotionsImportantes/Cours.tscn"
+		);
+	else:
+		Global.fiche_return_scene = (
+			"res://pages/menu_principal/Quiz/Quiz_result.tscn"
+		);
+	get_tree().change_scene_to_file(
+		"res://pages/menu_principal/FichesCustom/Fiche.tscn"
+	);
 
 
 func _on_bt_quit_quiz_pressed() -> void:

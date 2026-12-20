@@ -284,7 +284,8 @@ func record_answer(
 	dst: String,
 	quiz_type: String,
 	score: float,
-	elapsed_ms: int
+	elapsed_ms: int,
+	extra: Dictionary = {}
 ) -> void:
 	var ts: int = int(Time.get_unix_time_from_system())
 	var record: Dictionary = {
@@ -298,6 +299,17 @@ func record_answer(
 		"score": clampf(score, 0.0, 1.0),
 		"ms": maxi(elapsed_ms, 0),
 	}
+	for raw_key in extra.keys():
+		var extra_key: String = str(raw_key)
+		if extra_key.is_empty() or record.has(extra_key):
+			continue
+		var value: Variant = extra[raw_key]
+		if typeof(value) == TYPE_DICTIONARY:
+			record[extra_key] = (value as Dictionary).duplicate(true)
+		elif typeof(value) == TYPE_ARRAY:
+			record[extra_key] = (value as Array).duplicate(true)
+		else:
+			record[extra_key] = value
 
 	# Charger/créer l'état AVANT d'écrire l'historique : sinon _load_state
 	# verrait le nouvel historique et rejouerait la réponse une seconde fois.

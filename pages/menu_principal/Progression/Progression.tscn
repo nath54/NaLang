@@ -1,0 +1,238 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://pages/menu_principal/Progression/Progression.gd" id="1_progression"]
+[ext_resource type="PackedScene" path="res://pages/menu_principal/Statistiques/StatsCard.tscn" id="2_card"]
+[ext_resource type="PackedScene" path="res://pages/menu_principal/Statistiques/StatsCurve.tscn" id="3_curve"]
+[ext_resource type="Texture2D" path="res://res/icons/back.svg" id="4_back"]
+
+[node name="Progression" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_progression")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="Scroll" type="ScrollContainer" parent="MarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+follow_focus = true
+horizontal_scroll_mode = 0
+
+[node name="ContentMargin" type="MarginContainer" parent="MarginContainer/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_right = 25
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Scroll/ContentMargin"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="Header" type="HBoxContainer" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer"]
+layout_mode = 2
+
+[node name="BtRetour" type="Button" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer/Header"]
+custom_minimum_size = Vector2(130, 40)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer/Header/BtRetour"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer/Header/BtRetour/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer/Header/BtRetour/MarginContainer/HBoxContainer"]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture = ExtResource("4_back")
+expand_mode = 5
+stretch_mode = 5
+
+[node name="BackLabel" type="Label" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer/Header/BtRetour/MarginContainer/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+text = "Back"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PageTitle" type="Label" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "Progression"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="SubtitleLabel" type="Label" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
+theme_override_font_sizes/font_size = 15
+text = "Progression details"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer"]
+layout_mode = 2
+
+[node name="HintLabel" type="Label" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
+theme_override_font_sizes/font_size = 14
+text = "Select a lesson, sheet or word to see its progression."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="StatsGrid" type="GridContainer" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 2
+
+[node name="Card1" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer/StatsGrid" instance=ExtResource("2_card")]
+unique_name_in_owner = true
+layout_mode = 2
+card_title = "Overall mastery"
+
+[node name="Card2" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer/StatsGrid" instance=ExtResource("2_card")]
+unique_name_in_owner = true
+layout_mode = 2
+card_title = "Coverage"
+
+[node name="Card3" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer/StatsGrid" instance=ExtResource("2_card")]
+unique_name_in_owner = true
+layout_mode = 2
+card_title = "Success rate"
+
+[node name="Card4" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer/StatsGrid" instance=ExtResource("2_card")]
+unique_name_in_owner = true
+layout_mode = 2
+card_title = "Answers"
+
+[node name="Card5" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer/StatsGrid" instance=ExtResource("2_card")]
+unique_name_in_owner = true
+layout_mode = 2
+card_title = "Study time"
+
+[node name="Card6" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer/StatsGrid" instance=ExtResource("2_card")]
+unique_name_in_owner = true
+layout_mode = 2
+card_title = "Active days"
+
+[node name="Card7" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer/StatsGrid" instance=ExtResource("2_card")]
+unique_name_in_owner = true
+layout_mode = 2
+card_title = "Last activity"
+
+[node name="Card8" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer/StatsGrid" instance=ExtResource("2_card")]
+unique_name_in_owner = true
+layout_mode = 2
+card_title = "Current streak"
+
+[node name="CurveTitle" type="Label" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Progression over time"
+
+[node name="ProgressionCurve" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer" instance=ExtResource("3_curve")]
+unique_name_in_owner = true
+layout_mode = 2
+show_mastered = false
+show_mastery = true
+show_success = true
+
+[node name="DetailTitle" type="Label" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Details"
+
+[node name="DetailHint" type="Label" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
+theme_override_font_sizes/font_size = 13
+text = ""
+autowrap_mode = 3
+
+[node name="DetailList" type="VBoxContainer" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="DetailEmpty" type="Label" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
+theme_override_font_sizes/font_size = 14
+text = ""
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="SecondaryTitle" type="Label" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Recent answers"
+
+[node name="SecondaryList" type="VBoxContainer" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="SecondaryEmpty" type="Label" parent="MarginContainer/Scroll/ContentMargin/VBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
+theme_override_font_sizes/font_size = 14
+text = ""
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[connection signal="pressed" from="MarginContainer/Scroll/ContentMargin/VBoxContainer/Header/BtRetour" to="." method="_on_bt_retour_pressed"]

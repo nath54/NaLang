@@ -84,24 +84,33 @@ autowrap_mode = 2
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1757814877]
+[node name="HBoxContainer" type="HFlowContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1757814877]
 layout_mode = 2
-theme_override_constants/separation = 25
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 10
 alignment = 1
 
-[node name="Bt_quit_Quiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=1916494435]
+[node name="Bt_review_sheet" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=1652668719]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(175, 40)
+visible = false
+custom_minimum_size = Vector2(160, 40)
 focus_mode = 2
 layout_mode = 2
-text = "Stop"
+text = "Review sheet"
 
 [node name="Bt_redo_Quiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=1652668720]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(175, 40)
+custom_minimum_size = Vector2(150, 40)
 focus_mode = 2
 layout_mode = 2
 text = "Restart"
+
+[node name="Bt_quit_Quiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=1916494435]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(150, 40)
+focus_mode = 2
+layout_mode = 2
+text = "Stop"
 
 [node name="HSeparator3" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=656464184]
 custom_minimum_size = Vector2(500, 0)
@@ -109,3 +118,4 @@ layout_mode = 2
 
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_quit_Quiz" to="." method="_on_bt_quit_quiz_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_redo_Quiz" to="." method="_on_bt_redo_quiz_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_review_sheet" to="." method="_on_bt_review_sheet_pressed"]

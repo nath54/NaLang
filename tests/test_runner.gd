@@ -38,6 +38,9 @@ const STATS_WORD_ROW_SCENE: PackedScene = preload(
 const STATS_CURVE_SCENE: PackedScene = preload(
 	"res://pages/menu_principal/Statistiques/StatsCurve.tscn"
 )
+const PROGRESSION_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/Progression/Progression.tscn"
+)
 
 
 func _ready() -> void:
@@ -90,6 +93,8 @@ func _ready() -> void:
 	_run("stats: aggregation", _test_stats_aggregation)
 	_run("stats: lesson and exercise stats", _test_lesson_stats)
 	_run("stats: page and templates", _test_stats_page_and_templates)
+	_run("progression: data", _test_progression_data)
+	_run("progression: views and review", _test_progression_views_and_review)
 
 	Tracking.flush()
 	CourseProgress.flush()
@@ -660,6 +665,10 @@ func _test_lesson_quick_quiz_button() -> void:
 	_check(quiz_button.visible, "quick quiz button visible for lesson with sheet");
 	_eq(quiz_button.text, tr("Quick quiz"), "quick quiz button label");
 	_check((node.get_node("%Bt_Entrainer") as Button).visible, "practice button still visible");
+	var progression_button: Button = node.get_node("%Bt_Progression") as Button;
+	_check(progression_button != null, "lesson page has progression button");
+	_check(progression_button.visible, "progression button visible for lesson with sheet");
+	_eq(progression_button.text, tr("View progression"), "progression button label");
 	remove_child(node);
 	node.free();
 	Global.current_lang_src = old_src;
@@ -1618,6 +1627,34 @@ func _test_quiz_confusion_module() -> void:
 		0,
 		"current word is not penalized as confusion"
 	);
+	var history_text: String = FileAccess.get_file_as_string(
+		"user://tracking/history/__test_confusion.jsonl"
+	);
+	var history_lines: PackedStringArray = history_text.split(
+		"\n",
+		false
+	);
+	var last_record: Dictionary = {};
+	if not history_lines.is_empty():
+		var parsed_line: Variant = JSON.parse_string(history_lines[history_lines.size() - 1]);
+		if typeof(parsed_line) == TYPE_DICTIONARY:
+			last_record = parsed_line;
+	var confusion_meta: Variant = last_record.get("confusion", {});
+	_check(
+		typeof(confusion_meta) == TYPE_DICTIONARY,
+		"confusion penalty stores confusion metadata"
+	);
+	if typeof(confusion_meta) == TYPE_DICTIONARY:
+		_eq(
+			str((confusion_meta as Dictionary).get("source_element", "")),
+			"a",
+			"confusion metadata stores source element"
+		);
+		_eq(
+			str((confusion_meta as Dictionary).get("matched_word", "")),
+			"tschüss",
+			"confusion metadata stores matched word"
+		);
 	#
 	Tracking.delete_sheet("__test_confusion");
 	Global.current_lang_src = old_src;
@@ -2826,3 +2863,280 @@ func _test_quiz_keyboard_flow() -> void:
 	Global.quiz_all_element_refs = old_refs;
 	Global.current_quiz_availables_elements = old_available;
 	Global.current_quiz_done_elements = old_done;
+
+
+# ---------------------------------------------------------------------------
+# Focused progression
+# ---------------------------------------------------------------------------
+
+func _test_progression_data() -> void:
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	var sheet_id: String = "__test_progression_data";
+	var path: String = _tmp_sheet(sheet_id, {
+		"e1": {
+			"importance": {"default": 0.5},
+			"fr": ["bonjour"],
+			"de": ["hallo"],
+		},
+		"e2": {
+			"importance": {"default": 0.5},
+			"fr": ["au revoir"],
+			"de": ["tschüss"],
+		},
+		"e3": {
+			"importance": {"default": 0.5},
+			"fr": ["merci"],
+			"de": ["danke"],
+		},
+	});
+	Tracking.delete_sheet(sheet_id);
+	Tracking.record_answer(sheet_id, "e1", "fr", "de", "input", 1.0, 1000);
+	Tracking.record_answer(sheet_id, "e1", "fr", "de", "input", 0.5, 1200);
+	Tracking.record_answer(sheet_id, "e1", "de", "fr", "cards", 1.0, 800);
+	Tracking.record_answer(sheet_id, "e2", "fr", "de", "input", 0.0, 500);
+	Tracking.record_answer(
+		sheet_id,
+		"e2",
+		"fr",
+		"de",
+		"input",
+		0.2,
+		600,
+		{
+			"confusion": {
+				"source_sheet": sheet_id,
+				"source_element": "e1",
+				"source_word": "bonjour",
+				"matched_word": "au revoir",
+			},
+		}
+	);
+	#
+	var sheet_progress: Dictionary = Lib.build_sheet_progression(path, "fr", "de");
+	_eq(str(sheet_progress.get("type", "")), "sheet", "sheet progression type");
+	_eq(str(sheet_progress.get("sheet_id", "")), sheet_id, "sheet progression id");
+	_eq((sheet_progress.get("words", []) as Array).size(), 3, "sheet progression word count");
+	var sheet_overview: Dictionary = sheet_progress.get("overview", {});
+	_eq(int(sheet_overview.get("answers", 0)), 5, "sheet progression answer count");
+	_check(not (sheet_progress.get("curve", []) as Array).is_empty(), "sheet progression has curve");
+	var words: Array = sheet_progress.get("words", []);
+	var first_word: Dictionary = words[0] if not words.is_empty() else {};
+	_check(bool(first_word.get("has_data", false)), "sheet progression marks seen word");
+	_eq(int(first_word.get("tries", 0)), 3, "sheet progression word tries");
+	var third_word: Dictionary = words[2] if words.size() > 2 else {};
+	_check(not bool(third_word.get("has_data", true)), "sheet progression marks unseen word");
+	#
+	var word_progress: Dictionary = Lib.build_word_progression(path, "e1", "fr", "de");
+	_eq(str(word_progress.get("type", "")), "word", "word progression type");
+	_eq(str(word_progress.get("word", "")), "bonjour", "word progression label");
+	_eq(str(word_progress.get("translation", "")), "hallo", "word progression translation");
+	var word_overview: Dictionary = word_progress.get("overview", {});
+	_eq(int(word_overview.get("answers", 0)), 3, "word progression answer count");
+	var direction: Dictionary = word_progress.get("direction", {});
+	var recall: Dictionary = direction.get("recall", {});
+	var recognition: Dictionary = direction.get("recognition", {});
+	_eq(int(recall.get("answers", 0)), 2, "word progression recall answers");
+	_eq(int(recognition.get("answers", 0)), 1, "word progression recognition answers");
+	_eq((word_progress.get("recent", []) as Array).size(), 3, "word progression recent answers");
+	var confusions: Array = word_progress.get("confusions", []);
+	_check(not confusions.is_empty(), "word progression detects confusion");
+	if not confusions.is_empty():
+		var confusion: Dictionary = confusions[0];
+		_check(
+			str(confusion.get("word", "")).contains("au revoir"),
+			"word progression names confused word"
+		);
+		_eq(int(confusion.get("count", 0)), 1, "word progression confusion count");
+	#
+	var curriculum: Dictionary = Lib.load_curriculum("fr", "de");
+	var lessons: Array[Dictionary] = Lib.get_curriculum_lessons(curriculum);
+	var lesson_progress: Dictionary = Lib.build_lesson_progression(
+		lessons[0],
+		"fr",
+		"de"
+	);
+	_eq(str(lesson_progress.get("type", "")), "lesson", "lesson progression type");
+	_check(lesson_progress.has("mastery"), "lesson progression has overall mastery");
+	_check(lesson_progress.has("exercise_mastery"), "lesson progression has exercise mastery");
+	_check(lesson_progress.has("sheet_mastery"), "lesson progression has sheet mastery");
+	_check(
+		not (lesson_progress.get("subtopics", []) as Array).is_empty(),
+		"lesson progression has subtopics"
+	);
+	#
+	Tracking.delete_sheet(sheet_id);
+	_remove_sheet(path);
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
+
+
+func _test_progression_views_and_review() -> void:
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	var old_locale: String = Global.ui_locale;
+	var old_translation_locale: String = TranslationServer.get_locale();
+	var old_target: Dictionary = Global.progression_target.duplicate(true);
+	var old_return: String = Global.progression_return_scene;
+	var old_back: Dictionary = Global.progression_back_target.duplicate(true);
+	var old_ouverture: String = Global.ouverture_fiche;
+	var old_readonly: bool = Global.ouverture_fiche_readonly;
+	var old_page: int = Global.ouverture_fiche_page;
+	var old_fiche_return: String = Global.fiche_return_scene;
+	var old_selected: Array[String] = Global.quiz_selected_fiches.duplicate();
+	var old_score: float = Global.quiz_score;
+	var old_answers: int = Global.quiz_nb_answers;
+	var old_validation: bool = Global.lesson_validation_active;
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	Global.ui_locale = "en";
+	TranslationServer.set_locale("en");
+	var sheet_id: String = "__test_progression_ui";
+	var path: String = _tmp_sheet(sheet_id, {
+		"e1": {
+			"importance": {"default": 0.5},
+			"fr": ["bonjour"],
+			"de": ["hallo"],
+		},
+		"e2": {
+			"importance": {"default": 0.5},
+			"fr": ["au revoir"],
+			"de": ["tschüss"],
+		},
+	});
+	Tracking.delete_sheet(sheet_id);
+	Tracking.record_answer(sheet_id, "e1", "fr", "de", "input", 1.0, 1000);
+	Global.progression_target = {
+		"type": "sheet",
+		"sheet_path": path,
+		"readonly": true,
+		"sheet_page": 0,
+	};
+	Global.progression_return_scene = "res://pages/menu_principal/FichesCustom/Fiche.tscn";
+	Global.progression_back_target = {};
+	#
+	var progression: Control = PROGRESSION_SCENE.instantiate();
+	add_child(progression);
+	var title: Label = progression.get_node("%PageTitle") as Label;
+	_check(title.text.contains(sheet_id), "progression page shows sheet title");
+	var detail_list: VBoxContainer = progression.get_node("%DetailList") as VBoxContainer;
+	_eq(detail_list.get_child_count(), 2, "sheet progression lists words");
+	_check(
+		(progression.get_node("%Card1") as StatsCard).visible,
+		"progression page shows overview card"
+	);
+	var row: ProgressionWordRow = detail_list.get_child(0) as ProgressionWordRow;
+	row.pressed.emit();
+	_eq(
+		str(Global.progression_target.get("type", "")),
+		"word",
+		"word row opens word progression"
+	);
+	_eq(
+		(progression.get_node("%DetailTitle") as Label).text,
+		"Frequent confusions",
+		"word progression shows confusions section"
+	);
+	_check(
+		not Global.progression_back_target.is_empty(),
+		"word progression stores parent progression target"
+	);
+	progression._on_bt_retour_pressed();
+	_eq(
+		str(Global.progression_target.get("type", "")),
+		"sheet",
+		"back from word progression returns to sheet progression"
+	);
+	_eq(
+		(progression.get_node("%DetailList") as VBoxContainer).get_child_count(),
+		2,
+		"sheet progression restored after back"
+	);
+	var curriculum: Dictionary = Lib.load_curriculum("fr", "de");
+	var lessons: Array[Dictionary] = Lib.get_curriculum_lessons(curriculum);
+	var lesson: Dictionary = lessons[0];
+	Global.progression_target = {
+		"type": "lesson",
+		"lesson_id": str(lesson.get("id", "")),
+		"course_path": "res://data/cours/fr_de/" + str(lesson.get("course", "")),
+		"title": str(lesson.get("title", "")),
+	};
+	progression._load_current_target();
+	_check(
+		(progression.get_node("%DetailList") as VBoxContainer).get_child_count() > 0,
+		"lesson progression lists subtopics"
+	);
+	remove_child(progression);
+	progression.free();
+	#
+	Global.ouverture_fiche = path;
+	Global.ouverture_fiche_readonly = true;
+	Global.ouverture_fiche_page = 0;
+	Global.fiche_return_scene = "res://pages/menu_principal/Quiz/Quiz_result.tscn";
+	var fiche: Control = FICHE_SCENE.instantiate();
+	add_child(fiche);
+	var progression_button: Button = fiche.get_node("%Bt_progression") as Button;
+	_check(progression_button.visible, "sheet page has progression button");
+	_eq(progression_button.text, "View progression", "sheet progression button label");
+	_eq(
+		(fiche.get_node("%BackLabel") as Label).text,
+		"Back to results",
+		"sheet back label adapts to return scene"
+	);
+	var rows: VBoxContainer = fiche.get_node("%Elts_Container") as VBoxContainer;
+	_eq(rows.get_child_count(), 2, "sheet page lists elements");
+	if rows.get_child_count() > 0:
+		var elt_row: EltFiche = rows.get_child(0) as EltFiche;
+		_check(elt_row != null, "sheet row uses EltFiche template");
+		if elt_row != null:
+			_eq(
+				elt_row.mouse_filter,
+				Control.MOUSE_FILTER_PASS,
+				"sheet row keeps touch scroll pass-through"
+			);
+	remove_child(fiche);
+	fiche.free();
+	#
+	Global.lesson_validation_active = false;
+	Global.quiz_selected_fiches = [path];
+	Global.quiz_score = 1.0;
+	Global.quiz_nb_answers = 1;
+	var result: Control = QUIZ_RESULT_SCENE.instantiate();
+	add_child(result);
+	var review_button: Button = result.get_node("%Bt_review_sheet") as Button;
+	_check(review_button.visible, "quiz result shows review sheet for one sheet");
+	_eq(review_button.text, "Review sheet", "review sheet button label");
+	remove_child(result);
+	result.free();
+	Global.quiz_selected_fiches = [
+		path,
+		"res://data/fiches/lesson_fr_de_l_genres.json",
+	];
+	result = QUIZ_RESULT_SCENE.instantiate();
+	add_child(result);
+	_check(
+		not (result.get_node("%Bt_review_sheet") as Button).visible,
+		"quiz result hides review sheet for multiple sheets"
+	);
+	remove_child(result);
+	result.free();
+	#
+	Tracking.delete_sheet(sheet_id);
+	_remove_sheet(path);
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
+	Global.ui_locale = old_locale;
+	TranslationServer.set_locale(old_translation_locale);
+	Global.progression_target = old_target;
+	Global.progression_return_scene = old_return;
+	Global.progression_back_target = old_back;
+	Global.ouverture_fiche = old_ouverture;
+	Global.ouverture_fiche_readonly = old_readonly;
+	Global.ouverture_fiche_page = old_page;
+	Global.fiche_return_scene = old_fiche_return;
+	Global.quiz_selected_fiches = old_selected;
+	Global.quiz_score = old_score;
+	Global.quiz_nb_answers = old_answers;
+	Global.lesson_validation_active = old_validation;
