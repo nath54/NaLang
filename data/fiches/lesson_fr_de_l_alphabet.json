@@ -12,7 +12,7 @@
 	"lesson": "l_alphabet",
 	"curriculum": "fr_de",
 	"elements": {
-		"ab5bcecb8d3057f59218bd075fd0a3aa": {
+		"apfel": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +23,7 @@
 				"Apfel"
 			]
 		},
-		"1a2fc2610f045172a1577588142ee93d": {
+		"brot": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +34,7 @@
 				"Brot"
 			]
 		},
-		"22a2de9aaa7e565ea813a9e33f054314": {
+		"cafe": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"Café"
 			]
 		},
-		"a267a594f1835752bfbbd7c9eac6fcef": {
+		"deutsch": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,7 @@
 				"Deutsch"
 			]
 		},
-		"72ea07882b1a5f73a7801890fcf170ac": {
+		"elefant": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +67,7 @@
 				"Elefant"
 			]
 		},
-		"031597bc8dae57559d63faf8be009790": {
+		"fisch": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +78,7 @@
 				"Fisch"
 			]
 		},
-		"dfe71654a75a5aa4b39fed447168721a": {
+		"garten": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +89,7 @@
 				"Garten"
 			]
 		},
-		"b2f2fe73e7d65892a000511fb2c724e9": {
+		"haus": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +100,7 @@
 				"Haus"
 			]
 		},
-		"bb6116087b6f5b3194e02fade754546b": {
+		"insel": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +111,7 @@
 				"Insel"
 			]
 		},
-		"047d0c8f8f1754d4931bfd19fca3ea82": {
+		"jahr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +122,7 @@
 				"Jahr"
 			]
 		},
-		"c4baf51ac3d5578b86048e4fb6621f98": {
+		"katze": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +133,7 @@
 				"Katze"
 			]
 		},
-		"850e7ecabb015779b94f187f00639aad": {
+		"lampe": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +144,7 @@
 				"Lampe"
 			]
 		},
-		"c6f82b0399f45e54b1bf62d5ffa05e62": {
+		"mann": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +155,7 @@
 				"Mann"
 			]
 		},
-		"a874c200001a5428a22d27b009057cd0": {
+		"nacht": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +166,7 @@
 				"Nacht"
 			]
 		},
-		"9d181e8cf2545367add6ad57f8641225": {
+		"obst": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +177,7 @@
 				"Obst"
 			]
 		},
-		"bf591d1570ff5cff838d3813daab3cb6": {
+		"polizei": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,7 +188,7 @@
 				"Polizei"
 			]
 		},
-		"1bdde986a8185ac5835f408620e503ca": {
+		"quelle": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +199,7 @@
 				"Quelle"
 			]
 		},
-		"dec98e3695335f8e8350b2ff49db452f": {
+		"reise": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,18 +210,95 @@
 				"Reise"
 			]
 		},
-		"650b63ab40765f57b7a0624fbd2265b9": {
+		"sonne": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"rue"
+				"soleil"
 			],
 			"de": [
-				"Straße"
+				"Sonne"
 			]
 		},
-		"161c72164ae358ffb7bbad50ab68c1d1": {
+		"tisch": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"table"
+			],
+			"de": [
+				"Tisch"
+			]
+		},
+		"uhr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"montre, horloge"
+			],
+			"de": [
+				"Uhr"
+			]
+		},
+		"vater": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"père"
+			],
+			"de": [
+				"Vater"
+			]
+		},
+		"wagen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"voiture"
+			],
+			"de": [
+				"Wagen"
+			]
+		},
+		"xylophon": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"xylophone"
+			],
+			"de": [
+				"Xylophon"
+			]
+		},
+		"yacht": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"yacht"
+			],
+			"de": [
+				"Yacht"
+			]
+		},
+		"zeit": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"temps"
+			],
+			"de": [
+				"Zeit"
+			]
+		},
+		"aepfel": {
 			"importance": {
 				"default": 0.5
 			},
@@ -230,6 +307,39 @@
 			],
 			"de": [
 				"Äpfel"
+			]
+		},
+		"oel": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"huile"
+			],
+			"de": [
+				"Öl"
+			]
+		},
+		"ueber": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sur, au-dessus"
+			],
+			"de": [
+				"Über"
+			]
+		},
+		"strasse": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rue"
+			],
+			"de": [
+				"Straße"
 			]
 		}
 	}

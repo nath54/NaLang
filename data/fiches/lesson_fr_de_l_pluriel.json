@@ -12,7 +12,7 @@
 	"lesson": "l_pluriel",
 	"curriculum": "fr_de",
 	"elements": {
-		"9ce009a5c54e5cd38c09b6829fa229fe": {
+		"pl_hund": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,18 +23,7 @@
 				"die Hunde"
 			]
 		},
-		"5d309737c1b7588ea17132ff19e89977": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"les livres"
-			],
-			"de": [
-				"die Bücher"
-			]
-		},
-		"c64bb566b68f5576b079e0e84efd128f": {
+		"pl_stadt": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +34,7 @@
 				"die Städte"
 			]
 		},
-		"8825abbd96fa585b99cdf3435a716641": {
+		"pl_kind": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +45,18 @@
 				"die Kinder"
 			]
 		},
-		"c3b1ddc25666530e93a0ba4fe9670536": {
+		"pl_buch": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les livres"
+			],
+			"de": [
+				"die Bücher"
+			]
+		},
+		"pl_haus": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +67,7 @@
 				"die Häuser"
 			]
 		},
-		"6a66504073b654d2a608765cf77cb97c": {
+		"pl_wort": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +78,7 @@
 				"die Wörter"
 			]
 		},
-		"a6d7b8c74e4457bdb2092f8506526190": {
+		"pl_frau": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +89,7 @@
 				"die Frauen"
 			]
 		},
-		"155f271b26265dd3a0ba167e083ff3fc": {
+		"pl_blume": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +100,7 @@
 				"die Blumen"
 			]
 		},
-		"5bb4a81b24d6509fbdb3f88b87c6c745": {
+		"pl_lehrerin": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +111,7 @@
 				"die Lehrerinnen"
 			]
 		},
-		"773d795386025c5c81d7c61ba9acfae5": {
+		"pl_auto": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +122,7 @@
 				"die Autos"
 			]
 		},
-		"072f245d96aa570883cd03b07aa45f1d": {
+		"pl_hotel": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +133,7 @@
 				"die Hotels"
 			]
 		},
-		"3013b84b5e7a500c86ccc093b2838a50": {
+		"pl_park": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,37 +144,48 @@
 				"die Parks"
 			]
 		},
-		"1a08cc83772a5a109fe761c7f2216feb": {
+		"pl_maedchen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Les enfants jouent dehors"
+				"les filles"
 			],
 			"de": [
-				"Die Kinder spielen draußen"
+				"die Mädchen"
 			]
 		},
-		"4245204e83a956379f6645c99c27ac49": {
+		"pl_mann": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Les fleurs sont belles"
+				"les hommes"
 			],
 			"de": [
-				"Die Blumen sind schön"
+				"die Männer"
 			]
 		},
-		"a93e417f72cf558aa2e4791174064804": {
+		"ein_hund": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Nous avons deux voitures"
+				"un chien"
 			],
 			"de": [
-				"Wir haben zwei Autos"
+				"ein Hund"
+			]
+		},
+		"zero_hunde": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"des chiens (article zéro)"
+			],
+			"de": [
+				"Hunde"
 			]
 		}
 	}

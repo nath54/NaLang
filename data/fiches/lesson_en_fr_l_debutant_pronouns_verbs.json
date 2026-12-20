@@ -12,7 +12,7 @@
 	"lesson": "l_debutant_pronouns_verbs",
 	"curriculum": "en_fr",
 	"elements": {
-		"7f1a3b199daa513dbbb72beae658a68d": {
+		"pr_je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,40 +23,51 @@
 				"je"
 			]
 		},
-		"89ce6505aaf75ea498cb88ec995f59ff": {
+		"pr_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you (informal)"
+				"you (informal singular)"
 			],
 			"fr": [
 				"tu"
 			]
 		},
-		"094dcaf855d65590a2d78e7ea34faf43": {
+		"pr_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"he"
+				"he / it (masculine)"
 			],
 			"fr": [
 				"il"
 			]
 		},
-		"0a93da6f6ced5bcf99c388e23b30db38": {
+		"pr_elle": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"she"
+				"she / it (feminine)"
 			],
 			"fr": [
 				"elle"
 			]
 		},
-		"5807a0f9881a55268b1be3414e789c2b": {
+		"pr_on": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"one / we (informal)"
+			],
+			"fr": [
+				"on"
+			]
+		},
+		"pr_nous": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,29 +78,29 @@
 				"nous"
 			]
 		},
-		"510d91ce50905c6f8f6d2b65b3383359": {
+		"pr_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you (formal/plural)"
+				"you (formal or plural)"
 			],
 			"fr": [
 				"vous"
 			]
 		},
-		"5e9770f96b3d51d2a7ab5ebbffc683a5": {
+		"pr_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"they (masculine/mixed)"
+				"they (masculine or mixed)"
 			],
 			"fr": [
 				"ils"
 			]
 		},
-		"010af5f4496e58d5aa274b9d6e924e6b": {
+		"pr_elles": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +111,7 @@
 				"elles"
 			]
 		},
-		"2f4b3f51fdff53a392cf07d886f1a49f": {
+		"v_etre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +122,7 @@
 				"être"
 			]
 		},
-		"2c51ff7265e55a3aaa7b9906acf80f9f": {
+		"v_avoir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +133,7 @@
 				"avoir"
 			]
 		},
-		"6e1d2bec5f26564da188a72420f081fe": {
+		"v_aller": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +144,7 @@
 				"aller"
 			]
 		},
-		"6e0e4d98755751d49b9a55861f9dd262": {
+		"v_faire": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,117 +155,337 @@
 				"faire"
 			]
 		},
-		"b93aaefd43b6586d9482ff589ca29cee": {
+		"etre_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am"
+				"je (être)"
 			],
 			"fr": [
-				"je suis"
+				"suis"
 			]
 		},
-		"9eb763bd8e3c5183bade37b723c948ea": {
+		"etre_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you are"
+				"tu (être)"
 			],
 			"fr": [
-				"tu es"
+				"es"
 			]
 		},
-		"26dc9c755f7e5cc9a9cd43e764480da3": {
+		"etre_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"he is"
+				"il / elle / on (être)"
 			],
 			"fr": [
-				"il est"
+				"est"
 			]
 		},
-		"93c2a84172805c1e9742dbc66a3e6323": {
+		"etre_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"we are"
+				"nous (être)"
 			],
 			"fr": [
-				"nous sommes"
+				"sommes"
 			]
 		},
-		"268f825c1aff57fd9e2fdc22cda8e670": {
+		"etre_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have"
+				"vous (être)"
 			],
 			"fr": [
-				"j'ai"
+				"êtes"
 			]
 		},
-		"6a2a12f25552577183b1fd5f0067f481": {
+		"etre_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you have"
+				"ils / elles (être)"
 			],
 			"fr": [
-				"tu as"
+				"sont"
 			]
 		},
-		"4c1aaab659165e51aeedec13b59ce289": {
+		"avoir_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I go"
+				"je (avoir)"
 			],
 			"fr": [
-				"je vais"
+				"ai"
 			]
 		},
-		"d9bef421809e5e4792e44293af1c3d0e": {
+		"avoir_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"we go"
+				"tu (avoir)"
 			],
 			"fr": [
-				"nous allons"
+				"as"
 			]
 		},
-		"1e4958c99dbf5e008d7c9b9833cdd527": {
+		"avoir_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I do"
+				"il / elle / on (avoir)"
 			],
 			"fr": [
-				"je fais"
+				"a"
 			]
 		},
-		"6f4c3971176e5bb383dfc0b7a7840ac8": {
+		"avoir_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to speak"
+				"nous (avoir)"
 			],
 			"fr": [
-				"parler"
+				"avons"
 			]
 		},
-		"e7945f43c6e352bb9c741f4f0cff6f5b": {
+		"avoir_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"vous (avoir)"
+			],
+			"fr": [
+				"avez"
+			]
+		},
+		"avoir_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"ils / elles (avoir)"
+			],
+			"fr": [
+				"ont"
+			]
+		},
+		"aller_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"je (aller)"
+			],
+			"fr": [
+				"vais"
+			]
+		},
+		"aller_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"tu (aller)"
+			],
+			"fr": [
+				"vas"
+			]
+		},
+		"aller_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"il / elle / on (aller)"
+			],
+			"fr": [
+				"va"
+			]
+		},
+		"aller_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"nous (aller)"
+			],
+			"fr": [
+				"allons"
+			]
+		},
+		"aller_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"vous (aller)"
+			],
+			"fr": [
+				"allez"
+			]
+		},
+		"aller_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"ils / elles (aller)"
+			],
+			"fr": [
+				"vont"
+			]
+		},
+		"faire_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"je (faire)"
+			],
+			"fr": [
+				"fais"
+			]
+		},
+		"faire_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"tu (faire)"
+			],
+			"fr": [
+				"fais"
+			]
+		},
+		"faire_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"il / elle / on (faire)"
+			],
+			"fr": [
+				"fait"
+			]
+		},
+		"faire_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"nous (faire)"
+			],
+			"fr": [
+				"faisons"
+			]
+		},
+		"faire_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"vous (faire)"
+			],
+			"fr": [
+				"faites"
+			]
+		},
+		"faire_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"ils / elles (faire)"
+			],
+			"fr": [
+				"font"
+			]
+		},
+		"parler_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"je (parler)"
+			],
+			"fr": [
+				"parle"
+			]
+		},
+		"parler_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"tu (parler)"
+			],
+			"fr": [
+				"parles"
+			]
+		},
+		"parler_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"il / elle / on (parler)"
+			],
+			"fr": [
+				"parle"
+			]
+		},
+		"parler_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"nous (parler)"
+			],
+			"fr": [
+				"parlons"
+			]
+		},
+		"parler_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"vous (parler)"
+			],
+			"fr": [
+				"parlez"
+			]
+		},
+		"parler_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"ils / elles (parler)"
+			],
+			"fr": [
+				"parlent"
+			]
+		},
+		"v_habiter": {
 			"importance": {
 				"default": 0.5
 			},
@@ -265,7 +496,7 @@
 				"habiter"
 			]
 		},
-		"ce487e3c13ad59cb908feec27b36afe0": {
+		"v_aimer": {
 			"importance": {
 				"default": 0.5
 			},
@@ -276,7 +507,7 @@
 				"aimer"
 			]
 		},
-		"b40bcc3f74c15d9681013d94ba9fb347": {
+		"v_travailler": {
 			"importance": {
 				"default": 0.5
 			},
@@ -287,7 +518,7 @@
 				"travailler"
 			]
 		},
-		"9aecb678808955e997e0c9f4805b4d7b": {
+		"v_etudier": {
 			"importance": {
 				"default": 0.5
 			},

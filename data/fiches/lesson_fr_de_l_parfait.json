@@ -12,224 +12,367 @@
 	"lesson": "l_parfait",
 	"curriculum": "fr_de",
 	"elements": {
-		"f73544046c1f541699ad84e2199c8bfc": {
+		"aux_haben": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"J'ai appris l'allemand"
+				"auxiliaire avoir"
 			],
 			"de": [
-				"Ich habe Deutsch gelernt"
+				"haben"
 			]
 		},
-		"bef8290b12f15aadb98cbc85e3672c3c": {
+		"aux_sein": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il est allé à la maison"
+				"auxiliaire être"
 			],
 			"de": [
-				"Er ist nach Hause gegangen"
+				"sein"
 			]
 		},
-		"17631d1c41c2521dac5e7c0bcb48e81f": {
+		"pp_machen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Nous avons lu un livre"
+				"faire (participe passé)"
 			],
 			"de": [
-				"Wir haben ein Buch gelesen"
+				"gemacht"
 			]
 		},
-		"933cb076ea6d59eebf0b07e6952997f3": {
+		"pp_sehen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Elle est venue"
+				"voir (participe passé)"
 			],
 			"de": [
-				"Sie ist gekommen"
+				"gesehen"
 			]
 		},
-		"1a32e6d20e1b5fa3b800cfac8e06e905": {
+		"pp_essen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"J'ai fait"
+				"manger (participe passé)"
 			],
 			"de": [
-				"Ich habe gemacht"
+				"gegessen"
 			]
 		},
-		"ccf64f9fe1845af68f855f49a6ec096c": {
+		"pp_gehen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Tu as fait"
+				"aller (participe passé)"
 			],
 			"de": [
-				"Du hast gemacht"
+				"gegangen"
 			]
 		},
-		"eca6feb86880595bb5625a2cd48388cd": {
+		"pp_bleiben": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il/elle/on a fait"
+				"rester (participe passé)"
 			],
 			"de": [
-				"Er/sie/es hat gemacht"
+				"geblieben"
 			]
 		},
-		"7a034826cb425c9aa4c0a39b1b1e2406": {
+		"pp_werden": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Nous avons fait"
+				"devenir (participe passé)"
 			],
 			"de": [
-				"Wir haben gemacht"
+				"geworden"
 			]
 		},
-		"3b11858181215bf0a16ed9c04baaf775": {
+		"v_kommen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Vous avez fait"
+				"venir"
 			],
 			"de": [
-				"Ihr habt gemacht"
+				"kommen"
 			]
 		},
-		"42abd57ef63055dda25be86122c39f58": {
+		"v_gehen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Ils/elles ont fait"
+				"aller"
 			],
 			"de": [
-				"Sie haben gemacht"
+				"gehen"
 			]
 		},
-		"bfbe04118e81561896ba37d7537405cd": {
+		"v_fahren": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je suis allé"
+				"conduire"
 			],
 			"de": [
-				"Ich bin gegangen"
+				"fahren"
 			]
 		},
-		"aee971091fc85f87845c64bde717cca9": {
+		"v_werden": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Tu es allé"
+				"devenir"
 			],
 			"de": [
-				"Du bist gegangen"
+				"werden"
 			]
 		},
-		"ed372f5d30005a61888830a28d9ad033": {
+		"v_sterben": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il/elle/on est allé"
+				"mourir"
 			],
 			"de": [
-				"Er/sie/es ist gegangen"
+				"sterben"
 			]
 		},
-		"375d49eb4bd55204b3a646037a9d2f20": {
+		"v_bleiben": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Nous sommes allés"
+				"rester"
 			],
 			"de": [
-				"Wir sind gegangen"
+				"bleiben"
 			]
 		},
-		"0e1a8c74d5c45496a37a7b3e5e39646a": {
+		"v_passieren": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Vous êtes allés"
+				"se passer"
 			],
 			"de": [
-				"Ihr seid gegangen"
+				"passieren"
 			]
 		},
-		"5455bbef07f95da7ab50edff94b9de4e": {
+		"haben_ich": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Ils/elles sont allés"
+				"j'ai fait"
 			],
 			"de": [
-				"Sie sind gegangen"
+				"ich habe gemacht"
 			]
 		},
-		"5caf3041704d5c5c8cded5b7680a8319": {
+		"haben_du": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il est allé"
+				"tu as fait"
 			],
 			"de": [
-				"Er ist gegangen"
+				"du hast gemacht"
 			]
 		},
-		"7477c81dbb635ec68c0dff30824ae138": {
+		"haben_er": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Elle est restée"
+				"il / elle / on a fait"
 			],
 			"de": [
-				"Sie ist geblieben"
+				"er / sie / es hat gemacht"
 			]
 		},
-		"9875784aaeb85ff38cbc91e90d3dc9b0": {
+		"haben_wir": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il est devenu médecin"
+				"nous avons fait"
 			],
 			"de": [
-				"Er ist Arzt geworden"
+				"wir haben gemacht"
 			]
 		},
-		"54f1b2e6121a55b7b8f5eafa7226a5fb": {
+		"haben_ihr": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je suis rentré à la maison"
+				"vous avez fait"
 			],
 			"de": [
-				"Ich bin nach Hause gegangen"
+				"ihr habt gemacht"
+			]
+		},
+		"haben_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles ont fait"
+			],
+			"de": [
+				"sie haben gemacht"
+			]
+		},
+		"sein_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis allé"
+			],
+			"de": [
+				"ich bin gegangen"
+			]
+		},
+		"sein_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu es allé"
+			],
+			"de": [
+				"du bist gegangen"
+			]
+		},
+		"sein_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle / on est allé"
+			],
+			"de": [
+				"er / sie / es ist gegangen"
+			]
+		},
+		"sein_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous sommes allés"
+			],
+			"de": [
+				"wir sind gegangen"
+			]
+		},
+		"sein_ihr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous êtes allés"
+			],
+			"de": [
+				"ihr seid gegangen"
+			]
+		},
+		"sein_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles sont allés"
+			],
+			"de": [
+				"sie sind gegangen"
+			]
+		},
+		"ex_manger": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai mangé."
+			],
+			"de": [
+				"Ich habe gegessen."
+			]
+		},
+		"ex_aller": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est allé."
+			],
+			"de": [
+				"Er ist gegangen."
+			]
+		},
+		"ex_rester": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est restée."
+			],
+			"de": [
+				"Sie ist geblieben."
+			]
+		},
+		"ex_film": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils ont regardé un film hier."
+			],
+			"de": [
+				"Sie haben gestern einen Film gesehen."
+			]
+		},
+		"ex_medecin": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est devenu médecin."
+			],
+			"de": [
+				"Er ist Arzt geworden."
+			]
+		},
+		"ex_maison": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis rentré à la maison."
+			],
+			"de": [
+				"Ich bin nach Hause gegangen."
 			]
 		}
 	}

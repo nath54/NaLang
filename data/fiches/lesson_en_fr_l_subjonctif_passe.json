@@ -12,301 +12,257 @@
 	"lesson": "l_subjonctif_passe",
 	"curriculum": "en_fr",
 	"elements": {
-		"2083291e2cd55ed08f8277449f6f8869": {
+		"avoir_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"that you have succeeded"
+				"that I have finished"
 			],
 			"fr": [
-				"que tu aies réussi"
+				"que j'aie fini"
 			]
 		},
-		"42198dca2c155868bdee458a65e6b81e": {
+		"avoir_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"that she has left"
+				"that you have finished (tu)"
 			],
 			"fr": [
-				"qu'elle soit partie"
+				"que tu aies fini"
 			]
 		},
-		"9a89b3f655f85e9e9b40dbece68cf178": {
+		"avoir_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"that he has finished"
+				"that he / she has finished"
 			],
 			"fr": [
-				"qu'il ait fini"
+				"qu'il / elle ait fini"
 			]
 		},
-		"40a0efa09e4f576eb87c3db757b95e56": {
+		"avoir_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"that we have arrived"
+				"that we have finished"
 			],
 			"fr": [
-				"que nous soyons arrivés"
+				"que nous ayons fini"
 			]
 		},
-		"91d897c8685d5786956e9219205d15cc": {
+		"avoir_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"that you did that"
+				"that you have finished (vous)"
 			],
 			"fr": [
-				"que tu aies fait ça"
+				"que vous ayez fini"
 			]
 		},
-		"dd8e068b0c8b58ea8865d50b39ea021c": {
+		"avoir_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"that he has left"
+				"that they have finished"
 			],
 			"fr": [
-				"qu'il soit parti"
+				"qu'ils / elles aient fini"
 			]
 		},
-		"0e6f83ec226a5e03827b0ddeeb64a32f": {
+		"etre_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"that you are here"
+				"that I have left"
 			],
 			"fr": [
-				"que tu sois là"
+				"que je sois parti(e)"
 			]
 		},
-		"237c754c3ee857a39987101a1abdf1b9": {
+		"etre_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"that you come"
+				"that you have left (tu)"
 			],
 			"fr": [
-				"que tu viennes"
+				"que tu sois parti(e)"
 			]
 		},
-		"0ed9f16ac2405a75a2ea0a8cc8e9a270": {
+		"etre_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"that you leave"
+				"that he / she has left"
 			],
 			"fr": [
-				"que tu partes"
+				"qu'il / elle soit parti(e)"
 			]
 		},
-		"4936b2e0845158f9880632ca6fa5649b": {
+		"etre_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am happy that you succeeded"
+				"that we have left"
 			],
 			"fr": [
-				"Je suis content que tu aies réussi"
+				"que nous soyons parti(e)s"
 			]
 		},
-		"4badae4e1c52516383a0ebd02ce78243": {
+		"etre_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am sorry that she left"
+				"that you have left (vous)"
 			],
 			"fr": [
-				"Je suis désolé qu'elle soit partie"
+				"que vous soyez parti(e)(s)"
 			]
 		},
-		"d94fecd0ccfb5adabd08a56ba4cfe7de": {
+		"etre_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I doubt that he has finished"
+				"that they have left"
 			],
 			"fr": [
-				"Je doute qu'il ait fini"
+				"qu'ils / elles soient parti(e)s"
 			]
 		},
-		"02c4f386fe88541992b909fc25b5d2b5": {
+		"ex_reussi": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am surprised that you did that"
+				"I am happy that you succeeded."
 			],
 			"fr": [
-				"Je suis surpris que tu aies fait ça"
+				"Je suis content que tu aies réussi."
 			]
 		},
-		"abc2e500158150f0a76c452eaa3aae10": {
+		"ex_partie": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Although he has left, we still talk about him"
+				"I am sorry that she left."
 			],
 			"fr": [
-				"Bien qu'il soit parti, on parle encore de lui"
+				"Je suis désolé qu'elle soit partie."
 			]
 		},
-		"cae0d172ce9c5560aa4ae3e0a1dd022b": {
+		"ex_fini": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Although she has worked, she has not succeeded"
+				"I doubt that he has finished."
 			],
 			"fr": [
-				"Bien qu'elle ait travaillé, elle n'a pas réussi"
+				"Je doute qu'il ait fini."
 			]
 		},
-		"6bf48be9d99b557b9b8d07d05d0b08c9": {
+		"ex_fait": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"We must have arrived before noon"
+				"I am surprised that you did that."
 			],
 			"fr": [
-				"Il faut que nous soyons arrivés avant midi"
+				"Je suis surpris que tu aies fait ça."
 			]
 		},
-		"687a297f1bb554919fde08fc33d5f4c6": {
+		"ex_midi": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"You must leave now"
+				"We must have arrived before noon."
 			],
 			"fr": [
-				"Il faut que tu partes maintenant"
+				"Il faut que nous soyons arrivés avant midi."
 			]
 		},
-		"b50bab2c239a5110913c01a4aa1b789e": {
+		"ex_parti": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I want you to come"
+				"Although he has left, we still talk about him."
 			],
 			"fr": [
-				"Je veux que tu viennes"
+				"Bien qu'il soit parti, on parle encore de lui."
 			]
 		},
-		"c05b906ae18d50b6b631269ed6bfa8b0": {
+		"ex_travaille": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am happy that you are here"
+				"Although she has worked, she has not succeeded."
 			],
 			"fr": [
-				"Je suis content que tu sois là"
+				"Bien qu'elle ait travaillé, elle n'a pas réussi."
 			]
 		},
-		"6b38da1891dd531db3fab8f7bfb3e68a": {
+		"contrast_venir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"subjonctif présent"
+				"I want you to come."
 			],
 			"fr": [
-				"le subjonctif présent"
+				"Je veux que tu viennes."
 			]
 		},
-		"2ebcc520216e56a7b07ff068edab36c0": {
+		"contrast_venu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"subjonctif passé"
+				"I am happy that you came."
 			],
 			"fr": [
-				"le subjonctif passé"
+				"Je suis content que tu sois venu."
 			]
 		},
-		"3592b61b5f3c56ee9f95a6b32e0ba39d": {
+		"contrast_partir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"past participle"
+				"You must leave now."
 			],
 			"fr": [
-				"le participe passé"
+				"Il faut que tu partes maintenant."
 			]
 		},
-		"2c84873e928758269c7c6452e32aaaad": {
+		"contrast_la": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"auxiliary"
+				"I am happy that you are here."
 			],
 			"fr": [
-				"l'auxiliaire"
-			]
-		},
-		"e86337e061a25cc89031a2a2117eb873": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"emotion"
-			],
-			"fr": [
-				"l'émotion"
-			]
-		},
-		"193e47c4f90b58cab9f06ce9686010c1": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"doubt"
-			],
-			"fr": [
-				"le doute"
-			]
-		},
-		"5adc1bb1011e5e2a8cbf265afcf0e305": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"necessity"
-			],
-			"fr": [
-				"la nécessité"
-			]
-		},
-		"dbba5ec5da4a5e328dc444cfe00dd855": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"although"
-			],
-			"fr": [
-				"bien que"
+				"Je suis content que tu sois là."
 			]
 		}
 	}

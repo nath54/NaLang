@@ -12,7 +12,51 @@
 	"lesson": "l_articles_definis",
 	"curriculum": "en_fr",
 	"elements": {
-		"169a42ba1987531a90ee219c9b1d94b6": {
+		"art_le": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the (masculine singular)"
+			],
+			"fr": [
+				"le"
+			]
+		},
+		"art_la": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the (feminine singular)"
+			],
+			"fr": [
+				"la"
+			]
+		},
+		"art_l": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the (singular starting with a vowel or silent h)"
+			],
+			"fr": [
+				"l'"
+			]
+		},
+		"art_les": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the (plural)"
+			],
+			"fr": [
+				"les"
+			]
+		},
+		"the_book": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +67,7 @@
 				"le livre"
 			]
 		},
-		"98bd85147329500792a9f4370bd18c89": {
+		"the_table": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +78,7 @@
 				"la table"
 			]
 		},
-		"061279c7dd3a5e9082108cf402ad1c5f": {
+		"the_school": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +89,7 @@
 				"l'école"
 			]
 		},
-		"563a57ed25195eb2b43cfe64b524e074": {
+		"the_books": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,18 +100,18 @@
 				"les livres"
 			]
 		},
-		"05659fa2497c5b4fb819191ebedf2016": {
+		"the_friend": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the friend (m.)"
+				"the friend"
 			],
 			"fr": [
 				"l'ami"
 			]
 		},
-		"fba6eace05d95af9bfbe30a0abd11c9f": {
+		"the_hotel": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +122,7 @@
 				"l'hôtel"
 			]
 		},
-		"9964684ecebf5c4f8f59287db5d6af9a": {
+		"the_hero": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,147 +133,158 @@
 				"le héros"
 			]
 		},
-		"8588ccd9d913588fb3bfad75d5bd2ea4": {
+		"elision_ami": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the cinema"
+				"le + ami"
 			],
 			"fr": [
-				"le cinéma"
+				"l'ami"
 			]
 		},
-		"1998bcdf8e2d5e87b4334e5566b0b422": {
+		"elision_ecole": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the beach"
+				"la + école"
 			],
 			"fr": [
-				"la plage"
+				"l'école"
 			]
 		},
-		"92c450abdbd75ea094b2391f2a6f8631": {
+		"elision_hotel": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the children"
+				"le + hôtel"
 			],
 			"fr": [
-				"les enfants"
+				"l'hôtel"
 			]
 		},
-		"bd0691ff28a25d9cbec5a54fd822f622": {
+		"chocolat": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the market"
+				"I like chocolate."
 			],
 			"fr": [
-				"le marché"
+				"J'aime le chocolat."
 			]
 		},
-		"3d927bd080c75d3580774f9a9402332f": {
+		"vie": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the life"
+				"Life is beautiful."
 			],
 			"fr": [
-				"la vie"
+				"La vie est belle."
 			]
 		},
-		"b6e7d2851b3058fb8c1387439bff0079": {
+		"francais": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the chocolate"
+				"French is useful."
 			],
 			"fr": [
-				"le chocolat"
+				"Le français est utile."
 			]
 		},
-		"ea7ded3066d150809bb1e9d43d5a2cf0": {
+		"apprends": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the French language"
+				"I am learning French."
 			],
 			"fr": [
-				"le français"
+				"J'apprends le français."
 			]
 		},
-		"5eca1cd969d35b83bce4b1bcd42c7c46": {
+		"mains": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the hands"
+				"I wash my hands."
 			],
 			"fr": [
-				"les mains"
+				"Je me lave les mains."
 			]
 		},
-		"c9f9a5395911518aa70e52a29f2dbeeb": {
+		"tete": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the head"
+				"She has a headache."
 			],
 			"fr": [
-				"la tête"
+				"Elle a mal à la tête."
 			]
 		},
-		"5546477fbb7a504d8cb07beaa75f79b5": {
+		"cinema": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the city"
+				"I am going to the cinema."
 			],
 			"fr": [
-				"la ville"
+				"Je vais au cinéma."
 			]
 		},
-		"0fc4064da1b652ad82d88ac04f521e7e": {
+		"enfants": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the problem"
+				"I speak to the children."
 			],
 			"fr": [
-				"le problème"
+				"Je parle aux enfants."
 			]
 		},
-		"8ba6b777598e5572aa4cb4256cb6aa3b": {
+		"marche": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the idea"
+				"I come from the market."
 			],
 			"fr": [
-				"l'idée"
+				"Je viens du marché."
 			]
 		},
-		"3282adc7f6ef5b6caf03feb34f184b6d": {
+		"livres": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the water"
+				"I speak about the books."
 			],
 			"fr": [
-				"l'eau"
+				"Je parle des livres."
+			]
+		},
+		"plage": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am going to the beach."
+			],
+			"fr": [
+				"Je vais à la plage."
 			]
 		}
 	}

@@ -12,40 +12,73 @@
 	"lesson": "l_infinitif",
 	"curriculum": "en_fr",
 	"elements": {
-		"5af7e7e03fbf5176a23a3bf0dc79cb3b": {
+		"prep_commencer": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to start to learn"
-			],
-			"fr": [
-				"commencer à apprendre"
-			]
-		},
-		"1ea0f514b85d5f64a18e3f41536f2f47": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to begin to"
+				"to start to"
 			],
 			"fr": [
 				"commencer à"
 			]
 		},
-		"7eceaadcb42c5a2b9881a4a6826f0848": {
+		"prep_apprendre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to learn"
+				"to learn to"
 			],
 			"fr": [
-				"apprendre"
+				"apprendre à"
 			]
 		},
-		"9bdedf2978f65fe49b28a5346186b53b": {
+		"prep_decider": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to decide to"
+			],
+			"fr": [
+				"décider de"
+			]
+		},
+		"prep_oublier": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to forget to"
+			],
+			"fr": [
+				"oublier de"
+			]
+		},
+		"prep_essayer": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to try to"
+			],
+			"fr": [
+				"essayer de"
+			]
+		},
+		"word_pour": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"in order to"
+			],
+			"fr": [
+				"pour"
+			]
+		},
+		"word_sans": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,84 +89,95 @@
 				"sans"
 			]
 		},
-		"d9123035449756e292662513b4b6bb00": {
+		"word_avant_de": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"before"
+				"before (avant de)"
 			],
 			"fr": [
 				"avant de"
 			]
 		},
-		"cbeddddddb0d5973804d7d3eabbbc86b": {
+		"word_apres": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"without speaking"
+				"after (après)"
 			],
 			"fr": [
-				"sans parler"
+				"après"
 			]
 		},
-		"23fa24ac89985b10a735b073cd5405a4": {
+		"word_au_lieu_de": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"before leaving"
+				"instead of"
 			],
 			"fr": [
-				"avant de partir"
+				"au lieu de"
 			]
 		},
-		"2d3f3ae9bb0b5f6eb0584ab55c03c48c": {
+		"ex_commence": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"without saying goodbye"
+				"I am starting to learn French."
 			],
 			"fr": [
-				"sans dire au revoir"
+				"Je commence à apprendre le français."
 			]
 		},
-		"787db2432969524583072b313d3f8341": {
+		"ex_au_revoir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to be going to"
+				"He left without saying goodbye."
 			],
 			"fr": [
-				"aller + infinitif"
+				"Il est parti sans dire au revoir."
 			]
 		},
-		"1bf8db8e3acf53fa8a6194f764de3f0b": {
+		"ex_ferme": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am going to leave"
+				"Before leaving, close the door."
 			],
 			"fr": [
-				"Je vais partir"
+				"Avant de partir, ferme la porte."
 			]
 		},
-		"fcd2bd4446c75264a18227fea6f03b82": {
+		"ex_famille": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have just arrived"
+				"She works to help her family."
 			],
 			"fr": [
-				"Je viens d'arriver"
+				"Elle travaille pour aider sa famille."
 			]
 		},
-		"34e6ba8030305ca9aa3c1e89f3a01b4f": {
+		"peri_aller": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"near future: to be going to"
+			],
+			"fr": [
+				"aller + infinitive"
+			]
+		},
+		"peri_venir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -141,10 +185,10 @@
 				"to have just"
 			],
 			"fr": [
-				"venir de"
+				"venir de + infinitive"
 			]
 		},
-		"ad95a5345bd45ad5b1e176ce82468254": {
+		"peri_entrain": {
 			"importance": {
 				"default": 0.5
 			},
@@ -152,21 +196,32 @@
 				"to be in the middle of"
 			],
 			"fr": [
-				"être en train de"
+				"être en train de + infinitive"
 			]
 		},
-		"ab78a54dd0da5324a382ab9dfee30e51": {
+		"peri_devoir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She is working right now"
+				"to have to / must"
 			],
 			"fr": [
-				"Elle est en train de travailler"
+				"devoir + infinitive"
 			]
 		},
-		"ec248fb99ec65183a0fbc36598c59e8f": {
+		"peri_pouvoir": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to be able to / can"
+			],
+			"fr": [
+				"pouvoir + infinitive"
+			]
+		},
+		"peri_vouloir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -174,21 +229,10 @@
 				"to want to"
 			],
 			"fr": [
-				"vouloir"
+				"vouloir + infinitive"
 			]
 		},
-		"ef1686c68853554c80197b0fa0bf2cc4": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to be able to"
-			],
-			"fr": [
-				"pouvoir"
-			]
-		},
-		"45f5e76793545517933cfb91cca50c0b": {
+		"peri_savoir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -196,183 +240,205 @@
 				"to know how to"
 			],
 			"fr": [
-				"savoir"
+				"savoir + infinitive"
 			]
 		},
-		"b8e0aff86a6f576fa0643aa6e7fb006f": {
+		"ex_vais": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to have to"
+				"I am going to leave."
 			],
 			"fr": [
-				"devoir"
+				"Je vais partir."
 			]
 		},
-		"2da95289648054a7a0a8b4fccb17d4f0": {
+		"ex_viens": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I can swim"
+				"I have just arrived."
 			],
 			"fr": [
-				"Je sais nager"
+				"Je viens d'arriver."
 			]
 		},
-		"14759f3d455159989dc99884da964247": {
+		"ex_entrain": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He wants to become a doctor"
+				"She is working right now."
 			],
 			"fr": [
-				"Il veut devenir médecin"
+				"Elle est en train de travailler."
 			]
 		},
-		"c47ebc3cbcf5595889c1fcf473480d22": {
+		"ex_dois": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Learning a language takes time"
+				"You must leave now."
 			],
 			"fr": [
-				"Apprendre une langue prend du temps"
+				"Tu dois partir maintenant."
 			]
 		},
-		"e9555b7d2ce6502b88b68bad0753752e": {
+		"ex_nager": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It is important to practice"
+				"I can swim."
 			],
 			"fr": [
-				"Il est important de pratiquer"
+				"Je sais nager."
 			]
 		},
-		"b545278145605a818e2b11bb5b18bf71": {
+		"ex_langue": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am starting to learn French"
+				"Learning a language takes time."
 			],
 			"fr": [
-				"Je commence à apprendre le français"
+				"Apprendre une langue prend du temps."
 			]
 		},
-		"716c869347b7571b98238f5535e3a6f4": {
+		"ex_pratiquer": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He left without saying goodbye"
+				"It is important to practice."
 			],
 			"fr": [
-				"Il est parti sans dire au revoir"
+				"Il est important de pratiquer."
 			]
 		},
-		"962d21af6d115317aeb84756ec6ce53c": {
+		"ex_lire": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"You must leave now"
+				"I like reading."
 			],
 			"fr": [
-				"Tu dois partir maintenant"
+				"J'aime lire."
 			]
 		},
-		"2f97b623852b5c6386c57be570a6fa65": {
+		"ex_marcher": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I like reading"
+				"I prefer to walk."
 			],
 			"fr": [
-				"J'aime lire"
+				"Je préfère marcher."
 			]
 		},
-		"5a79960506845408a4afcb00a3aace73": {
+		"ex_rester": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I prefer to walk"
+				"He decided to stay."
 			],
 			"fr": [
-				"Je préfère marcher"
+				"Il a décidé de rester."
 			]
 		},
-		"edf6ab7a35c0547d9f5ee421e4415db9": {
+		"ex_reussir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It is easy to understand"
+				"She hopes to succeed."
 			],
 			"fr": [
-				"Il est facile de comprendre"
+				"Elle espère réussir."
 			]
 		},
-		"3a16b806a19054f49ba3976e250936b9": {
+		"pattern_facile": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I forgot to call"
+				"to be easy / difficult to"
 			],
 			"fr": [
-				"J'ai oublié d'appeler"
+				"être facile / difficile de + infinitive"
 			]
 		},
-		"00c34040d4585013928cd95d08e0471b": {
+		"pattern_besoin": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He decided to stay"
+				"to need to"
 			],
 			"fr": [
-				"Il a décidé de rester"
+				"avoir besoin de + infinitive"
 			]
 		},
-		"c29395ec91ed5d2a93f031353e6c52e5": {
+		"pattern_envie": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She hopes to succeed"
+				"to feel like"
 			],
 			"fr": [
-				"Elle espère réussir"
+				"avoir envie de + infinitive"
 			]
 		},
-		"c17067a18fef5a77854a1eb662d3c3c6": {
+		"pattern_faut": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"We are learning to cook"
+				"it is necessary to"
 			],
 			"fr": [
-				"Nous apprenons à cuisiner"
+				"il faut + infinitive"
 			]
 		},
-		"d0f0f34cbe165a16bfa739b0dd29e02b": {
+		"ex_comprendre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have just arrived and I am going to start working"
+				"It is easy to understand."
 			],
 			"fr": [
-				"Je viens d'arriver et je vais commencer à travailler"
+				"Il est facile de comprendre."
+			]
+		},
+		"ex_appeler": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I forgot to call."
+			],
+			"fr": [
+				"J'ai oublié d'appeler."
+			]
+		},
+		"ex_reserver": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"You need to book in advance."
+			],
+			"fr": [
+				"Il faut réserver à l'avance."
 			]
 		}
 	}

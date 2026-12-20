@@ -90,6 +90,62 @@ func has_attempts(lesson_id: String, src: String, dst: String) -> bool:
 	return false
 
 
+func load_history_records(src: String, dst: String) -> Array[Dictionary]:
+	var result: Array[Dictionary] = []
+	var root: String = _history_dir(src, dst)
+	for path in _list_files_recursive(root, ".jsonl"):
+		var file: FileAccess = FileAccess.open(path, FileAccess.READ)
+		if file == null:
+			continue
+		while not file.eof_reached():
+			var line: String = file.get_line()
+			if line.strip_edges().is_empty():
+				continue
+			var parsed: Variant = JSON.parse_string(line)
+			if typeof(parsed) != TYPE_DICTIONARY:
+				continue
+			var record: Dictionary = parsed
+			if str(record.get("lesson", "")).is_empty():
+				continue
+			if str(record.get("exercise", "")).is_empty():
+				continue
+			if not record.has("ts") or not record.has("score"):
+				continue
+			result.append(record)
+		file.close()
+	result.sort_custom(func(a, b):
+		var ta: int = int(a.get("ts", 0))
+		var tb: int = int(b.get("ts", 0))
+		if ta != tb:
+			return ta < tb
+		var la: String = str(a.get("lesson", ""))
+		var lb: String = str(b.get("lesson", ""))
+		if la != lb:
+			return la < lb
+		return str(a.get("exercise", "")) < str(b.get("exercise", ""))
+	)
+	return result
+
+
+func _list_files_recursive(root: String, suffix: String) -> Array[String]:
+	var result: Array[String] = []
+	var dir: DirAccess = DirAccess.open(root)
+	if dir == null:
+		return result
+	dir.list_dir_begin()
+	var file_name: String = dir.get_next()
+	while file_name != "":
+		if file_name != "." and file_name != "..":
+			var full_path: String = root.path_join(file_name)
+			if dir.current_is_dir():
+				result.append_array(_list_files_recursive(full_path, suffix))
+			elif file_name.ends_with(suffix):
+				result.append(full_path)
+		file_name = dir.get_next()
+	dir.list_dir_end()
+	return result
+
+
 # ---------------------------------------------------------------------------
 # Lecture de l'état
 # ---------------------------------------------------------------------------

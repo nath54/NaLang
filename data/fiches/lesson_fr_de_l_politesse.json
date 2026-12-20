@@ -12,161 +12,7 @@
 	"lesson": "l_politesse",
 	"curriculum": "fr_de",
 	"elements": {
-		"1e96567ace7f59e99bc7c705e02f3f51": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Pardon (s'excuser)"
-			],
-			"de": [
-				"Entschuldigung"
-			]
-		},
-		"f4568df65b225b91b6adb1fc49438b5f": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"S'il te plaît"
-			],
-			"de": [
-				"Bitte"
-			]
-		},
-		"e4523d00f6b45250bda12788f3251209": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"S'il vous plaît"
-			],
-			"de": [
-				"Bitte"
-			]
-		},
-		"393e4d116c6753ff9c0a180842c7b112": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Merci beaucoup (formel)"
-			],
-			"de": [
-				"Vielen Dank"
-			]
-		},
-		"d4da1858383b56109934aeaf5cbe3fa0": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Merci"
-			],
-			"de": [
-				"Danke"
-			]
-		},
-		"844fcaa98c755ae8a8b0c95d3638f348": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Merci beaucoup (courant)"
-			],
-			"de": [
-				"Danke schön"
-			]
-		},
-		"74e4b383eca65e9b942287cafee20187": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Je suis désolé"
-			],
-			"de": [
-				"Es tut mir leid"
-			]
-		},
-		"572e555fc32654b397386bc3596abd35": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Avec plaisir"
-			],
-			"de": [
-				"Gern geschehen"
-			]
-		},
-		"2b5caf709ea3533ea5ac2cc5a19a4a2c": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Pas de problème"
-			],
-			"de": [
-				"Kein Problem"
-			]
-		},
-		"9d84c878b3e2537086fc0adf1f340670": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Pardon (formel)"
-			],
-			"de": [
-				"Verzeihung"
-			]
-		},
-		"c1ec4a3dba7859ff8c3ea899590117bb": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Pourriez-vous s'il vous plaît"
-			],
-			"de": [
-				"Könnten Sie bitte"
-			]
-		},
-		"87f3e7df4d065d0083d910afdff3138e": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Cela ne fait rien"
-			],
-			"de": [
-				"Macht nichts"
-			]
-		},
-		"5b53554b884c52e885a5d8df59b7176a": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"C'est bon"
-			],
-			"de": [
-				"Schon gut"
-			]
-		},
-		"fc79a76f4c1e5647887024e38c102c98": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Comment vas-tu ?"
-			],
-			"de": [
-				"Wie geht es dir?"
-			]
-		},
-		"75cb205d66a45fe597af62d613fb288e": {
+		"guten_morgen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,18 +23,18 @@
 				"Guten Morgen"
 			]
 		},
-		"97ac737b89605607a1ca404f50581d4c": {
+		"guten_tag": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Bonjour"
+				"Bonjour (l'après-midi)"
 			],
 			"de": [
 				"Guten Tag"
 			]
 		},
-		"2e768e91318a5c009f1050122dfa833b": {
+		"guten_abend": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +45,7 @@
 				"Guten Abend"
 			]
 		},
-		"2feafcfe6c3750859be384a8a680d855": {
+		"gute_nacht": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,7 +56,18 @@
 				"Gute Nacht"
 			]
 		},
-		"75c2c4fb170c5a10bdca35cc1374c0a0": {
+		"hallo": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Salut"
+			],
+			"de": [
+				"Hallo"
+			]
+		},
+		"auf_wiedersehen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,15 +78,213 @@
 				"Auf Wiedersehen"
 			]
 		},
-		"c7993c84b0a45ac1ba2e7b8c25c80f6f": {
+		"bitte": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"À bientôt"
+				"S'il vous plaît / De rien"
 			],
 			"de": [
-				"Bis bald"
+				"Bitte"
+			]
+		},
+		"danke": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Merci"
+			],
+			"de": [
+				"Danke"
+			]
+		},
+		"danke_schoen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Merci beaucoup"
+			],
+			"de": [
+				"Danke schön"
+			]
+		},
+		"entschuldigung": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Excusez-moi"
+			],
+			"de": [
+				"Entschuldigung"
+			]
+		},
+		"verzeihung": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pardon"
+			],
+			"de": [
+				"Verzeihung"
+			]
+		},
+		"es_tut_mir_leid": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis désolé"
+			],
+			"de": [
+				"Es tut mir leid"
+			]
+		},
+		"koennten_sie_bitte": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pourriez-vous s'il vous plaît..."
+			],
+			"de": [
+				"Könnten Sie bitte..."
+			]
+		},
+		"duerfte_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Puis-je..."
+			],
+			"de": [
+				"Dürfte ich..."
+			]
+		},
+		"gern_geschehen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Avec plaisir"
+			],
+			"de": [
+				"Gern geschehen"
+			]
+		},
+		"kein_problem": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pas de problème"
+			],
+			"de": [
+				"Kein Problem"
+			]
+		},
+		"schon_gut": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"C'est bon"
+			],
+			"de": [
+				"Schon gut"
+			]
+		},
+		"macht_nichts": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cela ne fait rien"
+			],
+			"de": [
+				"Macht nichts"
+			]
+		},
+		"ex_ihnen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonjour, comment allez-vous ?"
+			],
+			"de": [
+				"Guten Morgen, wie geht es Ihnen?"
+			]
+		},
+		"ex_helfen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pourriez-vous m'aider, s'il vous plaît ?"
+			],
+			"de": [
+				"Könnten Sie mir bitte helfen?"
+			]
+		},
+		"ex_formel": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Comment allez-vous ? (formel)"
+			],
+			"de": [
+				"Wie geht es Ihnen?"
+			]
+		},
+		"ex_informel": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Comment vas-tu ? (informel)"
+			],
+			"de": [
+				"Wie geht es dir?"
+			]
+		},
+		"ex_hilfe": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Merci beaucoup pour votre aide."
+			],
+			"de": [
+				"Danke schön für Ihre Hilfe."
+			]
+		},
+		"ex_reponse": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Merci pour votre aide. – Avec plaisir."
+			],
+			"de": [
+				"Danke für Ihre Hilfe. – Gern geschehen."
+			]
+		},
+		"ex_retard": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Désolé, je suis en retard. – C'est bon."
+			],
+			"de": [
+				"Entschuldigung, ich bin zu spät. – Schon gut."
 			]
 		}
 	}

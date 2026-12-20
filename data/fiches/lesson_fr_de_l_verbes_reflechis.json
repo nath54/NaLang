@@ -12,147 +12,224 @@
 	"lesson": "l_verbes_reflechis",
 	"curriculum": "fr_de",
 	"elements": {
-		"c609cded907351b6ba779d58f10956e4": {
+		"pr_ich": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je m'intéresse à la musique"
+				"je (pronom réfléchi)"
 			],
 			"de": [
-				"Ich interessiere mich für Musik"
+				"mich"
 			]
 		},
-		"c93d0bec19d45728bd81e2259eb46a38": {
+		"pr_du": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il se lave"
+				"tu (pronom réfléchi)"
 			],
 			"de": [
-				"Er wäscht sich"
+				"dich"
 			]
 		},
-		"2c9648124cce55dc812f61b1453fed82": {
+		"pr_er": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Nous nous amusons"
+				"il / elle / neutre / on (pronom réfléchi)"
 			],
 			"de": [
-				"Wir amüsieren uns"
+				"sich"
 			]
 		},
-		"7a11825419e15e858163128d99554a5c": {
+		"pr_wir": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Elle se réjouit"
+				"nous (pronom réfléchi)"
 			],
 			"de": [
-				"Sie freut sich"
+				"uns"
 			]
 		},
-		"e7e57a3b41505cf8a8bfb2b547846ce5": {
+		"pr_ihr": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je me brosse les dents"
+				"vous (pronom réfléchi)"
 			],
 			"de": [
-				"Ich putze mir die Zähne"
+				"euch"
 			]
 		},
-		"e8ec5273dbc25c0fb8eecbdc23be2f0d": {
+		"pr_sie": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Tu te brosses les dents"
+				"ils / elles / vous formel (pronom réfléchi)"
 			],
 			"de": [
-				"Du putzt dir die Zähne"
+				"sich"
 			]
 		},
-		"78d08b73deac5211932fc79388619041": {
+		"v_waschen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il se brosse les dents"
+				"se laver"
 			],
 			"de": [
-				"Er putzt sich die Zähne"
+				"sich waschen"
 			]
 		},
-		"ca1f34f82d825d4098654cd843fb11bb": {
+		"ex_waschen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je me réveille"
+				"Je me lave."
 			],
 			"de": [
-				"Ich wache auf"
+				"Ich wasche mich."
 			]
 		},
-		"302c40a203705fd9ad52bc97403620b1": {
+		"v_zaehne": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Tu te réveilles"
+				"se brosser les dents"
 			],
 			"de": [
-				"Du wachst auf"
+				"sich die Zähne putzen"
 			]
 		},
-		"d78364c6e47c5e51b8706ab3f24c1666": {
+		"ex_zaehne_ich": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Nous nous réveillons"
+				"Je me brosse les dents."
 			],
 			"de": [
-				"Wir wachen auf"
+				"Ich putze mir die Zähne."
 			]
 		},
-		"405e9ac508f75cb1ac490f8172d40f6d": {
+		"ex_zaehne_du": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je me souviens de toi"
+				"Tu te brosses les dents."
 			],
 			"de": [
-				"Ich erinnere mich an dich"
+				"Du putzt dir die Zähne."
 			]
 		},
-		"51419ae6ca055a4d9e957e584dd80b2d": {
+		"ex_zaehne_er": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il se souvient de son enfance"
+				"Il se brosse les dents."
 			],
 			"de": [
-				"Er erinnert sich an seine Kindheit"
+				"Er putzt sich die Zähne."
 			]
 		},
-		"e4a6a96ddd7f5a209f7ae2be4a144f0f": {
+		"v_aufwachen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Ils se souviennent de leurs vacances"
+				"se réveiller"
 			],
 			"de": [
-				"Sie erinnern sich an ihre Ferien"
+				"aufwachen"
+			]
+		},
+		"ex_aufwachen_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je me réveille."
+			],
+			"de": [
+				"Ich wache auf."
+			]
+		},
+		"ex_aufwachen_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tu te réveilles."
+			],
+			"de": [
+				"Du wachst auf."
+			]
+		},
+		"ex_aufwachen_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous nous réveillons."
+			],
+			"de": [
+				"Wir wachen auf."
+			]
+		},
+		"v_erinnern": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"se souvenir"
+			],
+			"de": [
+				"sich erinnern"
+			]
+		},
+		"ex_erinnern_dich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je me souviens de toi."
+			],
+			"de": [
+				"Ich erinnere mich an dich."
+			]
+		},
+		"ex_erinnern_kindheit": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il se souvient de son enfance."
+			],
+			"de": [
+				"Er erinnert sich an seine Kindheit."
+			]
+		},
+		"ex_erinnern_ferien": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils se souviennent de leurs vacances."
+			],
+			"de": [
+				"Sie erinnern sich an ihre Ferien."
 			]
 		}
 	}

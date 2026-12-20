@@ -12,7 +12,7 @@
 	"lesson": "l_verbes_mixtes",
 	"curriculum": "fr_de",
 	"elements": {
-		"a90f4d3af62c5d518b33ea897c25a958": {
+		"v_denken": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +23,7 @@
 				"denken"
 			]
 		},
-		"08756d50205a5ba193ddf10d72805b0e": {
+		"v_bringen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +34,7 @@
 				"bringen"
 			]
 		},
-		"fa806e17fe1159b59705f7a8430f9205": {
+		"v_wissen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"wissen"
 			]
 		},
-		"eb13ac0f69fa5069ab928da58732c852": {
+		"v_kennen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,7 @@
 				"kennen"
 			]
 		},
-		"0a7ff9e90c2a5037913f83f86c7ffe38": {
+		"v_brennen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +67,7 @@
 				"brennen"
 			]
 		},
-		"a25df7388fa552ffa74bd14b2996b310": {
+		"v_nennen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +78,7 @@
 				"nennen"
 			]
 		},
-		"f329c1ef5f4b50e290f6696700a007c7": {
+		"v_rennen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +89,7 @@
 				"rennen"
 			]
 		},
-		"9ead2f910e295bb093b5b7d9c1cb0cff": {
+		"pres_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +100,7 @@
 				"ich denke"
 			]
 		},
-		"0fa6125781585036a8b119eefec2169e": {
+		"pres_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,18 +111,18 @@
 				"du denkst"
 			]
 		},
-		"f30244953c8a50a5918bc6a12d70fe46": {
+		"pres_er": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il/elle pense"
+				"il / elle pense"
 			],
 			"de": [
-				"er/sie denkt"
+				"er / sie denkt"
 			]
 		},
-		"e72492892c7d5439bd6fb4fd84615faf": {
+		"pres_wir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +133,7 @@
 				"wir denken"
 			]
 		},
-		"c67d89191d225c5b92090987bd04e42c": {
+		"pres_ihr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,18 +144,18 @@
 				"ihr denkt"
 			]
 		},
-		"f27058e771d0584484367f75c2b14970": {
+		"pres_sie": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ils/elles pensent"
+				"ils / elles pensent"
 			],
 			"de": [
 				"sie denken"
 			]
 		},
-		"8925d50d64d352ca98aff33dc3d97882": {
+		"pret_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +166,7 @@
 				"ich dachte"
 			]
 		},
-		"a0c32d46db11585b91f655fc40ff793f": {
+		"pret_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,18 +177,18 @@
 				"du dachtest"
 			]
 		},
-		"8681c49336315c5cb4ec368329850376": {
+		"pret_er": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il/elle pensait"
+				"il / elle pensait"
 			],
 			"de": [
-				"er/sie dachte"
+				"er / sie dachte"
 			]
 		},
-		"772760d105d65842a3059e913bf9fd4d": {
+		"pret_wir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +199,7 @@
 				"wir dachten"
 			]
 		},
-		"1c654aa6ca27587a968d2bf17fff5089": {
+		"pret_ihr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,18 +210,18 @@
 				"ihr dachtet"
 			]
 		},
-		"42cfddabfeb85769a60f2361bd82d95d": {
+		"pret_sie": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ils/elles pensaient"
+				"ils / elles pensaient"
 			],
 			"de": [
 				"sie dachten"
 			]
 		},
-		"7db442981d075d4fa29be9f0ecf8caf3": {
+		"pp_gedacht": {
 			"importance": {
 				"default": 0.5
 			},
@@ -230,6 +230,215 @@
 			],
 			"de": [
 				"gedacht"
+			]
+		},
+		"pp_gebracht": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"apporté"
+			],
+			"de": [
+				"gebracht"
+			]
+		},
+		"pp_gewusst": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"su"
+			],
+			"de": [
+				"gewusst"
+			]
+		},
+		"pp_gekannt": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"connu"
+			],
+			"de": [
+				"gekannt"
+			]
+		},
+		"pp_gebrannt": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"brûlé"
+			],
+			"de": [
+				"gebrannt"
+			]
+		},
+		"pp_genannt": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nommé"
+			],
+			"de": [
+				"genannt"
+			]
+		},
+		"pp_gerannt": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"couru"
+			],
+			"de": [
+				"gerannt"
+			]
+		},
+		"pret_bringen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'apportais"
+			],
+			"de": [
+				"ich brachte"
+			]
+		},
+		"pret_wissen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je savais"
+			],
+			"de": [
+				"ich wusste"
+			]
+		},
+		"pret_kennen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je connaissais"
+			],
+			"de": [
+				"ich kannte"
+			]
+		},
+		"pret_brennen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je brûlais"
+			],
+			"de": [
+				"ich brannte"
+			]
+		},
+		"pret_nennen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je nommais"
+			],
+			"de": [
+				"ich nannte"
+			]
+		},
+		"pret_rennen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je courais"
+			],
+			"de": [
+				"ich rannte"
+			]
+		},
+		"ex_reflechi": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a beaucoup réfléchi hier."
+			],
+			"de": [
+				"Er hat gestern viel gedacht."
+			]
+		},
+		"ex_cafe": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je t'apporte le café."
+			],
+			"de": [
+				"Ich bringe dir den Kaffee."
+			]
+		},
+		"ex_reponse": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a su la réponse immédiatement."
+			],
+			"de": [
+				"Sie wusste die Antwort sofort."
+			]
+		},
+		"ex_connu": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous l'avons connu partout."
+			],
+			"de": [
+				"Wir haben ihn überall gekannt."
+			]
+		},
+		"ex_cabane": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le feu a brûlé la cabane."
+			],
+			"de": [
+				"Das Feuer hat die Hütte gebrannt."
+			]
+		},
+		"ex_ami": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il l'appelait son meilleur ami."
+			],
+			"de": [
+				"Er nannte ihn seinen besten Freund."
+			]
+		},
+		"ex_cours": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cours-tu vite ?"
+			],
+			"de": [
+				"Rennst du schnell?"
 			]
 		}
 	}

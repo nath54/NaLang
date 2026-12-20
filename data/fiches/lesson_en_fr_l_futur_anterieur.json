@@ -12,73 +12,7 @@
 	"lesson": "l_futur_anterieur",
 	"curriculum": "en_fr",
 	"elements": {
-		"67eee7eed600533fb174ba281760d2ea": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to have finished"
-			],
-			"fr": [
-				"avoir fini"
-			]
-		},
-		"1b74cfed52f055bc899111eab08221e5": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to have left"
-			],
-			"fr": [
-				"être parti"
-			]
-		},
-		"d07fdc59f5c45277ae7753ec827ef2dd": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to have arrived"
-			],
-			"fr": [
-				"être arrivé"
-			]
-		},
-		"2630aad3b4bb5b3cadb5f8440b17133d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to have read"
-			],
-			"fr": [
-				"avoir lu"
-			]
-		},
-		"7638104fe33b5f4f8c71516f13e0f91c": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to have learned"
-			],
-			"fr": [
-				"avoir appris"
-			]
-		},
-		"80af5b242ae65048bf61c14ec8afad42": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to have eaten"
-			],
-			"fr": [
-				"avoir mangé"
-			]
-		},
-		"95f3fa7d7f255ed1aa1d5316f122ffb1": {
+		"avoir_je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -86,142 +20,208 @@
 				"I will have finished"
 			],
 			"fr": [
-				"J'aurai fini"
+				"j'aurai fini"
 			]
 		},
-		"75bb2f5c932052d7a53c9f7c9e5a7b55": {
+		"avoir_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She will have left"
+				"you will have finished (tu)"
 			],
 			"fr": [
-				"Elle sera partie"
+				"tu auras fini"
 			]
 		},
-		"7632fcd04e57572388bc07794ceb350e": {
+		"avoir_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"We will have arrived"
+				"he / she will have finished"
 			],
 			"fr": [
-				"Nous serons arrivés"
+				"il / elle aura fini"
 			]
 		},
-		"6961730acf905fb6ad65560fb6f9233b": {
+		"avoir_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"They will have finished"
+				"we will have finished"
 			],
 			"fr": [
-				"Ils auront terminé"
+				"nous aurons fini"
 			]
 		},
-		"5cd8e24e87bf51778c9f0f7da3e29147": {
+		"avoir_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He will have learned French"
+				"you will have finished (vous)"
 			],
 			"fr": [
-				"Il aura appris le français"
+				"vous aurez fini"
 			]
 		},
-		"13e4b24956fc5a7ea69e26d88249b6ea": {
+		"avoir_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I will have read the book"
+				"they will have finished"
 			],
 			"fr": [
-				"J'aurai lu le livre"
+				"ils / elles auront fini"
 			]
 		},
-		"396c6e776c6753129d5a29c004185ee5": {
+		"etre_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I will have eaten"
+				"I will have left"
 			],
 			"fr": [
-				"J'aurai mangé"
+				"je serai parti(e)"
 			]
 		},
-		"8060e2b085ac50ad94855e072a8b336f": {
+		"etre_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She will have left when you call"
+				"you will have left (tu)"
 			],
 			"fr": [
-				"Elle sera partie quand tu appelleras"
+				"tu seras parti(e)"
 			]
 		},
-		"9442386289fe54b8832d6fc5c35401fd": {
+		"etre_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"When you arrive, I will have already eaten"
+				"he / she will have left"
 			],
 			"fr": [
-				"Quand tu arriveras, j'aurai déjà mangé"
+				"il / elle sera parti(e)"
 			]
 		},
-		"16c04a47880f5adeadcb84e52e867aec": {
+		"etre_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"By next year, he will have learned French"
+				"we will have left"
 			],
 			"fr": [
-				"L'année prochaine, il aura appris le français"
+				"nous serons parti(e)s"
 			]
 		},
-		"b90149b141875f3e86a37413415b30e4": {
+		"etre_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I will have read the book before tomorrow"
+				"you will have left (vous)"
 			],
 			"fr": [
-				"J'aurai lu le livre avant demain"
+				"vous serez parti(e)(s)"
 			]
 		},
-		"78fd1e0dcdc25ec1b8204d332aa8448b": {
+		"etre_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He will have forgotten his keys"
+				"they will have left"
 			],
 			"fr": [
-				"Il aura oublié ses clés"
+				"ils / elles seront parti(e)s"
 			]
 		},
-		"4af58b0f6e0b5cd49a8049fb40c99372": {
+		"use_mange": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I will read the book tomorrow"
+				"When you arrive, I will have already eaten."
 			],
 			"fr": [
-				"Je lirai le livre demain"
+				"Quand tu arriveras, j'aurai déjà mangé."
 			]
 		},
-		"409da212759254418dd4c87cb9e42a5f": {
+		"use_partie": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She will have left when you call."
+			],
+			"fr": [
+				"Elle sera partie quand tu appelleras."
+			]
+		},
+		"use_huit": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We will have finished before eight o'clock."
+			],
+			"fr": [
+				"Nous aurons terminé avant huit heures."
+			]
+		},
+		"sup_cles": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He must have forgotten his keys."
+			],
+			"fr": [
+				"Il aura oublié ses clés."
+			]
+		},
+		"sup_train": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She must have missed the train."
+			],
+			"fr": [
+				"Elle aura manqué le train."
+			]
+		},
+		"contrast_simple": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I will read the book tomorrow."
+			],
+			"fr": [
+				"Je lirai le livre demain."
+			]
+		},
+		"contrast_anterieur": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I will have read the book before tomorrow."
+			],
+			"fr": [
+				"J'aurai lu le livre avant demain."
+			]
+		},
+		"time_avant": {
 			"importance": {
 				"default": 0.5
 			},
@@ -232,7 +232,7 @@
 				"avant"
 			]
 		},
-		"65603b17cf6b5771991fdd63c5c5c1b9": {
+		"time_apres": {
 			"importance": {
 				"default": 0.5
 			},
@@ -243,7 +243,7 @@
 				"après"
 			]
 		},
-		"0b5e9c066e03552dbd27314195b777ce": {
+		"time_ici_la": {
 			"importance": {
 				"default": 0.5
 			},
@@ -254,7 +254,7 @@
 				"d'ici là"
 			]
 		},
-		"07609f9d01b8580abe5310b5edc16921": {
+		"time_deja": {
 			"importance": {
 				"default": 0.5
 			},
@@ -265,70 +265,37 @@
 				"déjà"
 			]
 		},
-		"36f16453393954148434fe931e234021": {
+		"time_quand": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"future"
+				"when"
 			],
 			"fr": [
-				"le futur"
+				"quand"
 			]
 		},
-		"ca6afc73554a5cbe9b07b8bd70f4ec40": {
+		"ex_ici_la": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"past participle"
+				"By then, he will have finished."
 			],
 			"fr": [
-				"le participe passé"
+				"D'ici là, il aura fini."
 			]
 		},
-		"b9768dc6036e521d9b122cabf98305dc": {
+		"ex_apres_mange": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"auxiliary"
+				"After she has eaten, we will leave."
 			],
 			"fr": [
-				"l'auxiliaire"
-			]
-		},
-		"17c977c962ac535d8aac99d7deafaaec": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"By then, he will have finished"
-			],
-			"fr": [
-				"D'ici là, il aura fini"
-			]
-		},
-		"09d45fe4a24c53d3be4a2322dc9b5830": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"After she has eaten, we will leave"
-			],
-			"fr": [
-				"Après qu'elle aura mangé, nous partirons"
-			]
-		},
-		"2c26cf383c165bfcbf2586735afbbff5": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"When you arrive, we will have already finished"
-			],
-			"fr": [
-				"Quand tu arriveras, nous aurons déjà terminé"
+				"Après qu'elle aura mangé, nous partirons."
 			]
 		}
 	}

@@ -12,411 +12,466 @@
 	"lesson": "l_imparfait_subjonctif",
 	"curriculum": "en_fr",
 	"elements": {
-		"aa92087653455cbf8275149e97060ef5": {
+		"parler_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to be (imperfect subjunctive)"
+				"that I spoke"
 			],
 			"fr": [
-				"qu'il fût"
+				"que je parlasse"
 			]
 		},
-		"6f2749bcfb2752fc8fd164abb2128db9": {
+		"parler_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to have (imperfect subjunctive)"
+				"that you spoke (tu)"
 			],
 			"fr": [
-				"qu'il eût"
+				"que tu parlasses"
 			]
 		},
-		"2fb60d6f0968582a8782a204cb9b9e37": {
+		"parler_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to do (imperfect subjunctive)"
+				"that he / she spoke"
 			],
 			"fr": [
-				"qu'il fît"
+				"qu'il / elle parlât"
 			]
 		},
-		"3055b2a1e8d8520e974b402a6f3fdd86": {
+		"parler_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to be able to (imperfect subjunctive)"
+				"that we spoke"
 			],
 			"fr": [
-				"qu'il pût"
+				"que nous parlassions"
 			]
 		},
-		"8f2caa22fa6a5700bb3455d3c9286ece": {
+		"parler_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to know (imperfect subjunctive)"
+				"that you spoke (vous)"
 			],
 			"fr": [
-				"qu'il sût"
+				"que vous parlassiez"
 			]
 		},
-		"1e43a9221b7259c68fa7d66205477395": {
+		"parler_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to go (imperfect subjunctive)"
+				"that they spoke"
 			],
 			"fr": [
-				"qu'il allât"
+				"qu'ils / elles parlassent"
 			]
 		},
-		"de8cfe4159fa5ca6ba90a3c82f334ad6": {
+		"finir_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to come (imperfect subjunctive)"
+				"that I finished"
 			],
 			"fr": [
-				"qu'il vînt"
+				"que je finisse"
 			]
 		},
-		"b58934e783b35dfd8b4ed6f237af2eab": {
+		"finir_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to finish (imperfect subjunctive)"
+				"that you finished (tu)"
+			],
+			"fr": [
+				"que tu finisses"
+			]
+		},
+		"finir_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that he / she finished"
+			],
+			"fr": [
+				"qu'il / elle finît"
+			]
+		},
+		"finir_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that we finished"
 			],
 			"fr": [
 				"que nous finissions"
 			]
 		},
-		"051618b15d9e5cf98193bca7608fdbde": {
+		"finir_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to leave (imperfect subjunctive)"
+				"that you finished (vous)"
 			],
 			"fr": [
-				"qu'elle partît"
+				"que vous finissiez"
 			]
 		},
-		"763b34e55a195b4bb163ba49be262154": {
+		"finir_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He had to be there"
+				"that they finished"
 			],
 			"fr": [
-				"Il fallait qu'il fût là"
+				"qu'ils / elles finissent"
 			]
 		},
-		"6dcfe76bf90e5ba7bbada7ea1a70beac": {
+		"etre_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I wanted him to come"
+				"that I were"
 			],
 			"fr": [
-				"Je voulais qu'il vînt"
+				"que je fusse"
 			]
 		},
-		"428559b167355623966b55c742cb9ddc": {
+		"etre_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She wanted us to finish"
+				"that he / she were"
 			],
 			"fr": [
-				"Elle voulait que nous finissions"
+				"qu'il fût"
 			]
 		},
-		"79616435a35e5f1d81cf25af3ecaa83e": {
+		"etre_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She had to be able to leave"
+				"that they were"
 			],
 			"fr": [
-				"Il fallait qu'elle pût partir"
+				"qu'ils fussent"
 			]
 		},
-		"5aeb162fb88e5255b73c3d263143f2bd": {
+		"avoir_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I wanted him to know"
+				"that I had"
 			],
 			"fr": [
-				"Je voulais qu'il sût"
+				"que j'eusse"
 			]
 		},
-		"548350db8d8759a68e127de49a20b33a": {
+		"avoir_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Although he was tired, he continued"
+				"that he / she had"
 			],
 			"fr": [
-				"Bien qu'il fût fatigué, il continua"
+				"qu'il eût"
 			]
 		},
-		"d9ea85333f695134979b4694a385f8fa": {
+		"avoir_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She wanted him to do it"
+				"that they had"
 			],
 			"fr": [
-				"Elle voulait qu'il le fît"
+				"qu'ils eussent"
 			]
 		},
-		"d213a49dc5bf5fbdad446d6c2d42e8ec": {
+		"faire_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"imperfect subjunctive"
+				"that I did"
 			],
 			"fr": [
-				"l'imparfait du subjonctif"
+				"que je fisse"
 			]
 		},
-		"323f2758053659deb369d0849a6075aa": {
+		"faire_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"subjonctif présent"
+				"that he / she did"
 			],
 			"fr": [
-				"le subjonctif présent"
+				"qu'il fît"
 			]
 		},
-		"ab7c70cfb66a5fd19f83fdf3ae60fc0a": {
+		"faire_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"subjonctif passé"
+				"that they did"
 			],
 			"fr": [
-				"le subjonctif passé"
+				"qu'ils fissent"
 			]
 		},
-		"5233fc6b36a25c54aee312573aa53388": {
+		"pouvoir_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"literary register"
+				"that I could"
 			],
 			"fr": [
-				"le registre littéraire"
+				"que je pusse"
 			]
 		},
-		"7e2700846b0b53f8ac3f4b3ce05bb321": {
+		"pouvoir_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"past context"
+				"that he / she could"
 			],
 			"fr": [
-				"le contexte passé"
+				"qu'il pût"
 			]
 		},
-		"9d6ce014622c569ba52ef9e64ad598b1": {
+		"pouvoir_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"third person"
+				"that they could"
 			],
 			"fr": [
-				"la troisième personne"
+				"qu'ils pussent"
 			]
 		},
-		"b084f5563d39543bb45c63e706013797": {
+		"savoir_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It was necessary that she leave"
+				"that I knew"
 			],
 			"fr": [
-				"Il fallait qu'elle partît"
+				"que je susse"
 			]
 		},
-		"06110c1fdcf05fe9bf5be10e62f1ef7e": {
+		"savoir_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I wanted you to know"
+				"that he / she knew"
 			],
 			"fr": [
-				"Je voulais que tu susses"
+				"qu'il sût"
 			]
 		},
-		"877044605e4950048a68906003f081a1": {
+		"savoir_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"We wanted them to come"
+				"that they knew"
 			],
 			"fr": [
-				"Nous voulions qu'ils vinssent"
+				"qu'ils sussent"
 			]
 		},
-		"4437e51584175cb6a012e13d59d4693f": {
+		"aller_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She wanted me to do it"
+				"that I went"
 			],
 			"fr": [
-				"Elle voulait que je le fisse"
+				"que j'allasse"
 			]
 		},
-		"b35a6198da895c5c96b8cc7a9e8a2aff": {
+		"aller_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Although she was tired, she continued"
+				"that he / she went"
 			],
 			"fr": [
-				"Bien qu'elle fût fatiguée, elle continua"
+				"qu'il allât"
 			]
 		},
-		"8ab2862390d65017882191f3283e9a44": {
+		"aller_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Although they were late, they arrived"
+				"that they went"
 			],
 			"fr": [
-				"Bien qu'ils fussent en retard, ils arrivèrent"
+				"qu'ils allassent"
 			]
 		},
-		"2672466b735b51a2b16b58d08bcbf444": {
+		"venir_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He wanted us to be there"
+				"that I came"
 			],
 			"fr": [
-				"Il voulait que nous fussions là"
+				"que je vinsse"
 			]
 		},
-		"6390f6c938745c0ca79865108e715517": {
+		"venir_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I wanted him to have finished"
+				"that he / she came"
 			],
 			"fr": [
-				"Je voulais qu'il eût fini"
+				"qu'il vînt"
 			]
 		},
-		"d2abb0e3979e56198b08d5882e300e43": {
+		"venir_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She wanted him to have left"
+				"that they came"
 			],
 			"fr": [
-				"Elle voulait qu'il fût parti"
+				"qu'ils vinssent"
 			]
 		},
-		"59323d314f6e519a8669e218e3f33e35": {
+		"use_la": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It was necessary that we finish"
+				"He had to be there."
 			],
 			"fr": [
-				"Il fallait que nous finissions"
+				"Il fallait qu'il fût là."
 			]
 		},
-		"4a0a50de701f5c5b85828dedc55554dd": {
+		"use_venir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It was necessary that they leave"
+				"I wanted him to come."
 			],
 			"fr": [
-				"Il fallait qu'ils partissent"
+				"Je voulais qu'il vînt."
 			]
 		},
-		"e3d8ce7d5ea95eceb7d5f0e795283c8f": {
+		"use_finir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I wanted her to come"
+				"She wanted us to finish."
 			],
 			"fr": [
-				"Je voulais qu'elle vînt"
+				"Elle voulait que nous finissions."
 			]
 		},
-		"f8ac0762be8452349929643e7240a1ae": {
+		"use_fatigue": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He wanted me to know"
+				"Although he was tired, he continued."
 			],
 			"fr": [
-				"Il voulait que je susse"
+				"Bien qu'il fût fatigué, il continua."
 			]
 		},
-		"b1f8d2302288597e98cfaacf63cf3a1b": {
+		"use_partit": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"We wanted you to do it"
+				"She had to leave."
 			],
 			"fr": [
-				"Nous voulions que vous le fissiez"
+				"Il fallait qu'elle partît."
 			]
 		},
-		"60ca695232c1537083f229b0b9dfa857": {
+		"use_vinssent": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"They wanted us to be there"
+				"We wanted them to come."
 			],
 			"fr": [
-				"Ils voulaient que nous fussions là"
+				"Nous voulions qu'ils vinssent."
+			]
+		},
+		"use_fit": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She wanted him to do it."
+			],
+			"fr": [
+				"Elle voulait qu'il le fît."
+			]
+		},
+		"modern_venir": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I wanted him to come. (modern)"
+			],
+			"fr": [
+				"Je voulais qu'il vienne."
+			]
+		},
+		"modern_la": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He had to be there. (modern)"
+			],
+			"fr": [
+				"Il fallait qu'il soit là."
 			]
 		}
 	}

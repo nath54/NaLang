@@ -12,51 +12,7 @@
 	"lesson": "l_expressions_courantes",
 	"curriculum": "fr_de",
 	"elements": {
-		"8b1bf02d3121584287835c6de5ee2f2f": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Où est la gare ?"
-			],
-			"de": [
-				"Wo ist der Bahnhof?"
-			]
-		},
-		"4fa87ecceff656a6bf50b8d79a8f6d86": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Combien ça coûte ?"
-			],
-			"de": [
-				"Wie viel kostet das?"
-			]
-		},
-		"fc14551ebdff55fc96bdc4fe6782bf36": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Je ne sais pas"
-			],
-			"de": [
-				"Ich weiß nicht"
-			]
-		},
-		"7bbf0d7deba15d0dbbb664a7e7daddcb": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Je voudrais un café"
-			],
-			"de": [
-				"Ich möchte einen Kaffee"
-			]
-		},
-		"4fd64b685de0518bad9634774a2273ae": {
+		"guten_morgen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,18 +23,18 @@
 				"Guten Morgen"
 			]
 		},
-		"20dbf74951145cadb83b035b7e2b6f4a": {
+		"guten_tag": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Bonjour"
+				"Bonjour (au cours de la journée)"
 			],
 			"de": [
 				"Guten Tag"
 			]
 		},
-		"621e7915716a5a37be3bea5afbf7dea4": {
+		"guten_abend": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +45,7 @@
 				"Guten Abend"
 			]
 		},
-		"804e44c0db73502dac0ae5e4a811e1ae": {
+		"gute_nacht": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +56,7 @@
 				"Gute Nacht"
 			]
 		},
-		"e0a896cfa752598db38649860f7c1ef1": {
+		"auf_wiedersehen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,18 +67,18 @@
 				"Auf Wiedersehen"
 			]
 		},
-		"66b76b595372563d8829ec33b56bccb3": {
+		"tschuess": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Salut"
+				"Salut / Au revoir (informel)"
 			],
 			"de": [
 				"Tschüss"
 			]
 		},
-		"f842128cec845aa7b7ad8ea2a00f6633": {
+		"bis_bald": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +89,7 @@
 				"Bis bald"
 			]
 		},
-		"e99f9de054a0562eb672917993f9699e": {
+		"bis_spaeter": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +100,7 @@
 				"Bis später"
 			]
 		},
-		"42975c2a9c2e5e908d8dbf76b26109ca": {
+		"danke": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +111,7 @@
 				"Danke"
 			]
 		},
-		"d6d145ea8054587f8290bb211101d963": {
+		"vielen_dank": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,29 +122,29 @@
 				"Vielen Dank"
 			]
 		},
-		"5b49a15f10c3502b84f6556c5aa32082": {
+		"bitte": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"S'il vous plaît"
+				"S'il vous plaît / De rien"
 			],
 			"de": [
 				"Bitte"
 			]
 		},
-		"3335830686065fea821eaa03d3af13fb": {
+		"alles_gute": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Tous mes vœux"
+				"Tout de bon / Bonne chance"
 			],
 			"de": [
 				"Alles Gute"
 			]
 		},
-		"24395cfe843050268e3a5b2bd6ca51ad": {
+		"gute_besserung": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,18 +155,18 @@
 				"Gute Besserung"
 			]
 		},
-		"7ce009f6385e5412b6f73da574031392": {
+		"entschuldigung": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Excusez-moi"
+				"Excusez-moi / Désolé"
 			],
 			"de": [
 				"Entschuldigung"
 			]
 		},
-		"106ab78498365b029e133cf2d8e382f0": {
+		"es_tut_mir_leid": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,7 +177,7 @@
 				"Es tut mir leid"
 			]
 		},
-		"e41809e949bd5cf9bb590ea747828d05": {
+		"leider": {
 			"importance": {
 				"default": 0.5
 			},
@@ -230,6 +186,127 @@
 			],
 			"de": [
 				"Leider"
+			]
+		},
+		"kein_problem": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pas de problème"
+			],
+			"de": [
+				"Kein Problem"
+			]
+		},
+		"baer": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ça va être une fête de folie"
+			],
+			"de": [
+				"Da steppt der Bär"
+			]
+		},
+		"frosch": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Avoir un chat dans la gorge"
+			],
+			"de": [
+				"Einen Frosch im Hals haben"
+			]
+		},
+		"bahnhof": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je n'y comprends rien du tout"
+			],
+			"de": [
+				"Ich verstehe nur Bahnhof"
+			]
+		},
+		"gras": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Mourir"
+			],
+			"de": [
+				"Ins Gras beißen"
+			]
+		},
+		"ex_ihnen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonjour, comment allez-vous ?"
+			],
+			"de": [
+				"Guten Morgen, wie geht es Ihnen?"
+			]
+		},
+		"ex_morgen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Au revoir ! À demain."
+			],
+			"de": [
+				"Auf Wiedersehen! Bis morgen."
+			]
+		},
+		"ex_hilfe": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Merci beaucoup pour votre aide."
+			],
+			"de": [
+				"Vielen Dank für Ihre Hilfe."
+			]
+		},
+		"ex_retard": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis désolé d'être en retard."
+			],
+			"de": [
+				"Es tut mir leid, dass ich zu spät bin."
+			]
+		},
+		"ex_party": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La fête hier était vraiment folle !"
+			],
+			"de": [
+				"Auf der Party gestern, da hat wirklich der Bär gesteppt!"
+			]
+		},
+		"ex_complique": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il parlait si compliqué que je n'y comprenais rien du tout."
+			],
+			"de": [
+				"Er hat so kompliziert gesprochen, ich habe nur Bahnhof verstanden."
 			]
 		}
 	}

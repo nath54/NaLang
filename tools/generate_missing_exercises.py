@@ -3,7 +3,6 @@
 
 The script is deterministic and idempotent:
 - exercises are written to ``data/exercises/fr_de/<course>.json``
-- lesson pair overrides are written to ``data/lesson_pair_overrides.json``
 - missing units are appended to ``data/curriculum/fr_de.json``
 
 Run without ``--apply`` to preview.
@@ -22,10 +21,8 @@ DATA = ROOT / "data"
 COURSES = DATA / "cours" / "fr_de"
 EXERCISES = DATA / "exercises" / "fr_de"
 CURRICULUM = DATA / "curriculum" / "fr_de.json"
-PAIR_OVERRIDES = DATA / "lesson_pair_overrides.json"
-
 sys.path.insert(0, str(ROOT / "tools"))
-import generate_lesson_sheets as sheets  # noqa: E402
+import course_pairs  # noqa: E402
 
 
 def lesson(
@@ -678,7 +675,7 @@ def pairs_for(lesson_data: dict) -> list[tuple[str, str]]:
     course_path = COURSES / lesson_data["course"]
     if not course_path.exists():
         raise SystemExit(f"missing course: {course_path}")
-    raw_pairs = sheets.extract_text(course_path.read_text(encoding="utf-8"))
+    raw_pairs = course_pairs.extract_text(course_path.read_text(encoding="utf-8"))
     skip_french = SKIP_FRENCH.get(lesson_id, set())
     skip_pairs = SKIP_PAIRS.get(lesson_id, set())
     return [
@@ -741,10 +738,6 @@ def make_exercise_file(lesson_data: dict) -> dict:
     }
 
 
-def override_pairs(lesson_data: dict) -> list[list[str]]:
-    return [[answers[0], french] for french, answers in grouped_pairs(lesson_data)[:20]]
-
-
 def update_curriculum(lessons: list[dict]) -> dict:
     curriculum = json.loads(CURRICULUM.read_text(encoding="utf-8"))
     existing_units = {unit["id"] for unit in curriculum["units"]}
@@ -791,10 +784,8 @@ def main() -> int:
     args = parser.parse_args()
 
     exercise_files = {}
-    overrides = {}
     for lesson_data in LESSONS:
         exercise_files[lesson_data["id"]] = make_exercise_file(lesson_data)
-        overrides[lesson_data["id"]] = override_pairs(lesson_data)
 
     curriculum = update_curriculum(LESSONS)
 
@@ -817,18 +808,11 @@ def main() -> int:
         )
         print(f"wrote {path.relative_to(ROOT)}")
 
-    PAIR_OVERRIDES.write_text(
-        json.dumps(overrides, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
-    print(f"wrote {PAIR_OVERRIDES.relative_to(ROOT)}")
-
     CURRICULUM.write_text(
         json.dumps(curriculum, ensure_ascii=False, indent="\t") + "\n",
         encoding="utf-8",
     )
     print(f"wrote {CURRICULUM.relative_to(ROOT)}")
-    print("\nNext: python tools/generate_lesson_sheets.py --apply")
     return 0
 
 

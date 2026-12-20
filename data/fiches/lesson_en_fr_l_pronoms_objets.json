@@ -3,7 +3,7 @@
 	"id": "lesson_en_fr_l_pronoms_objets",
 	"name": {
 		"en": "Direct and Indirect Object Pronouns",
-		"fr": "Les pronoms objets directs et indirects"
+		"fr": "Les pronoms compléments directs et indirects"
 	},
 	"langs": [
 		"en",
@@ -12,84 +12,117 @@
 	"lesson": "l_pronoms_objets",
 	"curriculum": "en_fr",
 	"elements": {
-		"a2371ac13b7a53a4a3b1980aef08c4af": {
+		"do_me": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"me (direct)"
+				"me (direct object)"
 			],
 			"fr": [
 				"me"
 			]
 		},
-		"6ba053f4654e561eaaf39ecccfae5641": {
+		"do_te": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you (direct, informal)"
+				"you (informal, direct object)"
 			],
 			"fr": [
 				"te"
 			]
 		},
-		"e7a3ba22441557989f113f301d420579": {
+		"do_le": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"him / it (m.)"
+				"him / it (masculine, direct object)"
 			],
 			"fr": [
 				"le"
 			]
 		},
-		"66e836824ffe5b0d95059d4c824cb890": {
+		"do_la": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"her / it (f.)"
+				"her / it (feminine, direct object)"
 			],
 			"fr": [
 				"la"
 			]
 		},
-		"c1bbca8d55765e709216beb639e1c816": {
+		"do_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"us (direct)"
+				"us (direct object)"
 			],
 			"fr": [
 				"nous"
 			]
 		},
-		"a4d3ceb02f8a5f5fb62118ae092ce7ce": {
+		"do_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you (direct, formal/plural)"
+				"you (formal/plural, direct object)"
 			],
 			"fr": [
 				"vous"
 			]
 		},
-		"65cf0499157f5f40bace900a48092a5d": {
+		"do_les": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"them (direct)"
+				"them (direct object)"
 			],
 			"fr": [
 				"les"
 			]
 		},
-		"c04160515a4a5048be0fa3fd78a05c59": {
+		"see_it": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I see it (masculine)."
+			],
+			"fr": [
+				"Je le vois."
+			]
+		},
+		"see_her": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I see her."
+			],
+			"fr": [
+				"Je la vois."
+			]
+		},
+		"see_them": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I see them."
+			],
+			"fr": [
+				"Je les vois."
+			]
+		},
+		"io_me": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +133,7 @@
 				"me"
 			]
 		},
-		"11e25b8bc8dc5afe9e8dc4b831eb20f1": {
+		"io_te": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +144,7 @@
 				"te"
 			]
 		},
-		"adc141944ac156f6ae01b6fd96f24bd1": {
+		"io_lui": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +155,7 @@
 				"lui"
 			]
 		},
-		"a9e96392578c5e479915121473f436e6": {
+		"io_nous": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +166,7 @@
 				"nous"
 			]
 		},
-		"a1d24183f11c5ab59597adf4ca9e1976": {
+		"io_vous": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +177,7 @@
 				"vous"
 			]
 		},
-		"fa45bff4ddc157e09dd0e4c6c5e41939": {
+		"io_leur": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,114 +188,125 @@
 				"leur"
 			]
 		},
-		"b69296fa128058948afc7c00d6134e34": {
+		"speak_her": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I see him"
+				"I speak to her."
 			],
 			"fr": [
-				"Je le vois"
+				"Je lui parle."
 			]
 		},
-		"897c7db249095c3ca228be2242d0c98f": {
+		"speak_them": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I see her"
+				"I speak to them."
 			],
 			"fr": [
-				"Je la vois"
+				"Je leur parle."
 			]
 		},
-		"becd58c7cbb657ecb0e03d3cf44bb37b": {
+		"placement_see": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I see them"
+				"I see him/it."
 			],
 			"fr": [
-				"Je les vois"
+				"Je le vois."
 			]
 		},
-		"c776305c9bca50fa873b29b16b65327b": {
+		"calls_me": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I speak to her"
+				"She calls me."
 			],
 			"fr": [
-				"Je lui parle"
+				"Elle me téléphone."
 			]
 		},
-		"5faae06a6b6f5c3a904df213b9c4b7d2": {
+		"answer_them": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I speak to them"
+				"We answer them."
 			],
 			"fr": [
-				"Je leur parle"
+				"Nous leur répondons."
 			]
 		},
-		"7cf717d0c3ee591caf0cd681424eb910": {
+		"neg_see": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I don't see him"
+				"I do not see him."
 			],
 			"fr": [
-				"Je ne le vois pas"
+				"Je ne le vois pas."
 			]
 		},
-		"2624a22f54905c269863cf878a0c18a7": {
+		"two_give_me": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She calls me"
+				"He gives it to me."
 			],
 			"fr": [
-				"Elle m'appelle"
+				"Il me le donne."
 			]
 		},
-		"a99a5674c9c053b3ba5909e86c147dcd": {
+		"two_show_us": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He gives it to me"
+				"She shows them to us."
 			],
 			"fr": [
-				"Il me le donne"
+				"Elle nous les montre."
 			]
 		},
-		"9a314b9281d3537b9291b127e8661166": {
+		"two_give_him": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She shows them to us"
+				"I give it to him/her."
 			],
 			"fr": [
-				"Elle nous les montre"
+				"Je le lui donne."
 			]
 		},
-		"a1afe53616915567b5601a60ac685d0b": {
+		"see_marie": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I give it to him"
+				"I see Marie. (direct -> pronoun)"
 			],
 			"fr": [
-				"Je le lui donne"
+				"Je la vois."
+			]
+		},
+		"speak_marie": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I speak to Marie. (indirect -> pronoun)"
+			],
+			"fr": [
+				"Je lui parle."
 			]
 		}
 	}

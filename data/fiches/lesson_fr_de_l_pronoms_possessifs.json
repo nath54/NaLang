@@ -12,29 +12,106 @@
 	"lesson": "l_pronoms_possessifs",
 	"curriculum": "fr_de",
 	"elements": {
-		"1a593b5f26b1572d897cf7e802010f9d": {
+		"base_ich": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"mes parents"
+				"mon / ma / mes (je)"
 			],
 			"de": [
-				"meine Eltern"
+				"mein"
 			]
 		},
-		"3e60dfe4c3c853759ab1b8b691ae185a": {
+		"base_du": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ton frère"
+				"ton / ta / tes (tu)"
 			],
 			"de": [
-				"dein Bruder"
+				"dein"
 			]
 		},
-		"b94f7a2aa02a50d1ba3b4033ed074e62": {
+		"base_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"son / sa / ses (il)"
+			],
+			"de": [
+				"sein"
+			]
+		},
+		"base_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"son / sa / ses (elle)"
+			],
+			"de": [
+				"ihr"
+			]
+		},
+		"base_es": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"son / sa / ses (neutre)"
+			],
+			"de": [
+				"sein"
+			]
+		},
+		"base_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"notre / nos (nous)"
+			],
+			"de": [
+				"unser"
+			]
+		},
+		"base_ihr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"votre / vos (vous, pluriel informel)"
+			],
+			"de": [
+				"euer"
+			]
+		},
+		"base_sie_pl": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"leur / leurs (ils / elles)"
+			],
+			"de": [
+				"ihr"
+			]
+		},
+		"base_Sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"votre / vos (vous, formel)"
+			],
+			"de": [
+				"Ihr"
+			]
+		},
+		"mein_m_nom": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +122,7 @@
 				"mein Vater"
 			]
 		},
-		"01a87b3db7895616b64ef392b9aaac98": {
+		"mein_f_nom": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,103 +133,367 @@
 				"meine Mutter"
 			]
 		},
-		"9d5b3e5832f65c30914c8648d8d8cf9a": {
+		"mein_n_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"mon, ma, mes"
+				"mon enfant"
 			],
 			"de": [
-				"mein"
+				"mein Kind"
 			]
 		},
-		"12a9c22f5861563ab4aec65b79035c1a": {
+		"mein_pl_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ton, ta, tes"
+				"mes enfants"
 			],
 			"de": [
-				"dein"
+				"meine Kinder"
 			]
 		},
-		"11e1faaca5675a429514224a2b5e5208": {
+		"mein_m_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"son, sa, ses pour il/elle/neutre"
+				"mon père (accusatif)"
 			],
 			"de": [
-				"sein/ihr/sein"
+				"meinen Vater"
 			]
 		},
-		"3e76e5c8ac8c57b693f531cffbf35fff": {
+		"mein_f_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"notre, nos"
+				"ma mère (accusatif)"
 			],
 			"de": [
-				"unser"
+				"meine Mutter"
 			]
 		},
-		"aae2b907e67b58f3aef267475cbcfe04": {
+		"mein_n_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"votre, vos"
+				"mon enfant (accusatif)"
 			],
 			"de": [
-				"euer"
+				"mein Kind"
 			]
 		},
-		"34269db71d8a54a7ad15bdd46a68aa6b": {
+		"mein_pl_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"leur, leurs; votre, vos - formel"
+				"mes enfants (accusatif)"
 			],
 			"de": [
-				"ihr/Ihr"
+				"meine Kinder"
 			]
 		},
-		"2f35a31fc1425aceb75d918cf91a8a07": {
+		"mein_m_dat": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"C'est son sac (à elle)"
+				"à mon père"
 			],
 			"de": [
-				"Das ist ihre Tasche"
+				"meinem Vater"
 			]
 		},
-		"06b5ea15a3c159a88087b2d147fb884d": {
+		"mein_f_dat": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Ce n'est pas mon problème"
+				"à ma mère"
 			],
 			"de": [
-				"Das ist nicht mein Bier"
+				"meiner Mutter"
 			]
 		},
-		"253ddb77142c596e8e92b512cef75432": {
+		"mein_n_dat": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"J'ai fait de mon mieux"
+				"à mon enfant"
 			],
 			"de": [
-				"Ich habe mein Bestes gegeben"
+				"meinem Kind"
+			]
+		},
+		"mein_pl_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à mes enfants"
+			],
+			"de": [
+				"meinen Kindern"
+			]
+		},
+		"mein_m_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"de mon père"
+			],
+			"de": [
+				"meines Vaters"
+			]
+		},
+		"mein_f_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"de ma mère"
+			],
+			"de": [
+				"meiner Mutter"
+			]
+		},
+		"mein_n_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"de mon enfant"
+			],
+			"de": [
+				"meines Kindes"
+			]
+		},
+		"mein_pl_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"de mes enfants"
+			],
+			"de": [
+				"meiner Kinder"
+			]
+		},
+		"dein_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ta mère"
+			],
+			"de": [
+				"deine Mutter"
+			]
+		},
+		"dein_pl": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tes enfants"
+			],
+			"de": [
+				"deine Kinder"
+			]
+		},
+		"sein_m_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sa mère (à lui)"
+			],
+			"de": [
+				"seine Mutter"
+			]
+		},
+		"sein_m_pl": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ses enfants (à lui)"
+			],
+			"de": [
+				"seine Kinder"
+			]
+		},
+		"ihr_f_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sa mère (à elle)"
+			],
+			"de": [
+				"ihre Mutter"
+			]
+		},
+		"ihr_f_pl": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ses enfants (à elle)"
+			],
+			"de": [
+				"ihre Kinder"
+			]
+		},
+		"sein_n_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sa mère (neutre)"
+			],
+			"de": [
+				"seine Mutter"
+			]
+		},
+		"sein_n_pl": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ses enfants (neutre)"
+			],
+			"de": [
+				"seine Kinder"
+			]
+		},
+		"unser_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"notre mère"
+			],
+			"de": [
+				"unsere Mutter"
+			]
+		},
+		"unser_pl": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nos enfants"
+			],
+			"de": [
+				"unsere Kinder"
+			]
+		},
+		"euer_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"votre mère (pluriel informel)"
+			],
+			"de": [
+				"eure Mutter"
+			]
+		},
+		"euer_pl": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vos enfants (pluriel informel)"
+			],
+			"de": [
+				"eure Kinder"
+			]
+		},
+		"ihr_pl_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"leur mère"
+			],
+			"de": [
+				"ihre Mutter"
+			]
+		},
+		"ihr_pl_pl": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"leurs enfants"
+			],
+			"de": [
+				"ihre Kinder"
+			]
+		},
+		"Ihr_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"votre mère (formel)"
+			],
+			"de": [
+				"Ihre Mutter"
+			]
+		},
+		"Ihr_pl": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vos enfants (formel)"
+			],
+			"de": [
+				"Ihre Kinder"
+			]
+		},
+		"idiom_biere": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce n'est pas mon problème."
+			],
+			"de": [
+				"Das ist nicht mein Bier."
+			]
+		},
+		"idiom_bestes": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai fait de mon mieux."
+			],
+			"de": [
+				"Ich habe mein Bestes gegeben."
+			]
+		},
+		"idiom_tasche": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"C'est son sac (à elle)."
+			],
+			"de": [
+				"Das ist ihre Tasche."
 			]
 		}
 	}

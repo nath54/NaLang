@@ -12,7 +12,40 @@
 	"lesson": "l_articles_indefinis",
 	"curriculum": "en_fr",
 	"elements": {
-		"b07a770496ca5f3ead7cef83ad063339": {
+		"art_un": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a / an (masculine singular)"
+			],
+			"fr": [
+				"un"
+			]
+		},
+		"art_une": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a / an (feminine singular)"
+			],
+			"fr": [
+				"une"
+			]
+		},
+		"art_des": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"some (plural)"
+			],
+			"fr": [
+				"des"
+			]
+		},
+		"a_book": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +56,7 @@
 				"un livre"
 			]
 		},
-		"150e6e839b1c5a76bf5ab581ab070dab": {
+		"a_table": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +67,7 @@
 				"une table"
 			]
 		},
-		"8d9b6b694ae45243881523a8ea7490d8": {
+		"some_books": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,191 +78,158 @@
 				"des livres"
 			]
 		},
-		"ca79b39a58b55c3784e089b2bd8985be": {
+		"have_friends": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"a man"
+				"I have friends."
 			],
 			"fr": [
-				"un homme"
+				"J'ai des amis."
 			]
 		},
-		"1395cdd60ad55677b85f0804ff3675cf": {
+		"see_man": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"a car"
+				"I see a man."
 			],
 			"fr": [
-				"une voiture"
+				"Je vois un homme."
 			]
 		},
-		"bdc19c8304d655c694386174c4e61b28": {
+		"buys_car": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"ideas"
+				"She buys a car."
 			],
 			"fr": [
-				"des idées"
+				"Elle achète une voiture."
 			]
 		},
-		"ed439b57e68b5a7690a9270ecb63780d": {
+		"have_ideas": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"a dog"
+				"We have ideas."
 			],
 			"fr": [
-				"un chien"
+				"Nous avons des idées."
 			]
 		},
-		"252879d4af085a57b8bfa5c32ea5b72b": {
+		"have_dog": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"a student"
+				"I have a dog."
 			],
 			"fr": [
-				"un étudiant"
+				"J'ai un chien."
 			]
 		},
-		"e84f16514c345541ba19905909859b50": {
+		"have_car": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"a teacher"
+				"I have a car."
 			],
 			"fr": [
-				"un professeur"
+				"J'ai une voiture."
 			]
 		},
-		"8c002eaa0d455674ada7026c1b331bd0": {
+		"neg_dog": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"French (m.)"
+				"I don't have a dog."
 			],
 			"fr": [
-				"français"
+				"Je n'ai pas de chien."
 			]
 		},
-		"18b66beecc0a58a291b309ebd3eff643": {
+		"neg_car": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"French (f.)"
+				"I don't have a car."
 			],
 			"fr": [
-				"française"
+				"Je n'ai pas de voiture."
 			]
 		},
-		"ad24dc7a673c5d0c8923d5e95585d0d3": {
+		"neg_friends": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"a brother"
+				"I don't have any friends."
 			],
 			"fr": [
-				"un frère"
+				"Je n'ai pas d'amis."
 			]
 		},
-		"673f724829205b1b9afd6fefac376b86": {
+		"neg_time": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"a sister"
+				"I don't have time."
 			],
 			"fr": [
-				"une sœur"
+				"Je n'ai pas de temps."
 			]
 		},
-		"e0c888bfefd55250acb64dd7f795f989": {
+		"student": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"no dog"
+				"I am a student."
 			],
 			"fr": [
-				"pas de chien"
+				"Je suis étudiant."
 			]
 		},
-		"9623929be6755069ab242f5670c18fdf": {
+		"teacher": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"no car"
+				"She is a teacher."
 			],
 			"fr": [
-				"pas de voiture"
+				"Elle est professeur."
 			]
 		},
-		"220478a87fcb59e9a4cd4824e830cb2a": {
+		"french": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"no friends"
+				"He is French."
 			],
 			"fr": [
-				"pas d'amis"
+				"Il est français."
 			]
 		},
-		"9dfa76a94748514db470a7cc25a8c65e": {
+		"brother_sister": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"no time"
+				"I have one brother and one sister."
 			],
 			"fr": [
-				"pas de temps"
-			]
-		},
-		"fcfdaa75391e5347b01c2ed8c085c0c1": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"a woman"
-			],
-			"fr": [
-				"une femme"
-			]
-		},
-		"7efd4ab6cf8b548e808b3aa472e84fb4": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"a house"
-			],
-			"fr": [
-				"une maison"
-			]
-		},
-		"795bbcf74b485bff995fd8c56608976c": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"a garden"
-			],
-			"fr": [
-				"un jardin"
+				"J'ai un frère et une sœur."
 			]
 		}
 	}

@@ -12,7 +12,7 @@
 	"lesson": "l_subjonctif_2",
 	"curriculum": "fr_de",
 	"elements": {
-		"d749d0ddd4745fee81c8b8c64cae3683": {
+		"v_kommen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,51 +23,7 @@
 				"kommen"
 			]
 		},
-		"4f92c2b3bb2b566d80178e1a0fb7528b": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"je viendrais"
-			],
-			"de": [
-				"ich käme"
-			]
-		},
-		"95005f10ac485cafafa968e20bf347d5": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"tu viendrais"
-			],
-			"de": [
-				"du kämest"
-			]
-		},
-		"e473e05ec1eb5cc2896027a7d4179c0f": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"nous viendrions"
-			],
-			"de": [
-				"wir kämen"
-			]
-		},
-		"7b3130100c585185ad22d19540a08cfc": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"vous viendriez"
-			],
-			"de": [
-				"ihr kämet"
-			]
-		},
-		"2acce0afdf13548d8f0a04f25be0a529": {
+		"v_sehen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +34,106 @@
 				"sehen"
 			]
 		},
-		"a6a5901f9ade543eb000c43ba6cf522a": {
+		"v_sein": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"être"
+			],
+			"de": [
+				"sein"
+			]
+		},
+		"v_haben": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avoir"
+			],
+			"de": [
+				"haben"
+			]
+		},
+		"v_werden": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"devenir"
+			],
+			"de": [
+				"werden"
+			]
+		},
+		"kommen_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je viendrais"
+			],
+			"de": [
+				"ich käme"
+			]
+		},
+		"kommen_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu viendrais"
+			],
+			"de": [
+				"du kämest"
+			]
+		},
+		"kommen_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle / on viendrait"
+			],
+			"de": [
+				"er / sie / es käme"
+			]
+		},
+		"kommen_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous viendrions"
+			],
+			"de": [
+				"wir kämen"
+			]
+		},
+		"kommen_ihr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous viendriez"
+			],
+			"de": [
+				"ihr kämet"
+			]
+		},
+		"kommen_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles / vous viendraient"
+			],
+			"de": [
+				"sie / Sie kämen"
+			]
+		},
+		"sehen_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +144,7 @@
 				"ich sähe"
 			]
 		},
-		"1ba02808011c50348818e4c5b7fc129a": {
+		"sehen_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +155,18 @@
 				"du sähest"
 			]
 		},
-		"40fcdb28247a5bbd9d2b5dedbc4a8c2f": {
+		"sehen_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle / on verrait"
+			],
+			"de": [
+				"er / sie / es sähe"
+			]
+		},
+		"sehen_wir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +177,7 @@
 				"wir sähen"
 			]
 		},
-		"8ca4bf0e170c57e5a0786ccfb3b7078c": {
+		"sehen_ihr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +188,18 @@
 				"ihr sähet"
 			]
 		},
-		"5b34b334a47f57a087e4cb1022cfa3e1": {
+		"sehen_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles / vous verraient"
+			],
+			"de": [
+				"sie / Sie sähen"
+			]
+		},
+		"sein_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +210,7 @@
 				"ich wäre"
 			]
 		},
-		"46f7d2f38188588bb53d2cf020147551": {
+		"sein_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +221,18 @@
 				"du wärst"
 			]
 		},
-		"1d7cea4e0a9a51b2b9b70bcddecc206a": {
+		"sein_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle / on serait"
+			],
+			"de": [
+				"er / sie / es wäre"
+			]
+		},
+		"sein_wir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +243,7 @@
 				"wir wären"
 			]
 		},
-		"86a2df6ce5775a2998c68cd5b502dbd5": {
+		"sein_ihr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +254,18 @@
 				"ihr wärt"
 			]
 		},
-		"6b05b9c98729507fb07660cb162e7d72": {
+		"sein_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles / vous seraient"
+			],
+			"de": [
+				"sie / Sie wären"
+			]
+		},
+		"haben_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +276,7 @@
 				"ich hätte"
 			]
 		},
-		"a0e0d2eaac595eafbb5deb71059ed514": {
+		"haben_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,7 +287,18 @@
 				"du hättest"
 			]
 		},
-		"71c25a59adec52f1b514091f18364c96": {
+		"haben_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle / on aurait"
+			],
+			"de": [
+				"er / sie / es hätte"
+			]
+		},
+		"haben_wir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +309,7 @@
 				"wir hätten"
 			]
 		},
-		"e61fc4e06b9e55ebbf426c48051661a9": {
+		"haben_ihr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,7 +320,18 @@
 				"ihr hättet"
 			]
 		},
-		"482ac21c144e5aa0a8ad240bce37aa20": {
+		"haben_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles / vous auraient"
+			],
+			"de": [
+				"sie / Sie hätten"
+			]
+		},
+		"werden_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,7 +342,7 @@
 				"ich würde"
 			]
 		},
-		"e1359bdad7bf594a8554480f1c442144": {
+		"werden_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -230,6 +351,105 @@
 			],
 			"de": [
 				"du würdest"
+			]
+		},
+		"werden_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle / on deviendrait"
+			],
+			"de": [
+				"er / sie / es würde"
+			]
+		},
+		"werden_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous deviendrions"
+			],
+			"de": [
+				"wir würden"
+			]
+		},
+		"werden_ihr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous deviendriez"
+			],
+			"de": [
+				"ihr würdet"
+			]
+		},
+		"werden_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles / vous deviendraient"
+			],
+			"de": [
+				"sie / Sie würden"
+			]
+		},
+		"ex_argent": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si j'avais plus d'argent, je viendrais plus tôt."
+			],
+			"de": [
+				"Wenn ich mehr Geld hätte, käme ich früher."
+			]
+		},
+		"ex_la": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si j'y étais, je le verrais moi-même."
+			],
+			"de": [
+				"Wenn ich dort wäre, sähe ich es selbst."
+			]
+		},
+		"ex_rever": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je voudrais voyager."
+			],
+			"de": [
+				"Ich würde gerne reisen."
+			]
+		},
+		"ex_test": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si j'avais étudié plus tôt, j'aurais réussi le test."
+			],
+			"de": [
+				"Wenn ich früher gelernt hätte, hätte ich den Test bestanden."
+			]
+		},
+		"ex_mer": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Si j'avais une voiture, j'irais à la mer."
+			],
+			"de": [
+				"Wenn ich ein Auto hätte, würde ich ans Meer fahren."
 			]
 		}
 	}

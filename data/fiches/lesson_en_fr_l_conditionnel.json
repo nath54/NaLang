@@ -12,7 +12,7 @@
 	"lesson": "l_conditionnel",
 	"curriculum": "en_fr",
 	"elements": {
-		"846106374f9d5fca93ded26c252cfc87": {
+		"ex_parlerais": {
 			"importance": {
 				"default": 0.5
 			},
@@ -20,32 +20,32 @@
 				"I would speak"
 			],
 			"fr": [
-				"Je parlerais"
+				"je parlerais"
 			]
 		},
-		"bc457a1ddc585056934a6ee6f0df946f": {
+		"ex_finirais": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you would finish"
+				"you would finish (tu)"
 			],
 			"fr": [
 				"tu finirais"
 			]
 		},
-		"2f864998d081536680c966f797743c0f": {
+		"ex_vendrait": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"he would sell"
+				"he / she / one would sell"
 			],
 			"fr": [
-				"il vendrait"
+				"il / elle / on vendrait"
 			]
 		},
-		"fe819724490557cd8adba5cd5718a522": {
+		"ex_partirions": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,18 @@
 				"nous partirions"
 			]
 		},
-		"62818857483557c1803d900719c5491f": {
+		"ex_viendriez": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you would come (vous)"
+			],
+			"fr": [
+				"vous viendriez"
+			]
+		},
+		"ex_auraient": {
 			"importance": {
 				"default": 0.5
 			},
@@ -64,10 +75,10 @@
 				"they would have"
 			],
 			"fr": [
-				"ils auraient"
+				"ils / elles auraient"
 			]
 		},
-		"e6a9fbbd56bf53e79d5d3d69d9386f87": {
+		"irr_etre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -75,10 +86,10 @@
 				"I would be"
 			],
 			"fr": [
-				"Je serais"
+				"je serais"
 			]
 		},
-		"97f9b83342a950bb92634b9ecb985118": {
+		"irr_avoir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -86,10 +97,10 @@
 				"I would have"
 			],
 			"fr": [
-				"J'aurais"
+				"j'aurais"
 			]
 		},
-		"cf0cff4b5ba85725b431cd93e948491f": {
+		"irr_aller": {
 			"importance": {
 				"default": 0.5
 			},
@@ -97,54 +108,54 @@
 				"I would go"
 			],
 			"fr": [
-				"J'irais"
+				"j'irais"
 			]
 		},
-		"f5f2f432dff5527297fb74172c78f80a": {
+		"irr_faire": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I would do"
+				"I would do / make"
 			],
 			"fr": [
-				"Je ferais"
+				"je ferais"
 			]
 		},
-		"448ad8932fa15026a1aede263593f1d7": {
+		"irr_pouvoir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I would like"
+				"I would be able"
 			],
 			"fr": [
-				"Je voudrais"
+				"je pourrais"
 			]
 		},
-		"4e165afcf7205165a918aeef7f389fe4": {
+		"irr_vouloir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I could"
+				"I would want"
 			],
 			"fr": [
-				"Je pourrais"
+				"je voudrais"
 			]
 		},
-		"3492464c269453138811963c1fa96d46": {
+		"irr_devoir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I should"
+				"I should / ought to"
 			],
 			"fr": [
-				"Je devrais"
+				"je devrais"
 			]
 		},
-		"632b98017c895ea1bf85185f82427c5b": {
+		"irr_venir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -152,10 +163,10 @@
 				"I would come"
 			],
 			"fr": [
-				"Je viendrais"
+				"je viendrais"
 			]
 		},
-		"bb5b23f6a9675c108ec0a477863dbaff": {
+		"irr_voir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -163,10 +174,10 @@
 				"I would see"
 			],
 			"fr": [
-				"Je verrais"
+				"je verrais"
 			]
 		},
-		"cc7f4fe095c85e39b2793275a5db0bd2": {
+		"irr_savoir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -174,10 +185,54 @@
 				"I would know"
 			],
 			"fr": [
-				"Je saurais"
+				"je saurais"
 			]
 		},
-		"f2c1345f97475cd893e6f6297815ac12": {
+		"use_cafe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I would like a coffee, please."
+			],
+			"fr": [
+				"Je voudrais un café, s'il vous plaît."
+			]
+		},
+		"use_temps": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"If I had time, I would travel."
+			],
+			"fr": [
+				"Si j'avais le temps, je voyagerais."
+			]
+		},
+		"use_paris": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I would like to live in Paris."
+			],
+			"fr": [
+				"J'aimerais habiter à Paris."
+			]
+		},
+		"use_dit": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He said he would come."
+			],
+			"fr": [
+				"Il a dit qu'il viendrait."
+			]
+		},
+		"ex_aider": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,48 +243,81 @@
 				"Pourriez-vous m'aider ?"
 			]
 		},
-		"79c2afcdaf6a5767a855ca325649b6ef": {
+		"ex_partir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"We should leave"
+				"We should leave."
 			],
 			"fr": [
-				"Nous devrions partir"
+				"Nous devrions partir."
 			]
 		},
-		"0422eb39e3e058309d514e5e9f31155a": {
+		"ex_apprendre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She would like to learn French"
+				"She would like to learn French."
 			],
 			"fr": [
-				"Elle aimerait apprendre le français"
+				"Elle aimerait apprendre le français."
 			]
 		},
-		"db6cc363bb2b5b2a9fb7353cdb9306b9": {
+		"neg_deranger": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"If I had time, I would travel"
+				"I would not want to disturb."
 			],
 			"fr": [
-				"Si j'avais le temps, je voyagerais"
+				"Je ne voudrais pas déranger."
 			]
 		},
-		"ebed2d1cf76057cba21715ce2427a5b5": {
+		"neg_venir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He said he would come"
+				"He would not come."
 			],
 			"fr": [
-				"Il a dit qu'il viendrait"
+				"Il ne viendrait pas."
+			]
+		},
+		"neg_rester": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We could not stay."
+			],
+			"fr": [
+				"Nous ne pourrions pas rester."
+			]
+		},
+		"si_present": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"If you want, I will come."
+			],
+			"fr": [
+				"Si tu veux, je viendrai."
+			]
+		},
+		"si_imparfait": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"If you wanted, I would come."
+			],
+			"fr": [
+				"Si tu voulais, je viendrais."
 			]
 		}
 	}

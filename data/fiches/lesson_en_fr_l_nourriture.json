@@ -12,7 +12,7 @@
 	"lesson": "l_nourriture",
 	"curriculum": "en_fr",
 	"elements": {
-		"bd7416ec2090595a823ab705374b9214": {
+		"meal_breakfast": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +23,7 @@
 				"le petit-déjeuner"
 			]
 		},
-		"d1ac15926bef52068c3e271c8c3122ba": {
+		"meal_lunch": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +34,7 @@
 				"le déjeuner"
 			]
 		},
-		"e1429ca024d057dd9314eabcf8adde99": {
+		"meal_dinner": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"le dîner"
 			]
 		},
-		"335aee022ce85485a4f0532bd00c7b3b": {
+		"meal_snack": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,18 +56,40 @@
 				"le goûter"
 			]
 		},
-		"881493442bb1581294393e0fcf2c76a7": {
+		"meal_apero": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"aperitif"
+				"aperitif / pre-dinner drink"
 			],
 			"fr": [
 				"l'apéritif"
 			]
 		},
-		"337b9dfcf1475cd39de7483d12669dd1": {
+		"ex_breakfast": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have breakfast at seven o'clock."
+			],
+			"fr": [
+				"Je prends le petit-déjeuner à sept heures."
+			]
+		},
+		"ex_dinner": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We have dinner at eight o'clock."
+			],
+			"fr": [
+				"Nous dînons à huit heures."
+			]
+		},
+		"food_pain": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +100,7 @@
 				"le pain"
 			]
 		},
-		"98b22712129e5d9282809981914e27be": {
+		"food_fromage": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +111,7 @@
 				"le fromage"
 			]
 		},
-		"e50c5a8f787a57859bf34f8ffc20aaf5": {
+		"food_beurre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,18 +122,18 @@
 				"le beurre"
 			]
 		},
-		"9edd04fd02405e51bbd7124ab29fb0e6": {
+		"food_oeuf": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"egg"
+				"an egg"
 			],
 			"fr": [
 				"un œuf"
 			]
 		},
-		"753019c63463585bb0ada06831f1f4fe": {
+		"food_viande": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +144,7 @@
 				"la viande"
 			]
 		},
-		"930b677aa18c5be7b24c946be2aceb5d": {
+		"food_poulet": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +155,7 @@
 				"le poulet"
 			]
 		},
-		"2b7c6d6c180150c6910d5d13aaf37d2b": {
+		"food_poisson": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +166,7 @@
 				"le poisson"
 			]
 		},
-		"ed76f9f7b1c554d2ae716f85cd72bf48": {
+		"food_legumes": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +177,7 @@
 				"les légumes"
 			]
 		},
-		"3fb99774821054fcbc807ecc7a19a204": {
+		"food_fruits": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +188,7 @@
 				"les fruits"
 			]
 		},
-		"90188b7f1ce15889b363fe69652901aa": {
+		"food_riz": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +199,7 @@
 				"le riz"
 			]
 		},
-		"dc1a5bbe8a195a6d9694fae8f85cf644": {
+		"food_pates": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,95 +210,95 @@
 				"les pâtes"
 			]
 		},
-		"a80f10fa5a195741a75bed5b29af437b": {
+		"food_pomme": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"apple"
+				"an apple"
 			],
 			"fr": [
 				"une pomme"
 			]
 		},
-		"0d6a494789195e999b286da66d67dbc0": {
+		"food_banane": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"banana"
+				"a banana"
 			],
 			"fr": [
 				"une banane"
 			]
 		},
-		"553f5003a7165ae2b8d014b361bc7370": {
+		"food_orange": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"orange"
+				"an orange"
 			],
 			"fr": [
 				"une orange"
 			]
 		},
-		"35fbe084b1025e18b1690ba1a0832a00": {
+		"food_fraise": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"strawberry"
+				"a strawberry"
 			],
 			"fr": [
 				"une fraise"
 			]
 		},
-		"e8f2640c29d75932b281ae0f860aaf70": {
+		"food_pdt": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"potato"
+				"a potato"
 			],
 			"fr": [
 				"une pomme de terre"
 			]
 		},
-		"b2eeb9d062dc5d0f8734470bae954791": {
+		"food_tomate": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"tomato"
+				"a tomato"
 			],
 			"fr": [
 				"une tomate"
 			]
 		},
-		"694ebc70c91e5c84afe05dc50cce3667": {
+		"food_carotte": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"carrot"
+				"a carrot"
 			],
 			"fr": [
 				"une carotte"
 			]
 		},
-		"eca4279953415fcb8568cba6dd7dead8": {
+		"food_salade": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"salad"
+				"a salad"
 			],
 			"fr": [
 				"une salade"
 			]
 		},
-		"1815218627f8529199aba7cda7d330b5": {
+		"food_soupe": {
 			"importance": {
 				"default": 0.5
 			},
@@ -287,7 +309,7 @@
 				"la soupe"
 			]
 		},
-		"f23f37b6ee1151a28f22536b5bc094af": {
+		"food_dessert": {
 			"importance": {
 				"default": 0.5
 			},
@@ -298,7 +320,7 @@
 				"le dessert"
 			]
 		},
-		"e6e052c8664a52788cb99aba7dbf0fe4": {
+		"food_gateau": {
 			"importance": {
 				"default": 0.5
 			},
@@ -309,7 +331,7 @@
 				"le gâteau"
 			]
 		},
-		"9a9dbf2edc5e54989087748daa9a34a6": {
+		"food_glace": {
 			"importance": {
 				"default": 0.5
 			},
@@ -320,7 +342,7 @@
 				"la glace"
 			]
 		},
-		"b6d6818f73cb5a8fae2b15c4d17cdbcd": {
+		"drink_eau": {
 			"importance": {
 				"default": 0.5
 			},
@@ -331,7 +353,7 @@
 				"l'eau"
 			]
 		},
-		"0be0fc5a7ff65475b879aadd147dd4f5": {
+		"drink_lait": {
 			"importance": {
 				"default": 0.5
 			},
@@ -342,7 +364,7 @@
 				"le lait"
 			]
 		},
-		"67d2ce262fd9581bb728cfde0d4308cb": {
+		"drink_cafe": {
 			"importance": {
 				"default": 0.5
 			},
@@ -353,7 +375,7 @@
 				"le café"
 			]
 		},
-		"4007b900d93150849b71b081afa3746a": {
+		"drink_the": {
 			"importance": {
 				"default": 0.5
 			},
@@ -364,7 +386,7 @@
 				"le thé"
 			]
 		},
-		"03776f5f0ea154a0925f2ca6bda2f247": {
+		"drink_jus": {
 			"importance": {
 				"default": 0.5
 			},
@@ -375,7 +397,7 @@
 				"le jus"
 			]
 		},
-		"378dc4dc142e5827b8470a5c0e60b38f": {
+		"drink_vin": {
 			"importance": {
 				"default": 0.5
 			},
@@ -386,7 +408,7 @@
 				"le vin"
 			]
 		},
-		"83151ee959d457079bf5b9c1d4df901c": {
+		"drink_biere": {
 			"importance": {
 				"default": 0.5
 			},
@@ -397,7 +419,29 @@
 				"la bière"
 			]
 		},
-		"f96e3fbdfa705f638a65ac504c19bfae": {
+		"ex_cafe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I would like a coffee, please."
+			],
+			"fr": [
+				"Je voudrais un café, s'il vous plaît."
+			]
+		},
+		"ex_eau": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"A glass of water, please."
+			],
+			"fr": [
+				"Un verre d'eau, s'il vous plaît."
+			]
+		},
+		"rest_table": {
 			"importance": {
 				"default": 0.5
 			},
@@ -408,7 +452,7 @@
 				"une table pour deux"
 			]
 		},
-		"afa0e3e9c6035f148fd3f65b77dd9d06": {
+		"rest_menu": {
 			"importance": {
 				"default": 0.5
 			},
@@ -419,7 +463,7 @@
 				"le menu"
 			]
 		},
-		"6c69a559f1fa597facc7211869144979": {
+		"rest_addition": {
 			"importance": {
 				"default": 0.5
 			},
@@ -430,7 +474,7 @@
 				"l'addition"
 			]
 		},
-		"6f4061b081245f7c8f7d96eaead3f068": {
+		"rest_voudrais": {
 			"importance": {
 				"default": 0.5
 			},
@@ -441,7 +485,7 @@
 				"Je voudrais..."
 			]
 		},
-		"c159726076ec5b85bf25f5489eaf04fb": {
+		"rest_recommandez": {
 			"importance": {
 				"default": 0.5
 			},
@@ -452,7 +496,7 @@
 				"Qu'est-ce que vous recommandez ?"
 			]
 		},
-		"de816737fc485a3f8b41c070b2250390": {
+		"rest_delicieux": {
 			"importance": {
 				"default": 0.5
 			},
@@ -463,18 +507,18 @@
 				"C'est délicieux !"
 			]
 		},
-		"5bb4ee9e2bf353899e91c525665e42b0": {
+		"rest_veg": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am vegetarian"
+				"I am vegetarian."
 			],
 			"fr": [
-				"Je suis végétarien"
+				"Je suis végétarien / végétarienne."
 			]
 		},
-		"baebe38bc5845c61be36662d3813e322": {
+		"rest_allergique": {
 			"importance": {
 				"default": 0.5
 			},
@@ -485,7 +529,7 @@
 				"Je suis allergique à..."
 			]
 		},
-		"6a3b9418229d52269f45ed9f20cdb576": {
+		"qty_kilo": {
 			"importance": {
 				"default": 0.5
 			},
@@ -496,7 +540,7 @@
 				"un kilo de"
 			]
 		},
-		"c83ecda8736f5a0f8db66c4473e7ad3f": {
+		"qty_bouteille": {
 			"importance": {
 				"default": 0.5
 			},
@@ -507,7 +551,7 @@
 				"une bouteille de"
 			]
 		},
-		"0f6d0dc6a736566db9fc7a961c706498": {
+		"qty_verre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -518,7 +562,7 @@
 				"un verre de"
 			]
 		},
-		"93548c7d5aa35b40b2d01dbf85064e3e": {
+		"qty_tasse": {
 			"importance": {
 				"default": 0.5
 			},
@@ -529,7 +573,7 @@
 				"une tasse de"
 			]
 		},
-		"2c2a1df37dca5677b2e6db8db74078e8": {
+		"qty_morceau": {
 			"importance": {
 				"default": 0.5
 			},
@@ -540,7 +584,7 @@
 				"un morceau de"
 			]
 		},
-		"f12e61162792525984b9cb48911c7651": {
+		"qty_paquet": {
 			"importance": {
 				"default": 0.5
 			},
@@ -551,18 +595,51 @@
 				"un paquet de"
 			]
 		},
-		"bf86c5cc3e3156cdafd4e457c737dae1": {
+		"qty_boite": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"a box or can of"
+				"a box/can of"
 			],
 			"fr": [
 				"une boîte de"
 			]
 		},
-		"c2e0a8981d6e5dbeaec0c2a11341a230": {
+		"ex_kilo_pommes": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a kilo of apples"
+			],
+			"fr": [
+				"un kilo de pommes"
+			]
+		},
+		"ex_bouteille_eau": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a bottle of water"
+			],
+			"fr": [
+				"une bouteille d'eau"
+			]
+		},
+		"ex_morceau_fromage": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a piece of cheese"
+			],
+			"fr": [
+				"un morceau de fromage"
+			]
+		},
+		"faim": {
 			"importance": {
 				"default": 0.5
 			},
@@ -573,7 +650,7 @@
 				"J'ai faim"
 			]
 		},
-		"4c1ddf9beddc5e7db72e1ded7c63d21b": {
+		"soif": {
 			"importance": {
 				"default": 0.5
 			},

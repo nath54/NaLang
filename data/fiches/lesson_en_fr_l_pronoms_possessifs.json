@@ -12,7 +12,205 @@
 	"lesson": "l_pronoms_possessifs",
 	"curriculum": "en_fr",
 	"elements": {
-		"e0ef221fb7af513b9e4aad1feac9f071": {
+		"my_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"my (masculine singular)"
+			],
+			"fr": [
+				"mon"
+			]
+		},
+		"my_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"my (feminine singular)"
+			],
+			"fr": [
+				"ma"
+			]
+		},
+		"my_pl": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"my (plural)"
+			],
+			"fr": [
+				"mes"
+			]
+		},
+		"your_tu_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"your (tu, masculine singular)"
+			],
+			"fr": [
+				"ton"
+			]
+		},
+		"your_tu_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"your (tu, feminine singular)"
+			],
+			"fr": [
+				"ta"
+			]
+		},
+		"your_tu_pl": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"your (tu, plural)"
+			],
+			"fr": [
+				"tes"
+			]
+		},
+		"his_her_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"his/her/its (masculine singular)"
+			],
+			"fr": [
+				"son"
+			]
+		},
+		"his_her_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"his/her/its (feminine singular)"
+			],
+			"fr": [
+				"sa"
+			]
+		},
+		"his_her_pl": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"his/her/its (plural)"
+			],
+			"fr": [
+				"ses"
+			]
+		},
+		"our_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"our (masculine singular)"
+			],
+			"fr": [
+				"notre"
+			]
+		},
+		"our_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"our (feminine singular)"
+			],
+			"fr": [
+				"notre"
+			]
+		},
+		"our_pl": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"our (plural)"
+			],
+			"fr": [
+				"nos"
+			]
+		},
+		"your_vous_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"your (vous, masculine singular)"
+			],
+			"fr": [
+				"votre"
+			]
+		},
+		"your_vous_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"your (vous, feminine singular)"
+			],
+			"fr": [
+				"votre"
+			]
+		},
+		"your_vous_pl": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"your (vous, plural)"
+			],
+			"fr": [
+				"vos"
+			]
+		},
+		"their_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"their (masculine singular)"
+			],
+			"fr": [
+				"leur"
+			]
+		},
+		"their_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"their (feminine singular)"
+			],
+			"fr": [
+				"leur"
+			]
+		},
+		"their_pl": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"their (plural)"
+			],
+			"fr": [
+				"leurs"
+			]
+		},
+		"my_book": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +221,7 @@
 				"mon livre"
 			]
 		},
-		"56f3d517057c5afd81f1a7635ba88d93": {
+		"my_table": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +232,7 @@
 				"ma table"
 			]
 		},
-		"3d199156d0865dddbcf6b10dbb2cf9d4": {
+		"my_books": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +243,7 @@
 				"mes livres"
 			]
 		},
-		"64ad7244ea7e555fb2ce936533d94881": {
+		"your_brother": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +254,7 @@
 				"ton frère"
 			]
 		},
-		"780ff5e308e350feb3d3335fe38cf6ad": {
+		"his_sister": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +265,7 @@
 				"sa sœur"
 			]
 		},
-		"9f69ad7c2c2a533d8295fbef97512bcb": {
+		"our_house": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +276,7 @@
 				"notre maison"
 			]
 		},
-		"14a7af91a80a555bae6651bda5b102e7": {
+		"their_car": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +287,7 @@
 				"leur voiture"
 			]
 		},
-		"5af82cfe30d15225ae5c41962052f631": {
+		"my_friend_f": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +298,7 @@
 				"mon amie"
 			]
 		},
-		"1ef5b318ec425a2ba3ade371dcf981dc": {
+		"your_school": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +309,7 @@
 				"ton école"
 			]
 		},
-		"e370441f01e253acafa8a7c46911ecd2": {
+		"his_story": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,136 +320,323 @@
 				"son histoire"
 			]
 		},
-		"62deab395c4f5b799ba9e1e394caa982": {
+		"mine_m": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"mine (m. sing.)"
+				"mine (masculine singular)"
 			],
 			"fr": [
 				"le mien"
 			]
 		},
-		"42228f9197b65f10b74b72f392e44530": {
+		"mine_f": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"mine (f. sing.)"
+				"mine (feminine singular)"
 			],
 			"fr": [
 				"la mienne"
 			]
 		},
-		"87bce558167959f192ec932b924fea2f": {
+		"mine_mp": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"yours (m. sing.)"
+				"mine (masculine plural)"
+			],
+			"fr": [
+				"les miens"
+			]
+		},
+		"mine_fp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"mine (feminine plural)"
+			],
+			"fr": [
+				"les miennes"
+			]
+		},
+		"yours_tu_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"yours (tu, masculine singular)"
 			],
 			"fr": [
 				"le tien"
 			]
 		},
-		"d03d5d9b42f253c69c1304976ce48b2d": {
+		"yours_tu_f": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"yours (f. sing.)"
+				"yours (tu, feminine singular)"
 			],
 			"fr": [
 				"la tienne"
 			]
 		},
-		"8d09201e28af5f9e9831048f6d98b5b8": {
+		"yours_tu_mp": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"his/hers (m. sing.)"
+				"yours (tu, masculine plural)"
+			],
+			"fr": [
+				"les tiens"
+			]
+		},
+		"yours_tu_fp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"yours (tu, feminine plural)"
+			],
+			"fr": [
+				"les tiennes"
+			]
+		},
+		"his_hers_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"his/hers (masculine singular)"
 			],
 			"fr": [
 				"le sien"
 			]
 		},
-		"ca843c228a4058818f9343b337def61f": {
+		"his_hers_f": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"ours (m. sing.)"
+				"his/hers (feminine singular)"
+			],
+			"fr": [
+				"la sienne"
+			]
+		},
+		"his_hers_mp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"his/hers (masculine plural)"
+			],
+			"fr": [
+				"les siens"
+			]
+		},
+		"his_hers_fp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"his/hers (feminine plural)"
+			],
+			"fr": [
+				"les siennes"
+			]
+		},
+		"ours_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"ours (masculine singular)"
 			],
 			"fr": [
 				"le nôtre"
 			]
 		},
-		"71a3ed4c66ea5a5f8d1b3724e9290441": {
+		"ours_f": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"ours (f. sing.)"
+				"ours (feminine singular)"
 			],
 			"fr": [
 				"la nôtre"
 			]
 		},
-		"a99f027022cd5023b3c78dfd8bc69883": {
+		"ours_mp": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"yours (formal, m. sing.)"
+				"ours (masculine plural)"
+			],
+			"fr": [
+				"les nôtres"
+			]
+		},
+		"ours_fp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"ours (feminine plural)"
+			],
+			"fr": [
+				"les nôtres"
+			]
+		},
+		"yours_vous_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"yours (vous, masculine singular)"
 			],
 			"fr": [
 				"le vôtre"
 			]
 		},
-		"c452b8668b8d505a9b7096de94906a5f": {
+		"yours_vous_f": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"theirs (m. pl.)"
+				"yours (vous, feminine singular)"
+			],
+			"fr": [
+				"la vôtre"
+			]
+		},
+		"yours_vous_mp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"yours (vous, masculine plural)"
+			],
+			"fr": [
+				"les vôtres"
+			]
+		},
+		"yours_vous_fp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"yours (vous, feminine plural)"
+			],
+			"fr": [
+				"les vôtres"
+			]
+		},
+		"theirs_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"theirs (masculine singular)"
+			],
+			"fr": [
+				"le leur"
+			]
+		},
+		"theirs_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"theirs (feminine singular)"
+			],
+			"fr": [
+				"la leur"
+			]
+		},
+		"theirs_mp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"theirs (masculine plural)"
 			],
 			"fr": [
 				"les leurs"
 			]
 		},
-		"d400d7b0130c5854a0455447f0db9591": {
+		"theirs_fp": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"my parents"
+				"theirs (feminine plural)"
 			],
 			"fr": [
-				"mes parents"
+				"les leurs"
 			]
 		},
-		"bcf1c09f64e0520aa5d0107a39d1a692": {
+		"book_mine": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"your (formal) car"
+				"This book is mine."
 			],
 			"fr": [
-				"votre voiture"
+				"Ce livre est le mien."
 			]
 		},
-		"2319330fce9b574680d7ffb5ae22ec90": {
+		"car_yours": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"their children"
+				"This car is yours."
 			],
 			"fr": [
-				"leurs enfants"
+				"Cette voiture est la tienne."
+			]
+		},
+		"children_ours": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The children are ours."
+			],
+			"fr": [
+				"Les enfants sont les nôtres."
+			]
+		},
+		"adj_vs_pron_adj": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is my book. (adjective + noun)"
+			],
+			"fr": [
+				"C'est mon livre."
+			]
+		},
+		"adj_vs_pron_pron": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is mine. (pronoun)"
+			],
+			"fr": [
+				"C'est le mien."
 			]
 		}
 	}

@@ -12,7 +12,293 @@
 	"lesson": "l_debutant_alphabet",
 	"curriculum": "en_fr",
 	"elements": {
-		"437dd872d558576daf6234b65b979edc": {
+		"letter_A": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter A"
+			],
+			"fr": [
+				"a"
+			]
+		},
+		"letter_B": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter B"
+			],
+			"fr": [
+				"bé"
+			]
+		},
+		"letter_C": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter C"
+			],
+			"fr": [
+				"ssé"
+			]
+		},
+		"letter_D": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter D"
+			],
+			"fr": [
+				"dé"
+			]
+		},
+		"letter_E": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter E"
+			],
+			"fr": [
+				"e"
+			]
+		},
+		"letter_F": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter F"
+			],
+			"fr": [
+				"effe"
+			]
+		},
+		"letter_G": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter G"
+			],
+			"fr": [
+				"gé"
+			]
+		},
+		"letter_H": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter H"
+			],
+			"fr": [
+				"ache"
+			]
+		},
+		"letter_I": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter I"
+			],
+			"fr": [
+				"i"
+			]
+		},
+		"letter_J": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter J"
+			],
+			"fr": [
+				"ji"
+			]
+		},
+		"letter_K": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter K"
+			],
+			"fr": [
+				"ka"
+			]
+		},
+		"letter_L": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter L"
+			],
+			"fr": [
+				"elle"
+			]
+		},
+		"letter_M": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter M"
+			],
+			"fr": [
+				"emme"
+			]
+		},
+		"letter_N": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter N"
+			],
+			"fr": [
+				"enne"
+			]
+		},
+		"letter_O": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter O"
+			],
+			"fr": [
+				"o"
+			]
+		},
+		"letter_P": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter P"
+			],
+			"fr": [
+				"pé"
+			]
+		},
+		"letter_Q": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter Q"
+			],
+			"fr": [
+				"ku"
+			]
+		},
+		"letter_R": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter R"
+			],
+			"fr": [
+				"erre"
+			]
+		},
+		"letter_S": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter S"
+			],
+			"fr": [
+				"esse"
+			]
+		},
+		"letter_T": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter T"
+			],
+			"fr": [
+				"té"
+			]
+		},
+		"letter_U": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter U"
+			],
+			"fr": [
+				"u"
+			]
+		},
+		"letter_V": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter V"
+			],
+			"fr": [
+				"vé"
+			]
+		},
+		"letter_W": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter W"
+			],
+			"fr": [
+				"double vé"
+			]
+		},
+		"letter_X": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter X"
+			],
+			"fr": [
+				"ixe"
+			]
+		},
+		"letter_Y": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter Y"
+			],
+			"fr": [
+				"i grec"
+			]
+		},
+		"letter_Z": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name of the letter Z"
+			],
+			"fr": [
+				"zède"
+			]
+		},
+		"cafe": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +309,7 @@
 				"café"
 			]
 		},
-		"cf3ea2bb7b325421961de4bd61b15caf": {
+		"pere": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +320,7 @@
 				"père"
 			]
 		},
-		"e223c5833a375c54adf5ca6d2413eb41": {
+		"etre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +331,7 @@
 				"être"
 			]
 		},
-		"ef8d56c499aa5da6b498bbded94aec3e": {
+		"noel": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +342,7 @@
 				"Noël"
 			]
 		},
-		"12b7e50e7f945521ac251ce74a7c7c51": {
+		"la": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +353,7 @@
 				"là"
 			]
 		},
-		"67d2545df6685263b178e94c561f60a8": {
+		"ou": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +364,7 @@
 				"où"
 			]
 		},
-		"4bd79becdee05952a47939fdc0bf906f": {
+		"francais": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +375,7 @@
 				"français"
 			]
 		},
-		"85300e8c3d8d53fd82b16bedd13265f0": {
+		"hotel": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +386,7 @@
 				"hôtel"
 			]
 		},
-		"f5429a6f9b1250a38d286e768cd1cf5e": {
+		"ile": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +397,7 @@
 				"île"
 			]
 		},
-		"07cccc0c8af85a4b9553a6bb503352bb": {
+		"sur": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,73 +408,29 @@
 				"sûr"
 			]
 		},
-		"061bbc8d431558c4acea12b8f585baf7": {
+		"ca": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"street"
+				"that"
 			],
 			"fr": [
-				"rue"
+				"ça"
 			]
 		},
-		"802a4f84675855b983829f10403f1ff6": {
+		"tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"cat"
+				"you (informal)"
 			],
 			"fr": [
-				"chat"
+				"tu"
 			]
 		},
-		"ec2c8209d0c6562187978f7dc04d49e3": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I"
-			],
-			"fr": [
-				"je"
-			]
-		},
-		"7bac76feb4fc5c949c29bef3e7601b25": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"mountain"
-			],
-			"fr": [
-				"montagne"
-			]
-		},
-		"5d8fdb36ce6359b5a1cb6ff58c96ec8a": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"small"
-			],
-			"fr": [
-				"petit"
-			]
-		},
-		"38b396d3c21e5f798258c06993867287": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"big"
-			],
-			"fr": [
-				"grand"
-			]
-		},
-		"6ec6c07775895320a7299841903a3365": {
+		"vous": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,18 +441,18 @@
 				"vous"
 			]
 		},
-		"8172d698f7b9507493c623158c0a56d7": {
+		"rue": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to speak"
+				"street"
 			],
 			"fr": [
-				"parler"
+				"rue"
 			]
 		},
-		"148635f42ab15a6cbd14f92f5ab4a7e5": {
+		"bon": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,7 +463,7 @@
 				"bon"
 			]
 		},
-		"17a5a6c7231754d18cc268563799e10b": {
+		"enfant": {
 			"importance": {
 				"default": 0.5
 			},
@@ -230,6 +472,94 @@
 			],
 			"fr": [
 				"enfant"
+			]
+		},
+		"chat": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"cat"
+			],
+			"fr": [
+				"chat"
+			]
+		},
+		"je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I"
+			],
+			"fr": [
+				"je"
+			]
+		},
+		"montagne": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"mountain"
+			],
+			"fr": [
+				"montagne"
+			]
+		},
+		"petit": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"small"
+			],
+			"fr": [
+				"petit"
+			]
+		},
+		"grand": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"big"
+			],
+			"fr": [
+				"grand"
+			]
+		},
+		"parler": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to speak"
+			],
+			"fr": [
+				"parler"
+			]
+		},
+		"une": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a (feminine)"
+			],
+			"fr": [
+				"une"
+			]
+		},
+		"vous_avez": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you have"
+			],
+			"fr": [
+				"vous avez"
 			]
 		}
 	}

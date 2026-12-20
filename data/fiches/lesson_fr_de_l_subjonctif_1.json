@@ -12,7 +12,40 @@
 	"lesson": "l_subjonctif_1",
 	"curriculum": "fr_de",
 	"elements": {
-		"62d6876227685a45977396d9942d3669": {
+		"v_machen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"faire"
+			],
+			"de": [
+				"machen"
+			]
+		},
+		"v_sein": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"être"
+			],
+			"de": [
+				"sein"
+			]
+		},
+		"v_haben": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avoir"
+			],
+			"de": [
+				"haben"
+			]
+		},
+		"machen_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +56,7 @@
 				"ich mache"
 			]
 		},
-		"cd67294953e95b0e989791705908fae1": {
+		"machen_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,18 +67,18 @@
 				"du machest"
 			]
 		},
-		"3c932439deef5f5e9ffcf758a0356313": {
+		"machen_er": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il/elle fasse"
+				"il / elle fasse"
 			],
 			"de": [
-				"er/sie/es mache"
+				"er / sie / es mache"
 			]
 		},
-		"b1e03f1acdea5c4bbce48435334ba29e": {
+		"machen_wir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +89,7 @@
 				"wir machen"
 			]
 		},
-		"592bf57723d05eac9e6e71202200362c": {
+		"machen_ihr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,18 +100,84 @@
 				"ihr machet"
 			]
 		},
-		"2a136ec86cac5f3f96841661fe54121a": {
+		"machen_sie": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ils/elles fassent"
+				"ils / elles fassent"
 			],
 			"de": [
-				"sie/Sie machen"
+				"sie / Sie machen"
 			]
 		},
-		"104becfd97fb507dabd921719bb7b151": {
+		"sein_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je sois"
+			],
+			"de": [
+				"ich sei"
+			]
+		},
+		"sein_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu sois"
+			],
+			"de": [
+				"du seist"
+			]
+		},
+		"sein_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle soit"
+			],
+			"de": [
+				"er / sie / es sei"
+			]
+		},
+		"sein_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous soyons"
+			],
+			"de": [
+				"wir seien"
+			]
+		},
+		"sein_ihr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous soyez"
+			],
+			"de": [
+				"ihr seiet"
+			]
+		},
+		"sein_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles soient"
+			],
+			"de": [
+				"sie / Sie seien"
+			]
+		},
+		"haben_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +188,7 @@
 				"ich habe"
 			]
 		},
-		"14cf32d8b0615f3ea95467fa20133fc7": {
+		"haben_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,18 +199,18 @@
 				"du habest"
 			]
 		},
-		"12b8c1136b7c5b31a0277579d13228eb": {
+		"haben_er": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il/elle ait"
+				"il / elle ait"
 			],
 			"de": [
-				"er/sie/es habe"
+				"er / sie / es habe"
 			]
 		},
-		"76d1be760bf65cb187e3b180424bb22a": {
+		"haben_wir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +221,7 @@
 				"wir haben"
 			]
 		},
-		"b8a17a7a414c5e15b37f0ac6d6343af2": {
+		"haben_ihr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,18 +232,18 @@
 				"ihr habet"
 			]
 		},
-		"e1e1c63f608a5a1c95887403c888141e": {
+		"haben_sie": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ils/elles aient"
+				"ils / elles aient"
 			],
 			"de": [
-				"sie/Sie haben"
+				"sie / Sie haben"
 			]
 		},
-		"da772ddcbf295efda9a5a74229bceaef": {
+		"ex_heureux": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +254,7 @@
 				"Er sagte, er sei glücklich."
 			]
 		},
-		"8a632c502da45bb4b274d1c580cdf8c8": {
+		"ex_vive": {
 			"importance": {
 				"default": 0.5
 			},

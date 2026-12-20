@@ -12,488 +12,334 @@
 	"lesson": "l_participe_passe",
 	"curriculum": "en_fr",
 	"elements": {
-		"6d4ba9c73db45ea5972465a9e7e9f17b": {
+		"pp_parler": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to speak"
+				"to speak (past participle)"
 			],
 			"fr": [
 				"parlé"
 			]
 		},
-		"c0699eb5b7b75138884a46e6f47a9bdf": {
+		"pp_finir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to finish"
+				"to finish (past participle)"
 			],
 			"fr": [
 				"fini"
 			]
 		},
-		"487fb702639d5d3f84e28300f8661a71": {
+		"pp_vendre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to sell"
+				"to sell (past participle)"
 			],
 			"fr": [
 				"vendu"
 			]
 		},
-		"abd7da6e4f445bdbb95929a98cea3476": {
+		"pp_avoir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to take"
-			],
-			"fr": [
-				"pris"
-			]
-		},
-		"387af67329d05d51babefbd7fedb2464": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to have"
+				"avoir (past participle)"
 			],
 			"fr": [
 				"eu"
 			]
 		},
-		"9427cae83ceb5efaba512c2597837ff0": {
+		"pp_etre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to be"
+				"être (past participle)"
 			],
 			"fr": [
 				"été"
 			]
 		},
-		"c3e88d87def05eecabfbce84571aecbf": {
+		"pp_faire": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to do"
+				"faire (past participle)"
 			],
 			"fr": [
 				"fait"
 			]
 		},
-		"2facc0845a5258ca9f1fb9fa96feda2e": {
+		"pp_prendre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to see"
+				"prendre (past participle)"
+			],
+			"fr": [
+				"pris"
+			]
+		},
+		"pp_voir": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"voir (past participle)"
 			],
 			"fr": [
 				"vu"
 			]
 		},
-		"58c3b6569c575d64901725d7f86b7305": {
+		"pp_lire": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to read"
+				"lire (past participle)"
 			],
 			"fr": [
 				"lu"
 			]
 		},
-		"613f4bde3f965bae8b738b135d7863e4": {
+		"pp_ecrire": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to write"
+				"écrire (past participle)"
 			],
 			"fr": [
 				"écrit"
 			]
 		},
-		"5814d17a24af559dbf2599135f861fc9": {
+		"pp_ouvrir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to open"
+				"ouvrir (past participle)"
 			],
 			"fr": [
 				"ouvert"
 			]
 		},
-		"870ad9b4f6835074b1f43f81a3f2c322": {
+		"pp_venir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to close"
-			],
-			"fr": [
-				"fermé"
-			]
-		},
-		"f125d194d3b750708187e6054afd3e71": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to come"
+				"venir (past participle)"
 			],
 			"fr": [
 				"venu"
 			]
 		},
-		"2917d082f0c75bf588886d43c13d1149": {
+		"pp_naitre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to leave"
-			],
-			"fr": [
-				"parti"
-			]
-		},
-		"b8415487bd7654c2a769744f69ec0117": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to be born"
+				"naître (past participle)"
 			],
 			"fr": [
 				"né"
 			]
 		},
-		"c5b5727ef25e5524bceeff56f5cc7dc3": {
+		"pp_mourir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to die"
+				"mourir (past participle)"
 			],
 			"fr": [
 				"mort"
 			]
 		},
-		"2adf13c1ceb25716bbfa2c6f234d2a24": {
+		"agr_elle": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She has left"
+				"She has left."
 			],
 			"fr": [
-				"Elle est partie"
+				"Elle est partie."
 			]
 		},
-		"839fa782b0e75eaba34c3d30d7d461c6": {
+		"agr_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The letters are written"
+				"They have left."
 			],
 			"fr": [
-				"Les lettres sont écrites"
+				"Ils sont partis."
 			]
 		},
-		"b2ece9887fbd578a9089a659412ac488": {
+		"agr_lettres": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The flowers that I bought"
+				"The letters are written."
 			],
 			"fr": [
-				"Les fleurs que j'ai achetées"
+				"Les lettres sont écrites."
 			]
 		},
-		"ee0c9f8a80a45d8c8a069f9673fae102": {
+		"agr_fleurs": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have read the book"
+				"The flowers that I bought."
 			],
 			"fr": [
-				"J'ai lu le livre"
+				"Les fleurs que j'ai achetées."
 			]
 		},
-		"674321308ec8561497549f58dd0bc52a": {
+		"agr_lettre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The house was built in 1900"
+				"The letter that I wrote."
 			],
 			"fr": [
-				"La maison a été construite en 1900"
+				"La lettre que j'ai écrite."
 			]
 		},
-		"6a35faeea06d5556a33d3daee82c4417": {
+		"agr_livres": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The door is closed"
+				"The books that I read."
 			],
 			"fr": [
-				"La porte est fermée"
+				"Les livres que j'ai lus."
 			]
 		},
-		"7def7f745033561aa1b2b3ccc156c874": {
+		"noagr_fleurs": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"past participle"
+				"I bought the flowers."
 			],
 			"fr": [
-				"le participe passé"
+				"J'ai acheté les fleurs."
 			]
 		},
-		"1229f772224b5ff28b042cad4b0bb2f0": {
+		"noagr_lettre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"agreement"
+				"I wrote the letter."
 			],
 			"fr": [
-				"l'accord"
+				"J'ai écrit la lettre."
 			]
 		},
-		"b6345a9dcf7e50e9856e5299cb2fb7c8": {
+		"use_livre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"subject"
+				"I have read the book."
 			],
 			"fr": [
-				"le sujet"
+				"J'ai lu le livre."
 			]
 		},
-		"2637026e3e5750bc98355a1df7e07ed2": {
+		"use_arrivee": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"direct object"
+				"She arrived yesterday."
 			],
 			"fr": [
-				"le complément d'objet direct"
+				"Elle est arrivée hier."
 			]
 		},
-		"edf6d68e109058cea468537bd7da44a8": {
+		"passive_maison": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"compound tense"
+				"The house was built in 1900."
 			],
 			"fr": [
-				"un temps composé"
+				"La maison a été construite en 1900."
 			]
 		},
-		"9c5450d2b3215843b76756b08c85d21a": {
+		"passive_gateau": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"passive voice"
+				"The cake was eaten."
 			],
 			"fr": [
-				"la voix passive"
+				"Le gâteau a été mangé."
 			]
 		},
-		"4f8c9d1d25885d998810ef56f166bb26": {
+		"adj_porte": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"adjective"
+				"The door is closed."
 			],
 			"fr": [
-				"un adjectif"
+				"La porte est fermée."
 			]
 		},
-		"40f384c69852535cb475b2738fc804ff": {
+		"adj_fenetre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"preceding direct object"
+				"The window is open."
 			],
 			"fr": [
-				"le complément d'objet direct antéposé"
+				"La fenêtre est ouverte."
 			]
 		},
-		"5609fa5d74805978b530fcca09cc79f3": {
+		"reflex_laver": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The book that I read"
+				"She washed herself."
 			],
 			"fr": [
-				"Le livre que j'ai lu"
+				"Elle s'est lavée."
 			]
 		},
-		"71b74fa9f5365379b25a16c44a294ce4": {
+		"reflex_lever": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The letters that I wrote"
+				"They got up."
 			],
 			"fr": [
-				"Les lettres que j'ai écrites"
-			]
-		},
-		"e5ae75bed3d25fd396774c13afd5f1b0": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"She has arrived"
-			],
-			"fr": [
-				"Elle est arrivée"
-			]
-		},
-		"e9704f194bb95ef4a2f8aac79ced4e83": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"They have left"
-			],
-			"fr": [
-				"Ils sont partis"
-			]
-		},
-		"a2d306fb415c57ab9bc0356a40ddb1d4": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"We have finished"
-			],
-			"fr": [
-				"Nous avons fini"
-			]
-		},
-		"82519d3e8dc158e496a062b3cec72498": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"He has opened the window"
-			],
-			"fr": [
-				"Il a ouvert la fenêtre"
-			]
-		},
-		"2ad2d5b5e99a5c0b8d14f24fa11d2c71": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"The window is open"
-			],
-			"fr": [
-				"La fenêtre est ouverte"
-			]
-		},
-		"89d8b11f3e465de19f147fa1df3e1075": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"The cake was eaten"
-			],
-			"fr": [
-				"Le gâteau a été mangé"
-			]
-		},
-		"ef44155aee685783832b0fa563c2d89e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I was surprised"
-			],
-			"fr": [
-				"J'ai été surpris"
-			]
-		},
-		"5e3ea69286e3580382d851c7b76b0dab": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"The letter that I wrote"
-			],
-			"fr": [
-				"La lettre que j'ai écrite"
-			]
-		},
-		"8acf4c325fe1562aa568d5918c48b057": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"The books that I read"
-			],
-			"fr": [
-				"Les livres que j'ai lus"
-			]
-		},
-		"15e88c1aa2985f039f9a22781c23740d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"She washed herself"
-			],
-			"fr": [
-				"Elle s'est lavée"
-			]
-		},
-		"ac9f8b11d4c45784bb1c4772df209c43": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"They got up"
-			],
-			"fr": [
-				"Ils se sont levés"
-			]
-		},
-		"1b2d0a402e3558c7b8d24210eb68b1c5": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"The letters that I wrote have already been sent"
-			],
-			"fr": [
-				"Les lettres que j'ai écrites sont déjà parties"
+				"Ils se sont levés."
 			]
 		}
 	}

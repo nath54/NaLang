@@ -216,6 +216,32 @@ func record_exercise_answer(
 		elapsed_ms
 	);
 
+func has_lesson_sheet_validation(
+	lesson_id: String,
+	src: String,
+	dst: String
+) -> bool:
+	return ExerciseLib.has_lesson_sheet_validation(lesson_id, src, dst);
+
+func prepare_lesson_sheet_validation(
+	lesson_id: String,
+	course_path: String,
+	src: String,
+	dst: String
+) -> bool:
+	return ExerciseLib.prepare_lesson_sheet_validation(
+		lesson_id,
+		course_path,
+		src,
+		dst
+	);
+
+func restore_lesson_sheet_validation() -> void:
+	ExerciseLib.restore_lesson_sheet_validation();
+
+func finish_lesson_sheet_validation() -> String:
+	return ExerciseLib.finish_lesson_sheet_validation();
+
 # ---------------------------------------------------------------------------
 # Quiz
 # ---------------------------------------------------------------------------
@@ -315,6 +341,13 @@ func build_stats(
 	context: Dictionary = {}
 ) -> Dictionary:
 	return StatsLib.build_stats(src, dst, filters, context);
+
+func build_lesson_stats(
+	src: String,
+	dst: String,
+	filters: Dictionary = {}
+) -> Dictionary:
+	return StatsLib.build_lesson_stats(src, dst, filters);
 
 func build_progression_curve(
 	records: Array,

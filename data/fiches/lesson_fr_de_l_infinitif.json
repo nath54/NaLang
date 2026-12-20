@@ -12,7 +12,7 @@
 	"lesson": "l_infinitif",
 	"curriculum": "fr_de",
 	"elements": {
-		"12aabb885a4750f799da496a8e9f2925": {
+		"v_gehen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +23,7 @@
 				"gehen"
 			]
 		},
-		"03f97b6eeba05552ba7815805e91794a": {
+		"v_kommen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +34,7 @@
 				"kommen"
 			]
 		},
-		"e13d037bdb1e5e08ba571b2efbbb12f6": {
+		"v_machen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"machen"
 			]
 		},
-		"36deb34d9ecb5c739424687109286dbe": {
+		"v_sehen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,7 @@
 				"sehen"
 			]
 		},
-		"923a87b5f02d50f49a8c8ffe52643369": {
+		"v_schreiben": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +67,7 @@
 				"schreiben"
 			]
 		},
-		"6e14e58bd52051aa9b7dfc7234c5f433": {
+		"v_essen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +78,7 @@
 				"essen"
 			]
 		},
-		"fc19d66f5633564e979a750c776f9de1": {
+		"v_lesen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +89,7 @@
 				"lesen"
 			]
 		},
-		"70eb3a6dd6075d67b1fb5a2de6041bf0": {
+		"v_sein": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +100,7 @@
 				"sein"
 			]
 		},
-		"b9349c680bdf5186b126fc76b32a4cca": {
+		"v_haben": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +111,7 @@
 				"haben"
 			]
 		},
-		"90939b8b55bc5a318a414778b1de2273": {
+		"v_spielen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,70 +122,224 @@
 				"spielen"
 			]
 		},
-		"f7e97fc4eda254c4bfef5f2dddc15d45": {
+		"v_muessen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je peux chanter"
+				"devoir (obligation)"
 			],
 			"de": [
-				"Ich kann singen"
+				"müssen"
 			]
 		},
-		"b8aec04666fc5a7a995ea7d66dd83dc2": {
+		"v_koennen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je le vois jouer"
+				"pouvoir"
 			],
 			"de": [
-				"Ich sehe ihn spielen"
+				"können"
 			]
 		},
-		"9f34b8b556015340825b4bb7273a1665": {
+		"v_wollen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"J'ai mangé"
+				"vouloir"
 			],
 			"de": [
-				"Ich habe gegessen"
+				"wollen"
 			]
 		},
-		"059fd32142215b20b99ef47d0a54bc6f": {
+		"v_sollen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je n'ai pas le temps de lire"
+				"devoir (moral)"
 			],
 			"de": [
-				"Ich habe keine Zeit, zu lesen"
+				"sollen"
 			]
 		},
-		"1a8f07772fab5bf889e0181becb6dc4c": {
+		"v_duerfen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il a l'intention de voyager en Allemagne"
+				"avoir la permission"
 			],
 			"de": [
-				"Er hat vor, nach Deutschland zu reisen"
+				"dürfen"
 			]
 		},
-		"c12dee44f71f5f32868dd2a48c31814a": {
+		"v_moegen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Elle commence à travailler"
+				"aimer"
 			],
 			"de": [
-				"Sie beginnt zu arbeiten"
+				"mögen"
+			]
+		},
+		"v_hoeren": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"entendre"
+			],
+			"de": [
+				"hören"
+			]
+		},
+		"v_lassen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"laisser"
+			],
+			"de": [
+				"lassen"
+			]
+		},
+		"v_anfangen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"commencer"
+			],
+			"de": [
+				"anfangen"
+			]
+		},
+		"v_aufhoeren": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"arrêter"
+			],
+			"de": [
+				"aufhören"
+			]
+		},
+		"v_versuchen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"essayer"
+			],
+			"de": [
+				"versuchen"
+			]
+		},
+		"v_beabsichtigen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avoir l'intention de"
+			],
+			"de": [
+				"beabsichtigen"
+			]
+		},
+		"v_singen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chanter"
+			],
+			"de": [
+				"singen"
+			]
+		},
+		"ex_gehen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je veux aller."
+			],
+			"de": [
+				"Ich möchte gehen."
+			]
+		},
+		"ex_singen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je peux chanter."
+			],
+			"de": [
+				"Ich kann singen."
+			]
+		},
+		"ex_sehen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je le vois jouer."
+			],
+			"de": [
+				"Ich sehe ihn spielen."
+			]
+		},
+		"ex_manger": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai mangé."
+			],
+			"de": [
+				"Ich habe gegessen."
+			]
+		},
+		"ex_lire": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je n'ai pas le temps de lire."
+			],
+			"de": [
+				"Ich habe keine Zeit, zu lesen."
+			]
+		},
+		"ex_reiser": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a l'intention de voyager en Allemagne."
+			],
+			"de": [
+				"Er hat vor, nach Deutschland zu reisen."
+			]
+		},
+		"ex_travailler": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle commence à travailler."
+			],
+			"de": [
+				"Sie beginnt zu arbeiten."
 			]
 		}
 	}

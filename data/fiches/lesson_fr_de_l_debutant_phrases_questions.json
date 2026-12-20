@@ -12,62 +12,7 @@
 	"lesson": "l_debutant_phrases_questions",
 	"curriculum": "fr_de",
 	"elements": {
-		"034a2c41a90151fdbec38abdb58d5478": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Nous habitons à Berlin"
-			],
-			"de": [
-				"Wir wohnen in Berlin"
-			]
-		},
-		"5b076eb3a246538f90710754b536471e": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Je ne comprends pas"
-			],
-			"de": [
-				"Ich verstehe nicht"
-			]
-		},
-		"d14675ab441f5b608875df493528bd28": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"je bois de l'eau"
-			],
-			"de": [
-				"Ich trinke Wasser"
-			]
-		},
-		"11b6bd1a40725bee9359ed7645dae981": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Anna apprend l'allemand"
-			],
-			"de": [
-				"Anna lernt Deutsch"
-			]
-		},
-		"382b2b266ce258d9a16f6771c9db3527": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"habites-tu à Berlin ?"
-			],
-			"de": [
-				"Wohnst du in Berlin?"
-			]
-		},
-		"c974b59957925d1e86eb4bc4fe41dab7": {
+		"w_was": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +23,7 @@
 				"was"
 			]
 		},
-		"fbd1760c67595c96bcbb73ffecb9dc26": {
+		"w_wer": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +34,7 @@
 				"wer"
 			]
 		},
-		"74e932f755525399b93fd869be4a5ec9": {
+		"w_wo": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +45,7 @@
 				"wo"
 			]
 		},
-		"db0982becf7659e8b77189b5a457ba25": {
+		"w_woher": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +56,7 @@
 				"woher"
 			]
 		},
-		"0a6a39d2f4bd5108892c3705a437c844": {
+		"w_wohin": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +67,7 @@
 				"wohin"
 			]
 		},
-		"e8f85c02185c5e8e8748ee5ec3eca50d": {
+		"w_wann": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +78,7 @@
 				"wann"
 			]
 		},
-		"9f5cdb04c01656fda48d1b90e5c2e742": {
+		"w_warum": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +89,7 @@
 				"warum"
 			]
 		},
-		"3c1d68206712579294ce8389cc9e35a8": {
+		"w_wie": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,18 +100,18 @@
 				"wie"
 			]
 		},
-		"a0fe109194e65a129633c1b22b2445f2": {
+		"ja": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"où habites-tu ?"
+				"oui"
 			],
 			"de": [
-				"Wo wohnst du?"
+				"Ja"
 			]
 		},
-		"c8c46dc7806c5df99f32d93972731fd8": {
+		"nein": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,48 +122,268 @@
 				"Nein"
 			]
 		},
-		"1a15d5da2ad3533b867d86ebb037cff9": {
+		"doch": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"si, pour contredire une négation"
+				"si (pour contredire une négation)"
 			],
 			"de": [
 				"Doch"
 			]
 		},
-		"ebda02f996c8545d9ee14ed82096d05d": {
+		"nicht": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je ne bois pas"
+				"ne ... pas (verbe, adjectif, adverbe)"
 			],
 			"de": [
-				"Ich trinke nicht"
+				"nicht"
 			]
 		},
-		"4d3eec3d390259a79dde88bd96734ccd": {
+		"kein": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je n'ai pas de livre"
+				"aucun (masculin / neutre)"
 			],
 			"de": [
-				"Ich habe kein Buch"
+				"kein"
 			]
 		},
-		"1fc9c37c7cf4562bbde497ce17c83bcf": {
+		"keine": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je n'ai pas de temps"
+				"aucune (féminin / pluriel)"
 			],
 			"de": [
-				"Ich habe keine Zeit"
+				"keine"
+			]
+		},
+		"keinen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aucun (accusatif masculin)"
+			],
+			"de": [
+				"keinen"
+			]
+		},
+		"trinken": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"boire"
+			],
+			"de": [
+				"trinken"
+			]
+		},
+		"lernen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"apprendre"
+			],
+			"de": [
+				"lernen"
+			]
+		},
+		"wohnen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"habiter"
+			],
+			"de": [
+				"wohnen"
+			]
+		},
+		"kommen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"venir"
+			],
+			"de": [
+				"kommen"
+			]
+		},
+		"verstehen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comprendre"
+			],
+			"de": [
+				"verstehen"
+			]
+		},
+		"phrase_eau": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je bois de l'eau."
+			],
+			"de": [
+				"Ich trinke Wasser."
+			]
+		},
+		"phrase_deutsch": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Anna apprend l'allemand."
+			],
+			"de": [
+				"Anna lernt Deutsch."
+			]
+		},
+		"phrase_berlin": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous habitons à Berlin."
+			],
+			"de": [
+				"Wir wohnen in Berlin."
+			]
+		},
+		"q_eau": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bois-tu de l'eau ?"
+			],
+			"de": [
+				"Trinkst du Wasser?"
+			]
+		},
+		"q_deutsch": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Apprends-tu l'allemand ?"
+			],
+			"de": [
+				"Lernst du Deutsch?"
+			]
+		},
+		"q_berlin": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Habites-tu à Berlin ?"
+			],
+			"de": [
+				"Wohnst du in Berlin?"
+			]
+		},
+		"q_wo": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Où habites-tu ?"
+			],
+			"de": [
+				"Wo wohnst du?"
+			]
+		},
+		"q_was": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Que bois-tu ?"
+			],
+			"de": [
+				"Was trinkst du?"
+			]
+		},
+		"q_wann": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quand viens-tu ?"
+			],
+			"de": [
+				"Wann kommst du?"
+			]
+		},
+		"q_warum": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pourquoi apprends-tu l'allemand ?"
+			],
+			"de": [
+				"Warum lernst du Deutsch?"
+			]
+		},
+		"neg_boire": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne bois pas."
+			],
+			"de": [
+				"Ich trinke nicht."
+			]
+		},
+		"neg_livre": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je n'ai pas de livre."
+			],
+			"de": [
+				"Ich habe kein Buch."
+			]
+		},
+		"neg_temps": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je n'ai pas de temps."
+			],
+			"de": [
+				"Ich habe keine Zeit."
+			]
+		},
+		"neg_comprendre": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne comprends pas."
+			],
+			"de": [
+				"Ich verstehe nicht."
 			]
 		}
 	}

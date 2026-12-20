@@ -12,7 +12,7 @@
 	"lesson": "l_subjonctif",
 	"curriculum": "en_fr",
 	"elements": {
-		"0e630dee2dde5d81b597ec7c82781073": {
+		"parler_je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,29 +23,29 @@
 				"que je parle"
 			]
 		},
-		"f587c1ecda4453fabaeed3e44bbf64ee": {
+		"parler_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"that you finish"
+				"that you speak (tu)"
 			],
 			"fr": [
-				"que tu finisses"
+				"que tu parles"
 			]
 		},
-		"b3d664f3af2b559cb5c89b6c11adb8ee": {
+		"parler_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"that he sells"
+				"that he / she / one speaks"
 			],
 			"fr": [
-				"qu'il vende"
+				"qu'il / elle / on parle"
 			]
 		},
-		"ca6bc983ebd45057b9b7f19dabef0f8f": {
+		"parler_nous": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,18 @@
 				"que nous parlions"
 			]
 		},
-		"2baa71a43d445826812fd4212e1804bb": {
+		"parler_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that you speak (vous)"
+			],
+			"fr": [
+				"que vous parliez"
+			]
+		},
+		"parler_ils": {
 			"importance": {
 				"default": 0.5
 			},
@@ -64,10 +75,32 @@
 				"that they speak"
 			],
 			"fr": [
-				"qu'ils parlent"
+				"qu'ils / elles parlent"
 			]
 		},
-		"ddacc36891c75c2b9e7b0b440ac03997": {
+		"finir_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that I finish"
+			],
+			"fr": [
+				"que je finisse"
+			]
+		},
+		"vendre_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that I sell"
+			],
+			"fr": [
+				"que je vende"
+			]
+		},
+		"etre_je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +111,62 @@
 				"que je sois"
 			]
 		},
-		"938adabeb6515725b98dbb5867824200": {
+		"etre_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that you be (tu)"
+			],
+			"fr": [
+				"que tu sois"
+			]
+		},
+		"etre_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that he / she be"
+			],
+			"fr": [
+				"qu'il soit"
+			]
+		},
+		"etre_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that we be"
+			],
+			"fr": [
+				"que nous soyons"
+			]
+		},
+		"etre_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that you be (vous)"
+			],
+			"fr": [
+				"que vous soyez"
+			]
+		},
+		"etre_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that they be"
+			],
+			"fr": [
+				"qu'ils soient"
+			]
+		},
+		"avoir_je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +177,62 @@
 				"que j'aie"
 			]
 		},
-		"560ea7b36cda5164bb6ad4e6ae3664fc": {
+		"avoir_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that you have (tu)"
+			],
+			"fr": [
+				"que tu aies"
+			]
+		},
+		"avoir_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that he / she have"
+			],
+			"fr": [
+				"qu'il ait"
+			]
+		},
+		"avoir_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that we have"
+			],
+			"fr": [
+				"que nous ayons"
+			]
+		},
+		"avoir_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that you have (vous)"
+			],
+			"fr": [
+				"que vous ayez"
+			]
+		},
+		"avoir_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that they have"
+			],
+			"fr": [
+				"qu'ils aient"
+			]
+		},
+		"aller_je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +243,62 @@
 				"que j'aille"
 			]
 		},
-		"1cdf224d35715ba8bad7d644d20d5090": {
+		"aller_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that you go (tu)"
+			],
+			"fr": [
+				"que tu ailles"
+			]
+		},
+		"aller_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that he / she go"
+			],
+			"fr": [
+				"qu'il aille"
+			]
+		},
+		"aller_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that we go"
+			],
+			"fr": [
+				"que nous allions"
+			]
+		},
+		"aller_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that you go (vous)"
+			],
+			"fr": [
+				"que vous alliez"
+			]
+		},
+		"aller_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that they go"
+			],
+			"fr": [
+				"qu'ils aillent"
+			]
+		},
+		"faire_je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +309,29 @@
 				"que je fasse"
 			]
 		},
-		"f58b70ebed535c4e9f72fd797151de6f": {
+		"faire_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that he / she do"
+			],
+			"fr": [
+				"qu'il fasse"
+			]
+		},
+		"faire_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that they do"
+			],
+			"fr": [
+				"qu'ils fassent"
+			]
+		},
+		"pouvoir_je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +342,29 @@
 				"que je puisse"
 			]
 		},
-		"7c420965d3e353609f7c6f27a55f077d": {
+		"pouvoir_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that he / she can"
+			],
+			"fr": [
+				"qu'il puisse"
+			]
+		},
+		"pouvoir_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that they can"
+			],
+			"fr": [
+				"qu'ils puissent"
+			]
+		},
+		"savoir_je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +375,29 @@
 				"que je sache"
 			]
 		},
-		"f9007661b7ce5da5a6657707866970d2": {
+		"savoir_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that he / she know"
+			],
+			"fr": [
+				"qu'il sache"
+			]
+		},
+		"savoir_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that they know"
+			],
+			"fr": [
+				"qu'ils sachent"
+			]
+		},
+		"vouloir_je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +408,29 @@
 				"que je veuille"
 			]
 		},
-		"8e7cdeaada7e534590339835a3a2cd31": {
+		"vouloir_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that he / she want"
+			],
+			"fr": [
+				"qu'il veuille"
+			]
+		},
+		"vouloir_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"that they want"
+			],
+			"fr": [
+				"qu'ils veuillent"
+			]
+		},
+		"trigger_faut": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +441,7 @@
 				"il faut que"
 			]
 		},
-		"d396131d68b55557b861166a75c60405": {
+		"trigger_veux": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +452,7 @@
 				"je veux que"
 			]
 		},
-		"f7a27229921a5f9b9c414f3a59c83dc2": {
+		"trigger_doute": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,18 +463,18 @@
 				"je doute que"
 			]
 		},
-		"7c802223a39e53f883533142ed3b7825": {
+		"trigger_bien_que": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"although"
+				"although (bien que)"
 			],
 			"fr": [
 				"bien que"
 			]
 		},
-		"4e1b933e8e735f43a4d897aedb02a1c2": {
+		"trigger_pour_que": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,59 +485,92 @@
 				"pour que"
 			]
 		},
-		"db43e77d96335d4989610cad220e72b6": {
+		"trigger_avant_que": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"before"
+				"before (avant que)"
 			],
 			"fr": [
 				"avant que"
 			]
 		},
-		"473498ec8bb55b1e8e8945457a67e2be": {
+		"trigger_quoique": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"You must do your homework"
+				"although (quoique)"
 			],
 			"fr": [
-				"Il faut que tu fasses tes devoirs"
+				"quoique"
 			]
 		},
-		"14a1bb75444a590ea3802cdd3da6ee8b": {
+		"ex_devoirs": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I want her to come tomorrow"
+				"You must do your homework."
 			],
 			"fr": [
-				"Je veux qu'elle vienne demain"
+				"Il faut que tu fasses tes devoirs."
 			]
 		},
-		"4f9838af110256e8999866bfdd5dadf3": {
+		"ex_venir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Although he is tired, he works"
+				"I want her to come tomorrow."
 			],
 			"fr": [
-				"Bien qu'il soit fatigué, il travaille"
+				"Je veux qu'elle vienne demain."
 			]
 		},
-		"3cc3bfcaeb555d33860216fa8ab572f7": {
+		"ex_fatigue": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Speak loudly so that everyone hears"
+				"Although he is tired, he works."
 			],
 			"fr": [
-				"Parle fort pour que tout le monde entende"
+				"Bien qu'il soit fatigué, il travaille."
+			]
+		},
+		"ex_entende": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Speak loudly so that everyone hears."
+			],
+			"fr": [
+				"Parle fort pour que tout le monde entende."
+			]
+		},
+		"neg_partes": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"You must not leave."
+			],
+			"fr": [
+				"Il faut que tu ne partes pas."
+			]
+		},
+		"neg_vienne": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I do not want him to come."
+			],
+			"fr": [
+				"Je ne veux pas qu'il vienne."
 			]
 		}
 	}

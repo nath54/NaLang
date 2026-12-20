@@ -12,40 +12,51 @@
 	"lesson": "l_imperatif",
 	"curriculum": "fr_de",
 	"elements": {
-		"a5798678441654e797917b4c0f72dea1": {
+		"v_tragen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Viens ici !"
+				"porter"
 			],
 			"de": [
-				"Komm her!"
+				"tragen"
 			]
 		},
-		"856b7dac48a050588426572122183a08": {
+		"v_trinken": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Lisez le livre !"
+				"boire"
 			],
 			"de": [
-				"Lest das Buch!"
+				"trinken"
 			]
 		},
-		"ee3bbd14cfc75e85906428b5e5255756": {
+		"v_gehen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Soyez gentil !"
+				"aller"
 			],
 			"de": [
-				"Seien Sie nett!"
+				"gehen"
 			]
 		},
-		"3cdcd3bb554850e7aa90d98b8b49383f": {
+		"v_oeffnen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ouvrir"
+			],
+			"de": [
+				"öffnen"
+			]
+		},
+		"imp_trag": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +67,7 @@
 				"Trag!"
 			]
 		},
-		"4495ec9cdd345216a61f607afe821a10": {
+		"imp_trinkt": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +78,18 @@
 				"Trinkt!"
 			]
 		},
-		"a54c0b2016aa5e11b8a8abee03575d9e": {
+		"imp_gehen_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Allons-y !"
+			],
+			"de": [
+				"Gehen wir!"
+			]
+		},
+		"imp_ruhig": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,29 +100,18 @@
 				"Sei ruhig!"
 			]
 		},
-		"3a441c7736d855f49a191505a25ec654": {
+		"imp_buch": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Partons !"
+				"Donnez-moi le livre !"
 			],
 			"de": [
-				"Gehen wir!"
+				"Gebt mir das Buch!"
 			]
 		},
-		"b261d444540e5f30abde2f93b2faa898": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Ouvrez la fenêtre !"
-			],
-			"de": [
-				"Öffnet das Fenster!"
-			]
-		},
-		"5c217b6189845edbab2114d8611f066d": {
+		"imp_hausaufgaben": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +122,7 @@
 				"Mach deine Hausaufgaben!"
 			]
 		},
-		"2a704d95c9f2558bbf1d8692f57197c6": {
+		"imp_aufschreiben": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +133,7 @@
 				"Schreibt das auf!"
 			]
 		},
-		"18147b9a0d7854d59cdaa6337120ed00": {
+		"imp_kino": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +144,7 @@
 				"Gehen wir ins Kino!"
 			]
 		},
-		"ff2e43b897525cd69b469214e032803b": {
+		"imp_schluessel": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +155,7 @@
 				"Bringt mir den Schlüssel!"
 			]
 		},
-		"7a7367a2639b597e83d852fc862cb53d": {
+		"imp_wasch": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,15 +166,15 @@
 				"Wasch dich!"
 			]
 		},
-		"1495afbdf5eb502aa34644e95bb8f4c4": {
+		"imp_fenster": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Donnez-moi le livre !"
+				"Ouvrez la fenêtre !"
 			],
 			"de": [
-				"Gebt mir das Buch!"
+				"Öffnet das Fenster!"
 			]
 		}
 	}

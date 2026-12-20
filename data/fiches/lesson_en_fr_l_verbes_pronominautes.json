@@ -12,95 +12,73 @@
 	"lesson": "l_verbes_pronominautes",
 	"curriculum": "en_fr",
 	"elements": {
-		"f2373bcb4fcf5aa8a5000333eb9f42b0": {
+		"pr_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to get up"
+				"je (reflexive pronoun)"
 			],
 			"fr": [
-				"se lever"
+				"me"
 			]
 		},
-		"3b755056f6735eeb8a60ef5252f65897": {
+		"pr_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to go to bed"
+				"tu (reflexive pronoun)"
 			],
 			"fr": [
-				"se coucher"
+				"te"
 			]
 		},
-		"d7a7a6afe0ef51a5a122927755f0b555": {
+		"pr_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to be called"
+				"il/elle (reflexive pronoun)"
 			],
 			"fr": [
-				"s'appeler"
+				"se"
 			]
 		},
-		"d9663b28c00b58558999dbbd5d7a07f2": {
+		"pr_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to get dressed"
+				"nous (reflexive pronoun)"
 			],
 			"fr": [
-				"s'habiller"
+				"nous"
 			]
 		},
-		"0d8354c2ac4f52c5bfe729c33ebdb8c7": {
+		"pr_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to wash oneself"
+				"vous (reflexive pronoun)"
 			],
 			"fr": [
-				"se laver"
+				"vous"
 			]
 		},
-		"71368ba5815859889d1c089ca0cca4da": {
+		"pr_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to wake up"
+				"ils/elles (reflexive pronoun)"
 			],
 			"fr": [
-				"se réveiller"
+				"se"
 			]
 		},
-		"0dd1459f682c5278a5d88db87d37a091": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to rest"
-			],
-			"fr": [
-				"se reposer"
-			]
-		},
-		"d1d1ddca6fc354f39e4badbe18528e38": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to have fun"
-			],
-			"fr": [
-				"s'amuser"
-			]
-		},
-		"3f2f08bcac955f0b968e19735098b5f9": {
+		"lever_je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,29 +89,29 @@
 				"je me lève"
 			]
 		},
-		"409cbecda0ce54b288bfef66c0bef7fa": {
+		"lever_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you get up"
+				"you get up (tu)"
 			],
 			"fr": [
 				"tu te lèves"
 			]
 		},
-		"249b5ec31d785079b58660c4b1143df3": {
+		"lever_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"he goes to bed"
+				"he / she gets up"
 			],
 			"fr": [
-				"il se couche"
+				"il / elle se lève"
 			]
 		},
-		"ee7f5e3347cc53d0a04decc986a79cb7": {
+		"lever_nous": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,169 +122,257 @@
 				"nous nous levons"
 			]
 		},
-		"9b4c78f8ad245cea9b65f23bd65f2928": {
+		"lever_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you get dressed"
+				"you get up (vous)"
 			],
 			"fr": [
-				"vous vous habillez"
+				"vous vous levez"
 			]
 		},
-		"ea502ca1cb5850ada08664e2d11da446": {
+		"lever_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"they go to bed"
+				"they get up"
 			],
 			"fr": [
-				"ils se couchent"
+				"ils / elles se lèvent"
 			]
 		},
-		"1c3df7d33d08543d9456f38c97c39ae7": {
+		"v_lever": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"my name is Anna"
+				"to get up"
 			],
 			"fr": [
-				"Je m'appelle Anna"
+				"se lever"
 			]
 		},
-		"3a26c59ba8d552d581253fee7b2d4008": {
+		"v_coucher": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"she gets dressed"
+				"to go to bed"
 			],
 			"fr": [
-				"Elle s'habille"
+				"se coucher"
 			]
 		},
-		"48d989cc66f5514ebb5b737ad7b4a4dd": {
+		"v_appeler": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"we do not rest"
+				"to be called"
 			],
 			"fr": [
-				"Nous ne nous reposons pas"
+				"s'appeler"
 			]
 		},
-		"2b4a4479a4c3508787627e7028ed1fda": {
+		"v_habiller": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I do not get up early"
+				"to get dressed"
 			],
 			"fr": [
-				"Je ne me lève pas tôt"
+				"s'habiller"
 			]
 		},
-		"c9dd87ce91a15666acd5a946aa68c840": {
+		"v_laver": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I got up"
+				"to wash oneself"
 			],
 			"fr": [
-				"Je me suis levé(e)"
+				"se laver"
 			]
 		},
-		"a255da873de6532fb88b63a6faf71178": {
+		"v_reveiller": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"she went to bed"
+				"to wake up"
 			],
 			"fr": [
-				"Elle s'est couchée"
+				"se réveiller"
 			]
 		},
-		"9a3f7d13ee06502ba8941a01c9b03cea": {
+		"v_reposer": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"we had fun"
+				"to rest"
 			],
 			"fr": [
-				"Nous nous sommes amusés"
+				"se reposer"
 			]
 		},
-		"3327dd852be3519b836aee58d777ff79": {
+		"v_amuser": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"they woke up"
+				"to have fun"
 			],
 			"fr": [
-				"Ils se sont réveillés"
+				"s'amuser"
 			]
 		},
-		"73536c7167cc56b690968f07eed7160a": {
+		"v_souvenir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"we did not go to bed early"
+				"to remember"
 			],
 			"fr": [
-				"Nous ne nous sommes pas couchés tôt"
+				"se souvenir"
 			]
 		},
-		"6ab3c8f7abc4573f954fccb8f5d2c621": {
+		"neg_lever": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"get up! (tu)"
+				"I do not get up early."
+			],
+			"fr": [
+				"Je ne me lève pas tôt."
+			]
+		},
+		"neg_coucher": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He does not go to bed late."
+			],
+			"fr": [
+				"Il ne se couche pas tard."
+			]
+		},
+		"neg_reposer": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We do not rest."
+			],
+			"fr": [
+				"Nous ne nous reposons pas."
+			]
+		},
+		"pc_lever": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I got up."
+			],
+			"fr": [
+				"Je me suis levé(e)."
+			]
+		},
+		"pc_coucher": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She went to bed."
+			],
+			"fr": [
+				"Elle s'est couchée."
+			]
+		},
+		"pc_amuser": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We had fun."
+			],
+			"fr": [
+				"Nous nous sommes amusés."
+			]
+		},
+		"pc_reveiller": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They woke up."
+			],
+			"fr": [
+				"Ils se sont réveillés."
+			]
+		},
+		"imp_leve_toi": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Get up! (tu)"
 			],
 			"fr": [
 				"Lève-toi !"
 			]
 		},
-		"58243fbedfe551b0b83e02d41842b7c1": {
+		"imp_levons_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"let's get up!"
+				"Let's get up! (nous)"
 			],
 			"fr": [
 				"Levons-nous !"
 			]
 		},
-		"7c5d9482a5fc57579fde48bbf43bdeb3": {
+		"imp_levez_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"get up! (vous)"
+				"Get up! (vous)"
 			],
 			"fr": [
 				"Levez-vous !"
 			]
 		},
-		"e1d7daf8d4225b87b4cac466efe1612a": {
+		"imp_neg": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"don't get up! (tu)"
+				"Don't get up! (tu)"
 			],
 			"fr": [
 				"Ne te lève pas !"
+			]
+		},
+		"v_appeler_nonref": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to call"
+			],
+			"fr": [
+				"appeler"
 			]
 		}
 	}

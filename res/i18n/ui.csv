@@ -309,3 +309,27 @@ Quiz type,Type de quiz,Quiz type,测验类型,クイズの種類,Tipo de cuestio
 Direction,Sens,Direction,方向,方向,Dirección,Richtung,방향
 Mastered words over time,Mots maîtrisés dans le temps,Mastered words over time,随时间掌握的单词,時間経過ごとの習得単語,Palabras dominadas a lo largo del tiempo,Beherrschte Wörter im Zeitverlauf,시간별 숙련 단어
 Success rate and mastery over time,Taux de réussite et maîtrise dans le temps,Success rate and mastery over time,随时间变化的成功率和掌握度,時間経過ごとの正答率と習得度,Tasa de éxito y dominio a lo largo del tiempo,Erfolgsquote und Beherrschung im Zeitverlauf,시간별 성공률 및 숙련도
+Validate lesson sheet,Valider la fiche de la leçon,Validate lesson sheet,验证课程词表,レッスンの単語帳を確認,Validar la ficha de la lección,Lernblatt der Lektion bestätigen,레슨 단어장 확인
+Now validate the lesson sheet to add these words to your mastered vocabulary.,Validez maintenant la fiche de la leçon pour ajouter ces mots à votre vocabulaire maîtrisé.,Now validate the lesson sheet to add these words to your mastered vocabulary.,现在验证课程词表，将这些单词加入已掌握词汇。,次にレッスンの単語帳を確認して、これらの単語を習得済み語彙に追加しましょう。,Ahora valide la ficha de la lección para añadir estas palabras a su vocabulario dominado.,"Bestätigen Sie jetzt das Lernblatt der Lektion, um diese Wörter zu Ihrem beherrschten Wortschatz hinzuzufügen.",이제 레슨 단어장을 확인하여 이 단어들을 숙달 어휘에 추가하세요.
+Sheet validation: %s,Validation de la fiche : %s,Sheet validation: %s,词表验证：%s,単語帳の確認：%s,Validación de la ficha: %s,Lernblattbestätigung: %s,단어장 확인: %s
+Lesson sheet validation,Validation de la fiche de la leçon,Lesson sheet validation,课程词表验证,レッスン単語帳の確認,Validación de la ficha de la lección,Bestätigung des Lektionslernblatts,레슨 단어장 확인
+Validated words now count in your mastered vocabulary statistics.,Les mots validés comptent désormais dans vos statistiques de vocabulaire maîtrisé.,Validated words now count in your mastered vocabulary statistics.,已验证的单词现在会计入您的已掌握词汇统计。,確認した単語が習得済み語彙の統計に反映されます。,Las palabras validadas ahora cuentan en sus estadísticas de vocabulario dominado.,Bestätigte Wörter zählen jetzt in Ihrer Statistik beherrschter Wörter.,확인한 단어가 이제 숙달 어휘 통계에 반영됩니다.
+Restart validation,Refaire la validation,Restart validation,重新验证,確認をやり直す,Reiniciar validación,Bestätigung wiederholen,확인 다시 시작
+Quick quiz,Quiz rapide,Quick quiz,快速测验,クイッククイズ,Cuestionario rápido,Schnellquiz,빠른 퀴즈
+Lessons and exercises,Leçons et exercices,Lessons and exercises,课程与练习,レッスンと演習,Lecciones y ejercicios,Lektionen und Übungen,레슨 및 연습
+Lessons mastered,Leçons maîtrisées,Lessons mastered,已掌握课程,習得済みレッスン,Lecciones dominadas,Beherrschte Lektionen,숙달한 레슨
+Lessons in progress,Leçons en cours,Lessons in progress,进行中的课程,学習中のレッスン,Lecciones en progreso,Lektionen in Bearbeitung,진행 중인 레슨
+Lesson mastery,Maîtrise des leçons,Lesson mastery,课程掌握度,レッスンの習熟度,Dominio de lecciones,Lektionsbeherrschung,레슨 숙련도
+Lesson sheets validated,Fiches de leçons validées,Lesson sheets validated,已验证课程词表,確認済みレッスン単語帳,Fichas de lección validadas,Bestätigte Lektionslernblätter,확인한 레슨 단어장
+Exercise mastery,Maîtrise des exercices,Exercise mastery,练习掌握度,演習の習熟度,Dominio de ejercicios,Übungsbeherrschung,연습 숙련도
+Exercise coverage,Couverture des exercices,Exercise coverage,练习覆盖率,演習のカバー率,Cobertura de ejercicios,Übungsabdeckung,연습 커버리지
+Exercise answers,Réponses aux exercices,Exercise answers,练习答题数,演習の回答数,Respuestas de ejercicios,Übungsantworten,연습 응답
+Exercise time,Temps d'exercices,Exercise time,练习时间,演習時間,Tiempo de ejercicios,Übungszeit,연습 시간
+Attempted: %d,Essayées : %d,Attempted: %d,已尝试：%d,挑戦済み：%d,Intentadas: %d,Versucht: %d,시도함: %d
+Attempted: %d / %d,Essayés : %d / %d,Attempted: %d / %d,已尝试：%d / %d,挑戦済み：%d / %d,Intentados: %d / %d,Versucht: %d / %d,시도함: %d / %d
+Not started: %d,Non commencées : %d,Not started: %d,未开始：%d,未開始：%d,No iniciadas: %d,Nicht begonnen: %d,시작 안 함: %d
+Exercises + lesson sheets,Exercices + fiches de leçons,Exercises + lesson sheets,练习 + 课程词表,演習 + レッスン単語帳,Ejercicios + fichas de lección,Übungen + Lektionslernblätter,연습 + 레슨 단어장
+Practiced: %d,Travaillées : %d,Practiced: %d,已练习：%d,学習済み：%d,Practicadas: %d,Geübt: %d,연습함: %d
+Exercises: %d / %d,Exercices : %d / %d,Exercises: %d / %d,练习：%d / %d,演習：%d / %d,Ejercicios: %d / %d,Übungen: %d / %d,연습: %d / %d
+Exercise success rate over time,Taux de réussite aux exercices dans le temps,Exercise success rate over time,练习成功率随时间变化,演習の正答率の推移,Tasa de éxito en ejercicios a lo largo del tiempo,Übungserfolgsquote im Zeitverlauf,시간별 연습 성공률
+No quiz or exercise answers yet. Complete a quiz or lesson exercises to see your statistics.,Aucune réponse de quiz ou d'exercice pour l'instant. Terminez un quiz ou des exercices de leçon pour voir vos statistiques.,No quiz or exercise answers yet. Complete a quiz or lesson exercises to see your statistics.,还没有测验或练习答题记录。完成一次测验或课程练习即可查看统计。,まだクイズまたは演習の回答がありません。クイズやレッスン演習を完了すると統計が表示されます。,Aún no hay respuestas de cuestionario ni de ejercicios. Completa un cuestionario o ejercicios de lección para ver tus estadísticas.,"Noch keine Quiz- oder Übungsantworten. Schließe ein Quiz oder Lektionsübungen ab, um deine Statistiken zu sehen.",아직 퀴즈 또는 연습 응답이 없습니다. 퀴즈나 레슨 연습을 완료하면 통계를 볼 수 있습니다.

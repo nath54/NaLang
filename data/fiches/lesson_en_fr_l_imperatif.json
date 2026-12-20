@@ -12,345 +12,367 @@
 	"lesson": "l_imperatif",
 	"curriculum": "en_fr",
 	"elements": {
-		"36784bc4f0245fe9b87f24db8af841c0": {
+		"parle": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"speak! (tu)"
+				"Speak! (tu)"
 			],
 			"fr": [
 				"Parle !"
 			]
 		},
-		"57d6e62f7c625dc79ec752c6d555b3f0": {
+		"parlons": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"let's speak!"
+				"Let's speak! (nous)"
 			],
 			"fr": [
 				"Parlons !"
 			]
 		},
-		"62017e1b107058c3aaada6496898e335": {
+		"parlez": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"speak! (vous)"
+				"Speak! (vous)"
 			],
 			"fr": [
 				"Parlez !"
 			]
 		},
-		"54ed17efe67f5076b635d696f08787f0": {
+		"finis": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"finish! (tu)"
+				"Finish! (tu)"
 			],
 			"fr": [
 				"Finis !"
 			]
 		},
-		"8d4210a40a8350ddaa26dcd22a8b96b5": {
+		"finissons": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"let's finish!"
+				"Let's finish! (nous)"
 			],
 			"fr": [
 				"Finissons !"
 			]
 		},
-		"15790d50d7215379bb88c388eb4591b1": {
+		"finissez": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"finish! (vous)"
+				"Finish! (vous)"
 			],
 			"fr": [
 				"Finissez !"
 			]
 		},
-		"c0a4ab95774256919513554a421b054e": {
+		"vends": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"sell! (tu)"
+				"Sell! (tu)"
 			],
 			"fr": [
 				"Vends !"
 			]
 		},
-		"8c9fc363129a5acda37cdc869fb1d7c0": {
+		"vendons": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"let's sell!"
+				"Let's sell! (nous)"
 			],
 			"fr": [
 				"Vendons !"
 			]
 		},
-		"4c7275d64cd05f38827bdc29139f5a95": {
+		"vendez": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"sell! (vous)"
+				"Sell! (vous)"
 			],
 			"fr": [
 				"Vendez !"
 			]
 		},
-		"1ecfc65604085117aad7616538c637ac": {
+		"sois": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"be! (tu)"
+				"Be! (tu)"
 			],
 			"fr": [
 				"Sois !"
 			]
 		},
-		"b2131a60fb995505a81458b96e93cfd4": {
+		"soyons": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"let's be!"
+				"Let's be! (nous)"
 			],
 			"fr": [
 				"Soyons !"
 			]
 		},
-		"1687565ccb6b5d339eeb2d85891bc065": {
+		"soyez": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"be! (vous)"
+				"Be! (vous)"
 			],
 			"fr": [
 				"Soyez !"
 			]
 		},
-		"4a965b8247ee52198a92113e44c32f95": {
+		"aie": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"have! (tu)"
+				"Have! (tu)"
 			],
 			"fr": [
 				"Aie !"
 			]
 		},
-		"2a03360d24a65c8b8826dbbe7afa8f26": {
+		"ayons": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"let's have!"
+				"Let's have! (nous)"
 			],
 			"fr": [
 				"Ayons !"
 			]
 		},
-		"c8e4e7a90e155def86cdf7e68d271d2f": {
+		"ayez": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"have! (vous)"
+				"Have! (vous)"
 			],
 			"fr": [
 				"Ayez !"
 			]
 		},
-		"8937884d690656d7be0852f465788d55": {
+		"va": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"go! (tu)"
+				"Go! (tu)"
 			],
 			"fr": [
 				"Va !"
 			]
 		},
-		"06db99991ef15417811ebbc1f159dbf6": {
+		"allons": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"let's go!"
+				"Let's go! (nous)"
 			],
 			"fr": [
 				"Allons !"
 			]
 		},
-		"abfd8cd93e355ffaa560899141870577": {
+		"allez": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"go! (vous)"
+				"Go! (vous)"
 			],
 			"fr": [
 				"Allez !"
 			]
 		},
-		"5bceccc934955d96932f21817e7ae94e": {
+		"fais": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"do! (tu)"
+				"Do! (tu)"
 			],
 			"fr": [
 				"Fais !"
 			]
 		},
-		"9777e7d8076c51faa42923ca483e8bd9": {
+		"faisons": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"let's do!"
+				"Let's do! (nous)"
 			],
 			"fr": [
 				"Faisons !"
 			]
 		},
-		"ea1e9f9cae77545f9de841fc7e2281c6": {
+		"faites": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"do! (vous)"
+				"Do! (vous)"
 			],
 			"fr": [
 				"Faites !"
 			]
 		},
-		"97ca0b3df4a35cc7be364425df61c787": {
+		"sois_gentil": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"get up! (tu)"
+				"Be kind!"
+			],
+			"fr": [
+				"Sois gentil !"
+			]
+		},
+		"ayez_courage": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Have courage!"
+			],
+			"fr": [
+				"Ayez du courage !"
+			]
+		},
+		"allons_y": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Let's go!"
+			],
+			"fr": [
+				"Allons-y !"
+			]
+		},
+		"leve_toi": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Get up! (tu)"
 			],
 			"fr": [
 				"Lève-toi !"
 			]
 		},
-		"9eff9c614712539eb90ee47da79c5de7": {
+		"levons_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"let's get up!"
+				"Let's get up! (nous)"
 			],
 			"fr": [
 				"Levons-nous !"
 			]
 		},
-		"e8b68c1638035bd782e9c863a7c77582": {
+		"levez_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"get up! (vous)"
+				"Get up! (vous)"
 			],
 			"fr": [
 				"Levez-vous !"
 			]
 		},
-		"c4e614f31abf553aa27257157f878d50": {
+		"ne_te_leve_pas": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"don't speak! (tu)"
-			],
-			"fr": [
-				"Ne parle pas !"
-			]
-		},
-		"5dab7df859da5776ae18145e371c1695": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"don't get up! (tu)"
+				"Don't get up!"
 			],
 			"fr": [
 				"Ne te lève pas !"
 			]
 		},
-		"9e390a9da6645fdcbc2603d0e75a525a": {
+		"ne_parle_pas": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"let's not speak!"
+				"Don't speak! (tu)"
+			],
+			"fr": [
+				"Ne parle pas !"
+			]
+		},
+		"ne_parlons_pas": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Let's not speak! (nous)"
 			],
 			"fr": [
 				"Ne parlons pas !"
 			]
 		},
-		"b0f8a768d7ea5c6c8bb05d3a7e26745e": {
+		"ne_parlez_pas": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"don't speak! (vous)"
+				"Don't speak! (vous)"
 			],
 			"fr": [
 				"Ne parlez pas !"
 			]
 		},
-		"2aad69ec314a51caa2d4504167f96f09": {
+		"ferme_porte": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"listen! (vous)"
+				"Close the door, please. (tu)"
 			],
 			"fr": [
-				"Écoutez !"
+				"Ferme la porte, s'il te plaît."
 			]
 		},
-		"09950cc45c395b92a94f584001745730": {
+		"asseyez_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"have courage! (tu)"
+				"Sit down, please. (vous)"
 			],
 			"fr": [
-				"Aie du courage !"
-			]
-		},
-		"a1f2e54d054258dcb32b34b7143e45dc": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"be nice! (vous)"
-			],
-			"fr": [
-				"Soyez gentils !"
+				"Asseyez-vous, s'il vous plaît."
 			]
 		}
 	}

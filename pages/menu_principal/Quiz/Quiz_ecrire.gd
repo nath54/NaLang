@@ -9,10 +9,16 @@ Quiz states:
 """
 var current_quiz_state: int = 0;
 
+@onready var _title_label: Label = %Titre;
+
 
 func _ready() -> void:
 	%LineEdit.placeholder_text = tr("Your answer here");
+	if Global.lesson_validation_active:
+		_title_label.text = tr("Sheet validation: %s") % Global.lesson_validation_title;
 	update_display();
+	if Global.lesson_validation_active:
+		_on_bt_start_quiz_pressed.call_deferred();
 
 #
 func init_quiz_turn() -> bool:

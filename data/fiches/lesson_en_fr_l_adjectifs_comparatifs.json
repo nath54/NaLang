@@ -12,235 +12,246 @@
 	"lesson": "l_adjectifs_comparatifs",
 	"curriculum": "en_fr",
 	"elements": {
-		"de6cdbb4ffec5abab032aa630921eee4": {
+		"more_than": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"taller than"
+				"more ... than"
 			],
 			"fr": [
-				"plus grand que"
+				"plus + adjectif + que"
 			]
 		},
-		"1cde1e5e1dc153f0b4918fd7727a932e": {
+		"less_than": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"more interesting than"
+				"less ... than"
 			],
 			"fr": [
-				"plus intéressant que"
+				"moins + adjectif + que"
 			]
 		},
-		"7fe495cb6106545d87f9e83ebe133583": {
+		"as_as": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"less tall than"
+				"as ... as"
 			],
 			"fr": [
-				"moins grand que"
+				"aussi + adjectif + que"
 			]
 		},
-		"390f5bd1bbd052c09906af5ab256bb7d": {
+		"taller": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"less expensive"
+				"She is taller than me."
 			],
 			"fr": [
-				"moins cher"
+				"Elle est plus grande que moi."
 			]
 		},
-		"a7dc297a807b5ff58deda028bdd62e37": {
+		"book_interesting": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"as intelligent as"
+				"This book is more interesting than the other one."
 			],
 			"fr": [
-				"aussi intelligent que"
+				"Ce livre est plus intéressant que l'autre."
 			]
 		},
-		"294fdfe828a55a96bb7963ee1d265114": {
+		"intelligent_before": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"as interesting"
+				"more intelligent than before"
 			],
 			"fr": [
-				"aussi intéressant"
+				"plus intelligent qu'avant"
 			]
 		},
-		"af7da1a778c755fa916c87c68b91d7ba": {
+		"less_tall": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"better (adj.)"
+				"He is less tall than you."
+			],
+			"fr": [
+				"Il est moins grand que toi."
+			]
+		},
+		"less_expensive": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"This car is less expensive."
+			],
+			"fr": [
+				"Cette voiture est moins chère."
+			]
+		},
+		"as_intelligent": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is as intelligent as him."
+			],
+			"fr": [
+				"Elle est aussi intelligente que lui."
+			]
+		},
+		"as_interesting": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"My book is as interesting."
+			],
+			"fr": [
+				"Mon livre est aussi intéressant."
+			]
+		},
+		"not_as_tall": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He is not as tall as you."
+			],
+			"fr": [
+				"Il n'est pas si grand que toi."
+			]
+		},
+		"good": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"good (adjective)"
+			],
+			"fr": [
+				"bon"
+			]
+		},
+		"better_adj": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"better (adjective)"
 			],
 			"fr": [
 				"meilleur"
 			]
 		},
-		"fada79381c225373863f93f5f4f84f0b": {
+		"bad": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"worse"
+				"bad (adjective)"
+			],
+			"fr": [
+				"mauvais"
+			]
+		},
+		"worse": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"worse (adjective)"
 			],
 			"fr": [
 				"pire"
 			]
 		},
-		"324923062aed5bb88e118ac699dd23ed": {
+		"well": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"better (adv.)"
+				"well (adverb)"
+			],
+			"fr": [
+				"bien"
+			]
+		},
+		"better_adv": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"better (adverb)"
 			],
 			"fr": [
 				"mieux"
 			]
 		},
-		"8fdfd81f775a50bf8790cb84ddce21c1": {
+		"better_restaurant": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"more books than"
+				"This restaurant is better than the other one."
 			],
 			"fr": [
-				"plus de livres que"
+				"Ce restaurant est meilleur que l'autre."
 			]
 		},
-		"8cdaa7ae084559119ab618faef180d73": {
+		"works_better": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"less time than"
+				"She works better than me."
 			],
 			"fr": [
-				"moins de temps que"
+				"Elle travaille mieux que moi."
 			]
 		},
-		"f979cd7436f053bf871cfccb00927a89": {
+		"more_books": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"as many friends as"
+				"I have more books than you."
 			],
 			"fr": [
-				"autant d'amis que"
+				"J'ai plus de livres que toi."
 			]
 		},
-		"cea61adf82e555b28b073d0ed2925bf2": {
+		"less_time": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She is taller than me"
+				"She has less time than me."
 			],
 			"fr": [
-				"Elle est plus grande que moi"
+				"Elle a moins de temps que moi."
 			]
 		},
-		"02ba1900d5235961bd8d346144b6bf09": {
+		"as_many_friends": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"This book is more interesting than the other one"
+				"We have as many friends as you."
 			],
 			"fr": [
-				"Ce livre est plus intéressant que l'autre"
-			]
-		},
-		"8a8a4a723648535a95f95452ac7fbc2c": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"He is less tall than you"
-			],
-			"fr": [
-				"Il est moins grand que toi"
-			]
-		},
-		"505ede5adeb752f89803a4f58e6f1e05": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"She is as intelligent as him"
-			],
-			"fr": [
-				"Elle est aussi intelligente que lui"
-			]
-		},
-		"c7db07ff74e75895b55eb152c080c507": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"This restaurant is better than the other one"
-			],
-			"fr": [
-				"Ce restaurant est meilleur que l'autre"
-			]
-		},
-		"6a6a1118d1355b5a9e8d0da24f84a1c7": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"She works better than me"
-			],
-			"fr": [
-				"Elle travaille mieux que moi"
-			]
-		},
-		"ccba33d86d65586e9e8b8cdea0b36fc7": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I have more books than you"
-			],
-			"fr": [
-				"J'ai plus de livres que toi"
-			]
-		},
-		"0a3daaed020e59b8b729faca5ffc5628": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"She has less time than me"
-			],
-			"fr": [
-				"Elle a moins de temps que moi"
-			]
-		},
-		"f76a218ca8a75380b37b0ad29de31b9b": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"We have as many friends as you"
-			],
-			"fr": [
-				"Nous avons autant d'amis que vous"
+				"Nous avons autant d'amis que vous."
 			]
 		}
 	}

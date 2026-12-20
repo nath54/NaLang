@@ -47,6 +47,7 @@ custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
 [node name="Titre" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1172311386]
+unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
 text = "Quiz results"

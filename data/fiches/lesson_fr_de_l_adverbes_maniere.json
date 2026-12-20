@@ -12,7 +12,18 @@
 	"lesson": "l_adverbes_maniere",
 	"curriculum": "fr_de",
 	"elements": {
-		"aa988ad1033155d096f88558f229ddf5": {
+		"klug": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"intelligent"
+			],
+			"de": [
+				"klug"
+			]
+		},
+		"klugerweise": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,18 +34,40 @@
 				"klugerweise"
 			]
 		},
-		"183d8cb3de7751f2b1eea422d95a7fb8": {
+		"schnell": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"rapidement"
+				"rapide"
 			],
 			"de": [
 				"schnell"
 			]
 		},
-		"7f39e9a7ab3c5214842e5356186205d8": {
+		"schnellweise": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rapidement (en -weise)"
+			],
+			"de": [
+				"schnellweise"
+			]
+		},
+		"vorsichtig": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"prudent"
+			],
+			"de": [
+				"vorsichtig"
+			]
+		},
+		"vorsichtigerweise": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +78,18 @@
 				"vorsichtigerweise"
 			]
 		},
-		"b6bb3820fedb5f3faeb41c8960e0453e": {
+		"leise_adj": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"silencieux"
+			],
+			"de": [
+				"leis"
+			]
+		},
+		"leise_adv": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +100,18 @@
 				"leise"
 			]
 		},
-		"df9d2219a9cb5186ab1a983637842d6d": {
+		"gluecklich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"heureux"
+			],
+			"de": [
+				"glücklich"
+			]
+		},
+		"gluecklicherweise": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +122,18 @@
 				"glücklicherweise"
 			]
 		},
-		"883639b289635991bf74e17865bf2841": {
+		"traurig": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"triste"
+			],
+			"de": [
+				"traurig"
+			]
+		},
+		"traurigerweise": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +144,18 @@
 				"traurigerweise"
 			]
 		},
-		"1ece1d5dfc4b54ec86eb2bf803043bdd": {
+		"not": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"besoin"
+			],
+			"de": [
+				"Not"
+			]
+		},
+		"notgedrungen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +166,18 @@
 				"notgedrungen"
 			]
 		},
-		"0121291db2d65450b425b520c9c2b47f": {
+		"uebung": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"exercice"
+			],
+			"de": [
+				"Übung"
+			]
+		},
+		"uebungsweise": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +188,18 @@
 				"übungsweise"
 			]
 		},
-		"fe6e4723063d501890c22c5dc5f6927b": {
+		"zufall": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"hasard"
+			],
+			"de": [
+				"Zufall"
+			]
+		},
+		"zufaellig": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +210,7 @@
 				"zufällig"
 			]
 		},
-		"c97c882396ba502b89be8c403fbb91c8": {
+		"gut": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,18 +221,7 @@
 				"gut"
 			]
 		},
-		"3163708d87b352a99093d4304cc690c9": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"vite"
-			],
-			"de": [
-				"schnell"
-			]
-		},
-		"7868e580816c57daa54f0e30ef0bcd47": {
+		"langsam": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +232,7 @@
 				"langsam"
 			]
 		},
-		"7857f9b0c8dc5bdbb01f535ff39b5c81": {
+		"laut": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,18 +243,7 @@
 				"laut"
 			]
 		},
-		"b3476b9b4ced5ada9c222a062e5a217f": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"doucement"
-			],
-			"de": [
-				"leise"
-			]
-		},
-		"8d3da6fd0eba5c138aacfa57876f26f3": {
+		"freundlich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +254,7 @@
 				"freundlich"
 			]
 		},
-		"4ea98844973d5991b392fd83a0cb2c6d": {
+		"natuerlich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,7 +265,7 @@
 				"natürlich"
 			]
 		},
-		"d2a0aa2f95cf5c4ca0af0710a0f745f7": {
+		"ex_klug": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +276,18 @@
 				"Er hat es klugerweise gemacht."
 			]
 		},
-		"6d8969a4b9215b5ba12385b2e1ab261c": {
+		"ex_hasard": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a visité la ville par hasard."
+			],
+			"de": [
+				"Sie hat zufällig die Stadt besucht."
+			]
+		},
+		"ex_ruhig": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,7 +298,7 @@
 				"Er spricht ruhig."
 			]
 		},
-		"33e4e33a91135f0ca3c9f55b9562e19c": {
+		"ex_lentement": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,7 +309,18 @@
 				"Langsam fuhren sie weiter."
 			]
 		},
-		"ab0a24dc8be657b9b692dc9a0228ec01": {
+		"ex_comment": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Comment a-t-il fait cela ?"
+			],
+			"de": [
+				"Wie hat er das gemacht?"
+			]
+		},
+		"ex_soigneusement": {
 			"importance": {
 				"default": 0.5
 			},
@@ -230,6 +329,83 @@
 			],
 			"de": [
 				"Er hat es sorgfältig gemacht."
+			]
+		},
+		"ex_bien": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a bien joué."
+			],
+			"de": [
+				"Er hat gut gespielt."
+			]
+		},
+		"ex_vite": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle court vite."
+			],
+			"de": [
+				"Sie läuft schnell."
+			]
+		},
+		"ex_voiture": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La voiture roule lentement."
+			],
+			"de": [
+				"Das Auto fährt langsam."
+			]
+		},
+		"ex_fort": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle parle fort."
+			],
+			"de": [
+				"Sie spricht laut."
+			]
+		},
+		"ex_doucement": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il parle doucement."
+			],
+			"de": [
+				"Er spricht leise."
+			]
+		},
+		"ex_salue": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle salue amicalement."
+			],
+			"de": [
+				"Sie grüßt freundlich."
+			]
+		},
+		"ex_naturel": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il agit naturellement."
+			],
+			"de": [
+				"Er handelt natürlich."
 			]
 		}
 	}

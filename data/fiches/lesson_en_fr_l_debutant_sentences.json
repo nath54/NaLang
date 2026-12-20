@@ -12,139 +12,161 @@
 	"lesson": "l_debutant_sentences",
 	"curriculum": "en_fr",
 	"elements": {
-		"3da517c37910554e82fd564517019c6b": {
+		"aff_parle": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I speak French"
+				"I speak French."
 			],
 			"fr": [
-				"Je parle français"
+				"Je parle français."
 			]
 		},
-		"727ab7c7098f5cd59eb98af7072bee8c": {
+		"aff_habites": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you live in Paris"
+				"You live in Paris."
 			],
 			"fr": [
-				"Tu habites à Paris"
+				"Tu habites à Paris."
 			]
 		},
-		"a3d0e72c4660516dbf784c6df6b27e10": {
+		"aff_aime": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"she likes music"
+				"She likes music."
 			],
 			"fr": [
-				"Elle aime la musique"
+				"Elle aime la musique."
 			]
 		},
-		"619c984c1a9653c89ce2add596df4a4e": {
+		"aff_travaillons": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"we work here"
+				"We work here."
 			],
 			"fr": [
-				"Nous travaillons ici"
+				"Nous travaillons ici."
 			]
 		},
-		"73bccce6fe3c52bb94f86ce912db9b3b": {
+		"aff_etudient": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"they study French"
+				"They study French."
 			],
 			"fr": [
-				"Ils étudient le français"
+				"Ils étudient le français."
 			]
 		},
-		"9a6ad419c9d5538383b88cf88ea023f6": {
+		"aff_voiture": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I do not speak English"
+				"a red car"
 			],
 			"fr": [
-				"Je ne parle pas anglais"
+				"une voiture rouge"
 			]
 		},
-		"d356145589b25522ae7afb4fa6eb004c": {
+		"neg_anglais": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you do not live here"
+				"I do not speak English."
 			],
 			"fr": [
-				"Tu n'habites pas ici"
+				"Je ne parle pas anglais."
 			]
 		},
-		"0d29f126f52f5053845aee07d07bd245": {
+		"neg_ici": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"she does not like coffee"
+				"You do not live here."
 			],
 			"fr": [
-				"Elle n'aime pas le café"
+				"Tu n'habites pas ici."
 			]
 		},
-		"060b9bb842015c4a9d01f2aa4d62067d": {
+		"neg_cafe": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"we do not work"
+				"She does not like coffee."
 			],
 			"fr": [
-				"Nous ne travaillons pas"
+				"Elle n'aime pas le café."
 			]
 		},
-		"8915d5bc0f3c5e11b14d5b663ae0240b": {
+		"neg_travaillons": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"do you speak French?"
+				"We do not work."
+			],
+			"fr": [
+				"Nous ne travaillons pas."
+			]
+		},
+		"neg_aime_pas": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I do not like it."
+			],
+			"fr": [
+				"Je n'aime pas."
+			]
+		},
+		"q_int": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Do you speak French? (intonation)"
 			],
 			"fr": [
 				"Tu parles français ?"
 			]
 		},
-		"2ff397870a9b594b97722b94f38d33e3": {
+		"q_est_ce_que": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"do you speak French? (est-ce que)"
+				"Do you speak French? (est-ce que)"
 			],
 			"fr": [
 				"Est-ce que tu parles français ?"
 			]
 		},
-		"b181d553d0e45719be4e465690268a5c": {
+		"q_inversion": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"do you speak French? (inversion)"
+				"Do you speak French? (inversion)"
 			],
 			"fr": [
 				"Parles-tu français ?"
 			]
 		},
-		"d96a4d2438ec5dbcab6beef9d89c4d96": {
+		"qw_qui": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +177,7 @@
 				"qui"
 			]
 		},
-		"6b8bebf428025f768e1dbc4a8f2896de": {
+		"qw_que": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +188,7 @@
 				"que / quoi"
 			]
 		},
-		"d9ee73bb1b285e6c8ad734513cde6685": {
+		"qw_ou": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +199,7 @@
 				"où"
 			]
 		},
-		"692a2c4d9167516ba255856a97658500": {
+		"qw_quand": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,7 +210,7 @@
 				"quand"
 			]
 		},
-		"e4f49b6b2891537d974a56a20d426dfc": {
+		"qw_comment": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +221,7 @@
 				"comment"
 			]
 		},
-		"15ffb5c8877553c68033b7148f00ac57": {
+		"qw_pourquoi": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,7 +232,7 @@
 				"pourquoi"
 			]
 		},
-		"fb526102806b5f50af19d8e85bbb8ce3": {
+		"qw_combien": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,59 +243,114 @@
 				"combien"
 			]
 		},
-		"a3c7379086df57b88a73503a71038c90": {
+		"q_qui_est": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"yes"
+				"Who is it?"
 			],
 			"fr": [
-				"oui"
+				"Qui est-ce ?"
 			]
 		},
-		"61e95a586afb52c3a25fe0ab6c094bd7": {
+		"q_ou_habites": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"no"
-			],
-			"fr": [
-				"non"
-			]
-		},
-		"4955f90fecaa562b91bf4d682772bce6": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"where do you live? (informal)"
+				"Where do you live?"
 			],
 			"fr": [
 				"Où habites-tu ?"
 			]
 		},
-		"77c23258645154e3b09ab284ca321d10": {
+		"q_quand_arrives": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"when do you arrive? (informal)"
+				"When do you arrive?"
 			],
 			"fr": [
 				"Quand arrives-tu ?"
 			]
 		},
-		"56f841c36079569ea377067014e34e7b": {
+		"q_comment_ca_va": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"how are you?"
+				"How are you?"
 			],
 			"fr": [
 				"Comment ça va ?"
+			]
+		},
+		"q_pourquoi_francais": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Why are you learning French?"
+			],
+			"fr": [
+				"Pourquoi apprends-tu le français ?"
+			]
+		},
+		"q_combien_livre": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"How much does the book cost?"
+			],
+			"fr": [
+				"Combien coûte le livre ?"
+			]
+		},
+		"ans_oui": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Yes."
+			],
+			"fr": [
+				"Oui."
+			]
+		},
+		"ans_non": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"No."
+			],
+			"fr": [
+				"Non."
+			]
+		},
+		"ans_oui_parle": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Yes, I speak French."
+			],
+			"fr": [
+				"Oui, je parle français."
+			]
+		},
+		"ans_non_anglais": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"No, I do not speak English."
+			],
+			"fr": [
+				"Non, je ne parle pas anglais."
 			]
 		}
 	}

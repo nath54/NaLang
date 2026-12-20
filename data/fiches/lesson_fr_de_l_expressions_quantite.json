@@ -12,92 +12,323 @@
 	"lesson": "l_expressions_quantite",
 	"curriculum": "fr_de",
 	"elements": {
-		"8282375f1b065f3193c5240c5df99d6f": {
+		"n1": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il y a beaucoup d'eau"
+				"1"
 			],
 			"de": [
-				"Es gibt viel Wasser"
+				"eins"
 			]
 		},
-		"11f322634ec357ba95f95c334bb926ce": {
+		"n2": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il boit peu de lait"
+				"2"
 			],
 			"de": [
-				"Er trinkt wenig Milch"
+				"zwei"
 			]
 		},
-		"626043d72f6f5a85ae5141b75331a504": {
+		"n3": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"J'ai quelques livres"
+				"3"
 			],
 			"de": [
-				"Ich habe einige Bücher"
+				"drei"
 			]
 		},
-		"c55161f33a6c5fbf93b8d0a6605e5685": {
+		"n4": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il y a plusieurs problèmes"
+				"4"
 			],
 			"de": [
-				"Es gibt mehrere Probleme"
+				"vier"
 			]
 		},
-		"791345dac82e558da63e4a2e460d3eba": {
+		"n5": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"J'ai besoin de quelques minutes"
+				"5"
 			],
 			"de": [
-				"Ich brauche ein paar Minuten"
+				"fünf"
 			]
 		},
-		"a985403700f452fcbe3e9a5cda879de6": {
+		"n6": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il a une grande quantité d'argent"
+				"6"
 			],
 			"de": [
-				"Er hat eine Menge Geld"
+				"sechs"
 			]
 		},
-		"09889bbba6b250049abb2862c507ccac": {
+		"n7": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je n'ai pas d'argent"
+				"7"
 			],
 			"de": [
-				"Ich habe kein Geld"
+				"sieben"
 			]
 		},
-		"e8c342a1980556bb9b1d9ae2d8fbe456": {
+		"n8": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il n'y a rien à faire"
+				"8"
 			],
 			"de": [
-				"Es gibt nichts zu tun"
+				"acht"
+			]
+		},
+		"n9": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"9"
+			],
+			"de": [
+				"neun"
+			]
+		},
+		"n10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"10"
+			],
+			"de": [
+				"zehn"
+			]
+		},
+		"viel": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"beaucoup de"
+			],
+			"de": [
+				"viel"
+			]
+		},
+		"wenig": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"peu de"
+			],
+			"de": [
+				"wenig"
+			]
+		},
+		"einige": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quelques-uns / unes"
+			],
+			"de": [
+				"einige"
+			]
+		},
+		"mehrere": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"plusieurs"
+			],
+			"de": [
+				"mehrere"
+			]
+		},
+		"ein_paar": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quelques, un petit nombre de"
+			],
+			"de": [
+				"ein paar"
+			]
+		},
+		"ein_bisschen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un peu de"
+			],
+			"de": [
+				"ein bisschen"
+			]
+		},
+		"eine_menge": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une grande quantité de"
+			],
+			"de": [
+				"eine Menge"
+			]
+		},
+		"kein": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aucun, aucune"
+			],
+			"de": [
+				"kein"
+			]
+		},
+		"nichts": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rien"
+			],
+			"de": [
+				"nichts"
+			]
+		},
+		"ex_pommes": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai trois pommes."
+			],
+			"de": [
+				"Ich habe drei Äpfel."
+			]
+		},
+		"ex_eau": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il y a beaucoup d'eau."
+			],
+			"de": [
+				"Es gibt viel Wasser."
+			]
+		},
+		"ex_lait": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il boit peu de lait."
+			],
+			"de": [
+				"Er trinkt wenig Milch."
+			]
+		},
+		"ex_livres": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai quelques livres."
+			],
+			"de": [
+				"Ich habe einige Bücher."
+			]
+		},
+		"ex_problemes": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il y a plusieurs problèmes."
+			],
+			"de": [
+				"Es gibt mehrere Probleme."
+			]
+		},
+		"ex_minutes": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai besoin de quelques minutes."
+			],
+			"de": [
+				"Ich brauche ein paar Minuten."
+			]
+		},
+		"ex_temps": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"As-tu un peu de temps ?"
+			],
+			"de": [
+				"Hast du ein bisschen Zeit?"
+			]
+		},
+		"ex_argent": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a une grande quantité d'argent."
+			],
+			"de": [
+				"Er hat eine Menge Geld."
+			]
+		},
+		"ex_pas_argent": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je n'ai pas d'argent."
+			],
+			"de": [
+				"Ich habe kein Geld."
+			]
+		},
+		"ex_rien_faire": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il n'y a rien à faire."
+			],
+			"de": [
+				"Es gibt nichts zu tun."
 			]
 		}
 	}

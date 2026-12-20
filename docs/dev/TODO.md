@@ -487,9 +487,10 @@ Vérifié : 0 chemin non ASCII / avec espace / avec apostrophe sous `data/`.
 
 ### 2.5 P1 — Finir le quiz (UX et robustesse)
 
-- [x] Ajouter une fiche de vocabulaire par leçon fr→de (`data/fiches/lesson_fr_de_*.json`,
-      générées par `tools/generate_lesson_sheets.py`) et référencer chaque fiche dans le champ
-      `sheet` du curriculum.
+- [x] Ajouter une fiche de vocabulaire par leçon fr→de (`data/fiches/lesson_fr_de_*.json`)
+      et référencer chaque fiche dans le champ `sheet` du curriculum.
+      → Les fiches sont désormais **artisanales** (plus de script de génération) et validées
+      après les exercices ; voir `docs/dev/TODO_lesson_sheets.md` pour les packs à traiter.
 - [x] Ajouter des exercices pour toutes les leçons fr→de (68 leçons, 10 unités) via
       `tools/generate_missing_exercises.py` ; chaque cours a désormais un JSON d'exercices
       correspondant dans `data/exercises/fr_de/`.
@@ -663,7 +664,6 @@ gdformat global pages
 
 # Outils Python
 python tools/migrate_fiches.py
-python tools/generate_lesson_sheets.py --apply
 python tools/compute_importance.py --dry-run
 cd data && python verify_errors.py
 

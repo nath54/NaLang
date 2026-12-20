@@ -12,51 +12,62 @@
 	"lesson": "l_negation_questions",
 	"curriculum": "en_fr",
 	"elements": {
-		"4952088e297b503188eb862cedacfd0c": {
+		"neg_parle": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I do not understand"
+				"I do not speak."
 			],
 			"fr": [
-				"Je ne comprends pas"
+				"Je ne parle pas."
 			]
 		},
-		"6a4c94bf9e6f572ea75741ba7215afac": {
+		"neg_comprends": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"she never eats meat"
+				"You do not understand."
 			],
 			"fr": [
-				"Elle ne mange jamais de viande"
+				"Tu ne comprends pas."
 			]
 		},
-		"a21bccf9dd4b560bacf23e0c80a00654": {
+		"neg_travaille": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I no longer work here"
+				"He does not work."
 			],
 			"fr": [
-				"Je ne travaille plus ici"
+				"Il ne travaille pas."
 			]
 		},
-		"c6ac114702b35f68b0eb85fa4ff01f98": {
+		"word_jamais": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"nobody"
+				"never"
 			],
 			"fr": [
-				"personne"
+				"ne ... jamais"
 			]
 		},
-		"cd4da4c229165ba394afef3cc3b27acd": {
+		"word_plus": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"no longer"
+			],
+			"fr": [
+				"ne ... plus"
+			]
+		},
+		"word_rien": {
 			"importance": {
 				"default": 0.5
 			},
@@ -64,10 +75,21 @@
 				"nothing"
 			],
 			"fr": [
-				"rien"
+				"ne ... rien"
 			]
 		},
-		"ea8eea74293150db92898701c6c20a5a": {
+		"word_personne": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"nobody"
+			],
+			"fr": [
+				"ne ... personne"
+			]
+		},
+		"word_aucun": {
 			"importance": {
 				"default": 0.5
 			},
@@ -75,54 +97,109 @@
 				"no / not any"
 			],
 			"fr": [
-				"aucun(e)"
+				"ne ... aucun(e)"
 			]
 		},
-		"abe8f1fd3362522d9d50c9e03c988ec1": {
+		"ex_viande": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"why"
+				"I never eat meat."
 			],
 			"fr": [
-				"pourquoi"
+				"Je ne mange jamais de viande."
 			]
 		},
-		"45acf07267845b2faae97483aeed5b41": {
+		"ex_plus_ici": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"when"
+				"She no longer works here."
 			],
 			"fr": [
-				"quand"
+				"Elle ne travaille plus ici."
 			]
 		},
-		"4726e72c04db56518a25e26b369e75b6": {
+		"ex_rien": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"where"
+				"I see nothing."
 			],
 			"fr": [
-				"où"
+				"Je ne vois rien."
 			]
 		},
-		"a26a83ac51465034a41bdd786787dc24": {
+		"ex_personne": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"how"
+				"There is nobody."
 			],
 			"fr": [
-				"comment"
+				"Il n'y a personne."
 			]
 		},
-		"c5bc776789e6596bbdb4099bf3c27fcb": {
+		"inf_partir": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I prefer not to leave."
+			],
+			"fr": [
+				"Je préfère ne pas partir."
+			]
+		},
+		"inf_fumer": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He tries not to smoke."
+			],
+			"fr": [
+				"Il essaie de ne pas fumer."
+			]
+		},
+		"q_int": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Do you speak French? (informal)"
+			],
+			"fr": [
+				"Tu parles français ?"
+			]
+		},
+		"q_est_ce_que": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Do you speak French? (neutral)"
+			],
+			"fr": [
+				"Est-ce que tu parles français ?"
+			]
+		},
+		"q_inversion": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Do you speak French? (formal)"
+			],
+			"fr": [
+				"Parles-tu français ?"
+			]
+		},
+		"qw_qui": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +210,7 @@
 				"qui"
 			]
 		},
-		"a9b6362a93dd5432ae71a1e895cc8af5": {
+		"qw_que": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +221,51 @@
 				"que / quoi"
 			]
 		},
-		"8b53ca90f3705a9e871e05addbc2c1b9": {
+		"qw_ou": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"where"
+			],
+			"fr": [
+				"où"
+			]
+		},
+		"qw_quand": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"when"
+			],
+			"fr": [
+				"quand"
+			]
+		},
+		"qw_comment": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"how"
+			],
+			"fr": [
+				"comment"
+			]
+		},
+		"qw_pourquoi": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"why"
+			],
+			"fr": [
+				"pourquoi"
+			]
+		},
+		"qw_combien": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,18 +276,7 @@
 				"combien"
 			]
 		},
-		"4b2228e98b6a5142b16c62c7f283a0bd": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Do you speak French?"
-			],
-			"fr": [
-				"Parles-tu français ?"
-			]
-		},
-		"4f3d58124b9c5bb5b2d0ed567e309e40": {
+		"q_ou_habites": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,59 +287,158 @@
 				"Où habites-tu ?"
 			]
 		},
-		"4be0246d97ba555faf7152579d63f7fa": {
+		"q_quand_arrives": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I see him"
+				"When are you arriving?"
 			],
 			"fr": [
-				"Je le vois"
+				"Quand est-ce que tu arrives ?"
 			]
 		},
-		"c28a007df6b25f1190cd900e76c310c4": {
+		"q_pourquoi_francais": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I do not see her"
+				"Why are you learning French?"
 			],
 			"fr": [
-				"Je ne la vois pas"
+				"Pourquoi apprends-tu le français ?"
 			]
 		},
-		"2d03a51d1ee65fefb63e282047d2a510": {
+		"q_combien_freres": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I often work here"
+				"How many brothers do you have?"
 			],
 			"fr": [
-				"Je travaille souvent ici"
+				"Combien de frères as-tu ?"
 			]
 		},
-		"6c573435b43a596b863c90ad23e6ee01": {
+		"wo_parle": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"he always arrives late"
+				"I speak French."
 			],
 			"fr": [
-				"Il arrive toujours en retard"
+				"Je parle français."
 			]
 		},
-		"3b6c3f64737c5273883a925a5f27b174": {
+		"wo_regarde": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"we are already eating"
+				"She watches television."
 			],
 			"fr": [
-				"Nous mangeons déjà"
+				"Elle regarde la télévision."
+			]
+		},
+		"wo_musique": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We like music."
+			],
+			"fr": [
+				"Nous aimons la musique."
+			]
+		},
+		"pron_le": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I see it."
+			],
+			"fr": [
+				"Je le vois."
+			]
+		},
+		"pron_la": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I see her."
+			],
+			"fr": [
+				"Je la vois."
+			]
+		},
+		"pron_les": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I see them."
+			],
+			"fr": [
+				"Je les vois."
+			]
+		},
+		"neg_pron_le": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I do not see him/it."
+			],
+			"fr": [
+				"Je ne le vois pas."
+			]
+		},
+		"neg_pron_la": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She does not see her."
+			],
+			"fr": [
+				"Elle ne la voit pas."
+			]
+		},
+		"adv_souvent": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I often work here."
+			],
+			"fr": [
+				"Je travaille souvent ici."
+			]
+		},
+		"adv_toujours": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He always arrives late."
+			],
+			"fr": [
+				"Il arrive toujours en retard."
+			]
+		},
+		"adv_deja": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We are already eating."
+			],
+			"fr": [
+				"Nous mangeons déjà."
 			]
 		}
 	}

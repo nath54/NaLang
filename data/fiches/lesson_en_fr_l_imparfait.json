@@ -12,7 +12,95 @@
 	"lesson": "l_imparfait",
 	"curriculum": "en_fr",
 	"elements": {
-		"392a9c662dd95083bb36b571796a40df": {
+		"parler_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I was speaking / I used to speak"
+			],
+			"fr": [
+				"je parlais"
+			]
+		},
+		"parler_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you were speaking (tu)"
+			],
+			"fr": [
+				"tu parlais"
+			]
+		},
+		"parler_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"he / she / one was speaking"
+			],
+			"fr": [
+				"il / elle / on parlait"
+			]
+		},
+		"parler_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we were speaking"
+			],
+			"fr": [
+				"nous parlions"
+			]
+		},
+		"parler_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you were speaking (vous)"
+			],
+			"fr": [
+				"vous parliez"
+			]
+		},
+		"parler_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they were speaking"
+			],
+			"fr": [
+				"ils / elles parlaient"
+			]
+		},
+		"finir_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I was finishing / I used to finish"
+			],
+			"fr": [
+				"je finissais"
+			]
+		},
+		"vendre_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I was selling / I used to sell"
+			],
+			"fr": [
+				"je vendais"
+			]
+		},
+		"etre_je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,29 +111,29 @@
 				"j'étais"
 			]
 		},
-		"bfdb0376d06a5741ad6fc5e7a89d1f3d": {
+		"etre_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you were (informal)"
+				"you were (tu)"
 			],
 			"fr": [
 				"tu étais"
 			]
 		},
-		"3c6261670d5a5f26a236fe6284d704e4": {
+		"etre_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"he was"
+				"he / she / one was"
 			],
 			"fr": [
-				"il était"
+				"il / elle / on était"
 			]
 		},
-		"2a07e4585bc95ea8910283f80106d159": {
+		"etre_nous": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,18 +144,18 @@
 				"nous étions"
 			]
 		},
-		"ab076bb9f3935fab90a85c27ac70afb1": {
+		"etre_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you were (formal/plural)"
+				"you were (vous)"
 			],
 			"fr": [
 				"vous étiez"
 			]
 		},
-		"95cc273b771a52b9b0d47235249a8212": {
+		"etre_ils": {
 			"importance": {
 				"default": 0.5
 			},
@@ -75,161 +163,161 @@
 				"they were"
 			],
 			"fr": [
-				"ils étaient"
+				"ils / elles étaient"
 			]
 		},
-		"be1726f961825fd38a5f9a08fcbafed7": {
+		"ex_football": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the weather was nice"
+				"When I was little, I played football."
 			],
 			"fr": [
-				"il faisait beau"
+				"Quand j'étais petit, je jouais au football."
 			]
 		},
-		"b8d07a5025e8504e859b90a19d872c95": {
+		"ex_beau": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"when I was little"
+				"The weather was nice."
 			],
 			"fr": [
-				"quand j'étais petit"
+				"Il faisait beau."
 			]
 		},
-		"93be75ab607c5c5b9a94d20b5bab9222": {
+		"ex_paris": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I played"
+				"We lived in Paris."
 			],
 			"fr": [
-				"je jouais"
+				"Nous habitions à Paris."
 			]
 		},
-		"f45147212a285212bd5a36727433853a": {
+		"ex_lire": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"she read"
+				"She read every evening."
 			],
 			"fr": [
-				"elle lisait"
+				"Elle lisait tous les soirs."
 			]
 		},
-		"4d23389b275751e5bb3c16985614ea51": {
+		"ex_grand": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"we lived"
+				"He was tall and kind."
 			],
 			"fr": [
-				"nous habitions"
+				"Il était grand et gentil."
 			]
 		},
-		"a7afc76bff0152b48b762c2f4b462ab6": {
+		"ex_plage": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"every evening"
+				"We went to the beach every summer."
 			],
 			"fr": [
-				"tous les soirs"
+				"Nous allions à la plage chaque été."
 			]
 		},
-		"5a0ba7495297532bbdee2b808f5eaa0b": {
+		"ex_lisais": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"every summer"
+				"I was reading when he arrived."
 			],
 			"fr": [
-				"chaque été"
+				"Je lisais quand il est arrivé."
 			]
 		},
-		"9dd24e013ca65d5eb5aaca6f8d43780a": {
+		"ex_pleuvait": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"often"
+				"It was raining."
 			],
 			"fr": [
-				"souvent"
+				"Il pleuvait."
 			]
 		},
-		"b591f1cd074b5dc480c961d1db68bc57": {
+		"ex_enfant": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"usually"
+				"When I was a child, I played outside."
 			],
 			"fr": [
-				"d'habitude"
+				"Quand j'étais enfant, je jouais dehors."
 			]
 		},
-		"d3313a79d8ea5754abff27cb8a2dcc18": {
+		"ex_hier_joue": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I was reading"
+				"Yesterday, I played outside."
 			],
 			"fr": [
-				"je lisais"
+				"Hier, j'ai joué dehors."
 			]
 		},
-		"8aade2e8c24151ef87ca79094bf5ee09": {
+		"ex_arrive": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"he arrived"
+				"He arrived."
 			],
 			"fr": [
-				"il est arrivé"
+				"Il est arrivé."
 			]
 		},
-		"dc78e4cef48052b1a626639b49b51ead": {
+		"neg_parlais": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I did not speak"
+				"I was not speaking."
 			],
 			"fr": [
-				"je ne parlais pas"
+				"Je ne parlais pas."
 			]
 		},
-		"faf73e05877451649d39aabef9c1b015": {
+		"neg_beau": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"we were not ready"
+				"The weather was not nice."
 			],
 			"fr": [
-				"nous n'étions pas prêts"
+				"Il ne faisait pas beau."
 			]
 		},
-		"6bd3a92a9fee58c589acebf3fa96f721": {
+		"neg_prets": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"it was raining"
+				"We were not ready."
 			],
 			"fr": [
-				"il pleuvait"
+				"Nous n'étions pas prêts."
 			]
 		}
 	}

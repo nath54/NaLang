@@ -18,6 +18,8 @@ const DIRECTION_OPTIONS: Array[String] = ["all", "src_dst", "dst_src"];
 @onready var _back_button_label: Label = %BackButtonLabel;
 @onready var _page_title: Label = %PageTitle;
 @onready var _overview_title: Label = %OverviewTitle;
+@onready var _lessons_title: Label = %LessonsTitle;
+@onready var _exercise_curve_title: Label = %ExerciseCurveTitle;
 @onready var _direction_title: Label = %DirectionTitle;
 @onready var _progression_title: Label = %ProgressionTitle;
 @onready var _mastered_curve_title: Label = %MasteredCurveTitle;
@@ -50,10 +52,19 @@ const DIRECTION_OPTIONS: Array[String] = ["all", "src_dst", "dst_src"];
 @onready var _card_current_streak: StatsCard = %CardCurrentStreak;
 @onready var _card_custom_sheets: StatsCard = %CardCustomSheets;
 @onready var _card_mastered_week: StatsCard = %CardMasteredWeek;
+@onready var _card_lessons_mastered: StatsCard = %CardLessonsMastered;
+@onready var _card_lessons_in_progress: StatsCard = %CardLessonsInProgress;
+@onready var _card_lesson_mastery: StatsCard = %CardLessonMastery;
+@onready var _card_lesson_sheets: StatsCard = %CardLessonSheets;
+@onready var _card_exercise_mastery: StatsCard = %CardExerciseMastery;
+@onready var _card_exercise_coverage: StatsCard = %CardExerciseCoverage;
+@onready var _card_exercise_answers: StatsCard = %CardExerciseAnswers;
+@onready var _card_exercise_time: StatsCard = %CardExerciseTime;
 @onready var _card_recall: StatsCard = %CardRecall;
 @onready var _card_recognition: StatsCard = %CardRecognition;
 @onready var _mastered_curve: StatsCurve = %StatsCurve;
 @onready var _rates_curve: StatsCurve = %RatesCurve;
+@onready var _exercise_curve: StatsCurve = %ExerciseCurve;
 
 
 func _ready() -> void:
@@ -65,6 +76,8 @@ func _refresh_texts() -> void:
 	_back_button_label.text = tr("Back");
 	_page_title.text = tr("Statistics");
 	_overview_title.text = tr("Overview");
+	_lessons_title.text = tr("Lessons and exercises");
+	_exercise_curve_title.text = tr("Exercise success rate over time");
 	_direction_title.text = tr("Direction breakdown");
 	_progression_title.text = tr("Progression");
 	_mastered_curve_title.text = tr("Mastered words over time");
@@ -77,7 +90,7 @@ func _refresh_texts() -> void:
 	_mastered_title.text = tr("Mastered words");
 	_fun_facts_title.text = tr("Fun facts");
 	_no_data_hint.text = tr(
-		"No quiz answers yet. Complete a quiz to see your statistics."
+		"No quiz or exercise answers yet. Complete a quiz or lesson exercises to see your statistics."
 	);
 	_half_mastered_empty.text = tr("No half-mastered words yet.");
 	_hardest_empty.text = tr("No words to review yet.");
@@ -135,7 +148,10 @@ func _apply_stats(stats: Dictionary) -> void:
 	var seen_words: int = int(overview.get("seen_words", 0));
 	var total_words: int = int(overview.get("total_words", 0));
 	var answers: int = int(overview.get("answers", 0));
-	_no_data_hint.visible = answers == 0;
+	var lesson_stats: Dictionary = stats.get("lesson_stats", {});
+	_no_data_hint.visible = (
+		answers == 0 and int(lesson_stats.get("exercise_answers", 0)) == 0
+	);
 	_card_mastered.setup_value(
 		str(int(overview.get("mastered", 0))),
 		tr("Coverage: %d %%") % _percent(overview.get("coverage", 0.0))
@@ -191,6 +207,52 @@ func _apply_stats(stats: Dictionary) -> void:
 			str(overview.get("last_activity_date", ""))
 		)
 	);
+	var lessons_total: int = int(lesson_stats.get("lessons_total", 0));
+	var lessons_attempted: int = int(lesson_stats.get("lessons_attempted", 0));
+	_card_lessons_mastered.setup_value(
+		"%d / %d" % [
+			int(lesson_stats.get("lessons_mastered", 0)),
+			lessons_total,
+		],
+		tr("Attempted: %d") % lessons_attempted
+	);
+	_card_lessons_in_progress.setup_value(
+		str(int(lesson_stats.get("lessons_in_progress", 0))),
+		tr("Not started: %d") % int(lesson_stats.get("lessons_not_started", 0))
+	);
+	_card_lesson_mastery.setup_value(
+		_format_percent(lesson_stats.get("lesson_mastery", 0.0)),
+		tr("Exercises + lesson sheets")
+	);
+	_card_lesson_sheets.setup_value(
+		"%d / %d" % [
+			int(lesson_stats.get("sheets_validated", 0)),
+			int(lesson_stats.get("sheets_total", 0)),
+		],
+		tr("Practiced: %d") % int(lesson_stats.get("sheets_practiced", 0))
+	);
+	var exercises_total: int = int(lesson_stats.get("exercises_total", 0));
+	var exercises_attempted: int = int(lesson_stats.get("exercises_attempted", 0));
+	_card_exercise_mastery.setup_value(
+		_format_percent(lesson_stats.get("exercise_mastery", 0.0)),
+		tr("Attempted: %d / %d") % [exercises_attempted, exercises_total]
+	);
+	_card_exercise_coverage.setup_value(
+		_format_percent(lesson_stats.get("exercise_coverage", 0.0)),
+		tr("Exercises: %d / %d") % [exercises_attempted, exercises_total]
+	);
+	_card_exercise_answers.setup_value(
+		str(int(lesson_stats.get("exercise_answers", 0))),
+		tr("Perfect answers: %d") % int(
+			lesson_stats.get("exercise_perfect_answers", 0)
+		)
+	);
+	_card_exercise_time.setup_value(
+		_format_duration(int(lesson_stats.get("exercise_study_ms", 0))),
+		tr("Average: %s") % _format_duration(
+			int(round(float(lesson_stats.get("exercise_average_ms", 0.0))))
+		)
+	);
 	var recall: Dictionary = direction.get("recall", {});
 	var recognition: Dictionary = direction.get("recognition", {});
 	_card_recall.setup_value(
@@ -216,6 +278,7 @@ func _apply_stats(stats: Dictionary) -> void:
 		mastered_max = maxi(mastered_max, int(point.get("mastered", 0)));
 	_mastered_curve.set_curve(curve, mastered_max);
 	_rates_curve.set_curve(curve, 0);
+	_exercise_curve.set_curve(lesson_stats.get("exercise_curve", []), 0);
 	_populate_half_mastered(stats.get("half_mastered", []));
 	_populate_hardest(stats.get("hardest", []));
 	_populate_mastered(stats.get("mastered_words", []));

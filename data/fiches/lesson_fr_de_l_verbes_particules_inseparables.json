@@ -12,7 +12,7 @@
 	"lesson": "l_verbes_particules_inseparables",
 	"curriculum": "fr_de",
 	"elements": {
-		"b959feaac0165325a80096e54f97507f": {
+		"v_besuchen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +23,7 @@
 				"besuchen"
 			]
 		},
-		"f3843a42788d5b7b92dcff7591f084c9": {
+		"v_empfehlen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +34,7 @@
 				"empfehlen"
 			]
 		},
-		"ca70536756ba5e57a42b3036824ffcb5": {
+		"v_entdecken": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"entdecken"
 			]
 		},
-		"f07e246ff1745200bbb41febc5517c02": {
+		"v_erklaeren": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,18 +56,18 @@
 				"erklären"
 			]
 		},
-		"cf6fa4f6450e5fb58f146dcbfa829e3c": {
+		"v_geniessen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"profiter"
+				"profiter de"
 			],
 			"de": [
 				"genießen"
 			]
 		},
-		"4d2c447ee92d58dda0061130b38e896e": {
+		"v_missverstehen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +78,7 @@
 				"missverstehen"
 			]
 		},
-		"31bb7bcd399257e7ba09ad4498f71605": {
+		"v_vergessen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +89,7 @@
 				"vergessen"
 			]
 		},
-		"3c68ef10e8cc5c27b03a737be349741b": {
+		"v_zerstoeren": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +100,29 @@
 				"zerstören"
 			]
 		},
-		"dbf844dc2b2459f592b66277b286b372": {
+		"v_messen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mesurer"
+			],
+			"de": [
+				"messen"
+			]
+		},
+		"v_zerbeissen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"déchirer (avec les dents)"
+			],
+			"de": [
+				"zerbeißen"
+			]
+		},
+		"ex_zoo": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +133,7 @@
 				"Wir besuchen morgen den Zoo."
 			]
 		},
-		"363c799e2c3859d39fce439da4ca3b3e": {
+		"ex_probleme": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +144,7 @@
 				"Ich erkläre das Problem."
 			]
 		},
-		"fefb3463bc8b593db0b07cfe6289bc32": {
+		"ex_chateau": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +155,7 @@
 				"Wir haben das Schloss entdeckt."
 			]
 		},
-		"cea3c2ee0f93562db850d9fa5622a519": {
+		"ex_table": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +166,7 @@
 				"Er misst den Tisch."
 			]
 		},
-		"5482d6acb58355faa806a6c28311f84a": {
+		"ex_tache": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +177,7 @@
 				"Er missversteht die Aufgabe."
 			]
 		},
-		"4ae06b46e2205a74a5a944e255a2818f": {
+		"ex_chaussure": {
 			"importance": {
 				"default": 0.5
 			},

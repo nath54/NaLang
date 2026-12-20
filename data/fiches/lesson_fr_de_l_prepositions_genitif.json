@@ -2,7 +2,7 @@
 	"schema": 2,
 	"id": "lesson_fr_de_l_prepositions_genitif",
 	"name": {
-		"fr": "Prépositions avec le génitif",
+		"fr": "Prépositions avec génitif",
 		"de": "Präpositionen mit Genitiv"
 	},
 	"langs": [
@@ -12,7 +12,73 @@
 	"lesson": "l_prepositions_genitif",
 	"curriculum": "fr_de",
 	"elements": {
-		"880b9df3966e5ab99ef0b723830f27a3": {
+		"angesichts": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en vue de"
+			],
+			"de": [
+				"angesichts"
+			]
+		},
+		"waehrend": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pendant"
+			],
+			"de": [
+				"während"
+			]
+		},
+		"trotz": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"malgré"
+			],
+			"de": [
+				"trotz"
+			]
+		},
+		"wegen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à cause de, en raison de"
+			],
+			"de": [
+				"wegen"
+			]
+		},
+		"innerhalb": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à l'intérieur de, dans"
+			],
+			"de": [
+				"innerhalb"
+			]
+		},
+		"ausserhalb": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"en dehors de, à l'extérieur de"
+			],
+			"de": [
+				"außerhalb"
+			]
+		},
+		"ex_realite": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +89,7 @@
 				"Angesichts der Tatsache"
 			]
 		},
-		"7777cbac37dd51059086d78874a71bc4": {
+		"ex_cours": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +100,7 @@
 				"Während des Unterrichts"
 			]
 		},
-		"c26a8ddc87115d1b95f4d9b885383a6a": {
+		"ex_pluie": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +111,7 @@
 				"Trotz des Regens"
 			]
 		},
-		"5ec103504e4c5ec6853624cd688d188a": {
+		"ex_accident": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +122,7 @@
 				"Wegen des Unfalls"
 			]
 		},
-		"6fe34f7792185ff18f3d8bc31d84cbf0": {
+		"ex_ville": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +133,7 @@
 				"Innerhalb der Stadt"
 			]
 		},
-		"ca961a44f67953fe9d3598a3b8374b24": {
+		"ex_batiment": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +144,7 @@
 				"Außerhalb des Gebäudes"
 			]
 		},
-		"336c3ca820b051ffb00feca56eb9e6cf": {
+		"ex_annee": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +155,7 @@
 				"Während des Jahres"
 			]
 		},
-		"446eb910f6ab5c2bac95599fe9f90a8e": {
+		"ex_temps": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +166,7 @@
 				"Wegen des Wetters"
 			]
 		},
-		"38244cba6583523ab928e546216156db": {
+		"ex_crise": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +177,7 @@
 				"Angesichts der Flüchtlingskrise"
 			]
 		},
-		"92c3886944aa55aa98b9dcba19f2dc30": {
+		"ex_semaine": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +188,7 @@
 				"Innerhalb einer Woche"
 			]
 		},
-		"be60e25655505c9f8cb79c8a075ffc9a": {
+		"ex_efforts": {
 			"importance": {
 				"default": 0.5
 			},

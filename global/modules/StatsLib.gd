@@ -275,7 +275,194 @@ static func build_stats(
 		dst,
 		filters
 	);
-	return StatsLib.aggregate_records(records, src, dst, built_context);
+	var stats: Dictionary = StatsLib.aggregate_records(
+		records,
+		src,
+		dst,
+		built_context
+	);
+	stats["lesson_stats"] = StatsLib.build_lesson_stats(src, dst, filters);
+	return stats;
+
+
+static func build_lesson_stats(
+	src: String,
+	dst: String,
+	filters: Dictionary = {}
+) -> Dictionary:
+	var curriculum: Dictionary = CurriculumLib.load_curriculum(src, dst);
+	var lessons: Array[Dictionary] = CurriculumLib.get_curriculum_lessons(curriculum);
+	var green: float = MasteryLib.get_green_threshold();
+	var lessons_total: int = lessons.size();
+	var lessons_attempted: int = 0;
+	var lessons_mastered: int = 0;
+	var lessons_in_progress: int = 0;
+	var lessons_not_started: int = 0;
+	var lesson_score_sum: float = 0.0;
+	var exercises_total: int = 0;
+	var exercises_attempted: int = 0;
+	var exercise_score_sum: float = 0.0;
+	var exercise_attempted_score_sum: float = 0.0;
+	var sheets_total: int = 0;
+	var sheets_practiced: int = 0;
+	var sheets_validated: int = 0;
+	#
+	for raw_lesson in lessons:
+		if typeof(raw_lesson) != TYPE_DICTIONARY:
+			continue;
+		var lesson: Dictionary = raw_lesson;
+		var lesson_id: String = str(lesson.get("id", ""));
+		var exercise_data: Dictionary = CurriculumLib.load_exercise_data(
+			lesson,
+			src,
+			dst
+		);
+		var subtopics: Array = [];
+		var raw_subtopics: Variant = exercise_data.get("subtopics", []);
+		if typeof(raw_subtopics) == TYPE_ARRAY:
+			subtopics = raw_subtopics;
+		var exercise_mastery: Dictionary = CourseProgress.get_lesson_mastery(
+			lesson_id,
+			src,
+			dst,
+			subtopics
+		);
+		var ex_total: int = int(exercise_mastery.get("total", 0));
+		var ex_attempted: int = int(exercise_mastery.get("attempted", 0));
+		exercises_total += ex_total;
+		exercises_attempted += ex_attempted;
+		exercise_score_sum += float(exercise_mastery.get("score", 0.0)) * float(ex_total);
+		if ex_attempted > 0:
+			exercise_attempted_score_sum += float(
+				exercise_mastery.get("average", 0.0)
+			) * float(ex_attempted);
+		var lesson_mastery: Dictionary = MasteryLib.get_curriculum_lesson_mastery(
+			lesson,
+			src,
+			dst
+		);
+		var lesson_score: float = float(lesson_mastery.get("score", 0.0));
+		lesson_score_sum += lesson_score;
+		if bool(lesson_mastery.get("has_data", false)):
+			lessons_attempted += 1;
+			if lesson_score >= green:
+				lessons_mastered += 1;
+			else:
+				lessons_in_progress += 1;
+		else:
+			lessons_not_started += 1;
+		var sheet_path: String = CurriculumLib.get_lesson_sheet_path(lesson);
+		if sheet_path.is_empty() or not FileAccess.file_exists(sheet_path):
+			continue;
+		var sheet_mastery: Dictionary = MasteryLib.get_sheet_mastery(
+			sheet_path,
+			src,
+			dst
+		);
+		if int(sheet_mastery.get("total", 0)) <= 0:
+			continue;
+		sheets_total += 1;
+		if bool(sheet_mastery.get("has_data", false)):
+			sheets_practiced += 1;
+		if float(sheet_mastery.get("coverage", 0.0)) >= 0.999:
+			sheets_validated += 1;
+	#
+	var lesson_mastery_average: float = 0.0;
+	if lessons_total > 0:
+		lesson_mastery_average = clampf(
+			lesson_score_sum / float(lessons_total),
+			0.0,
+			1.0
+		);
+	var exercise_mastery_average: float = 0.0;
+	if exercises_total > 0:
+		exercise_mastery_average = clampf(
+			exercise_score_sum / float(exercises_total),
+			0.0,
+			1.0
+		);
+	var exercise_attempted_average: float = 0.0;
+	if exercises_attempted > 0:
+		exercise_attempted_average = clampf(
+			exercise_attempted_score_sum / float(exercises_attempted),
+			0.0,
+			1.0
+		);
+	var exercise_coverage: float = 0.0;
+	if exercises_total > 0:
+		exercise_coverage = clampf(
+			float(exercises_attempted) / float(exercises_total),
+			0.0,
+			1.0
+		);
+	#
+	var records: Array[Dictionary] = CourseProgress.load_history_records(src, dst);
+	var period_days: int = int(filters.get("period_days", 0));
+	var cutoff: int = 0;
+	if period_days > 0:
+		cutoff = int(Time.get_unix_time_from_system()) - period_days * StatsLib.SECONDS_PER_DAY;
+	var answers: int = 0;
+	var perfect: int = 0;
+	var score_sum: float = 0.0;
+	var study_ms: int = 0;
+	var last_ts: int = 0;
+	var curve: Array[Dictionary] = [];
+	for raw_record in records:
+		if typeof(raw_record) != TYPE_DICTIONARY:
+			continue;
+		var record: Dictionary = raw_record;
+		var ts: int = int(record.get("ts", 0));
+		if cutoff > 0 and ts < cutoff:
+			continue;
+		var score: float = clampf(float(record.get("score", 0.0)), 0.0, 1.0);
+		var elapsed_ms: int = maxi(int(record.get("ms", 0)), 0);
+		answers += 1;
+		score_sum += score;
+		study_ms += elapsed_ms;
+		if score >= 0.999:
+			perfect += 1;
+		if ts > last_ts:
+			last_ts = ts;
+		var rate: float = clampf(score_sum / float(answers), 0.0, 1.0);
+		curve.append({
+			"ts": ts,
+			"answers": answers,
+			"mastered": 0,
+			"mastery": rate,
+			"success_rate": rate,
+		});
+	var exercise_success_rate: float = 0.0;
+	if answers > 0:
+		exercise_success_rate = clampf(score_sum / float(answers), 0.0, 1.0);
+	var exercise_average_ms: float = 0.0;
+	if answers > 0:
+		exercise_average_ms = float(study_ms) / float(answers);
+	var last_exercise_date: String = "";
+	if last_ts > 0:
+		last_exercise_date = Time.get_date_string_from_unix_time(last_ts);
+	return {
+		"lessons_total": lessons_total,
+		"lessons_attempted": lessons_attempted,
+		"lessons_mastered": lessons_mastered,
+		"lessons_in_progress": lessons_in_progress,
+		"lessons_not_started": lessons_not_started,
+		"lesson_mastery": lesson_mastery_average,
+		"sheets_total": sheets_total,
+		"sheets_practiced": sheets_practiced,
+		"sheets_validated": sheets_validated,
+		"exercises_total": exercises_total,
+		"exercises_attempted": exercises_attempted,
+		"exercise_mastery": exercise_mastery_average,
+		"exercise_attempted_average": exercise_attempted_average,
+		"exercise_coverage": exercise_coverage,
+		"exercise_answers": answers,
+		"exercise_perfect_answers": perfect,
+		"exercise_success_rate": exercise_success_rate,
+		"exercise_study_ms": study_ms,
+		"exercise_average_ms": exercise_average_ms,
+		"last_exercise_date": last_exercise_date,
+		"exercise_curve": curve,
+	};
 
 
 static func build_progression_curve(

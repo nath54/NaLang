@@ -12,7 +12,95 @@
 	"lesson": "l_adjectifs_accord",
 	"curriculum": "en_fr",
 	"elements": {
-		"11335dba281a5007b52c9ecc843ad05b": {
+		"petit_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"small (masculine singular)"
+			],
+			"fr": [
+				"petit"
+			]
+		},
+		"petite_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"small (feminine singular)"
+			],
+			"fr": [
+				"petite"
+			]
+		},
+		"petits_mp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"small (masculine plural)"
+			],
+			"fr": [
+				"petits"
+			]
+		},
+		"petites_fp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"small (feminine plural)"
+			],
+			"fr": [
+				"petites"
+			]
+		},
+		"grand_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"big (masculine singular)"
+			],
+			"fr": [
+				"grand"
+			]
+		},
+		"grande_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"big (feminine singular)"
+			],
+			"fr": [
+				"grande"
+			]
+		},
+		"grands_mp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"big (masculine plural)"
+			],
+			"fr": [
+				"grands"
+			]
+		},
+		"grandes_fp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"big (feminine plural)"
+			],
+			"fr": [
+				"grandes"
+			]
+		},
+		"small_boy": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +111,7 @@
 				"un petit garçon"
 			]
 		},
-		"34794e19c05d5a95a3ba9fe5c0dc94ef": {
+		"small_girl": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +122,7 @@
 				"une petite fille"
 			]
 		},
-		"7f2444e3b2fa5915adb3cb29d49daeca": {
+		"small_boys": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +133,7 @@
 				"des petits garçons"
 			]
 		},
-		"7fe6a2e0e72c581ebc9adb7fd8474669": {
+		"small_girls": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,205 +144,414 @@
 				"des petites filles"
 			]
 		},
-		"551f28594e2b5595bbf2f73128089fbb": {
+		"heureux_m": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"a useful book"
-			],
-			"fr": [
-				"un livre utile"
-			]
-		},
-		"ea8967dcae035063bb85de28a909c0d6": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"a useful table"
-			],
-			"fr": [
-				"une table utile"
-			]
-		},
-		"f1f00e99ae3a57c3ad1fe4e2d866de65": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"happy (m.)"
+				"happy (masculine singular)"
 			],
 			"fr": [
 				"heureux"
 			]
 		},
-		"f5d4764c7d0e5b729b62d1812dc192f8": {
+		"heureuse_f": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"happy (f.)"
+				"happy (feminine singular)"
 			],
 			"fr": [
 				"heureuse"
 			]
 		},
-		"d4166e928a5554e3bcbb236c3629e201": {
+		"heureux_mp": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"old (m.)"
+				"happy (masculine plural)"
+			],
+			"fr": [
+				"heureux"
+			]
+		},
+		"heureuses_fp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"happy (feminine plural)"
+			],
+			"fr": [
+				"heureuses"
+			]
+		},
+		"vieux_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"old (masculine singular)"
 			],
 			"fr": [
 				"vieux"
 			]
 		},
-		"5d328791456d5ec8a009d160e5852713": {
+		"vieille_f": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"old (f.)"
+				"old (feminine singular)"
 			],
 			"fr": [
 				"vieille"
 			]
 		},
-		"41bb1eb4185d5ccd91691b89d93d3726": {
+		"vieux_mp": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"active (m.)"
+				"old (masculine plural)"
+			],
+			"fr": [
+				"vieux"
+			]
+		},
+		"vieilles_fp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"old (feminine plural)"
+			],
+			"fr": [
+				"vieilles"
+			]
+		},
+		"actif_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"active (masculine singular)"
 			],
 			"fr": [
 				"actif"
 			]
 		},
-		"84ba2cfe6b8855e88f1b42d40922d3c7": {
+		"active_f": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"active (f.)"
+				"active (feminine singular)"
 			],
 			"fr": [
 				"active"
 			]
 		},
-		"5556e1fa449558cdaf0edddaa481412e": {
+		"actifs_mp": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"expensive (m.)"
+				"active (masculine plural)"
+			],
+			"fr": [
+				"actifs"
+			]
+		},
+		"actives_fp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"active (feminine plural)"
+			],
+			"fr": [
+				"actives"
+			]
+		},
+		"cher_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"expensive (masculine singular)"
 			],
 			"fr": [
 				"cher"
 			]
 		},
-		"95f48e2b97ec56ea9128902ae011c352": {
+		"chere_f": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"expensive (f.)"
+				"expensive (feminine singular)"
 			],
 			"fr": [
 				"chère"
 			]
 		},
-		"42b7c41e0c545d7a87b29db698cc8fb7": {
+		"chers_mp": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"first (m.)"
+				"expensive (masculine plural)"
+			],
+			"fr": [
+				"chers"
+			]
+		},
+		"cheres_fp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"expensive (feminine plural)"
+			],
+			"fr": [
+				"chères"
+			]
+		},
+		"premier_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"first (masculine singular)"
 			],
 			"fr": [
 				"premier"
 			]
 		},
-		"3e1e7472c5cc541da9ea5cecf2553290": {
+		"premiere_f": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"first (f.)"
+				"first (feminine singular)"
 			],
 			"fr": [
 				"première"
 			]
 		},
-		"a93ce63d90375a52b6cefe1651a1e251": {
+		"premiers_mp": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"beautiful (m.)"
+				"first (masculine plural)"
+			],
+			"fr": [
+				"premiers"
+			]
+		},
+		"premieres_fp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"first (feminine plural)"
+			],
+			"fr": [
+				"premières"
+			]
+		},
+		"beau_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"beautiful (masculine singular)"
 			],
 			"fr": [
 				"beau"
 			]
 		},
-		"fe67a2d2e990543d9ebadcdfcc6c5e78": {
+		"belle_f": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"beautiful (f.)"
+				"beautiful (feminine singular)"
 			],
 			"fr": [
 				"belle"
 			]
 		},
-		"b365e6e9cc005296950ee4a8765f3295": {
+		"beaux_mp": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"new (m.)"
+				"beautiful (masculine plural)"
+			],
+			"fr": [
+				"beaux"
+			]
+		},
+		"belles_fp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"beautiful (feminine plural)"
+			],
+			"fr": [
+				"belles"
+			]
+		},
+		"nouveau_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"new (masculine singular)"
 			],
 			"fr": [
 				"nouveau"
 			]
 		},
-		"3a69aa76919653be9c920de415253715": {
+		"nouvelle_f": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"new (f.)"
+				"new (feminine singular)"
 			],
 			"fr": [
 				"nouvelle"
 			]
 		},
-		"f7f58ba934295fc79877820ebf4f6e97": {
+		"nouveaux_mp": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"white (m.)"
+				"new (masculine plural)"
+			],
+			"fr": [
+				"nouveaux"
+			]
+		},
+		"nouvelles_fp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"new (feminine plural)"
+			],
+			"fr": [
+				"nouvelles"
+			]
+		},
+		"blanc_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"white (masculine singular)"
 			],
 			"fr": [
 				"blanc"
 			]
 		},
-		"be7d9611a2df5387806f71c29b976ec1": {
+		"blanche_f": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"white (f.)"
+				"white (feminine singular)"
 			],
 			"fr": [
 				"blanche"
 			]
 		},
-		"e59cc99a09b259b3b0ebe66f8bdba18b": {
+		"blancs_mp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"white (masculine plural)"
+			],
+			"fr": [
+				"blancs"
+			]
+		},
+		"blanches_fp": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"white (feminine plural)"
+			],
+			"fr": [
+				"blanches"
+			]
+		},
+		"bel_homme": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a handsome man (before vowel/silent h)"
+			],
+			"fr": [
+				"un bel homme"
+			]
+		},
+		"nouvel_ami": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a new friend (before vowel/silent h)"
+			],
+			"fr": [
+				"un nouvel ami"
+			]
+		},
+		"she_happy": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is happy."
+			],
+			"fr": [
+				"Elle est heureuse."
+			]
+		},
+		"they_happy": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They are happy."
+			],
+			"fr": [
+				"Ils sont heureux."
+			]
+		},
+		"girls_intelligent": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The girls are intelligent."
+			],
+			"fr": [
+				"Les filles sont intelligentes."
+			]
+		},
+		"red_car": {
 			"importance": {
 				"default": 0.5
 			},
@@ -265,7 +562,7 @@
 				"une voiture rouge"
 			]
 		},
-		"97ae24c5a5825acf8b7189a00f601b0f": {
+		"red_cars": {
 			"importance": {
 				"default": 0.5
 			},
@@ -276,7 +573,7 @@
 				"des voitures rouges"
 			]
 		},
-		"04f11754e6e9559da6d3cd32bb160b38": {
+		"blue_shirt": {
 			"importance": {
 				"default": 0.5
 			},
@@ -287,7 +584,7 @@
 				"une chemise bleue"
 			]
 		},
-		"a945ebb9f9155060a7ce2bf40b96785e": {
+		"brown_eyes": {
 			"importance": {
 				"default": 0.5
 			},
@@ -298,7 +595,7 @@
 				"des yeux marron"
 			]
 		},
-		"7ac9a1b1631d55d4bc6740a65559999e": {
+		"orange_dresses": {
 			"importance": {
 				"default": 0.5
 			},

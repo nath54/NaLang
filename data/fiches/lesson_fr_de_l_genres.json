@@ -12,7 +12,73 @@
 	"lesson": "l_genres",
 	"curriculum": "fr_de",
 	"elements": {
-		"fe809013b2e6590f9e66971fd18cb210": {
+		"art_def_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini masculin"
+			],
+			"de": [
+				"der"
+			]
+		},
+		"art_def_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini féminin"
+			],
+			"de": [
+				"die"
+			]
+		},
+		"art_def_n": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini neutre"
+			],
+			"de": [
+				"das"
+			]
+		},
+		"art_indef_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini masculin"
+			],
+			"de": [
+				"ein"
+			]
+		},
+		"art_indef_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini féminin"
+			],
+			"de": [
+				"eine"
+			]
+		},
+		"art_indef_n": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini neutre"
+			],
+			"de": [
+				"ein"
+			]
+		},
+		"n_mann": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +89,7 @@
 				"der Mann"
 			]
 		},
-		"a1566568611b5800801aabc055e54010": {
+		"n_frau": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +100,7 @@
 				"die Frau"
 			]
 		},
-		"c5aa19fec7ff559fb4e2186315cbd7f3": {
+		"n_kind": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +111,7 @@
 				"das Kind"
 			]
 		},
-		"d42c90bd5b5f5e6e9986d2c66713bb45": {
+		"n_vater": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +122,7 @@
 				"der Vater"
 			]
 		},
-		"8ed04bdbeafb56e0aa6430da0f9abdd3": {
+		"n_mutter": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,29 +133,95 @@
 				"die Mutter"
 			]
 		},
-		"ad837a976efc522ab27fec134ba5f798": {
+		"n_montag": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"le frère"
+				"le lundi"
 			],
 			"de": [
-				"der Bruder"
+				"der Montag"
 			]
 		},
-		"8210ed24c0eb5f199338a5ac89f8ca65": {
+		"n_januar": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"la sœur"
+				"janvier"
 			],
 			"de": [
-				"die Schwester"
+				"der Januar"
 			]
 		},
-		"fc4d827b568a594a8edf438bccbc787f": {
+		"n_sommer": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'été"
+			],
+			"de": [
+				"der Sommer"
+			]
+		},
+		"n_eins": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le un"
+			],
+			"de": [
+				"die Eins"
+			]
+		},
+		"n_baby": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le bébé"
+			],
+			"de": [
+				"das Baby"
+			]
+		},
+		"n_kaetzchen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le chaton"
+			],
+			"de": [
+				"das Kätzchen"
+			]
+		},
+		"n_essen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le repas"
+			],
+			"de": [
+				"das Essen"
+			]
+		},
+		"n_maedchen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la fille"
+			],
+			"de": [
+				"das Mädchen"
+			]
+		},
+		"n_hund": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,40 +232,18 @@
 				"der Hund"
 			]
 		},
-		"881bf2d81c3c52eab1bbbf8a2169b54f": {
+		"n_auto": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"le chat"
+				"la voiture"
 			],
 			"de": [
-				"die Katze"
+				"das Auto"
 			]
 		},
-		"6778f772e490577d9c0ca1c7bfa61c95": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"la maison"
-			],
-			"de": [
-				"das Haus"
-			]
-		},
-		"00d9cf560d065836869ef5bd6f7ee80e": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"le livre"
-			],
-			"de": [
-				"das Buch"
-			]
-		},
-		"c8d2b3dc7e735b0a8f500160a8761c9a": {
+		"n_schule": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,37 +254,15 @@
 				"die Schule"
 			]
 		},
-		"09a23ad2616d53eeb2125d589021afd9": {
+		"v_essen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"la table"
+				"manger"
 			],
 			"de": [
-				"der Tisch"
-			]
-		},
-		"d96ff66231655de7bf2513cab5f5f632": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"la fenêtre"
-			],
-			"de": [
-				"das Fenster"
-			]
-		},
-		"f4cc2863bbb95a4cbadb53da17a3b285": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"la porte"
-			],
-			"de": [
-				"die Tür"
+				"essen"
 			]
 		}
 	}

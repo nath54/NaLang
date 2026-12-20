@@ -12,238 +12,260 @@
 	"lesson": "l_pronoms_y_en",
 	"curriculum": "en_fr",
 	"elements": {
-		"0cd71b203ef45d9a80f053ee6652e5ef": {
+		"y_paris": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"there"
+				"I am going there."
 			],
 			"fr": [
-				"y"
+				"J'y vais."
 			]
 		},
-		"3eba2d6c48075c838e3b643bccb69a99": {
+		"y_travail": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"of it / some"
+				"He thinks about it."
 			],
 			"fr": [
-				"en"
+				"Il y pense."
 			]
 		},
-		"39e42ced78b9515db0af7a05550dd86a": {
+		"y_question": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am going there"
+				"She answers it."
 			],
 			"fr": [
-				"J'y vais"
+				"Elle y répond."
 			]
 		},
-		"4881ef7b3af8586b98594e43efbd6010": {
+		"y_ilya": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am thinking about it"
+				"there is / there are"
 			],
 			"fr": [
-				"J'y pense"
+				"il y a"
 			]
 		},
-		"f30108791e54553589b2abb9f26dabd6": {
+		"y_aller": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He answers it"
+				"to go there"
 			],
 			"fr": [
-				"Il y répond"
+				"aller y"
 			]
 		},
-		"a2db95404af35db388c0a1a5c4d06cc7": {
+		"y_penser": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"We are going there"
+				"to think about it"
 			],
 			"fr": [
-				"Nous y allons"
+				"y penser"
 			]
 		},
-		"e4915102ec9657888aa0f074d0edf9f9": {
+		"y_repondre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I want some"
+				"to answer it"
 			],
 			"fr": [
-				"J'en veux"
+				"y répondre"
 			]
 		},
-		"8986102513175b1fa06441d341f53030": {
+		"y_habituer": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have two of them"
+				"to get used to it"
 			],
 			"fr": [
-				"J'en ai deux"
+				"s'y habituer"
 			]
 		},
-		"fd31e1a40a4957cd9e70e492bb46e244": {
+		"ex_probleme": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She talks about it"
+				"There is a problem."
 			],
 			"fr": [
-				"Elle en parle"
+				"Il y a un problème."
 			]
 		},
-		"f38610c1c20c5f3489335f7736cbf80b": {
+		"ex_habitue": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have some"
+				"I am used to it."
 			],
 			"fr": [
-				"J'en ai"
+				"J'y suis habitué."
 			]
 		},
-		"da53691dbd4a5de5bc1fd20ae50ddc7f": {
+		"en_cafe": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am not thinking about it"
+				"I want some."
 			],
 			"fr": [
-				"Je n'y pense pas"
+				"J'en veux."
 			]
 		},
-		"7ae11c4020205488acda6d4b02d15001": {
+		"en_voyage": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am going to go there"
+				"She talks about it."
 			],
 			"fr": [
-				"Je vais y aller"
+				"Elle en parle."
 			]
 		},
-		"8846d4d37c6a5a2a8768b910e577c3f3": {
+		"en_livres": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have already eaten some"
+				"I have some."
 			],
 			"fr": [
-				"J'en ai déjà mangé"
+				"J'en ai."
 			]
 		},
-		"4c0099e36df25dc38b2ca61c96136878": {
+		"en_deux": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am not going there"
+				"I have two of them."
 			],
 			"fr": [
-				"Je n'y vais pas"
+				"J'en ai deux."
 			]
 		},
-		"2d996dd69482501eac3758ef0218a0b1": {
+		"en_trois": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Do you have books? Yes, I have some"
+				"He wants three of them."
 			],
 			"fr": [
-				"Tu as des livres ? Oui, j'en ai."
+				"Il en veut trois."
 			]
 		},
-		"47597401611d5368bd3f57700adf2ccd": {
+		"en_beaucoup": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am going to Paris. I am going there"
+				"I have a lot of it."
 			],
 			"fr": [
-				"Je vais à Paris. J'y vais."
+				"J'en ai beaucoup."
 			]
 		},
-		"628f80251c6153bf85b6ea626e29280d": {
+		"place_pense": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I want some coffee. I want some"
+				"I am not thinking about it."
 			],
 			"fr": [
-				"Je veux du café. J'en veux."
+				"Je n'y pense pas."
 			]
 		},
-		"1d23d5308c605babb0eccbecc8bbe7b6": {
+		"place_ai": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have two brothers. I have two of them"
+				"I don't have any."
 			],
 			"fr": [
-				"J'ai deux frères. J'en ai deux."
+				"Je n'en ai pas."
 			]
 		},
-		"bdc46ea114655f3281eba8ca90da931d": {
+		"pc_alle": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He is thinking about it"
+				"I went there."
 			],
 			"fr": [
-				"Il y pense"
+				"J'y suis allé."
 			]
 		},
-		"9ab9b9b05ed754f198e2174815961ef5": {
+		"pc_mange": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"We talk about it"
+				"I ate some."
 			],
 			"fr": [
-				"Nous en parlons"
+				"J'en ai mangé."
 			]
 		},
-		"f0275b52e94a5925b4ee0aeba32cb634": {
+		"pc_pas_mange": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"There is / there are"
+				"I did not eat any."
 			],
 			"fr": [
-				"Il y a"
+				"Je n'en ai pas mangé."
 			]
 		},
-		"62796e01243a50a18fd3ebc607c9bc1a": {
+		"inf_aller": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am going to go there."
+			],
+			"fr": [
+				"Je vais y aller."
+			]
+		},
+		"inf_acheter": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am going to buy some."
+			],
+			"fr": [
+				"Je vais en acheter."
+			]
+		},
+		"imp_vas_y": {
 			"importance": {
 				"default": 0.5
 			},
@@ -254,7 +276,18 @@
 				"Vas-y !"
 			]
 		},
-		"6a06d346c17c590ea8636dab91383fad": {
+		"imp_donnes_en": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Give some!"
+			],
+			"fr": [
+				"Donnes-en !"
+			]
+		},
+		"imp_ny_va_pas": {
 			"importance": {
 				"default": 0.5
 			},
@@ -265,180 +298,15 @@
 				"N'y va pas !"
 			]
 		},
-		"c6ff499d977450da90001dafff0eb613": {
+		"imp_nen_donne_pas": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Give me some!"
+				"Don't give any!"
 			],
 			"fr": [
-				"Donnes-en !"
-			]
-		},
-		"5c0e9a105f11531a82404e2427aec792": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Don't give me any!"
-			],
-			"fr": [
-				"Ne m'en donne pas !"
-			]
-		},
-		"fcb48fe9ca4b579da3f4cf70aa62bd1a": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am coming from Paris"
-			],
-			"fr": [
-				"Je viens de Paris. J'en viens."
-			]
-		},
-		"7939a73cf2aa520b9835a4440aa3f942": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am coming from there"
-			],
-			"fr": [
-				"J'en viens"
-			]
-		},
-		"1ea1ae9a60bd5f7eac645971ad87d2e7": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am going to the market"
-			],
-			"fr": [
-				"Je vais au marché. J'y vais."
-			]
-		},
-		"965cdc39c2f357fdb4e7f6e0b55e2a14": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I have some bread"
-			],
-			"fr": [
-				"J'ai du pain. J'en ai."
-			]
-		},
-		"3fa7467e12b955e4ab941f02f762f3fb": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I don't have any bread"
-			],
-			"fr": [
-				"Je n'ai pas de pain. Je n'en ai pas."
-			]
-		},
-		"e56f6ff742f95389aca2fe046e4d3d47": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I have enough"
-			],
-			"fr": [
-				"J'en ai assez"
-			]
-		},
-		"5c96b1112d8959b7833ef56240ea18c4": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I want more"
-			],
-			"fr": [
-				"J'en veux plus"
-			]
-		},
-		"171fa4e4227f5de399d2fb09a9a22eef": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am sure of it"
-			],
-			"fr": [
-				"J'en suis sûr"
-			]
-		},
-		"7657ac8c96885a1e8377c8349b5c0306": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am used to it"
-			],
-			"fr": [
-				"J'y suis habitué"
-			]
-		},
-		"d73a1970bb85544c9b8dc527fd19fbe1": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am going to buy some"
-			],
-			"fr": [
-				"Je vais en acheter"
-			]
-		},
-		"40c939c4b7fc509ea5af569e828f3489": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I ate some"
-			],
-			"fr": [
-				"J'en ai mangé"
-			]
-		},
-		"c15e1afb7a395c35949929615de87346": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I went there"
-			],
-			"fr": [
-				"J'y suis allé"
-			]
-		},
-		"32d4af9ac67757ffa28339d5932bc72b": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I did not eat any"
-			],
-			"fr": [
-				"Je n'en ai pas mangé"
-			]
-		},
-		"382135402e4e5b16a27bfa8c4b95b3f7": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I don't have any"
-			],
-			"fr": [
-				"Je n'en ai pas"
+				"N'en donne pas !"
 			]
 		}
 	}

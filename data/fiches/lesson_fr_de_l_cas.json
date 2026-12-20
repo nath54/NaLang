@@ -12,213 +12,312 @@
 	"lesson": "l_cas",
 	"curriculum": "fr_de",
 	"elements": {
-		"1a1701f595d05c6fbb8085feedbcce5c": {
+		"def_m_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"l'homme (sujet)"
+				"article défini masculin (nominatif)"
 			],
 			"de": [
-				"der Mann"
+				"der"
 			]
 		},
-		"063004b67391511ba6ff8d49d7544b39": {
+		"def_m_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"l'homme (objet direct)"
+				"article défini masculin (accusatif)"
 			],
 			"de": [
-				"den Mann"
+				"den"
 			]
 		},
-		"b7c5baa567425d0cb9dafbf4cb086d03": {
+		"def_m_dat": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"à l'homme"
+				"article défini masculin (datif)"
 			],
 			"de": [
-				"dem Mann"
+				"dem"
 			]
 		},
-		"5ea924beb497523ab1ab2ce7fdd51516": {
+		"def_m_gen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"de l'homme"
+				"article défini masculin (génitif)"
 			],
 			"de": [
-				"des Mannes"
+				"des"
 			]
 		},
-		"f369ccc5ff2458589bd17044ec37067f": {
+		"def_f_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"la femme"
+				"article défini féminin (nominatif)"
 			],
 			"de": [
-				"Die Frau"
+				"die"
 			]
 		},
-		"9258f30eefbb57cdba43fa314bedf1ee": {
+		"def_f_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"l'enfant"
+				"article défini féminin (accusatif)"
 			],
 			"de": [
-				"Das Kind"
+				"die"
 			]
 		},
-		"dafeab9aabbc534295fd0186eb846090": {
+		"def_f_dat": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"les livres"
+				"article défini féminin (datif)"
 			],
 			"de": [
-				"Die Bücher"
+				"der"
 			]
 		},
-		"06173f7fbb375cf194fb8351b52d5e20": {
+		"def_f_gen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"à la femme (datif)"
+				"article défini féminin (génitif)"
 			],
 			"de": [
-				"Der Frau"
+				"der"
 			]
 		},
-		"8453d2b41c23500daac1ee641b61fda2": {
+		"def_n_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"à l'enfant"
+				"article défini neutre (nominatif)"
 			],
 			"de": [
-				"Dem Kind"
+				"das"
 			]
 		},
-		"8118c08dbafa50e6acbad6f1efe95242": {
+		"def_n_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"aux livres"
+				"article défini neutre (accusatif)"
 			],
 			"de": [
-				"Den Büchern"
+				"das"
 			]
 		},
-		"7bcc8970400058c8bb6288e6607b1e54": {
+		"def_n_dat": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"de la femme (génitif)"
+				"article défini neutre (datif)"
 			],
 			"de": [
-				"Der Frau"
+				"dem"
 			]
 		},
-		"f493361203b958b9a01210138c597f26": {
+		"def_n_gen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"de l'enfant"
+				"article défini neutre (génitif)"
 			],
 			"de": [
-				"Des Kindes"
+				"des"
 			]
 		},
-		"c5792de57eee5f3b80d6493ffb30ff44": {
+		"def_pl_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"des livres"
+				"article défini pluriel (nominatif)"
 			],
 			"de": [
-				"Der Bücher"
+				"die"
 			]
 		},
-		"29013fc767535f97a9366fc5a749325f": {
+		"def_pl_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"L'homme mange"
+				"article défini pluriel (accusatif)"
 			],
 			"de": [
-				"Der Mann isst"
+				"die"
 			]
 		},
-		"5bcc6fc085705c4ea18844e0105a2d2d": {
+		"def_pl_dat": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je vois l'homme"
+				"article défini pluriel (datif)"
 			],
 			"de": [
-				"Ich sehe den Mann"
+				"den"
 			]
 		},
-		"f1ab253f7ece5cba97f4ce396e9305f6": {
+		"def_pl_gen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je donne un livre à l'homme"
+				"article défini pluriel (génitif)"
 			],
 			"de": [
-				"Ich gebe dem Mann ein Buch"
+				"der"
 			]
 		},
-		"1d40239b10895e98bedc22a311f521a3": {
+		"ind_m_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Le livre de l'homme"
+				"article indéfini masculin (nominatif)"
 			],
 			"de": [
-				"Das Buch des Mannes"
+				"ein"
 			]
 		},
-		"10d6f089565b5913885455c43befabeb": {
+		"ind_m_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je suis chez l'ami"
+				"article indéfini masculin (accusatif)"
 			],
 			"de": [
-				"Ich bin bei dem Freund"
+				"einen"
 			]
 		},
-		"bf14311d4d175ad49b1bf08037b01d9d": {
+		"ind_m_dat": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Le cadeau est pour la mère"
+				"article indéfini masculin (datif)"
 			],
 			"de": [
-				"Das Geschenk ist für die Mutter"
+				"einem"
+			]
+		},
+		"ind_m_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini masculin (génitif)"
+			],
+			"de": [
+				"eines"
+			]
+		},
+		"ind_f_nom": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini féminin (nominatif)"
+			],
+			"de": [
+				"eine"
+			]
+		},
+		"ind_f_acc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini féminin (accusatif)"
+			],
+			"de": [
+				"eine"
+			]
+		},
+		"ind_f_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini féminin (datif)"
+			],
+			"de": [
+				"einer"
+			]
+		},
+		"ind_f_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini féminin (génitif)"
+			],
+			"de": [
+				"einer"
+			]
+		},
+		"ind_n_nom": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini neutre (nominatif)"
+			],
+			"de": [
+				"ein"
+			]
+		},
+		"ind_n_acc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini neutre (accusatif)"
+			],
+			"de": [
+				"ein"
+			]
+		},
+		"ind_n_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini neutre (datif)"
+			],
+			"de": [
+				"einem"
+			]
+		},
+		"ind_n_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini neutre (génitif)"
+			],
+			"de": [
+				"eines"
 			]
 		}
 	}

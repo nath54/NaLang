@@ -12,455 +12,268 @@
 	"lesson": "l_negation_avancee",
 	"curriculum": "en_fr",
 	"elements": {
-		"dec536abf48f59ebaac5c06bc48ead4d": {
+		"que_freres": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"only"
+				"I only have two brothers."
 			],
 			"fr": [
-				"ne...que"
+				"Je n'ai que deux frères."
 			]
 		},
-		"0973aedf3553588cb5e5b67aa25143d2": {
+		"que_francais": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"neither...nor"
+				"I only speak French."
 			],
 			"fr": [
-				"ne...ni...ni"
+				"Je ne parle que français."
 			]
 		},
-		"c9842d452ba6546bbb32f87389a39988": {
+		"que_eau": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"not"
+				"He only drinks water."
 			],
 			"fr": [
-				"ne...pas"
+				"Il ne boit que de l'eau."
 			]
 		},
-		"908533f7ef2b529a944480b4773cfa32": {
+		"que_matin": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"never"
+				"She only works in the morning."
 			],
 			"fr": [
-				"ne...jamais"
+				"Elle ne travaille que le matin."
 			]
 		},
-		"d21ac7c6737f5edc8dffb2cdfd28ae15": {
+		"que_question": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"no longer"
+				"I only have one question."
 			],
 			"fr": [
-				"ne...plus"
+				"Je n'ai qu'une question."
 			]
 		},
-		"d3359309208358de989b318b0fc2f4d8": {
+		"que_cinq_heures": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"nothing"
+				"It is only five o'clock."
 			],
 			"fr": [
-				"ne...rien"
+				"Il n'est que cinq heures."
 			]
 		},
-		"bcadac6637d559b5ab623f797e1ab21f": {
+		"ni_cafe": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"nobody"
+				"I like neither coffee nor tea."
 			],
 			"fr": [
-				"ne...personne"
+				"Je n'aime ni le café ni le thé."
 			]
 		},
-		"da017213462f5f60abd6bfce240bb855": {
+		"ni_fume": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"not any"
+				"He neither smokes nor drinks."
 			],
 			"fr": [
-				"ne...aucun"
+				"Il ne fume ni ne boit."
 			]
 		},
-		"c5ea2850993f5feb823a3839af719b49": {
+		"ni_frere": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"not much"
+				"She has neither brother nor sister."
 			],
 			"fr": [
-				"ne...guère"
+				"Elle n'a ni frère ni sœur."
 			]
 		},
-		"40a2d7077929535e95d4baf007f56824": {
+		"ni_venus": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"not at all"
+				"Neither he nor she came."
+			],
+			"fr": [
+				"Ni lui ni elle ne sont venus."
+			]
+		},
+		"pc_mange": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have not eaten."
+			],
+			"fr": [
+				"Je n'ai pas mangé."
+			]
+		},
+		"pc_alle": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I did not go."
+			],
+			"fr": [
+				"Je ne suis pas allé."
+			]
+		},
+		"pc_fini": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She has not finished."
+			],
+			"fr": [
+				"Elle n'a pas fini."
+			]
+		},
+		"de_pain": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I don't have any bread."
+			],
+			"fr": [
+				"Je n'ai pas de pain."
+			]
+		},
+		"de_amis": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I don't have any friends here."
+			],
+			"fr": [
+				"Je n'ai pas d'amis ici."
+			]
+		},
+		"de_probleme": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"There is no problem."
+			],
+			"fr": [
+				"Il n'y a pas de problème."
+			]
+		},
+		"positive_pain": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have some bread. (positive)"
+			],
+			"fr": [
+				"J'ai du pain."
+			]
+		},
+		"positive_amis": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have friends. (positive)"
+			],
+			"fr": [
+				"J'ai des amis."
+			]
+		},
+		"lit_point": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"not at all (literary)"
 			],
 			"fr": [
 				"ne...point"
 			]
 		},
-		"3b73a61483695df8a186e5105599feaf": {
+		"lit_guere": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I only have two brothers"
+				"hardly / not much"
 			],
 			"fr": [
-				"Je n'ai que deux frères"
+				"ne...guère"
 			]
 		},
-		"cc939362e0995bb5a4646bdc20b72ce7": {
+		"lit_aucun": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I only speak French"
+				"no / not any"
 			],
 			"fr": [
-				"Je ne parle que français"
+				"ne...aucun"
 			]
 		},
-		"e5c35b8e75b35ca8a0d39f3eb7e5b822": {
+		"ex_point": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He only drinks water"
+				"I do not understand at all."
 			],
 			"fr": [
-				"Il ne boit que de l'eau"
+				"Je ne comprends point."
 			]
 		},
-		"83d219a25c6454a6827d473b41c4d796": {
+		"ex_guere": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She only works in the morning"
+				"He hardly speaks French."
 			],
 			"fr": [
-				"Elle ne travaille que le matin"
+				"Il ne parle guère français."
 			]
 		},
-		"1495489e99655cafb693d2fcde0b73b5": {
+		"ex_aucune": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I like neither coffee nor tea"
+				"I have no idea."
 			],
 			"fr": [
-				"Je n'aime ni le café ni le thé"
-			]
-		},
-		"fb2c7959fbe15bd8ab62b41cd8856f30": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"He neither smokes nor drinks"
-			],
-			"fr": [
-				"Il ne fume ni ne boit"
-			]
-		},
-		"e89ca93dca135d3b976df9e6881b81b3": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"She has neither brother nor sister"
-			],
-			"fr": [
-				"Elle n'a ni frère ni sœur"
-			]
-		},
-		"fb621f419d58523fab53b7ed1dee4bd4": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I have not eaten"
-			],
-			"fr": [
-				"Je n'ai pas mangé"
-			]
-		},
-		"a154063af32f5671836811f28945b293": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I did not go"
-			],
-			"fr": [
-				"Je ne suis pas allé"
-			]
-		},
-		"aa36326639105fc79352412fc154effd": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I don't have any bread"
-			],
-			"fr": [
-				"Je n'ai pas de pain"
-			]
-		},
-		"0e8faca1d9b35700ac502aad9a7df0f8": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I don't have any friends"
-			],
-			"fr": [
-				"Je n'ai pas d'amis"
-			]
-		},
-		"292370e28ecf5a5b8d5a261e5de30da4": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I have no money"
-			],
-			"fr": [
-				"Je n'ai pas d'argent"
-			]
-		},
-		"fdd446ba339050c18952443db09df7e7": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"There is no bread"
-			],
-			"fr": [
-				"Il n'y a pas de pain"
-			]
-		},
-		"d6aa8bf1138c530da946dd6d55160ed8": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I only want water"
-			],
-			"fr": [
-				"Je ne veux que de l'eau"
-			]
-		},
-		"3f710ce233ab53438bbf7b252b69ed6e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"He only arrived yesterday"
-			],
-			"fr": [
-				"Il n'est arrivé qu'hier"
-			]
-		},
-		"1c4cfb94d7a857acb68a6d69c210aa9b": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I neither know nor understand"
-			],
-			"fr": [
-				"Je ne sais ni ne comprends"
-			]
-		},
-		"3715ce9199215602ae3538dc6c5096dc": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Neither he nor she came"
-			],
-			"fr": [
-				"Ni lui ni elle ne sont venus"
-			]
-		},
-		"9cc54f85677a5a1eaec259b801b45e21": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I have never been to Paris"
-			],
-			"fr": [
-				"Je ne suis jamais allé à Paris"
-			]
-		},
-		"306d626a276d5810b4e1260a9ce5740c": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"She no longer works here"
-			],
-			"fr": [
-				"Elle ne travaille plus ici"
-			]
-		},
-		"be72817d40f451e2ad35bb14cfa43402": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I see nothing"
-			],
-			"fr": [
-				"Je ne vois rien"
-			]
-		},
-		"f96291d95d3b57a286c6a19d59f37483": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Nobody came"
-			],
-			"fr": [
-				"Personne n'est venu"
-			]
-		},
-		"555b106fae925248aeed284d57d63ded": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I don't know anyone"
-			],
-			"fr": [
-				"Je ne connais personne"
-			]
-		},
-		"20d15d0c3e3852f5b7113f582df6f44b": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I have no idea"
-			],
-			"fr": [
-				"Je n'ai aucune idée"
-			]
-		},
-		"19a3dd8d1aa3573299df14a95fccdd8f": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"He hardly speaks French"
-			],
-			"fr": [
-				"Il ne parle guère français"
-			]
-		},
-		"3d564daf6b5c5ed482bcbe0a1a6aebd9": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I don't understand at all"
-			],
-			"fr": [
-				"Je ne comprends point"
-			]
-		},
-		"64ba422e06da51628e99ce3d50e6bbc9": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I only have one question"
-			],
-			"fr": [
-				"Je n'ai qu'une question"
-			]
-		},
-		"5d39c8842d6257768caa99d1d8bec5f5": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"It is only five o'clock"
-			],
-			"fr": [
-				"Il n'est que cinq heures"
-			]
-		},
-		"d968ee2b50905b20b455743a62214ad3": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I only ate an apple"
-			],
-			"fr": [
-				"Je n'ai mangé qu'une pomme"
-			]
-		},
-		"cd13d32dea0153bfb2d0c04e5942e660": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I didn't buy anything"
-			],
-			"fr": [
-				"Je n'ai rien acheté"
-			]
-		},
-		"36c333839a0a582090c9e9ddd54435f7": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I didn't see anyone"
-			],
-			"fr": [
-				"Je n'ai vu personne"
-			]
-		},
-		"19b81efcffb65cf69d5fd5555a864822": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I no longer have time"
-			],
-			"fr": [
-				"Je n'ai plus de temps"
+				"Je n'ai aucune idée."
 			]
 		}
 	}

@@ -12,40 +12,40 @@
 	"lesson": "l_present",
 	"curriculum": "fr_de",
 	"elements": {
-		"1b6d6adc616850e3a3a2bfbe80c452c3": {
+		"inf_lernen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"je vais"
-			],
-			"de": [
-				"ich gehe"
-			]
-		},
-		"6fce4f72f5f356448f17b094c75595ab": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"il fait"
-			],
-			"de": [
-				"er macht"
-			]
-		},
-		"b9b341f269eb52b390a7b931f649b0c8": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Apprendre"
+				"apprendre"
 			],
 			"de": [
 				"lernen"
 			]
 		},
-		"4719c2315fb7501a8691edd2b13167b3": {
+		"inf_essen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"manger"
+			],
+			"de": [
+				"essen"
+			]
+		},
+		"inf_koennen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pouvoir"
+			],
+			"de": [
+				"können"
+			]
+		},
+		"lernen_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,7 @@
 				"ich lerne"
 			]
 		},
-		"4ab39fe56c9858cba9a61dddac96f83f": {
+		"lernen_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,18 +67,18 @@
 				"du lernst"
 			]
 		},
-		"b8cf9ac880585d9c90e821f6f370cc31": {
+		"lernen_er": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il/elle apprend"
+				"il / elle apprend"
 			],
 			"de": [
-				"er/sie/es lernt"
+				"er / sie / es lernt"
 			]
 		},
-		"64cd32c331e151d1802972616a5e2a4c": {
+		"lernen_wir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +89,7 @@
 				"wir lernen"
 			]
 		},
-		"9d83a395543358408557e33f2cfd0613": {
+		"lernen_ihr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,29 +100,18 @@
 				"ihr lernt"
 			]
 		},
-		"41fafa34e17f5c2093970e0381981654": {
+		"lernen_sie": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ils/elles apprennent"
+				"ils / elles apprennent"
 			],
 			"de": [
-				"sie/Sie lernen"
+				"sie / Sie lernen"
 			]
 		},
-		"8ea5832170135af4995d3603ab39528e": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Manger"
-			],
-			"de": [
-				"essen"
-			]
-		},
-		"29e823470d605000820864a41c7ee026": {
+		"essen_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +122,7 @@
 				"ich esse"
 			]
 		},
-		"cebd0ea532ba5f81bd0993e14260b356": {
+		"essen_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,18 +133,18 @@
 				"du isst"
 			]
 		},
-		"322808d12b095ba5897deacb71f1e02c": {
+		"essen_er": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il/elle mange"
+				"il / elle mange"
 			],
 			"de": [
-				"er/sie/es isst"
+				"er / sie / es isst"
 			]
 		},
-		"6b3cf6e1b74352a6871d39c9425baa91": {
+		"essen_wir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +155,7 @@
 				"wir essen"
 			]
 		},
-		"52f1520fcc1957988a3ea205bceee162": {
+		"essen_ihr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,29 +166,18 @@
 				"ihr esst"
 			]
 		},
-		"5e71052e76f15e399557f5fdb5504410": {
+		"essen_sie": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ils/elles mangent"
+				"ils / elles mangent"
 			],
 			"de": [
-				"sie/Sie essen"
+				"sie / Sie essen"
 			]
 		},
-		"f611e19eedde5129bd304c712f3ec862": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Pouvoir"
-			],
-			"de": [
-				"können"
-			]
-		},
-		"7f9e05c3628752a889ad7a2445b85e2c": {
+		"koennen_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,7 +188,7 @@
 				"ich kann"
 			]
 		},
-		"a798964986a757cda2f0b70670108268": {
+		"koennen_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,15 +199,158 @@
 				"du kannst"
 			]
 		},
-		"b34879dde43051089434ed0837609443": {
+		"koennen_er": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il/elle peut"
+				"il / elle peut"
 			],
 			"de": [
-				"er/sie/es kann"
+				"er / sie / es kann"
+			]
+		},
+		"koennen_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous pouvons"
+			],
+			"de": [
+				"wir können"
+			]
+		},
+		"koennen_ihr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous pouvez"
+			],
+			"de": [
+				"ihr könnt"
+			]
+		},
+		"koennen_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles peuvent"
+			],
+			"de": [
+				"sie / Sie können"
+			]
+		},
+		"ex_lernen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'apprends l'allemand."
+			],
+			"de": [
+				"Ich lerne Deutsch."
+			]
+		},
+		"ex_brot": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il aime manger du pain."
+			],
+			"de": [
+				"Er isst gern Brot."
+			]
+		},
+		"ex_sprechen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous pouvons parler allemand."
+			],
+			"de": [
+				"Wir können Deutsch sprechen."
+			]
+		},
+		"ex_buch": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je lis un livre."
+			],
+			"de": [
+				"Ich lese ein Buch."
+			]
+		},
+		"ex_kaffee": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Chaque matin, je bois du café."
+			],
+			"de": [
+				"Jeden Morgen trinke ich Kaffee."
+			]
+		},
+		"ex_erde": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La Terre est ronde."
+			],
+			"de": [
+				"Die Erde ist rund."
+			]
+		},
+		"ex_geht": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Comment vas-tu ?"
+			],
+			"de": [
+				"Wie geht es dir?"
+			]
+		},
+		"ex_regnet": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il pleut."
+			],
+			"de": [
+				"Es regnet."
+			]
+		},
+		"ex_hunger": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai faim."
+			],
+			"de": [
+				"Ich habe Hunger."
+			]
+		},
+		"ex_nach_hause": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous rentrons à la maison."
+			],
+			"de": [
+				"Wir fahren nach Hause."
 			]
 		}
 	}

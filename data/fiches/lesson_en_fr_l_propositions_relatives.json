@@ -12,444 +12,323 @@
 	"lesson": "l_propositions_relatives",
 	"curriculum": "en_fr",
 	"elements": {
-		"16f23d80720f520a829b589455de5fd2": {
+		"qui_oncle": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"who"
+				"The man who is speaking is my uncle."
 			],
 			"fr": [
-				"qui"
+				"L'homme qui parle est mon oncle."
 			]
 		},
-		"ef42e3d8b0575410965e3f2520fc22c1": {
+		"qui_medecin": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"whom"
+				"The woman who works here is a doctor."
 			],
 			"fr": [
-				"que"
+				"La femme qui travaille ici est médecin."
 			]
 		},
-		"78f98776e1e55b01b2433d54c768f6aa": {
+		"que_livre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"that"
+				"The book that I am reading is interesting."
 			],
 			"fr": [
-				"que"
+				"Le livre que je lis est intéressant."
 			]
 		},
-		"a10b85ad3b89586c93bb514f0d81d54c": {
+		"que_femme": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"which"
+				"The woman whom I know is a doctor."
 			],
 			"fr": [
-				"qui"
+				"La femme que je connais est médecin."
 			]
 		},
-		"ec5ac961a74a5ba38418057d99a2d2a4": {
+		"dont_livre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"where"
+				"The book I am talking about is interesting."
 			],
 			"fr": [
-				"où"
+				"Le livre dont je parle est intéressant."
 			]
 		},
-		"22a17a3f5f2d572dabfcf21f8f12402d": {
+		"dont_personne": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"of which"
+				"The person you are talking about is my friend."
 			],
 			"fr": [
-				"dont"
+				"La personne dont tu parles est mon amie."
 			]
 		},
-		"b03f1633474b571e9dd2153ed4fb1c14": {
+		"ou_maison": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"whose"
+				"The house where I live is small."
 			],
 			"fr": [
-				"dont"
+				"La maison où j'habite est petite."
 			]
 		},
-		"a618f92f548856af92c9d0f1cd5dbed8": {
+		"ou_jour": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the man who is speaking"
+				"The day we arrived was rainy."
 			],
 			"fr": [
-				"l'homme qui parle"
+				"Le jour où nous sommes arrivés était pluvieux."
 			]
 		},
-		"1a157a1b1874555eaed3bd1d306fb463": {
+		"leq_m": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the book that I am reading"
+				"which one (masculine singular)"
 			],
 			"fr": [
-				"le livre que je lis"
+				"lequel"
 			]
 		},
-		"82d5cb16057b524eb1e573b8f1f60726": {
+		"leq_f": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the woman whom I know"
+				"which one (feminine singular)"
 			],
 			"fr": [
-				"la femme que je connais"
+				"laquelle"
 			]
 		},
-		"01e32d46e73b5b41922e9f4338e38c6b": {
+		"leq_mp": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the book I am talking about"
+				"which ones (masculine plural)"
 			],
 			"fr": [
-				"le livre dont je parle"
+				"lesquels"
 			]
 		},
-		"f420cdd7d7fb5f3daf847c5047c37bf6": {
+		"leq_fp": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the house where I live"
+				"which ones (feminine plural)"
 			],
 			"fr": [
-				"la maison où j'habite"
+				"lesquelles"
 			]
 		},
-		"71f449bb2fc55b2f98752cd65661c525": {
+		"contract_auquel": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the day we arrived"
-			],
-			"fr": [
-				"le jour où nous sommes arrivés"
-			]
-		},
-		"9f78e2abf7bf59f6b7a4bcf1f410fdbe": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"the person I am thinking about"
-			],
-			"fr": [
-				"la personne à laquelle je pense"
-			]
-		},
-		"0d6650f6b8e059d48a811cde97a9ed1e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"what surprises me"
-			],
-			"fr": [
-				"ce qui me surprend"
-			]
-		},
-		"60e853037474527b937edc69839dc2f1": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"what I want"
-			],
-			"fr": [
-				"ce que je veux"
-			]
-		},
-		"4ce763c9eb195563b844549c5871f6e8": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"what I know"
-			],
-			"fr": [
-				"ce que je sais"
-			]
-		},
-		"f21933bf78ef55a0ac3b597a46d0384f": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"that which"
-			],
-			"fr": [
-				"ce qui"
-			]
-		},
-		"7c57ddd85c5154ed89ef1819052ac56b": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"the one which"
-			],
-			"fr": [
-				"celui qui"
-			]
-		},
-		"f486ff22b6225acabbf1316de4d6abb0": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to which"
+				"à + lequel (masculine singular)"
 			],
 			"fr": [
 				"auquel"
 			]
 		},
-		"ce866dbba90c5abcb286db7b7d43cfa8": {
+		"contract_alaquelle": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to which (feminine)"
+				"à + laquelle (feminine singular)"
 			],
 			"fr": [
 				"à laquelle"
 			]
 		},
-		"70ec804190c35145bb9de465a3e95799": {
+		"contract_auxquels": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"of which (plural)"
+				"à + lesquels (masculine plural)"
 			],
 			"fr": [
-				"desquels"
+				"auxquels"
 			]
 		},
-		"aaa32f86605357b39a0e2472f427ff6b": {
+		"contract_auxquelles": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"relative pronoun"
+				"à + lesquelles (feminine plural)"
 			],
 			"fr": [
-				"le pronom relatif"
+				"auxquelles"
 			]
 		},
-		"0f65914fff7b5797bbbbb8ffe153bc7f": {
+		"contract_duquel": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"relative clause"
+				"de + lequel (masculine singular)"
 			],
 			"fr": [
-				"la proposition relative"
+				"duquel"
 			]
 		},
-		"e7bdd2dbe7f5575386f2923983a98484": {
+		"contract_delaquelle": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"subject"
+				"de + laquelle (feminine singular)"
 			],
 			"fr": [
-				"le sujet"
+				"de laquelle"
 			]
 		},
-		"511d97fbd57a56449941e7dc99cd008c": {
+		"ex_pense": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"direct object"
+				"The person I am thinking about is my friend."
 			],
 			"fr": [
-				"le complément d'objet direct"
+				"La personne à laquelle je pense est mon amie."
 			]
 		},
-		"73995107279d5cccaecd7ae79bf770ce": {
+		"ex_projet": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"place"
+				"The project I am working on is difficult."
 			],
 			"fr": [
-				"le lieu"
+				"Le projet auquel je travaille est difficile."
 			]
 		},
-		"f4f73387b21250f2a80f6d1eb1a7823f": {
+		"ce_qui_role": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"time"
+				"what (subject)"
 			],
 			"fr": [
-				"le temps"
+				"ce qui"
 			]
 		},
-		"b10a5e81127e5b5586c3dc0fdb6bd790": {
+		"ce_que_role": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to speak about"
+				"what (direct object)"
 			],
 			"fr": [
-				"parler de"
+				"ce que"
 			]
 		},
-		"e422bc49774f5a47a7f177c74a840d2f": {
+		"ce_dont_role": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to think about"
+				"what (de + object)"
 			],
 			"fr": [
-				"penser à"
+				"ce dont"
 			]
 		},
-		"2719d3105db352c088531b3763f8789e": {
+		"ex_calme": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The book that I am reading is interesting"
+				"What surprises me is his calmness."
 			],
 			"fr": [
-				"Le livre que je lis est intéressant"
+				"Ce qui me surprend, c'est son calme."
 			]
 		},
-		"7eb30ab6062652e799275fe97dc49b42": {
+		"ex_apprendre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The man who is speaking is my uncle"
+				"What I want is to learn."
 			],
 			"fr": [
-				"L'homme qui parle est mon oncle"
+				"Ce que je veux, c'est apprendre."
 			]
 		},
-		"9a613f511d9652dab0f8d062125a4853": {
+		"ex_repos": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The woman whom I know is a doctor"
+				"What I need is rest."
 			],
 			"fr": [
-				"La femme que je connais est médecin"
+				"Ce dont j'ai besoin, c'est de repos."
 			]
 		},
-		"6295f3b32b3d58d2a6157cb9d2074319": {
+		"ex_sante": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The house where I live is small"
+				"What counts is health."
 			],
 			"fr": [
-				"La maison où j'habite est petite"
+				"Ce qui compte, c'est la santé."
 			]
 		},
-		"7107f1004f3c56fc85714f722535204c": {
+		"ex_vrai": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The person I am thinking about is my friend"
+				"What you say is true."
 			],
 			"fr": [
-				"La personne à laquelle je pense est mon amie"
+				"Ce que tu dis est vrai."
 			]
 		},
-		"8d67ead3154c50738f7a341fc15e4e31": {
+		"ex_important": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"What surprises me is his calmness"
+				"What I am talking about is important."
 			],
 			"fr": [
-				"Ce qui me surprend, c'est son calme"
-			]
-		},
-		"d04501dfa61e58f8aa8a087ab7cbd846": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"What I want is to learn"
-			],
-			"fr": [
-				"Ce que je veux, c'est apprendre"
-			]
-		},
-		"9f70f0aebc865436aabb8821de8719f7": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"What I need is rest"
-			],
-			"fr": [
-				"Ce dont j'ai besoin, c'est de repos"
-			]
-		},
-		"45e8a2b9a7a05627b7b6a51478a5cd9d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"The project I am working on is difficult"
-			],
-			"fr": [
-				"Le projet auquel je travaille est difficile"
-			]
-		},
-		"4a47e124edc25f1ebd7ac98a1f07917d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"The book I am reading is the one I told you about"
-			],
-			"fr": [
-				"Le livre que je lis est celui dont je t'ai parlé"
+				"Ce dont je parle est important."
 			]
 		}
 	}

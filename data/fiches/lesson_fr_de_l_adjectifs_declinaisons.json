@@ -12,224 +12,389 @@
 	"lesson": "l_adjectifs_declinaisons",
 	"curriculum": "fr_de",
 	"elements": {
-		"898d33dcb0ff573e918995a358e8799d": {
+		"def_m_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"le vieil homme"
-			],
-			"de": [
-				"der alte Mann"
-			]
-		},
-		"f06b602026eb5afe84e13138e4495d21": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"une vieille femme"
-			],
-			"de": [
-				"eine alte Frau"
-			]
-		},
-		"f8cbd0f626e657be9d7b88645df1eba4": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"l'homme grand (nominatif)"
+				"l'homme grand (article défini, nominatif)"
 			],
 			"de": [
 				"der große Mann"
 			]
 		},
-		"a840ef11aa035f76aeee56dabbb0d8e4": {
+		"def_f_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"la femme belle"
+				"la femme belle (article défini, nominatif)"
 			],
 			"de": [
 				"die schöne Frau"
 			]
 		},
-		"8144540c7d1a5e0c8c90acfe55c2ba33": {
+		"def_n_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"l'enfant petit"
+				"l'enfant petit (article défini, nominatif)"
 			],
 			"de": [
 				"das kleine Kind"
 			]
 		},
-		"d718b901af9d54f2ba6ad85253034139": {
+		"def_pl_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"les hommes grands"
+				"les hommes grands (article défini, nominatif)"
 			],
 			"de": [
 				"die großen Männer"
 			]
 		},
-		"c45572e22a285ca1987ad0fb6a6f96a5": {
+		"def_m_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"l'homme grand (accusatif)"
+				"l'homme grand (article défini, accusatif)"
 			],
 			"de": [
 				"den großen Mann"
 			]
 		},
-		"9ba2ccc9c8e5514da9872d335c3edd5e": {
+		"def_f_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"à l'homme grand"
+				"la femme belle (article défini, accusatif)"
+			],
+			"de": [
+				"die schöne Frau"
+			]
+		},
+		"def_n_acc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'enfant petit (article défini, accusatif)"
+			],
+			"de": [
+				"das kleine Kind"
+			]
+		},
+		"def_pl_acc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les hommes grands (article défini, accusatif)"
+			],
+			"de": [
+				"die großen Männer"
+			]
+		},
+		"def_m_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à l'homme grand (article défini, datif)"
 			],
 			"de": [
 				"dem großen Mann"
 			]
 		},
-		"e1fc4d0b82b2584495fabfcea35d8659": {
+		"def_f_dat": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"à la femme belle (datif)"
+				"à la femme belle (article défini, datif)"
 			],
 			"de": [
 				"der schönen Frau"
 			]
 		},
-		"b39230faf94d52c2ae9ce88663295458": {
+		"def_n_dat": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"à l'enfant petit"
+				"à l'enfant petit (article défini, datif)"
 			],
 			"de": [
 				"dem kleinen Kind"
 			]
 		},
-		"d0b360e605d45553bf324ab65eab34df": {
+		"def_pl_dat": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"aux hommes grands"
+				"aux hommes grands (article défini, datif)"
 			],
 			"de": [
 				"den großen Männern"
 			]
 		},
-		"8625306b8b645f719dd7a8a50296a373": {
+		"def_m_gen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"de l'homme grand"
+				"de l'homme grand (article défini, génitif)"
 			],
 			"de": [
 				"des großen Mannes"
 			]
 		},
-		"a4a91ced785b5b968f052e6b1cb5c70e": {
+		"def_f_gen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"de la femme belle (génitif)"
+				"de la femme belle (article défini, génitif)"
 			],
 			"de": [
 				"der schönen Frau"
 			]
 		},
-		"98d186522f1d5fc5b94157fa424bb09e": {
+		"def_n_gen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"de l'enfant petit"
+				"de l'enfant petit (article défini, génitif)"
 			],
 			"de": [
 				"des kleinen Kindes"
 			]
 		},
-		"3dc4745ac4225289a5d172ab8557a9fc": {
+		"def_pl_gen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"des hommes grands"
+				"des hommes grands (article défini, génitif)"
 			],
 			"de": [
 				"der großen Männer"
 			]
 		},
-		"693355c0a5bd5c2db2f4e36151b72126": {
+		"ind_m_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un homme grand (nominatif)"
+				"un homme grand (article indéfini, nominatif)"
 			],
 			"de": [
 				"ein großer Mann"
 			]
 		},
-		"ef24bc3d52335eddb0abea50906c0bde": {
+		"ind_f_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"une femme belle"
+				"une femme belle (article indéfini, nominatif)"
 			],
 			"de": [
 				"eine schöne Frau"
 			]
 		},
-		"6acff975c3405aa98ae225255e752e60": {
+		"ind_n_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un enfant petit"
+				"un enfant petit (article indéfini, nominatif)"
 			],
 			"de": [
 				"ein kleines Kind"
 			]
 		},
-		"a87b7a7f1dbb5f8c9bccd2b3e419fb6f": {
+		"ind_pl_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"pas des hommes grands"
+				"pas des hommes grands (négatif, nominatif)"
 			],
 			"de": [
 				"keine großen Männer"
 			]
 		},
-		"d5c8ffdb709856b7af01703d57efbad6": {
+		"ind_m_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un homme grand (accusatif)"
+				"un homme grand (article indéfini, accusatif)"
 			],
 			"de": [
 				"einen großen Mann"
+			]
+		},
+		"ind_f_acc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une femme belle (article indéfini, accusatif)"
+			],
+			"de": [
+				"eine schöne Frau"
+			]
+		},
+		"ind_n_acc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un enfant petit (article indéfini, accusatif)"
+			],
+			"de": [
+				"ein kleines Kind"
+			]
+		},
+		"ind_pl_acc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pas des hommes grands (négatif, accusatif)"
+			],
+			"de": [
+				"keine großen Männer"
+			]
+		},
+		"ind_m_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à un homme grand (article indéfini, datif)"
+			],
+			"de": [
+				"einem großen Mann"
+			]
+		},
+		"ind_f_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à une femme belle (article indéfini, datif)"
+			],
+			"de": [
+				"einer schönen Frau"
+			]
+		},
+		"ind_n_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à un enfant petit (article indéfini, datif)"
+			],
+			"de": [
+				"einem kleinen Kind"
+			]
+		},
+		"ind_pl_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pas aux hommes grands (négatif, datif)"
+			],
+			"de": [
+				"keinen großen Männern"
+			]
+		},
+		"ind_m_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"d'un homme grand (article indéfini, génitif)"
+			],
+			"de": [
+				"eines großen Mannes"
+			]
+		},
+		"ind_f_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"d'une femme belle (article indéfini, génitif)"
+			],
+			"de": [
+				"einer schönen Frau"
+			]
+		},
+		"ind_n_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"d'un enfant petit (article indéfini, génitif)"
+			],
+			"de": [
+				"eines kleinen Kindes"
+			]
+		},
+		"ind_pl_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pas des hommes grands (négatif, génitif)"
+			],
+			"de": [
+				"keiner großen Männer"
+			]
+		},
+		"special_def_hund": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le grand chien (article défini)"
+			],
+			"de": [
+				"der große Hund"
+			]
+		},
+		"special_possessif": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mon grand chien"
+			],
+			"de": [
+				"mein großer Hund"
+			]
+		},
+		"special_zero": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"de grands chiens (sans article)"
+			],
+			"de": [
+				"große Hunde"
 			]
 		}
 	}

@@ -12,216 +12,128 @@
 	"lesson": "l_gerondif_participe",
 	"curriculum": "en_fr",
 	"elements": {
-		"21f80c3dc7415c65bd67d36644f7a21c": {
+		"ant_parler": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"speaking"
+				"parler (-ant form)"
 			],
 			"fr": [
 				"parlant"
 			]
 		},
-		"67fc9a32502b5fdda8171d99856946cd": {
+		"ant_finir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"finishing"
+				"finir (-ant form)"
 			],
 			"fr": [
 				"finissant"
 			]
 		},
-		"eb7a1b37a6695e7a8ae0be569b829d8e": {
+		"ant_vendre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"selling"
+				"vendre (-ant form)"
 			],
 			"fr": [
 				"vendant"
 			]
 		},
-		"722f087cddbd55a0874ade5e69b01032": {
+		"ant_etre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"being"
+				"être (-ant form)"
 			],
 			"fr": [
 				"étant"
 			]
 		},
-		"deb9aeed3cc15850b140eed14eeaa5d7": {
+		"ant_avoir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"having"
+				"avoir (-ant form)"
 			],
 			"fr": [
 				"ayant"
 			]
 		},
-		"c7318e1483e95f35bdbd54a74a1968cb": {
+		"ant_savoir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"knowing"
+				"savoir (-ant form)"
 			],
 			"fr": [
 				"sachant"
 			]
 		},
-		"56cc53fc0a5a5db19249b4520ca511a3": {
+		"ger_parlant": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"while speaking"
+				"While speaking, he gestures."
 			],
 			"fr": [
-				"en parlant"
+				"En parlant, il gesticule."
 			]
 		},
-		"8d179e987ade550d98c10d783869f204": {
+		"ger_films": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"by watching films"
+				"She learns French by watching films."
 			],
 			"fr": [
-				"en regardant des films"
+				"Elle apprend le français en regardant des films."
 			]
 		},
-		"77267fc4b3ca5256aaba5c777e066534": {
+		"ger_paris": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"on arriving in Paris"
+				"On arriving in Paris, he called his family."
 			],
 			"fr": [
-				"en arrivant à Paris"
+				"En arrivant à Paris, il a appelé sa famille."
 			]
 		},
-		"25f32d5b81455e5097ca10f5e68ad02f": {
+		"ger_travaillant": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"by working"
+				"By working, one makes progress."
 			],
 			"fr": [
-				"en travaillant"
+				"En travaillant, on progresse."
 			]
 		},
-		"694cbae7994553c5a2fea996af4a9701": {
+		"part_histoire": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"while waiting"
+				"an interesting story"
 			],
 			"fr": [
-				"en attendant"
+				"une histoire intéressante"
 			]
 		},
-		"679a9000d84e54c59517b86a2ead3a9a": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"by the way"
-			],
-			"fr": [
-				"en passant"
-			]
-		},
-		"53ead64ac711558aa42a682c5659dc1b": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"while walking"
-			],
-			"fr": [
-				"en marchant"
-			]
-		},
-		"6080b955b1c0505b9527172e45fe9086": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"while singing"
-			],
-			"fr": [
-				"en chantant"
-			]
-		},
-		"f30e38f83d595b3a8196496fb293324f": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"while eating"
-			],
-			"fr": [
-				"en mangeant"
-			]
-		},
-		"0d5516aa4d0a57f68434d5d7dec888fb": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"interesting"
-			],
-			"fr": [
-				"intéressant"
-			]
-		},
-		"a2c7d686190f59ed9dd669e0c447e17d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"boring"
-			],
-			"fr": [
-				"ennuyant"
-			]
-		},
-		"ab78faaee0f958618301c85b909d7c0a": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"amusing"
-			],
-			"fr": [
-				"amusant"
-			]
-		},
-		"ff8ef113bd4a53879f8cac0101473a51": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"tiring"
-			],
-			"fr": [
-				"fatigant"
-			]
-		},
-		"66ad0df867ca585e9529a96f6f7cd7d8": {
+		"part_personne": {
 			"importance": {
 				"default": 0.5
 			},
@@ -232,15 +144,125 @@
 				"une personne souriante"
 			]
 		},
-		"a91a44eced6a5c17948b103b9dcc7f75": {
+		"part_etudiants": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The students working here are serious"
+				"The students working here are serious."
 			],
 			"fr": [
-				"Les étudiants travaillant ici sont sérieux"
+				"Les étudiants travaillant ici sont sérieux."
+			]
+		},
+		"part_courant": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He left running."
+			],
+			"fr": [
+				"Il est parti en courant."
+			]
+		},
+		"adj_interessant": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"interesting"
+			],
+			"fr": [
+				"intéressant"
+			]
+		},
+		"adj_ennuyant": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"boring"
+			],
+			"fr": [
+				"ennuyant"
+			]
+		},
+		"adj_amusant": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"amusing"
+			],
+			"fr": [
+				"amusant"
+			]
+		},
+		"adj_fatigant": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"tiring"
+			],
+			"fr": [
+				"fatigant"
+			]
+		},
+		"expr_attendant": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"while waiting / in the meantime"
+			],
+			"fr": [
+				"en attendant"
+			]
+		},
+		"expr_passant": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"by the way / while passing"
+			],
+			"fr": [
+				"en passant"
+			]
+		},
+		"expr_marchant": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"while walking"
+			],
+			"fr": [
+				"en marchant"
+			]
+		},
+		"expr_chantant": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"while singing"
+			],
+			"fr": [
+				"en chantant"
+			]
+		},
+		"expr_mangeant": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"while eating"
+			],
+			"fr": [
+				"en mangeant"
 			]
 		}
 	}

@@ -12,114 +12,180 @@
 	"lesson": "l_articles_definis",
 	"curriculum": "fr_de",
 	"elements": {
-		"522bb00ce0b35b3486e40d887aa76ee4": {
+		"def_m_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"le livre de l'homme"
+				"article défini masculin (nominatif)"
 			],
 			"de": [
-				"das Buch des Mannes"
+				"der"
 			]
 		},
-		"c09ad542463450349e2cd52f9f1e2a49": {
+		"def_m_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"la femme"
+				"article défini masculin (accusatif)"
 			],
 			"de": [
-				"die Frau"
+				"den"
 			]
 		},
-		"4135dec39288532c8f78961956243b4a": {
+		"def_m_dat": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"l'enfant"
+				"article défini masculin (datif)"
 			],
 			"de": [
-				"das Kind"
+				"dem"
 			]
 		},
-		"3675355a9e505b859a68fc7414ca7f99": {
+		"def_m_gen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"les hommes"
+				"article défini masculin (génitif)"
 			],
 			"de": [
-				"die Männer"
+				"des"
 			]
 		},
-		"17798e84139a50749ba347a06128a41b": {
+		"def_f_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"les femmes"
+				"article défini féminin (nominatif)"
 			],
 			"de": [
-				"die Frauen"
+				"die"
 			]
 		},
-		"5ae7fc9dc748512ebc36ccbccf3c5480": {
+		"def_f_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"les enfants"
+				"article défini féminin (accusatif)"
 			],
 			"de": [
-				"die Kinder"
+				"die"
 			]
 		},
-		"b1d4f650d2cc5a57abee85684c379ff1": {
+		"def_f_dat": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Le chien est grand"
+				"article défini féminin (datif)"
 			],
 			"de": [
-				"Der Hund ist groß"
+				"der"
 			]
 		},
-		"e5da8990e198595da3c38c34e9c70d5a": {
+		"def_f_gen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je vois le chien"
+				"article défini féminin (génitif)"
 			],
 			"de": [
-				"Ich sehe den Hund"
+				"der"
 			]
 		},
-		"1ea0a4546f375f59b3ef99834ebad901": {
+		"def_n_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je donne un os au chien"
+				"article défini neutre (nominatif)"
 			],
 			"de": [
-				"Ich gebe dem Hund einen Knochen"
+				"das"
 			]
 		},
-		"286ec25b1c5a5fdbbe9c9cb0d42a6246": {
+		"def_n_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"La maison de l'homme"
+				"article défini neutre (accusatif)"
 			],
 			"de": [
-				"Das Haus des Mannes"
+				"das"
+			]
+		},
+		"def_n_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini neutre (datif)"
+			],
+			"de": [
+				"dem"
+			]
+		},
+		"def_n_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini neutre (génitif)"
+			],
+			"de": [
+				"des"
+			]
+		},
+		"def_pl_nom": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini pluriel (nominatif)"
+			],
+			"de": [
+				"die"
+			]
+		},
+		"def_pl_acc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini pluriel (accusatif)"
+			],
+			"de": [
+				"die"
+			]
+		},
+		"def_pl_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini pluriel (datif)"
+			],
+			"de": [
+				"den"
+			]
+		},
+		"def_pl_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini pluriel (génitif)"
+			],
+			"de": [
+				"der"
 			]
 		}
 	}

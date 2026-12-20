@@ -12,51 +12,62 @@
 	"lesson": "l_futur_simple",
 	"curriculum": "fr_de",
 	"elements": {
-		"dc0e4084affa539bac6ececd09251fed": {
+		"inf_werden": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je viendrai demain"
+				"devenir"
 			],
 			"de": [
-				"Ich werde morgen kommen"
+				"werden"
 			]
 		},
-		"9a510ec439a05558b3cb994ec08fbe82": {
+		"inf_arbeiten": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il apprendra l'allemand"
+				"travailler"
 			],
 			"de": [
-				"Er wird Deutsch lernen"
+				"arbeiten"
 			]
 		},
-		"1d0f4f453a1d567db0b45c1f29036b91": {
+		"inf_verreisen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Nous partirons"
+				"voyager"
 			],
 			"de": [
-				"Wir werden gehen"
+				"verreisen"
 			]
 		},
-		"c12c7255ca055c0f9e1f6f775ed29893": {
+		"inf_zurueckkommen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Elle sera là"
+				"revenir"
 			],
 			"de": [
-				"Sie wird da sein"
+				"zurückkommen"
 			]
 		},
-		"133e9d127cd05c72bf1aa0facda21ac9": {
+		"inf_ankommen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"arriver"
+			],
+			"de": [
+				"ankommen"
+			]
+		},
+		"werden_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +78,7 @@
 				"ich werde"
 			]
 		},
-		"1e421f3cc631500291f2cdc79e077647": {
+		"werden_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,18 +89,18 @@
 				"du wirst"
 			]
 		},
-		"0f7c2298115e5092915b2aa7c5480ac9": {
+		"werden_er": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il/elle/on deviendra"
+				"il / elle / on deviendra"
 			],
 			"de": [
-				"er/sie/es wird"
+				"er / sie / es wird"
 			]
 		},
-		"b69d697b0998549db54112394eb50493": {
+		"werden_wir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +111,7 @@
 				"wir werden"
 			]
 		},
-		"876492293cec54aa8ce90d6eb5b6d08f": {
+		"werden_ihr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,73 +122,84 @@
 				"ihr werdet"
 			]
 		},
-		"7b3f95e4c9b45a899ac9cc75b11e4ae6": {
+		"werden_sie": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ils/elles/vous deviendront"
+				"ils / elles / vous deviendront"
 			],
 			"de": [
-				"sie/Sie werden"
+				"sie / Sie werden"
 			]
 		},
-		"9ed4e23f96c75f04a54377bfe8bd8ef7": {
+		"ex_arbeiten": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Elle voyagera la semaine prochaine"
+				"Je travaillerai demain."
 			],
 			"de": [
-				"Sie wird nächste Woche verreisen"
+				"Ich werde morgen arbeiten."
 			]
 		},
-		"5d332ba3602a5d9c99d28f86d4e7d72c": {
+		"ex_reisen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Nous partirons en vacances"
+				"Elle voyagera la semaine prochaine."
 			],
 			"de": [
-				"Wir werden in den Urlaub fahren"
+				"Sie wird nächste Woche verreisen."
 			]
 		},
-		"33b3031a73bc55dcbb63149cbe7fdd1b": {
+		"ex_vacances": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Le temps sera beau demain"
+				"Nous partirons en vacances."
 			],
 			"de": [
-				"Das Wetter wird morgen schön sein"
+				"Wir werden in den Urlaub fahren."
 			]
 		},
-		"09664f237c6a51d1943f80395d56632c": {
+		"ex_meteo": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je serai ponctuel"
+				"Le temps sera beau demain."
 			],
 			"de": [
-				"Ich werde pünktlich sein"
+				"Das Wetter wird morgen schön sein."
 			]
 		},
-		"c454d47bef1050e3818daf319090397e": {
+		"ex_punctuel": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Elle espère qu'il reviendra demain"
+				"Je serai ponctuel."
 			],
 			"de": [
-				"Sie hofft, dass er morgen zurückkommen wird"
+				"Ich werde pünktlich sein."
 			]
 		},
-		"69ef5ca2cded521c951873a7a9d6ccbf": {
+		"ex_espere": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle espère qu'il reviendra demain."
+			],
+			"de": [
+				"Sie hofft, dass er morgen zurückkommen wird."
+			]
+		},
+		"ex_arriver": {
 			"importance": {
 				"default": 0.5
 			},

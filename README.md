@@ -117,12 +117,14 @@ prior-past tense), `u38_imparfait_subjonctif` (the literary imperfect subjunctiv
 `u41_conventions_ecriture` (punctuation, guillemets, and correspondence),
 `u42_variantes_francophones` (Belgian, Swiss, Quebec, and African French), and
 `u43_vocabulaire_specialise` (education, housing, banking, environment, politics, and media).
-Each lesson has exercises in
-`data/exercises/en_fr/` and a `lesson_en_fr_<lesson_id>.json` sheet with `en` and `fr`
-elements. The existing base sheets (greetings, numbers, essential verbs, everyday objects,
-food, adjectives, grammar words) already include English and French, so they are usable in
-en→fr quizzes. See `docs/dev/TODO_en_fr.md` for the planned extension toward full parity
-with the fr→de roadmap.
+Each lesson has exercises in `data/exercises/en_fr/` and a handcrafted
+`lesson_en_fr_<lesson_id>.json` sheet with `en` and `fr` elements, tightly scoped to the
+lesson’s target vocabulary/grammar. After the exercises, the user validates the lesson
+sheet; validated words count in the statistics page. The existing base sheets (greetings,
+numbers, essential verbs, everyday objects, food, adjectives, grammar words) already
+include English and French, so they are usable in en→fr quizzes. See
+`docs/dev/TODO_en_fr.md` and `docs/dev/TODO_en_fr_lesson_sheets.md` for the roadmap and
+handcrafted-sheet pack progress.
 
 **fr→de roadmap:** `data/curriculum/fr_de.json` now contains 68 lessons in 10 units, starting
 with `u0_debutant` in `data/cours/fr_de/Debutant/`. The beginner unit introduces noun gender
@@ -133,9 +135,11 @@ are included in `data/fiches/` (greetings, numbers, essential verbs, everyday ob
 adjectives, grammar words).
 
 Every fr→de lesson has exercises in `data/exercises/fr_de/` and its own
-`lesson_fr_de_<lesson_id>.json` sheet, generated from the lesson exercises and course text.
-In the quiz sheet selector, **Select sheets of attempted lessons** adds all lesson sheets for
-which at least one exercise has been attempted.
+handcrafted `lesson_fr_de_<lesson_id>.json` sheet, tightly scoped to the lesson's target
+vocabulary/grammar. After the exercises, the user validates the lesson sheet; the answers are
+recorded as normal vocabulary tracking, so mastered lesson words contribute to the statistics
+page. In the quiz sheet selector, **Select sheets of attempted lessons** adds all lesson sheets
+for which at least one exercise has been attempted.
 
 See `docs/dev/TODO.md` for the localization roadmap.
 
@@ -297,18 +301,14 @@ Any new theme must define the same variation names to switch cleanly at runtime.
 
 Each fr→de curriculum lesson has a matching sheet in `data/fiches/lesson_fr_de_<id>.json`.
 The curriculum lesson stores the filename in its `sheet` field. Lesson sheets use the same
-schema v2 and add `lesson` and `curriculum` metadata. Regenerate them with:
-
-```bash
-python tools/generate_lesson_sheets.py          # dry run
-python tools/generate_lesson_sheets.py --apply  # write sheets + curriculum fields
-```
+schema v2 and add `lesson` and `curriculum` metadata. They are handcrafted, not generated; see
+`docs/dev/TODO_lesson_sheets.md` for the curation plan and pack progress.
 
 Missing fr→de exercises can be generated deterministically with:
 
 ```bash
 python tools/generate_missing_exercises.py          # dry run
-python tools/generate_missing_exercises.py --apply  # write exercises, overrides, curriculum
+python tools/generate_missing_exercises.py --apply  # write exercises and curriculum
 ```
 
 ### Conversations
@@ -374,9 +374,6 @@ Question selection combines element importance and `1 - knowledge`, controlled b
 ```bash
 # Migrate legacy sheets to schema v2
 python tools/migrate_fiches.py
-
-# Regenerate the fr→de lesson sheets and curriculum sheet references
-python tools/generate_lesson_sheets.py --apply
 
 # Recompute importance from word frequency (requires wordfreq)
 pip install wordfreq

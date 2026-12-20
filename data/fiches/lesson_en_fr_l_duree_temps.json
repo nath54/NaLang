@@ -12,260 +12,161 @@
 	"lesson": "l_duree_temps",
 	"curriculum": "en_fr",
 	"elements": {
-		"a37929c13a4f5668927f0c6734b84235": {
+		"depuis_cinq": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"since"
+				"I have lived here for five years."
 			],
 			"fr": [
-				"depuis"
+				"J'habite ici depuis cinq ans."
 			]
 		},
-		"295c2a13df325b7686dfe79e3698897f": {
+		"depuis_lundi": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"for five years"
+				"She has worked here since Monday."
 			],
 			"fr": [
-				"depuis cinq ans"
+				"Elle travaille ici depuis lundi."
 			]
 		},
-		"47c67138c60b50adafa074e0c16786b7": {
+		"depuis_heure": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"during"
+				"We have been waiting for an hour."
 			],
 			"fr": [
-				"pendant"
+				"Nous attendons depuis une heure."
 			]
 		},
-		"8d4b2d30d2d9560c97f9f8461669a037": {
+		"pendant_deux": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"during the holidays"
+				"I worked for two hours."
 			],
 			"fr": [
-				"pendant les vacances"
+				"J'ai travaillé pendant deux heures."
 			]
 		},
-		"e7a95ca7b2c9507e878f44f49d50cf00": {
+		"pendant_nuit": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"ago"
+				"It rained during the night."
 			],
 			"fr": [
-				"il y a"
+				"Il a plu pendant la nuit."
 			]
 		},
-		"1623443f0f83523ba6afd69cdee801ad": {
+		"pendant_vacances": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"two days ago"
+				"During the holidays, we traveled."
 			],
 			"fr": [
-				"il y a deux jours"
+				"Pendant les vacances, nous avons voyagé."
 			]
 		},
-		"ba84f5ac714f548481fe8c3a3b18f9c2": {
+		"ilya_deux": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"in two hours"
+				"I arrived two days ago."
 			],
 			"fr": [
-				"dans deux heures"
+				"Je suis arrivé il y a deux jours."
 			]
 		},
-		"05ef7f186c7e5c349510ed759ab673b6": {
+		"ilya_longtemps": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"in ten minutes"
+				"A long time ago, I lived in Paris."
 			],
 			"fr": [
-				"dans dix minutes"
+				"Il y a longtemps, j'habitais à Paris."
 			]
 		},
-		"b810536d51ac5cbb95779c89cdcd2cd5": {
+		"dans_dix": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"in one hour"
+				"The movie starts in ten minutes."
 			],
 			"fr": [
-				"en une heure"
+				"Le film commence dans dix minutes."
 			]
 		},
-		"df4c63041fa45e579e6a30b84bece59b": {
+		"dans_semaine": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"for a week"
+				"I am leaving in a week."
 			],
 			"fr": [
-				"pour une semaine"
+				"Je pars dans une semaine."
 			]
 		},
-		"654c3f1f38c25823bff06a9c5b117900": {
+		"en_heure": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have lived here for five years"
+				"I finished in one hour."
 			],
 			"fr": [
-				"J'habite ici depuis cinq ans"
+				"J'ai fini en une heure."
 			]
 		},
-		"bdc706b6c9e75c40890d1dfa24a35252": {
+		"en_deuxans": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I worked for two hours"
+				"He learns French in two years."
 			],
 			"fr": [
-				"J'ai travaillé pendant deux heures"
+				"Il apprend le français en deux ans."
 			]
 		},
-		"76c9cb05014957b2a391d50a7168fa17": {
+		"pour_semaine": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I arrived two days ago"
+				"I am leaving for a week."
 			],
 			"fr": [
-				"Je suis arrivé il y a deux jours"
+				"Je pars pour une semaine."
 			]
 		},
-		"12cbe31207f452408b2e06c019149d1a": {
+		"pour_deuxmois": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The movie starts in ten minutes"
+				"We booked for two months."
 			],
 			"fr": [
-				"Le film commence dans dix minutes"
+				"Nous avons réservé pour deux mois."
 			]
 		},
-		"527139955cad5adbae72ca0c81cb6206": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I finished in one hour"
-			],
-			"fr": [
-				"J'ai fini en une heure"
-			]
-		},
-		"5914c819f02c5af8b42027379bc0b237": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am leaving for a week"
-			],
-			"fr": [
-				"Je pars pour une semaine"
-			]
-		},
-		"0d977e713b7a5bc5a135e53c8932246c": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"since Monday"
-			],
-			"fr": [
-				"depuis lundi"
-			]
-		},
-		"4760d362163e5c31aa74d603c60b9403": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"during the summer"
-			],
-			"fr": [
-				"pendant l'été"
-			]
-		},
-		"0d18c3c20c13589fac6741c9f5bab868": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"a long time ago"
-			],
-			"fr": [
-				"il y a longtemps"
-			]
-		},
-		"fcbadd72d1bb5838997ff682280461c9": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"in a week"
-			],
-			"fr": [
-				"dans une semaine"
-			]
-		},
-		"f3798c67372951ca9875a901ddf50a15": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"in three days"
-			],
-			"fr": [
-				"dans trois jours"
-			]
-		},
-		"5b899d33439353b6b71001fc755950ed": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"for two months"
-			],
-			"fr": [
-				"pendant deux mois"
-			]
-		},
-		"9bb26460203c586c964761b702acd71d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"for life"
-			],
-			"fr": [
-				"pour la vie"
-			]
-		},
-		"0bc6867bfa2c5398aba9a967b207b11a": {
+		"expr_de_a": {
 			"importance": {
 				"default": 0.5
 			},
@@ -276,7 +177,7 @@
 				"de... à..."
 			]
 		},
-		"def3a7d25fb45502ad861bbe25f56a6c": {
+		"expr_jusqua": {
 			"importance": {
 				"default": 0.5
 			},
@@ -287,7 +188,7 @@
 				"jusqu'à"
 			]
 		},
-		"2b46aca62af853d6b4a36f7877e1f0f3": {
+		"expr_avant": {
 			"importance": {
 				"default": 0.5
 			},
@@ -298,7 +199,7 @@
 				"avant"
 			]
 		},
-		"0da80448ff135bc3b72ac566e6e64e33": {
+		"expr_apres": {
 			"importance": {
 				"default": 0.5
 			},
@@ -309,7 +210,7 @@
 				"après"
 			]
 		},
-		"31eb5972bd525e66a776efc46668f49a": {
+		"expr_deja": {
 			"importance": {
 				"default": 0.5
 			},
@@ -320,18 +221,18 @@
 				"déjà"
 			]
 		},
-		"6bcfd25ae2f658a88bfa5d2005881746": {
+		"expr_encore": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"still"
+				"still / again"
 			],
 			"fr": [
 				"encore"
 			]
 		},
-		"dcb066e0296e5eff95bac199632a3b87": {
+		"expr_pas_encore": {
 			"importance": {
 				"default": 0.5
 			},
@@ -342,81 +243,37 @@
 				"pas encore"
 			]
 		},
-		"96cab3bbd6515482826d6b08a808b7f5": {
+		"ex_neuf_cinq": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"recently"
+				"I work from nine to five."
 			],
 			"fr": [
-				"récemment"
+				"Je travaille de neuf heures à cinq heures."
 			]
 		},
-		"c9438cc07b615ac28bd84ac4130ce309": {
+		"ex_demain": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"soon"
+				"Wait until tomorrow."
 			],
 			"fr": [
-				"bientôt"
+				"Attends jusqu'à demain."
 			]
 		},
-		"288a6a6c790652558ec2b6c3e169fbf2": {
+		"ex_pas_arrive": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"now"
+				"He has not arrived yet."
 			],
 			"fr": [
-				"maintenant"
-			]
-		},
-		"2ca610d86e8a5306b088245280ebc3b7": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"then"
-			],
-			"fr": [
-				"ensuite"
-			]
-		},
-		"1eee049f85d056fea514008d17a75e3c": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I work from nine to five"
-			],
-			"fr": [
-				"Je travaille de neuf heures à cinq heures"
-			]
-		},
-		"2aa6818955365f9a837aabf2bf2567f2": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Wait until tomorrow"
-			],
-			"fr": [
-				"Attends jusqu'à demain"
-			]
-		},
-		"9187b06a49ae582e8c3e9491ef0c94a3": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"He has not arrived yet"
-			],
-			"fr": [
-				"Il n'est pas encore arrivé"
+				"Il n'est pas encore arrivé."
 			]
 		}
 	}

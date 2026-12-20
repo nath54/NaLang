@@ -12,18 +12,73 @@
 	"lesson": "l_present_ir",
 	"curriculum": "en_fr",
 	"elements": {
-		"819fe7b7a7cb538c9bd8a57826e4eb14": {
+		"finir_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to finish"
+				"I (finir)"
 			],
 			"fr": [
-				"finir"
+				"je finis"
 			]
 		},
-		"efbe40adfb355b0189e334c06c3209e2": {
+		"finir_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you (finir)"
+			],
+			"fr": [
+				"tu finis"
+			]
+		},
+		"finir_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"he / she / one (finir)"
+			],
+			"fr": [
+				"il / elle / on finit"
+			]
+		},
+		"finir_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we (finir)"
+			],
+			"fr": [
+				"nous finissons"
+			]
+		},
+		"finir_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you (finir, formal/plural)"
+			],
+			"fr": [
+				"vous finissez"
+			]
+		},
+		"finir_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they (finir)"
+			],
+			"fr": [
+				"ils / elles finissent"
+			]
+		},
+		"v_choisir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +89,7 @@
 				"choisir"
 			]
 		},
-		"e6bf84166991580a9af957b263d6fe33": {
+		"v_reussir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +100,7 @@
 				"réussir"
 			]
 		},
-		"269ed26418ef51398821c1b533d54d5f": {
+		"v_grandir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +111,7 @@
 				"grandir"
 			]
 		},
-		"af0505c834445bbdb2bc380645db9736": {
+		"v_obeir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,18 +122,95 @@
 				"obéir"
 			]
 		},
-		"cfdcf91f887955fd80f76d3914952050": {
+		"ex_finis": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to sell"
+				"I finish the work."
 			],
 			"fr": [
-				"vendre"
+				"Je finis le travail."
 			]
 		},
-		"fb99188f71ed5742be8d8ca5572a4ff6": {
+		"ex_choisissons": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We choose a book."
+			],
+			"fr": [
+				"Nous choisissons un livre."
+			]
+		},
+		"vendre_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I (vendre)"
+			],
+			"fr": [
+				"je vends"
+			]
+		},
+		"vendre_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you (vendre)"
+			],
+			"fr": [
+				"tu vends"
+			]
+		},
+		"vendre_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"he / she / one (vendre)"
+			],
+			"fr": [
+				"il / elle / on vend"
+			]
+		},
+		"vendre_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we (vendre)"
+			],
+			"fr": [
+				"nous vendons"
+			]
+		},
+		"vendre_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you (vendre, formal/plural)"
+			],
+			"fr": [
+				"vous vendez"
+			]
+		},
+		"vendre_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they (vendre)"
+			],
+			"fr": [
+				"ils / elles vendent"
+			]
+		},
+		"v_attendre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +221,7 @@
 				"attendre"
 			]
 		},
-		"ff7b5d72307e5a3eb7bdaa7fd66024bf": {
+		"v_repondre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +232,7 @@
 				"répondre"
 			]
 		},
-		"9550927e3d0c5d08978e8e4d3db2aaa2": {
+		"v_descendre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +243,7 @@
 				"descendre"
 			]
 		},
-		"2f8077e2f42c5226a1df314cf530a9d5": {
+		"v_perdre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,125 +254,59 @@
 				"perdre"
 			]
 		},
-		"5ec200624bcb5171941a61c2226b5f6b": {
+		"ex_vend": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I finish"
+				"He sells books."
 			],
 			"fr": [
-				"je finis"
+				"Il vend des livres."
 			]
 		},
-		"1a829407b724574da27190e23962dcdf": {
+		"ex_attendons": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"we finish"
+				"We are waiting for the bus."
 			],
 			"fr": [
-				"nous finissons"
+				"Nous attendons le bus."
 			]
 		},
-		"7d60133ef77c5d129f94f2075f1ab87a": {
+		"ex_finit_six": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"they choose"
+				"She finishes at six."
 			],
 			"fr": [
-				"ils choisissent"
+				"Elle finit à six heures."
 			]
 		},
-		"236afdcdd89159dfaa224526bed68149": {
+		"ex_repondons": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I sell"
+				"We answer the question."
 			],
 			"fr": [
-				"je vends"
+				"Nous répondons à la question."
 			]
 		},
-		"3100ba1cc0e5501d910ac0c30ec95429": {
+		"ex_choisissent": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"he answers"
+				"They choose the menu."
 			],
 			"fr": [
-				"il répond"
-			]
-		},
-		"a74c863f918e5708adf26b12297df025": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"we wait"
-			],
-			"fr": [
-				"nous attendons"
-			]
-		},
-		"8748e529082054e99e1586d3806186d1": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"they sell books"
-			],
-			"fr": [
-				"Ils vendent des livres"
-			]
-		},
-		"e1fdd9589ab9535aa9f04bffa6889e29": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I succeed"
-			],
-			"fr": [
-				"Je réussis"
-			]
-		},
-		"bd58f2c1fcd9572d9baff8cbaee8ee8f": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"she finishes the work"
-			],
-			"fr": [
-				"Elle finit le travail"
-			]
-		},
-		"7014d07a08ff57c5972d4a5fce6e9e77": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"we answer the question"
-			],
-			"fr": [
-				"Nous répondons à la question"
-			]
-		},
-		"6e07f0699b4c5a3d9388c96adca04b30": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"they choose the menu"
-			],
-			"fr": [
-				"Ils choisissent le menu"
+				"Ils choisissent le menu."
 			]
 		}
 	}

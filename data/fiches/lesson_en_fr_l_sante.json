@@ -12,7 +12,7 @@
 	"lesson": "l_sante",
 	"curriculum": "en_fr",
 	"elements": {
-		"7a9d671208205399af1a82636af7b6a9": {
+		"body_sante": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +23,7 @@
 				"la santé"
 			]
 		},
-		"2284411204365202a4a6dc96f3b66c9c": {
+		"body_corps": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +34,7 @@
 				"le corps"
 			]
 		},
-		"452fd1ea9a2d5daf83d311ddb356870d": {
+		"body_tete": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"la tête"
 			]
 		},
-		"a3d618812682535e8cfaebb7fc61ddb1": {
+		"body_cheveux": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,7 @@
 				"les cheveux"
 			]
 		},
-		"429b7915c5455b398d069b588026ea7d": {
+		"body_oeil": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +67,7 @@
 				"l'œil"
 			]
 		},
-		"47f52af8db115ed98fe5fdc20242523b": {
+		"body_oreille": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +78,7 @@
 				"l'oreille"
 			]
 		},
-		"3fce818e72df5760a86f35f357f58171": {
+		"body_nez": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +89,7 @@
 				"le nez"
 			]
 		},
-		"ce5e5843ad5d5164b986e30324fc74d6": {
+		"body_bouche": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +100,7 @@
 				"la bouche"
 			]
 		},
-		"4bc467e79e9255468193782c076d2782": {
+		"body_dent": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +111,7 @@
 				"la dent"
 			]
 		},
-		"b3eb80420582510096a2255545978cec": {
+		"body_gorge": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +122,7 @@
 				"la gorge"
 			]
 		},
-		"6feb6d98543a5fd2aba4890884d8acdc": {
+		"body_cou": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +133,7 @@
 				"le cou"
 			]
 		},
-		"1dfe43cc2b7b5413a1ba1158e5b65ad2": {
+		"body_epaule": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +144,7 @@
 				"l'épaule"
 			]
 		},
-		"048697ffa79b5116a338e2805506503f": {
+		"body_bras": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +155,7 @@
 				"le bras"
 			]
 		},
-		"234fa6b0600956bc9617c70ee77b01f9": {
+		"body_main": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +166,7 @@
 				"la main"
 			]
 		},
-		"4c43ee3727f15991a067ae8d620384a8": {
+		"body_doigt": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +177,7 @@
 				"le doigt"
 			]
 		},
-		"975ac83f012a50d39ad151a9fdf6ae8f": {
+		"body_poitrine": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,7 +188,7 @@
 				"la poitrine"
 			]
 		},
-		"35e5de9606be51cfa81e6462e579f01b": {
+		"body_estomac": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +199,7 @@
 				"l'estomac"
 			]
 		},
-		"ca1e625a2095562884087a74bc5eb5ed": {
+		"body_dos": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,7 +210,7 @@
 				"le dos"
 			]
 		},
-		"cdd12c20abb15e4c82c790496dff090b": {
+		"body_jambe": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,7 +221,7 @@
 				"la jambe"
 			]
 		},
-		"c7efe26ec5bf587bb1ecd45528e30617": {
+		"body_genou": {
 			"importance": {
 				"default": 0.5
 			},
@@ -232,7 +232,7 @@
 				"le genou"
 			]
 		},
-		"278c801e89ce57bcb852c2674451e8ee": {
+		"body_pied": {
 			"importance": {
 				"default": 0.5
 			},
@@ -243,7 +243,7 @@
 				"le pied"
 			]
 		},
-		"6c8688d146bd5f4888751b1e476c79d2": {
+		"body_coeur": {
 			"importance": {
 				"default": 0.5
 			},
@@ -254,7 +254,7 @@
 				"le cœur"
 			]
 		},
-		"697dc2f004365595ba5099fac70f7d21": {
+		"body_sang": {
 			"importance": {
 				"default": 0.5
 			},
@@ -265,7 +265,7 @@
 				"le sang"
 			]
 		},
-		"63189fc59e7f555996240ee1eba25a70": {
+		"body_peau": {
 			"importance": {
 				"default": 0.5
 			},
@@ -276,84 +276,84 @@
 				"la peau"
 			]
 		},
-		"d22c76f3ca075ed8b8166ccc5ddc4a94": {
+		"sym_tete": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have a headache"
+				"I have a headache."
 			],
 			"fr": [
-				"J'ai mal à la tête"
+				"J'ai mal à la tête."
 			]
 		},
-		"ddab5c461ee050aaa7de0213a3400a18": {
+		"sym_ventre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have a stomachache"
+				"I have a stomachache."
 			],
 			"fr": [
-				"J'ai mal au ventre"
+				"J'ai mal au ventre."
 			]
 		},
-		"ca309243dce4519b970272cbb4b5c3e5": {
+		"sym_fievre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have a fever"
+				"I have a fever."
 			],
 			"fr": [
-				"J'ai de la fièvre"
+				"J'ai de la fièvre."
 			]
 		},
-		"77795e4da0e158339eb62c02ada03480": {
+		"sym_rhume": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have a cold"
+				"I have a cold."
 			],
 			"fr": [
-				"J'ai un rhume"
+				"J'ai un rhume."
 			]
 		},
-		"0ca728d10ffb513596c9745265a656c1": {
+		"sym_toux": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have a cough"
+				"I have a cough."
 			],
 			"fr": [
-				"J'ai une toux"
+				"J'ai une toux."
 			]
 		},
-		"2446509021cd50a7bd680abfb402a33b": {
+		"sym_malade": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am sick"
+				"I am sick."
 			],
 			"fr": [
-				"Je suis malade"
+				"Je suis malade."
 			]
 		},
-		"65725987d9bf514fbf6656765323582e": {
+		"sym_mieux": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I feel better"
+				"I feel better."
 			],
 			"fr": [
-				"Je me sens mieux"
+				"Je me sens mieux."
 			]
 		},
-		"99cf3931f6f0508590e2895431810d44": {
+		"sym_douleur": {
 			"importance": {
 				"default": 0.5
 			},
@@ -364,7 +364,7 @@
 				"la douleur"
 			]
 		},
-		"23a6702abae850cca20c8bd9d191cba5": {
+		"sym_blessure": {
 			"importance": {
 				"default": 0.5
 			},
@@ -375,7 +375,7 @@
 				"la blessure"
 			]
 		},
-		"a7dbfa8df98c5a8ba635aaa91845eaf1": {
+		"sym_allergie": {
 			"importance": {
 				"default": 0.5
 			},
@@ -386,18 +386,18 @@
 				"l'allergie"
 			]
 		},
-		"c212bd5453ac577a9099499f3026a087": {
+		"sym_faitmal": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It hurts"
+				"It hurts."
 			],
 			"fr": [
-				"Ça fait mal"
+				"Ça fait mal."
 			]
 		},
-		"58f29cd46083598badc90ed38e675767": {
+		"doc_medecin": {
 			"importance": {
 				"default": 0.5
 			},
@@ -408,7 +408,7 @@
 				"le médecin"
 			]
 		},
-		"4ec2d15b4b4f5e33abca0f459beba784": {
+		"doc_infirmier": {
 			"importance": {
 				"default": 0.5
 			},
@@ -419,7 +419,7 @@
 				"l'infirmier"
 			]
 		},
-		"d6dc9fdcd5915850b8c9e732a41ede48": {
+		"doc_hopital": {
 			"importance": {
 				"default": 0.5
 			},
@@ -430,7 +430,7 @@
 				"l'hôpital"
 			]
 		},
-		"2a41eddcadeb59e5a89dca5272514e8d": {
+		"doc_pharmacie": {
 			"importance": {
 				"default": 0.5
 			},
@@ -441,7 +441,7 @@
 				"la pharmacie"
 			]
 		},
-		"66663e4d75735df292c8e1960c0cd7d4": {
+		"doc_medicament": {
 			"importance": {
 				"default": 0.5
 			},
@@ -452,7 +452,7 @@
 				"le médicament"
 			]
 		},
-		"aee2ae1dd6cb5cc691080069bb514509": {
+		"doc_ordonnance": {
 			"importance": {
 				"default": 0.5
 			},
@@ -463,7 +463,7 @@
 				"l'ordonnance"
 			]
 		},
-		"083b743a6b9e51edb7ed253e22c50ae3": {
+		"doc_pilule": {
 			"importance": {
 				"default": 0.5
 			},
@@ -474,7 +474,7 @@
 				"la pilule"
 			]
 		},
-		"2de0f9d808b35fb0b312b475a38ebb0c": {
+		"doc_rdv": {
 			"importance": {
 				"default": 0.5
 			},
@@ -485,7 +485,40 @@
 				"le rendez-vous"
 			]
 		},
-		"1a15d529a5a958f19f86dc8fbd51703d": {
+		"ex_rdv": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have a doctor's appointment."
+			],
+			"fr": [
+				"J'ai rendez-vous chez le médecin."
+			]
+		},
+		"ex_cacahuetes": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am allergic to peanuts."
+			],
+			"fr": [
+				"Je suis allergique aux cacahuètes."
+			]
+		},
+		"ex_medicament": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I need this medicine."
+			],
+			"fr": [
+				"J'ai besoin de ce médicament."
+			]
+		},
+		"em_urgence": {
 			"importance": {
 				"default": 0.5
 			},
@@ -496,7 +529,7 @@
 				"l'urgence"
 			]
 		},
-		"a104aa73c38b5a0386469b4dd6c07b94": {
+		"em_ambulance": {
 			"importance": {
 				"default": 0.5
 			},
@@ -507,18 +540,7 @@
 				"l'ambulance"
 			]
 		},
-		"02a643c31b2b52c894a9d62d913d6f59": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am allergic to peanuts"
-			],
-			"fr": [
-				"Je suis allergique aux cacahuètes"
-			]
-		},
-		"7c1d712f121754a8996206e13409869f": {
+		"em_medecin": {
 			"importance": {
 				"default": 0.5
 			},
@@ -529,29 +551,29 @@
 				"Appelez un médecin !"
 			]
 		},
-		"5421f8fb48325eb680dd8b5c9ba13264": {
+		"em_aide": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I need help"
+				"I need help."
 			],
 			"fr": [
-				"J'ai besoin d'aide"
+				"J'ai besoin d'aide."
 			]
 		},
-		"1ad64fb644b85276bf8a892c462f2d16": {
+		"em_urgent": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It is urgent"
+				"It is urgent."
 			],
 			"fr": [
-				"C'est urgent"
+				"C'est urgent."
 			]
 		},
-		"73f5dc5c876f5b4891b0e1fbe70a1a84": {
+		"verb_reposer": {
 			"importance": {
 				"default": 0.5
 			},
@@ -562,7 +584,7 @@
 				"se reposer"
 			]
 		},
-		"04c27b4e3ff75fb7a12e6ef8f8cfb1e8": {
+		"verb_guerir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -573,7 +595,7 @@
 				"guérir"
 			]
 		},
-		"a3ccb9d4885b56c794f829d78f0e473a": {
+		"healthy": {
 			"importance": {
 				"default": 0.5
 			},
@@ -582,39 +604,6 @@
 			],
 			"fr": [
 				"en bonne santé"
-			]
-		},
-		"a3f2a96343cb5d6088bc268596ba7c6e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I have a doctor's appointment"
-			],
-			"fr": [
-				"J'ai rendez-vous chez le médecin"
-			]
-		},
-		"4b8130cc585859a0880b26ee08eaaa8b": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I need this medicine"
-			],
-			"fr": [
-				"J'ai besoin de ce médicament"
-			]
-		},
-		"70351aea26f256d5bd3fc1699b0b3940": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I have a sore throat and a fever"
-			],
-			"fr": [
-				"J'ai mal à la gorge et de la fièvre"
 			]
 		}
 	}

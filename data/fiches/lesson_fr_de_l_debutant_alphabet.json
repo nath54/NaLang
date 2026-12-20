@@ -12,7 +12,7 @@
 	"lesson": "l_debutant_alphabet",
 	"curriculum": "fr_de",
 	"elements": {
-		"7ac8cc17b92d50a9886277a25ce61138": {
+		"comment": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +23,7 @@
 				"wie"
 			]
 		},
-		"02624ce59fde5eb6bd0ec6d881592e06": {
+		"pere": {
 			"importance": {
 				"default": 0.5
 			},
@@ -31,10 +31,10 @@
 				"le père"
 			],
 			"de": [
-				"der Vater"
+				"Vater"
 			]
 		},
-		"368f0d1a7d635e9287d85d24c12a8174": {
+		"temps": {
 			"importance": {
 				"default": 0.5
 			},
@@ -42,10 +42,10 @@
 				"le temps"
 			],
 			"de": [
-				"die Zeit"
+				"Zeit"
 			]
 		},
-		"14276f2ec7705e93bf7940a80a9d4704": {
+		"soleil": {
 			"importance": {
 				"default": 0.5
 			},
@@ -53,10 +53,10 @@
 				"le soleil"
 			],
 			"de": [
-				"die Sonne"
+				"Sonne"
 			]
 		},
-		"80baf51a0e7a5254b7dae66fb474256a": {
+		"rue": {
 			"importance": {
 				"default": 0.5
 			},
@@ -64,10 +64,10 @@
 				"la rue"
 			],
 			"de": [
-				"die Straße"
+				"Straße"
 			]
 		},
-		"e5f33fc2f16a5c81a1c029595367f604": {
+		"ruisseau": {
 			"importance": {
 				"default": 0.5
 			},
@@ -75,10 +75,10 @@
 				"le ruisseau"
 			],
 			"de": [
-				"der Bach"
+				"Bach"
 			]
 		},
-		"8d09f182d4d05a129a0ef4bdf9a84d02": {
+		"je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +89,7 @@
 				"ich"
 			]
 		},
-		"a2e7e1f849875615923e63387d1420c8": {
+		"ecole": {
 			"importance": {
 				"default": 0.5
 			},
@@ -97,10 +97,10 @@
 				"l'école"
 			],
 			"de": [
-				"die Schule"
+				"Schule"
 			]
 		},
-		"7ede71b6e6e05c0d96f176e13acf3f86": {
+		"mon": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +111,7 @@
 				"mein"
 			]
 		},
-		"b3d26bb456dc5a04bdaa363c80c648fd": {
+		"amour": {
 			"importance": {
 				"default": 0.5
 			},
@@ -119,10 +119,10 @@
 				"l'amour"
 			],
 			"de": [
-				"die Liebe"
+				"Liebe"
 			]
 		},
-		"4af8829ae6995c2da0db5ee58f508cc5": {
+		"nouveau": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +133,7 @@
 				"neu"
 			]
 		},
-		"51ae9cc4381151b688d95261f67af64b": {
+		"parler": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +144,7 @@
 				"sprechen"
 			]
 		},
-		"8fa88189eb0655d190c757dee19bbaf4": {
+		"ville": {
 			"importance": {
 				"default": 0.5
 			},
@@ -152,21 +152,10 @@
 				"la ville"
 			],
 			"de": [
-				"die Stadt"
+				"Stadt"
 			]
 		},
-		"a72e00d8355f536785836358ae92fa77": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"beau"
-			],
-			"de": [
-				"schön"
-			]
-		},
-		"d53bc85b7e025915a13c7c8c73bf6468": {
+		"fille": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +166,18 @@
 				"das Mädchen"
 			]
 		},
-		"a98c4126c54b50c38add357eb7897296": {
+		"beau": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"beau"
+			],
+			"de": [
+				"schön"
+			]
+		},
+		"au_dessus": {
 			"importance": {
 				"default": 0.5
 			},
@@ -186,6 +186,28 @@
 			],
 			"de": [
 				"über"
+			]
+		},
+		"tasse": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la tasse"
+			],
+			"de": [
+				"Tasse"
+			]
+		},
+		"vivre": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vivre"
+			],
+			"de": [
+				"leben"
 			]
 		}
 	}

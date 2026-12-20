@@ -12,84 +12,172 @@
 	"lesson": "l_passe_recent",
 	"curriculum": "en_fr",
 	"elements": {
-		"edceb9ba85325052b5acc8ff4a319682": {
+		"ex_parler": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have just spoken"
+				"I have just spoken."
 			],
 			"fr": [
-				"Je viens de parler"
+				"Je viens de parler."
 			]
 		},
-		"a4c0b78da14650589cb70b45760fd722": {
+		"ex_partir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you have just left"
+				"You have just left."
 			],
 			"fr": [
-				"tu viens de partir"
+				"Tu viens de partir."
 			]
 		},
-		"c397ae71853859b092fa58b2ae44a263": {
+		"ex_arriver": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"he has just arrived"
+				"He has just arrived."
 			],
 			"fr": [
-				"il vient d'arriver"
+				"Il vient d'arriver."
 			]
 		},
-		"c9ae96f987a05c6f83b558222ad408a2": {
+		"ex_finir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"we have just finished"
+				"We have just finished."
 			],
 			"fr": [
-				"nous venons de finir"
+				"Nous venons de finir."
 			]
 		},
-		"2eeb4ad3bed958bb9bf65eca15998ee4": {
+		"ex_manger": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"they have just gone out"
+				"You have just eaten."
 			],
 			"fr": [
-				"ils viennent de sortir"
+				"Vous venez de manger."
 			]
 		},
-		"af3c54cd6c665947b21da195cfd848b3": {
+		"ex_sortir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have not just left"
+				"They have just gone out."
 			],
 			"fr": [
-				"Je ne viens pas de partir"
+				"Ils viennent de sortir."
 			]
 		},
-		"5d667514dee552d1b891751172629d48": {
+		"neg_partir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"she has not just arrived"
+				"I have not just left."
 			],
 			"fr": [
-				"Elle ne vient pas d'arriver"
+				"Je ne viens pas de partir."
 			]
 		},
-		"a38885d3c4bb57d48148374fe76941a6": {
+		"neg_arriver": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She has not just arrived."
+			],
+			"fr": [
+				"Elle ne vient pas d'arriver."
+			]
+		},
+		"neg_finir": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We have not just finished."
+			],
+			"fr": [
+				"Nous ne venons pas de finir."
+			]
+		},
+		"use_train": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The train has just left."
+			],
+			"fr": [
+				"Le train vient de partir."
+			]
+		},
+		"use_message": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have just received your message."
+			],
+			"fr": [
+				"Je viens de recevoir ton message."
+			]
+		},
+		"use_appeler": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She has just called."
+			],
+			"fr": [
+				"Elle vient de téléphoner."
+			]
+		},
+		"use_paris": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We have just arrived in Paris."
+			],
+			"fr": [
+				"Nous venons d'arriver à Paris."
+			]
+		},
+		"contrast_recent": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have just eaten (passé récent)."
+			],
+			"fr": [
+				"Je viens de manger."
+			]
+		},
+		"contrast_pc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I ate."
+			],
+			"fr": [
+				"J'ai mangé."
+			]
+		},
+		"time_instant": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +188,7 @@
 				"à l'instant"
 			]
 		},
-		"fb455d604d54591b88ae7b32cbd4fde7": {
+		"time_juste": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +199,7 @@
 				"juste"
 			]
 		},
-		"4cbcefb1dcce569baf07268cb6aefccd": {
+		"time_tout_de_suite": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +210,7 @@
 				"tout de suite"
 			]
 		},
-		"541ff11ffb1c5d4793ddf9858c5e65b3": {
+		"time_matin": {
 			"importance": {
 				"default": 0.5
 			},
@@ -131,61 +219,6 @@
 			],
 			"fr": [
 				"ce matin"
-			]
-		},
-		"1ebb124c29d0508891ad0507d6c9cc4b": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"the train has just left"
-			],
-			"fr": [
-				"Le train vient de partir"
-			]
-		},
-		"7ca1967682ef5695af1e0cba6dd292f9": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I have just received your message"
-			],
-			"fr": [
-				"Je viens de recevoir ton message"
-			]
-		},
-		"a3f64a4cdac85ebb94912d60a91a8862": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"she has just called"
-			],
-			"fr": [
-				"Elle vient de téléphoner"
-			]
-		},
-		"b87853ae61db5280b159c4613e25955e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"we have just arrived in Paris"
-			],
-			"fr": [
-				"Nous venons d'arriver à Paris"
-			]
-		},
-		"e93113d675d550b6a1acb97887bb9675": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I have just eaten"
-			],
-			"fr": [
-				"Je viens de manger"
 			]
 		}
 	}

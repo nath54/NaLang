@@ -12,40 +12,106 @@
 	"lesson": "l_noms_composes",
 	"curriculum": "fr_de",
 	"elements": {
-		"9e0489e0f2695097b2f6a6c98c2d2770": {
+		"haus": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"la bouteille d'eau"
+				"maison"
 			],
 			"de": [
-				"die Wasserflasche"
+				"Haus"
 			]
 		},
-		"65ec38e64e85525a93c0c31340104a7f": {
+		"autohaus": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"la salle de classe"
+				"concession automobile"
 			],
 			"de": [
-				"das Klassenzimmer"
+				"das Autohaus"
 			]
 		},
-		"3c4a8d36c45b55358807d4dfd649a901": {
+		"telefonnummer": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"le gâteau aux fraises"
+				"numéro de téléphone"
 			],
 			"de": [
-				"die Erdbeertorte"
+				"Telefonnummer"
 			]
 		},
-		"b8373ae66c2a5ae8814ec4a7987d06c9": {
+		"waschmaschine": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"machine à laver"
+			],
+			"de": [
+				"die Waschmaschine"
+			]
+		},
+		"hochschule": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"haute école (université)"
+			],
+			"de": [
+				"die Hochschule"
+			]
+		},
+		"schule": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"école"
+			],
+			"de": [
+				"die Schule"
+			]
+		},
+		"autohaeuser": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les concessions automobiles"
+			],
+			"de": [
+				"die Autohäuser"
+			]
+		},
+		"schulen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les écoles"
+			],
+			"de": [
+				"die Schulen"
+			]
+		},
+		"waschmaschinen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les machines à laver"
+			],
+			"de": [
+				"die Waschmaschinen"
+			]
+		},
+		"handschuh": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,92 +122,48 @@
 				"der Handschuh"
 			]
 		},
-		"d27863d39ecc582fb7bab4d6cd5f6e90": {
+		"buecherregal": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"l'étagère à livres"
+				"étagère à livres"
 			],
 			"de": [
 				"das Bücherregal"
 			]
 		},
-		"6915e1a467035a89b7f019ddb759a603": {
+		"kuehlschrank": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"le réfrigérateur"
+				"réfrigérateur"
 			],
 			"de": [
 				"der Kühlschrank"
 			]
 		},
-		"42bb72ebf56656ec8c903e8d5a0a6744": {
+		"fahrstuhl": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"l'ascenseur"
+				"ascenseur"
 			],
 			"de": [
 				"der Fahrstuhl"
 			]
 		},
-		"3a45b5f218ac54c3b4665f86a44fa048": {
+		"fussball": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"le football"
+				"football"
 			],
 			"de": [
 				"der Fußball"
-			]
-		},
-		"2bc665ce9ba45936933135a26f0017de": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"l'animal de compagnie"
-			],
-			"de": [
-				"das Haustier"
-			]
-		},
-		"8ccd6d4b7206520596bc8e26d0bd098e": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"le coucher du soleil"
-			],
-			"de": [
-				"der Sonnenuntergang"
-			]
-		},
-		"7777607f3e295198bf43ac38ee1f1e81": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"la fête d'anniversaire"
-			],
-			"de": [
-				"die Geburtstagsfeier"
-			]
-		},
-		"b68070a74c20526b8952e4ce4f58cd69": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"la chambre à coucher"
-			],
-			"de": [
-				"das Schlafzimmer"
 			]
 		}
 	}

@@ -12,29 +12,7 @@
 	"lesson": "l_conjonctions_subordonnantes",
 	"curriculum": "fr_de",
 	"elements": {
-		"dc3db8dbcfb65c6087c6745abebf1de9": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"quand"
-			],
-			"de": [
-				"wenn"
-			]
-		},
-		"32fac5861bf75dbb881ddcf091f254d4": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"parce que"
-			],
-			"de": [
-				"weil"
-			]
-		},
-		"c0ba39b7e3625d78be500938cbb0f8c1": {
+		"dass": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,114 +23,191 @@
 				"dass"
 			]
 		},
-		"c74560d9d48d52f0bfa8dd5b39fe5d46": {
+		"weil": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je pense qu'il vient"
+				"parce que"
 			],
 			"de": [
-				"Ich denke, dass er kommt"
+				"weil"
 			]
 		},
-		"fcb7a10565695cedbb41f209383dd163": {
+		"wenn": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je reste à la maison parce qu'il pleut"
+				"si, quand"
 			],
 			"de": [
-				"Ich bleibe zu Hause, weil es regnet"
+				"wenn"
 			]
 		},
-		"53faa21de55c51df8e6e178dae8ac0e5": {
+		"ob": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"S'il pleut, je reste à la maison"
+				"si (interrogative indirecte)"
 			],
 			"de": [
-				"Wenn es regnet, bleibe ich zu Hause"
+				"ob"
 			]
 		},
-		"ebed267510065a2681ea8e43f1b52fc7": {
+		"obwohl": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je ne sais pas s'il vient"
+				"bien que"
 			],
 			"de": [
-				"Ich weiß nicht, ob er kommt"
+				"obwohl"
 			]
 		},
-		"b6e6eabff35c5f1cba4bc572f7f97ccd": {
+		"bevor": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il va au lit parce qu'il est fatigué"
+				"avant que"
 			],
 			"de": [
-				"Er geht ins Bett, weil er müde ist"
+				"bevor"
 			]
 		},
-		"b553bfc001695c85b1a3f11181fb50ed": {
+		"nachdem": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Quand j'ai du temps, je te rends visite"
+				"après que"
 			],
 			"de": [
-				"Wenn ich Zeit habe, besuche ich dich"
+				"nachdem"
 			]
 		},
-		"c7675e4b0a545cc68112c4e43987f6fb": {
+		"ex_kommt": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il va se promener bien qu'il pleuve"
+				"Je pense qu'il vient."
 			],
 			"de": [
-				"Er geht spazieren, obwohl es regnet"
+				"Ich denke, dass er kommt."
 			]
 		},
-		"9ff4cc25200757abacf697f433ab63ff": {
+		"ex_regnet": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je me lave les mains avant de manger"
+				"Je reste à la maison parce qu'il pleut."
 			],
 			"de": [
-				"Ich wasche mir die Hände, bevor ich esse"
+				"Ich bleibe zu Hause, weil es regnet."
 			]
 		},
-		"bd0845c70d9d5df082061a46b456f17c": {
+		"ex_wenn_regnet": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Nous allons au cinéma après avoir mangé"
+				"S'il pleut, je reste à la maison."
 			],
 			"de": [
-				"Wir gehen ins Kino, nachdem wir gegessen haben"
+				"Wenn es regnet, bleibe ich zu Hause."
 			]
 		},
-		"d2fc10e89e27524e9b0bc5e50d33daa4": {
+		"ex_ob_kommt": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je te rends visite quand j'ai du temps"
+				"Je ne sais pas s'il vient."
 			],
 			"de": [
-				"Ich besuche dich, wenn ich Zeit habe"
+				"Ich weiß nicht, ob er kommt."
+			]
+		},
+		"ex_muede": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il va au lit parce qu'il est fatigué."
+			],
+			"de": [
+				"Er geht ins Bett, weil er müde ist."
+			]
+		},
+		"ex_zeit": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quand j'ai du temps, je te rends visite."
+			],
+			"de": [
+				"Wenn ich Zeit habe, besuche ich dich."
+			]
+		},
+		"ex_deutsch": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je crois qu'il parle allemand."
+			],
+			"de": [
+				"Ich glaube, dass er Deutsch spricht."
+			]
+		},
+		"ex_besuche": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je te rends visite quand j'ai du temps."
+			],
+			"de": [
+				"Ich besuche dich, wenn ich Zeit habe."
+			]
+		},
+		"ex_obwohl": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il va se promener bien qu'il pleuve."
+			],
+			"de": [
+				"Er geht spazieren, obwohl es regnet."
+			]
+		},
+		"ex_bevor": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je me lave les mains avant de manger."
+			],
+			"de": [
+				"Ich wasche mir die Hände, bevor ich esse."
+			]
+		},
+		"ex_nachdem": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous allons au cinéma après avoir mangé."
+			],
+			"de": [
+				"Wir gehen ins Kino, nachdem wir gegessen haben."
 			]
 		}
 	}

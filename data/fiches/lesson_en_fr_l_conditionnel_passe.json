@@ -12,73 +12,7 @@
 	"lesson": "l_conditionnel_passe",
 	"curriculum": "en_fr",
 	"elements": {
-		"c467d743947352689cc35da28c20f656": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to have finished"
-			],
-			"fr": [
-				"avoir fini"
-			]
-		},
-		"9c7f7dd3388a5ae69eef9956ee0c8750": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to have left"
-			],
-			"fr": [
-				"être parti"
-			]
-		},
-		"83965635d2905af8a8f10c616ca6d91c": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to have arrived"
-			],
-			"fr": [
-				"être arrivé"
-			]
-		},
-		"b00c891716495a2ab3a7355b2fc20c37": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to have come"
-			],
-			"fr": [
-				"être venu"
-			]
-		},
-		"5bc9c729f32e5c3aaa13a354fc1b1bbd": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to have helped"
-			],
-			"fr": [
-				"avoir aidé"
-			]
-		},
-		"7c1be992fe3956e689fc38a3bc2d918e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to have studied"
-			],
-			"fr": [
-				"avoir étudié"
-			]
-		},
-		"791e164d953e56b799e9d40699e00447": {
+		"avoir_je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -86,271 +20,326 @@
 				"I would have finished"
 			],
 			"fr": [
-				"J'aurais fini"
+				"j'aurais fini"
 			]
 		},
-		"52c22cee09a05b24aa1bf6c913fc3969": {
+		"avoir_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She would have left"
+				"you would have finished (tu)"
 			],
 			"fr": [
-				"Elle serait partie"
+				"tu aurais fini"
 			]
 		},
-		"ca78eab1c4d75cfe9c0dbb0fb4c77694": {
+		"avoir_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"We would have arrived earlier"
+				"he / she would have finished"
 			],
 			"fr": [
-				"Nous serions arrivés plus tôt"
+				"il / elle aurait fini"
 			]
 		},
-		"c471372b5409514dbd80443750273f71": {
+		"avoir_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I would have come"
+				"we would have finished"
 			],
 			"fr": [
-				"Je serais venu"
+				"nous aurions fini"
 			]
 		},
-		"a0735f71ca835502ae8dd0355f22e9ca": {
+		"avoir_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I would have helped you"
+				"you would have finished (vous)"
 			],
 			"fr": [
-				"Je t'aurais aidé"
+				"vous auriez fini"
 			]
 		},
-		"a39e7860da0e5273a7f2c2e045e048ee": {
+		"avoir_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She could have come"
+				"they would have finished"
 			],
 			"fr": [
-				"Elle aurait pu venir"
+				"ils / elles auraient fini"
 			]
 		},
-		"cf80e5f1a58a587d8a42be185daadc6b": {
+		"etre_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I would have liked to come"
+				"I would have left"
 			],
 			"fr": [
-				"J'aurais aimé venir"
+				"je serais parti(e)"
 			]
 		},
-		"3eb2e803c0235ec6b2d00f7b014aa004": {
+		"etre_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"They would have won"
+				"you would have left (tu)"
 			],
 			"fr": [
-				"Ils auraient gagné"
+				"tu serais parti(e)"
 			]
 		},
-		"27d134bf840a5f07be451e3cc3daf259": {
+		"etre_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"If I had known, I would have come"
+				"he / she would have left"
 			],
 			"fr": [
-				"Si j'avais su, je serais venu"
+				"il / elle serait parti(e)"
 			]
 		},
-		"b38047b5ae68538694356d0b4d96cba0": {
+		"etre_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I should have studied"
+				"we would have left"
 			],
 			"fr": [
-				"J'aurais dû étudier"
+				"nous serions parti(e)s"
 			]
 		},
-		"df8eed35e6f55ea893742de3861bb5c1": {
+		"etre_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I could come tomorrow"
+				"you would have left (vous)"
 			],
 			"fr": [
-				"Je pourrais venir demain"
+				"vous seriez parti(e)(s)"
 			]
 		},
-		"d9985153c3aa5b5fac87536a7e189860": {
+		"etre_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"conditionnel présent"
+				"they would have left"
 			],
 			"fr": [
-				"le conditionnel présent"
+				"ils / elles seraient parti(e)s"
 			]
 		},
-		"1a8f289b15c05f04ae0352072d906237": {
+		"ex_su": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"conditionnel passé"
+				"If I had known, I would have come."
 			],
 			"fr": [
-				"le conditionnel passé"
+				"Si j'avais su, je serais venu."
 			]
 		},
-		"6742b85a8e435ae3b62c81e28cd201a9": {
+		"ex_etudie": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"hypothesis"
+				"If she had studied, she would have succeeded."
 			],
 			"fr": [
-				"l'hypothèse"
+				"Si elle avait étudié, elle aurait réussi."
 			]
 		},
-		"d012763ba72f56e2a0e0e422c21edd55": {
+		"ex_prefere": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"regret"
+				"We would have preferred to stay."
 			],
 			"fr": [
-				"le regret"
+				"Nous aurions préféré rester."
 			]
 		},
-		"7b39e7bce91858b991748588f4d3b962": {
+		"ex_du": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"reproach"
+				"I should have studied."
 			],
 			"fr": [
-				"le reproche"
+				"J'aurais dû étudier."
 			]
 		},
-		"8f4af1c386125720940b05196e6a7b00": {
+		"ex_pu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"past participle"
+				"You could have called."
 			],
 			"fr": [
-				"le participe passé"
+				"Tu aurais pu appeler."
 			]
 		},
-		"24277673d0a55c3f9ad567f438168a7f": {
+		"ex_aime": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"auxiliary"
+				"I would have liked to come."
 			],
 			"fr": [
-				"l'auxiliaire"
+				"J'aurais aimé venir."
 			]
 		},
-		"c3458fd69a7c5e6ab07c0d1dbc9ddbf3": {
+		"ex_elle_pu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"If I had known"
+				"She could have come."
 			],
 			"fr": [
-				"Si j'avais su"
+				"Elle aurait pu venir."
 			]
 		},
-		"a9ed21520424543c83faf5d84154fb54": {
+		"ex_cles": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I would have done it"
+				"He must have forgotten his keys."
 			],
 			"fr": [
-				"Je l'aurais fait"
+				"Il aurait oublié ses clés."
 			]
 		},
-		"b4f969ffba1b5d70a3dd01f96a68205f": {
+		"ex_gagne": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"You should have called"
+				"They must have won."
 			],
 			"fr": [
-				"Tu aurais dû appeler"
+				"Ils auraient gagné."
 			]
 		},
-		"371e5c175cab527db42ab509bfaddcee": {
+		"contrast_present": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"We would have preferred"
+				"I could come tomorrow."
 			],
 			"fr": [
-				"Nous aurions préféré"
+				"Je pourrais venir demain."
 			]
 		},
-		"3a9c3895864a5014916c8a7a1c21b2d0": {
+		"contrast_passe": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"They would have been happy"
+				"I could have come yesterday."
 			],
 			"fr": [
-				"Ils auraient été contents"
+				"J'aurais pu venir hier."
 			]
 		},
-		"8f3ec570b6075d6397be83b975ad8f32": {
+		"pattern_du": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I would have acted differently"
+				"I should have (pattern)"
 			],
 			"fr": [
-				"J'aurais agi différemment"
+				"j'aurais dû + infinitive"
 			]
 		},
-		"fd6caca5e70059c58e1a028ee62a260b": {
+		"pattern_pu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"If I had known, I would have acted differently"
+				"I could have (pattern)"
 			],
 			"fr": [
-				"Si j'avais su, j'aurais agi différemment"
+				"j'aurais pu + infinitive"
+			]
+		},
+		"pattern_aime": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I would have liked to (pattern)"
+			],
+			"fr": [
+				"j'aurais aimé + infinitive"
+			]
+		},
+		"pattern_si": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"if + past perfect, would have"
+			],
+			"fr": [
+				"si + plus-que-parfait, conditionnel passé"
+			]
+		},
+		"ex_plus_tot": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I should have left earlier."
+			],
+			"fr": [
+				"J'aurais dû partir plus tôt."
+			]
+		},
+		"ex_aide": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I could have helped."
+			],
+			"fr": [
+				"J'aurais pu aider."
+			]
+		},
+		"ex_voir": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I would have liked to see you."
+			],
+			"fr": [
+				"J'aurais aimé te voir."
 			]
 		}
 	}

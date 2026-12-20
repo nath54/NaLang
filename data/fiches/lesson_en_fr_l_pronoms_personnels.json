@@ -3,7 +3,7 @@
 	"id": "lesson_en_fr_l_pronoms_personnels",
 	"name": {
 		"en": "Subject Pronouns and Stress Pronouns",
-		"fr": "Les pronoms sujets et les pronoms toniques"
+		"fr": "Les pronoms sujets et toniques"
 	},
 	"langs": [
 		"en",
@@ -12,7 +12,7 @@
 	"lesson": "l_pronoms_personnels",
 	"curriculum": "en_fr",
 	"elements": {
-		"b1c9a4b22d165e5eb47fa7880821933f": {
+		"sub_je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,51 +23,51 @@
 				"je"
 			]
 		},
-		"a5eaea6316325660bb18083601d7835d": {
+		"sub_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you (informal)"
+				"you (informal singular)"
 			],
 			"fr": [
 				"tu"
 			]
 		},
-		"27b546c40da25731a88ced66bfcb220a": {
+		"sub_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"he"
+				"he / it (masculine)"
 			],
 			"fr": [
 				"il"
 			]
 		},
-		"19eef62de05a5591a77b4b25d9b549a1": {
+		"sub_elle": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"she"
+				"she / it (feminine)"
 			],
 			"fr": [
 				"elle"
 			]
 		},
-		"b80ab8e17ac05b1fa3b757a05137a9cc": {
+		"sub_on": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"one / we"
+				"one / we (informal)"
 			],
 			"fr": [
 				"on"
 			]
 		},
-		"2167e113b60c57c39dcbbb98afa93685": {
+		"sub_nous": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,29 +78,29 @@
 				"nous"
 			]
 		},
-		"69c58a676a4c5555ba2a8bb3d81fc0d4": {
+		"sub_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you (formal/plural)"
+				"you (formal or plural)"
 			],
 			"fr": [
 				"vous"
 			]
 		},
-		"b2df400cfae559bf99db9edd4f327e0d": {
+		"sub_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"they (masculine/mixed)"
+				"they (masculine or mixed)"
 			],
 			"fr": [
 				"ils"
 			]
 		},
-		"2ec3c80144eb5069a1bfc7566194ee3e": {
+		"sub_elles": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,84 +111,95 @@
 				"elles"
 			]
 		},
-		"f128e4c25e985d4a91141821b69dbca1": {
+		"stress_moi": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"me (stress)"
+				"me (stress pronoun)"
 			],
 			"fr": [
 				"moi"
 			]
 		},
-		"fc3661435fee58b0a58828b225d1681c": {
+		"stress_toi": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you (stress, informal)"
+				"you (informal, stress pronoun)"
 			],
 			"fr": [
 				"toi"
 			]
 		},
-		"81b1a11bd9a9527bb2f8f4b47bf8c774": {
+		"stress_lui": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"him (stress)"
+				"him (stress pronoun)"
 			],
 			"fr": [
 				"lui"
 			]
 		},
-		"f5178191e58055caa54eac6a395f2285": {
+		"stress_elle": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"her (stress)"
+				"her (stress pronoun)"
 			],
 			"fr": [
 				"elle"
 			]
 		},
-		"d549f743f6cb5ab2bc16c1ce4f665b9d": {
+		"stress_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"us (stress)"
+				"us (stress pronoun)"
 			],
 			"fr": [
 				"nous"
 			]
 		},
-		"d90c7aa09604552f9b9efe414da70bff": {
+		"stress_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"them (stress, m.)"
+				"you (formal/plural, stress pronoun)"
+			],
+			"fr": [
+				"vous"
+			]
+		},
+		"stress_eux": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"them (masculine/mixed, stress pronoun)"
 			],
 			"fr": [
 				"eux"
 			]
 		},
-		"f48cd3a9ad525e9f85b48fbfd00a8a58": {
+		"stress_elles": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"them (stress, f.)"
+				"them (feminine, stress pronoun)"
 			],
 			"fr": [
 				"elles"
 			]
 		},
-		"6a5e5c78fa285feb8db18c35bd3c329c": {
+		"with_me": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +210,7 @@
 				"avec moi"
 			]
 		},
-		"b79a59961185549d90f636813d66fa58": {
+		"at_his": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,7 +221,7 @@
 				"chez lui"
 			]
 		},
-		"e5d4742cdc9258738ab089ae5241d44a": {
+		"for_them": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,7 +232,7 @@
 				"pour eux"
 			]
 		},
-		"418e51caf8055b249bb1b67738dd3982": {
+		"according_her": {
 			"importance": {
 				"default": 0.5
 			},
@@ -232,26 +243,48 @@
 				"selon elle"
 			]
 		},
-		"11631e754017555cae0d406772b883a0": {
+		"emphasis_me": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"as for me"
+				"I am working (as for me)."
 			],
 			"fr": [
-				"moi"
+				"Moi, je travaille."
 			]
 		},
-		"5ff889a54c2b5e0c8f07199bbe24de82": {
+		"emphasis_him": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"taller than me"
+				"He is a teacher (as for him)."
 			],
 			"fr": [
-				"plus grande que moi"
+				"Lui, il est professeur."
+			]
+		},
+		"short_answer": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Who did that? — Me."
+			],
+			"fr": [
+				"Qui a fait ça ? — Moi."
+			]
+		},
+		"comparison": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is taller than me."
+			],
+			"fr": [
+				"Elle est plus grande que moi."
 			]
 		}
 	}

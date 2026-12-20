@@ -12,73 +12,139 @@
 	"lesson": "l_pronoms_reflechis",
 	"curriculum": "fr_de",
 	"elements": {
-		"bda953cd745b57a080743039df6010a8": {
+		"acc_ich": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"je me lave"
+				"je (accusatif)"
 			],
 			"de": [
-				"ich wasche mich"
+				"mich"
 			]
 		},
-		"a8bc8077c51052fbb36776609c11848f": {
+		"dat_ich": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"tu te laves"
+				"je (datif)"
 			],
 			"de": [
-				"du wäschst dich"
+				"mir"
 			]
 		},
-		"57133d5a181459df89ee401c02f96fab": {
+		"acc_du": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il/elle se lave"
+				"tu (accusatif)"
 			],
 			"de": [
-				"er/sie/es wäscht sich"
+				"dich"
 			]
 		},
-		"069a0294153357b699c6862c07de2d70": {
+		"dat_du": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"nous nous lavons"
+				"tu (datif)"
 			],
 			"de": [
-				"wir waschen uns"
+				"dir"
 			]
 		},
-		"2d5dcad12c19523f8da48ca1c475af6a": {
+		"acc_er": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"vous vous lavez"
+				"il / elle / neutre (accusatif)"
 			],
 			"de": [
-				"ihr wascht euch"
+				"sich"
 			]
 		},
-		"ad776242afda5106b0dc68bf8e33841f": {
+		"dat_er": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ils/elles se lavent"
+				"il / elle / neutre (datif)"
 			],
 			"de": [
-				"sie/Sie waschen sich"
+				"sich"
 			]
 		},
-		"18e42063cde854dbab7c92a0989f6be3": {
+		"acc_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous (accusatif)"
+			],
+			"de": [
+				"uns"
+			]
+		},
+		"dat_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous (datif)"
+			],
+			"de": [
+				"uns"
+			]
+		},
+		"acc_ihr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous (pluriel informel, accusatif)"
+			],
+			"de": [
+				"euch"
+			]
+		},
+		"dat_ihr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous (pluriel informel, datif)"
+			],
+			"de": [
+				"euch"
+			]
+		},
+		"acc_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles / vous formel (accusatif)"
+			],
+			"de": [
+				"sich"
+			]
+		},
+		"dat_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles / vous formel (datif)"
+			],
+			"de": [
+				"sich"
+			]
+		},
+		"verb_waschen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +155,29 @@
 				"sich waschen"
 			]
 		},
-		"13593678043b521587cf2f98009de553": {
+		"phrase_waschen_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je me lave"
+			],
+			"de": [
+				"ich wasche mich"
+			]
+		},
+		"phrase_waschen_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu te laves"
+			],
+			"de": [
+				"du wäschst dich"
+			]
+		},
+		"verb_ansehen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +188,7 @@
 				"sich etwas ansehen"
 			]
 		},
-		"b7d35caaa51e5ef88340280cfaa23d9f": {
+		"phrase_ansehen_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +199,7 @@
 				"ich sehe mir etwas an"
 			]
 		},
-		"fe9af29145a65b93b687075de459969a": {
+		"phrase_ansehen_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,37 +210,59 @@
 				"du siehst dir etwas an"
 			]
 		},
-		"6b0cc9a79b6953819ac4e7d63f4ed24e": {
+		"phrase_film": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je regarde un film"
+				"Je regarde un film."
 			],
 			"de": [
-				"Ich sehe mir einen Film an"
+				"Ich sehe mir einen Film an."
 			]
 		},
-		"2211da86e8055840941bb5c6b1525794": {
+		"verb_erinnern": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je me souviens de toi"
+				"se rappeler / se souvenir"
 			],
 			"de": [
-				"Ich erinnere mich an dich"
+				"sich erinnern"
 			]
 		},
-		"043a09ddff9257d48c0cfc344577d8fe": {
+		"phrase_erinnern": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il se souvient de son enfance"
+				"Je m'en souviens."
 			],
 			"de": [
-				"Er erinnert sich an seine Kindheit"
+				"Ich erinnere mich daran."
+			]
+		},
+		"verb_beeilen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"se dépêcher"
+			],
+			"de": [
+				"sich beeilen"
+			]
+		},
+		"phrase_beeilen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je me dépêche."
+			],
+			"de": [
+				"Ich beeile mich."
 			]
 		}
 	}

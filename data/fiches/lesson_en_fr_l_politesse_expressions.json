@@ -12,84 +12,18 @@
 	"lesson": "l_politesse_expressions",
 	"curriculum": "en_fr",
 	"elements": {
-		"f294c8ca01a955b985538687fb3b49ed": {
+		"hello": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"please"
-			],
-			"fr": [
-				"s'il vous plaît"
-			]
-		},
-		"986e0a712b735580a3277ee7e4454303": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"thank you"
-			],
-			"fr": [
-				"merci"
-			]
-		},
-		"aa353388972955f88ca175aa7dd02bd4": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"thank you very much"
-			],
-			"fr": [
-				"merci beaucoup"
-			]
-		},
-		"a6605f65d398583bab6a5ffbcc9b0670": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"you're welcome"
-			],
-			"fr": [
-				"de rien"
-			]
-		},
-		"16690a5ebb785292ba1e2a0dea956033": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"excuse me"
-			],
-			"fr": [
-				"excusez-moi"
-			]
-		},
-		"c6082df86d3358f6a1050ea60f24e206": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"sorry"
-			],
-			"fr": [
-				"pardon"
-			]
-		},
-		"957e871e8eaa52a99c3cb25911e916a0": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"hello"
+				"hello / good morning"
 			],
 			"fr": [
 				"bonjour"
 			]
 		},
-		"1ee79e1f6ce65d9d99c7b4c4e1bf1164": {
+		"good_evening": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +34,7 @@
 				"bonsoir"
 			]
 		},
-		"998de73f71825d73bafafb0d3dab336b": {
+		"goodbye": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +45,7 @@
 				"au revoir"
 			]
 		},
-		"cc2f511849855971ac0f344e21ee2772": {
+		"good_night": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,106 +56,150 @@
 				"bonne nuit"
 			]
 		},
-		"e23852227e6650dabfa380eaf6719f48": {
+		"please_formal": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"How are you?"
+				"please (formal / plural)"
 			],
 			"fr": [
-				"Ça va ?"
+				"s'il vous plaît"
 			]
 		},
-		"23b1cf7a600f5992bf035a365dd4ee79": {
+		"please_informal": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I'm fine, thank you"
+				"please (informal)"
 			],
 			"fr": [
-				"Ça va, merci"
+				"s'il te plaît"
 			]
 		},
-		"caced4feff8e5d08b05e7ac4f1e36887": {
+		"thank_you": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"of course"
+				"thank you"
 			],
 			"fr": [
-				"bien sûr"
+				"merci"
 			]
 		},
-		"35845ade98355fc1b65760af333d7468": {
+		"thank_you_much": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"no problem"
+				"thank you very much"
 			],
 			"fr": [
-				"pas de problème"
+				"merci beaucoup"
 			]
 		},
-		"89b6d8fb652c5321a73ee223fb0b821f": {
+		"welcome_reply": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"too bad"
+				"you're welcome"
 			],
 			"fr": [
-				"tant pis"
+				"de rien"
 			]
 		},
-		"9b744a46f73e576283089d90b85f9917": {
+		"welcome_please": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"so much the better"
+				"you're welcome / please do"
 			],
 			"fr": [
-				"tant mieux"
+				"je vous en prie"
 			]
 		},
-		"68a992f3f1d759efbbe2e5ea28ebcd1c": {
+		"excuse_formal": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"indeed"
+				"excuse me (formal)"
 			],
 			"fr": [
-				"en effet"
+				"excusez-moi"
 			]
 		},
-		"1b1508d7144a514c905d22df00ace34e": {
+		"excuse_informal": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"that works"
+				"excuse me (informal)"
 			],
 			"fr": [
-				"ça marche"
+				"excuse-moi"
 			]
 		},
-		"b19b87b1be56563aae5b33ff04d00171": {
+		"pardon": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"okay"
+				"sorry / pardon"
 			],
 			"fr": [
-				"d'accord"
+				"pardon"
 			]
 		},
-		"65304af2385159869684b58bd6755bf2": {
+		"sorry": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am sorry"
+			],
+			"fr": [
+				"je suis désolé"
+			]
+		},
+		"ex_coffee": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"A coffee, please."
+			],
+			"fr": [
+				"Un café, s'il vous plaît."
+			]
+		},
+		"ex_help": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Thank you for your help."
+			],
+			"fr": [
+				"Merci pour votre aide."
+			]
+		},
+		"ex_station": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Excuse me, where is the train station?"
+			],
+			"fr": [
+				"Excusez-moi, où est la gare ?"
+			]
+		},
+		"req_pourriez": {
 			"importance": {
 				"default": 0.5
 			},
@@ -232,7 +210,7 @@
 				"Pourriez-vous... ?"
 			]
 		},
-		"9686bd7c01135527945ccf33eba2b090": {
+		"req_voudriez": {
 			"importance": {
 				"default": 0.5
 			},
@@ -243,7 +221,18 @@
 				"Voudriez-vous... ?"
 			]
 		},
-		"c146df18b54f55958e64285c1a2f0248": {
+		"req_auriez": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Would you have...?"
+			],
+			"fr": [
+				"Auriez-vous... ?"
+			]
+		},
+		"req_voudrais": {
 			"importance": {
 				"default": 0.5
 			},
@@ -254,7 +243,7 @@
 				"Je voudrais..."
 			]
 		},
-		"ae52cdb63f515b359f1f596dbeb4832e": {
+		"req_pouvez": {
 			"importance": {
 				"default": 0.5
 			},
@@ -265,84 +254,150 @@
 				"Pouvez-vous m'aider ?"
 			]
 		},
-		"d7c09432183a56a081431201b64519bb": {
+		"ex_aider": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Excuse me, where is the station?"
+				"Could you help me?"
 			],
 			"fr": [
-				"Excusez-moi, où est la gare ?"
+				"Pourriez-vous m'aider ?"
 			]
 		},
-		"896f2b40e2635595b11d98059f09aa30": {
+		"ex_billet": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"A coffee, please"
+				"I would like a ticket to Lyon."
 			],
 			"fr": [
-				"Un café, s'il vous plaît"
+				"Je voudrais un billet pour Lyon."
 			]
 		},
-		"15ed07b4e5925d64a6bc2692ec902f84": {
+		"ex_chambre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Thank you for your help"
+				"Would you have a free room?"
 			],
 			"fr": [
-				"Merci pour votre aide"
+				"Auriez-vous une chambre libre ?"
 			]
 		},
-		"b868b03f38c85a9e802d000ba35f1e6f": {
+		"everyday_cava": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am sorry"
+				"How are you? / Is it going well?"
 			],
 			"fr": [
-				"Je suis désolé"
+				"Ça va ?"
 			]
 		},
-		"96b93a167a9755e6be3b52f7eb4c6d90": {
+		"everyday_fine": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Don't worry"
+				"I'm fine, thank you."
 			],
 			"fr": [
-				"Ne vous inquiétez pas"
+				"Ça va, merci."
 			]
 		},
-		"468a9cac084054ba9128785f50d8621a": {
+		"everyday_marche": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"See you soon"
+				"That works. / Okay."
 			],
 			"fr": [
-				"À bientôt"
+				"Ça marche."
 			]
 		},
-		"d6a45371e4a85f82b7e791d867667da7": {
+		"everyday_accord": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"See you tomorrow"
+				"Okay. / Agreed."
 			],
 			"fr": [
-				"À demain"
+				"D'accord."
 			]
 		},
-		"5c5afc02710f562f8a0c158e79279bc4": {
+		"everyday_sur": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Of course."
+			],
+			"fr": [
+				"Bien sûr."
+			]
+		},
+		"everyday_probleme": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"No problem."
+			],
+			"fr": [
+				"Pas de problème."
+			]
+		},
+		"everyday_pis": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Too bad."
+			],
+			"fr": [
+				"Tant pis."
+			]
+		},
+		"everyday_mieux": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"So much the better."
+			],
+			"fr": [
+				"Tant mieux."
+			]
+		},
+		"everyday_effet": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Indeed."
+			],
+			"fr": [
+				"En effet."
+			]
+		},
+		"everyday_inquiete": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Don't worry."
+			],
+			"fr": [
+				"Ne vous inquiétez pas."
+			]
+		},
+		"social_bienvenue": {
 			"importance": {
 				"default": 0.5
 			},
@@ -353,18 +408,18 @@
 				"Bienvenue !"
 			]
 		},
-		"3b3e5a4ad2f55a6ca5a0d0197b3e3e34": {
+		"social_enchante": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Nice to meet you"
+				"Nice to meet you."
 			],
 			"fr": [
-				"Enchanté"
+				"Enchanté(e)."
 			]
 		},
-		"9b3f435d6869590d9c667ffa60c45744": {
+		"social_journee": {
 			"importance": {
 				"default": 0.5
 			},
@@ -375,7 +430,7 @@
 				"Bonne journée !"
 			]
 		},
-		"9c2391e95c9d588bbcb591b2fa8dce1a": {
+		"social_chance": {
 			"importance": {
 				"default": 0.5
 			},
@@ -386,7 +441,7 @@
 				"Bonne chance !"
 			]
 		},
-		"f3a02edd7eaf525b9ab4e2f9383529c6": {
+		"social_felicitations": {
 			"importance": {
 				"default": 0.5
 			},
@@ -397,7 +452,7 @@
 				"Félicitations !"
 			]
 		},
-		"f6fd2d02ee9558698d47f89aabdf4503": {
+		"social_anniversaire": {
 			"importance": {
 				"default": 0.5
 			},
@@ -408,7 +463,7 @@
 				"Joyeux anniversaire !"
 			]
 		},
-		"2c625baa69f953019a537c57c2935f18": {
+		"social_annee": {
 			"importance": {
 				"default": 0.5
 			},
@@ -419,15 +474,26 @@
 				"Bonne année !"
 			]
 		},
-		"c8ff3f9b042b59a198eadf38984c9084": {
+		"social_bientot": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Merry Christmas!"
+				"See you soon!"
 			],
 			"fr": [
-				"Joyeux Noël !"
+				"À bientôt !"
+			]
+		},
+		"social_demain": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"See you tomorrow!"
+			],
+			"fr": [
+				"À demain !"
 			]
 		}
 	}

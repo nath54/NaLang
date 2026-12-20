@@ -12,18 +12,7 @@
 	"lesson": "l_loisirs",
 	"curriculum": "en_fr",
 	"elements": {
-		"855f3b92b2875d6eb089d58862326227": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"hobby"
-			],
-			"fr": [
-				"le passe-temps"
-			]
-		},
-		"9de1f49b95f45a319f63411d620c2e0e": {
+		"sport_sport": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,18 +23,18 @@
 				"le sport"
 			]
 		},
-		"d83be7effbcd53f7af547385e17467be": {
+		"sport_foot": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"soccer"
+				"soccer / football"
 			],
 			"fr": [
 				"le football"
 			]
 		},
-		"41a7eebe31a850078102de270db324c4": {
+		"sport_tennis": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +45,7 @@
 				"le tennis"
 			]
 		},
-		"19783d7086385ee280569c95b79a74eb": {
+		"sport_basket": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +56,7 @@
 				"le basket-ball"
 			]
 		},
-		"5bebc33ce756562e849ce663031704d6": {
+		"sport_natation": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +67,7 @@
 				"la natation"
 			]
 		},
-		"63f1fcae95e45074b9455f8aeec5894f": {
+		"sport_cyclisme": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +78,7 @@
 				"le cyclisme"
 			]
 		},
-		"a163280f6e1b5ce18c349bff235fce2c": {
+		"sport_course": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,51 +89,7 @@
 				"la course"
 			]
 		},
-		"af1165e762365e20bd9125cd08c9a021": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to run"
-			],
-			"fr": [
-				"courir"
-			]
-		},
-		"2b2cd1f622615a7f9e4b5298895c15af": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to swim"
-			],
-			"fr": [
-				"nager"
-			]
-		},
-		"f49588af11355201ba8c6065585f3d25": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to play"
-			],
-			"fr": [
-				"jouer"
-			]
-		},
-		"9bcad814e37f5e7c8f74367dbd9f5bd5": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to ride a bike"
-			],
-			"fr": [
-				"faire du vélo"
-			]
-		},
-		"362550c708d752f995e2710dc7d5e4a9": {
+		"sport_equipe": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +100,7 @@
 				"l'équipe"
 			]
 		},
-		"d7c1e29d7c815706bc16d84b5726e7d5": {
+		"sport_match": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +111,7 @@
 				"le match"
 			]
 		},
-		"8dd4ad335a96511f8a64e5c35e72aca9": {
+		"sport_salle": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +122,84 @@
 				"la salle de sport"
 			]
 		},
-		"2870299b3887514baf6dbd49d6a398e3": {
+		"act_foot": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to play soccer"
+			],
+			"fr": [
+				"jouer au football"
+			]
+		},
+		"act_tennis": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to play tennis"
+			],
+			"fr": [
+				"jouer au tennis"
+			]
+		},
+		"act_velo": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to ride a bike"
+			],
+			"fr": [
+				"faire du vélo"
+			]
+		},
+		"act_nager": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to swim"
+			],
+			"fr": [
+				"nager"
+			]
+		},
+		"act_courir": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to run"
+			],
+			"fr": [
+				"courir"
+			]
+		},
+		"ex_tennis": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I play tennis on Saturdays."
+			],
+			"fr": [
+				"Je joue au tennis le samedi."
+			]
+		},
+		"ex_velo": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She rides a bike every day."
+			],
+			"fr": [
+				"Elle fait du vélo tous les jours."
+			]
+		},
+		"art_lecture": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,7 +210,7 @@
 				"la lecture"
 			]
 		},
-		"a6d85bf6d86d59b982fc2112abd4fc07": {
+		"art_livre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +221,7 @@
 				"le livre"
 			]
 		},
-		"d2de8708578c553089ebebcb4ccf0983": {
+		"art_musique": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,18 +232,7 @@
 				"la musique"
 			]
 		},
-		"21389abf221054c9862ba858693f3d72": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to play guitar"
-			],
-			"fr": [
-				"jouer de la guitare"
-			]
-		},
-		"3a65c56f3bb756b3955fcb0e2a45ff72": {
+		"art_peinture": {
 			"importance": {
 				"default": 0.5
 			},
@@ -232,7 +243,7 @@
 				"la peinture"
 			]
 		},
-		"5cfbb18a26d053428a96cf12969a63c7": {
+		"art_dessin": {
 			"importance": {
 				"default": 0.5
 			},
@@ -243,18 +254,18 @@
 				"le dessin"
 			]
 		},
-		"0fd6930851775560bfb47d3996f3408d": {
+		"art_cinema": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"movie theater"
+				"movie theater / cinema"
 			],
 			"fr": [
 				"le cinéma"
 			]
 		},
-		"67f71c2aa18f5d478892d0b98fd79a7b": {
+		"art_film": {
 			"importance": {
 				"default": 0.5
 			},
@@ -265,7 +276,7 @@
 				"le film"
 			]
 		},
-		"d677755f81ed5047b796aa2f7996c242": {
+		"art_concert": {
 			"importance": {
 				"default": 0.5
 			},
@@ -276,7 +287,7 @@
 				"le concert"
 			]
 		},
-		"c44c14c7519e54288eeb4a4046145911": {
+		"art_musee": {
 			"importance": {
 				"default": 0.5
 			},
@@ -287,7 +298,7 @@
 				"le musée"
 			]
 		},
-		"c99247671d845d2cb35368c29b8aab40": {
+		"art_theatre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -298,183 +309,51 @@
 				"le théâtre"
 			]
 		},
-		"5314e81b39de51e89d6d40143c90b020": {
+		"verb_lire": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"game"
+				"to read"
 			],
 			"fr": [
-				"le jeu"
+				"lire"
 			]
 		},
-		"8fdcdca5990a54829ebe5b667f8d41e5": {
+		"verb_guitare": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"video game"
+				"to play guitar"
 			],
 			"fr": [
-				"le jeu vidéo"
+				"jouer de la guitare"
 			]
 		},
-		"e9476b3074095a14ab30dd43be2d9e33": {
+		"verb_dessiner": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"board game"
+				"to draw"
 			],
 			"fr": [
-				"le jeu de société"
+				"dessiner"
 			]
 		},
-		"1da440ba4efa5566a0e5ea2a3fc0a775": {
+		"verb_peindre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"hiking"
+				"to paint"
 			],
 			"fr": [
-				"la randonnée"
+				"peindre"
 			]
 		},
-		"1cff2dd16b6859a5a3cacee69ae0de04": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"walking"
-			],
-			"fr": [
-				"la marche"
-			]
-		},
-		"aee7cbd5a6025622b2586dc665efea39": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"fishing"
-			],
-			"fr": [
-				"la pêche"
-			]
-		},
-		"37c936f8bf0350f4a517b8e8d0d57eab": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"camping"
-			],
-			"fr": [
-				"le camping"
-			]
-		},
-		"dcff4f4391d75b60bc6ffcd337326392": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"beach"
-			],
-			"fr": [
-				"la plage"
-			]
-		},
-		"e44fe46a55545c359514a0ad8eda2553": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"park"
-			],
-			"fr": [
-				"le parc"
-			]
-		},
-		"6a571a092ffb50dba3f1d389d28e4db9": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"garden"
-			],
-			"fr": [
-				"le jardin"
-			]
-		},
-		"6a8365033ec1531e8d01ab57a368b2c7": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"photography"
-			],
-			"fr": [
-				"la photographie"
-			]
-		},
-		"c38c68b4d8cc5a02b6cf41d8cb927a06": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to collect"
-			],
-			"fr": [
-				"collectionner"
-			]
-		},
-		"35d628b9f2fa5ea0ab47490cd01e933b": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"collection"
-			],
-			"fr": [
-				"la collection"
-			]
-		},
-		"6f110497e3405f3985bfff936a7de69f": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"dance"
-			],
-			"fr": [
-				"la danse"
-			]
-		},
-		"f8a5abe6ed015f49b9ebda53f0e2905e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to dance"
-			],
-			"fr": [
-				"danser"
-			]
-		},
-		"0265c88979575b5bbb6870d7b294c55e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"singing"
-			],
-			"fr": [
-				"le chant"
-			]
-		},
-		"8babf071f52d59f7b40057ddb6116bcf": {
+		"verb_chanter": {
 			"importance": {
 				"default": 0.5
 			},
@@ -485,18 +364,183 @@
 				"chanter"
 			]
 		},
-		"587cc2b4cb6c581889251a7cdd2a0ae2": {
+		"verb_danser": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"cooking"
+				"to dance"
 			],
 			"fr": [
-				"la cuisine"
+				"danser"
 			]
 		},
-		"d0a40b0b3f255b1c920cb534e8a0f371": {
+		"ex_romans": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I like reading novels."
+			],
+			"fr": [
+				"J'aime lire des romans."
+			]
+		},
+		"ex_guitare": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He plays guitar."
+			],
+			"fr": [
+				"Il joue de la guitare."
+			]
+		},
+		"leis_jeu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"game"
+			],
+			"fr": [
+				"le jeu"
+			]
+		},
+		"leis_video": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"video game"
+			],
+			"fr": [
+				"le jeu vidéo"
+			]
+		},
+		"leis_societe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"board game"
+			],
+			"fr": [
+				"le jeu de société"
+			]
+		},
+		"leis_randonnee": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"hiking"
+			],
+			"fr": [
+				"la randonnée"
+			]
+		},
+		"leis_marche": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"walking"
+			],
+			"fr": [
+				"la marche"
+			]
+		},
+		"leis_peche": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"fishing"
+			],
+			"fr": [
+				"la pêche"
+			]
+		},
+		"leis_camping": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"camping"
+			],
+			"fr": [
+				"le camping"
+			]
+		},
+		"leis_plage": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"beach"
+			],
+			"fr": [
+				"la plage"
+			]
+		},
+		"leis_parc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"park"
+			],
+			"fr": [
+				"le parc"
+			]
+		},
+		"leis_jardin": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"garden"
+			],
+			"fr": [
+				"le jardin"
+			]
+		},
+		"leis_photo": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"photography"
+			],
+			"fr": [
+				"la photographie"
+			]
+		},
+		"leis_collection": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"collection"
+			],
+			"fr": [
+				"la collection"
+			]
+		},
+		"verb_collectionner": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to collect"
+			],
+			"fr": [
+				"collectionner"
+			]
+		},
+		"verb_cuisiner": {
 			"importance": {
 				"default": 0.5
 			},
@@ -507,51 +551,29 @@
 				"cuisiner"
 			]
 		},
-		"64eca743baf05d3391e12aa753ed2a6a": {
+		"verb_promener": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I like..."
+				"to go for a walk"
 			],
 			"fr": [
-				"J'aime..."
+				"se promener"
 			]
 		},
-		"ab6308269e005007a4e01b349f76deae": {
+		"talk_passe_temps": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I don't like..."
+				"hobby"
 			],
 			"fr": [
-				"Je n'aime pas..."
+				"le passe-temps"
 			]
 		},
-		"e09194028df552dfa3ce6f2d998790a8": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I prefer..."
-			],
-			"fr": [
-				"Je préfère..."
-			]
-		},
-		"183be3ba12f35f57bf2d104c53395985": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"What do you do in your free time?"
-			],
-			"fr": [
-				"Que fais-tu pendant ton temps libre ?"
-			]
-		},
-		"b851205659e15b91beeecbe0ac9d096a": {
+		"talk_temps_libre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -562,81 +584,81 @@
 				"le temps libre"
 			]
 		},
-		"eb20b40accf05fea85f0166858f5028c": {
+		"talk_aime": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I play tennis on Saturdays"
+				"I like..."
 			],
 			"fr": [
-				"Je joue au tennis le samedi"
+				"J'aime..."
 			]
 		},
-		"5c234363aa3b50bb8f8145a298dcc0e9": {
+		"talk_aime_pas": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She rides a bike every day"
+				"I don't like..."
 			],
 			"fr": [
-				"Elle fait du vélo tous les jours"
+				"Je n'aime pas..."
 			]
 		},
-		"e206b85f3b5258cbb227d2f98abf2445": {
+		"talk_prefere": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I like reading novels"
+				"I prefer..."
 			],
 			"fr": [
-				"J'aime lire des romans"
+				"Je préfère..."
 			]
 		},
-		"387fbcdd491b56e393678ee97ef1573e": {
+		"talk_question": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He plays guitar"
+				"What do you do in your free time?"
 			],
 			"fr": [
-				"Il joue de la guitare"
+				"Que fais-tu pendant ton temps libre ?"
 			]
 		},
-		"f56a86edad73554e870ee023542fbac8": {
+		"ex_libre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"In my free time, I read and play sports"
+				"In my free time, I read and play sports."
 			],
 			"fr": [
-				"Pendant mon temps libre, je lis et je fais du sport"
+				"Pendant mon temps libre, je lis et je fais du sport."
 			]
 		},
-		"3839fa23ca56512bbc7729e5b00f9457": {
+		"ex_plage": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"We go to the beach in summer"
+				"We go to the beach in summer."
 			],
 			"fr": [
-				"Nous allons à la plage en été"
+				"Nous allons à la plage en été."
 			]
 		},
-		"6177cff648cb5141bbee604a74ad715d": {
+		"ex_timbres": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She collects stamps"
+				"She collects stamps."
 			],
 			"fr": [
-				"Elle collectionne les timbres"
+				"Elle collectionne les timbres."
 			]
 		}
 	}

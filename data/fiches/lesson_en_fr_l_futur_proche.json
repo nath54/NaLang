@@ -12,84 +12,139 @@
 	"lesson": "l_futur_proche",
 	"curriculum": "en_fr",
 	"elements": {
-		"139754c6d9715569a8ff833c18994451": {
+		"ex_parler": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am going to speak"
+				"I am going to speak."
 			],
 			"fr": [
-				"Je vais parler"
+				"Je vais parler."
 			]
 		},
-		"5982f5f070ae5cfba6b40b95f889b60c": {
+		"ex_finir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you are going to finish"
+				"You are going to finish."
 			],
 			"fr": [
-				"tu vas finir"
+				"Tu vas finir."
 			]
 		},
-		"f4d9d2745e485111ba3442da70516cbc": {
+		"ex_vendre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"he is going to sell"
+				"He is going to sell his car."
 			],
 			"fr": [
-				"il va vendre"
+				"Il va vendre sa voiture."
 			]
 		},
-		"93acd747f1f256c7ab52ad9656f9c4dc": {
+		"ex_partir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"we are going to leave"
+				"We are going to leave."
 			],
 			"fr": [
-				"nous allons partir"
+				"Nous allons partir."
 			]
 		},
-		"0dbb584f0e3a5c57bdf2ee4c6f1eec40": {
+		"ex_arriver": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"they are going to arrive"
+				"You are going to arrive soon."
 			],
 			"fr": [
-				"ils vont arriver"
+				"Vous allez arriver bientôt."
 			]
 		},
-		"668b8532cd275edf8e362187376c5faf": {
+		"ex_manger": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am not going to come"
+				"They are going to eat."
 			],
 			"fr": [
-				"Je ne vais pas venir"
+				"Ils vont manger."
 			]
 		},
-		"2353030be60e5bd88851cc00280a9d83": {
+		"neg_venir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"she is not going to work"
+				"I am not going to come."
 			],
 			"fr": [
-				"Elle ne va pas travailler"
+				"Je ne vais pas venir."
 			]
 		},
-		"98fe417507115258962ed86de2e5948b": {
+		"neg_travailler": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is not going to work."
+			],
+			"fr": [
+				"Elle ne va pas travailler."
+			]
+		},
+		"neg_rester": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We are not going to stay."
+			],
+			"fr": [
+				"Nous n'allons pas rester."
+			]
+		},
+		"q_int": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Are you going to come? (intonation)"
+			],
+			"fr": [
+				"Tu vas venir ?"
+			]
+		},
+		"q_est_ce_que": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Are you going to come? (est-ce que)"
+			],
+			"fr": [
+				"Est-ce que tu vas venir ?"
+			]
+		},
+		"q_inversion": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Are you going to come? (inversion)"
+			],
+			"fr": [
+				"Vas-tu venir ?"
+			]
+		},
+		"time_demain": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +155,7 @@
 				"demain"
 			]
 		},
-		"ca32a17b603c507bb5e0040ee36b1117": {
+		"time_soir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +166,7 @@
 				"ce soir"
 			]
 		},
-		"1d1bc75aaa4d5bf48c98bcf239f2ab22": {
+		"time_semaine": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +177,7 @@
 				"cette semaine"
 			]
 		},
-		"957403ee7d2757059474baf46482f789": {
+		"time_prochaine": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +188,7 @@
 				"la semaine prochaine"
 			]
 		},
-		"51608cbcbc5c5e9a8f71998fadecaaa3": {
+		"time_mois": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +199,7 @@
 				"le mois prochain"
 			]
 		},
-		"bde66b37f39455e5ae5b4f853038e5ba": {
+		"time_bientot": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +210,7 @@
 				"bientôt"
 			]
 		},
-		"5f10608646455741b4776350ec456789": {
+		"time_tout_de_suite": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,26 +221,48 @@
 				"tout de suite"
 			]
 		},
-		"842f500a8b8e589b886011452258af50": {
+		"ex_demain": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Are you going to come?"
+				"I am going to leave tomorrow."
 			],
 			"fr": [
-				"Tu vas venir ?"
+				"Je vais partir demain."
 			]
 		},
-		"b6348289a5b45088a9f265c44ffbf1cd": {
+		"ex_un_jour": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am going to call you"
+				"I will leave one day."
 			],
 			"fr": [
-				"Je vais t'appeler"
+				"Je partirai un jour."
+			]
+		},
+		"ex_cinq_minutes": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am going to leave in five minutes."
+			],
+			"fr": [
+				"Je vais partir dans cinq minutes."
+			]
+		},
+		"ex_annee_prochaine": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I will leave next year."
+			],
+			"fr": [
+				"Je partirai l'année prochaine."
 			]
 		}
 	}

@@ -12,29 +12,139 @@
 	"lesson": "l_adjectifs_possessifs_demonstratifs",
 	"curriculum": "en_fr",
 	"elements": {
-		"e3e2f8a317cf5ca1938095842d931d93": {
+		"my_m": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"my (masculine)"
+				"my (masculine singular)"
 			],
 			"fr": [
 				"mon"
 			]
 		},
-		"aa51391c11ee5911ad7f0dec56042fa6": {
+		"my_f": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"my (feminine)"
+				"my (feminine singular)"
 			],
 			"fr": [
 				"ma"
 			]
 		},
-		"c402e43891f955cdbb762a7f08e1d8ee": {
+		"your_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"your informal (masculine singular)"
+			],
+			"fr": [
+				"ton"
+			]
+		},
+		"your_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"your informal (feminine singular)"
+			],
+			"fr": [
+				"ta"
+			]
+		},
+		"his_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"his / her (masculine singular)"
+			],
+			"fr": [
+				"son"
+			]
+		},
+		"his_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"his / her (feminine singular)"
+			],
+			"fr": [
+				"sa"
+			]
+		},
+		"our_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"our (masculine singular)"
+			],
+			"fr": [
+				"notre"
+			]
+		},
+		"our_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"our (feminine singular)"
+			],
+			"fr": [
+				"notre"
+			]
+		},
+		"your_formal_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"your formal/plural (masculine singular)"
+			],
+			"fr": [
+				"votre"
+			]
+		},
+		"your_formal_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"your formal/plural (feminine singular)"
+			],
+			"fr": [
+				"votre"
+			]
+		},
+		"their_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"their (masculine singular)"
+			],
+			"fr": [
+				"leur"
+			]
+		},
+		"their_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"their (feminine singular)"
+			],
+			"fr": [
+				"leur"
+			]
+		},
+		"my_pl": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,84 +155,29 @@
 				"mes"
 			]
 		},
-		"b4c8e7b8f09b5c56a09ed7691accd472": {
+		"your_pl": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"your (informal masculine)"
-			],
-			"fr": [
-				"ton"
-			]
-		},
-		"9c17c455680a5c42b3ef55e4fe12b87c": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"your (informal feminine)"
-			],
-			"fr": [
-				"ta"
-			]
-		},
-		"4a0cdc02aaad5d17bc6552b46f32c401": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"your (informal plural)"
+				"your informal (plural)"
 			],
 			"fr": [
 				"tes"
 			]
 		},
-		"40589692741150ffba3725e6e8433b3e": {
+		"his_pl": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"his or her (masculine)"
-			],
-			"fr": [
-				"son"
-			]
-		},
-		"1fe739075ee45d13a60f764198a9fd69": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"his or her (feminine)"
-			],
-			"fr": [
-				"sa"
-			]
-		},
-		"a13da3b0664a5889adb3d7ea6479d748": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"his or her (plural)"
+				"his / her (plural)"
 			],
 			"fr": [
 				"ses"
 			]
 		},
-		"0db5e6ea085f5544b5d1a0ac2359e849": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"our (singular)"
-			],
-			"fr": [
-				"notre"
-			]
-		},
-		"4c9140a1b9b95a84ae8f22a3e7957023": {
+		"our_pl": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,40 +188,18 @@
 				"nos"
 			]
 		},
-		"4ff64b8e514a5710b95b6b704fb621ae": {
+		"your_formal_pl": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"your (formal singular)"
-			],
-			"fr": [
-				"votre"
-			]
-		},
-		"ef6742b2706c5cc7b396da5f04a74fa9": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"your (formal plural)"
+				"your formal/plural (plural)"
 			],
 			"fr": [
 				"vos"
 			]
 		},
-		"89ea0e2c3a165e0e9642aa8f850135b2": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"their (singular)"
-			],
-			"fr": [
-				"leur"
-			]
-		},
-		"87495c223e085bd4b1a65cebe4d02048": {
+		"their_pl": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,51 +210,7 @@
 				"leurs"
 			]
 		},
-		"6d0a907d32295e9481e1dda0467811f0": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"this or that (masculine)"
-			],
-			"fr": [
-				"ce"
-			]
-		},
-		"525a1b46338f5babbb05e051e42c0d4d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"this or that (masculine before vowel)"
-			],
-			"fr": [
-				"cet"
-			]
-		},
-		"8ebf304054b3543ca45c70dbab323d95": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"this or that (feminine)"
-			],
-			"fr": [
-				"cette"
-			]
-		},
-		"7ff7c540755c58c499acbea250c66951": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"these or those"
-			],
-			"fr": [
-				"ces"
-			]
-		},
-		"8a73678702c4542f9c2d3f70a9d1775c": {
+		"my_father": {
 			"importance": {
 				"default": 0.5
 			},
@@ -232,7 +221,7 @@
 				"mon père"
 			]
 		},
-		"f4182b8fe471570b8e835c0535c8d39f": {
+		"my_mother": {
 			"importance": {
 				"default": 0.5
 			},
@@ -243,7 +232,7 @@
 				"ma mère"
 			]
 		},
-		"6b11b798d02853bca93f1d65bc3e9564": {
+		"my_parents": {
 			"importance": {
 				"default": 0.5
 			},
@@ -254,73 +243,7 @@
 				"mes parents"
 			]
 		},
-		"3e83c9c5f5f25d2b8fddb49f814671d7": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"your brother"
-			],
-			"fr": [
-				"ton frère"
-			]
-		},
-		"4ed2766ffc995627ac651ac4780cdce9": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"your sister"
-			],
-			"fr": [
-				"ta sœur"
-			]
-		},
-		"c1655490d35351a2bd1aded027aee8fd": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"his or her book"
-			],
-			"fr": [
-				"son livre"
-			]
-		},
-		"95617279ee1454b5958de45645157026": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"our house"
-			],
-			"fr": [
-				"notre maison"
-			]
-		},
-		"887ce167237f5d57bec20d227551cfb3": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"your children"
-			],
-			"fr": [
-				"vos enfants"
-			]
-		},
-		"cddbab7eef965cb5890da42f0bf811b4": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"their children"
-			],
-			"fr": [
-				"leurs enfants"
-			]
-		},
-		"a1435ecde4925338bd1215a50a3ad33e": {
+		"their_house": {
 			"importance": {
 				"default": 0.5
 			},
@@ -331,62 +254,18 @@
 				"leur maison"
 			]
 		},
-		"b773c86684395f3d9199d6bcd8c2d96f": {
+		"their_children": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"this man"
+				"their children"
 			],
 			"fr": [
-				"cet homme"
+				"leurs enfants"
 			]
 		},
-		"e23da84f509a5514bcbe0fcb8f52d82a": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"this house"
-			],
-			"fr": [
-				"cette maison"
-			]
-		},
-		"43b7a6ec6f2d52268b6e4dd90080cedf": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"these shoes"
-			],
-			"fr": [
-				"ces chaussures"
-			]
-		},
-		"07887ae5e8f75c8ca5d829e3a74a5dd5": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"this book"
-			],
-			"fr": [
-				"ce livre"
-			]
-		},
-		"77faa99db0df5a209f9e4b83a8704518": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"my school"
-			],
-			"fr": [
-				"mon école"
-			]
-		},
-		"dbc969f2bdfd5c0eaebb20f285d6a854": {
+		"mon_amie": {
 			"importance": {
 				"default": 0.5
 			},
@@ -397,81 +276,180 @@
 				"mon amie"
 			]
 		},
-		"e9d9efa4c23455cfa4a0e95d1bbff6c8": {
+		"mon_ecole": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"My father is a doctor"
+				"my school"
 			],
 			"fr": [
-				"Mon père est médecin"
+				"mon école"
 			]
 		},
-		"9bb1acd92cfe5dc7a0f19b52e41601f5": {
+		"ton_histoire": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Their children are playing outside"
+				"your story"
 			],
 			"fr": [
-				"Leurs enfants jouent dehors"
+				"ton histoire"
 			]
 		},
-		"cbeff3b26ec55607b75d1df1260039cc": {
+		"dem_ce": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"This man is my neighbor"
+				"this / that + masculine singular noun"
 			],
 			"fr": [
-				"Cet homme est mon voisin"
+				"ce"
 			]
 		},
-		"2f0462af0b1650f1af781392685ab4bc": {
+		"dem_cet": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"These shoes are beautiful"
+				"this / that + masculine singular noun starting with a vowel or silent h"
 			],
 			"fr": [
-				"Ces chaussures sont belles"
+				"cet"
 			]
 		},
-		"9b2e419803565ab499887e12f557de24": {
+		"dem_cette": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"My school is big"
+				"this / that + feminine singular noun"
 			],
 			"fr": [
-				"Mon école est grande"
+				"cette"
 			]
 		},
-		"bc0609f6fc115c1686872885a2ae23df": {
+		"dem_ces": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"This newspaper is interesting"
+				"these / those + plural noun"
 			],
 			"fr": [
-				"Ce journal est intéressant"
+				"ces"
 			]
 		},
-		"c1b01edec9b45036b674116ba48dcb51": {
+		"this_book": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"My friend lives in this house with her parents"
+				"this book"
 			],
 			"fr": [
-				"Mon amie habite dans cette maison avec ses parents"
+				"ce livre"
+			]
+		},
+		"this_man": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"this man"
+			],
+			"fr": [
+				"cet homme"
+			]
+		},
+		"this_house": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"this house"
+			],
+			"fr": [
+				"cette maison"
+			]
+		},
+		"these_shoes": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"these shoes"
+			],
+			"fr": [
+				"ces chaussures"
+			]
+		},
+		"ex_soeur": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He loves his sister."
+			],
+			"fr": [
+				"Il aime sa sœur."
+			]
+		},
+		"ex_frere": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She loves her brother."
+			],
+			"fr": [
+				"Elle aime son frère."
+			]
+		},
+		"ex_journal": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"This newspaper is interesting."
+			],
+			"fr": [
+				"Ce journal est intéressant."
+			]
+		},
+		"ex_voisin": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"This man is my neighbor."
+			],
+			"fr": [
+				"Cet homme est mon voisin."
+			]
+		},
+		"ex_grande": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"This house is big."
+			],
+			"fr": [
+				"Cette maison est grande."
+			]
+		},
+		"ex_belles": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"These shoes are beautiful."
+			],
+			"fr": [
+				"Ces chaussures sont belles."
 			]
 		}
 	}

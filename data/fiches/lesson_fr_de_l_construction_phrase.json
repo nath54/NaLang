@@ -12,7 +12,51 @@
 	"lesson": "l_construction_phrase",
 	"curriculum": "fr_de",
 	"elements": {
-		"e09efcb2aa42509a87eba17921b6db2b": {
+		"dass": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"que"
+			],
+			"de": [
+				"dass"
+			]
+		},
+		"weil": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"parce que"
+			],
+			"de": [
+				"weil"
+			]
+		},
+		"obwohl": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bien que"
+			],
+			"de": [
+				"obwohl"
+			]
+		},
+		"wenn": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"si"
+			],
+			"de": [
+				"wenn"
+			]
+		},
+		"ex_cinema": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +67,7 @@
 				"Ich gehe ins Kino."
 			]
 		},
-		"2199282f640e54168bdc2b79c879eaf2": {
+		"ex_livre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +78,7 @@
 				"Er liest ein Buch."
 			]
 		},
-		"f9ec6c74042853d68ae9a9f0c521fb03": {
+		"ex_film": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +89,7 @@
 				"Ich will einen Film sehen."
 			]
 		},
-		"32f05f1043605eba901786d974029d2d": {
+		"ex_maison": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +100,7 @@
 				"Er hat das Haus verlassen."
 			]
 		},
-		"b877f4cb3f8b5a0ba40e1d1fda1a1a42": {
+		"ex_question_cinema": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +111,7 @@
 				"Gehen Sie ins Kino?"
 			]
 		},
-		"4d80323106765cd1a24c17508abf20db": {
+		"ex_question_livre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +122,7 @@
 				"Liest du ein Buch?"
 			]
 		},
-		"a1d3af84397f5fa5a96e53478353da58": {
+		"ex_quand": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +133,7 @@
 				"Wann kommst du?"
 			]
 		},
-		"be27678c560d5e468c6e43e8fa569c68": {
+		"ex_ou": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +144,7 @@
 				"Wo wohnt er?"
 			]
 		},
-		"35b307f4704f55be83e5182e84332564": {
+		"ex_sait_cinema": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +155,7 @@
 				"Ich weiß, dass er ins Kino geht."
 			]
 		},
-		"ad672d4013e45f5b842d04340d9a144d": {
+		"ex_dit_livre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +166,7 @@
 				"Er sagt, dass er ein Buch liest."
 			]
 		},
-		"0705860738be5881b7b036778e0e8805": {
+		"ex_bus": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +177,7 @@
 				"Er fährt jeden Tag mit dem Bus zur Arbeit."
 			]
 		},
-		"d01e7ca5760a55aab42402312cc42edb": {
+		"ex_restes": {
 			"importance": {
 				"default": 0.5
 			},

@@ -12,183 +12,139 @@
 	"lesson": "l_present_irreguliers",
 	"curriculum": "en_fr",
 	"elements": {
-		"3444d473f2e2543ea2d35228f5b481da": {
+		"etre_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to be"
+				"I am"
 			],
 			"fr": [
-				"être"
+				"je suis"
 			]
 		},
-		"0d832176a19d5af8bcd64cbb578ff1c1": {
+		"etre_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to have"
+				"you are (tu)"
 			],
 			"fr": [
-				"avoir"
+				"tu es"
 			]
 		},
-		"5c22b6f52e4c53c29c7df2d8bda022bb": {
+		"etre_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to go"
+				"he / she is"
 			],
 			"fr": [
-				"aller"
+				"il / elle est"
 			]
 		},
-		"86fb43bb563750ee82642b297bb393e3": {
+		"etre_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to do / to make"
+				"we are"
 			],
 			"fr": [
-				"faire"
+				"nous sommes"
 			]
 		},
-		"406ddbaa364a538798f744753948a184": {
+		"etre_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to take"
+				"you are (vous)"
 			],
 			"fr": [
-				"prendre"
+				"vous êtes"
 			]
 		},
-		"c1231f98457356c89dff30059ac153fa": {
+		"etre_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to come"
+				"they are"
 			],
 			"fr": [
-				"venir"
+				"ils / elles sont"
 			]
 		},
-		"c9dc53694bb25f8d9ded87794bd4b71a": {
+		"avoir_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"can / to be able"
+				"I have"
 			],
 			"fr": [
-				"pouvoir"
+				"j'ai"
 			]
 		},
-		"d02af5f144975c618fffbdd670aa3f5a": {
+		"avoir_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to want"
+				"you have (tu)"
 			],
 			"fr": [
-				"vouloir"
+				"tu as"
 			]
 		},
-		"b97363c276fb52f0a8318f9737b2b6f9": {
+		"avoir_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"must / to have to"
+				"he / she has"
 			],
 			"fr": [
-				"devoir"
+				"il / elle a"
 			]
 		},
-		"1395d072c3d05b06817cccd1f8d785e9": {
+		"avoir_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to know (facts)"
+				"we have"
 			],
 			"fr": [
-				"savoir"
+				"nous avons"
 			]
 		},
-		"b89914fa1b1c5d279719d6e6d15edbb0": {
+		"avoir_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to see"
+				"you have (vous)"
 			],
 			"fr": [
-				"voir"
+				"vous avez"
 			]
 		},
-		"857ddb2ba9fc5b6e82a8adb01698c33a": {
+		"avoir_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to say"
+				"they have"
 			],
 			"fr": [
-				"dire"
+				"ils / elles ont"
 			]
 		},
-		"fc28471bafa459a7ba3e175bb312bb76": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to put"
-			],
-			"fr": [
-				"mettre"
-			]
-		},
-		"fe98931a32fb5a39bb9f9570899740dd": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to leave"
-			],
-			"fr": [
-				"partir"
-			]
-		},
-		"1bf3dc8390a75dc6b19801ef1c16087e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to go out"
-			],
-			"fr": [
-				"sortir"
-			]
-		},
-		"68b6b82a3b335ce6b155f57120da9905": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to sleep"
-			],
-			"fr": [
-				"dormir"
-			]
-		},
-		"a215b85b898e5e5094848ae403b84279": {
+		"aller_je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,51 +155,128 @@
 				"je vais"
 			]
 		},
-		"bdcb3b592e7c5b72aec0c94f033b02db": {
+		"aller_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"we can"
+				"you go (tu)"
 			],
 			"fr": [
-				"nous pouvons"
+				"tu vas"
 			]
 		},
-		"b8dc960597fd52dbadd9716ef3ca706e": {
+		"aller_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"they want"
+				"he / she goes"
 			],
 			"fr": [
-				"ils veulent"
+				"il / elle va"
 			]
 		},
-		"1dc108355e1c501fb75b75e1d06f9e48": {
+		"aller_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"they take the train"
+				"we go"
 			],
 			"fr": [
-				"Ils prennent le train"
+				"nous allons"
 			]
 		},
-		"0691b6adbcf6592aa276cd37400e1e64": {
+		"aller_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"she comes"
+				"you go (vous)"
 			],
 			"fr": [
-				"elle vient"
+				"vous allez"
 			]
 		},
-		"98a1990242a45bd6acaedded4e0121b6": {
+		"aller_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they go"
+			],
+			"fr": [
+				"ils / elles vont"
+			]
+		},
+		"faire_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I do / make"
+			],
+			"fr": [
+				"je fais"
+			]
+		},
+		"faire_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you do / make (tu)"
+			],
+			"fr": [
+				"tu fais"
+			]
+		},
+		"faire_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"he / she does / makes"
+			],
+			"fr": [
+				"il / elle fait"
+			]
+		},
+		"faire_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we do / make"
+			],
+			"fr": [
+				"nous faisons"
+			]
+		},
+		"faire_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you do / make (vous)"
+			],
+			"fr": [
+				"vous faites"
+			]
+		},
+		"faire_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they do / make"
+			],
+			"fr": [
+				"ils / elles font"
+			]
+		},
+		"prendre_je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -254,59 +287,554 @@
 				"je prends"
 			]
 		},
-		"cf71fb3ba552569f9f1af4281ab5a3ce": {
+		"prendre_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"he says the truth"
+				"you take (tu)"
 			],
 			"fr": [
-				"Il dit la vérité"
+				"tu prends"
 			]
 		},
-		"c12adb68682354cc8f4875163b716ebe": {
+		"prendre_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"we see the film"
+				"he / she takes"
 			],
 			"fr": [
-				"Nous voyons le film"
+				"il / elle prend"
 			]
 		},
-		"09d08e5eb04058de851592c1f780008d": {
+		"prendre_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I do my homework"
+				"we take"
 			],
 			"fr": [
-				"Je fais mes devoirs"
+				"nous prenons"
 			]
 		},
-		"8a0e58b851cd5248b57c3a80364b218d": {
+		"prendre_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you must leave"
+				"you take (vous)"
 			],
 			"fr": [
-				"Tu dois partir"
+				"vous prenez"
 			]
 		},
-		"5d0ce2ef0f9f532fbacd9c48844de0b8": {
+		"prendre_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"they want to learn"
+				"they take"
 			],
 			"fr": [
-				"Ils veulent apprendre"
+				"ils / elles prennent"
+			]
+		},
+		"venir_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I come"
+			],
+			"fr": [
+				"je viens"
+			]
+		},
+		"venir_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you come (tu)"
+			],
+			"fr": [
+				"tu viens"
+			]
+		},
+		"venir_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"he / she comes"
+			],
+			"fr": [
+				"il / elle vient"
+			]
+		},
+		"venir_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we come"
+			],
+			"fr": [
+				"nous venons"
+			]
+		},
+		"venir_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you come (vous)"
+			],
+			"fr": [
+				"vous venez"
+			]
+		},
+		"venir_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they come"
+			],
+			"fr": [
+				"ils / elles viennent"
+			]
+		},
+		"pouvoir_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I can"
+			],
+			"fr": [
+				"je peux"
+			]
+		},
+		"pouvoir_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you can (tu)"
+			],
+			"fr": [
+				"tu peux"
+			]
+		},
+		"pouvoir_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"he / she can"
+			],
+			"fr": [
+				"il / elle peut"
+			]
+		},
+		"pouvoir_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we can"
+			],
+			"fr": [
+				"nous pouvons"
+			]
+		},
+		"pouvoir_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you can (vous)"
+			],
+			"fr": [
+				"vous pouvez"
+			]
+		},
+		"pouvoir_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they can"
+			],
+			"fr": [
+				"ils / elles peuvent"
+			]
+		},
+		"vouloir_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I want"
+			],
+			"fr": [
+				"je veux"
+			]
+		},
+		"vouloir_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you want (tu)"
+			],
+			"fr": [
+				"tu veux"
+			]
+		},
+		"vouloir_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"he / she wants"
+			],
+			"fr": [
+				"il / elle veut"
+			]
+		},
+		"vouloir_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we want"
+			],
+			"fr": [
+				"nous voulons"
+			]
+		},
+		"vouloir_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you want (vous)"
+			],
+			"fr": [
+				"vous voulez"
+			]
+		},
+		"vouloir_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they want"
+			],
+			"fr": [
+				"ils / elles veulent"
+			]
+		},
+		"devoir_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I must"
+			],
+			"fr": [
+				"je dois"
+			]
+		},
+		"devoir_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you must (tu)"
+			],
+			"fr": [
+				"tu dois"
+			]
+		},
+		"devoir_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"he / she must"
+			],
+			"fr": [
+				"il / elle doit"
+			]
+		},
+		"devoir_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we must"
+			],
+			"fr": [
+				"nous devons"
+			]
+		},
+		"devoir_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you must (vous)"
+			],
+			"fr": [
+				"vous devez"
+			]
+		},
+		"devoir_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they must"
+			],
+			"fr": [
+				"ils / elles doivent"
+			]
+		},
+		"v_savoir": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to know"
+			],
+			"fr": [
+				"savoir"
+			]
+		},
+		"savoir_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I know"
+			],
+			"fr": [
+				"je sais"
+			]
+		},
+		"savoir_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they know"
+			],
+			"fr": [
+				"ils / elles savent"
+			]
+		},
+		"v_voir": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to see"
+			],
+			"fr": [
+				"voir"
+			]
+		},
+		"voir_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I see"
+			],
+			"fr": [
+				"je vois"
+			]
+		},
+		"voir_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they see"
+			],
+			"fr": [
+				"ils / elles voient"
+			]
+		},
+		"v_dire": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to say"
+			],
+			"fr": [
+				"dire"
+			]
+		},
+		"dire_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I say"
+			],
+			"fr": [
+				"je dis"
+			]
+		},
+		"dire_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they say"
+			],
+			"fr": [
+				"ils / elles disent"
+			]
+		},
+		"v_mettre": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to put"
+			],
+			"fr": [
+				"mettre"
+			]
+		},
+		"mettre_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I put"
+			],
+			"fr": [
+				"je mets"
+			]
+		},
+		"mettre_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they put"
+			],
+			"fr": [
+				"ils / elles mettent"
+			]
+		},
+		"v_partir": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to leave"
+			],
+			"fr": [
+				"partir"
+			]
+		},
+		"partir_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I leave"
+			],
+			"fr": [
+				"je pars"
+			]
+		},
+		"partir_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they leave"
+			],
+			"fr": [
+				"ils / elles partent"
+			]
+		},
+		"v_sortir": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to go out"
+			],
+			"fr": [
+				"sortir"
+			]
+		},
+		"sortir_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I go out"
+			],
+			"fr": [
+				"je sors"
+			]
+		},
+		"sortir_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they go out"
+			],
+			"fr": [
+				"ils / elles sortent"
+			]
+		},
+		"v_dormir": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to sleep"
+			],
+			"fr": [
+				"dormir"
+			]
+		},
+		"dormir_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I sleep"
+			],
+			"fr": [
+				"je dors"
+			]
+		},
+		"dormir_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they sleep"
+			],
+			"fr": [
+				"ils / elles dorment"
 			]
 		}
 	}

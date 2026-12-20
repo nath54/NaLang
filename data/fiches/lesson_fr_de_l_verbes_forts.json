@@ -12,7 +12,7 @@
 	"lesson": "l_verbes_forts",
 	"curriculum": "fr_de",
 	"elements": {
-		"963ade46ff5258d4a72d9afd285a7bac": {
+		"v_sehen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,73 +23,7 @@
 				"sehen"
 			]
 		},
-		"ee03c9d628605cc18952ed66e314026b": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"je vois"
-			],
-			"de": [
-				"ich sehe"
-			]
-		},
-		"7bc3f21c6a095bda88988089e1feb63b": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"tu vois"
-			],
-			"de": [
-				"du siehst"
-			]
-		},
-		"54dcdbf0447554589db8c06719a56b54": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"il/elle voit"
-			],
-			"de": [
-				"er/sie/es sieht"
-			]
-		},
-		"884b1b9dd6eb5643876da4e0f4e580e3": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"je voyais"
-			],
-			"de": [
-				"ich sah"
-			]
-		},
-		"049b686c29675710bfa29f03334a9098": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"tu voyais"
-			],
-			"de": [
-				"du sahst"
-			]
-		},
-		"694e1e3aea7459c4a65eaff3ab44a53f": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"vu"
-			],
-			"de": [
-				"gesehen"
-			]
-		},
-		"6a48ee3f7a495d8ab9a6d5a17d53beab": {
+		"v_lesen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,51 +34,7 @@
 				"lesen"
 			]
 		},
-		"cc42a74f82ad56e3adaa4213365182fe": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"je lis"
-			],
-			"de": [
-				"ich lese"
-			]
-		},
-		"8c3c2ad7fcec55e7a6a6cceaa79bebb5": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"tu lis"
-			],
-			"de": [
-				"du liest"
-			]
-		},
-		"c665631979f95601b352b836442aa4ac": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"je lisais"
-			],
-			"de": [
-				"ich las"
-			]
-		},
-		"1ba7e872bdd554e0ad6eb88217ac6720": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"lu"
-			],
-			"de": [
-				"gelesen"
-			]
-		},
-		"846257e007f8557481b547fdcc20fd11": {
+		"v_schreiben": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,51 +45,7 @@
 				"schreiben"
 			]
 		},
-		"125d5cf7d91e5dd59a4c7dfab6a6de88": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"j'écris"
-			],
-			"de": [
-				"ich schreibe"
-			]
-		},
-		"af3d53fc984f5a36a67cb2d3cc26bef4": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"tu écris"
-			],
-			"de": [
-				"du schreibst"
-			]
-		},
-		"2a440e7c53fa503b8972c79f6891b129": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"j'écrivais"
-			],
-			"de": [
-				"ich schrieb"
-			]
-		},
-		"2dc358aba2b45a37a7249e0b0007b945": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"écrit"
-			],
-			"de": [
-				"geschrieben"
-			]
-		},
-		"5c2bb25e0fc05ea8b22db2ffa9578f02": {
+		"v_singen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,7 +56,271 @@
 				"singen"
 			]
 		},
-		"acffca3159895a1785c261af021554ee": {
+		"v_nehmen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"prendre"
+			],
+			"de": [
+				"nehmen"
+			]
+		},
+		"v_finden": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trouver"
+			],
+			"de": [
+				"finden"
+			]
+		},
+		"v_fahren": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"conduire"
+			],
+			"de": [
+				"fahren"
+			]
+		},
+		"sehen_p_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je vois"
+			],
+			"de": [
+				"ich sehe"
+			]
+		},
+		"sehen_p_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu vois"
+			],
+			"de": [
+				"du siehst"
+			]
+		},
+		"sehen_p_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle voit"
+			],
+			"de": [
+				"er / sie / es sieht"
+			]
+		},
+		"sehen_t_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je voyais"
+			],
+			"de": [
+				"ich sah"
+			]
+		},
+		"sehen_t_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu voyais"
+			],
+			"de": [
+				"du sahst"
+			]
+		},
+		"sehen_t_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle voyait"
+			],
+			"de": [
+				"er / sie / es sah"
+			]
+		},
+		"sehen_pp": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vu (participe passé)"
+			],
+			"de": [
+				"gesehen"
+			]
+		},
+		"lesen_p_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je lis"
+			],
+			"de": [
+				"ich lese"
+			]
+		},
+		"lesen_p_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu lis"
+			],
+			"de": [
+				"du liest"
+			]
+		},
+		"lesen_p_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle lit"
+			],
+			"de": [
+				"er / sie / es liest"
+			]
+		},
+		"lesen_t_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je lisais"
+			],
+			"de": [
+				"ich las"
+			]
+		},
+		"lesen_t_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu lisais"
+			],
+			"de": [
+				"du lasest"
+			]
+		},
+		"lesen_t_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle lisait"
+			],
+			"de": [
+				"er / sie / es las"
+			]
+		},
+		"lesen_pp": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lu (participe passé)"
+			],
+			"de": [
+				"gelesen"
+			]
+		},
+		"schreiben_p_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'écris"
+			],
+			"de": [
+				"ich schreibe"
+			]
+		},
+		"schreiben_p_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu écris"
+			],
+			"de": [
+				"du schreibst"
+			]
+		},
+		"schreiben_p_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle écrit"
+			],
+			"de": [
+				"er / sie / es schreibt"
+			]
+		},
+		"schreiben_t_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'écrivais"
+			],
+			"de": [
+				"ich schrieb"
+			]
+		},
+		"schreiben_t_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu écrivais"
+			],
+			"de": [
+				"du schriebst"
+			]
+		},
+		"schreiben_t_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle écrivait"
+			],
+			"de": [
+				"er / sie / es schrieb"
+			]
+		},
+		"schreiben_pp": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"écrit (participe passé)"
+			],
+			"de": [
+				"geschrieben"
+			]
+		},
+		"singen_p_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,7 +331,29 @@
 				"ich singe"
 			]
 		},
-		"d5d9e5288feb5ba0baf3f60160180791": {
+		"singen_p_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu chantes"
+			],
+			"de": [
+				"du singst"
+			]
+		},
+		"singen_p_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle chante"
+			],
+			"de": [
+				"er / sie / es singt"
+			]
+		},
+		"singen_t_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -230,6 +362,215 @@
 			],
 			"de": [
 				"ich sang"
+			]
+		},
+		"singen_t_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu chantais"
+			],
+			"de": [
+				"du sangst"
+			]
+		},
+		"singen_t_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle chantait"
+			],
+			"de": [
+				"er / sie / es sang"
+			]
+		},
+		"singen_pp": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chanté (participe passé)"
+			],
+			"de": [
+				"gesungen"
+			]
+		},
+		"nehmen_p_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je prends"
+			],
+			"de": [
+				"ich nehme"
+			]
+		},
+		"nehmen_p_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu prends"
+			],
+			"de": [
+				"du nimmst"
+			]
+		},
+		"nehmen_p_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle prend"
+			],
+			"de": [
+				"er / sie / es nimmt"
+			]
+		},
+		"nehmen_t_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je prenais"
+			],
+			"de": [
+				"ich nahm"
+			]
+		},
+		"nehmen_t_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu prenais"
+			],
+			"de": [
+				"du nahmst"
+			]
+		},
+		"nehmen_t_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle prenait"
+			],
+			"de": [
+				"er / sie / es nahm"
+			]
+		},
+		"nehmen_pp": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pris (participe passé)"
+			],
+			"de": [
+				"genommen"
+			]
+		},
+		"finden_p_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je trouve"
+			],
+			"de": [
+				"ich finde"
+			]
+		},
+		"finden_p_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu trouves"
+			],
+			"de": [
+				"du findest"
+			]
+		},
+		"finden_p_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle trouve"
+			],
+			"de": [
+				"er / sie / es findet"
+			]
+		},
+		"finden_t_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je trouvais"
+			],
+			"de": [
+				"ich fand"
+			]
+		},
+		"finden_t_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu trouvais"
+			],
+			"de": [
+				"du fandst"
+			]
+		},
+		"finden_t_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle trouvait"
+			],
+			"de": [
+				"er / sie / es fand"
+			]
+		},
+		"finden_pp": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trouvé (participe passé)"
+			],
+			"de": [
+				"gefunden"
+			]
+		},
+		"fahren_p_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu conduis"
+			],
+			"de": [
+				"du fährst"
+			]
+		},
+		"fahren_p_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle conduit"
+			],
+			"de": [
+				"er / sie / es fährt"
 			]
 		}
 	}

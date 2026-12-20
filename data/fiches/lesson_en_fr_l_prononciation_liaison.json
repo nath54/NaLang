@@ -3,7 +3,7 @@
 	"id": "lesson_en_fr_l_prononciation_liaison",
 	"name": {
 		"en": "Liaison, Elision, and Rhythm",
-		"fr": "La liaison, l'élision et le rythme"
+		"fr": "Liaison, élision et rythme"
 	},
 	"langs": [
 		"en",
@@ -12,29 +12,29 @@
 	"lesson": "l_prononciation_liaison",
 	"curriculum": "en_fr",
 	"elements": {
-		"2358e1868dbd5a9b83e764b6f7aef6b0": {
+		"les_amis": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"friends"
+				"the friends"
 			],
 			"fr": [
-				"amis"
+				"les amis"
 			]
 		},
-		"e6c7a7dc507650cbb2441fb47bd4fcfc": {
+		"vous_avez": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you have"
+				"you have (vous)"
 			],
 			"fr": [
 				"vous avez"
 			]
 		},
-		"a5fdd526a4075c2787cf05a95676f972": {
+		"un_homme": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,62 +45,139 @@
 				"un homme"
 			]
 		},
-		"be77c056839b555891609c21ecbbc99a": {
+		"cest_un_ami": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the friend"
+				"it's a friend"
+			],
+			"fr": [
+				"c'est un ami"
+			]
+		},
+		"et_un": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"and a"
+			],
+			"fr": [
+				"et un"
+			]
+		},
+		"un_heros": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a hero"
+			],
+			"fr": [
+				"un héros"
+			]
+		},
+		"livre_interessant": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"an interesting book"
+			],
+			"fr": [
+				"un livre intéressant"
+			]
+		},
+		"nous_sommes_arrives": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we arrived"
+			],
+			"fr": [
+				"nous sommes arrivés"
+			]
+		},
+		"elision_ami": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"le + ami"
 			],
 			"fr": [
 				"l'ami"
 			]
 		},
-		"d289800c55215228bf18fc2ee9231b91": {
+		"elision_ecole": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the school"
+				"la + école"
 			],
 			"fr": [
 				"l'école"
 			]
 		},
-		"a08bf24b7b2353cea4f1a378a60db046": {
+		"elision_aime": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I like"
+				"je + aime"
 			],
 			"fr": [
 				"j'aime"
 			]
 		},
-		"602952291d315c8db19302ee32044be2": {
+		"elision_eau": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"water"
+				"de + eau"
 			],
 			"fr": [
-				"de l'eau"
+				"d'eau"
 			]
 		},
-		"5b53ee6e935f52dd97865c4ee4c44725": {
+		"elision_ai": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have"
+				"ne + ai"
 			],
 			"fr": [
-				"j'ai"
+				"n'ai"
 			]
 		},
-		"be27cc066ca653358f9c9939701a7f49": {
+		"elision_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"que + il"
+			],
+			"fr": [
+				"qu'il"
+			]
+		},
+		"elision_sil": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"si + il"
+			],
+			"fr": [
+				"s'il"
+			]
+		},
+		"nasal_bon": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +188,18 @@
 				"bon"
 			]
 		},
-		"1d533fe577365d909bf49b4552ddae34": {
+		"nasal_nom": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"name"
+			],
+			"fr": [
+				"nom"
+			]
+		},
+		"nasal_enfant": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +210,29 @@
 				"enfant"
 			]
 		},
-		"184c4360627156c88269f558a952f5df": {
+		"nasal_chambre": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"bedroom"
+			],
+			"fr": [
+				"chambre"
+			]
+		},
+		"nasal_temps": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"time / weather"
+			],
+			"fr": [
+				"temps"
+			]
+		},
+		"nasal_vin": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +243,18 @@
 				"vin"
 			]
 		},
-		"0ffc279f33185661ae3270f7095ef5ea": {
+		"nasal_important": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"important"
+			],
+			"fr": [
+				"important"
+			]
+		},
+		"nasal_pain": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +265,29 @@
 				"pain"
 			]
 		},
-		"919f8ccce61b54ec86a0450e45f8d3d2": {
+		"nasal_plein": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"full"
+			],
+			"fr": [
+				"plein"
+			]
+		},
+		"nasal_un": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"one / a"
+			],
+			"fr": [
+				"un"
+			]
+		},
+		"nasal_parfum": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +298,7 @@
 				"parfum"
 			]
 		},
-		"76578faf98b9511dbfc6daa8fa553d79": {
+		"silent_petit": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +309,7 @@
 				"petit"
 			]
 		},
-		"bc74f793c9255ae68c7d98a177e763ad": {
+		"silent_grand": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +320,18 @@
 				"grand"
 			]
 		},
-		"74e97c875e395979b11f7519cd8ccaa1": {
+		"silent_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you (formal/plural)"
+			],
+			"fr": [
+				"vous"
+			]
+		},
+		"silent_parler": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,48 +342,81 @@
 				"parler"
 			]
 		},
-		"831487430cab5b9294bec199e9e77578": {
+		"silent_une": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"street"
+				"a (feminine)"
 			],
 			"fr": [
-				"rue"
+				"une"
 			]
 		},
-		"9498ba0701195c4cb9019ab0e70a38cd": {
+		"mute_sais_pas": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"cat"
+				"I don't know"
 			],
 			"fr": [
-				"chat"
+				"je ne sais pas"
 			]
 		},
-		"68d39e1d0e485dacace049914202b01d": {
+		"mute_tu_as": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"mountain"
+				"you have (tu)"
 			],
 			"fr": [
-				"montagne"
+				"tu as"
 			]
 		},
-		"251c5b94bede5e02b60211c5ac56868f": {
+		"rhythm_cinema": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"story"
+				"I am going to the cinema."
 			],
 			"fr": [
-				"histoire"
+				"Je vais au cinéma."
+			]
+		},
+		"rhythm_paris": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She lives in Paris."
+			],
+			"fr": [
+				"Elle habite à Paris."
+			]
+		},
+		"rhythm_viens": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"You are coming."
+			],
+			"fr": [
+				"Tu viens."
+			]
+		},
+		"rhythm_viens_q": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Are you coming?"
+			],
+			"fr": [
+				"Tu viens ?"
 			]
 		}
 	}

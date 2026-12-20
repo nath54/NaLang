@@ -12,18 +12,73 @@
 	"lesson": "l_present_er",
 	"curriculum": "en_fr",
 	"elements": {
-		"a4d8fa962380595ea3ef40fa0024adaf": {
+		"parler_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to speak"
+				"I (parler)"
 			],
 			"fr": [
-				"parler"
+				"je parle"
 			]
 		},
-		"c090753c3d6b539b96522a59449d8ea7": {
+		"parler_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you (parler)"
+			],
+			"fr": [
+				"tu parles"
+			]
+		},
+		"parler_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"he / she / one (parler)"
+			],
+			"fr": [
+				"il / elle / on parle"
+			]
+		},
+		"parler_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we (parler)"
+			],
+			"fr": [
+				"nous parlons"
+			]
+		},
+		"parler_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you (parler, formal/plural)"
+			],
+			"fr": [
+				"vous parlez"
+			]
+		},
+		"parler_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they (parler)"
+			],
+			"fr": [
+				"ils / elles parlent"
+			]
+		},
+		"v_habiter": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +89,7 @@
 				"habiter"
 			]
 		},
-		"3c639516b38b57d18724fd96ba198a01": {
+		"v_aimer": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +100,7 @@
 				"aimer"
 			]
 		},
-		"928c392a0b1f5fe2b86db5f17300b3f8": {
+		"v_travailler": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +111,7 @@
 				"travailler"
 			]
 		},
-		"9b7da7788ed35d6aa38dd97d4daeecfd": {
+		"v_etudier": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +122,7 @@
 				"étudier"
 			]
 		},
-		"28cba340350758b1afbf6fb634ef3d2b": {
+		"v_manger": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +133,7 @@
 				"manger"
 			]
 		},
-		"486103e437a654ebb8ce3b805269ed7e": {
+		"v_commencer": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +144,7 @@
 				"commencer"
 			]
 		},
-		"54ea8a13040957c18eff329b793e0ae0": {
+		"v_regarder": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +155,7 @@
 				"regarder"
 			]
 		},
-		"90eafcb3c0a45504b1439cfac36307ce": {
+		"v_ecouter": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,117 +166,51 @@
 				"écouter"
 			]
 		},
-		"91c568af53f9561694345675d2b79c17": {
+		"ex_habite": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I speak"
+				"I live in Paris."
 			],
 			"fr": [
-				"je parle"
+				"J'habite à Paris."
 			]
 		},
-		"1a19a0f1bf355af788f02c459f61b47b": {
+		"ex_aimes": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you speak"
+				"You like music."
 			],
 			"fr": [
-				"tu parles"
+				"Tu aimes la musique."
 			]
 		},
-		"4f355fb5fb2c55a3b5272eceae4f82ae": {
+		"ex_travaille": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"he speaks"
+				"She works here."
 			],
 			"fr": [
-				"il parle"
+				"Elle travaille ici."
 			]
 		},
-		"ff34437378fe5cb981b172bf81e2746a": {
+		"ex_etudions": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"we speak"
+				"We study French."
 			],
 			"fr": [
-				"nous parlons"
+				"Nous étudions le français."
 			]
 		},
-		"163abe869bd150508ae0850b1f23cbbc": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"you speak (formal/plural)"
-			],
-			"fr": [
-				"vous parlez"
-			]
-		},
-		"cfdee6cec4635ae7913226964c5eee60": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"they speak"
-			],
-			"fr": [
-				"ils parlent"
-			]
-		},
-		"b91f4cc68399589f8ae4b11956d93b10": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I live in Paris"
-			],
-			"fr": [
-				"J'habite à Paris"
-			]
-		},
-		"3d273a5c135f5b72ad47e5cea5a34835": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"you like music"
-			],
-			"fr": [
-				"Tu aimes la musique"
-			]
-		},
-		"4349df4dcef5565cb45c5ed3215fd1f1": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"she works here"
-			],
-			"fr": [
-				"Elle travaille ici"
-			]
-		},
-		"3b9977fd03ff55a9a58e524498db48cd": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"we study French"
-			],
-			"fr": [
-				"Nous étudions le français"
-			]
-		},
-		"210d100d231e5eba874c561d597d7310": {
+		"nous_mangeons": {
 			"importance": {
 				"default": 0.5
 			},
@@ -232,7 +221,7 @@
 				"nous mangeons"
 			]
 		},
-		"395ebb9a66a05616acccbb459f4a5d1b": {
+		"nous_commencons": {
 			"importance": {
 				"default": 0.5
 			},
@@ -243,37 +232,37 @@
 				"nous commençons"
 			]
 		},
-		"7fc3191a6fa051cfb381facd0f13837b": {
+		"q_parles": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I like music"
+				"Do you speak French?"
 			],
 			"fr": [
-				"J'aime la musique"
+				"Tu parles français ?"
 			]
 		},
-		"998e1992ae965543ad9b698b81ee6cfe": {
+		"a_parle": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"they live in Lyon"
+				"Yes, I speak French."
 			],
 			"fr": [
-				"Ils habitent à Lyon"
+				"Oui, je parle français."
 			]
 		},
-		"241f4e06606d54608ed0d4840b4e5a75": {
+		"q_travaillez": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"we work together"
+				"Do you work here?"
 			],
 			"fr": [
-				"Nous travaillons ensemble"
+				"Est-ce que vous travaillez ici ?"
 			]
 		}
 	}

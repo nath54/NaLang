@@ -12,7 +12,7 @@
 	"lesson": "l_pronoms_personnels",
 	"curriculum": "fr_de",
 	"elements": {
-		"2ad902e162a5509391f5b2f7893dd286": {
+		"nom_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,18 +23,7 @@
 				"ich"
 			]
 		},
-		"ae25eb473cb9557c819ab26654ab8e1f": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"nous (nominatif)"
-			],
-			"de": [
-				"wir"
-			]
-		},
-		"e65de1ec6ebe557e813b630807066e39": {
+		"nom_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,18 +34,7 @@
 				"du"
 			]
 		},
-		"e21b3770d0de5bada870e5d5d9867489": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"ils (nominatif)"
-			],
-			"de": [
-				"sie"
-			]
-		},
-		"148a146f9b2051ddbf6ab1fe3f133f2e": {
+		"nom_er": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +45,7 @@
 				"er"
 			]
 		},
-		"ed76518c780a5182980e189ad62a7f34": {
+		"nom_sie": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,51 +56,62 @@
 				"sie"
 			]
 		},
-		"1824445ea66653e285f81b6191120941": {
+		"nom_es": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il/elle neutre (nominatif)"
+				"il / elle neutre (nominatif)"
 			],
 			"de": [
 				"es"
 			]
 		},
-		"1d4276b26a935c98a8ba7b1660722509": {
+		"nom_wir": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"vous (nominatif, pluriel informel)"
+				"nous (nominatif)"
+			],
+			"de": [
+				"wir"
+			]
+		},
+		"nom_ihr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous (pluriel informel, nominatif)"
 			],
 			"de": [
 				"ihr"
 			]
 		},
-		"0ef665d4af19547b97e8e6fe077bd433": {
+		"nom_sie_pl": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ils/elles (nominatif)"
+				"ils / elles (nominatif)"
 			],
 			"de": [
 				"sie"
 			]
 		},
-		"7007342a3e2059a2a2a6fb0c8e03548c": {
+		"nom_Sie": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"vous - forme polie (nominatif/accusatif)"
+				"vous (formel, nominatif)"
 			],
 			"de": [
 				"Sie"
 			]
 		},
-		"6bd5a11297825ac78b805f24fcd34be1": {
+		"acc_mich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +122,7 @@
 				"mich"
 			]
 		},
-		"8452f80e485a5eba946c12bd80b5b35e": {
+		"acc_dich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +133,7 @@
 				"dich"
 			]
 		},
-		"21f431010ea154bba7b8761d5689eebd": {
+		"acc_ihn": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +144,7 @@
 				"ihn"
 			]
 		},
-		"42260f0232ff52dd96ad1c6aea767517": {
+		"acc_sie": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,40 +155,40 @@
 				"sie"
 			]
 		},
-		"7afc42ada7695f529123104e661aff53": {
+		"acc_es": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"le/la neutre (accusatif)"
+				"le / la neutre (accusatif)"
 			],
 			"de": [
 				"es"
 			]
 		},
-		"f8bd71feffaf573692540e14634632ba": {
+		"acc_uns": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"nous (accusatif/datif)"
+				"nous (accusatif)"
 			],
 			"de": [
 				"uns"
 			]
 		},
-		"5aa69992ecce576aa8e4fc2f12b471a5": {
+		"acc_euch": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"vous (accusatif/datif)"
+				"vous (pluriel informel, accusatif)"
 			],
 			"de": [
 				"euch"
 			]
 		},
-		"2c8156e827125de193ae192879164c6b": {
+		"acc_sie_pl": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,7 +199,18 @@
 				"sie"
 			]
 		},
-		"d0c264e0c0305fcab6a99640f3097361": {
+		"acc_Sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous (formel, accusatif)"
+			],
+			"de": [
+				"Sie"
+			]
+		},
+		"dat_mir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,7 +221,7 @@
 				"mir"
 			]
 		},
-		"1f20b9e4e21f545d893593b6846207fb": {
+		"dat_dir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -230,6 +230,83 @@
 			],
 			"de": [
 				"dir"
+			]
+		},
+		"dat_ihm_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lui (masculin, datif)"
+			],
+			"de": [
+				"ihm"
+			]
+		},
+		"dat_ihr_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lui (féminin, datif)"
+			],
+			"de": [
+				"ihr"
+			]
+		},
+		"dat_ihm_n": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lui (neutre, datif)"
+			],
+			"de": [
+				"ihm"
+			]
+		},
+		"dat_uns": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous (datif)"
+			],
+			"de": [
+				"uns"
+			]
+		},
+		"dat_euch": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous (pluriel informel, datif)"
+			],
+			"de": [
+				"euch"
+			]
+		},
+		"dat_ihnen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"leur (datif)"
+			],
+			"de": [
+				"ihnen"
+			]
+		},
+		"dat_Ihnen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous (formel, datif)"
+			],
+			"de": [
+				"Ihnen"
 			]
 		}
 	}

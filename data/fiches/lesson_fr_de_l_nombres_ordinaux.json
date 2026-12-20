@@ -12,224 +12,400 @@
 	"lesson": "l_nombres_ordinaux",
 	"curriculum": "fr_de",
 	"elements": {
-		"258b4299e0e25830a6233a5df2d821d3": {
+		"ord1": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"le premier"
-			],
-			"de": [
-				"der erste"
-			]
-		},
-		"742a4628ed1f56f19cab55ade420ac21": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"la deuxième"
-			],
-			"de": [
-				"die zweite"
-			]
-		},
-		"3d896182c440599bbe3e150c0c4a2273": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"le dixième"
-			],
-			"de": [
-				"der zehnte"
-			]
-		},
-		"ec9f6a0e4bcd57c3a31ab2e524a6fc81": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"premier/première"
+				"premier / première (1er)"
 			],
 			"de": [
 				"erste"
 			]
 		},
-		"031d7c030478541cb54a6e8c47aa82cf": {
+		"ord2": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"deuxième"
+				"deuxième (2e)"
 			],
 			"de": [
 				"zweite"
 			]
 		},
-		"95da8e387e815e7296e71ad06f6177f7": {
+		"ord3": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"troisième"
+				"troisième (3e)"
 			],
 			"de": [
 				"dritte"
 			]
 		},
-		"8671e6c3daee5fecbad0351fd09e451d": {
+		"ord4": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"quatrième"
+				"quatrième (4e)"
 			],
 			"de": [
 				"vierte"
 			]
 		},
-		"1a1173ffde4e5a6aab9b81d13ae541d8": {
+		"ord5": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"cinquième"
+				"cinquième (5e)"
 			],
 			"de": [
 				"fünfte"
 			]
 		},
-		"fb242d52c58a57c7b1a1735faeb77451": {
+		"ord6": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"sixième"
+				"sixième (6e)"
 			],
 			"de": [
 				"sechste"
 			]
 		},
-		"1ecc1ebcbc5f51a686ab3287f3e79fa8": {
+		"ord7": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"septième"
+				"septième (7e)"
 			],
 			"de": [
 				"siebte"
 			]
 		},
-		"11da570feed65061af77ceb1c3ccb9ed": {
+		"ord8": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"huitième"
+				"huitième (8e)"
 			],
 			"de": [
 				"achte"
 			]
 		},
-		"147c22b23d5256f18163d9d563f95da0": {
+		"ord9": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"neuvième"
+				"neuvième (9e)"
 			],
 			"de": [
 				"neunte"
 			]
 		},
-		"f7905abdc6045612bc26363a831896b5": {
+		"ord10": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"dixième"
+				"dixième (10e)"
 			],
 			"de": [
 				"zehnte"
 			]
 		},
-		"8c81ba4f5220526db4ac185a5dcbc23e": {
+		"ord11": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"onzième"
+				"onzième (11e)"
 			],
 			"de": [
 				"elfte"
 			]
 		},
-		"d4bb55f82096520ab482e2d404abda15": {
+		"ord12": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"douzième"
+				"douzième (12e)"
 			],
 			"de": [
 				"zwölfte"
 			]
 		},
-		"becd8a434a8257ddac01ecaf9b33d71c": {
+		"ord13": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"treizième"
+				"treizième (13e)"
 			],
 			"de": [
 				"dreizehnte"
 			]
 		},
-		"dea1c61b87f35addbf8d3efe92d2dc8a": {
+		"ord14": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"quatorzième"
+				"quatorzième (14e)"
 			],
 			"de": [
 				"vierzehnte"
 			]
 		},
-		"345283a61e88541fa270d9ec14bf7c55": {
+		"ord15": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"quinzième"
+				"quinzième (15e)"
 			],
 			"de": [
 				"fünfzehnte"
 			]
 		},
-		"d7597f3811575a91a647a0418369078f": {
+		"ord16": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"seizième"
+				"seizième (16e)"
 			],
 			"de": [
 				"sechzehnte"
 			]
 		},
-		"b6cd85c98158558389e8b8654266a661": {
+		"ord17": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"dix-septième"
+				"dix-septième (17e)"
 			],
 			"de": [
 				"siebzehnte"
+			]
+		},
+		"ord18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dix-huitième (18e)"
+			],
+			"de": [
+				"achtzehnte"
+			]
+		},
+		"ord19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dix-neuvième (19e)"
+			],
+			"de": [
+				"neunzehnte"
+			]
+		},
+		"ord20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vingtième (20e)"
+			],
+			"de": [
+				"zwanzigste"
+			]
+		},
+		"ord21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vingt-et-unième (21e)"
+			],
+			"de": [
+				"einundzwanzigste"
+			]
+		},
+		"ord22": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vingt-deuxième (22e)"
+			],
+			"de": [
+				"zweiundzwanzigste"
+			]
+		},
+		"ord30": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trentième (30e)"
+			],
+			"de": [
+				"dreißigste"
+			]
+		},
+		"ord40": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quarantième (40e)"
+			],
+			"de": [
+				"vierzigste"
+			]
+		},
+		"ord50": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cinquantième (50e)"
+			],
+			"de": [
+				"fünfzigste"
+			]
+		},
+		"ord60": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"soixantième (60e)"
+			],
+			"de": [
+				"sechzigste"
+			]
+		},
+		"ord70": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"soixante-dixième (70e)"
+			],
+			"de": [
+				"siebzigste"
+			]
+		},
+		"ord80": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quatre-vingtième (80e)"
+			],
+			"de": [
+				"achtzigste"
+			]
+		},
+		"ord90": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quatre-vingt-dixième (90e)"
+			],
+			"de": [
+				"neunzigste"
+			]
+		},
+		"ord100": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"centième (100e)"
+			],
+			"de": [
+				"hundertste"
+			]
+		},
+		"ex_premier_jour": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"C'est mon premier jour à l'école."
+			],
+			"de": [
+				"Das ist mein erster Tag in der Schule."
+			]
+		},
+		"ex_anniversaire": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Aujourd'hui c'est son vingtième anniversaire."
+			],
+			"de": [
+				"Heute ist sein zwanzigster Geburtstag."
+			]
+		},
+		"ex_juillet": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Aujourd'hui, c'est le 3 juillet."
+			],
+			"de": [
+				"Heute ist der dritte Juli."
+			]
+		},
+		"ex_etage": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'habite au deuxième étage."
+			],
+			"de": [
+				"Ich wohne im zweiten Stock."
+			]
+		},
+		"ex_siecle": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le vingtième siècle."
+			],
+			"de": [
+				"Das zwanzigste Jahrhundert."
+			]
+		},
+		"ex_troisieme": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est arrivé en troisième position."
+			],
+			"de": [
+				"Er kam als dritter an."
 			]
 		}
 	}

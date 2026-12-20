@@ -49,6 +49,13 @@ var exercise_course_path: String = "";
 var exercise_title: String = "";
 var course_return_path: String = "";
 
+# Validation de la fiche d'une leçon après les exercices
+var lesson_validation_active: bool = false;
+var lesson_validation_lesson_id: String = "";
+var lesson_validation_sheet_path: String = "";
+var lesson_validation_course_path: String = "";
+var lesson_validation_title: String = "";
+
 # Dernier état de la page Cours : mode, dossier courant et positions de scroll.
 const DEFAULT_COURSE_VIEW: Dictionary = {
 	"mode": "roadmap",

@@ -12,51 +12,73 @@
 	"lesson": "l_verbes_modalite",
 	"curriculum": "fr_de",
 	"elements": {
-		"235cb9d3f54551b6a8135a355189a9b0": {
+		"inf_muessen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"je peux (capacité)"
+				"devoir (obligation)"
 			],
 			"de": [
-				"ich kann"
+				"müssen"
 			]
 		},
-		"0b96f935c8f85005b78d0d81bb731e22": {
+		"inf_sollen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"tu dois (obligation)"
+				"devoir moral / conseil"
 			],
 			"de": [
-				"du musst"
+				"sollen"
 			]
 		},
-		"b6d8b2784b095c6388de0c8bc295ceef": {
+		"inf_koennen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il veut"
+				"pouvoir (être capable)"
 			],
 			"de": [
-				"er will"
+				"können"
 			]
 		},
-		"f10000b28daf5a3d8a0ae79bab031748": {
+		"inf_duerfen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"nous pouvons (capacité)"
+				"avoir la permission, pouvoir"
 			],
 			"de": [
-				"wir können"
+				"dürfen"
 			]
 		},
-		"69bb72b5babf560e84aae80ab20a0d41": {
+		"inf_wollen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vouloir"
+			],
+			"de": [
+				"wollen"
+			]
+		},
+		"inf_moegen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aimer, vouloir"
+			],
+			"de": [
+				"mögen"
+			]
+		},
+		"muessen_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,18 +89,29 @@
 				"ich muss"
 			]
 		},
-		"7fa55604def157a18e8c4e3ac25b9c42": {
+		"muessen_du": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il/elle/on doit (obligation)"
+				"tu dois (obligation)"
 			],
 			"de": [
-				"er/sie/es muss"
+				"du musst"
 			]
 		},
-		"89a4e21b65cd596da8e334da0a4669a1": {
+		"muessen_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle / on doit (obligation)"
+			],
+			"de": [
+				"er / sie / es muss"
+			]
+		},
+		"muessen_wir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +122,7 @@
 				"wir müssen"
 			]
 		},
-		"5ab041e91de3528da552698a2fbd9cde": {
+		"muessen_ihr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,18 +133,18 @@
 				"ihr müsst"
 			]
 		},
-		"09bdfde964a25f11aa1651dc26da60e7": {
+		"muessen_sie": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ils/elles/vous doivent (obligation)"
+				"ils / elles / vous doivent (obligation)"
 			],
 			"de": [
-				"sie/Sie müssen"
+				"sie / Sie müssen"
 			]
 		},
-		"49afb7a838ed511f8981eb0dffb66650": {
+		"sollen_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +155,7 @@
 				"ich soll"
 			]
 		},
-		"a03cfaa300765700bfd3d1af35868090": {
+		"sollen_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,18 +166,18 @@
 				"du sollst"
 			]
 		},
-		"db02dd47ab945d2086c8bb463c7e74cd": {
+		"sollen_er": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il/elle/on doit (conseil / devoir moral)"
+				"il / elle / on doit (conseil / devoir moral)"
 			],
 			"de": [
-				"er/sie/es soll"
+				"er / sie / es soll"
 			]
 		},
-		"93dbf480e72553e5937c406f25b2f79e": {
+		"sollen_wir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +188,7 @@
 				"wir sollen"
 			]
 		},
-		"ed1b3af5d97f511d8d368869fa56ae64": {
+		"sollen_ihr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,18 +199,29 @@
 				"ihr sollt"
 			]
 		},
-		"5e5c647410fc5d6ca0b50666371f3f99": {
+		"sollen_sie": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ils/elles/vous doivent (conseil / devoir moral)"
+				"ils / elles / vous doivent (conseil / devoir moral)"
 			],
 			"de": [
-				"sie/Sie sollen"
+				"sie / Sie sollen"
 			]
 		},
-		"a8a1e1fc7ce250b8b993cc21ddfc9930": {
+		"koennen_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je peux (capacité)"
+			],
+			"de": [
+				"ich kann"
+			]
+		},
+		"koennen_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,18 +232,29 @@
 				"du kannst"
 			]
 		},
-		"0baa6841a7975cd99cde969b17548fc3": {
+		"koennen_er": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"il/elle/on peut (capacité)"
+				"il / elle / on peut (capacité)"
 			],
 			"de": [
-				"er/sie/es kann"
+				"er / sie / es kann"
 			]
 		},
-		"c318bb1a32b35b318129d401e2964c12": {
+		"koennen_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous pouvons (capacité)"
+			],
+			"de": [
+				"wir können"
+			]
+		},
+		"koennen_ihr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,26 +265,323 @@
 				"ihr könnt"
 			]
 		},
-		"3802e5086745573aa82976cb2dac969b": {
+		"koennen_sie": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"ils/elles/vous peuvent (capacité)"
+				"ils / elles / vous peuvent (capacité)"
 			],
 			"de": [
-				"sie/Sie können"
+				"sie / Sie können"
 			]
 		},
-		"5928e696a88b57979fb6432a7a63f37d": {
+		"duerfen_ich": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"j'ai la permission, je peux (permission)"
+				"j'ai la permission, je peux"
 			],
 			"de": [
 				"ich darf"
+			]
+		},
+		"duerfen_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu as la permission, tu peux"
+			],
+			"de": [
+				"du darfst"
+			]
+		},
+		"duerfen_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle / on a la permission, il peut"
+			],
+			"de": [
+				"er / sie / es darf"
+			]
+		},
+		"duerfen_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous avons la permission, nous pouvons"
+			],
+			"de": [
+				"wir dürfen"
+			]
+		},
+		"duerfen_ihr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous avez la permission, vous pouvez"
+			],
+			"de": [
+				"ihr dürft"
+			]
+		},
+		"duerfen_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles / vous ont la permission, ils peuvent"
+			],
+			"de": [
+				"sie / Sie dürfen"
+			]
+		},
+		"wollen_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je veux"
+			],
+			"de": [
+				"ich will"
+			]
+		},
+		"wollen_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu veux"
+			],
+			"de": [
+				"du willst"
+			]
+		},
+		"wollen_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle / on veut"
+			],
+			"de": [
+				"er / sie / es will"
+			]
+		},
+		"wollen_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous voulons"
+			],
+			"de": [
+				"wir wollen"
+			]
+		},
+		"wollen_ihr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous voulez"
+			],
+			"de": [
+				"ihr wollt"
+			]
+		},
+		"wollen_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles / vous veulent"
+			],
+			"de": [
+				"sie / Sie wollen"
+			]
+		},
+		"moegen_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'aime"
+			],
+			"de": [
+				"ich mag"
+			]
+		},
+		"moegen_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu aimes"
+			],
+			"de": [
+				"du magst"
+			]
+		},
+		"moegen_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle / on aime"
+			],
+			"de": [
+				"er / sie / es mag"
+			]
+		},
+		"moegen_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous aimons"
+			],
+			"de": [
+				"wir mögen"
+			]
+		},
+		"moegen_ihr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous aimez"
+			],
+			"de": [
+				"ihr mögt"
+			]
+		},
+		"moegen_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles / vous aiment"
+			],
+			"de": [
+				"sie / Sie mögen"
+			]
+		},
+		"ex_arbeiten": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je dois travailler aujourd'hui."
+			],
+			"de": [
+				"Ich muss heute arbeiten."
+			]
+		},
+		"ex_sprechen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il peut parler allemand."
+			],
+			"de": [
+				"Er kann Deutsch sprechen."
+			]
+		},
+		"ex_rauchen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Puis-je fumer ici ?"
+			],
+			"de": [
+				"Darf ich hier rauchen?"
+			]
+		},
+		"ex_aufstehen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous devons nous lever tôt demain."
+			],
+			"de": [
+				"Wir müssen morgen früh aufstehen."
+			]
+		},
+		"ex_handy": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je veux acheter un nouveau téléphone."
+			],
+			"de": [
+				"Ich will ein neues Handy kaufen."
+			]
+		},
+		"ex_wasser": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tu devrais boire plus d'eau."
+			],
+			"de": [
+				"Du sollst mehr Wasser trinken."
+			]
+		},
+		"ex_schokolade": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'aime le chocolat."
+			],
+			"de": [
+				"Ich mag Schokolade."
+			]
+		},
+		"ex_musste": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je devais partir."
+			],
+			"de": [
+				"Ich musste gehen."
+			]
+		},
+		"ex_kann_nicht": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne peux pas venir."
+			],
+			"de": [
+				"Ich kann nicht kommen."
+			]
+		},
+		"ex_darf_nicht": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je n'ai pas la permission de venir."
+			],
+			"de": [
+				"Ich darf nicht kommen."
 			]
 		}
 	}

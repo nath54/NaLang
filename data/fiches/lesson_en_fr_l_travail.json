@@ -12,7 +12,7 @@
 	"lesson": "l_travail",
 	"curriculum": "en_fr",
 	"elements": {
-		"36dd01c922365d8e9ad8c5d3d99b1a8a": {
+		"job_professeur": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +23,7 @@
 				"un professeur"
 			]
 		},
-		"406d47f1bcbb52658bfe828015d72ba3": {
+		"job_medecin": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +34,7 @@
 				"un médecin"
 			]
 		},
-		"57765c851b73591ab081b50b371d6553": {
+		"job_infirmier": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"un infirmier"
 			]
 		},
-		"0159ff0bfe5b5224934139afd776b3fe": {
+		"job_ingenieur": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,7 @@
 				"un ingénieur"
 			]
 		},
-		"e3008bf8cca8599dbd166df95f27b921": {
+		"job_avocat": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +67,7 @@
 				"un avocat"
 			]
 		},
-		"e63ea10a456151c89d09f6ff2f649dda": {
+		"job_comptable": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +78,7 @@
 				"un comptable"
 			]
 		},
-		"0a909b39a8cb52878ad241f97b390714": {
+		"job_vendeur": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +89,7 @@
 				"un vendeur"
 			]
 		},
-		"56d86b379deb561b95f1b9f8e53ec35d": {
+		"job_cuisinier": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +100,7 @@
 				"un cuisinier"
 			]
 		},
-		"c30cd8615f4e5ee9bb541e6a293d5298": {
+		"job_serveur": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +111,7 @@
 				"un serveur"
 			]
 		},
-		"5b7559ec3ebc5941af8e552387fc42f1": {
+		"job_policier": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +122,7 @@
 				"un policier"
 			]
 		},
-		"51a037d2056352d19b5d57a97f3e0bd8": {
+		"job_pompier": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +133,7 @@
 				"un pompier"
 			]
 		},
-		"03bfd6da2a1f50f888052fd435f6e5d8": {
+		"job_agriculteur": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +144,29 @@
 				"un agriculteur"
 			]
 		},
-		"b9d91891465c532cb607323730d2c5e6": {
+		"ex_professeur": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I work as a teacher."
+			],
+			"fr": [
+				"Je travaille comme professeur."
+			]
+		},
+		"ex_hopital": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is a doctor at the hospital."
+			],
+			"fr": [
+				"Elle est médecin à l'hôpital."
+			]
+		},
+		"work_travail": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +177,7 @@
 				"le travail"
 			]
 		},
-		"11d61b8be0125ad68d972ec180773c15": {
+		"work_emploi": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +188,7 @@
 				"un emploi"
 			]
 		},
-		"6623e12215255f7683fccd1c41af2a65": {
+		"work_bureau": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +199,7 @@
 				"le bureau"
 			]
 		},
-		"31dfd9a0042e5643b4775472e520b982": {
+		"work_entreprise": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,7 +210,7 @@
 				"l'entreprise"
 			]
 		},
-		"a858483a24f05e3684d51ab494b880fb": {
+		"work_patron": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +221,7 @@
 				"le patron"
 			]
 		},
-		"ee5889aa35da5de29f9c91c821d189eb": {
+		"work_collegue": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,7 +232,7 @@
 				"le collègue"
 			]
 		},
-		"a1e621c3186256d680caf853d6decb20": {
+		"work_employe": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,7 +243,7 @@
 				"l'employé"
 			]
 		},
-		"341a11ce611552fd964496c21e8f1404": {
+		"work_employeur": {
 			"importance": {
 				"default": 0.5
 			},
@@ -232,7 +254,7 @@
 				"l'employeur"
 			]
 		},
-		"a3ca0edbde895d0fb8075a9d1d33247a": {
+		"work_reunion": {
 			"importance": {
 				"default": 0.5
 			},
@@ -243,7 +265,7 @@
 				"la réunion"
 			]
 		},
-		"ddf64629c86c53d3944c15524c1fa593": {
+		"work_rdv": {
 			"importance": {
 				"default": 0.5
 			},
@@ -254,7 +276,7 @@
 				"le rendez-vous"
 			]
 		},
-		"c119799ce5c75177a4658d26490fa7b3": {
+		"work_emploi_temps": {
 			"importance": {
 				"default": 0.5
 			},
@@ -265,7 +287,7 @@
 				"l'emploi du temps"
 			]
 		},
-		"067d8d3cbfa359eaacd6b1094041766c": {
+		"work_deadline": {
 			"importance": {
 				"default": 0.5
 			},
@@ -276,7 +298,7 @@
 				"la date limite"
 			]
 		},
-		"c55f0be283fa5d4e897b2099c3147e8c": {
+		"work_salaire": {
 			"importance": {
 				"default": 0.5
 			},
@@ -287,7 +309,7 @@
 				"le salaire"
 			]
 		},
-		"3469f4d33aca5814af0929ac56d43693": {
+		"work_contrat": {
 			"importance": {
 				"default": 0.5
 			},
@@ -298,7 +320,7 @@
 				"le contrat"
 			]
 		},
-		"2752df9e3d1d5842b6508bbe9386c151": {
+		"work_vacances": {
 			"importance": {
 				"default": 0.5
 			},
@@ -309,7 +331,7 @@
 				"les vacances"
 			]
 		},
-		"c208cd4dd2f95620a2668334c7d0eaa3": {
+		"work_maladie": {
 			"importance": {
 				"default": 0.5
 			},
@@ -320,7 +342,7 @@
 				"le congé maladie"
 			]
 		},
-		"fc31c2dd6eb658018d2535fba3465dc4": {
+		"work_temps_plein": {
 			"importance": {
 				"default": 0.5
 			},
@@ -331,7 +353,7 @@
 				"à temps plein"
 			]
 		},
-		"973044a23764592e81b97f522bf74481": {
+		"work_temps_partiel": {
 			"importance": {
 				"default": 0.5
 			},
@@ -342,7 +364,7 @@
 				"à temps partiel"
 			]
 		},
-		"e24a2f7dff2b5a488f11582138300f82": {
+		"work_heures_sup": {
 			"importance": {
 				"default": 0.5
 			},
@@ -353,7 +375,7 @@
 				"les heures supplémentaires"
 			]
 		},
-		"b9488e0cd6ef5abb97d1537cf2f875dd": {
+		"verb_travailler": {
 			"importance": {
 				"default": 0.5
 			},
@@ -364,7 +386,7 @@
 				"travailler"
 			]
 		},
-		"b91bc4b41ed95635ad4746bdea807c3d": {
+		"verb_embaucher": {
 			"importance": {
 				"default": 0.5
 			},
@@ -375,18 +397,18 @@
 				"embaucher"
 			]
 		},
-		"b6ddaef408815db190b5c26848a578df": {
+		"verb_licencier": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to fire or lay off"
+				"to fire / lay off"
 			],
 			"fr": [
 				"licencier"
 			]
 		},
-		"4a060d8e47395549a4baa8a439af8c51": {
+		"verb_demissionner": {
 			"importance": {
 				"default": 0.5
 			},
@@ -397,7 +419,7 @@
 				"démissionner"
 			]
 		},
-		"c8a030804c675948b7b53590778d9855": {
+		"verb_postuler": {
 			"importance": {
 				"default": 0.5
 			},
@@ -408,7 +430,29 @@
 				"postuler"
 			]
 		},
-		"708beac09b1e5ec1a727e2bfc05b5fda": {
+		"ex_entreprise": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I work in a French company."
+			],
+			"fr": [
+				"Je travaille dans une entreprise française."
+			]
+		},
+		"ex_poste": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He applied for a salesperson position."
+			],
+			"fr": [
+				"Il a postulé pour un poste de vendeur."
+			]
+		},
+		"search_candidature": {
 			"importance": {
 				"default": 0.5
 			},
@@ -419,7 +463,7 @@
 				"une candidature"
 			]
 		},
-		"48c7c2c2a1e5585eaa5192a6d402b0dd": {
+		"search_cv": {
 			"importance": {
 				"default": 0.5
 			},
@@ -430,7 +474,7 @@
 				"un CV"
 			]
 		},
-		"9ed0f9963e675b50b840fd1f165b1e91": {
+		"search_entretien": {
 			"importance": {
 				"default": 0.5
 			},
@@ -441,7 +485,7 @@
 				"un entretien"
 			]
 		},
-		"e4c561e25ae35141823c5269d35ffca4": {
+		"search_experience": {
 			"importance": {
 				"default": 0.5
 			},
@@ -452,7 +496,7 @@
 				"l'expérience"
 			]
 		},
-		"50655edddc205b268f8275580bf52cd0": {
+		"search_competences": {
 			"importance": {
 				"default": 0.5
 			},
@@ -463,7 +507,7 @@
 				"les compétences"
 			]
 		},
-		"e27d9ff20e9e5a65a2b06b33f6fed475": {
+		"search_formation": {
 			"importance": {
 				"default": 0.5
 			},
@@ -474,7 +518,7 @@
 				"la formation"
 			]
 		},
-		"512b66790b025d268d29747f32aa1e29": {
+		"search_promotion": {
 			"importance": {
 				"default": 0.5
 			},
@@ -485,7 +529,7 @@
 				"la promotion"
 			]
 		},
-		"5f3a9db751115c08b492c6c2b61ee00d": {
+		"search_chomage": {
 			"importance": {
 				"default": 0.5
 			},
@@ -496,92 +540,48 @@
 				"le chômage"
 			]
 		},
-		"4102a9a8b9115cb9b5883db64b228353": {
+		"ex_cherche": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I work as a teacher"
+				"I am looking for a job."
 			],
 			"fr": [
-				"Je travaille comme professeur"
+				"Je cherche un emploi."
 			]
 		},
-		"03a1cae58ff657a7911cfb8e15b59b7b": {
+		"ex_entretien": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She is a doctor at the hospital"
+				"I have an interview tomorrow."
 			],
 			"fr": [
-				"Elle est médecin à l'hôpital"
+				"J'ai un entretien demain."
 			]
 		},
-		"3a0ae405be345ab3ab543dd3e209e4bf": {
+		"ex_reunion": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I work in a French company"
+				"I have a meeting at ten o'clock."
 			],
 			"fr": [
-				"Je travaille dans une entreprise française"
+				"J'ai une réunion à dix heures."
 			]
 		},
-		"a12fe001a5b45becbf2fd058e32177fd": {
+		"ex_vacances": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He applied for a salesperson position"
+				"I am on vacation this week."
 			],
 			"fr": [
-				"Il a postulé pour un poste de vendeur"
-			]
-		},
-		"fc0003b6454c5abcb607407182bd451a": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am looking for a job"
-			],
-			"fr": [
-				"Je cherche un emploi"
-			]
-		},
-		"fae31d8699ff53fa9597b0abacaba265": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I have an interview tomorrow"
-			],
-			"fr": [
-				"J'ai un entretien demain"
-			]
-		},
-		"85cf58c2be635389ac8621aa5ce4d20d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I have a meeting at ten o'clock"
-			],
-			"fr": [
-				"J'ai une réunion à dix heures"
-			]
-		},
-		"b290857223875cab8a636ac044fada71": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am on vacation this week"
-			],
-			"fr": [
-				"Je suis en vacances cette semaine"
+				"Je suis en vacances cette semaine."
 			]
 		}
 	}

@@ -12,359 +12,436 @@
 	"lesson": "l_debutant_numbers",
 	"curriculum": "en_fr",
 	"elements": {
-		"2503065ba30956cf8048c001083e38c5": {
+		"n0": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"zero"
+				"0"
 			],
 			"fr": [
 				"zéro"
 			]
 		},
-		"a3e58fd2d80153d0938e53eda2f65088": {
+		"n1": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"one"
+				"1"
 			],
 			"fr": [
 				"un"
 			]
 		},
-		"169ebce2813e5d42a7da9d4af6c0cc73": {
+		"n2": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"two"
+				"2"
 			],
 			"fr": [
 				"deux"
 			]
 		},
-		"f2d76d261b6056338cf619fcd305c512": {
+		"n3": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"three"
+				"3"
 			],
 			"fr": [
 				"trois"
 			]
 		},
-		"55a32441d2205066a0523a7898d836ff": {
+		"n4": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"four"
+				"4"
 			],
 			"fr": [
 				"quatre"
 			]
 		},
-		"a8d443bac2ea544180b766cd45cb2b95": {
+		"n5": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"five"
+				"5"
 			],
 			"fr": [
 				"cinq"
 			]
 		},
-		"d58966f7f3ec526aae04881a161c32fa": {
+		"n6": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"six"
+				"6"
 			],
 			"fr": [
 				"six"
 			]
 		},
-		"b1730bbb2534512891007b12618050b8": {
+		"n7": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"seven"
+				"7"
 			],
 			"fr": [
 				"sept"
 			]
 		},
-		"a01a42eb2f9c56848e6c6d5ebecdf7b7": {
+		"n8": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"eight"
+				"8"
 			],
 			"fr": [
 				"huit"
 			]
 		},
-		"942e4f88d10d53f597042fccbcae01ce": {
+		"n9": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"nine"
+				"9"
 			],
 			"fr": [
 				"neuf"
 			]
 		},
-		"00d963ab250b5de1b48c05b84972e2ac": {
+		"n10": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"ten"
+				"10"
 			],
 			"fr": [
 				"dix"
 			]
 		},
-		"adb3d300b70f5670a2bf965d5603c5df": {
+		"n11": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"eleven"
+				"11"
 			],
 			"fr": [
 				"onze"
 			]
 		},
-		"c34ba475468b5e168ad9acd1b1ddba84": {
+		"n12": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"twelve"
+				"12"
 			],
 			"fr": [
 				"douze"
 			]
 		},
-		"1cf44620622f545a9747e9a8f3a08a70": {
+		"n13": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"thirteen"
+				"13"
 			],
 			"fr": [
 				"treize"
 			]
 		},
-		"8fc5a3be6a535d9e9fa020d3213b310a": {
+		"n14": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"fourteen"
+				"14"
 			],
 			"fr": [
 				"quatorze"
 			]
 		},
-		"84945ef896f555d8a6d71c60d7745aeb": {
+		"n15": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"fifteen"
+				"15"
 			],
 			"fr": [
 				"quinze"
 			]
 		},
-		"29ddea0ec90559e6a2519123c4e231b7": {
+		"n16": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"sixteen"
+				"16"
 			],
 			"fr": [
 				"seize"
 			]
 		},
-		"8c1d8e566f60594a9e7cf2816fd1c145": {
+		"n17": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"seventeen"
+				"17"
 			],
 			"fr": [
 				"dix-sept"
 			]
 		},
-		"b8136dbbeaaf54799cf3963436da0033": {
+		"n18": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"eighteen"
+				"18"
 			],
 			"fr": [
 				"dix-huit"
 			]
 		},
-		"975a1aec0e2b50d3850b00df0452424b": {
+		"n19": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"nineteen"
+				"19"
 			],
 			"fr": [
 				"dix-neuf"
 			]
 		},
-		"71185e5faf19595e96dd1abb2521fbe9": {
+		"n20": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"twenty"
+				"20"
 			],
 			"fr": [
 				"vingt"
 			]
 		},
-		"7de40f9ac04d5adebcbf9bdb555eb7fa": {
+		"n30": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"twenty-one"
-			],
-			"fr": [
-				"vingt et un"
-			]
-		},
-		"146ff1cfd4465ec0a9821a404ceb7953": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"thirty"
+				"30"
 			],
 			"fr": [
 				"trente"
 			]
 		},
-		"03a8b710fe495fae979f9592bc79295e": {
+		"n40": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"forty"
+				"40"
 			],
 			"fr": [
 				"quarante"
 			]
 		},
-		"2d24acc5f4155af5b75934bd873f46a6": {
+		"n50": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"fifty"
+				"50"
 			],
 			"fr": [
 				"cinquante"
 			]
 		},
-		"4ee8a8ffd74051d387431734df9f60fe": {
+		"n60": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"sixty"
+				"60"
 			],
 			"fr": [
 				"soixante"
 			]
 		},
-		"c84cdd3013535cb39455d6dbcd6274ce": {
+		"n70": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"seventy"
+				"70"
 			],
 			"fr": [
 				"soixante-dix"
 			]
 		},
-		"71661d4994fa54018f59153fb27acce2": {
+		"n80": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"eighty"
+				"80"
 			],
 			"fr": [
 				"quatre-vingts"
 			]
 		},
-		"d3d50f07881c5f04b8b9926415dad293": {
+		"n90": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"ninety"
+				"90"
 			],
 			"fr": [
 				"quatre-vingt-dix"
 			]
 		},
-		"a17552080e5c5ba98ddf1f765c4d8be4": {
+		"n100": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"one hundred"
+				"100"
 			],
 			"fr": [
 				"cent"
 			]
 		},
-		"e612578a0f2a567980d821c1f41e4593": {
+		"n1000": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"one thousand"
+				"1000"
 			],
 			"fr": [
 				"mille"
 			]
 		},
-		"84610127f4a15bf0a6d56697661d050e": {
+		"n21": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am twenty-five years old"
+				"21"
 			],
 			"fr": [
-				"J'ai vingt-cinq ans"
+				"vingt et un"
 			]
 		},
-		"cb69f10b9a0f5c92936d888395aba4f8": {
+		"n22": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"22"
+			],
+			"fr": [
+				"vingt-deux"
+			]
+		},
+		"n31": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"31"
+			],
+			"fr": [
+				"trente et un"
+			]
+		},
+		"n71": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"71"
+			],
+			"fr": [
+				"soixante et onze"
+			]
+		},
+		"n81": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"81"
+			],
+			"fr": [
+				"quatre-vingt-un"
+			]
+		},
+		"n91": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"91"
+			],
+			"fr": [
+				"quatre-vingt-onze"
+			]
+		},
+		"n200": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"200"
+			],
+			"fr": [
+				"deux cents"
+			]
+		},
+		"n201": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"201"
+			],
+			"fr": [
+				"deux cent un"
+			]
+		},
+		"n2000": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"2000"
+			],
+			"fr": [
+				"deux mille"
+			]
+		},
+		"age_question": {
 			"importance": {
 				"default": 0.5
 			},
@@ -373,6 +450,83 @@
 			],
 			"fr": [
 				"Quel âge as-tu ?"
+			]
+		},
+		"age_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am twenty-five years old."
+			],
+			"fr": [
+				"J'ai vingt-cinq ans."
+			]
+		},
+		"age_30": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He is thirty years old."
+			],
+			"fr": [
+				"Il a trente ans."
+			]
+		},
+		"age_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is eighteen years old."
+			],
+			"fr": [
+				"Elle a dix-huit ans."
+			]
+		},
+		"age_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am twenty."
+			],
+			"fr": [
+				"J'ai vingt ans."
+			]
+		},
+		"price_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It costs ten euros."
+			],
+			"fr": [
+				"Ça coûte dix euros."
+			]
+		},
+		"time_3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is three o'clock."
+			],
+			"fr": [
+				"Il est trois heures."
+			]
+		},
+		"brothers": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have two brothers."
+			],
+			"fr": [
+				"J'ai deux frères."
 			]
 		}
 	}

@@ -303,6 +303,73 @@ unique_name_in_owner = true
 layout_mode = 2
 card_title = "Mastered this week"
 
+[node name="LessonsTitle" type="Label" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer" unique_id=1129384756]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Lessons and exercises"
+
+[node name="LessonsGrid" type="GridContainer" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer" unique_id=1129384757]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 2
+
+[node name="CardLessonsMastered" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer/LessonsGrid" unique_id=1129384758 instance=ExtResource("2_card")]
+unique_name_in_owner = true
+layout_mode = 2
+card_title = "Lessons mastered"
+
+[node name="CardLessonsInProgress" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer/LessonsGrid" unique_id=1129384759 instance=ExtResource("2_card")]
+unique_name_in_owner = true
+layout_mode = 2
+card_title = "Lessons in progress"
+
+[node name="CardLessonMastery" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer/LessonsGrid" unique_id=1129384760 instance=ExtResource("2_card")]
+unique_name_in_owner = true
+layout_mode = 2
+card_title = "Lesson mastery"
+
+[node name="CardLessonSheets" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer/LessonsGrid" unique_id=1129384761 instance=ExtResource("2_card")]
+unique_name_in_owner = true
+layout_mode = 2
+card_title = "Lesson sheets validated"
+
+[node name="CardExerciseMastery" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer/LessonsGrid" unique_id=1129384762 instance=ExtResource("2_card")]
+unique_name_in_owner = true
+layout_mode = 2
+card_title = "Exercise mastery"
+
+[node name="CardExerciseCoverage" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer/LessonsGrid" unique_id=1129384763 instance=ExtResource("2_card")]
+unique_name_in_owner = true
+layout_mode = 2
+card_title = "Exercise coverage"
+
+[node name="CardExerciseAnswers" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer/LessonsGrid" unique_id=1129384764 instance=ExtResource("2_card")]
+unique_name_in_owner = true
+layout_mode = 2
+card_title = "Exercise answers"
+
+[node name="CardExerciseTime" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer/LessonsGrid" unique_id=1129384765 instance=ExtResource("2_card")]
+unique_name_in_owner = true
+layout_mode = 2
+card_title = "Exercise time"
+
+[node name="ExerciseCurveTitle" type="Label" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer" unique_id=1129384766]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Exercise success rate over time"
+
+[node name="ExerciseCurve" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer" unique_id=1129384767 instance=ExtResource("3_curve")]
+unique_name_in_owner = true
+layout_mode = 2
+show_mastered = false
+show_mastery = false
+show_success = true
+
 [node name="DirectionTitle" type="Label" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer" unique_id=1135245509]
 unique_name_in_owner = true
 layout_mode = 2

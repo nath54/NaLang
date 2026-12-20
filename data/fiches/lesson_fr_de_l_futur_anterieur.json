@@ -12,7 +12,29 @@
 	"lesson": "l_futur_anterieur",
 	"curriculum": "fr_de",
 	"elements": {
-		"deb227bc17f551249f2338b2c18cd45d": {
+		"pp_gemacht": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fait"
+			],
+			"de": [
+				"gemacht"
+			]
+		},
+		"pp_gegangen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"allé"
+			],
+			"de": [
+				"gegangen"
+			]
+		},
+		"haben_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +45,7 @@
 				"ich werde gemacht haben"
 			]
 		},
-		"90973628d9de5ce1a127f0351712e741": {
+		"haben_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +56,18 @@
 				"du wirst gemacht haben"
 			]
 		},
-		"bb4e6987697e5b579fb78dac6295db19": {
+		"haben_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle / on sera fait"
+			],
+			"de": [
+				"er / sie / es wird gemacht haben"
+			]
+		},
+		"haben_wir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +78,7 @@
 				"wir werden gemacht haben"
 			]
 		},
-		"dd09aba842d35acb8af242960428b343": {
+		"haben_ihr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +89,18 @@
 				"ihr werdet gemacht haben"
 			]
 		},
-		"0f2c00288ab6557b9c2d9c021d6686ff": {
+		"haben_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles / vous (formel) seront faits"
+			],
+			"de": [
+				"sie / Sie werden gemacht haben"
+			]
+		},
+		"sein_ich": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +111,7 @@
 				"ich werde gegangen sein"
 			]
 		},
-		"2bd1bcf28ed05a6fac533672b597630b": {
+		"sein_du": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +122,18 @@
 				"du wirst gegangen sein"
 			]
 		},
-		"7ba1816e71bc5e26be5b72f5b0f885bf": {
+		"sein_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle / on sera allé"
+			],
+			"de": [
+				"er / sie / es wird gegangen sein"
+			]
+		},
+		"sein_wir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +144,7 @@
 				"wir werden gegangen sein"
 			]
 		},
-		"c95f85b1cb3d5a4ab7894c53879e74a2": {
+		"sein_ihr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,37 +155,59 @@
 				"ihr werdet gegangen sein"
 			]
 		},
-		"d97c3b31d0845692ae06dd37fbeffeae": {
+		"sein_sie": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il sera probablement déjà arrivé à la maison"
+				"ils / elles / vous (formel) seront allés"
 			],
 			"de": [
-				"Er wird wohl schon zu Hause angekommen sein"
+				"sie / Sie werden gegangen sein"
 			]
 		},
-		"8b5746ea13e65fb0a45060ca133860ed": {
+		"ex_devoirs": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"J'aurai lu le livre avant que tu n'arrives"
+				"D'ici demain, j'aurai fait mes devoirs."
 			],
 			"de": [
-				"Ich werde das Buch gelesen haben, bevor du kommst"
+				"Bis morgen werde ich meine Hausaufgaben gemacht haben."
 			]
 		},
-		"8b4a6cb30ae85cb190ef0204eb2015c4": {
+		"ex_arrive": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Nous serons rentrés à la maison"
+				"Il sera probablement déjà arrivé à la maison."
 			],
 			"de": [
-				"Wir werden nach Hause gegangen sein"
+				"Er wird wohl schon zu Hause angekommen sein."
+			]
+		},
+		"ex_livre": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'aurai lu le livre avant que tu n'arrives."
+			],
+			"de": [
+				"Ich werde das Buch gelesen haben, bevor du kommst."
+			]
+		},
+		"ex_maison": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous serons rentrés à la maison."
+			],
+			"de": [
+				"Wir werden nach Hause gegangen sein."
 			]
 		}
 	}

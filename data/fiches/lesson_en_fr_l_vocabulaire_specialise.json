@@ -12,7 +12,7 @@
 	"lesson": "l_vocabulaire_specialise",
 	"curriculum": "en_fr",
 	"elements": {
-		"51276fa4c9755fd48b3ebcc755d34f73": {
+		"edu_ecole": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +23,7 @@
 				"l'école"
 			]
 		},
-		"968378f1190b5ea7a353e9508ef03384": {
+		"edu_lycee": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +34,7 @@
 				"le lycée"
 			]
 		},
-		"78fd0d4f2219568baa405eee410b9c38": {
+		"edu_universite": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"l'université"
 			]
 		},
-		"8860b3ce49fc54c38bd56ab115dff0fc": {
+		"edu_etudiant": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,7 @@
 				"l'étudiant"
 			]
 		},
-		"0e282199d9b156e39cfc669d82bdca2c": {
+		"edu_professeur": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +67,7 @@
 				"le professeur"
 			]
 		},
-		"0bb5580155c25f32b1bea2dbbd3a50a2": {
+		"edu_cours": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +78,7 @@
 				"le cours"
 			]
 		},
-		"66af2c8d78c35584b43b16005e6225b6": {
+		"edu_examen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +89,7 @@
 				"l'examen"
 			]
 		},
-		"da59cc0bf4cf5b118bdea961723700d3": {
+		"edu_diplome": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +100,7 @@
 				"le diplôme"
 			]
 		},
-		"e435f582b4925a22951fa2cd2347a481": {
+		"edu_devoirs": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +111,40 @@
 				"les devoirs"
 			]
 		},
-		"6c7d2e39e3465231a289adbcdaab77e4": {
+		"ex_ecole": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I go to school."
+			],
+			"fr": [
+				"Je vais à l'école."
+			]
+		},
+		"ex_universite": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She studies at university."
+			],
+			"fr": [
+				"Elle étudie à l'université."
+			]
+		},
+		"ex_examen": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He took the exam."
+			],
+			"fr": [
+				"Il a passé l'examen."
+			]
+		},
+		"house_appartement": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +155,7 @@
 				"un appartement"
 			]
 		},
-		"3354ffec54305102b266df186b9eeeb1": {
+		"house_maison": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +166,7 @@
 				"une maison"
 			]
 		},
-		"773503ef3af05ec7bea24259fe20ed57": {
+		"house_loyer": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +177,7 @@
 				"le loyer"
 			]
 		},
-		"84229fb746bf5dc4b564842855323057": {
+		"house_locataire": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +188,7 @@
 				"le locataire"
 			]
 		},
-		"aa107a6673345d7585ac3a0bf3350ccf": {
+		"house_proprietaire": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +199,7 @@
 				"le propriétaire"
 			]
 		},
-		"8abfe415f25657989e03c38d5bf6b4dd": {
+		"bank_banque": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +210,7 @@
 				"la banque"
 			]
 		},
-		"df4f43f2d3f251269e23d1de30ede1b9": {
+		"bank_compte": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,7 +221,7 @@
 				"un compte bancaire"
 			]
 		},
-		"9d0c69634e075a029ec0af979a0a2b4c": {
+		"bank_argent": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +232,7 @@
 				"l'argent"
 			]
 		},
-		"2bc0b754a01854f992083880ecf3bee4": {
+		"bank_pret": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,7 +243,7 @@
 				"un prêt"
 			]
 		},
-		"ff5984400f775e04a636ffbd51740257": {
+		"bank_interets": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,7 +254,7 @@
 				"les intérêts"
 			]
 		},
-		"47fb72b0c2cc545da692af5ee56e32e5": {
+		"bank_carte": {
 			"importance": {
 				"default": 0.5
 			},
@@ -232,7 +265,40 @@
 				"la carte bancaire"
 			]
 		},
-		"faaf9fefa69651ac96969102a69fe2ac": {
+		"ex_loue": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I rent an apartment."
+			],
+			"fr": [
+				"Je loue un appartement."
+			]
+		},
+		"ex_compte": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I opened a bank account."
+			],
+			"fr": [
+				"J'ai ouvert un compte bancaire."
+			]
+		},
+		"ex_loyer": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She pays the rent."
+			],
+			"fr": [
+				"Elle paie le loyer."
+			]
+		},
+		"env_environnement": {
 			"importance": {
 				"default": 0.5
 			},
@@ -243,7 +309,7 @@
 				"l'environnement"
 			]
 		},
-		"6bd6a14d5875545b8040420d1407d9ac": {
+		"env_climat": {
 			"importance": {
 				"default": 0.5
 			},
@@ -254,7 +320,7 @@
 				"le climat"
 			]
 		},
-		"40a61d588d8151d089b586cc821fbdd9": {
+		"env_pollution": {
 			"importance": {
 				"default": 0.5
 			},
@@ -265,7 +331,7 @@
 				"la pollution"
 			]
 		},
-		"6546d735b6ef56b28a0f01641ed48de5": {
+		"env_recyclage": {
 			"importance": {
 				"default": 0.5
 			},
@@ -276,7 +342,7 @@
 				"le recyclage"
 			]
 		},
-		"01d23806b64951cb9e686c03ef4278d7": {
+		"env_energie": {
 			"importance": {
 				"default": 0.5
 			},
@@ -287,7 +353,40 @@
 				"l'énergie"
 			]
 		},
-		"f801ca88f40953fcbd5b15ebeaecb3a9": {
+		"ex_proteger": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We must protect the environment."
+			],
+			"fr": [
+				"Il faut protéger l'environnement."
+			]
+		},
+		"ex_climat": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Climate change is a global issue."
+			],
+			"fr": [
+				"Le changement climatique est un problème mondial."
+			]
+		},
+		"ex_recyclage": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Recycling is important."
+			],
+			"fr": [
+				"Le recyclage est important."
+			]
+		},
+		"pol_election": {
 			"importance": {
 				"default": 0.5
 			},
@@ -298,7 +397,7 @@
 				"une élection"
 			]
 		},
-		"b9c3b5d84fcc5e9eadc8168794197cf7": {
+		"pol_vote": {
 			"importance": {
 				"default": 0.5
 			},
@@ -309,7 +408,7 @@
 				"le vote"
 			]
 		},
-		"c8c671725c2d52db9d6f77703f0f3f2e": {
+		"pol_gouvernement": {
 			"importance": {
 				"default": 0.5
 			},
@@ -320,7 +419,7 @@
 				"le gouvernement"
 			]
 		},
-		"7b830913670a5383ba82ad444e58396e": {
+		"pol_president": {
 			"importance": {
 				"default": 0.5
 			},
@@ -331,7 +430,7 @@
 				"le président"
 			]
 		},
-		"3b33ddd5b1c05f1fbe56cea181da5a11": {
+		"media_medias": {
 			"importance": {
 				"default": 0.5
 			},
@@ -342,7 +441,7 @@
 				"les médias"
 			]
 		},
-		"6df82e1ffccd5ba99a49139b8f635dfe": {
+		"media_nouvelles": {
 			"importance": {
 				"default": 0.5
 			},
@@ -353,7 +452,7 @@
 				"les nouvelles"
 			]
 		},
-		"383fc93b0a195ee08b96e91d6e33b2c3": {
+		"media_journal": {
 			"importance": {
 				"default": 0.5
 			},
@@ -364,7 +463,7 @@
 				"le journal"
 			]
 		},
-		"2461a117c39e5518b2ef16389c58b4c5": {
+		"media_tele": {
 			"importance": {
 				"default": 0.5
 			},
@@ -375,180 +474,48 @@
 				"la télévision"
 			]
 		},
-		"1ce4f854c20d5044abd8c22590c26076": {
+		"media_internet": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"internet"
+				"the internet"
 			],
 			"fr": [
 				"Internet"
 			]
 		},
-		"86ac3edbecec5af6b3fa9d07b822197c": {
+		"ex_election": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I go to school"
+				"The election is next week."
 			],
 			"fr": [
-				"Je vais à l'école"
+				"L'élection est la semaine prochaine."
 			]
 		},
-		"7ab9a5c3d301556185b7101e6ecb94f8": {
+		"ex_medias": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She studies at university"
+				"The media are important."
 			],
 			"fr": [
-				"Elle étudie à l'université"
+				"Les médias sont importants."
 			]
 		},
-		"b5a6ebd48594597ca9aa003226bd1a9e": {
+		"ex_journal": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I rent an apartment"
+				"I read the newspaper."
 			],
 			"fr": [
-				"Je loue un appartement"
-			]
-		},
-		"c3dbb1269b2b51b783ad7ccf976bb47e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I opened a bank account"
-			],
-			"fr": [
-				"J'ai ouvert un compte bancaire"
-			]
-		},
-		"d2fee4ea30075874bb6e8bbc07a0938a": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"We must protect the environment"
-			],
-			"fr": [
-				"Il faut protéger l'environnement"
-			]
-		},
-		"42d71fe653ad5b6f8a598d8aa3023061": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"The election is next week"
-			],
-			"fr": [
-				"L'élection est la semaine prochaine"
-			]
-		},
-		"4b01596fbb3851c982760f1259f4568b": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"The media are important"
-			],
-			"fr": [
-				"Les médias sont importants"
-			]
-		},
-		"1dfb41bd79575ef1b7092fb53913f5ab": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I read the newspaper"
-			],
-			"fr": [
-				"Je lis le journal"
-			]
-		},
-		"5aafe9e903515be7b057a3624adfe980": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"He works at the bank"
-			],
-			"fr": [
-				"Il travaille à la banque"
-			]
-		},
-		"49be5decee1b52b6b6c4637933dcfe2d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"She pays the rent"
-			],
-			"fr": [
-				"Elle paie le loyer"
-			]
-		},
-		"c19d5cfa0bf5529da741b6b9e63f24e5": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"The government announced a new law"
-			],
-			"fr": [
-				"Le gouvernement a annoncé une nouvelle loi"
-			]
-		},
-		"674d598add505ef5b368b9cd04edd2ad": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Climate change is a global issue"
-			],
-			"fr": [
-				"Le changement climatique est un problème mondial"
-			]
-		},
-		"c1cd50661b0d59eaad3bedc4f4c5d174": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Recycling is important"
-			],
-			"fr": [
-				"Le recyclage est important"
-			]
-		},
-		"701119c4e1ff5ba29913d3c38a503410": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I watch television"
-			],
-			"fr": [
-				"Je regarde la télévision"
-			]
-		},
-		"02aac64c2c90556d929ccd36c0ff0f45": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I read the news"
-			],
-			"fr": [
-				"Je lis les nouvelles"
+				"Je lis le journal."
 			]
 		}
 	}

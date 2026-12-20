@@ -40,11 +40,63 @@ static func get_curriculum_lesson_mastery(
 	src: String,
 	dst: String
 ) -> Dictionary:
-	var course: String = str(lesson.get("course", ""));
-	if course.is_empty():
+	var exercise_mastery: Dictionary = MasteryLib._get_lesson_exercise_mastery(
+		lesson,
+		src,
+		dst
+	);
+	var sheet_path: String = CurriculumLib.get_lesson_sheet_path(lesson);
+	if sheet_path.is_empty() or not FileAccess.file_exists(sheet_path):
+		return exercise_mastery;
+	var sheet_mastery: Dictionary = MasteryLib.get_sheet_mastery(
+		sheet_path,
+		src,
+		dst
+	);
+	if int(sheet_mastery.get("total", 0)) == 0:
+		return exercise_mastery;
+	if int(exercise_mastery.get("total", 0)) == 0:
+		return sheet_mastery;
+	return MasteryLib._combine_masteries(exercise_mastery, sheet_mastery);
+
+
+static func _combine_masteries(first: Dictionary, second: Dictionary) -> Dictionary:
+	var total: int = int(first.get("total", 0)) + int(second.get("total", 0));
+	var attempted: int = int(first.get("attempted", 0)) + int(second.get("attempted", 0));
+	var score: float = (
+		float(first.get("score", 0.0)) + float(second.get("score", 0.0))
+	) * 0.5;
+	var coverage: float = 0.0;
+	if total > 0:
+		coverage = float(attempted) / float(total);
+	return {
+		"score": clampf(score, 0.0, 1.0),
+		"coverage": clampf(coverage, 0.0, 1.0),
+		"average": clampf(score, 0.0, 1.0),
+		"attempted": attempted,
+		"total": total,
+		"has_data": bool(first.get("has_data", false)) or bool(second.get("has_data", false)),
+	};
+
+
+static func _get_lesson_exercise_mastery(
+	lesson: Dictionary,
+	src: String,
+	dst: String
+) -> Dictionary:
+	var exercise_data: Dictionary = CurriculumLib.load_exercise_data(lesson, src, dst);
+	if exercise_data.is_empty():
 		return MasteryLib._empty_mastery();
-	var course_path: String = "res://data/cours/%s_%s/%s" % [src, dst, course];
-	return MasteryLib.get_course_mastery(course_path, src, dst);
+	#
+	var subtopics: Variant = exercise_data.get("subtopics", []);
+	if typeof(subtopics) != TYPE_ARRAY:
+		return MasteryLib._empty_mastery();
+	#
+	var lesson_id: String = str(lesson.get("id", ""));
+	if lesson_id.is_empty():
+		return MasteryLib._empty_mastery();
+	#
+	return CourseProgress.get_lesson_mastery(lesson_id, src, dst, subtopics);
 
 static func get_sheet_mastery(fiche_path: String, src: String, dst: String) -> Dictionary:
 	var sheet_id: String = FicheLib.get_fiche_id(fiche_path);
@@ -116,20 +168,7 @@ static func get_course_mastery(course_path: String, src: String, dst: String) ->
 	var lesson: Dictionary = CurriculumLib.find_lesson_by_course(curriculum, course_path, src, dst);
 	if lesson.is_empty():
 		return MasteryLib._empty_mastery();
-	#
-	var exercise_data: Dictionary = CurriculumLib.load_exercise_data(lesson, src, dst);
-	if exercise_data.is_empty():
-		return MasteryLib._empty_mastery();
-	#
-	var subtopics: Variant = exercise_data.get("subtopics", []);
-	if typeof(subtopics) != TYPE_ARRAY:
-		return MasteryLib._empty_mastery();
-	#
-	var lesson_id: String = str(lesson.get("id", ""));
-	if lesson_id.is_empty():
-		return MasteryLib._empty_mastery();
-	#
-	return CourseProgress.get_lesson_mastery(lesson_id, src, dst, subtopics);
+	return MasteryLib.get_curriculum_lesson_mastery(lesson, src, dst);
 
 static func get_directory_mastery(dir_path: String, src: String, dst: String) -> Dictionary:
 	var curriculum: Dictionary = CurriculumLib.load_curriculum(src, dst);

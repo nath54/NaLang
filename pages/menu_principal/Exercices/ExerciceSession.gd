@@ -17,6 +17,7 @@ var session_scores: Array[float] = []
 var selected_choice: int = -1
 var displayed_choice_indices: Array[int] = []
 var perfect_count: int = 0
+var _sheet_validation_available: bool = false
 
 
 func _ready() -> void:
@@ -32,6 +33,14 @@ func _ready() -> void:
 
 func _load_session() -> void:
 	var lesson_id: String = Global.exercise_lesson_id;
+	_sheet_validation_available = (
+		not lesson_id.is_empty()
+		and Lib.has_lesson_sheet_validation(
+			lesson_id,
+			Global.current_lang_src,
+			Global.current_lang_dst
+		)
+	);
 	if lesson_id.is_empty():
 		_show_empty(tr("No exercises available."));
 		return;
@@ -69,6 +78,7 @@ func _show_empty(message: String) -> void:
 	%Bt_Next.visible = true;
 	%BtNextLabel.text = tr("Back to course");
 	current_state = 2;
+	%Bt_Next.grab_focus();
 
 
 func _shuffle_exercises() -> void:
@@ -132,12 +142,17 @@ func _build_choices() -> void:
 	displayed_choice_indices = _shuffled_indices(choices.size());
 	#
 	%Choices.visible = true;
+	var first_button: Button = null;
 	for display_index in range(displayed_choice_indices.size()):
 		var original_index: int = displayed_choice_indices[display_index];
 		var bt: Button = CHOICE_BUTTON_SCENE.instantiate();
 		bt.text = str(choices[original_index]);
 		bt.pressed.connect(_on_choice_pressed.bind(display_index));
 		%Choices.add_child(bt);
+		if first_button == null:
+			first_button = bt;
+	if first_button != null:
+		first_button.grab_focus();
 
 
 func _on_choice_pressed(display_index: int) -> void:
@@ -207,6 +222,7 @@ func _submit_answer(score: float) -> void:
 	for child in %Choices.get_children():
 		if child is Button:
 			child.disabled = true;
+	%Bt_Next.grab_focus();
 
 
 func _correct_answer_text() -> String:
@@ -221,7 +237,23 @@ func _on_bt_next_pressed() -> void:
 			current_index += 1;
 			_start_question();
 	elif current_state == 2:
+		if _sheet_validation_available:
+			_start_sheet_validation();
+		else:
+			_return_to_course();
+
+
+func _start_sheet_validation() -> void:
+	CourseProgress.flush();
+	if not Lib.prepare_lesson_sheet_validation(
+		Global.exercise_lesson_id,
+		Global.exercise_course_path,
+		Global.current_lang_src,
+		Global.current_lang_dst
+	):
 		_return_to_course();
+		return;
+	get_tree().change_scene_to_file("res://pages/menu_principal/Quiz/Quiz_ecrire.tscn");
 
 
 func _finish_session() -> void:
@@ -235,12 +267,15 @@ func _finish_session() -> void:
 	%FeedbackLabel.text = tr("You can repeat this session to improve your mastery.");
 	if perfect_count > 0:
 		%FeedbackLabel.text += "\n" + tr("Perfect answers: %d. Mastery bonus applied.") % perfect_count;
+	if _sheet_validation_available:
+		%FeedbackLabel.text += "\n" + tr("Now validate the lesson sheet to add these words to your mastered vocabulary.");
 	%ScoreLabel.text = "";
 	%Choices.visible = false;
 	%Input.visible = false;
 	%Bt_Validate.visible = false;
 	%Bt_Next.visible = true;
-	%BtNextLabel.text = tr("Back to course");
+	%BtNextLabel.text = tr("Validate lesson sheet") if _sheet_validation_available else tr("Back to course");
+	%Bt_Next.grab_focus();
 	CourseProgress.flush();
 
 

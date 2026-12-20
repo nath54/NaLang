@@ -449,6 +449,9 @@ func _update_train_button(course_path: String) -> void:
 	%Bt_Entrainer.visible = false;
 	%Bt_Entrainer.disabled = false;
 	%Bt_Entrainer.text = tr("Practice");
+	%Bt_QuizFiche.visible = false;
+	%Bt_QuizFiche.disabled = false;
+	%Bt_QuizFiche.text = tr("Quick quiz");
 	%BottomBar.visible = false;
 	%LessonHintLabel.text = "";
 	%LessonStatusLabel.text = "";
@@ -472,25 +475,33 @@ func _update_train_button(course_path: String) -> void:
 	if lesson.is_empty():
 		return;
 	#
+	var lesson_id: String = str(lesson.get("id", ""));
+	var has_sheet_quiz: bool = Lib.has_lesson_sheet_validation(
+		lesson_id,
+		Global.current_lang_src,
+		Global.current_lang_dst
+	);
 	var exercise_data: Dictionary = Lib.load_exercise_data(
 		lesson,
 		Global.current_lang_src,
 		Global.current_lang_dst
 	);
-	if exercise_data.is_empty():
+	if exercise_data.is_empty() and not has_sheet_quiz:
 		return;
 	#
-	var lesson_id: String = str(lesson.get("id", ""));
 	var mastery: Dictionary = Lib.get_curriculum_lesson_mastery(
 		lesson,
 		Global.current_lang_src,
 		Global.current_lang_dst
 	);
 	#
-	%Bt_Entrainer.visible = true;
-	%Bt_Entrainer.disabled = false;
-	%Bt_Entrainer.text = tr("Practice");
-	%BottomBar.visible = true;
+	if not exercise_data.is_empty():
+		%Bt_Entrainer.visible = true;
+		%Bt_Entrainer.disabled = false;
+		%Bt_Entrainer.text = tr("Practice");
+	%Bt_QuizFiche.visible = has_sheet_quiz;
+	%Bt_QuizFiche.disabled = not has_sheet_quiz;
+	%BottomBar.visible = not exercise_data.is_empty() or has_sheet_quiz;
 	Global.exercise_lesson_id = lesson_id;
 	Global.exercise_course_path = course_path;
 	Global.exercise_title = str(lesson.get("title", ""));
@@ -501,6 +512,18 @@ func _on_bt_entrainer_pressed() -> void:
 	if Global.exercise_lesson_id.is_empty():
 		return;
 	get_tree().change_scene_to_file("res://pages/menu_principal/Exercices/ExerciceSession.tscn");
+
+func _on_bt_quiz_fiche_pressed() -> void:
+	if Global.exercise_lesson_id.is_empty():
+		return;
+	if not Lib.prepare_lesson_sheet_validation(
+		Global.exercise_lesson_id,
+		Global.exercise_course_path,
+		Global.current_lang_src,
+		Global.current_lang_dst
+	):
+		return;
+	get_tree().change_scene_to_file("res://pages/menu_principal/Quiz/Quiz_ecrire.tscn");
 
 #
 func _on_bt_retour_pressed() -> void:

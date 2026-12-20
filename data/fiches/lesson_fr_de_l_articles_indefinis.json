@@ -12,128 +12,139 @@
 	"lesson": "l_articles_indefinis",
 	"curriculum": "fr_de",
 	"elements": {
-		"300b21f9a7e8582ba0b65792cfea7f10": {
+		"ind_m_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"à un homme"
-			],
-			"de": [
-				"einem Mann"
-			]
-		},
-		"d1c0e8bea90a53f69ff8a23f7f30c2fb": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"un (nominatif)"
+				"article indéfini masculin (nominatif)"
 			],
 			"de": [
 				"ein"
 			]
 		},
-		"ff9759cb9108597a86f08cba5c9e660c": {
+		"ind_m_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un (accusatif)"
+				"article indéfini masculin (accusatif)"
 			],
 			"de": [
 				"einen"
 			]
 		},
-		"cae1cdf8e8b751ddad2dd7a970229ddb": {
+		"ind_m_dat": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un (datif)"
+				"article indéfini masculin (datif)"
 			],
 			"de": [
 				"einem"
 			]
 		},
-		"ca5681e813cc558f86f98450c6bba1a5": {
+		"ind_m_gen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"d'un (génitif)"
+				"article indéfini masculin (génitif)"
 			],
 			"de": [
 				"eines"
 			]
 		},
-		"114000103af85182ad67c81714932435": {
+		"ind_f_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"une (nominatif/accusatif)"
+				"article indéfini féminin (nominatif)"
 			],
 			"de": [
 				"eine"
 			]
 		},
-		"cc50f6eac3525de39912249028c26dc7": {
+		"ind_f_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"une (datif/génitif)"
+				"article indéfini féminin (accusatif)"
+			],
+			"de": [
+				"eine"
+			]
+		},
+		"ind_f_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini féminin (datif)"
 			],
 			"de": [
 				"einer"
 			]
 		},
-		"b493f4eacdee56a5b86bd1a12533ab4c": {
+		"ind_f_gen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"d'une (génitif)"
+				"article indéfini féminin (génitif)"
 			],
 			"de": [
 				"einer"
 			]
 		},
-		"8c0f344661ec54838b3617aa6a495fec": {
+		"ind_n_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un / une (nominatif)"
+				"article indéfini neutre (nominatif)"
 			],
 			"de": [
 				"ein"
 			]
 		},
-		"80e2c33a3ead59eea84416cfc5ac3904": {
+		"ind_n_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un / une (datif)"
+				"article indéfini neutre (accusatif)"
+			],
+			"de": [
+				"ein"
+			]
+		},
+		"ind_n_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini neutre (datif)"
 			],
 			"de": [
 				"einem"
 			]
 		},
-		"84161afcafaf5d819558ec567d0951f6": {
+		"ind_n_gen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"d'un / d'une (génitif)"
+				"article indéfini neutre (génitif)"
 			],
 			"de": [
 				"eines"
 			]
 		},
-		"e26a442231e85da5a7ad1c99123bfbf2": {
+		"adj_m_nom": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +155,7 @@
 				"ein guter Mann"
 			]
 		},
-		"d9bbaec20bb15439bcbd6643d84e0bb1": {
+		"adj_m_acc": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +166,7 @@
 				"einen guten Mann"
 			]
 		},
-		"c910387f4c325a9b85e8cb3cf28f9dfc": {
+		"adj_m_dat": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +177,7 @@
 				"einem guten Mann"
 			]
 		},
-		"163feb1f3ce65df59874d88c94c4221e": {
+		"adj_m_gen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,18 +188,29 @@
 				"eines guten Mannes"
 			]
 		},
-		"4c385d6637dc539d9878845dabac712b": {
+		"adj_f_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"une femme bonne (nominatif/accusatif)"
+				"une femme bonne (nominatif)"
 			],
 			"de": [
 				"eine gute Frau"
 			]
 		},
-		"bfd0e3afa1315ac881350688f1c83358": {
+		"adj_f_acc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une femme bonne (accusatif)"
+			],
+			"de": [
+				"eine gute Frau"
+			]
+		},
+		"adj_f_dat": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +221,7 @@
 				"einer guten Frau"
 			]
 		},
-		"046e639562ca5cf2ab79d4d893fc7601": {
+		"adj_f_gen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,18 +232,29 @@
 				"einer guten Frau"
 			]
 		},
-		"bff2dcc6bf57585f87a1c02320f669aa": {
+		"adj_n_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un enfant bon (nominatif/accusatif)"
+				"un enfant bon (nominatif)"
 			],
 			"de": [
 				"ein gutes Kind"
 			]
 		},
-		"7b77f05fcc26573fad9cbf85a9b628ba": {
+		"adj_n_acc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un enfant bon (accusatif)"
+			],
+			"de": [
+				"ein gutes Kind"
+			]
+		},
+		"adj_n_dat": {
 			"importance": {
 				"default": 0.5
 			},
@@ -230,6 +263,17 @@
 			],
 			"de": [
 				"einem guten Kind"
+			]
+		},
+		"adj_n_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"d'un enfant bon (génitif)"
+			],
+			"de": [
+				"eines guten Kindes"
 			]
 		}
 	}

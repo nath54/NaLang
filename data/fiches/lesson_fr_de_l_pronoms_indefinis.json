@@ -12,18 +12,18 @@
 	"lesson": "l_pronoms_indefinis",
 	"curriculum": "fr_de",
 	"elements": {
-		"6d7046e3fe535de09afdef3cb4779c0b": {
+		"jemand": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"quelqu’un"
+				"quelqu'un"
 			],
 			"de": [
 				"jemand"
 			]
 		},
-		"af4cf55d0afc508cbeca343aa600392e": {
+		"niemand": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +34,7 @@
 				"niemand"
 			]
 		},
-		"47f9d5f2d5515d6fbc94f9a177fec8a1": {
+		"etwas": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"etwas"
 			]
 		},
-		"22e07a3315e25475bdefebf45542f3f2": {
+		"nichts": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,7 @@
 				"nichts"
 			]
 		},
-		"a3f0124dbcdf507f86160e95ebfe7780": {
+		"alle": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +67,7 @@
 				"alle"
 			]
 		},
-		"066eb81e428c50ed90c7caf61d83605d": {
+		"man": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,29 +78,29 @@
 				"man"
 			]
 		},
-		"7f0a41fd3c135b3bb021b0b615fcfe04": {
+		"irgendjemand": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"n’importe qui"
+				"n'importe qui"
 			],
 			"de": [
 				"irgendjemand"
 			]
 		},
-		"f8ba4aa5ca9150ada3968efe9f403728": {
+		"irgendetwas": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"n’importe quoi"
+				"n'importe quoi"
 			],
 			"de": [
 				"irgendetwas"
 			]
 		},
-		"9d8c4ee28ab25442b2747a582db30287": {
+		"irgendwo": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +111,7 @@
 				"irgendwo"
 			]
 		},
-		"0fc7ef58bd39513491b781cceba17041": {
+		"nirgendwo": {
 			"importance": {
 				"default": 0.5
 			},
@@ -120,6 +120,83 @@
 			],
 			"de": [
 				"nirgendwo"
+			]
+		},
+		"ex_frappe": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quelqu'un a frappé."
+			],
+			"de": [
+				"Jemand hat geklopft."
+			]
+		},
+		"ex_aider": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quelqu'un peut-il m'aider ?"
+			],
+			"de": [
+				"Kann jemand mir helfen?"
+			]
+		},
+		"ex_personne": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il n'y a personne ici."
+			],
+			"de": [
+				"Niemand ist hier."
+			]
+		},
+		"ex_manger": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je veux manger quelque chose."
+			],
+			"de": [
+				"Ich will etwas essen."
+			]
+		},
+		"ex_frigo": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il n'y a rien dans le frigo."
+			],
+			"de": [
+				"Es gibt nichts im Kühlschrank."
+			]
+		},
+		"ex_quelque_part": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il doit être quelque part."
+			],
+			"de": [
+				"Er muss irgendwo sein."
+			]
+		},
+		"ex_nulle_part": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne l'ai vu nulle part."
+			],
+			"de": [
+				"Ich habe ihn nirgendwo gesehen."
 			]
 		}
 	}

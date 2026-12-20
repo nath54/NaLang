@@ -12,7 +12,7 @@
 	"lesson": "l_genres",
 	"curriculum": "en_fr",
 	"elements": {
-		"23bbd495419a52759e13d2ddbc7ff4ef": {
+		"n_boy": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +23,7 @@
 				"le garçon"
 			]
 		},
-		"182dce104cf65d9aa053aa12dc60f3e8": {
+		"n_girl": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +34,7 @@
 				"la fille"
 			]
 		},
-		"d67e342ea8945e069a884adde66edad4": {
+		"n_book": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"le livre"
 			]
 		},
-		"68ee7c3fac5c5178ac4fcfd696a47485": {
+		"n_table": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,7 @@
 				"la table"
 			]
 		},
-		"1ada3fc83bc955aa84fe26df59891732": {
+		"n_man": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +67,7 @@
 				"l'homme"
 			]
 		},
-		"09afcbb4814e567aa4f9880ff3082d93": {
+		"n_woman": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +78,7 @@
 				"la femme"
 			]
 		},
-		"ca3c5533da125362be8811fc61cd48b7": {
+		"fromage": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +89,7 @@
 				"le fromage"
 			]
 		},
-		"de62ad444a3f5b7da3bb31ab86c3fd56": {
+		"mouvement": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +100,7 @@
 				"le mouvement"
 			]
 		},
-		"d4a720501ab05c19a7966841cfb7a963": {
+		"bureau": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +111,7 @@
 				"le bureau"
 			]
 		},
-		"2e4b8869381450a4b3b86d8e91158676": {
+		"tourisme": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +122,7 @@
 				"le tourisme"
 			]
 		},
-		"aeb3489331dd5362b0cdb047ba7c7218": {
+		"miroir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +133,7 @@
 				"le miroir"
 			]
 		},
-		"ccd621847d2651a8bcc206b08f47d16c": {
+		"nation": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +144,7 @@
 				"la nation"
 			]
 		},
-		"e3a0df065ca250c9865bde19d337f8f3": {
+		"decision": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +155,7 @@
 				"la décision"
 			]
 		},
-		"388e134aa1f6588ea94739b1b4e7edd1": {
+		"beaute": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +166,7 @@
 				"la beauté"
 			]
 		},
-		"914ca169502f5298b5264253941854e3": {
+		"baguette": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +177,7 @@
 				"la baguette"
 			]
 		},
-		"8618678c1d1f5da59e07afaad0c601a1": {
+		"chance": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,7 +188,7 @@
 				"la chance"
 			]
 		},
-		"a6d38484a6f757b6895017b14ef1f073": {
+		"patience": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,18 +199,18 @@
 				"la patience"
 			]
 		},
-		"d6d9568ee7d15122b53a0851eb4d2d2c": {
+		"probleme": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the problem"
+				"problem"
 			],
 			"fr": [
 				"le problème"
 			]
 		},
-		"046b58d526e159c883cb608ddcc5e27c": {
+		"acteur": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,7 +221,7 @@
 				"un acteur"
 			]
 		},
-		"7c64a811581656afb52b352649ed8726": {
+		"actrice": {
 			"importance": {
 				"default": 0.5
 			},
@@ -232,7 +232,7 @@
 				"une actrice"
 			]
 		},
-		"67765710fe065193bcfa3fee05a649ef": {
+		"etudiant_m": {
 			"importance": {
 				"default": 0.5
 			},
@@ -243,7 +243,7 @@
 				"un étudiant"
 			]
 		},
-		"4dcd0c72bdb455b89640cad13e123deb": {
+		"etudiante_f": {
 			"importance": {
 				"default": 0.5
 			},
@@ -254,7 +254,7 @@
 				"une étudiante"
 			]
 		},
-		"c259781f47d857ad89af2baa749d4482": {
+		"ami_m": {
 			"importance": {
 				"default": 0.5
 			},
@@ -265,7 +265,7 @@
 				"un ami"
 			]
 		},
-		"4f998794b16753d68e2ada2ca79aa55a": {
+		"amie_f": {
 			"importance": {
 				"default": 0.5
 			},
@@ -274,6 +274,61 @@
 			],
 			"fr": [
 				"une amie"
+			]
+		},
+		"medecin": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a doctor"
+			],
+			"fr": [
+				"un médecin"
+			]
+		},
+		"small_boy": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a small boy"
+			],
+			"fr": [
+				"un petit garçon"
+			]
+		},
+		"small_girl": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"a small girl"
+			],
+			"fr": [
+				"une petite fille"
+			]
+		},
+		"interesting_book": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the interesting book"
+			],
+			"fr": [
+				"le livre intéressant"
+			]
+		},
+		"interesting_table": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the interesting table"
+			],
+			"fr": [
+				"la table intéressante"
 			]
 		}
 	}

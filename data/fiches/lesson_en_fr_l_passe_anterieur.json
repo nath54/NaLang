@@ -12,433 +12,279 @@
 	"lesson": "l_passe_anterieur",
 	"curriculum": "en_fr",
 	"elements": {
-		"9d0304e8c60759f7b4e0fa85bd51de62": {
+		"avoir_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to have finished (passé antérieur)"
+				"I had finished"
 			],
 			"fr": [
-				"il eut fini"
+				"j'eus fini"
 			]
 		},
-		"fe3ccfd696b15a9bbbef0c97d2c7d80e": {
+		"avoir_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to have left (passé antérieur)"
+				"you had finished (tu)"
 			],
 			"fr": [
-				"elle fut partie"
+				"tu eus fini"
 			]
 		},
-		"ec0253e5cb815da6a5c499d2de9e68bf": {
+		"avoir_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to have arrived (passé antérieur)"
+				"he / she had finished"
 			],
 			"fr": [
-				"nous fûmes arrivés"
+				"il / elle eut fini"
 			]
 		},
-		"faebd33355675e3ea950546d17b959ba": {
+		"avoir_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to have eaten (passé antérieur)"
+				"we had finished"
 			],
 			"fr": [
-				"elle eut mangé"
+				"nous eûmes fini"
 			]
 		},
-		"e63ce12ecc4b51f792487925e1cb6efb": {
+		"avoir_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to have gone (passé antérieur)"
+				"you had finished (vous)"
 			],
 			"fr": [
-				"il fut allé"
+				"vous eûtes fini"
 			]
 		},
-		"b3ad1228cf1a56bcbbe590252ea30737": {
+		"avoir_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He had finished before noon"
+				"they had finished"
 			],
 			"fr": [
-				"Il eut fini avant midi"
+				"ils / elles eurent fini"
 			]
 		},
-		"42f156aef87151dcb0d12ca5550f5518": {
+		"etre_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She had left"
+				"I had left"
 			],
 			"fr": [
-				"Elle fut partie"
+				"je fus parti(e)"
 			]
 		},
-		"141de95b51b55363827f4b6eaff48d25": {
+		"etre_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"We had arrived before nightfall"
+				"you had left (tu)"
 			],
 			"fr": [
-				"Nous fûmes arrivés avant la nuit"
+				"tu fus parti(e)"
 			]
 		},
-		"16067c0322ae5fe591acf62fdc44e0e7": {
+		"etre_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"When he had finished, he left"
+				"he / she had left"
 			],
 			"fr": [
-				"Quand il eut fini, il partit"
+				"il / elle fut parti(e)"
 			]
 		},
-		"0d565c133b665565b5a1f978a6b811a3": {
+		"etre_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"After she had eaten, she left"
+				"we had left"
 			],
 			"fr": [
-				"Après qu'elle eut mangé, elle partit"
+				"nous fûmes parti(e)s"
 			]
 		},
-		"ad025237275d5e39801ba9bc737e7009": {
+		"etre_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"As soon as he had left, she cried"
+				"you had left (vous)"
 			],
 			"fr": [
-				"Dès qu'il fut parti, elle pleura"
+				"vous fûtes parti(e)(s)"
 			]
 		},
-		"b723152cfa8c546d9f6d6ae2ec3b10c8": {
+		"etre_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"As soon as she had arrived, she called"
+				"they had left"
 			],
 			"fr": [
-				"Dès qu'elle fut arrivée, elle appela"
+				"ils / elles furent parti(e)s"
 			]
 		},
-		"a67d3d519ac15020890a9d199095ba8a": {
+		"use_fini_partit": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He had already eaten when I arrived"
+				"When he had finished, he left."
 			],
 			"fr": [
-				"Il avait déjà mangé quand je suis arrivé"
+				"Quand il eut fini, il partit."
 			]
 		},
-		"eb07df985ab55cb2a3b3b42a4f3dd6ff": {
+		"use_mange_sortit": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She had already left"
+				"After she had eaten, she went out."
 			],
 			"fr": [
-				"Elle était déjà partie"
+				"Après qu'elle eut mangé, elle sortit."
 			]
 		},
-		"a38c857532f252529fd273c4fe3f0ae8": {
+		"use_parti_pleura": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He had finished"
+				"As soon as he had left, she cried."
 			],
 			"fr": [
-				"Il avait fini"
+				"Dès qu'il fut parti, elle pleura."
 			]
 		},
-		"506997f9df5c594bbeabe4f463a11b2f": {
+		"use_arrivee_appela": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He had left"
+				"As soon as she had arrived, she called."
 			],
 			"fr": [
-				"Il était parti"
+				"Dès qu'elle fut arrivée, elle appela."
 			]
 		},
-		"eba46e858e1c5f419f155dc79f8b07d7": {
+		"use_reposa": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"We had arrived"
+				"When he had finished, he rested."
 			],
 			"fr": [
-				"Nous étions arrivés"
+				"Lorsqu'il eut terminé, il se reposa."
 			]
 		},
-		"9a137676b110588b9d3e6133cf177f1b": {
+		"use_ferma": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She had eaten"
+				"Once she had left, he closed the door."
 			],
 			"fr": [
-				"Elle avait mangé"
+				"Une fois qu'elle fut partie, il ferma la porte."
 			]
 		},
-		"23646685a830577d8855bd7be2329525": {
+		"contrast_pa": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He had gone"
+				"He had finished. (literary passé antérieur)"
 			],
 			"fr": [
-				"Il était allé"
+				"Il eut fini."
 			]
 		},
-		"5f6956dd81095727851c81a130a831a4": {
+		"contrast_pqp": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"passé antérieur"
+				"He had finished. (spoken plus-que-parfait)"
 			],
 			"fr": [
-				"le passé antérieur"
+				"Il avait fini."
 			]
 		},
-		"1fcf6bbf17f9588eba0a5ebe27a39942": {
+		"contrast_spoken": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"plus-que-parfait"
+				"He had already eaten when I arrived."
 			],
 			"fr": [
-				"le plus-que-parfait"
+				"Il avait déjà mangé quand je suis arrivé."
 			]
 		},
-		"4e38b9ea14f45b4e85dcc9db7b5a0346": {
+		"contrast_literary": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"literary narrative"
+				"He had eaten when I arrived."
 			],
 			"fr": [
-				"le récit littéraire"
+				"Il eut mangé quand j'arrivai."
 			]
 		},
-		"f4943b8fcf575ab3bf2731a6dd9d0a23": {
+		"agr_elle": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"past participle"
+				"She had left."
 			],
 			"fr": [
-				"le participe passé"
+				"Elle fut partie."
 			]
 		},
-		"1f378bb0ad7951efa2b71ffd682b8674": {
+		"agr_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"auxiliary"
+				"They had arrived."
 			],
 			"fr": [
-				"l'auxiliaire"
+				"Ils furent arrivés."
 			]
 		},
-		"a461215ff97d5a559defdff069010e59": {
+		"agr_lettres": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"before"
+				"The letters had been written."
 			],
 			"fr": [
-				"avant que"
-			]
-		},
-		"bcce417319dc5a7980a5a86305d7c4e8": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"after"
-			],
-			"fr": [
-				"après que"
-			]
-		},
-		"5ecc4e244f415706b9143490a9173d1b": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"as soon as"
-			],
-			"fr": [
-				"dès que"
-			]
-		},
-		"f8f00348e5105f33a00a4aef5a810ef0": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"when"
-			],
-			"fr": [
-				"quand"
-			]
-		},
-		"2f594c48f5185e118030519451c77212": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"already"
-			],
-			"fr": [
-				"déjà"
-			]
-		},
-		"917df7c8693f58c580b94fcc5c92841d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"He had already finished"
-			],
-			"fr": [
-				"Il avait déjà fini"
-			]
-		},
-		"f986791dc27d50e09fcfd8e5711660be": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"She had already eaten"
-			],
-			"fr": [
-				"Elle avait déjà mangé"
-			]
-		},
-		"ce34bc353c0a5917b1b82d83ef0db134": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"They had already left"
-			],
-			"fr": [
-				"Ils étaient déjà partis"
-			]
-		},
-		"34e615b651a6551a9c912bb84106eeac": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"We had already arrived"
-			],
-			"fr": [
-				"Nous étions déjà arrivés"
-			]
-		},
-		"cd3a3750409d5502adaea0e040cdcc02": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"He had just left"
-			],
-			"fr": [
-				"Il venait de partir"
-			]
-		},
-		"f46db229513d55c2ac2de9fe64722427": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"As soon as he had finished, he left"
-			],
-			"fr": [
-				"Dès qu'il eut fini, il partit"
-			]
-		},
-		"12036f7d5f795e6ebea12fb9b1aa58e2": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"After she had arrived, she called"
-			],
-			"fr": [
-				"Après qu'elle fut arrivée, elle appela"
-			]
-		},
-		"aac00fcf96785ecc904211bf61270148": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"When they had eaten, they left"
-			],
-			"fr": [
-				"Quand ils eurent mangé, ils partirent"
-			]
-		},
-		"e2aaf17a8f0453f39fc8af381ecac0ca": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"She had read the letter before leaving"
-			],
-			"fr": [
-				"Elle eut lu la lettre avant de partir"
-			]
-		},
-		"fa38ea0166255a27b44760e2f8260d47": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"He had sold his house before moving"
-			],
-			"fr": [
-				"Il eut vendu sa maison avant de déménager"
+				"Les lettres furent écrites."
 			]
 		}
 	}

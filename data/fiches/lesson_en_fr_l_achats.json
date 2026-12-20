@@ -12,18 +12,18 @@
 	"lesson": "l_achats",
 	"curriculum": "en_fr",
 	"elements": {
-		"e434c2b926055915a78980a5fc9f287e": {
+		"shop_magasin": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"shop"
+				"shop / store"
 			],
 			"fr": [
 				"le magasin"
 			]
 		},
-		"2624be01c9a05f97b8465972ee0bc960": {
+		"shop_supermarche": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +34,7 @@
 				"le supermarché"
 			]
 		},
-		"beb128cea95c5aab9e515ab77dd2c817": {
+		"shop_boulangerie": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"la boulangerie"
 			]
 		},
-		"33e5abde13fc5dc0b474c3f36d92bce0": {
+		"shop_boucherie": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,7 @@
 				"la boucherie"
 			]
 		},
-		"b59693110fc6539c97f2fb38d38a6359": {
+		"shop_pharmacie": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +67,7 @@
 				"la pharmacie"
 			]
 		},
-		"c470fdad03315d9c8509fcf1778b0b3c": {
+		"shop_marche": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +78,7 @@
 				"le marché"
 			]
 		},
-		"b67be744c4605ce6840ae7bae16b2559": {
+		"shop_centre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +89,7 @@
 				"le centre commercial"
 			]
 		},
-		"62cd9f246c5259fdb0f4ccbcea19cc50": {
+		"shop_librairie": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +100,7 @@
 				"la librairie"
 			]
 		},
-		"98bc3f1c346f5f95a94a2196cd388d14": {
+		"shop_vetements": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +111,7 @@
 				"le magasin de vêtements"
 			]
 		},
-		"17a488b3b2ac5219a06dbc37fc728745": {
+		"shop_chaussures": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,293 +122,29 @@
 				"le magasin de chaussures"
 			]
 		},
-		"82487e30fb695ba6ad9d3b3b360755c3": {
+		"ex_marche": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"price"
+				"I go to the market on Saturdays."
 			],
 			"fr": [
-				"le prix"
+				"Je vais au marché le samedi."
 			]
 		},
-		"6f8d52f834be5037b07203e72a1c082b": {
+		"ex_boulangerie": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"cheap"
+				"The bakery is next to the pharmacy."
 			],
 			"fr": [
-				"bon marché"
+				"La boulangerie est à côté de la pharmacie."
 			]
 		},
-		"c6bb9857739d59e0b9215ba1d1055a4f": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"expensive"
-			],
-			"fr": [
-				"cher"
-			]
-		},
-		"deccea8886cf5ca9bf1bc748518ad8ff": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"sale"
-			],
-			"fr": [
-				"les soldes"
-			]
-		},
-		"96264faae930527d9da0b0fab8c28edf": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"discount"
-			],
-			"fr": [
-				"la réduction"
-			]
-		},
-		"5e69493eb648547b850037980d87f85f": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"receipt"
-			],
-			"fr": [
-				"le reçu"
-			]
-		},
-		"1d8b7f73d6e15912ba85c896f2d6bbea": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"bill"
-			],
-			"fr": [
-				"l'addition"
-			]
-		},
-		"42c05ec24dca53168b9bfd94306f97b9": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"cash"
-			],
-			"fr": [
-				"l'argent liquide"
-			]
-		},
-		"b5220d8b545f578b82b1d5337bb5df85": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"credit card"
-			],
-			"fr": [
-				"la carte bancaire"
-			]
-		},
-		"424c79f0d5805a27a31633006d92d030": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"check"
-			],
-			"fr": [
-				"le chèque"
-			]
-		},
-		"c85cf19f53b759e2988eeaac54278c04": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to pay"
-			],
-			"fr": [
-				"payer"
-			]
-		},
-		"3dd209e47c225f5e9884dc1cbcb9c27d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to buy"
-			],
-			"fr": [
-				"acheter"
-			]
-		},
-		"a2dd56f1050d5d1c8ade20fbf9ce9825": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to sell"
-			],
-			"fr": [
-				"vendre"
-			]
-		},
-		"19200b66278052688fb11e7c281d4a36": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to try on"
-			],
-			"fr": [
-				"essayer"
-			]
-		},
-		"2ef5ed6e55795bb990667175f0be9e40": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"size (clothes)"
-			],
-			"fr": [
-				"la taille"
-			]
-		},
-		"83a1321688945de59c5165871b3b7896": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"size (shoes)"
-			],
-			"fr": [
-				"la pointure"
-			]
-		},
-		"96028e4c95bc542d93e7daa63f38388e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"small"
-			],
-			"fr": [
-				"petit"
-			]
-		},
-		"6d6c0e63099657fba8ced52eb61183b6": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"medium"
-			],
-			"fr": [
-				"moyen"
-			]
-		},
-		"996ac3b8fb605bd283a43433950a43f1": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"large"
-			],
-			"fr": [
-				"grand"
-			]
-		},
-		"79489d240a005293bdc27a7c512cdd75": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"color"
-			],
-			"fr": [
-				"la couleur"
-			]
-		},
-		"24b3784fa0845ce087ec2b22cb8bd855": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"red"
-			],
-			"fr": [
-				"rouge"
-			]
-		},
-		"306af9fee3595f6eb0e713b6fec73016": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"blue"
-			],
-			"fr": [
-				"bleu"
-			]
-		},
-		"b01504e7ae07527a8b9c58122a79f788": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"green"
-			],
-			"fr": [
-				"vert"
-			]
-		},
-		"4228e3286e4a51f2afd35b82c6468709": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"yellow"
-			],
-			"fr": [
-				"jaune"
-			]
-		},
-		"39e64f0c6ae255e597a54e1290c721e8": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"black"
-			],
-			"fr": [
-				"noir"
-			]
-		},
-		"b2fc5dd885775075b3a6d66c84785986": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"white"
-			],
-			"fr": [
-				"blanc"
-			]
-		},
-		"fd4d187d6fb55060a6577e18fdbf2203": {
+		"cloth_chemise": {
 			"importance": {
 				"default": 0.5
 			},
@@ -419,7 +155,7 @@
 				"la chemise"
 			]
 		},
-		"10706ec981ec5055834e18038577de7c": {
+		"cloth_tshirt": {
 			"importance": {
 				"default": 0.5
 			},
@@ -430,7 +166,7 @@
 				"le t-shirt"
 			]
 		},
-		"aa45b9a18b5c58c998cdf8f2fa4b359c": {
+		"cloth_pantalon": {
 			"importance": {
 				"default": 0.5
 			},
@@ -441,7 +177,7 @@
 				"le pantalon"
 			]
 		},
-		"cf1ac3b1104e5b8094074c5ab6d5b459": {
+		"cloth_robe": {
 			"importance": {
 				"default": 0.5
 			},
@@ -452,7 +188,7 @@
 				"la robe"
 			]
 		},
-		"a20e1ef3fd9f5b7b9a2647bde86f4c95": {
+		"cloth_jupe": {
 			"importance": {
 				"default": 0.5
 			},
@@ -463,7 +199,7 @@
 				"la jupe"
 			]
 		},
-		"98a31c5b21fc5c17ae3957b4808bedac": {
+		"cloth_veste": {
 			"importance": {
 				"default": 0.5
 			},
@@ -474,7 +210,7 @@
 				"la veste"
 			]
 		},
-		"0d18eccb961258e391bc8d690741c257": {
+		"cloth_manteau": {
 			"importance": {
 				"default": 0.5
 			},
@@ -485,7 +221,7 @@
 				"le manteau"
 			]
 		},
-		"1e3e43f6ce965b2ab20adb0d88a34828": {
+		"cloth_chaussures": {
 			"importance": {
 				"default": 0.5
 			},
@@ -496,7 +232,7 @@
 				"les chaussures"
 			]
 		},
-		"da8410258f6858a4b5461a5ce4aebc41": {
+		"cloth_chaussettes": {
 			"importance": {
 				"default": 0.5
 			},
@@ -507,7 +243,7 @@
 				"les chaussettes"
 			]
 		},
-		"aa7b6adb688b56059251e30f1bd04cd2": {
+		"cloth_chapeau": {
 			"importance": {
 				"default": 0.5
 			},
@@ -518,7 +254,7 @@
 				"le chapeau"
 			]
 		},
-		"0e43c8ac44f3599988fbe0c1acc6d9a7": {
+		"cloth_echarpe": {
 			"importance": {
 				"default": 0.5
 			},
@@ -529,7 +265,7 @@
 				"l'écharpe"
 			]
 		},
-		"e3d61fde627459ad8e9e7a22fbc35303": {
+		"cloth_gants": {
 			"importance": {
 				"default": 0.5
 			},
@@ -540,7 +276,7 @@
 				"les gants"
 			]
 		},
-		"9b7cd30ef4d45040b8a69001c151a1f6": {
+		"cloth_ceinture": {
 			"importance": {
 				"default": 0.5
 			},
@@ -551,7 +287,7 @@
 				"la ceinture"
 			]
 		},
-		"2335156bbce052198730d0cbf07706b9": {
+		"cloth_sac": {
 			"importance": {
 				"default": 0.5
 			},
@@ -562,117 +298,139 @@
 				"le sac"
 			]
 		},
-		"d40b0e40b4245b5bad01ef6f3094c856": {
+		"size_taille": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"How much does it cost?"
+				"size (clothes)"
 			],
 			"fr": [
-				"Combien ça coûte ?"
+				"la taille"
 			]
 		},
-		"8f3c829db2ea5c1ebd5a65f69936f95b": {
+		"size_pointure": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I would like to buy..."
+				"size (shoes)"
 			],
 			"fr": [
-				"Je voudrais acheter..."
+				"la pointure"
 			]
 		},
-		"f5324367b17d557b9671f8013cab61cf": {
+		"size_petit": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Can I try it on?"
+				"small (size)"
 			],
 			"fr": [
-				"Puis-je l'essayer ?"
+				"petit"
 			]
 		},
-		"289e5eff92745d6ba5e0e37d1a25824b": {
+		"size_moyen": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Do you have this in a larger size?"
+				"medium (size)"
 			],
 			"fr": [
-				"Avez-vous ceci dans une taille plus grande ?"
+				"moyen"
 			]
 		},
-		"a4e7d77d9ece5317936a3521391fd1af": {
+		"size_grand": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am just looking"
+				"large (size)"
 			],
 			"fr": [
-				"Je regarde seulement"
+				"grand"
 			]
 		},
-		"e7b226ecd90b5c499127a8e0115227f0": {
+		"color_couleur": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"That's too expensive"
+				"color"
 			],
 			"fr": [
-				"C'est trop cher"
+				"la couleur"
 			]
 		},
-		"b977bed317ba5204bbd2f98f052be74f": {
+		"color_rouge": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I'll take it"
+				"red"
 			],
 			"fr": [
-				"Je le prends"
+				"rouge"
 			]
 		},
-		"52cf98ce7bac5defa7ef9bcd3f702830": {
+		"color_bleu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Where is the checkout?"
+				"blue"
 			],
 			"fr": [
-				"Où est la caisse ?"
+				"bleu"
 			]
 		},
-		"149e59fc90bc58c88a84c7307243b15a": {
+		"color_vert": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I go to the market on Saturdays"
+				"green"
 			],
 			"fr": [
-				"Je vais au marché le samedi"
+				"vert"
 			]
 		},
-		"2527996172c152f4af775d4a10bef099": {
+		"color_jaune": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The bakery is next to the pharmacy"
+				"yellow"
 			],
 			"fr": [
-				"La boulangerie est à côté de la pharmacie"
+				"jaune"
 			]
 		},
-		"3fcb0ebd7c09595295cc61af1dee75f0": {
+		"color_noir": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"black"
+			],
+			"fr": [
+				"noir"
+			]
+		},
+		"color_blanc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"white"
+			],
+			"fr": [
+				"blanc"
+			]
+		},
+		"ex_chemise_blanche": {
 			"importance": {
 				"default": 0.5
 			},
@@ -683,7 +441,7 @@
 				"une chemise blanche"
 			]
 		},
-		"f28cb99a20ad5386b5f72fd72dc3fd11": {
+		"ex_pantalon_noir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -694,7 +452,7 @@
 				"un pantalon noir"
 			]
 		},
-		"34df583e5fcd53afbc9839e7b08ec2eb": {
+		"ex_chaussures_rouges": {
 			"importance": {
 				"default": 0.5
 			},
@@ -705,15 +463,246 @@
 				"des chaussures rouges"
 			]
 		},
-		"312df0064ef95bcb8eedf48ce6dc3734": {
+		"shop_prix": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I would like to try on this red dress, please"
+				"price"
 			],
 			"fr": [
-				"Je voudrais essayer cette robe rouge, s'il vous plaît"
+				"le prix"
+			]
+		},
+		"shop_bon_marche": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"cheap"
+			],
+			"fr": [
+				"bon marché"
+			]
+		},
+		"shop_cher": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"expensive"
+			],
+			"fr": [
+				"cher"
+			]
+		},
+		"shop_soldes": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"sale"
+			],
+			"fr": [
+				"les soldes"
+			]
+		},
+		"shop_reduction": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"discount"
+			],
+			"fr": [
+				"la réduction"
+			]
+		},
+		"shop_recu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"receipt"
+			],
+			"fr": [
+				"le reçu"
+			]
+		},
+		"shop_addition": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"bill"
+			],
+			"fr": [
+				"l'addition"
+			]
+		},
+		"pay_cash": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"cash"
+			],
+			"fr": [
+				"l'argent liquide"
+			]
+		},
+		"pay_carte": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"credit card"
+			],
+			"fr": [
+				"la carte bancaire"
+			]
+		},
+		"pay_cheque": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"check"
+			],
+			"fr": [
+				"le chèque"
+			]
+		},
+		"verb_payer": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to pay"
+			],
+			"fr": [
+				"payer"
+			]
+		},
+		"verb_acheter": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to buy"
+			],
+			"fr": [
+				"acheter"
+			]
+		},
+		"verb_vendre": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to sell"
+			],
+			"fr": [
+				"vendre"
+			]
+		},
+		"verb_essayer": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to try on"
+			],
+			"fr": [
+				"essayer"
+			]
+		},
+		"phrase_combien": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"How much does it cost?"
+			],
+			"fr": [
+				"Combien ça coûte ?"
+			]
+		},
+		"phrase_acheter": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I would like to buy this shirt."
+			],
+			"fr": [
+				"Je voudrais acheter cette chemise."
+			]
+		},
+		"phrase_essayer": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Can I try it on?"
+			],
+			"fr": [
+				"Puis-je l'essayer ?"
+			]
+		},
+		"phrase_taille": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Do you have this in a larger size?"
+			],
+			"fr": [
+				"Avez-vous ceci dans une taille plus grande ?"
+			]
+		},
+		"phrase_regarde": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am just looking."
+			],
+			"fr": [
+				"Je regarde seulement."
+			]
+		},
+		"phrase_cher": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"That's too expensive."
+			],
+			"fr": [
+				"C'est trop cher."
+			]
+		},
+		"phrase_prends": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I'll take it."
+			],
+			"fr": [
+				"Je le prends."
+			]
+		},
+		"phrase_caisse": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Where is the checkout?"
+			],
+			"fr": [
+				"Où est la caisse ?"
 			]
 		}
 	}

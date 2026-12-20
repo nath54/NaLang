@@ -12,51 +12,106 @@
 	"lesson": "l_nombres_cardinaux",
 	"curriculum": "fr_de",
 	"elements": {
-		"4a12aa20657f52b0b329e91233691215": {
+		"n1": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"sept"
+				"1"
+			],
+			"de": [
+				"eins"
+			]
+		},
+		"n2": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"2"
+			],
+			"de": [
+				"zwei"
+			]
+		},
+		"n3": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"3"
+			],
+			"de": [
+				"drei"
+			]
+		},
+		"n4": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"4"
+			],
+			"de": [
+				"vier"
+			]
+		},
+		"n5": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"5"
+			],
+			"de": [
+				"fünf"
+			]
+		},
+		"n6": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"6"
+			],
+			"de": [
+				"sechs"
+			]
+		},
+		"n7": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"7"
 			],
 			"de": [
 				"sieben"
 			]
 		},
-		"90676d1a89865bbab0379672f755d6d8": {
+		"n8": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"douze"
+				"8"
 			],
 			"de": [
-				"zwölf"
+				"acht"
 			]
 		},
-		"2c0b27d732e45c02b7c2a26686189a42": {
+		"n9": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"cinquante"
+				"9"
 			],
 			"de": [
-				"fünfzig"
+				"neun"
 			]
 		},
-		"9ac7c449999d50009e09e79ef6c33ab3": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"mille"
-			],
-			"de": [
-				"tausend"
-			]
-		},
-		"2fa2a15befd15f41adafaf0d35a468a0": {
+		"n10": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +122,7 @@
 				"zehn"
 			]
 		},
-		"ce1be3ee15aa5caea1523a9209e167d8": {
+		"n11": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +133,7 @@
 				"elf"
 			]
 		},
-		"f8098787978b5663b493bfd66ef88ab6": {
+		"n12": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +144,7 @@
 				"zwölf"
 			]
 		},
-		"243be65e462e566fb943b347f69e78ce": {
+		"n13": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +155,7 @@
 				"dreizehn"
 			]
 		},
-		"bcbb3ed664a85ee98c3fc6ebbaa587d1": {
+		"n14": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +166,7 @@
 				"vierzehn"
 			]
 		},
-		"f2777a894f6d546db49851a47302c295": {
+		"n15": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +177,7 @@
 				"fünfzehn"
 			]
 		},
-		"94f0d45b058150f7b549dea22579e9a5": {
+		"n16": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +188,7 @@
 				"sechzehn"
 			]
 		},
-		"e520422731ac55cd89367da96c626eb6": {
+		"n17": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +199,7 @@
 				"siebzehn"
 			]
 		},
-		"26baa64bfb48540d8fafd3b9fc0891ff": {
+		"n18": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +210,7 @@
 				"achtzehn"
 			]
 		},
-		"b8bef48775245d668245ed5f28a8fd44": {
+		"n19": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +221,7 @@
 				"neunzehn"
 			]
 		},
-		"e4a983ca5c0e53a2b7b6f47cedc344cb": {
+		"n20": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +232,29 @@
 				"zwanzig"
 			]
 		},
-		"2ad0a8d06c285eaf9d53908c14170edc": {
+		"n21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"21"
+			],
+			"de": [
+				"einundzwanzig"
+			]
+		},
+		"n32": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"32"
+			],
+			"de": [
+				"zweiunddreißig"
+			]
+		},
+		"n30": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,7 +265,7 @@
 				"dreißig"
 			]
 		},
-		"2909ef06ab3152b5b5b5375f5769abcb": {
+		"n40": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +276,7 @@
 				"vierzig"
 			]
 		},
-		"ca8390fa0372549998217dc32f3fef4d": {
+		"n50": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,7 +287,7 @@
 				"fünfzig"
 			]
 		},
-		"8dab357efd085b21a45807345d4a9ef1": {
+		"n60": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,7 +298,7 @@
 				"sechzig"
 			]
 		},
-		"69b6ffe581b5573383ed2889b4d926fe": {
+		"n70": {
 			"importance": {
 				"default": 0.5
 			},
@@ -230,6 +307,127 @@
 			],
 			"de": [
 				"siebzig"
+			]
+		},
+		"n80": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"80"
+			],
+			"de": [
+				"achtzig"
+			]
+		},
+		"n90": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"90"
+			],
+			"de": [
+				"neunzig"
+			]
+		},
+		"n100": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"100"
+			],
+			"de": [
+				"einhundert"
+			]
+		},
+		"n200": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"200"
+			],
+			"de": [
+				"zweihundert"
+			]
+		},
+		"n300": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"300"
+			],
+			"de": [
+				"dreihundert"
+			]
+		},
+		"n120": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"120"
+			],
+			"de": [
+				"einhundertzwanzig"
+			]
+		},
+		"n1000": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"1000"
+			],
+			"de": [
+				"eintausend"
+			]
+		},
+		"n2000": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"2000"
+			],
+			"de": [
+				"zweitausend"
+			]
+		},
+		"n3000": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"3000"
+			],
+			"de": [
+				"dreitausend"
+			]
+		},
+		"n1500": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"1500"
+			],
+			"de": [
+				"eintausendfünfhundert"
+			]
+		},
+		"n37": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"37"
+			],
+			"de": [
+				"siebenunddreißig"
 			]
 		}
 	}

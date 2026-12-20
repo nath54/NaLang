@@ -12,7 +12,51 @@
 	"lesson": "l_articles_partitifs_contractes",
 	"curriculum": "en_fr",
 	"elements": {
-		"33e2cedcce86577ab3a1fec1684a46d1": {
+		"part_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"some (masculine singular)"
+			],
+			"fr": [
+				"du"
+			]
+		},
+		"part_de_la": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"some (feminine singular)"
+			],
+			"fr": [
+				"de la"
+			]
+		},
+		"part_de_l": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"some (before vowel or silent h)"
+			],
+			"fr": [
+				"de l'"
+			]
+		},
+		"part_des": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"some (plural)"
+			],
+			"fr": [
+				"des"
+			]
+		},
+		"some_bread": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +67,7 @@
 				"du pain"
 			]
 		},
-		"40de8b4d89045ce08016b43f1f5770ab": {
+		"some_soup": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +78,7 @@
 				"de la soupe"
 			]
 		},
-		"4e586cff689e588485367aa932b55c67": {
+		"some_water": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +89,7 @@
 				"de l'eau"
 			]
 		},
-		"e6ebdd907a205505936bfe1910d4f5bd": {
+		"some_fruit": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,180 +100,279 @@
 				"des fruits"
 			]
 		},
-		"9cbbb0ec1d1958e888125d7d6fd61d8e": {
+		"eat_cheese": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"some cheese"
+				"I eat some cheese."
 			],
 			"fr": [
-				"du fromage"
+				"Je mange du fromage."
 			]
 		},
-		"54963569cad75b1c99f56193c783ac35": {
+		"drink_water": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"some vegetables"
+				"She drinks water."
 			],
 			"fr": [
-				"des légumes"
+				"Elle boit de l'eau."
 			]
 		},
-		"e88b7931d85458a3a23a53a37987a7ed": {
+		"buy_vegetables": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"a lot of work"
+				"We buy vegetables."
 			],
 			"fr": [
-				"beaucoup de travail"
+				"Nous achetons des légumes."
 			]
 		},
-		"6993efa8ae3e5cfbbd35c2323031c95a": {
+		"eat_bread": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"little time"
+				"I eat bread."
 			],
 			"fr": [
-				"peu de temps"
+				"Je mange du pain."
 			]
 		},
-		"43e26979931c5ba1b7b22572afe3ba45": {
+		"drink_coffee": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"enough money"
+				"I drink coffee."
 			],
 			"fr": [
-				"assez d'argent"
+				"Je bois du café."
 			]
 		},
-		"e471c725091e59f89a59d89a907a3a89": {
+		"neg_bread": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"a glass of water"
+				"I don't have any bread."
 			],
 			"fr": [
-				"un verre d'eau"
+				"Je n'ai pas de pain."
 			]
 		},
-		"e3deb06b34a25b64a3d90b026f54389d": {
+		"neg_water": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to the cinema"
+				"There is no water."
 			],
 			"fr": [
-				"au cinéma"
+				"Il n'y a pas d'eau."
 			]
 		},
-		"22d48a875f5e569c8e96a1d0fb61fb80": {
+		"lot_work": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to the children"
+				"I have a lot of work."
 			],
 			"fr": [
-				"aux enfants"
+				"J'ai beaucoup de travail."
 			]
 		},
-		"e81387b9906658709bd160c8415aeb63": {
+		"little_time": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to the beach"
+				"She has little time."
 			],
 			"fr": [
-				"à la plage"
+				"Elle a peu de temps."
 			]
 		},
-		"676c369f9464562ab9f97876869bcad9": {
+		"beaucoup_de": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to the school"
+				"a lot of"
 			],
 			"fr": [
-				"à l'école"
+				"beaucoup de"
 			]
 		},
-		"174e87a6f3295b608c00e85373fe562d": {
+		"peu_de": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"from the market"
+				"little"
 			],
 			"fr": [
-				"du marché"
+				"peu de"
 			]
 		},
-		"00aa115226ee5351945e27baab5101e5": {
+		"assez_de": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"from the beach"
+				"enough"
 			],
 			"fr": [
-				"de la plage"
+				"assez de"
 			]
 		},
-		"8513078af8fc53f6b3d5720539871f99": {
+		"verre_de": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"from the school"
+				"a glass of"
 			],
 			"fr": [
-				"de l'école"
+				"un verre de"
 			]
 		},
-		"8229241c09355dbaa25200e29ac72f1c": {
+		"a_plus_le": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"no bread"
+				"à + le"
 			],
 			"fr": [
-				"pas de pain"
+				"au"
 			]
 		},
-		"fc3f65f0479e5169ad8a8c78411f7e03": {
+		"a_plus_les": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"no water"
+				"à + les"
 			],
 			"fr": [
-				"pas d'eau"
+				"aux"
 			]
 		},
-		"72c8340b86c15f7fb30fee80fc26e28f": {
+		"go_cinema": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"no friends"
+				"I am going to the cinema."
 			],
 			"fr": [
-				"pas d'amis"
+				"Je vais au cinéma."
+			]
+		},
+		"speak_children": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I speak to the children."
+			],
+			"fr": [
+				"Je parle aux enfants."
+			]
+		},
+		"go_beach": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am going to the beach."
+			],
+			"fr": [
+				"Je vais à la plage."
+			]
+		},
+		"at_school": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am at school."
+			],
+			"fr": [
+				"Je suis à l'école."
+			]
+		},
+		"de_plus_le": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"de + le"
+			],
+			"fr": [
+				"du"
+			]
+		},
+		"de_plus_les": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"de + les"
+			],
+			"fr": [
+				"des"
+			]
+		},
+		"from_market": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I come from the market."
+			],
+			"fr": [
+				"Je viens du marché."
+			]
+		},
+		"about_books": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I speak about the books."
+			],
+			"fr": [
+				"Je parle des livres."
+			]
+		},
+		"from_beach": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I come from the beach."
+			],
+			"fr": [
+				"Je viens de la plage."
+			]
+		},
+		"leave_school": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I leave school."
+			],
+			"fr": [
+				"Je sors de l'école."
 			]
 		}
 	}

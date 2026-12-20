@@ -12,29 +12,29 @@
 	"lesson": "l_pronoms_indefinis",
 	"curriculum": "en_fr",
 	"elements": {
-		"77958624028254628b6bc7193fbd7cce": {
+		"p_quelquun": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"someone"
+				"someone / somebody"
 			],
 			"fr": [
 				"quelqu'un"
 			]
 		},
-		"8e9bd1ec5cfc5d4fb71b8106c1d26f16": {
+		"p_personne": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"nobody"
+				"nobody / no one"
 			],
 			"fr": [
 				"personne"
 			]
 		},
-		"ad8ef1f746d75d0da508d1160a605442": {
+		"p_toutlemonde": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"tout le monde"
 			]
 		},
-		"1a340e669f315566a16dbe1b7fe0e6fa": {
+		"p_chacun": {
 			"importance": {
 				"default": 0.5
 			},
@@ -53,21 +53,87 @@
 				"each person"
 			],
 			"fr": [
-				"chacun"
+				"chacun / chacune"
 			]
 		},
-		"6817cbedb1345594af1611fb1a16c684": {
+		"p_nimportequi": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"anyone"
+				"anyone / anybody"
 			],
 			"fr": [
 				"n'importe qui"
 			]
 		},
-		"8aad827e82355811b93827e118dcd740": {
+		"ex_porte": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Someone is at the door."
+			],
+			"fr": [
+				"Quelqu'un est à la porte."
+			]
+		},
+		"ex_personne_la": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Nobody is here."
+			],
+			"fr": [
+				"Personne n'est là."
+			]
+		},
+		"ex_langue": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Everyone can learn a language."
+			],
+			"fr": [
+				"Tout le monde peut apprendre une langue."
+			]
+		},
+		"ex_role": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Each person has a role."
+			],
+			"fr": [
+				"Chacun a un rôle."
+			]
+		},
+		"ex_repondu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Nobody answered."
+			],
+			"fr": [
+				"Personne n'a répondu."
+			]
+		},
+		"ex_connais": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I don't know anyone here."
+			],
+			"fr": [
+				"Je ne connais personne ici."
+			]
+		},
+		"t_quelquechose": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +144,7 @@
 				"quelque chose"
 			]
 		},
-		"5118a5ba9b175c08afe55f1f1027c83b": {
+		"t_rien": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,40 +155,73 @@
 				"rien"
 			]
 		},
-		"7cdc285e9f7a56778751ba5354125175": {
+		"t_tout": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"everything"
+				"everything / all"
 			],
 			"fr": [
 				"tout"
 			]
 		},
-		"63138ed6886956eaae5e6023fe8ae405": {
+		"t_nimportequoi": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"anything"
+				"anything / whatever"
 			],
 			"fr": [
 				"n'importe quoi"
 			]
 		},
-		"d692dd2efd94517ab103b9ad539db1bb": {
+		"ex_boire": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"all"
+				"I want something to drink."
 			],
 			"fr": [
-				"tous"
+				"Je veux quelque chose à boire."
 			]
 		},
-		"0dc821886c4152ed9414e3f3e0624c58": {
+		"ex_rien_faire": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"There is nothing to do."
+			],
+			"fr": [
+				"Il n'y a rien à faire."
+			]
+		},
+		"ex_pret": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Everything is ready."
+			],
+			"fr": [
+				"Tout est prêt."
+			]
+		},
+		"ex_sais_rien": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I know nothing."
+			],
+			"fr": [
+				"Je ne sais rien."
+			]
+		},
+		"q_aucun": {
 			"importance": {
 				"default": 0.5
 			},
@@ -130,10 +229,10 @@
 				"none / not any"
 			],
 			"fr": [
-				"aucun"
+				"aucun / aucune"
 			]
 		},
-		"d32429bfa7df5591b1c25138bf57b32e": {
+		"q_plusieurs": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +243,7 @@
 				"plusieurs"
 			]
 		},
-		"65aaa42d58f55050b4b4ac2458f55173": {
+		"q_certains": {
 			"importance": {
 				"default": 0.5
 			},
@@ -152,10 +251,10 @@
 				"some / certain"
 			],
 			"fr": [
-				"certains"
+				"certains / certaines"
 			]
 		},
-		"c09e7a44300f5ea59685d5b1d2d100b0": {
+		"q_quelquesuns": {
 			"importance": {
 				"default": 0.5
 			},
@@ -163,205 +262,51 @@
 				"a few"
 			],
 			"fr": [
-				"quelques-uns"
+				"quelques-uns / quelques-unes"
 			]
 		},
-		"c2eb02dab2ed58a89031e9501e88f533": {
+		"ex_etudiant": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"some people"
+				"No student came."
 			],
 			"fr": [
-				"certaines personnes"
+				"Aucun étudiant n'est venu."
 			]
 		},
-		"38f83a33c1605e0aaae8c4580471899b": {
+		"ex_plusieurs": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"some things"
+				"Several people came."
 			],
 			"fr": [
-				"certaines choses"
+				"Plusieurs personnes sont venues."
 			]
 		},
-		"a9615fb5f69054d3bb028f9083cce8fe": {
+		"ex_the": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Someone is at the door"
+				"Some people prefer tea."
 			],
 			"fr": [
-				"Quelqu'un est à la porte"
+				"Certaines personnes préfèrent le thé."
 			]
 		},
-		"9b03b7dec8275e5a8339dabec47954a7": {
+		"ex_repondu_pl": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Nobody is here"
+				"A few have already answered."
 			],
 			"fr": [
-				"Personne n'est là"
-			]
-		},
-		"f4b7e3170f05504da2d464ff868014e8": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Nobody answered"
-			],
-			"fr": [
-				"Personne n'a répondu"
-			]
-		},
-		"73da874e94fc552eaebc4a1fe948025e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I want something to drink"
-			],
-			"fr": [
-				"Je veux quelque chose à boire"
-			]
-		},
-		"62cd4972559a5acb90c99ca7a707dc16": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"There is nothing to do"
-			],
-			"fr": [
-				"Il n'y a rien à faire"
-			]
-		},
-		"0217bf2bb7d954419b9277d512143bbe": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Everyone can learn a language"
-			],
-			"fr": [
-				"Tout le monde peut apprendre une langue"
-			]
-		},
-		"1516d54d05ec5161a20575de9af7890a": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"No student came"
-			],
-			"fr": [
-				"Aucun étudiant n'est venu"
-			]
-		},
-		"579b6c4ad1285a0aa7d0e3a20befef9d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Several people came"
-			],
-			"fr": [
-				"Plusieurs personnes sont venues"
-			]
-		},
-		"17ca7496bfc75435999c8ef03759c06b": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Some people prefer tea"
-			],
-			"fr": [
-				"Certaines personnes préfèrent le thé"
-			]
-		},
-		"10670289ccaf51d6868aaebd14b44a3f": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"A few have already answered"
-			],
-			"fr": [
-				"Quelques-uns ont déjà répondu"
-			]
-		},
-		"ce4a51e65edc59f18e5f718a11a820ae": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I know nothing"
-			],
-			"fr": [
-				"Je ne sais rien"
-			]
-		},
-		"cb3d27b3af995c6e8f2cfdf4b56c47ab": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Someone called"
-			],
-			"fr": [
-				"Quelqu'un a appelé"
-			]
-		},
-		"167352ffdf1558f091bb2b6e0f40355c": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Everything is ready"
-			],
-			"fr": [
-				"Tout est prêt"
-			]
-		},
-		"2a63e7847d9752c69cfc3ff87211d82f": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Nothing is impossible"
-			],
-			"fr": [
-				"Rien n'est impossible"
-			]
-		},
-		"f1b08b5f75165d73b09113a4c0cf0d39": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Each person has a role"
-			],
-			"fr": [
-				"Chacun a un rôle"
-			]
-		},
-		"52e1c7afe55c505a93a2ca8348533339": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Nobody knows what is going to happen"
-			],
-			"fr": [
-				"Personne ne sait ce qui va se passer"
+				"Quelques-uns ont déjà répondu."
 			]
 		}
 	}

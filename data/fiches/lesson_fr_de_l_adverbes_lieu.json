@@ -12,7 +12,7 @@
 	"lesson": "l_adverbes_lieu",
 	"curriculum": "fr_de",
 	"elements": {
-		"b6433101ce5a59f083a74c3100b71e81": {
+		"hier": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +23,7 @@
 				"hier"
 			]
 		},
-		"124c7fbec809524297caa7616d4c2eaa": {
+		"dort": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +34,7 @@
 				"dort"
 			]
 		},
-		"90cea466423d53e689e6eb959334c8a4": {
+		"ueberall": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"überall"
 			]
 		},
-		"99f35ce66295515cb51c4a56cacfd76d": {
+		"nirgends": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,7 @@
 				"nirgends"
 			]
 		},
-		"45b088bd8e7e57ff814f49213b33a0fd": {
+		"oben": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +67,7 @@
 				"oben"
 			]
 		},
-		"4adbe9c5fe1a5b29933109c16ade05b7": {
+		"unten": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +78,7 @@
 				"unten"
 			]
 		},
-		"13f5aa847c5a59479d971549170b2492": {
+		"drinnen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +89,7 @@
 				"drinnen"
 			]
 		},
-		"daf0bc0eeb9a5d909d545f275e7273b9": {
+		"draussen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +100,7 @@
 				"draußen"
 			]
 		},
-		"8ae3993b4fac52f58690617a7fe3a90b": {
+		"aufwaerts": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +111,7 @@
 				"aufwärts"
 			]
 		},
-		"63b16e94ce115657ab82c28c3661c39a": {
+		"abwaerts": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +122,7 @@
 				"abwärts"
 			]
 		},
-		"a55248a865e9594cbe4e2a3849611f21": {
+		"vorwaerts": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +133,7 @@
 				"vorwärts"
 			]
 		},
-		"2c09e1e22b6c510c8c3937f31ca25e44": {
+		"rueckwaerts": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +144,7 @@
 				"rückwärts"
 			]
 		},
-		"d7d63aef5c2254d59a56078627450fa0": {
+		"innen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +155,7 @@
 				"innen"
 			]
 		},
-		"4953048e752259f88af5cb3c2d62f974": {
+		"aussen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +166,7 @@
 				"außen"
 			]
 		},
-		"b676bd09ead852669c6ae25651c5e91b": {
+		"innerhalb": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +177,7 @@
 				"innerhalb"
 			]
 		},
-		"2b736d9efe785b209aff924b753fa4d1": {
+		"ausserhalb": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,48 +188,81 @@
 				"außerhalb"
 			]
 		},
-		"f73f793931f650d5892c7c3d420355d0": {
+		"ex_ici": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je suis ici"
+				"Je suis ici."
 			],
 			"de": [
-				"Ich bin hier"
+				"Ich bin hier."
 			]
 		},
-		"d92fb587997f538683a4c872f90ae0b7": {
+		"ex_exterieur": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il est allé à l'extérieur"
+				"Il est allé à l'extérieur."
 			],
 			"de": [
-				"Er ging nach draußen"
+				"Er ging nach draußen."
 			]
 		},
-		"4025f4385f4f5abe8f9be398cc2c356d": {
+		"ex_livre": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Le livre est là-bas"
+				"Le livre est là-bas."
 			],
 			"de": [
-				"Das Buch ist dort"
+				"Das Buch ist dort."
 			]
 		},
-		"f2d0b507d611557d9da371f975ea8f92": {
+		"ex_haut": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Elle marche vers le haut"
+				"Elle marche vers le haut."
 			],
 			"de": [
-				"Sie läuft aufwärts"
+				"Sie läuft aufwärts."
+			]
+		},
+		"ex_ville": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il habite en dehors de la ville."
+			],
+			"de": [
+				"Er wohnt außerhalb der Stadt."
+			]
+		},
+		"ex_demain": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous nous retrouvons ici demain."
+			],
+			"de": [
+				"Wir treffen uns morgen hier."
+			]
+		},
+		"ex_voiture": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il va à l'extérieur en voiture."
+			],
+			"de": [
+				"Er fährt mit dem Auto nach draußen."
 			]
 		}
 	}

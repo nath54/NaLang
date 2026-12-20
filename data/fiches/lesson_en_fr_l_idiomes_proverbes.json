@@ -3,7 +3,7 @@
 	"id": "lesson_en_fr_l_idiomes_proverbes",
 	"name": {
 		"en": "Common Idioms and Proverbs",
-		"fr": "Les expressions idiomatiques et les proverbes"
+		"fr": "Les idiomes et proverbes courants"
 	},
 	"langs": [
 		"en",
@@ -12,7 +12,7 @@
 	"lesson": "l_idiomes_proverbes",
 	"curriculum": "en_fr",
 	"elements": {
-		"3061fbd8fdb651cc9604af2a07a72d33": {
+		"id_foudre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,29 +23,29 @@
 				"avoir le coup de foudre"
 			]
 		},
-		"0f8c0fb114de5dc1b824f2834d303e95": {
+		"id_mal": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to have difficulty"
+				"to have difficulty doing something"
 			],
 			"fr": [
 				"avoir du mal à"
 			]
 		},
-		"ccd28acd5c445a5c92a6d39fddcd87c0": {
+		"id_lune": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to daydream"
+				"to daydream / be absent-minded"
 			],
 			"fr": [
 				"être dans la lune"
 			]
 		},
-		"50e933e96b03555fa896ff727012da31": {
+		"id_lapin": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,7 @@
 				"poser un lapin"
 			]
 		},
-		"beee2bc0cd0c57bfadb459ba3e01d06c": {
+		"id_chat": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +67,7 @@
 				"avoir un chat dans la gorge"
 			]
 		},
-		"4c28d7b1984554619304785df5b8ca8a": {
+		"id_pieds": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +78,7 @@
 				"casser les pieds à quelqu'un"
 			]
 		},
-		"053887177e845c97a969ed416f3dd1b4": {
+		"id_mouche": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +89,7 @@
 				"prendre la mouche"
 			]
 		},
-		"4f08ddd3c69b59128b6acceee7e43b34": {
+		"id_plat": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +100,7 @@
 				"mettre les pieds dans le plat"
 			]
 		},
-		"2ce1ac8738355631a757d9965ff2e0a7": {
+		"id_bras": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +111,7 @@
 				"avoir le bras long"
 			]
 		},
-		"01a3830464d05344b8b59c51d7a19235": {
+		"id_peau": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +122,62 @@
 				"être bien dans sa peau"
 			]
 		},
-		"b07e383827bc5c0f81759de974ff529d": {
+		"ex_foudre": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I fell in love with her at first sight."
+			],
+			"fr": [
+				"J'ai eu le coup de foudre pour elle."
+			]
+		},
+		"ex_mal": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have trouble getting up in the morning."
+			],
+			"fr": [
+				"J'ai du mal à me lever le matin."
+			]
+		},
+		"ex_lune": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He is always daydreaming."
+			],
+			"fr": [
+				"Il est toujours dans la lune."
+			]
+		},
+		"ex_lapin": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She stood me up yesterday."
+			],
+			"fr": [
+				"Elle m'a posé un lapin hier."
+			]
+		},
+		"ex_pieds": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"You are annoying me!"
+			],
+			"fr": [
+				"Tu me casses les pieds !"
+			]
+		},
+		"body_coeur": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +188,7 @@
 				"avoir le cœur sur la main"
 			]
 		},
-		"7830053d02a959fd881710e16be89264": {
+		"body_terre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +199,7 @@
 				"avoir les pieds sur terre"
 			]
 		},
-		"1e8d1348c6f45a1bb3f1e0b4d7302c5d": {
+		"body_nuages": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +210,7 @@
 				"avoir la tête dans les nuages"
 			]
 		},
-		"91128354734d5c0ea5c7b5168c932bb1": {
+		"body_pays": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +221,7 @@
 				"avoir le mal du pays"
 			]
 		},
-		"8a8ca19ff1fd5bbbbcb7ccaa64617506": {
+		"body_ventre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,128 +232,139 @@
 				"avoir les yeux plus gros que le ventre"
 			]
 		},
-		"88a07d8956655b63b27d787e51c552c1": {
+		"prov_verra": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Time will tell"
+				"Time will tell."
 			],
 			"fr": [
-				"Qui vivra verra"
+				"Qui vivra verra."
 			]
 		},
-		"901dc49b4ef15ff891e8c17196b2d1bd": {
+		"prov_fumee": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"There is no smoke without fire"
+				"There is no smoke without fire."
 			],
 			"fr": [
-				"Il n'y a pas de fumée sans feu"
+				"Il n'y a pas de fumée sans feu."
 			]
 		},
-		"8ce03d712e8451e1914c9939266515d8": {
+		"prov_tard": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Better late than never"
+				"Better late than never."
 			],
 			"fr": [
-				"Mieux vaut tard que jamais"
+				"Mieux vaut tard que jamais."
 			]
 		},
-		"a05f3e92c1ca571a9a9363ae20e91ffe": {
+		"prov_moine": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Don't judge a book by its cover"
+				"Don't judge a book by its cover."
 			],
 			"fr": [
-				"L'habit ne fait pas le moine"
+				"L'habit ne fait pas le moine."
 			]
 		},
-		"f5922db2ce8d5647b7c7c7643db19fae": {
+		"prov_nid": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Slow and steady wins the race"
+				"Slow and steady wins the race."
 			],
 			"fr": [
-				"Petit à petit, l'oiseau fait son nid"
+				"Petit à petit, l'oiseau fait son nid."
 			]
 		},
-		"d2bc7c8fbac75a989366a5717751f19f": {
+		"prov_pluie": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"After rain comes sunshine"
+				"After rain comes sunshine."
 			],
 			"fr": [
-				"Après la pluie, le beau temps"
+				"Après la pluie, le beau temps."
 			]
 		},
-		"1a66b5ea079c512990dbd98642fed84f": {
+		"prov_vase": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It is the last straw"
+				"It is the last straw."
 			],
 			"fr": [
-				"C'est la goutte d'eau qui fait déborder le vase"
+				"C'est la goutte d'eau qui fait déborder le vase."
 			]
 		},
-		"8115611bf846539d939f66e7f2dbc82a": {
+		"prov_pouvoir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Where there is a will, there is a way"
+				"Where there is a will, there is a way."
 			],
 			"fr": [
-				"Vouloir, c'est pouvoir"
+				"Vouloir, c'est pouvoir."
 			]
 		},
-		"b1a7d6648258501d8cd8b4ff478403ec": {
+		"prov_veut": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It is raining cats and dogs"
+				"When you want something, you can do it."
 			],
 			"fr": [
-				"Il pleut des cordes"
+				"Quand on veut, on peut."
 			]
 		},
-		"58abf7e934e358be9fe1de4e16b8e6d5": {
+		"expr_cordes": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It costs an arm and a leg"
+				"It is raining cats and dogs."
 			],
 			"fr": [
-				"Ça coûte les yeux de la tête"
+				"Il pleut des cordes."
 			]
 		},
-		"f4dc569b58485a878cc6126e16c479f9": {
+		"expr_yeux": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am exhausted"
+				"It costs an arm and a leg."
 			],
 			"fr": [
-				"Je suis crevé(e)"
+				"Ça coûte les yeux de la tête."
 			]
 		},
-		"b9eaf1c9876658ea8ea9b8fce57c5c57": {
+		"expr_creve": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am exhausted."
+			],
+			"fr": [
+				"Je suis crevé(e)."
+			]
+		},
+		"expr_marche": {
 			"importance": {
 				"default": 0.5
 			},
@@ -309,15 +375,15 @@
 				"Ça marche !"
 			]
 		},
-		"418ffcee2de8566d8896b4541b2ba12f": {
+		"expr_mer": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It is not that difficult"
+				"It is not that difficult."
 			],
 			"fr": [
-				"Ce n'est pas la mer à boire"
+				"Ce n'est pas la mer à boire."
 			]
 		}
 	}

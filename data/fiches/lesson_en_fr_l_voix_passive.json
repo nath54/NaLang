@@ -12,7 +12,172 @@
 	"lesson": "l_voix_passive",
 	"curriculum": "en_fr",
 	"elements": {
-		"1a5e98d38999583b90c5141bd76682a0": {
+		"active_repas": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The chef prepares the meal."
+			],
+			"fr": [
+				"Le chef prépare le repas."
+			]
+		},
+		"passive_repas": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The meal is prepared by the chef."
+			],
+			"fr": [
+				"Le repas est préparé par le chef."
+			]
+		},
+		"tense_present": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The book is written by the author."
+			],
+			"fr": [
+				"Le livre est écrit par l'auteur."
+			]
+		},
+		"tense_imparfait": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The book was written by the author. (imparfait)"
+			],
+			"fr": [
+				"Le livre était écrit par l'auteur."
+			]
+		},
+		"tense_pc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The book was written by the author. (passé composé)"
+			],
+			"fr": [
+				"Le livre a été écrit par l'auteur."
+			]
+		},
+		"tense_futur": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The book will be written by the author."
+			],
+			"fr": [
+				"Le livre sera écrit par l'auteur."
+			]
+		},
+		"agr_livre": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The book is written."
+			],
+			"fr": [
+				"Le livre est écrit."
+			]
+		},
+		"agr_lettre": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The letter is written."
+			],
+			"fr": [
+				"La lettre est écrite."
+			]
+		},
+		"agr_livres": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The books are written."
+			],
+			"fr": [
+				"Les livres sont écrits."
+			]
+		},
+		"agr_lettres": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The letters are written."
+			],
+			"fr": [
+				"Les lettres sont écrites."
+			]
+		},
+		"agent_maison": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The house was built by my father."
+			],
+			"fr": [
+				"La maison a été construite par mon père."
+			]
+		},
+		"agent_film": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The film was directed by a young director."
+			],
+			"fr": [
+				"Le film a été réalisé par une jeune réalisatrice."
+			]
+		},
+		"de_enfants": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The children are loved by their parents."
+			],
+			"fr": [
+				"Les enfants sont aimés de leurs parents."
+			]
+		},
+		"de_montagne": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The mountain is covered with snow."
+			],
+			"fr": [
+				"La montagne est couverte de neige."
+			]
+		},
+		"de_vase": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The vase is filled with water."
+			],
+			"fr": [
+				"Le vase est rempli d'eau."
+			]
+		},
+		"v_construire": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +188,7 @@
 				"être construit"
 			]
 		},
-		"c58a9dab55b0515882723aaccc59b525": {
+		"v_ecrire": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +199,7 @@
 				"être écrit"
 			]
 		},
-		"d06e7ae9dcc659a7b43a193a52e43dc1": {
+		"v_vendre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +210,7 @@
 				"être vendu"
 			]
 		},
-		"ba3186eec5765e7c84e1f57332edf5da": {
+		"v_inviter": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +221,7 @@
 				"être invité"
 			]
 		},
-		"811a6186ae4850c8bc40e403467e84a7": {
+		"v_respecter": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +232,7 @@
 				"être respecté"
 			]
 		},
-		"c02dfcad07465d4fb210866a85cdd53e": {
+		"v_oublier": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,136 +243,70 @@
 				"être oublié"
 			]
 		},
-		"9c334cc19fb658b29269803755e323bd": {
+		"ex_ecole": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The book is written by the author"
+				"This school was built in 1900."
 			],
 			"fr": [
-				"Le livre est écrit par l'auteur"
+				"Cette école a été construite en 1900."
 			]
 		},
-		"b72656a120f95f41897f8a724d2adc1f": {
+		"ex_gateau": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The house was built by my father"
+				"The cake is sold at the bakery."
 			],
 			"fr": [
-				"La maison a été construite par mon père"
+				"Le gâteau est vendu à la boulangerie."
 			]
 		},
-		"705f752c06825f15981dca2564c66cbb": {
+		"ex_invites": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The film was directed by a young director"
+				"We were invited to the party."
 			],
 			"fr": [
-				"Le film a été réalisé par une jeune réalisatrice"
+				"Nous avons été invités à la fête."
 			]
 		},
-		"f7fe8d3202175f3a8261fbc3738ad096": {
+		"ex_probleme": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The children are loved by their parents"
+				"This problem is often forgotten."
 			],
 			"fr": [
-				"Les enfants sont aimés de leurs parents"
+				"Ce problème est souvent oublié."
 			]
 		},
-		"be4fc3f8ce60529cade73e91d14ae681": {
+		"on_passive": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The mountain is covered with snow"
+				"French is spoken here. (passive)"
 			],
 			"fr": [
-				"La montagne est couverte de neige"
+				"Le français est parlé ici."
 			]
 		},
-		"877bb8c116ff5339a1deb3ec6167f39c": {
+		"on_active": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The vase is filled with water"
+				"French is spoken here. (with on)"
 			],
 			"fr": [
-				"Le vase est rempli d'eau"
-			]
-		},
-		"c2ce0ea54e8953e08e86859f68cb5060": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"This school was built in 1900"
-			],
-			"fr": [
-				"Cette école a été construite en 1900"
-			]
-		},
-		"a97052e987d858e9bf6fc099e936582d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"The cake is sold at the bakery"
-			],
-			"fr": [
-				"Le gâteau est vendu à la boulangerie"
-			]
-		},
-		"af4562374f605171ae65945609b78f17": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"We were invited to the party"
-			],
-			"fr": [
-				"Nous avons été invités à la fête"
-			]
-		},
-		"eb3e90f410fe5f418fad897b8d68ecd5": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"This problem is often forgotten"
-			],
-			"fr": [
-				"Ce problème est souvent oublié"
-			]
-		},
-		"094969e33ed45bb59a6cc05028eceb07": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"French is spoken here"
-			],
-			"fr": [
-				"Le français est parlé ici"
-			]
-		},
-		"8fc7c40b477f50d1af9db705b186117a": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"One speaks French here"
-			],
-			"fr": [
-				"On parle français ici"
+				"On parle français ici."
 			]
 		}
 	}

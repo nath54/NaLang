@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Generate the English -> French beginner curriculum, exercises, and sheets.
+"""Build the English -> French curriculum and exercises.
 
 The course texts are authored under ``data/cours/en_fr/``. This script builds:
 
   - ``data/curriculum/en_fr.json``
   - ``data/exercises/en_fr/<same relative path>.json``
-  - ``data/fiches/lesson_en_fr_<lesson_id>.json``
+
+Lesson vocabulary sheets (``data/fiches/lesson_en_fr_<lesson_id>.json``) are
+handcrafted and are never written by this script.
 
 Run from the repository root:
 
@@ -18,7 +20,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import uuid
 from pathlib import Path
 
 try:
@@ -50,7 +51,6 @@ ROOT = Path(__file__).resolve().parents[1]
 COURSES_DIR = ROOT / "data" / "cours" / "en_fr"
 EXERCISES_DIR = ROOT / "data" / "exercises" / "en_fr"
 CURRICULUM_PATH = ROOT / "data" / "curriculum" / "en_fr.json"
-FICHES_DIR = ROOT / "data" / "fiches"
 
 
 def mcq(prompt: str, choices: list[str], answer: int, explanation: str) -> dict:
@@ -1832,32 +1832,6 @@ UNITS = [
 ]
 
 
-def make_sheet(lesson: dict) -> dict:
-    elements = {}
-    for english, french in lesson["sheet_pairs"]:
-        element_id = uuid.uuid5(
-            uuid.NAMESPACE_URL,
-            f"nalang:{lesson['id']}:{english}:{french}",
-        ).hex
-        elements[element_id] = {
-            "importance": {"default": 0.5},
-            "en": [english],
-            "fr": [french],
-        }
-    return {
-        "schema": 2,
-        "id": "lesson_en_fr_" + lesson["id"],
-        "name": {
-            "en": lesson["title"],
-            "fr": lesson["title_fr"],
-        },
-        "langs": ["en", "fr"],
-        "lesson": lesson["id"],
-        "curriculum": "en_fr",
-        "elements": elements,
-    }
-
-
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--apply", action="store_true", help="write the files")
@@ -1883,7 +1857,7 @@ def main() -> int:
             previous = lesson_id
 
     total_exercises = 0
-    total_sheets = 0
+    total_sheet_refs = 0
     for lesson in LESSONS:
         exercise_relative = Path(lesson["course"]).with_suffix(".json").as_posix()
         exercise_path = EXERCISES_DIR / exercise_relative
@@ -1919,14 +1893,7 @@ def main() -> int:
 
         sheet_name = "lesson_en_fr_" + lesson["id"] + ".json"
         lesson["sheet"] = sheet_name
-        sheet = make_sheet(lesson)
-        if args.apply:
-            (FICHES_DIR / sheet_name).write_text(
-                json.dumps(sheet, ensure_ascii=False, indent="\t") + "\n",
-                encoding="utf-8",
-                newline="\n",
-            )
-        total_sheets += 1
+        total_sheet_refs += 1
 
     curriculum_units = []
     for unit in UNITS:
@@ -1966,13 +1933,14 @@ def main() -> int:
             newline="\n",
         )
         print(
-            f"Wrote {total_exercises} exercises, {total_sheets} sheets, "
-            f"and {CURRICULUM_PATH.relative_to(ROOT)}"
+            f"Wrote {total_exercises} exercises and {CURRICULUM_PATH.relative_to(ROOT)} "
+            f"({total_sheet_refs} handcrafted sheet references kept)"
         )
     else:
         print(
-            f"Dry run: {total_exercises} exercises, {total_sheets} sheets, "
-            f"and {CURRICULUM_PATH.relative_to(ROOT)} would be written (use --apply)"
+            f"Dry run: {total_exercises} exercises and "
+            f"{CURRICULUM_PATH.relative_to(ROOT)} would be written "
+            f"({total_sheet_refs} handcrafted sheet references kept; use --apply)"
         )
     return 0
 

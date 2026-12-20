@@ -12,84 +12,106 @@
 	"lesson": "l_variantes_francophones",
 	"curriculum": "en_fr",
 	"elements": {
-		"562a8f24cc7651998790b5da40f571e3": {
+		"num70_fr": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"seventy (Belgium/Switzerland)"
-			],
-			"fr": [
-				"septante"
-			]
-		},
-		"08be318297bf5f5198e2503dbb01e0aa": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"eighty (Switzerland)"
-			],
-			"fr": [
-				"huitante"
-			]
-		},
-		"86369301a2f4533997f5d0cb80db5989": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"ninety (Belgium/Switzerland)"
-			],
-			"fr": [
-				"nonante"
-			]
-		},
-		"2414ee71cbab52bb986e52db9265437c": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"seventy (France)"
+				"70 (France)"
 			],
 			"fr": [
 				"soixante-dix"
 			]
 		},
-		"fe9c898ad392535b81ee480105dcea10": {
+		"num70_be_ch": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"eighty (France)"
+				"70 (Belgium and Switzerland)"
+			],
+			"fr": [
+				"septante"
+			]
+		},
+		"num80_fr_be": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"80 (France and Belgium)"
 			],
 			"fr": [
 				"quatre-vingts"
 			]
 		},
-		"9c2808a60e4e5335b6bc789cc25f01fa": {
+		"num80_ch": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"ninety (France)"
+				"80 (Switzerland)"
+			],
+			"fr": [
+				"huitante"
+			]
+		},
+		"num90_fr": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"90 (France)"
 			],
 			"fr": [
 				"quatre-vingt-dix"
 			]
 		},
-		"6d211b520cbf5842948f5e91734aa0ee": {
+		"num90_be_ch": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"car (Quebec)"
+				"90 (Belgium and Switzerland)"
 			],
 			"fr": [
-				"un char"
+				"nonante"
 			]
 		},
-		"e186eb19b1de55b292dda4e00c90545d": {
+		"ex_septante": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"In Belgium, 70 is septante."
+			],
+			"fr": [
+				"En Belgique, 70 se dit septante."
+			]
+		},
+		"ex_huitante": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"In Switzerland, 80 is huitante."
+			],
+			"fr": [
+				"En Suisse, 80 se dit huitante."
+			]
+		},
+		"ex_nonante": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"In Belgium, 90 is nonante."
+			],
+			"fr": [
+				"En Belgique, 90 se dit nonante."
+			]
+		},
+		"car_fr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,29 +122,18 @@
 				"une voiture"
 			]
 		},
-		"6d79ecede62e58e58d806b7fb602f0eb": {
+		"car_qc": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"chewing gum (Belgium)"
+				"car (Quebec)"
 			],
 			"fr": [
-				"une chique"
+				"un char"
 			]
 		},
-		"93a90b566c1554e7bf2229adabe3609c": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"mobile phone (Belgium)"
-			],
-			"fr": [
-				"un GSM"
-			]
-		},
-		"216741f770fa51d58e73301d7302843f": {
+		"phone_fr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,84 +144,106 @@
 				"un portable"
 			]
 		},
-		"03a1ad970b3150c998d43a572bbdb8d3": {
+		"phone_qc": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"In Belgium, 70 is septante"
+				"mobile phone (Quebec)"
 			],
 			"fr": [
-				"En Belgique, 70 se dit septante."
+				"un cellulaire"
 			]
 		},
-		"b4c52af1debf582ebe152c8d93d7bb8b": {
+		"phone_be": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"In Switzerland, 80 is huitante"
+				"mobile phone (Belgium)"
 			],
 			"fr": [
-				"En Suisse, 80 se dit huitante."
+				"un GSM"
 			]
 		},
-		"3e87e356c835522aa6b8dfc1033ed5c8": {
+		"gum_fr": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"In Belgium, 90 is nonante"
+				"chewing gum (France)"
 			],
 			"fr": [
-				"En Belgique, 90 se dit nonante."
+				"un chewing-gum"
 			]
 		},
-		"bbb3a176eb7f546b95ffa3ec7c454991": {
+		"gum_qc": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"In France, 70 is soixante-dix"
+				"chewing gum (Quebec)"
 			],
 			"fr": [
-				"En France, 70 se dit soixante-dix."
+				"une gomme"
 			]
 		},
-		"396ade342a805a3a904d72c3bbb7b97c": {
+		"gum_be": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"In Quebec, people say char for car"
+				"chewing gum (Belgium)"
+			],
+			"fr": [
+				"une chique"
+			]
+		},
+		"ex_char": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"In Quebec, people say char for car."
 			],
 			"fr": [
 				"Au Québec, on dit « char » pour « voiture »."
 			]
 		},
-		"740458bc7a2b5d11b80b6361924f123b": {
+		"ex_gsm": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"In Canada, people speak French"
+				"In Belgium, people say GSM for mobile phone."
 			],
 			"fr": [
-				"Au Canada, on parle français."
+				"En Belgique, on dit « GSM » pour « portable »."
 			]
 		},
-		"325dbcbbd4c95cbb80c640009a6c6f88": {
+		"ex_tsu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"In Quebec, tu is often pronounced tsu"
+				"In Quebec, tu is often pronounced tsu."
 			],
 			"fr": [
 				"Au Québec, « tu » se prononce souvent « tsu »."
 			]
 		},
-		"157ab2a0795e5f44b30e8e6cfe3425cc": {
+		"ex_accent": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He speaks with a Quebec accent."
+			],
+			"fr": [
+				"Il parle avec un accent québécois."
+			]
+		},
+		"region_be": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,7 +254,7 @@
 				"la Belgique"
 			]
 		},
-		"cf58b66336ec5c5788392a4958d5a583": {
+		"region_ch": {
 			"importance": {
 				"default": 0.5
 			},
@@ -232,7 +265,7 @@
 				"la Suisse"
 			]
 		},
-		"8f5d856df55d5642a26fb0fd6c37d95b": {
+		"region_ca": {
 			"importance": {
 				"default": 0.5
 			},
@@ -243,7 +276,7 @@
 				"le Canada"
 			]
 		},
-		"ffa59d247a4151c98ce2b972bb884528": {
+		"region_qc": {
 			"importance": {
 				"default": 0.5
 			},
@@ -254,7 +287,7 @@
 				"le Québec"
 			]
 		},
-		"9adddb9f05eb5afeb7971c4bb4663216": {
+		"region_fr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -265,7 +298,7 @@
 				"la France"
 			]
 		},
-		"180447356d645ba68c20339c9024e7b3": {
+		"region_africa": {
 			"importance": {
 				"default": 0.5
 			},
@@ -276,191 +309,26 @@
 				"l'Afrique francophone"
 			]
 		},
-		"6886b946f38f554098e7164ed196dd88": {
+		"ex_continents": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"francophone"
+				"French is spoken on several continents."
 			],
 			"fr": [
-				"francophone"
+				"Le français est parlé sur plusieurs continents."
 			]
 		},
-		"fe002d78875a58279c816fc8c80b9511": {
+		"ex_region": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"regional"
+				"Each region has its accent and vocabulary."
 			],
 			"fr": [
-				"régional"
-			]
-		},
-		"c0c58c43aa515506ae701fea5de5bcef": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"accent"
-			],
-			"fr": [
-				"l'accent"
-			]
-		},
-		"0174979f249a5f5581b0e237da4497d2": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"vocabulary"
-			],
-			"fr": [
-				"le vocabulaire"
-			]
-		},
-		"59bed24cdc48571e82f611aeeeaf733e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"difference"
-			],
-			"fr": [
-				"la différence"
-			]
-		},
-		"358871c43abb5ce89c43da7e19083c26": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"standard French"
-			],
-			"fr": [
-				"le français standard"
-			]
-		},
-		"6676c9d563f65ea0aa6d35a367848799": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"regional French"
-			],
-			"fr": [
-				"le français régional"
-			]
-		},
-		"ce74fbdabf5e535a9e6a29fd9ce5eb56": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am going to the car (Quebec)"
-			],
-			"fr": [
-				"Je vais au char"
-			]
-		},
-		"ab2b5d6577ba561db8521859003bfd77": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am going to the car (France)"
-			],
-			"fr": [
-				"Je vais à la voiture"
-			]
-		},
-		"1ea58745a9e55162a28775908127b618": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"He speaks with a Quebec accent"
-			],
-			"fr": [
-				"Il parle avec un accent québécois"
-			]
-		},
-		"608f114733d15cab8a245c38af536eeb": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"She speaks with a Belgian accent"
-			],
-			"fr": [
-				"Elle parle avec un accent belge"
-			]
-		},
-		"100a0b7ad85d58ce94ae600d363d215d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"In Switzerland, people say huitante"
-			],
-			"fr": [
-				"En Suisse, on dit huitante."
-			]
-		},
-		"5c4c33d7b50c5f039dfb6d7fc0e6ef48": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"In Belgium, people say septante"
-			],
-			"fr": [
-				"En Belgique, on dit septante."
-			]
-		},
-		"c33cbb82a16052bd8942c1ac7dc6632e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"In France, people say quatre-vingts"
-			],
-			"fr": [
-				"En France, on dit quatre-vingts."
-			]
-		},
-		"f9590a713fb6597eb213e84b1aea83d5": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"In Quebec, people say char"
-			],
-			"fr": [
-				"Au Québec, on dit char."
-			]
-		},
-		"5afdc475b44d5604a8b49e3b90b61d1b": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"In Belgium, people say GSM"
-			],
-			"fr": [
-				"En Belgique, on dit GSM."
-			]
-		},
-		"044dd159674b533a91916bb146600588": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"In France, people say portable"
-			],
-			"fr": [
-				"En France, on dit portable."
+				"Chaque région a son accent et son vocabulaire."
 			]
 		}
 	}

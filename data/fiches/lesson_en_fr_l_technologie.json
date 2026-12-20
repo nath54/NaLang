@@ -12,7 +12,7 @@
 	"lesson": "l_technologie",
 	"curriculum": "en_fr",
 	"elements": {
-		"b496b87d34ce524da539d8d2e79997e6": {
+		"dev_techno": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +23,7 @@
 				"la technologie"
 			]
 		},
-		"23304a42de03502abfea6ff1c52b7104": {
+		"dev_ordi": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +34,7 @@
 				"un ordinateur"
 			]
 		},
-		"f2b8b1a1045b511491a28e1330205ed0": {
+		"dev_portable": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"un ordinateur portable"
 			]
 		},
-		"73b3295c3bc359799ad248ec74931ef4": {
+		"dev_smartphone": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,7 @@
 				"un smartphone"
 			]
 		},
-		"ca376daf4c675581884ff8694d3a6b2c": {
+		"dev_mobile": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +67,7 @@
 				"un téléphone portable"
 			]
 		},
-		"e3dc738dfbe85cd2a5bac815951d0d25": {
+		"dev_tablette": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +78,7 @@
 				"une tablette"
 			]
 		},
-		"d29f3e02a564579ba32838bb848aa7e0": {
+		"dev_ecran": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +89,7 @@
 				"l'écran"
 			]
 		},
-		"6a7c8fc9939b54ecaadb43bc7877394f": {
+		"dev_clavier": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +100,7 @@
 				"le clavier"
 			]
 		},
-		"28450a9951875b6da48667ea24d0dedf": {
+		"dev_souris": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +111,7 @@
 				"la souris"
 			]
 		},
-		"0ca5cb369f4452c7b2c008c2fba28d1f": {
+		"dev_imprimante": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +122,7 @@
 				"l'imprimante"
 			]
 		},
-		"e992c2741bdd5dd88c422c8e61793fa1": {
+		"dev_chargeur": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +133,7 @@
 				"un chargeur"
 			]
 		},
-		"bc276f1f971552c39b5cd55894efae64": {
+		"dev_batterie": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +144,7 @@
 				"la batterie"
 			]
 		},
-		"d2e8a9753e805c64a3335c4a7b33ff68": {
+		"dev_ecouteurs": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +155,7 @@
 				"les écouteurs"
 			]
 		},
-		"75ace1cd3c2a53fcacf630584c189d3f": {
+		"dev_appareil": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +166,7 @@
 				"l'appareil photo"
 			]
 		},
-		"1f12cb4d7e285e49881e51d5b262004a": {
+		"dev_tele": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,18 +177,40 @@
 				"la télévision"
 			]
 		},
-		"01c082884f15558eb60cb44e7e065083": {
+		"ex_charge": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"internet"
+				"I charge my phone."
+			],
+			"fr": [
+				"Je charge mon téléphone."
+			]
+		},
+		"ex_lent": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"My computer is slow."
+			],
+			"fr": [
+				"Mon ordinateur est lent."
+			]
+		},
+		"net_internet": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"the internet"
 			],
 			"fr": [
 				"Internet"
 			]
 		},
-		"c0c18ebb92d7578f91e676d21c972ddb": {
+		"net_site": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +221,7 @@
 				"un site web"
 			]
 		},
-		"7ebd7d2e453a5333895935a017387282": {
+		"net_email": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,7 +232,7 @@
 				"un e-mail"
 			]
 		},
-		"7e88fdbe885f53c2a5392116831e570e": {
+		"net_mdp": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,7 +243,7 @@
 				"le mot de passe"
 			]
 		},
-		"df92f4a5e9715ab2814f17196eb16022": {
+		"net_user": {
 			"importance": {
 				"default": 0.5
 			},
@@ -232,73 +254,7 @@
 				"le nom d'utilisateur"
 			]
 		},
-		"7484ec53504f5c228d4bffe7ad77461f": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to log in"
-			],
-			"fr": [
-				"se connecter"
-			]
-		},
-		"be194e12d7f756678d9e0fbc6c1eade2": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to log out"
-			],
-			"fr": [
-				"se déconnecter"
-			]
-		},
-		"18131ec596085b79b293d6ba28230196": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to download"
-			],
-			"fr": [
-				"télécharger"
-			]
-		},
-		"bbb2b63c9b4b594c90da5ab40508a1cb": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to upload"
-			],
-			"fr": [
-				"téléverser"
-			]
-		},
-		"d0e716e7da385e2197142dc71a606670": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to click"
-			],
-			"fr": [
-				"cliquer"
-			]
-		},
-		"dfaf8653220f508a8c1a6356e2fa2dc1": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to search"
-			],
-			"fr": [
-				"rechercher"
-			]
-		},
-		"0c150762ce81573f8ea14026b46256ea": {
+		"net_lien": {
 			"importance": {
 				"default": 0.5
 			},
@@ -309,7 +265,7 @@
 				"le lien"
 			]
 		},
-		"81b6943720ae54d6b3826facb581b1a2": {
+		"net_fichier": {
 			"importance": {
 				"default": 0.5
 			},
@@ -320,7 +276,7 @@
 				"le fichier"
 			]
 		},
-		"c48bcf82815a5b08b1e1176d8c8609af": {
+		"net_dossier": {
 			"importance": {
 				"default": 0.5
 			},
@@ -331,7 +287,7 @@
 				"le dossier"
 			]
 		},
-		"5e7874879a6b5b77bc4c3d0c2b4ecba4": {
+		"net_reseau": {
 			"importance": {
 				"default": 0.5
 			},
@@ -342,7 +298,7 @@
 				"le réseau"
 			]
 		},
-		"a516d89566145de2bef3d36a57af0d54": {
+		"net_connexion": {
 			"importance": {
 				"default": 0.5
 			},
@@ -353,7 +309,7 @@
 				"la connexion"
 			]
 		},
-		"c40df52a8cb95e61bc6ba8d41c149dc1": {
+		"net_wifi": {
 			"importance": {
 				"default": 0.5
 			},
@@ -364,7 +320,106 @@
 				"le Wi-Fi"
 			]
 		},
-		"52e63a7ace0e5975831b00dbd868b87e": {
+		"verb_connecter": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to log in"
+			],
+			"fr": [
+				"se connecter"
+			]
+		},
+		"verb_deconnecter": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to log out"
+			],
+			"fr": [
+				"se déconnecter"
+			]
+		},
+		"verb_telecharger": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to download"
+			],
+			"fr": [
+				"télécharger"
+			]
+		},
+		"verb_televerser": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to upload"
+			],
+			"fr": [
+				"téléverser"
+			]
+		},
+		"verb_cliquer": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to click"
+			],
+			"fr": [
+				"cliquer"
+			]
+		},
+		"verb_rechercher": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to search"
+			],
+			"fr": [
+				"rechercher"
+			]
+		},
+		"ex_cherche": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I search on the internet."
+			],
+			"fr": [
+				"Je cherche sur Internet."
+			]
+		},
+		"ex_oublie": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I forgot my password."
+			],
+			"fr": [
+				"J'ai oublié mon mot de passe."
+			]
+		},
+		"ex_clique": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Click on the link."
+			],
+			"fr": [
+				"Clique sur le lien."
+			]
+		},
+		"soc_reseaux": {
 			"importance": {
 				"default": 0.5
 			},
@@ -375,7 +430,7 @@
 				"les réseaux sociaux"
 			]
 		},
-		"00dd7ad909385590aa6e22d7f9f4825e": {
+		"soc_publication": {
 			"importance": {
 				"default": 0.5
 			},
@@ -386,7 +441,7 @@
 				"une publication"
 			]
 		},
-		"96b15bfc7399559784e79421902b4474": {
+		"soc_photo": {
 			"importance": {
 				"default": 0.5
 			},
@@ -397,7 +452,7 @@
 				"une photo"
 			]
 		},
-		"a5283877936053bb80985715ad419a10": {
+		"soc_video": {
 			"importance": {
 				"default": 0.5
 			},
@@ -408,7 +463,7 @@
 				"une vidéo"
 			]
 		},
-		"4ea8bd49eb0d547bb2c6d9022307ce76": {
+		"soc_message": {
 			"importance": {
 				"default": 0.5
 			},
@@ -419,7 +474,7 @@
 				"un message"
 			]
 		},
-		"1025d10b0aee53aab8f6fe2123bd8c08": {
+		"soc_commentaire": {
 			"importance": {
 				"default": 0.5
 			},
@@ -430,40 +485,7 @@
 				"un commentaire"
 			]
 		},
-		"1d7cd6f3ea9a5d2bab1caaaf51dd9782": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to share"
-			],
-			"fr": [
-				"partager"
-			]
-		},
-		"62ddfbdc5dd45a5ab4fb60af7b5c52c0": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to like"
-			],
-			"fr": [
-				"aimer"
-			]
-		},
-		"db7a6200c4155204ac61e7d1969bdb54": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"to follow"
-			],
-			"fr": [
-				"suivre"
-			]
-		},
-		"09fecde65c4653d681b9b87f8a2ca78c": {
+		"soc_abonne": {
 			"importance": {
 				"default": 0.5
 			},
@@ -474,7 +496,7 @@
 				"un abonné"
 			]
 		},
-		"e529dc87bd5e55b994e8dc5f4b28c445": {
+		"soc_notification": {
 			"importance": {
 				"default": 0.5
 			},
@@ -485,7 +507,7 @@
 				"une notification"
 			]
 		},
-		"4ddc413207cd5aeab599aee28c7aa3da": {
+		"soc_compte": {
 			"importance": {
 				"default": 0.5
 			},
@@ -496,7 +518,7 @@
 				"un compte"
 			]
 		},
-		"467c00280b4f5e39bd7f26d59fa45c76": {
+		"soc_confidentialite": {
 			"importance": {
 				"default": 0.5
 			},
@@ -507,18 +529,73 @@
 				"la confidentialité"
 			]
 		},
-		"bc17a2da30595aabb754a3806ae0011c": {
+		"verb_partager": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"screen time"
+				"to share"
 			],
 			"fr": [
-				"le temps d'écran"
+				"partager"
 			]
 		},
-		"6646345a493450419f5c5924f830c433": {
+		"verb_aimer": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to like (social media)"
+			],
+			"fr": [
+				"aimer"
+			]
+		},
+		"verb_suivre": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to follow"
+			],
+			"fr": [
+				"suivre"
+			]
+		},
+		"verb_publier": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to post"
+			],
+			"fr": [
+				"publier"
+			]
+		},
+		"ex_publie": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I post a photo on social media."
+			],
+			"fr": [
+				"Je publie une photo sur les réseaux sociaux."
+			]
+		},
+		"ex_suit": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She follows many accounts."
+			],
+			"fr": [
+				"Elle suit beaucoup de comptes."
+			]
+		},
+		"expr_ligne": {
 			"importance": {
 				"default": 0.5
 			},
@@ -529,7 +606,7 @@
 				"en ligne"
 			]
 		},
-		"e274a546eb375de58cbe5bcc33b10a74": {
+		"expr_hors_ligne": {
 			"importance": {
 				"default": 0.5
 			},
@@ -540,70 +617,37 @@
 				"hors ligne"
 			]
 		},
-		"d24fab0fb3595a9db7d4cc35dfd8890b": {
+		"expr_ecran": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I use my computer to work"
+				"screen time"
 			],
 			"fr": [
-				"J'utilise mon ordinateur pour travailler"
+				"le temps d'écran"
 			]
 		},
-		"127cfc0b16af5ec7a12a340b0e627d05": {
+		"ex_utilise": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I search on the internet"
+				"I use my computer to work."
 			],
 			"fr": [
-				"Je cherche sur Internet"
+				"J'utilise mon ordinateur pour travailler."
 			]
 		},
-		"a4c8e2e085f951a383174a86188bbd2e": {
+		"ex_trop": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I forgot my password"
+				"I spend too much time online."
 			],
 			"fr": [
-				"J'ai oublié mon mot de passe"
-			]
-		},
-		"48078b227d265e6e9aaef0b9c5916b2d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I post a photo on social media"
-			],
-			"fr": [
-				"Je publie une photo sur les réseaux sociaux"
-			]
-		},
-		"c47c7fe2d0145a628630fc0020ff25c2": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"She follows many accounts"
-			],
-			"fr": [
-				"Elle suit beaucoup de comptes"
-			]
-		},
-		"709d35659644542eac34af63cbf0de44": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I spend too much time online"
-			],
-			"fr": [
-				"Je passe trop de temps en ligne"
+				"Je passe trop de temps en ligne."
 			]
 		}
 	}

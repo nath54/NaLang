@@ -12,224 +12,268 @@
 	"lesson": "l_particules_negation",
 	"curriculum": "fr_de",
 	"elements": {
-		"1a4fc6bb44565e31be91f67ed74c4bf4": {
+		"nicht": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je ne parle pas"
+				"ne pas"
 			],
 			"de": [
-				"Ich spreche nicht"
+				"nicht"
 			]
 		},
-		"2eb8b4af99e1527e9523e038c263daa3": {
+		"kein_m_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il n'est pas heureux"
+				"aucun homme (masculin, nominatif)"
 			],
 			"de": [
-				"Er ist nicht glücklich"
+				"kein Mann"
 			]
 		},
-		"9f70100c6d0857f5b499c595b699dc21": {
+		"keine_f_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Elle ne travaille pas aujourd'hui"
+				"aucune femme (féminin, nominatif)"
 			],
 			"de": [
-				"Sie arbeitet heute nicht"
+				"keine Frau"
 			]
 		},
-		"2ff30dcc00dc53a6a1dd06495325e289": {
+		"kein_n_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Ne lis pas le livre"
+				"aucun livre (neutre, nominatif)"
 			],
 			"de": [
-				"Lies das Buch nicht"
+				"kein Buch"
 			]
 		},
-		"1cd4259187555a0fadefb484edbb7744": {
+		"keine_pl_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il n'a pas lu le livre"
+				"aucun livre (pluriel, nominatif)"
 			],
 			"de": [
-				"Er hat das Buch nicht gelesen"
+				"keine Bücher"
 			]
 		},
-		"dca38b77f18551e89e5a5d0720387a8e": {
+		"keinen_m_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je n'ai pas de livre"
+				"aucun homme (masculin, accusatif)"
 			],
 			"de": [
-				"Ich habe kein Buch"
+				"keinen Mann"
 			]
 		},
-		"37140a86e9ed5997b77249cf4549b67c": {
+		"keine_f_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Tu n'as pas de temps"
+				"aucune femme (féminin, accusatif)"
 			],
 			"de": [
-				"Du hast keine Zeit"
+				"keine Frau"
 			]
 		},
-		"6950399948225dad88fbb3aafefcc7c4": {
+		"kein_n_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il n'a pas de chien"
+				"aucun livre (neutre, accusatif)"
 			],
 			"de": [
-				"Er hat keinen Hund"
+				"kein Buch"
 			]
 		},
-		"52838f38d0dc595c940db113d1174dee": {
+		"keine_pl_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"aucun homme (nominatif)"
+				"aucun livre (pluriel, accusatif)"
 			],
 			"de": [
-				"Kein Mann"
+				"keine Bücher"
 			]
 		},
-		"cfdf5f481612577b9f45ffb7cc914c04": {
+		"ex_parle": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"aucun homme (accusatif)"
+				"Je ne parle pas."
 			],
 			"de": [
-				"Keinen Mann"
+				"Ich spreche nicht."
 			]
 		},
-		"27f1b0f91b895dbb975b3b0986d00e1f": {
+		"ex_heureux": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"aucune femme (nominatif)"
+				"Il n'est pas heureux."
 			],
 			"de": [
-				"Keine Frau"
+				"Er ist nicht glücklich."
 			]
 		},
-		"c5c0b95c59b25e58aa6f1a944842ab39": {
+		"ex_travaille": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"aucune femme (accusatif)"
+				"Elle ne travaille pas aujourd'hui."
 			],
 			"de": [
-				"Keine Frau"
+				"Sie arbeitet heute nicht."
 			]
 		},
-		"7d6a3d3ecc8155eda6281b5631924a6f": {
+		"ex_film": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"aucun livre (nominatif)"
+				"Le film n'était pas intéressant."
 			],
 			"de": [
-				"Kein Buch"
+				"Der Film war nicht interessant."
 			]
 		},
-		"83fb222ceb8053548301dafa99127646": {
+		"ex_lis_pas": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"aucun livre (accusatif)"
+				"Ne lis pas le livre."
 			],
 			"de": [
-				"Kein Buch"
+				"Nicht lies das Buch."
 			]
 		},
-		"e2e7babed97f5b3d95a94cf9c0b40d70": {
+		"ex_lu_objet": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je n'ai pas un seul ami"
+				"Il n'a pas lu le livre. (négation de l'objet)"
 			],
 			"de": [
-				"Ich habe keinen einzigen Freund"
+				"Er hat nicht das Buch gelesen."
 			]
 		},
-		"0c7b0cdf1b13590988a666aad537b146": {
+		"ex_lu_verbe": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il n'a jamais menti"
+				"Il n'a pas lu le livre. (négation du verbe)"
 			],
 			"de": [
-				"Er hat nie gelogen"
+				"Er hat das Buch nicht gelesen."
 			]
 		},
-		"001c50a197ec58fea8a97e086632cba8": {
+		"ex_livre": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Elle n'a pas d'amis"
+				"Je n'ai pas de livre."
 			],
 			"de": [
-				"Sie hat keine Freunde"
+				"Ich habe kein Buch."
 			]
 		},
-		"355dbcd1eaed5584b6c598808b78d28a": {
+		"ex_temps": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je ne suis pas fatigué"
+				"Tu n'as pas de temps."
 			],
 			"de": [
-				"Ich bin nicht müde"
+				"Du hast keine Zeit."
 			]
 		},
-		"36ba88a9dc66550f91a6127bfa500e2e": {
+		"ex_chien": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je n'ai pas d'argent"
+				"Il n'a pas de chien."
 			],
 			"de": [
-				"Ich habe kein Geld"
+				"Er hat keinen Hund."
 			]
 		},
-		"fb7130982f995eb68723d4c9ce98f66a": {
+		"ex_amis": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il n'y a rien"
+				"Elle n'a pas d'amis."
 			],
 			"de": [
-				"Es gibt nichts"
+				"Sie hat keine Freunde."
+			]
+		},
+		"ex_fatigue": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne suis pas fatigué."
+			],
+			"de": [
+				"Ich bin nicht müde."
+			]
+		},
+		"ex_argent": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je n'ai pas d'argent."
+			],
+			"de": [
+				"Ich habe kein Geld."
+			]
+		},
+		"ex_ami": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je n'ai pas un seul ami."
+			],
+			"de": [
+				"Ich habe keinen einzigen Freund."
+			]
+		},
+		"ex_menti": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il n'a jamais menti."
+			],
+			"de": [
+				"Niemals hat er nicht gelogen."
 			]
 		}
 	}

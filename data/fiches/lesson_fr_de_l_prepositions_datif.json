@@ -12,29 +12,7 @@
 	"lesson": "l_prepositions_datif",
 	"curriculum": "fr_de",
 	"elements": {
-		"71770d6472df5cba8ca86bf9d380ca58": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"avec mes amis"
-			],
-			"de": [
-				"mit meinen Freunden"
-			]
-		},
-		"93544d9564b4511da11ecf0d5c5919b2": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"chez le médecin"
-			],
-			"de": [
-				"beim Arzt"
-			]
-		},
-		"d0ac760ac6e65a858a56ff30a0c4dd09": {
+		"aus": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +23,7 @@
 				"aus"
 			]
 		},
-		"f5a6677c22c651bd86908678f04405da": {
+		"bei": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +34,7 @@
 				"bei"
 			]
 		},
-		"9df8ab3036bf5a36a36058550a85e372": {
+		"mit": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +45,7 @@
 				"mit"
 			]
 		},
-		"e94c54ac91655e98892c6401a4264811": {
+		"nach": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +56,7 @@
 				"nach"
 			]
 		},
-		"969e85b33c225246a85f3c0b1fc9e258": {
+		"seit": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +67,7 @@
 				"seit"
 			]
 		},
-		"8ceed438e69c5e708d3c7761dccb050d": {
+		"von": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +78,7 @@
 				"von"
 			]
 		},
-		"828134d8caa150dc91a51e6bdbe37f1a": {
+		"zu": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +89,7 @@
 				"zu"
 			]
 		},
-		"08301fa085225b81b5cc420467676e42": {
+		"ausser": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +100,7 @@
 				"außer"
 			]
 		},
-		"7501db0beb5855e2b8ea9bd74733a542": {
+		"gegenueber": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,70 +111,81 @@
 				"gegenüber"
 			]
 		},
-		"8171c4d96c3650cab2a653efee9b0c0f": {
+		"ex_kino": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Malgré le mauvais temps, nous sommes allés nous promener"
+				"Je vais au cinéma avec mon ami."
 			],
 			"de": [
-				"Trotz des schlechten Wetters gingen wir spazieren"
+				"Ich gehe mit meinem Freund ins Kino."
 			]
 		},
-		"6f2870b237145010a8258cbe60c618a2": {
+		"ex_wetter": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je vis à Berlin depuis un an"
+				"Malgré le mauvais temps, nous sommes allés nous promener."
 			],
 			"de": [
-				"Ich wohne seit einem Jahr in Berlin"
+				"Trotz des schlechten Wetters gingen wir spazieren."
 			]
 		},
-		"5cf6f5c2aa9b508d9a3574cd2d8ebe55": {
+		"ex_berlin": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il va chez sa copine"
+				"Je vis à Berlin depuis un an."
 			],
 			"de": [
-				"Er geht zu seiner Freundin"
+				"Ich wohne seit einem Jahr in Berlin."
 			]
 		},
-		"5c9603618efd5a8b94c68a5314ad4bff": {
+		"ex_freundin": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Nous parlons avec notre professeur"
+				"Il va chez sa copine."
 			],
 			"de": [
-				"Wir sprechen mit unserem Lehrer"
+				"Er geht zu seiner Freundin."
 			]
 		},
-		"38a496a7077450919e6a8551def87764": {
+		"ex_lehrer": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je suis chez mes parents depuis lundi"
+				"Nous parlons avec notre professeur."
 			],
 			"de": [
-				"Ich bin seit Montag bei meinen Eltern"
+				"Wir sprechen mit unserem Lehrer."
 			]
 		},
-		"b36072bce92c5ce8b6d9e4424d53aefb": {
+		"ex_eltern": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Le parc est en face de la gare"
+				"Je suis chez mes parents depuis lundi."
 			],
 			"de": [
-				"Der Park ist gegenüber dem Bahnhof"
+				"Ich bin seit Montag bei meinen Eltern."
+			]
+		},
+		"ex_bahnhof": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le parc est en face de la gare."
+			],
+			"de": [
+				"Der Park ist gegenüber dem Bahnhof."
 			]
 		}
 	}

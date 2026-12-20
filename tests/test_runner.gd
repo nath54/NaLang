@@ -69,11 +69,14 @@ func _ready() -> void:
 	_run("sheet builder module", _test_sheet_builder)
 	_run("course progress", _test_course_progress)
 	_run("mcq choice order", _test_mcq_choice_order)
+	_run("exercise keyboard flow", _test_exercise_keyboard_flow)
 	_run("cloze translation", _test_cloze_translation)
 	_run("course view state", _test_course_view_state)
+	_run("lesson quick quiz button", _test_lesson_quick_quiz_button)
 	_run("curriculum paths", _test_curriculum_paths)
 	_run("lesson sheets", _test_lesson_sheets)
 	_run("attempted lesson sheets", _test_attempted_lesson_sheets)
+	_run("lesson sheet validation", _test_lesson_sheet_validation)
 	_run("discussions", _test_discussions)
 	_run("quiz result display", _test_quiz_result)
 	_run("settings lib", _test_settings_lib)
@@ -85,6 +88,7 @@ func _ready() -> void:
 	_run("stats: history and states", _test_stats_history_and_states)
 	_run("stats: filters", _test_stats_filters)
 	_run("stats: aggregation", _test_stats_aggregation)
+	_run("stats: lesson and exercise stats", _test_lesson_stats)
 	_run("stats: page and templates", _test_stats_page_and_templates)
 
 	Tracking.flush()
@@ -642,6 +646,85 @@ func _test_mcq_choice_order() -> void:
 	node.free();
 
 
+func _test_lesson_quick_quiz_button() -> void:
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	var node: Control = COURSE_SCENE.instantiate();
+	add_child(node);
+	node.current_file = "res://data/cours/fr_de/Grammaire/Bases/Genres.txt";
+	node.update_display();
+	var quiz_button: Button = node.get_node("%Bt_QuizFiche") as Button;
+	_check(quiz_button != null, "lesson page has quick quiz button");
+	_check(quiz_button.visible, "quick quiz button visible for lesson with sheet");
+	_eq(quiz_button.text, tr("Quick quiz"), "quick quiz button label");
+	_check((node.get_node("%Bt_Entrainer") as Button).visible, "practice button still visible");
+	remove_child(node);
+	node.free();
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
+
+
+func _test_exercise_keyboard_flow() -> void:
+	var old_lesson: String = Global.exercise_lesson_id;
+	Global.exercise_lesson_id = "";
+	var node: Control = EXERCISE_SESSION_SCENE.instantiate();
+	add_child(node);
+	var next_button: Button = node.get_node("%Bt_Next") as Button;
+	_check(next_button.visible, "empty exercise session shows back button");
+	_check(_focus_is(next_button), "empty exercise session focuses back button");
+	var typing_exercise: Array[Dictionary] = [{
+		"type": "typing",
+		"prompt": "test",
+		"answer": ["answer"],
+		"id": "keyboard_e1",
+		"_subtopic_id": "s1",
+	}];
+	node.exercises = typing_exercise;
+	node.current_index = 0;
+	node._start_question();
+	_check(_focus_is(node.get_node("%Input")), "typing exercise focuses input");
+	var mcq_exercise: Array[Dictionary] = [{
+		"type": "mcq",
+		"prompt": "test",
+		"choices": ["A", "B"],
+		"answer": 0,
+		"id": "keyboard_e2",
+		"_subtopic_id": "s1",
+	}];
+	node.exercises = mcq_exercise;
+	node.current_index = 0;
+	node._start_question();
+	var choice_container: VBoxContainer = node.get_node("%Choices") as VBoxContainer;
+	_check(choice_container.get_child_count() == 2, "mcq exercise builds choices");
+	if choice_container.get_child_count() > 0:
+		_check(
+			_focus_is(choice_container.get_child(0)),
+			"mcq exercise focuses first choice"
+		);
+	var feedback_exercise: Array[Dictionary] = [{
+		"type": "typing",
+		"prompt": "test",
+		"answer": ["answer"],
+		"id": "keyboard_e3",
+		"_subtopic_id": "s1",
+	}];
+	node.exercises = feedback_exercise;
+	node.current_index = 0;
+	Global.exercise_lesson_id = "__test_exercise_keyboard";
+	node._start_question();
+	node._submit_answer(1.0);
+	_check(next_button.visible, "exercise feedback shows next button");
+	_check(_focus_is(next_button), "exercise feedback focuses next button");
+	node._finish_session();
+	_check(_focus_is(next_button), "exercise summary focuses next button");
+	CourseProgress.delete_lesson("__test_exercise_keyboard", Global.current_lang_src, Global.current_lang_dst);
+	remove_child(node);
+	node.free();
+	Global.exercise_lesson_id = old_lesson;
+
+
 func _test_cloze_translation() -> void:
 	var node: Control = EXERCISE_SESSION_SCENE.instantiate();
 	add_child(node);
@@ -808,6 +891,65 @@ func _test_curriculum_paths() -> void:
 
 func _capture_attempted_sheets(paths: Array[String]) -> void:
 	_captured_attempted_sheets.assign(paths);
+
+
+func _test_lesson_sheet_validation() -> void:
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	var old_selected: Array[String] = Global.quiz_selected_fiches.duplicate();
+	var old_sens: int = Global.quiz_sens;
+	var old_type: int = Global.quiz_type;
+	var old_tot: int = Global.quiz_tot_questions;
+	var old_repetitions: bool = Global.current_quiz_allow_repetitions;
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	Global.quiz_sens = Global.QUIZ_SENS_BOTH;
+	Global.quiz_type = Global.QUIZ_TYPE_CARTES;
+	Global.quiz_tot_questions = 10;
+	Global.current_quiz_allow_repetitions = true;
+	var previous_selected: Array[String] = ["res://data/fiches/lesson_fr_de_l_genres.json"];
+	Global.quiz_selected_fiches = previous_selected;
+	#
+	_check(
+		Lib.has_lesson_sheet_validation("l_cas", "fr", "de"),
+		"lesson with sheet supports validation"
+	);
+	_check(
+		not Lib.has_lesson_sheet_validation("__missing_lesson__", "fr", "de"),
+		"missing lesson has no sheet validation"
+	);
+	var course_path: String = "res://data/cours/fr_de/Grammaire/Bases/Cas_grammaticaux.txt";
+	_check(
+		Lib.prepare_lesson_sheet_validation("l_cas", course_path, "fr", "de"),
+		"prepare lesson sheet validation"
+	);
+	_check(Global.lesson_validation_active, "validation flag enabled");
+	_eq(Global.lesson_validation_lesson_id, "l_cas", "validation lesson id");
+	_eq(Global.lesson_validation_sheet_path, "res://data/fiches/lesson_fr_de_l_cas.json", "validation sheet path");
+	_eq(Global.quiz_selected_fiches.size(), 1, "validation uses only lesson sheet");
+	_eq(Global.quiz_selected_fiches[0], "res://data/fiches/lesson_fr_de_l_cas.json", "validation sheet selected");
+	_eq(Global.quiz_sens, Global.QUIZ_SENS_SRC_DST, "validation forces recall direction");
+	_eq(Global.quiz_type, Global.QUIZ_TYPE_INPUT, "validation forces typing");
+	_eq(Global.quiz_tot_questions, 28, "validation asks every table cell");
+	_check(not Global.current_quiz_allow_repetitions, "validation disables repetitions");
+	Lib.init_quiz_variables();
+	_eq(Global.quiz_all_elements.size(), 28, "validation loads all lesson sheet elements");
+	var restored_path: String = Lib.finish_lesson_sheet_validation();
+	_eq(restored_path, course_path, "validation returns course path");
+	_check(not Global.lesson_validation_active, "validation flag disabled after finish");
+	_eq(Global.quiz_selected_fiches, previous_selected, "previous quiz selection restored");
+	_eq(Global.quiz_sens, Global.QUIZ_SENS_BOTH, "previous quiz direction restored");
+	_eq(Global.quiz_type, Global.QUIZ_TYPE_CARTES, "previous quiz type restored");
+	_eq(Global.quiz_tot_questions, 10, "previous question count restored");
+	_check(Global.current_quiz_allow_repetitions, "previous repetitions setting restored");
+	#
+	Global.quiz_selected_fiches = old_selected;
+	Global.quiz_sens = old_sens;
+	Global.quiz_type = old_type;
+	Global.quiz_tot_questions = old_tot;
+	Global.current_quiz_allow_repetitions = old_repetitions;
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
 
 
 func _test_lesson_sheets() -> void:
@@ -2268,6 +2410,30 @@ func _test_stats_aggregation() -> void:
 	);
 
 
+func _test_lesson_stats() -> void:
+	var stats: Dictionary = Lib.build_lesson_stats("fr", "de");
+	_check(int(stats.get("lessons_total", 0)) > 0, "lesson stats total lessons");
+	_check(int(stats.get("exercises_total", 0)) > 0, "lesson stats total exercises");
+	_check(int(stats.get("sheets_total", 0)) > 0, "lesson stats total lesson sheets");
+	_check(stats.has("exercise_curve"), "lesson stats exercise curve");
+	_check(stats.has("lessons_mastered"), "lesson stats mastered lessons");
+	_check(stats.has("exercise_mastery"), "lesson stats exercise mastery");
+	#
+	var lesson: String = "__stats_lesson";
+	CourseProgress.delete_lesson(lesson, "xx", "yy");
+	CourseProgress.record_exercise(lesson, "s1", "e1", "xx", "yy", 1.0, 120);
+	var records: Array[Dictionary] = CourseProgress.load_history_records("xx", "yy");
+	var found: Dictionary = {};
+	for record in records:
+		if str(record.get("lesson", "")) == lesson:
+			found = record;
+			break;
+	_check(not found.is_empty(), "course history loader finds recorded exercise");
+	_approx(float(found.get("score", -1.0)), 1.0, "course history score");
+	_eq(int(found.get("ms", -1)), 120, "course history duration");
+	CourseProgress.delete_lesson(lesson, "xx", "yy");
+
+
 func _test_stats_page_and_templates() -> void:
 	var old_locale: String = Global.ui_locale;
 	var old_translation: String = TranslationServer.get_locale();
@@ -2388,6 +2554,15 @@ func _test_stats_page_and_templates() -> void:
 		(page.get_node("%OverviewGrid") as GridContainer).get_child_count(),
 		12,
 		"stats page overview card count"
+	);
+	_eq(
+		(page.get_node("%LessonsGrid") as GridContainer).get_child_count(),
+		8,
+		"stats page lesson card count"
+	);
+	_check(
+		page.get_node("%ExerciseCurve") is StatsCurve,
+		"stats page uses exercise curve template"
 	);
 	_check(
 		page.get_node("%StatsCurve") is StatsCurve,

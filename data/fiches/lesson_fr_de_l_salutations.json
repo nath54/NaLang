@@ -12,7 +12,7 @@
 	"lesson": "l_salutations",
 	"curriculum": "fr_de",
 	"elements": {
-		"8b297332abf6567ab7b55f6dd92edf5c": {
+		"guten_morgen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,18 +23,18 @@
 				"Guten Morgen"
 			]
 		},
-		"c00bad5dba7e599fa4ce5fbb73b7b432": {
+		"guten_tag": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Bonjour"
+				"Bonne journée"
 			],
 			"de": [
 				"Guten Tag"
 			]
 		},
-		"dac5b1630382570595475f36e12ca2b9": {
+		"guten_abend": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"Guten Abend"
 			]
 		},
-		"01f741595227572f9ae47d6e2d99ff56": {
+		"gute_nacht": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,18 +56,18 @@
 				"Gute Nacht"
 			]
 		},
-		"35359cdb28a552b58da95683b595f567": {
+		"hallo": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Salut"
+				"Salut / Bonjour (informel)"
 			],
 			"de": [
 				"Hallo"
 			]
 		},
-		"1da1f4e354a9551886e6d2bbdc0c1c8b": {
+		"tschuess": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +78,7 @@
 				"Tschüss"
 			]
 		},
-		"15eca74c7d5159de943cc27709ca6342": {
+		"auf_wiedersehen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,29 +89,18 @@
 				"Auf Wiedersehen"
 			]
 		},
-		"571f601a4d785b5b9afbe1a06b7a0f4f": {
+		"servus": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"À bientôt"
-			],
-			"de": [
-				"Bis bald"
-			]
-		},
-		"fce0173aeeb35bb5b25417d3287637ad": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Salut (Bavière et Autriche)"
+				"Salut / Au revoir (Bavière et Autriche)"
 			],
 			"de": [
 				"Servus"
 			]
 		},
-		"6f2821341d1e585989579bc74838bfb9": {
+		"gruess_gott": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +111,7 @@
 				"Grüß Gott"
 			]
 		},
-		"9e2da320515450ae85bce35cd56e3752": {
+		"moin": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +122,7 @@
 				"Moin"
 			]
 		},
-		"e719c5b9558f5247bd0536a97f9a27fe": {
+		"weihnachten": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +133,7 @@
 				"Frohe Weihnachten"
 			]
 		},
-		"7795726f2ec05c6480ca01a3cdd8ee7f": {
+		"neues_jahr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +144,7 @@
 				"Frohes Neues Jahr"
 			]
 		},
-		"b3dd35c30ef35c56914fa9ce93c3a492": {
+		"geburtstag": {
 			"importance": {
 				"default": 0.5
 			},
@@ -164,17 +153,6 @@
 			],
 			"de": [
 				"Alles Gute zum Geburtstag"
-			]
-		},
-		"17abd925f0ce5d28a04314e9c03dd35e": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"Merci"
-			],
-			"de": [
-				"Danke"
 			]
 		}
 	}

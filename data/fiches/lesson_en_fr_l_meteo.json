@@ -3,7 +3,7 @@
 	"id": "lesson_en_fr_l_meteo",
 	"name": {
 		"en": "Weather and Seasons",
-		"fr": "La météo et les saisons"
+		"fr": "Le temps et les saisons"
 	},
 	"langs": [
 		"en",
@@ -12,7 +12,7 @@
 	"lesson": "l_meteo",
 	"curriculum": "en_fr",
 	"elements": {
-		"9c5372491ecf5ecd9d1e532db209b362": {
+		"w_temps": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +23,7 @@
 				"le temps"
 			]
 		},
-		"bf72a1878304512887b446040bea26ef": {
+		"w_soleil": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +34,7 @@
 				"le soleil"
 			]
 		},
-		"ca62c7211a34554e99b37c345f2fad85": {
+		"w_pluie": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"la pluie"
 			]
 		},
-		"063faef06aa05c9696a9498677f887ba": {
+		"w_neige": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,7 @@
 				"la neige"
 			]
 		},
-		"e502da00adcd5adfa341bd4a7c6b65a1": {
+		"w_vent": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +67,7 @@
 				"le vent"
 			]
 		},
-		"4ebe5e7e4e0f55649184bb806e3a8968": {
+		"w_nuage": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +78,7 @@
 				"le nuage"
 			]
 		},
-		"965176b71a1f50bda4bf7e1c487253a5": {
+		"w_orage": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +89,7 @@
 				"l'orage"
 			]
 		},
-		"dc0975c52f9159cb88745fe1027c68f0": {
+		"w_tonnerre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +100,7 @@
 				"le tonnerre"
 			]
 		},
-		"b71c891f97585e9186b30b02aa7b173d": {
+		"w_eclair": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +111,7 @@
 				"l'éclair"
 			]
 		},
-		"224846a6606b5cac8dd8cfc3e57d8379": {
+		"w_brouillard": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +122,7 @@
 				"le brouillard"
 			]
 		},
-		"4724bbf122cd53cd9930831fa8f1f240": {
+		"t_temperature": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +133,7 @@
 				"la température"
 			]
 		},
-		"2a8995182a7856529034794e1ae1620e": {
+		"t_degre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +144,7 @@
 				"le degré"
 			]
 		},
-		"bd05868162a5521ea90a3190d256e06e": {
+		"t_chaud": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +155,7 @@
 				"chaud"
 			]
 		},
-		"e65c0e2f67d054fabb738d0a03df79ea": {
+		"t_froid": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +166,7 @@
 				"froid"
 			]
 		},
-		"b746501911d554dd929c9b26017296d6": {
+		"t_doux": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +177,7 @@
 				"doux"
 			]
 		},
-		"77d30635078d57999b76be83017bbe16": {
+		"t_frais": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,7 +188,7 @@
 				"frais"
 			]
 		},
-		"4422e67246b755d397e3851d682d0012": {
+		"t_humide": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +199,7 @@
 				"humide"
 			]
 		},
-		"d0c6068bf75a515f9e720ed6fd6f3f28": {
+		"t_sec": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,260 +210,117 @@
 				"sec"
 			]
 		},
-		"2c15559ae90b5f77b98fa2c4c90438e6": {
+		"p_beau": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The weather is nice"
+				"The weather is nice."
 			],
 			"fr": [
-				"Il fait beau"
+				"Il fait beau."
 			]
 		},
-		"94bf06a49ec25ea78be3ff1732a4fbed": {
+		"p_mauvais": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"The weather is bad"
+				"The weather is bad."
 			],
 			"fr": [
-				"Il fait mauvais"
+				"Il fait mauvais."
 			]
 		},
-		"b71137fe015d519e8f9f81f870384c9a": {
+		"p_chaud": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It is hot"
+				"It is hot."
 			],
 			"fr": [
-				"Il fait chaud"
+				"Il fait chaud."
 			]
 		},
-		"ce58ed55b7a15326884cfc22a7c741e2": {
+		"p_froid": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It is cold"
+				"It is cold."
 			],
 			"fr": [
-				"Il fait froid"
+				"Il fait froid."
 			]
 		},
-		"07bc81fe07fd501e8de539ac66ad564c": {
+		"p_pleut": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It is raining"
+				"It is raining."
 			],
 			"fr": [
-				"Il pleut"
+				"Il pleut."
 			]
 		},
-		"dcfca46bc52e5d2e84ec30aa06122f3a": {
+		"p_neige": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It is snowing"
+				"It is snowing."
 			],
 			"fr": [
-				"Il neige"
+				"Il neige."
 			]
 		},
-		"54cdbf73b42e5cdb900094c1cfeb5394": {
+		"p_vent": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It is windy"
+				"It is windy."
 			],
 			"fr": [
-				"Il y a du vent"
+				"Il y a du vent."
 			]
 		},
-		"1c47de577ac35a2bb4f96b953d697cfe": {
+		"p_soleil": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It is sunny"
+				"It is sunny."
 			],
 			"fr": [
-				"Il y a du soleil"
+				"Il y a du soleil."
 			]
 		},
-		"b7b69acddb455fbba69a99fa6c3eda03": {
+		"p_nuageux": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It is cloudy"
+				"It is cloudy."
 			],
 			"fr": [
-				"Il est nuageux"
+				"Il est nuageux."
 			]
 		},
-		"7b2f23d02c065a088c0d207b195f7298": {
+		"p_20degres": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"spring"
+				"It is twenty degrees."
 			],
 			"fr": [
-				"le printemps"
+				"Il fait vingt degrés."
 			]
 		},
-		"ffe27af880195d71b36303141d509e29": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"summer"
-			],
-			"fr": [
-				"l'été"
-			]
-		},
-		"77a3239367c45d3a829be573c36efb6e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"autumn"
-			],
-			"fr": [
-				"l'automne"
-			]
-		},
-		"e06d21b2cf5559cba3b6f06dd32682c7": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"winter"
-			],
-			"fr": [
-				"l'hiver"
-			]
-		},
-		"e389a47c2c32565d9fa33d289e9d64c4": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"season"
-			],
-			"fr": [
-				"la saison"
-			]
-		},
-		"4dca48a51f4257f18da7e2a24747d855": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"forecast"
-			],
-			"fr": [
-				"la prévision"
-			]
-		},
-		"2a2c9bf8d8f8575eb713d9a70cd5aba5": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"weather report"
-			],
-			"fr": [
-				"le bulletin météo"
-			]
-		},
-		"0d6c779368345932a326aafbac855dc9": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"umbrella"
-			],
-			"fr": [
-				"le parapluie"
-			]
-		},
-		"bdfa5c3fbd6653faa3d902c044f90659": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"raincoat"
-			],
-			"fr": [
-				"l'imperméable"
-			]
-		},
-		"2fb0d94c234a506bbb8441f6e58e0b89": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"sunglasses"
-			],
-			"fr": [
-				"les lunettes de soleil"
-			]
-		},
-		"ea376937ebfd5d99b4c74cbdaa01b4e1": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"sunscreen"
-			],
-			"fr": [
-				"la crème solaire"
-			]
-		},
-		"6012b1e312fb5cd390dd4908781d55bd": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"beach"
-			],
-			"fr": [
-				"la plage"
-			]
-		},
-		"9787b5a8c25550fcb36ce7d6e13b1160": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"mountain"
-			],
-			"fr": [
-				"la montagne"
-			]
-		},
-		"cecc03be894d542b8e9a65d0ab7355ac": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"picnic"
-			],
-			"fr": [
-				"le pique-nique"
-			]
-		},
-		"3b0faa3b2be35db1b96dafdacaeb024b": {
+		"p_quel": {
 			"importance": {
 				"default": 0.5
 			},
@@ -474,92 +331,202 @@
 				"Quel temps fait-il ?"
 			]
 		},
-		"5647d0396fe252b08d5153e74c943775": {
+		"s_printemps": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It is twenty degrees"
+				"spring"
 			],
 			"fr": [
-				"Il fait vingt degrés"
+				"le printemps"
 			]
 		},
-		"91339500c63e571facfcfe20299dfb08": {
+		"s_ete": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Tomorrow, there will be sun"
+				"summer"
 			],
 			"fr": [
-				"Demain, il y aura du soleil"
+				"l'été"
 			]
 		},
-		"835c55cd03635352a7859c8139c6651f": {
+		"s_automne": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"This weekend, it is going to rain"
+				"autumn"
 			],
 			"fr": [
-				"Ce week-end, il va pleuvoir"
+				"l'automne"
 			]
 		},
-		"f616d964713f5892a0173eca5e5f2d80": {
+		"s_hiver": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Take an umbrella, it is raining"
+				"winter"
 			],
 			"fr": [
-				"Prends un parapluie, il pleut"
+				"l'hiver"
 			]
 		},
-		"b68cd5f4543e5a0d8f5f672fe045af96": {
+		"s_saison": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"In winter, it is cold"
+				"season"
 			],
 			"fr": [
-				"En hiver, il fait froid"
+				"la saison"
 			]
 		},
-		"aab02c417c385f07b85ff90e10575839": {
+		"ex_hiver": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"In summer, it is hot"
+				"In winter, it is cold."
 			],
 			"fr": [
-				"En été, il fait chaud"
+				"En hiver, il fait froid."
 			]
 		},
-		"c0e8cc87d0dd5ee9a78b24b5d3c0eca3": {
+		"ex_ete": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"In spring, it often rains"
+				"In summer, it is hot."
 			],
 			"fr": [
-				"Au printemps, il pleut souvent"
+				"En été, il fait chaud."
 			]
 		},
-		"90d64c81139a56008dab646d41e54e60": {
+		"ex_printemps": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"In autumn, it is windy"
+				"In spring, it often rains."
 			],
 			"fr": [
-				"En automne, il y a du vent"
+				"Au printemps, il pleut souvent."
+			]
+		},
+		"ex_automne": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"In autumn, it is windy."
+			],
+			"fr": [
+				"En automne, il y a du vent."
+			]
+		},
+		"f_prevision": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"forecast"
+			],
+			"fr": [
+				"la prévision"
+			]
+		},
+		"f_bulletin": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"weather report"
+			],
+			"fr": [
+				"le bulletin météo"
+			]
+		},
+		"f_parapluie": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"umbrella"
+			],
+			"fr": [
+				"le parapluie"
+			]
+		},
+		"f_impermeable": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"raincoat"
+			],
+			"fr": [
+				"l'imperméable"
+			]
+		},
+		"f_lunettes": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"sunglasses"
+			],
+			"fr": [
+				"les lunettes de soleil"
+			]
+		},
+		"f_creme": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"sunscreen"
+			],
+			"fr": [
+				"la crème solaire"
+			]
+		},
+		"ex_demain": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Tomorrow, there will be sun."
+			],
+			"fr": [
+				"Demain, il y aura du soleil."
+			]
+		},
+		"ex_weekend": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"This weekend, it is going to rain."
+			],
+			"fr": [
+				"Ce week-end, il va pleuvoir."
+			]
+		},
+		"ex_parapluie": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Take an umbrella, it is raining."
+			],
+			"fr": [
+				"Prends un parapluie, il pleut."
 			]
 		}
 	}

@@ -12,205 +12,150 @@
 	"lesson": "l_ordre_pronoms",
 	"curriculum": "en_fr",
 	"elements": {
-		"c7b14d6fb6305a99a1def9f8a1290be5": {
+		"order_1_2": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"him / her (indirect)"
+				"1st / 2nd person pronouns"
 			],
 			"fr": [
-				"lui"
+				"me, te, se, nous, vous"
 			]
 		},
-		"88ae2323aff254a4be9a79d4d55f604e": {
+		"order_dir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"them (indirect)"
+				"3rd person direct pronouns"
 			],
 			"fr": [
-				"leur"
+				"le, la, les"
 			]
 		},
-		"6a18c7a1d02954af85a022037180a0fb": {
+		"order_indir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"me"
+				"3rd person indirect pronouns"
 			],
 			"fr": [
-				"me"
+				"lui, leur"
 			]
 		},
-		"0e54350c40e15c4190d5e44ed9111aae": {
+		"order_place": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you (informal)"
+				"place / quantity pronouns"
 			],
 			"fr": [
-				"te"
+				"y, en"
 			]
 		},
-		"4b38d48a2a8c51a2803026d22caebe4d": {
+		"ex_donne": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"us"
+				"He gives it to me."
 			],
 			"fr": [
-				"nous"
+				"Il me le donne."
 			]
 		},
-		"a0751ec64bea54e4a1faea9319f93be3": {
+		"ex_envoie": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"you (formal/plural)"
+				"She sends it to him."
 			],
 			"fr": [
-				"vous"
+				"Elle le lui envoie."
 			]
 		},
-		"c2ff4288ceac505db9340a0883a4a0b9": {
+		"ex_parlons": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"it (masculine)"
+				"We talk to him about it."
 			],
 			"fr": [
-				"le"
+				"Nous lui en parlons."
 			]
 		},
-		"5ecab55d9b565d9d95a71ec01ea185ed": {
+		"ex_donne_te": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"it (feminine)"
+				"I give them to you."
 			],
 			"fr": [
-				"la"
+				"Je te les donne."
 			]
 		},
-		"d4e9f01f816b51abb1b2aa0273db0a78": {
+		"y_en_a": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"them (direct)"
+				"There is some."
 			],
 			"fr": [
-				"les"
+				"Il y en a."
 			]
 		},
-		"07b0db8f5a325ee4b5890174b7292ae0": {
+		"y_en_mettre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He gives it to me"
+				"I am going to put some there."
 			],
 			"fr": [
-				"Il me le donne"
+				"Je vais y en mettre."
 			]
 		},
-		"4e68dde9cb035d159e6b1d08956793bd": {
+		"imp_livre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She sends it to him"
+				"Give me the book."
 			],
 			"fr": [
-				"Elle le lui envoie"
+				"Donne-moi le livre."
 			]
 		},
-		"a5cfba41b8dd53d783fe5876f363d54f": {
+		"imp_donne_le_moi": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"We talk to him about it"
+				"Give it to me."
 			],
 			"fr": [
-				"Nous lui en parlons"
+				"Donne-le-moi."
 			]
 		},
-		"36d51026584b5e50b666ff0f9a3efb54": {
+		"imp_parle_lui_en": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I give them to you"
+				"Talk to him about it."
 			],
 			"fr": [
-				"Je te les donne"
+				"Parle-lui-en."
 			]
 		},
-		"7f62185304bc5695bc41e3bfe9528488": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"He explains it to us"
-			],
-			"fr": [
-				"Il nous l'explique"
-			]
-		},
-		"eb2c92dc25e35162a4ff7a47dd165de6": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Give me the book"
-			],
-			"fr": [
-				"Donne-moi le livre"
-			]
-		},
-		"a95d85caab0c5f6e9f8d6b5eaabc077d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Give it to me"
-			],
-			"fr": [
-				"Donne-le-moi"
-			]
-		},
-		"697e6be0200b5e20b32f7924b9a28e06": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Give them to him"
-			],
-			"fr": [
-				"Donne-les-lui"
-			]
-		},
-		"af87ae517adc5ef19018247f5b71e8a9": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Talk to him about it"
-			],
-			"fr": [
-				"Parle-lui-en"
-			]
-		},
-		"ac07599095505a06bfe3b83d0024d17c": {
+		"imp_vas_y": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,40 +166,62 @@
 				"Vas-y !"
 			]
 		},
-		"7aeabbcc37415fd1895f0cee95241411": {
+		"imp_donnes_en": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Give me some!"
+				"Give some!"
 			],
 			"fr": [
 				"Donnes-en !"
 			]
 		},
-		"7cb6878198ba57a19a3fbb0af2baf3fa": {
+		"imp_donne_les_lui": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Don't give it to me"
+				"Give them to him."
 			],
 			"fr": [
-				"Ne me le donne pas"
+				"Donne-les-lui."
 			]
 		},
-		"dd4ad0378bb45c908e3ecf6b151d1bf9": {
+		"imp_envoie_le_moi": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Don't talk to him about it"
+				"Send it to me."
 			],
 			"fr": [
-				"Ne lui en parle pas"
+				"Envoie-le-moi."
 			]
 		},
-		"ada1b581150157e5859952fdb654aa4e": {
+		"neg_donne": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Don't give it to me."
+			],
+			"fr": [
+				"Ne me le donne pas."
+			]
+		},
+		"neg_parle": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Don't talk to him about it."
+			],
+			"fr": [
+				"Ne lui en parle pas."
+			]
+		},
+		"neg_vas_y": {
 			"importance": {
 				"default": 0.5
 			},
@@ -265,246 +232,70 @@
 				"N'y va pas !"
 			]
 		},
-		"2021e34d951f5887a0eee6def9be708e": {
+		"neg_donnes_en": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have already sent it to him"
+				"Don't give any!"
 			],
 			"fr": [
-				"Je le lui ai déjà envoyé"
+				"N'en donne pas !"
 			]
 		},
-		"4c460296f30c5b359a4279ab8dc59bdf": {
+		"pc_envoye": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am sending it to him"
+				"I have already sent it to him."
 			],
 			"fr": [
-				"Je le lui envoie"
+				"Je le lui ai déjà envoyé."
 			]
 		},
-		"260e7616bf2f5c5d9ead865d7b878688": {
+		"pc_donne_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I sent it to him"
+				"He gave it to us."
 			],
 			"fr": [
-				"Je le lui ai envoyé"
+				"Il nous l'a donné."
 			]
 		},
-		"b6223b7687d854b68eec402cac0894e8": {
+		"pc_donne_leur": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He gave it to us"
+				"She gave them to them."
 			],
 			"fr": [
-				"Il nous l'a donné"
+				"Elle les leur a donnés."
 			]
 		},
-		"232e587141a5577793ebb642ec8838df": {
+		"inf_donner": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She gave them to them"
+				"I am going to give it to him."
 			],
 			"fr": [
-				"Elle les leur a donnés"
+				"Je vais le lui donner."
 			]
 		},
-		"1344563da31055edbb79ffd3ce59516c": {
+		"inf_viens_donner": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I am giving it to you"
+				"I have just given it to him."
 			],
 			"fr": [
-				"Je te le donne"
-			]
-		},
-		"c5ba4342a7ea5265947d2a4fb6241db7": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am giving them to you"
-			],
-			"fr": [
-				"Je te les donne"
-			]
-		},
-		"87edc51efe745d7597d56af56fcc635f": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am talking to her about it"
-			],
-			"fr": [
-				"Je lui en parle"
-			]
-		},
-		"ed0c51fde51750e2a0b08aaf2a68e31d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am talking to them about it"
-			],
-			"fr": [
-				"Je leur en parle"
-			]
-		},
-		"f333597e5cd85f50a1691c25b3244b05": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am not talking to him about it"
-			],
-			"fr": [
-				"Je ne lui en parle pas"
-			]
-		},
-		"bd640ae314375b4a899e7ad215e2f22b": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am not giving it to you"
-			],
-			"fr": [
-				"Je ne te le donne pas"
-			]
-		},
-		"c80180290cc5570791c2bbbd3760eebe": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am going to give it to him"
-			],
-			"fr": [
-				"Je vais le lui donner"
-			]
-		},
-		"12230ce7eb3555d19d221b3376c546a6": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I have just given it to him"
-			],
-			"fr": [
-				"Je viens de le lui donner"
-			]
-		},
-		"41b4290f361452769e1b79856c5dbd06": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Send it to me"
-			],
-			"fr": [
-				"Envoie-le-moi"
-			]
-		},
-		"0260ef30aef35e38982c5982ada0fb5f": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Send them to us"
-			],
-			"fr": [
-				"Envoie-les-nous"
-			]
-		},
-		"1dc495b49862517187922b1217e9f6f3": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Tell him the truth"
-			],
-			"fr": [
-				"Dis-lui la vérité"
-			]
-		},
-		"42adb52151bc596490739921399ba985": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Tell it to him"
-			],
-			"fr": [
-				"Dis-le-lui"
-			]
-		},
-		"83435169a86b58da90b0968739bd5461": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Don't tell it to him"
-			],
-			"fr": [
-				"Ne le lui dis pas"
-			]
-		},
-		"74e388b27a225d99acdc0dfd3707ed6c": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Let's go!"
-			],
-			"fr": [
-				"Allons-y !"
-			]
-		},
-		"e55dbb1f1a2f545f9c87ec0a3fdd5ab8": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Let's not go!"
-			],
-			"fr": [
-				"N'y allons pas !"
-			]
-		},
-		"05bce2957acd56dcaf899d5443119244": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am thinking about it"
-			],
-			"fr": [
-				"J'y pense"
-			]
-		},
-		"40c720c5b11759c99c23122b9895672d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am talking about it"
-			],
-			"fr": [
-				"J'en parle"
+				"Je viens de le lui donner."
 			]
 		}
 	}

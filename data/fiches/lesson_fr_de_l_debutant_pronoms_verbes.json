@@ -12,7 +12,7 @@
 	"lesson": "l_debutant_pronoms_verbes",
 	"curriculum": "fr_de",
 	"elements": {
-		"97e02bf40dc75bf285190acd72763bd7": {
+		"pr_je": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +23,7 @@
 				"ich"
 			]
 		},
-		"b3af0dabe8dc58d79047e61dc2ac0c7b": {
+		"pr_tu": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +34,7 @@
 				"du"
 			]
 		},
-		"ec5bfcd8bbb359f3900abb622009afb9": {
+		"pr_il": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"er"
 			]
 		},
-		"d7cc2af1dfe6596ab5926d8ae7ac2f6e": {
+		"pr_elle": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,7 @@
 				"sie"
 			]
 		},
-		"24eb00c97b07596080f1533a800ed051": {
+		"pr_es": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +67,7 @@
 				"es"
 			]
 		},
-		"bc9daad9bea9533aaa60380b5a25cd74": {
+		"pr_nous": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +78,7 @@
 				"wir"
 			]
 		},
-		"9e820a6847b05646860a234f19091b55": {
+		"pr_ihr": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,7 +89,7 @@
 				"ihr"
 			]
 		},
-		"792470a8f69a512d9dd2fbf23b0b4423": {
+		"pr_ils_elles": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +100,7 @@
 				"sie"
 			]
 		},
-		"4057c879548d50398c19496690dadb1d": {
+		"pr_sie_formel": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +111,7 @@
 				"Sie"
 			]
 		},
-		"e1730c9813845aecbef78da8bbc77537": {
+		"v_sein": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +122,7 @@
 				"sein"
 			]
 		},
-		"8247b80aa8cf540b9960718164f9e41f": {
+		"v_haben": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +133,7 @@
 				"haben"
 			]
 		},
-		"0da385512833509397a2857e78ee26e0": {
+		"v_wohnen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +144,7 @@
 				"wohnen"
 			]
 		},
-		"69526fe255d2584fbb4143be5cc38d03": {
+		"v_kommen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +155,7 @@
 				"kommen"
 			]
 		},
-		"dabe4016070c53f394f9a3834ce736ac": {
+		"v_lernen": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,70 +166,191 @@
 				"lernen"
 			]
 		},
-		"21e03dce896a54b2987ee1dd2af9fe4b": {
+		"v_machen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Je suis élève"
+				"faire"
 			],
 			"de": [
-				"Ich bin Schüler"
+				"machen"
 			]
 		},
-		"6cf186f7cacb55b48cd49b3bee540424": {
+		"v_gehen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Tu es gentil"
+				"aller"
 			],
 			"de": [
-				"Du bist nett"
+				"gehen"
 			]
 		},
-		"2e59c0958d6d54b7ad246b533cd46142": {
+		"v_sprechen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Nous sommes de France"
+				"parler"
 			],
 			"de": [
-				"Wir sind aus Frankreich"
+				"sprechen"
 			]
 		},
-		"b4e00e7531e5592086cc8880af27e877": {
+		"sein_ich": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"J'ai un livre"
+				"je suis"
 			],
 			"de": [
-				"Ich habe ein Buch"
+				"ich bin"
 			]
 		},
-		"7c9712c7fb335a36888e92f86158f595": {
+		"sein_du": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"J'apprends l'allemand"
+				"tu es"
 			],
 			"de": [
-				"Ich lerne Deutsch"
+				"du bist"
 			]
 		},
-		"eb03d6b11a6f59b8a7fec89ad3b87eeb": {
+		"sein_er": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"J'habite à Berlin"
+				"il / elle / on est"
 			],
 			"de": [
-				"Ich wohne in Berlin"
+				"er / sie / es ist"
+			]
+		},
+		"sein_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous sommes"
+			],
+			"de": [
+				"wir sind"
+			]
+		},
+		"sein_ihr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous êtes (pluriel informel)"
+			],
+			"de": [
+				"ihr seid"
+			]
+		},
+		"sein_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles sont"
+			],
+			"de": [
+				"sie sind"
+			]
+		},
+		"sein_Sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous êtes (formel)"
+			],
+			"de": [
+				"Sie sind"
+			]
+		},
+		"haben_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai"
+			],
+			"de": [
+				"ich habe"
+			]
+		},
+		"haben_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu as"
+			],
+			"de": [
+				"du hast"
+			]
+		},
+		"haben_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle / on a"
+			],
+			"de": [
+				"er / sie / es hat"
+			]
+		},
+		"haben_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous avons"
+			],
+			"de": [
+				"wir haben"
+			]
+		},
+		"haben_ihr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous avez (pluriel informel)"
+			],
+			"de": [
+				"ihr habt"
+			]
+		},
+		"haben_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles ont"
+			],
+			"de": [
+				"sie haben"
+			]
+		},
+		"haben_Sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous avez (formel)"
+			],
+			"de": [
+				"Sie haben"
 			]
 		}
 	}

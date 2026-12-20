@@ -12,95 +12,106 @@
 	"lesson": "l_nombres_dates_heures",
 	"curriculum": "en_fr",
 	"elements": {
-		"99c545b7973057ba87c5b63afe57f761": {
+		"num_100": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"one thousand"
+				"100"
 			],
 			"fr": [
-				"mille"
+				"cent"
 			]
 		},
-		"5a4443f5fde355529a1c684dd47a3d50": {
+		"num_200": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"two thousand"
-			],
-			"fr": [
-				"deux mille"
-			]
-		},
-		"799ac54400f552c59261f16e311a5e8f": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"one million"
-			],
-			"fr": [
-				"un million"
-			]
-		},
-		"39ffdcc617cf587f8433ea71a7fdb5b4": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"two million"
-			],
-			"fr": [
-				"deux millions"
-			]
-		},
-		"cb103fb03ba454b093e50fb0d872e436": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"one billion"
-			],
-			"fr": [
-				"un milliard"
-			]
-		},
-		"c563990e017056a098ebdd928297a89a": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"two hundred"
+				"200"
 			],
 			"fr": [
 				"deux cents"
 			]
 		},
-		"71ae61f3b4bd54c6b5c140214a330220": {
+		"num_201": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"two hundred one"
+				"201"
 			],
 			"fr": [
 				"deux cent un"
 			]
 		},
-		"cb0a3f4c80725377896528e2be721210": {
+		"num_1000": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"first"
+				"1,000"
 			],
 			"fr": [
-				"premier"
+				"mille"
 			]
 		},
-		"4879917261e35d80b3413e292b06aac7": {
+		"num_2000": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"2,000"
+			],
+			"fr": [
+				"deux mille"
+			]
+		},
+		"num_million": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"1,000,000"
+			],
+			"fr": [
+				"un million"
+			]
+		},
+		"num_millions": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"2,000,000"
+			],
+			"fr": [
+				"deux millions"
+			]
+		},
+		"num_milliard": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"1,000,000,000"
+			],
+			"fr": [
+				"un milliard"
+			]
+		},
+		"ord_1": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"first (masculine / feminine)"
+			],
+			"fr": [
+				"premier / première"
+			]
+		},
+		"ord_2": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,7 +122,7 @@
 				"deuxième"
 			]
 		},
-		"832260bcb1b15fbca6a0bf83d0faf552": {
+		"ord_3": {
 			"importance": {
 				"default": 0.5
 			},
@@ -122,7 +133,7 @@
 				"troisième"
 			]
 		},
-		"0788127fc827503b8e047c93490a0a49": {
+		"ord_4": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +144,7 @@
 				"quatrième"
 			]
 		},
-		"9cb8ef3f84385e2aae4b026ad923505c": {
+		"ord_5": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +155,40 @@
 				"cinquième"
 			]
 		},
-		"43e29b047ae2564caa2252b5943d55d0": {
+		"ord_6": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"sixth"
+			],
+			"fr": [
+				"sixième"
+			]
+		},
+		"ord_7": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"seventh"
+			],
+			"fr": [
+				"septième"
+			]
+		},
+		"ord_8": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"eighth"
+			],
+			"fr": [
+				"huitième"
+			]
+		},
+		"ord_9": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +199,7 @@
 				"neuvième"
 			]
 		},
-		"39bfa6319d59547e95b728f7539bc7d8": {
+		"ord_10": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +210,7 @@
 				"dixième"
 			]
 		},
-		"ad9608a8c814520fb042d2d2412d08e4": {
+		"day_1": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +221,7 @@
 				"lundi"
 			]
 		},
-		"af33de81b3a656f39fa5490e95439518": {
+		"day_2": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,7 +232,7 @@
 				"mardi"
 			]
 		},
-		"82872f0e6c0e5410957bf68fe02e4504": {
+		"day_3": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +243,7 @@
 				"mercredi"
 			]
 		},
-		"2453d254b7f652188deec949e12899f5": {
+		"day_4": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,7 +254,7 @@
 				"jeudi"
 			]
 		},
-		"1f36cddb16975ffca78a7bcb94e69d72": {
+		"day_5": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,7 +265,7 @@
 				"vendredi"
 			]
 		},
-		"9c20aa6e6e9354d1ad32c5c1fb2f3de5": {
+		"day_6": {
 			"importance": {
 				"default": 0.5
 			},
@@ -232,7 +276,7 @@
 				"samedi"
 			]
 		},
-		"4c876cbb86fd5abcb759a4643f0499c5": {
+		"day_7": {
 			"importance": {
 				"default": 0.5
 			},
@@ -243,7 +287,7 @@
 				"dimanche"
 			]
 		},
-		"1088a4ea802d5de0bec4aad4f01dab82": {
+		"month_1": {
 			"importance": {
 				"default": 0.5
 			},
@@ -254,7 +298,7 @@
 				"janvier"
 			]
 		},
-		"7c3b83006de95635bfb5287c6ed0d9d0": {
+		"month_2": {
 			"importance": {
 				"default": 0.5
 			},
@@ -265,7 +309,7 @@
 				"février"
 			]
 		},
-		"18bc746243155ed9a6eb0767ffd31df5": {
+		"month_3": {
 			"importance": {
 				"default": 0.5
 			},
@@ -276,7 +320,7 @@
 				"mars"
 			]
 		},
-		"ca2134e0cac45d6a82b4ca0141b40f62": {
+		"month_4": {
 			"importance": {
 				"default": 0.5
 			},
@@ -287,7 +331,7 @@
 				"avril"
 			]
 		},
-		"6491a85403615174b31151cae057c8e7": {
+		"month_5": {
 			"importance": {
 				"default": 0.5
 			},
@@ -298,7 +342,7 @@
 				"mai"
 			]
 		},
-		"40dd621f1ff55f00bc31017971f64c9a": {
+		"month_6": {
 			"importance": {
 				"default": 0.5
 			},
@@ -309,7 +353,7 @@
 				"juin"
 			]
 		},
-		"eb158632474b5e80ae6fb1cdac9cc0ae": {
+		"month_7": {
 			"importance": {
 				"default": 0.5
 			},
@@ -320,7 +364,7 @@
 				"juillet"
 			]
 		},
-		"da7289708f885040bf90d397b2110c33": {
+		"month_8": {
 			"importance": {
 				"default": 0.5
 			},
@@ -331,7 +375,7 @@
 				"août"
 			]
 		},
-		"89808ef384765b74b5538f2a68cdcccd": {
+		"month_9": {
 			"importance": {
 				"default": 0.5
 			},
@@ -342,7 +386,7 @@
 				"septembre"
 			]
 		},
-		"d8ce36691c335b5d84f6610390c9b448": {
+		"month_10": {
 			"importance": {
 				"default": 0.5
 			},
@@ -353,7 +397,7 @@
 				"octobre"
 			]
 		},
-		"f9f2be6e6a875604b88b4b9f87005136": {
+		"month_11": {
 			"importance": {
 				"default": 0.5
 			},
@@ -364,7 +408,7 @@
 				"novembre"
 			]
 		},
-		"b111e1058ee354078af829cbe1f20bb0": {
+		"month_12": {
 			"importance": {
 				"default": 0.5
 			},
@@ -375,7 +419,7 @@
 				"décembre"
 			]
 		},
-		"bff1d795b465596385afef14f8054ade": {
+		"date_jan1": {
 			"importance": {
 				"default": 0.5
 			},
@@ -386,18 +430,73 @@
 				"le premier janvier"
 			]
 		},
-		"38ad828708d15ddd9d6a5a508029ece2": {
+		"date_feb2": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"May 5th"
+				"February 2nd"
 			],
 			"fr": [
-				"le cinq mai"
+				"le deux février"
 			]
 		},
-		"66ed166bf9f8543ba79068502d950c82": {
+		"date_mar3": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"March 3rd"
+			],
+			"fr": [
+				"le trois mars"
+			]
+		},
+		"date_jul14": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"July 14th"
+			],
+			"fr": [
+				"le quatorze juillet"
+			]
+		},
+		"date_q": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"What is the date today?"
+			],
+			"fr": [
+				"Quelle est la date aujourd'hui ?"
+			]
+		},
+		"date_may5": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is May 5th."
+			],
+			"fr": [
+				"Nous sommes le cinq mai."
+			]
+		},
+		"date_bday": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"My birthday is October 10th."
+			],
+			"fr": [
+				"Mon anniversaire est le dix octobre."
+			]
+		},
+		"time_q": {
 			"importance": {
 				"default": 0.5
 			},
@@ -408,62 +507,139 @@
 				"Quelle heure est-il ?"
 			]
 		},
-		"34aa5bf5252456aa92436059fd160729": {
+		"time_1": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It is noon"
+				"It is one o'clock."
 			],
 			"fr": [
-				"Il est midi"
+				"Il est une heure."
 			]
 		},
-		"43b7a9fe5f4f5fcdaf94332856bc3a9d": {
+		"time_2": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"It is midnight"
+				"It is two o'clock."
 			],
 			"fr": [
-				"Il est minuit"
+				"Il est deux heures."
 			]
 		},
-		"73fcc3d2957b53fc9d1d6e273b1f7858": {
+		"time_315": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"a quarter past three"
+				"It is a quarter past three."
 			],
 			"fr": [
-				"trois heures et quart"
+				"Il est trois heures et quart."
 			]
 		},
-		"2aca8aeb87a751bdb69f64b10c4f448e": {
+		"time_430": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"half past four"
+				"It is half past four."
 			],
 			"fr": [
-				"quatre heures et demie"
+				"Il est quatre heures et demie."
 			]
 		},
-		"6c4eec2cd08c54b881e414352de8a56a": {
+		"time_445": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"a quarter to five"
+				"It is a quarter to five."
 			],
 			"fr": [
-				"cinq heures moins le quart"
+				"Il est cinq heures moins le quart."
 			]
 		},
-		"2c0148cfd8b85dd9a31c4f59457d27f4": {
+		"time_noon": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is noon."
+			],
+			"fr": [
+				"Il est midi."
+			]
+		},
+		"time_midnight": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is midnight."
+			],
+			"fr": [
+				"Il est minuit."
+			]
+		},
+		"clock_1430": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"2:30 p.m. (24-hour clock)"
+			],
+			"fr": [
+				"14 h 30"
+			]
+		},
+		"clock_2045": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"8:45 p.m. (24-hour clock)"
+			],
+			"fr": [
+				"20 h 45"
+			]
+		},
+		"expr_matin": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"in the morning"
+			],
+			"fr": [
+				"du matin"
+			]
+		},
+		"expr_apresmidi": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"in the afternoon"
+			],
+			"fr": [
+				"de l'après-midi"
+			]
+		},
+		"expr_soir": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"in the evening"
+			],
+			"fr": [
+				"du soir"
+			]
+		},
+		"expr_3h": {
 			"importance": {
 				"default": 0.5
 			},
@@ -474,7 +650,7 @@
 				"à trois heures"
 			]
 		},
-		"1f326e7365a5533b81cf85ea7b510ee1": {
+		"expr_dans2h": {
 			"importance": {
 				"default": 0.5
 			},
@@ -485,7 +661,7 @@
 				"dans deux heures"
 			]
 		},
-		"949d79341b765c66b34aab5cac742022": {
+		"expr_il_y_a2h": {
 			"importance": {
 				"default": 0.5
 			},

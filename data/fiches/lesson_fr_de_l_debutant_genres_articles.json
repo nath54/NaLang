@@ -12,40 +12,117 @@
 	"lesson": "l_debutant_genres_articles",
 	"curriculum": "fr_de",
 	"elements": {
-		"c1bed00e2a335393b6b2f3210d1c465c": {
+		"art_def_m": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"un livre"
+				"article défini masculin"
 			],
 			"de": [
-				"ein Buch"
+				"der"
 			]
 		},
-		"47994065e5125afa8b925026f79f4219": {
+		"art_def_f": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"le chien"
+				"article défini féminin"
 			],
 			"de": [
-				"der Hund"
+				"die"
 			]
 		},
-		"8a1489bff18e5b1091188ceb5898ec77": {
+		"art_def_n": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"l'école"
+				"article défini neutre"
 			],
 			"de": [
-				"die Schule"
+				"das"
 			]
 		},
-		"a5e50fa7700c51a3a599cfe42ecd295b": {
+		"art_def_pl": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini pluriel"
+			],
+			"de": [
+				"die"
+			]
+		},
+		"art_indef_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini masculin"
+			],
+			"de": [
+				"ein"
+			]
+		},
+		"art_indef_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini féminin"
+			],
+			"de": [
+				"eine"
+			]
+		},
+		"art_indef_n": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini neutre"
+			],
+			"de": [
+				"ein"
+			]
+		},
+		"neg_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aucun (masculin)"
+			],
+			"de": [
+				"kein"
+			]
+		},
+		"neg_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aucune (féminin)"
+			],
+			"de": [
+				"keine"
+			]
+		},
+		"neg_n": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aucun / aucune (neutre)"
+			],
+			"de": [
+				"kein"
+			]
+		},
+		"n_man": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +133,7 @@
 				"der Mann"
 			]
 		},
-		"754b8c7181b9536f80aee33b397609f4": {
+		"n_frau": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +144,7 @@
 				"die Frau"
 			]
 		},
-		"601c89d802ee5b69bdfc2b3cc18ce63c": {
+		"n_kind": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,73 +155,7 @@
 				"das Kind"
 			]
 		},
-		"6ef2568bb9405328b57a5bd0d6fab186": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"les hommes"
-			],
-			"de": [
-				"die Männer"
-			]
-		},
-		"352593ffa1ae5dd08eea0c2b4eea0dc2": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"les femmes"
-			],
-			"de": [
-				"die Frauen"
-			]
-		},
-		"92cf3b244da45e659ca019e45c3b6b03": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"les enfants"
-			],
-			"de": [
-				"die Kinder"
-			]
-		},
-		"8a4f550d5c9c5b0d8b2a354258dffa1e": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"un homme"
-			],
-			"de": [
-				"ein Mann"
-			]
-		},
-		"7789cfed24045ff991c1a689a26abe0c": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"une femme"
-			],
-			"de": [
-				"eine Frau"
-			]
-		},
-		"adc0fee426585c19b8e086cb9022a117": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"un enfant"
-			],
-			"de": [
-				"ein Kind"
-			]
-		},
-		"152884a6b13f51e785014b459522e51d": {
+		"n_vater": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +166,7 @@
 				"der Vater"
 			]
 		},
-		"95b1ea73c1165f89b81ad91201b1984f": {
+		"n_mutter": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +177,7 @@
 				"die Mutter"
 			]
 		},
-		"68d1c539e229558487659373e20afedb": {
+		"n_tisch": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +188,7 @@
 				"der Tisch"
 			]
 		},
-		"7e39ace0e0c9588fa2e8c7d2d2502eda": {
+		"n_lampe": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,7 +199,7 @@
 				"die Lampe"
 			]
 		},
-		"287cabac94e05bbca6b7a656b52229f9": {
+		"n_buch": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +210,18 @@
 				"das Buch"
 			]
 		},
-		"f4b8e843218d5d61a481f5e735ba1ad3": {
+		"n_hund": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le chien"
+			],
+			"de": [
+				"der Hund"
+			]
+		},
+		"n_katze": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,7 +232,7 @@
 				"die Katze"
 			]
 		},
-		"6c09e38325635d71ba473afead5646dc": {
+		"n_auto": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,7 +243,18 @@
 				"das Auto"
 			]
 		},
-		"7e5cfa8c9e52529a93c89870c7f07b30": {
+		"n_schule": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'école"
+			],
+			"de": [
+				"die Schule"
+			]
+		},
+		"n_lehrer": {
 			"importance": {
 				"default": 0.5
 			},
@@ -230,6 +263,83 @@
 			],
 			"de": [
 				"der Lehrer"
+			]
+		},
+		"n_lehrerin": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la professeure"
+			],
+			"de": [
+				"die Lehrerin"
+			]
+		},
+		"n_haus": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la maison"
+			],
+			"de": [
+				"das Haus"
+			]
+		},
+		"n_tur": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la porte"
+			],
+			"de": [
+				"die Tür"
+			]
+		},
+		"n_fenster": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la fenêtre"
+			],
+			"de": [
+				"das Fenster"
+			]
+		},
+		"pl_maenner": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les hommes"
+			],
+			"de": [
+				"die Männer"
+			]
+		},
+		"pl_frauen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les femmes"
+			],
+			"de": [
+				"die Frauen"
+			]
+		},
+		"pl_kinder": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les enfants"
+			],
+			"de": [
+				"die Kinder"
 			]
 		}
 	}

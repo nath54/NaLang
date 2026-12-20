@@ -12,7 +12,7 @@
 	"lesson": "l_adjectifs_superlatifs",
 	"curriculum": "en_fr",
 	"elements": {
-		"eafaeacc20af554ea8d73d9b9d2391eb": {
+		"biggest_book": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,18 +23,18 @@
 				"le plus grand livre"
 			]
 		},
-		"cc7d3815eedf529ab6acb6dd26df1b92": {
+		"most_beautiful_before": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the most beautiful city"
+				"the most beautiful city (superlative before noun)"
 			],
 			"fr": [
 				"la plus belle ville"
 			]
 		},
-		"16b8b5812ae653c3846df9eac73f07df": {
+		"least_expensive": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,18 +45,18 @@
 				"les moins chers"
 			]
 		},
-		"e2bab4567ff456d1bbe0f13cc4c4bd5c": {
+		"most_beautiful_after": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the most beautiful city (after noun)"
+				"the most beautiful city (adjective after noun)"
 			],
 			"fr": [
 				"la ville la plus belle"
 			]
 		},
-		"1fba16788dfc5422b8e3d05421643176": {
+		"most_interesting_book": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +67,7 @@
 				"le livre le plus intéressant"
 			]
 		},
-		"3aa6c9f3749658679e823a782273a8ab": {
+		"tallest_boy": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,7 +78,7 @@
 				"le plus grand garçon"
 			]
 		},
-		"0b3ca30df2c958e49b758699b1808065": {
+		"youngest_girl": {
 			"importance": {
 				"default": 0.5
 			},
@@ -89,40 +89,73 @@
 				"la plus jeune fille"
 			]
 		},
-		"a2b5121205f0578f9a7166a5d1cccd1c": {
+		"best_adj": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the best restaurant"
+				"the best (adjective)"
 			],
 			"fr": [
-				"le meilleur restaurant"
+				"le meilleur"
 			]
 		},
-		"e870f046bec459a7b5d8e0a3de779b32": {
+		"worst_adj": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the worst film"
+				"the worst (adjective)"
 			],
 			"fr": [
-				"le pire film"
+				"le pire"
 			]
 		},
-		"b068325396f35d16916777a139e13ef6": {
+		"best_adv": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"works the best"
+				"the best (adverb)"
 			],
 			"fr": [
-				"travaille le mieux"
+				"le mieux"
 			]
 		},
-		"7fefa7aac5075c729b736daf11e5e6f8": {
+		"best_restaurant": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is the best restaurant."
+			],
+			"fr": [
+				"C'est le meilleur restaurant."
+			]
+		},
+		"worst_film": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"It is the worst film."
+			],
+			"fr": [
+				"C'est le pire film."
+			]
+		},
+		"works_best": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She works the best."
+			],
+			"fr": [
+				"Elle travaille le mieux."
+			]
+		},
+		"fastest": {
 			"importance": {
 				"default": 0.5
 			},
@@ -133,7 +166,7 @@
 				"le plus vite"
 			]
 		},
-		"8cdf303b7c845690b5c3db11f8e87916": {
+		"slowest": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,92 +177,37 @@
 				"le moins vite"
 			]
 		},
-		"5e553c66bbff578798c378f26ed73c4d": {
+		"runs_fastest": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the most beautiful city in France"
+				"She runs the fastest."
 			],
 			"fr": [
-				"la plus belle ville de France"
+				"Elle court le plus vite."
 			]
 		},
-		"c19d4626ab78511b85768227fe811bbe": {
+		"city_france": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the best restaurant in the neighborhood"
+				"It is the most beautiful city in France."
 			],
 			"fr": [
-				"le meilleur restaurant du quartier"
+				"C'est la plus belle ville de France."
 			]
 		},
-		"72e05336e1f55c739036ae3d91faf58c": {
+		"restaurant_quartier": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"the smallest boy"
+				"It is the best restaurant in the neighborhood."
 			],
 			"fr": [
-				"le plus petit garçon"
-			]
-		},
-		"e57bb22b45865f8f86cff3cffdac7bc7": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"the least"
-			],
-			"fr": [
-				"le moins"
-			]
-		},
-		"71eec3640f2457d58005f216474a55e4": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"the most"
-			],
-			"fr": [
-				"le plus"
-			]
-		},
-		"3135c5a3fade5f5bbb2c78791d8bafc4": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"the best (adj.)"
-			],
-			"fr": [
-				"le meilleur"
-			]
-		},
-		"7623523006af5ae080c945fc124fd58a": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"the worst"
-			],
-			"fr": [
-				"le pire"
-			]
-		},
-		"495e8d67335152458ee0e5d9bd19a443": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"the best (adv.)"
-			],
-			"fr": [
-				"le mieux"
+				"C'est le meilleur restaurant du quartier."
 			]
 		}
 	}

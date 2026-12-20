@@ -12,7 +12,7 @@
 	"lesson": "l_passe_compose",
 	"curriculum": "en_fr",
 	"elements": {
-		"b5ef07cab27b5a7fbdfbd1ac0f0fb01d": {
+		"pp_parler": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +23,7 @@
 				"parlé"
 			]
 		},
-		"3508cede26255c3492bcd96b5eea7fcf": {
+		"pp_finir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +34,7 @@
 				"fini"
 			]
 		},
-		"dc745b86949b523d841ae0896e322c19": {
+		"pp_vendre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,194 +45,447 @@
 				"vendu"
 			]
 		},
-		"31e6c4201f45525c8d0c14d6aa070f66": {
+		"pp_etre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"been"
+				"to be (past participle)"
 			],
 			"fr": [
 				"été"
 			]
 		},
-		"55ce783aeed7522e8584c9bca7bd4bdd": {
+		"pp_avoir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"had"
+				"to have (past participle)"
 			],
 			"fr": [
 				"eu"
 			]
 		},
-		"2b7a5fe370dd537f9f490be2c709eabf": {
+		"pp_faire": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"done"
+				"to do / make (past participle)"
 			],
 			"fr": [
 				"fait"
 			]
 		},
-		"91e39c482e6d588c9830094a1f47c7af": {
+		"pp_prendre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"taken"
+				"to take (past participle)"
 			],
 			"fr": [
 				"pris"
 			]
 		},
-		"2bcd9127210152ac8b2ce69e71f6b105": {
+		"pp_voir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"seen"
+				"to see (past participle)"
 			],
 			"fr": [
 				"vu"
 			]
 		},
-		"0e92238bf7225a9f90e7de5fec175e1b": {
+		"pp_dire": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"said"
+				"to say (past participle)"
 			],
 			"fr": [
 				"dit"
 			]
 		},
-		"fa450249d46c5c419361cccacf0643a2": {
+		"pp_ecrire": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"written"
+				"to write (past participle)"
 			],
 			"fr": [
 				"écrit"
 			]
 		},
-		"01f13b9a19b65ef4a249b4511f68699c": {
+		"pp_ouvrir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"opened"
+				"to open (past participle)"
 			],
 			"fr": [
 				"ouvert"
 			]
 		},
-		"9177cfd6336f5a9d8010dd98fcf716b3": {
+		"pp_boire": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"drunk"
+				"to drink (past participle)"
 			],
 			"fr": [
 				"bu"
 			]
 		},
-		"e83ffbdb8fe752cea9b84845b7375e64": {
+		"pp_venir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"come"
+				"to come (past participle)"
 			],
 			"fr": [
 				"venu"
 			]
 		},
-		"666eacf79bd153a0827e4af2df24e39a": {
+		"avoir_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"gone"
+				"I spoke / I have spoken"
+			],
+			"fr": [
+				"j'ai parlé"
+			]
+		},
+		"avoir_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you spoke (tu)"
+			],
+			"fr": [
+				"tu as parlé"
+			]
+		},
+		"avoir_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"he / she / one spoke"
+			],
+			"fr": [
+				"il / elle / on a parlé"
+			]
+		},
+		"avoir_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we spoke"
+			],
+			"fr": [
+				"nous avons parlé"
+			]
+		},
+		"avoir_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you spoke (vous)"
+			],
+			"fr": [
+				"vous avez parlé"
+			]
+		},
+		"avoir_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they spoke"
+			],
+			"fr": [
+				"ils / elles ont parlé"
+			]
+		},
+		"pp_aller": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to go (past participle)"
 			],
 			"fr": [
 				"allé"
 			]
 		},
-		"cfd3a2a63d8d53748334104181475200": {
+		"pp_arriver": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"arrived"
+				"to arrive (past participle)"
 			],
 			"fr": [
 				"arrivé"
 			]
 		},
-		"32077aca448a5882b9992c9793989b94": {
+		"pp_partir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"left"
+				"to leave (past participle)"
 			],
 			"fr": [
 				"parti"
 			]
 		},
-		"aaedf00b237c570eb095f67a60ac9f55": {
+		"pp_entrer": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"born"
+				"to enter (past participle)"
+			],
+			"fr": [
+				"entré"
+			]
+		},
+		"pp_sortir": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to go out (past participle)"
+			],
+			"fr": [
+				"sorti"
+			]
+		},
+		"pp_naitre": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to be born (past participle)"
 			],
 			"fr": [
 				"né"
 			]
 		},
-		"70b8b1bbfdd4527a9bd80c683c9019b1": {
+		"pp_mourir": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"died"
+				"to die (past participle)"
 			],
 			"fr": [
 				"mort"
 			]
 		},
-		"7a4e27f000c859e98b736ecb14a6136a": {
+		"pp_rester": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"stayed"
+				"to stay (past participle)"
 			],
 			"fr": [
 				"resté"
 			]
 		},
-		"53b87fb3ceb85579ab64aeba43c83f26": {
+		"pp_tomber": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"fallen"
+				"to fall (past participle)"
 			],
 			"fr": [
 				"tombé"
 			]
 		},
-		"55d91640b7d057a5b7ec6a6757332789": {
+		"etre_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I went"
+			],
+			"fr": [
+				"je suis allé(e)"
+			]
+		},
+		"etre_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you went (tu)"
+			],
+			"fr": [
+				"tu es allé(e)"
+			]
+		},
+		"etre_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"he / she / one went"
+			],
+			"fr": [
+				"il / elle / on est allé(e)"
+			]
+		},
+		"etre_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"we went"
+			],
+			"fr": [
+				"nous sommes allé(e)s"
+			]
+		},
+		"etre_vous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"you went (vous)"
+			],
+			"fr": [
+				"vous êtes allé(e)(s)"
+			]
+		},
+		"etre_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"they went"
+			],
+			"fr": [
+				"ils / elles sont allé(e)s"
+			]
+		},
+		"agr_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He went."
+			],
+			"fr": [
+				"Il est allé."
+			]
+		},
+		"agr_elle": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She went."
+			],
+			"fr": [
+				"Elle est allée."
+			]
+		},
+		"agr_ils": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They went (masculine)."
+			],
+			"fr": [
+				"Ils sont allés."
+			]
+		},
+		"agr_elles": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They went (feminine)."
+			],
+			"fr": [
+				"Elles sont allées."
+			]
+		},
+		"agr_elle_parle": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She spoke."
+			],
+			"fr": [
+				"Elle a parlé."
+			]
+		},
+		"agr_ils_fini": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They finished."
+			],
+			"fr": [
+				"Ils ont fini."
+			]
+		},
+		"neg_parle": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I did not speak."
+			],
+			"fr": [
+				"Je n'ai pas parlé."
+			]
+		},
+		"neg_allee": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She did not go."
+			],
+			"fr": [
+				"Elle n'est pas allée."
+			]
+		},
+		"neg_fini": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We did not finish."
+			],
+			"fr": [
+				"Nous n'avons pas fini."
+			]
+		},
+		"time_hier": {
 			"importance": {
 				"default": 0.5
 			},
@@ -243,7 +496,7 @@
 				"hier"
 			]
 		},
-		"844923c5eba55e298d89470914ae0171": {
+		"time_hier_soir": {
 			"importance": {
 				"default": 0.5
 			},
@@ -254,7 +507,7 @@
 				"hier soir"
 			]
 		},
-		"12d104925a7f5b2ea1f2c7a811beb5c3": {
+		"time_semaine": {
 			"importance": {
 				"default": 0.5
 			},
@@ -265,7 +518,7 @@
 				"la semaine dernière"
 			]
 		},
-		"f1eac74a55cb5b5b9ee710492849db66": {
+		"time_annee": {
 			"importance": {
 				"default": 0.5
 			},
@@ -276,7 +529,7 @@
 				"l'année dernière"
 			]
 		},
-		"8e1fa134ef685fe6a90c0a610bcfaa70": {
+		"time_deja": {
 			"importance": {
 				"default": 0.5
 			},
@@ -287,7 +540,7 @@
 				"déjà"
 			]
 		},
-		"6e8f34d5491b5dc0a735695754add0b3": {
+		"time_jamais": {
 			"importance": {
 				"default": 0.5
 			},
@@ -298,7 +551,7 @@
 				"jamais"
 			]
 		},
-		"26e817392f10593c8e35824ce9c5db19": {
+		"time_recemment": {
 			"importance": {
 				"default": 0.5
 			},

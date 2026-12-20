@@ -12,224 +12,224 @@
 	"lesson": "l_participe_passe",
 	"curriculum": "fr_de",
 	"elements": {
-		"adcb5e2c338b55cdbd9cbc6f5afd8ce7": {
+		"pp_machen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"faire"
+				"faire (participe passé)"
 			],
 			"de": [
-				"machen"
+				"gemacht"
 			]
 		},
-		"c9e91f4ccd8c50d9b9e18702cd24c33f": {
+		"pp_spielen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"jouer"
+				"jouer (participe passé)"
 			],
 			"de": [
-				"spielen"
+				"gespielt"
 			]
 		},
-		"5d647148cfd65a0cb100d77e9f8bf1f7": {
+		"pp_lieben": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"aimer"
+				"aimer (participe passé)"
 			],
 			"de": [
-				"lieben"
+				"geliebt"
 			]
 		},
-		"077e9665806f556c89fc60fc8c7fd83c": {
+		"pp_sehen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"voir"
+				"voir (participe passé)"
 			],
 			"de": [
-				"sehen"
+				"gesehen"
 			]
 		},
-		"5f7c710bad5958f8b72bfe02d2d0c3bc": {
+		"pp_gehen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"aller"
+				"aller (participe passé)"
 			],
 			"de": [
-				"gehen"
+				"gegangen"
 			]
 		},
-		"2681ba3bc5d45771a529ac3ff30f2afd": {
+		"pp_essen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"manger"
+				"manger (participe passé)"
 			],
 			"de": [
-				"essen"
+				"gegessen"
 			]
 		},
-		"a06a37aae29a5c75ba52a21a6fb8b9d4": {
+		"pp_denken": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"penser"
+				"penser (participe passé)"
 			],
 			"de": [
-				"denken"
+				"gedacht"
 			]
 		},
-		"159a06d29f945076ae40dbbeda9b0838": {
+		"pp_bringen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"apporter"
+				"apporter (participe passé)"
 			],
 			"de": [
-				"bringen"
+				"gebracht"
 			]
 		},
-		"efcab5f0c1ab5ec4ba0de99539a42735": {
+		"pp_nennen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"nommer"
+				"nommer (participe passé)"
 			],
 			"de": [
-				"nennen"
+				"genannt"
 			]
 		},
-		"052262d163905a46899ae910974e87d8": {
+		"pp_studieren": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"étudier"
+				"étudier (participe passé)"
 			],
 			"de": [
-				"studieren"
+				"studiert"
 			]
 		},
-		"eef476ba2c6d5ca89b1dd8b7b8b98b4a": {
+		"pp_reparieren": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"réparer"
+				"réparer (participe passé)"
 			],
 			"de": [
-				"reparieren"
+				"repariert"
 			]
 		},
-		"31a373393b8c5b068337c486eb1e4df3": {
+		"pp_bekommen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"recevoir"
+				"recevoir (participe passé)"
 			],
 			"de": [
 				"bekommen"
 			]
 		},
-		"96d47dc9977151aab0fe0dbc11a4d16b": {
+		"pp_verdecken": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"couvrir"
+				"couvrir (participe passé)"
 			],
 			"de": [
-				"verdecken"
+				"verdeckt"
 			]
 		},
-		"e61b2720f36d5a4d9e3c99cdba60af9d": {
+		"ex_fussball": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il a joué au football"
+				"Il a joué au football."
 			],
 			"de": [
-				"Er hat Fußball gespielt"
+				"Er hat Fußball gespielt."
 			]
 		},
-		"8212834d5e895e7c9af618fb33e34229": {
+		"ex_film": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Elle a vu le film"
+				"Elle a vu le film."
 			],
 			"de": [
-				"Sie hat den Film gesehen"
+				"Sie hat den Film gesehen."
 			]
 		},
-		"1317813cb5995df8bfd08768eba681d0": {
+		"ex_livre": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il a apporté le livre"
+				"Il a apporté le livre."
 			],
 			"de": [
-				"Er hat das Buch gebracht"
+				"Er hat das Buch gebracht."
 			]
 		},
-		"4d9b22a41e00582880a11949965d5578": {
+		"ex_etudier": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"J'ai étudié"
+				"J'ai étudié."
 			],
 			"de": [
-				"Ich habe studiert"
+				"Ich habe studiert."
 			]
 		},
-		"dfaa6c0099515a93a969d69ee87cba61": {
+		"ex_maison": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"La maison est en train d'être construite"
+				"La maison est en train d'être construite."
 			],
 			"de": [
-				"Das Haus wird gebaut"
+				"Das Haus wird gebaut."
 			]
 		},
-		"760d4891e9a750eeb431b8e9317e5ab9": {
+		"ex_machine": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Il a réparé la machine"
+				"Il a réparé la machine."
 			],
 			"de": [
-				"Er hat die Maschine repariert"
+				"Er hat die Maschine repariert."
 			]
 		},
-		"dba61b3dd04d5b1dbeeef61f2e7490f4": {
+		"ex_argent": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Elle a reçu l'argent"
+				"Elle a reçu l'argent."
 			],
 			"de": [
-				"Sie hat das Geld bekommen"
+				"Sie hat das Geld bekommen."
 			]
 		}
 	}

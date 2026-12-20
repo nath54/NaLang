@@ -12,180 +12,246 @@
 	"lesson": "l_pronoms_relatifs",
 	"curriculum": "fr_de",
 	"elements": {
-		"bb35dd8d7bdd51d2983792c7730f1df6": {
+		"m_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"l'homme qui travaille"
+				"pronom relatif masculin (nominatif)"
 			],
 			"de": [
-				"der Mann, der arbeitet"
+				"der"
 			]
 		},
-		"5f42d549f48155fc933cfaf4e559ef32": {
+		"m_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"la femme que je vois"
-			],
-			"de": [
-				"die Frau, die ich sehe"
-			]
-		},
-		"10b1a0afb6985c988918308262995598": {
-			"importance": {
-				"default": 0.5
-			},
-			"fr": [
-				"que (accusatif masculin)"
+				"pronom relatif masculin (accusatif)"
 			],
 			"de": [
 				"den"
 			]
 		},
-		"a89380d9ce1b5c169da86dabe0b6a008": {
+		"m_dat": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"dont (génitif masculin/neutre)"
+				"pronom relatif masculin (datif)"
+			],
+			"de": [
+				"dem"
+			]
+		},
+		"m_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pronom relatif masculin (génitif)"
 			],
 			"de": [
 				"dessen"
 			]
 		},
-		"bcbc4290939f5e8792ef9f3f7061f816": {
+		"f_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"que (accusatif féminin/pluriel)"
+				"pronom relatif féminin (nominatif)"
 			],
 			"de": [
 				"die"
 			]
 		},
-		"e35f68e1707f58a69a6064957c448e55": {
+		"f_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"dont (génitif féminin/pluriel)"
+				"pronom relatif féminin (accusatif)"
+			],
+			"de": [
+				"die"
+			]
+		},
+		"f_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pronom relatif féminin (datif)"
+			],
+			"de": [
+				"der"
+			]
+		},
+		"f_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pronom relatif féminin (génitif)"
 			],
 			"de": [
 				"deren"
 			]
 		},
-		"506ff7f8b1d054cda8e1404b67a0b338": {
+		"n_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"que (accusatif neutre)"
+				"pronom relatif neutre (nominatif)"
 			],
 			"de": [
 				"das"
 			]
 		},
-		"f9ef4dfcccb155ceb4f84d8387a2495e": {
+		"n_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"L'homme qui se tient là est mon père"
+				"pronom relatif neutre (accusatif)"
 			],
 			"de": [
-				"Der Mann, der dort steht, ist mein Vater"
+				"das"
 			]
 		},
-		"412bb46d23bb5500ae570a3d1621812b": {
+		"n_dat": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"La femme que j'ai vue hier est mon professeur"
+				"pronom relatif neutre (datif)"
 			],
 			"de": [
-				"Die Frau, die ich gestern gesehen habe, ist meine Lehrerin"
+				"dem"
 			]
 		},
-		"63a7c32a094e5b488aae7088fa76cf09": {
+		"n_gen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Le livre qui est sur la table m'appartient"
+				"pronom relatif neutre (génitif)"
 			],
 			"de": [
-				"Das Buch, das auf dem Tisch liegt, gehört mir"
+				"dessen"
 			]
 		},
-		"6e479beb1dc65ae29d97380a5ff08a95": {
+		"pl_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Les enfants qui jouent dans le parc sont heureux"
+				"pronom relatif pluriel (nominatif)"
 			],
 			"de": [
-				"Die Kinder, die im Park spielen, sind glücklich"
+				"die"
 			]
 		},
-		"a970b82764535664b5a6fe6e6889fde9": {
+		"pl_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"La voiture que j'ai achetée est rouge"
+				"pronom relatif pluriel (accusatif)"
 			],
 			"de": [
-				"Das Auto, das ich gekauft habe, ist rot"
+				"die"
 			]
 		},
-		"d9957e1c7f55565e88a6f1a1e4c47f48": {
+		"pl_dat": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Le professeur que j'ai rencontré hier est gentil"
+				"pronom relatif pluriel (datif)"
 			],
 			"de": [
-				"Der Lehrer, den ich gestern getroffen habe, ist nett"
+				"denen"
 			]
 		},
-		"1b837d23a58d5e9ca82b7c42698c3f63": {
+		"pl_gen": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"L'homme dont le chien aboyait est mon voisin"
+				"pronom relatif pluriel (génitif)"
 			],
 			"de": [
-				"Der Mann, dessen Hund bellte, ist mein Nachbar"
+				"deren"
 			]
 		},
-		"1b2b738631dc52b188af61917e4f29f3": {
+		"ex_m_nom": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"La fille qui joue dans le jardin est ma sœur"
+				"L'homme qui se tient là est mon père."
 			],
 			"de": [
-				"Das Mädchen, das im Garten spielt, ist meine Schwester"
+				"Der Mann, der dort steht, ist mein Vater."
 			]
 		},
-		"62618d5cb4fb501f8e026e9cbe5ff827": {
+		"ex_f_acc": {
 			"importance": {
 				"default": 0.5
 			},
 			"fr": [
-				"Les chats dont les yeux brillent sont beaux"
+				"La femme que j'ai vue hier est mon professeur."
 			],
 			"de": [
-				"Die Katzen, deren Augen leuchten, sind schön"
+				"Die Frau, die ich gestern gesehen habe, ist meine Lehrerin."
+			]
+		},
+		"ex_n_nom": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le livre qui est sur la table m'appartient."
+			],
+			"de": [
+				"Das Buch, das auf dem Tisch liegt, gehört mir."
+			]
+		},
+		"ex_pl_nom": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Les enfants qui jouent dans le parc sont heureux."
+			],
+			"de": [
+				"Die Kinder, die im Park spielen, sind glücklich."
+			]
+		},
+		"ex_auto_acc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La voiture que j'ai achetée est rouge."
+			],
+			"de": [
+				"Das Auto, das ich gekauft habe, ist rot."
+			]
+		},
+		"ex_gen_poss": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"L'homme dont le chien aboyait est mon voisin."
+			],
+			"de": [
+				"Der Mann, dessen Hund bellte, ist mein Nachbar."
 			]
 		}
 	}

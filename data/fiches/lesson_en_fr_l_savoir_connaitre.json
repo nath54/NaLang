@@ -3,7 +3,7 @@
 	"id": "lesson_en_fr_l_savoir_connaitre",
 	"name": {
 		"en": "« Savoir » vs « Connaître »",
-		"fr": "« Savoir » et « connaître »"
+		"fr": "La différence entre « savoir » et « connaître »"
 	},
 	"langs": [
 		"en",
@@ -12,367 +12,367 @@
 	"lesson": "l_savoir_connaitre",
 	"curriculum": "en_fr",
 	"elements": {
-		"42605f8eee0658dcaf4214c4eded7cda": {
+		"savoir_nager": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to know how to"
+				"I know how to swim."
 			],
 			"fr": [
-				"savoir"
+				"Je sais nager."
 			]
 		},
-		"bfb4b7f6577a5e4ca98b90ccaa2c8f40": {
+		"savoir_piano": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to know a person or place"
+				"He knows how to play piano."
 			],
 			"fr": [
-				"connaître"
+				"Il sait jouer du piano."
 			]
 		},
-		"de0d555e17f85051aac7b58c8fad006f": {
+		"savoir_lire": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know how to swim"
+				"We know how to read."
 			],
 			"fr": [
-				"Je sais nager"
+				"Nous savons lire."
 			]
 		},
-		"82a46d8941645ecab4a8794a6d40f84c": {
+		"savoir_reponse": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know the answer"
+				"I know the answer."
 			],
 			"fr": [
-				"Je sais la réponse"
+				"Je sais la réponse."
 			]
 		},
-		"7a0d5340e8b9559ea5b3e13c0b21daa3": {
+		"savoir_ou": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know that he is here"
+				"She knows where he lives."
 			],
 			"fr": [
-				"Je sais qu'il est là"
+				"Elle sait où il habite."
 			]
 		},
-		"330616fc505b5b258a1e08f3468b1cda": {
+		"savoir_que": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She knows where he lives"
+				"I know that he is there."
 			],
 			"fr": [
-				"Elle sait où il habite"
+				"Je sais qu'il est là."
 			]
 		},
-		"fe559a19ed7f5be78dd8b580b1babc49": {
+		"savoir_si": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He knows how to play piano"
+				"I don't know if he will come."
 			],
 			"fr": [
-				"Il sait jouer du piano"
+				"Je ne sais pas s'il viendra."
 			]
 		},
-		"272d0b9ac8ea529f9b2f40a98e2cf73a": {
+		"pres_savoir_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know Paris"
+				"I know (savoir)"
 			],
 			"fr": [
-				"Je connais Paris"
+				"je sais"
 			]
 		},
-		"00655006b7c15c369e0bbd8bbc105374": {
+		"pres_savoir_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Do you know Marie?"
+				"you know (savoir)"
 			],
 			"fr": [
-				"Tu connais Marie ?"
+				"tu sais"
 			]
 		},
-		"5a9c35bbd8675920aaa195495168e872": {
+		"pres_savoir_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know your brother"
+				"he / she knows (savoir)"
 			],
 			"fr": [
-				"Je connais ton frère"
+				"il / elle sait"
 			]
 		},
-		"525a66c255da57aca9430de53b16323a": {
+		"pres_savoir_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"We know this restaurant"
+				"we know (savoir)"
 			],
 			"fr": [
-				"Nous connaissons ce restaurant"
+				"nous savons"
 			]
 		},
-		"1df8326539715e768b62cffc66735cff": {
+		"pres_savoir_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know this book"
+				"you know (savoir, vous)"
 			],
 			"fr": [
-				"Je connais ce livre"
+				"vous savez"
 			]
 		},
-		"2f580a56bf04564191a678162c5ec5bc": {
+		"pres_savoir_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know that you are here"
+				"they know (savoir)"
 			],
 			"fr": [
-				"Je sais que tu es là"
+				"ils / elles savent"
 			]
 		},
-		"d77fb2bbd765522ca8560a6b9e0498e8": {
+		"connaitre_marie": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I don't know how to drive"
+				"I know Marie."
 			],
 			"fr": [
-				"Je ne sais pas conduire"
+				"Je connais Marie."
 			]
 		},
-		"3f1eccbc1dab5e1fa068a162990be614": {
+		"connaitre_paris": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I don't know this city"
+				"Do you know Paris?"
 			],
 			"fr": [
-				"Je ne connais pas cette ville"
+				"Tu connais Paris ?"
 			]
 		},
-		"91dbc982b1f85ad2a2e72c0715fc9048": {
+		"connaitre_resto": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Do you know how to cook?"
+				"We know this restaurant."
 			],
 			"fr": [
-				"Tu sais cuisiner ?"
+				"Nous connaissons ce restaurant."
 			]
 		},
-		"46a95e5af91450a6b03f8e8af5c964df": {
+		"connaitre_livre": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Do you know this song?"
+				"I know this book."
 			],
 			"fr": [
-				"Tu connais cette chanson ?"
+				"Je connais ce livre."
 			]
 		},
-		"522586f78e715d4398ede06f95d32b14": {
+		"pres_connaitre_je": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know the truth"
+				"I know (connaître)"
 			],
 			"fr": [
-				"Je sais la vérité"
+				"je connais"
 			]
 		},
-		"5e09a15ed4b05c58a8dd9e923e001716": {
+		"pres_connaitre_tu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know your parents"
+				"you know (connaître)"
 			],
 			"fr": [
-				"Je connais tes parents"
+				"tu connais"
 			]
 		},
-		"3525768dfe405113aa04c1918405f7d1": {
+		"pres_connaitre_il": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"She knows the answer"
+				"he / she knows (connaître)"
 			],
 			"fr": [
-				"Elle sait la réponse"
+				"il / elle connaît"
 			]
 		},
-		"e5ec8e0b7e965f5bae55096ebc56a408": {
+		"pres_connaitre_nous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"We know how to read"
+				"we know (connaître)"
 			],
 			"fr": [
-				"Nous savons lire"
+				"nous connaissons"
 			]
 		},
-		"07e7f544c7f85a8eb18e88fce58e6f41": {
+		"pres_connaitre_vous": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"They know the museum"
+				"you know (connaître, vous)"
 			],
 			"fr": [
-				"Ils connaissent le musée"
+				"vous connaissez"
 			]
 		},
-		"0f57d32e4b1f540789f0d04a483f794c": {
+		"pres_connaitre_ils": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I have known him for two years"
+				"they know (connaître)"
 			],
 			"fr": [
-				"Je le connais depuis deux ans"
+				"ils / elles connaissent"
 			]
 		},
-		"963d801fe39655f8ac0dc2a2f6c23138": {
+		"contrast_frere": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know how to use it"
+				"I know your brother."
 			],
 			"fr": [
-				"Je sais l'utiliser"
+				"Je connais ton frère."
 			]
 		},
-		"35ad4714e3455d85ab68456610146956": {
+		"contrast_quartier": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know this neighborhood"
+				"She knows this neighborhood."
 			],
 			"fr": [
-				"Je connais ce quartier"
+				"Elle connaît ce quartier."
 			]
 		},
-		"7d00c9f1fa2a52f5855a7cb2b1ad6376": {
+		"expr_faire": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know that she is coming"
+				"to know how to do something"
 			],
 			"fr": [
-				"Je sais qu'elle vient"
+				"savoir faire quelque chose"
 			]
 		},
-		"c7d362fe14dd5b9fb005c935f7bcc61a": {
+		"expr_que": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I don't know if he will come"
+				"to know that"
 			],
 			"fr": [
-				"Je ne sais pas s'il viendra"
+				"savoir que"
 			]
 		},
-		"f1f8bd1b0f675a849751ba917fad04ac": {
+		"expr_si": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know a good restaurant"
+				"to know whether"
 			],
 			"fr": [
-				"Je connais un bon restaurant"
+				"savoir si"
 			]
 		},
-		"2b7f8f8c75d65ef79ac01879d1b36dae": {
+		"expr_quelquun": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know how to fix it"
+				"to know someone"
 			],
 			"fr": [
-				"Je sais le réparer"
+				"connaître quelqu'un"
 			]
 		},
-		"6a59e7372ad75b48af33178302063a88": {
+		"expr_endroit": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know his name"
+				"to know a place"
 			],
 			"fr": [
-				"Je connais son nom"
+				"connaître un endroit"
 			]
 		},
-		"9c4a765602ff5c4e9956fad6a4f212f3": {
+		"ex_compter": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know the city well"
+				"I know how to count."
 			],
 			"fr": [
-				"Je connais bien la ville"
+				"Je sais compter."
 			]
 		},
-		"4c992932991e539183df649979344d12": {
+		"ex_ville": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know how to count"
+				"I know the city well."
 			],
 			"fr": [
-				"Je sais compter"
+				"Je connais bien la ville."
 			]
 		},
-		"cd80ad80a5b857ff93d9893fcc85407e": {
+		"ex_depuis": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"I know the rules"
+				"I have known him for two years."
 			],
 			"fr": [
-				"Je connais les règles"
+				"Je le connais depuis deux ans."
 			]
 		}
 	}

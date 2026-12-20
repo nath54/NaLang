@@ -12,246 +12,257 @@
 	"lesson": "l_discours_indirect",
 	"curriculum": "en_fr",
 	"elements": {
-		"043af18ab4a05fc98d09fec4505e23eb": {
+		"shift_present": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He says that he is tired"
+				"He said that he was speaking French."
 			],
 			"fr": [
-				"Il dit qu'il est fatigué"
+				"Il a dit qu'il parlait français."
 			]
 		},
-		"2894ba834f555eb39837c549c1841ef4": {
+		"shift_pc": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He said that he was speaking French"
+				"He said that he had finished."
 			],
 			"fr": [
-				"Il a dit qu'il parlait français"
+				"Il a dit qu'il avait fini."
 			]
 		},
-		"dbd896fa3de3536eb791184eb7636420": {
+		"shift_futur": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He said that he had finished"
+				"He said that he would finish."
 			],
 			"fr": [
-				"Il a dit qu'il avait fini"
+				"Il a dit qu'il finirait."
 			]
 		},
-		"0903e48e06ff5d0db9b93c63a9ab6e20": {
+		"shift_conditionnel": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He said that he would finish"
+				"He said that he would come."
 			],
 			"fr": [
-				"Il a dit qu'il finirait"
+				"Il a dit qu'il viendrait."
 			]
 		},
-		"9f389cbc79ae5abf8d891296122b27db": {
+		"q_yesno": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He asks if you are coming"
+				"He asks if you are coming."
 			],
 			"fr": [
-				"Il demande si tu viens"
+				"Il demande si tu viens."
 			]
 		},
-		"e2c034d1a0995cabb4859578491eb08a": {
+		"q_where": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He asks where you live"
+				"He asks where you live."
 			],
 			"fr": [
-				"Il demande où tu habites"
+				"Il demande où tu habites."
 			]
 		},
-		"a563bf576c445aada1e66db9473cecac": {
+		"q_when": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He asks when you arrive"
+				"He asks when you arrive."
 			],
 			"fr": [
-				"Il demande quand tu arrives"
+				"Il demande quand tu arrives."
 			]
 		},
-		"bc098e961993552c8e8d161c672c8d50": {
+		"q_why": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He asks why you are crying"
+				"He asks why you are crying."
 			],
 			"fr": [
-				"Il demande pourquoi tu pleures"
+				"Il demande pourquoi tu pleures."
 			]
 		},
-		"bc1944223f625063aa2c5a402f3714b3": {
+		"q_what": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He asks what you want"
+				"He asks what you want."
 			],
 			"fr": [
-				"Il demande ce que tu veux"
+				"Il demande ce que tu veux."
 			]
 		},
-		"50c571bc8bbc5c8a8bc89a438bb2639d": {
+		"cmd_close": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He tells me to close the door"
+				"He tells me to close the door."
 			],
 			"fr": [
-				"Il me dit de fermer la porte"
+				"Il me dit de fermer la porte."
 			]
 		},
-		"5cd240dd09e950989c54225acbc6e659": {
+		"cmd_leave": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He told me not to leave"
+				"He tells me not to leave."
 			],
 			"fr": [
-				"Il m'a dit de ne pas partir"
+				"Il me dit de ne pas partir."
 			]
 		},
-		"fff6441f45bd537ba1be7b2d6c4c4dfc": {
+		"cmd_sit": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"He tells us to sit down"
+				"He tells us to sit down."
 			],
 			"fr": [
-				"Il nous dit de nous asseoir"
+				"Il nous dit de nous asseoir."
 			]
 		},
-		"fc85ebcbdd6b532486a08fa4ee8b935b": {
+		"time_now": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"now"
-			],
-			"fr": [
-				"maintenant"
-			]
-		},
-		"a548a412186e5afda00269e8c579d346": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"then"
+				"now (in indirect speech)"
 			],
 			"fr": [
 				"alors"
 			]
 		},
-		"34cb7735657d5a708647f8edd1038d69": {
+		"time_today": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"today"
-			],
-			"fr": [
-				"aujourd'hui"
-			]
-		},
-		"4ed312688b6d5dd3bb88dbe15eb6174c": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"that day"
+				"today (in indirect speech)"
 			],
 			"fr": [
 				"ce jour-là"
 			]
 		},
-		"e62ac97bf4935d8fb0588c08ce87596c": {
+		"time_tomorrow": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"tomorrow"
-			],
-			"fr": [
-				"demain"
-			]
-		},
-		"8423cb76481852b1899157f1f596f57d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"the next day"
+				"tomorrow (in indirect speech)"
 			],
 			"fr": [
 				"le lendemain"
 			]
 		},
-		"f9bdd17e03ab57d2a0b03a725624524a": {
+		"time_yesterday": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"yesterday"
-			],
-			"fr": [
-				"hier"
-			]
-		},
-		"c9a6d5cd08505f99a08906f8a32ce611": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"the day before"
+				"yesterday (in indirect speech)"
 			],
 			"fr": [
 				"la veille"
 			]
 		},
-		"5a87bd03aa025d7cba83b5864bb46cf4": {
+		"place_here": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"here"
-			],
-			"fr": [
-				"ici"
-			]
-		},
-		"1f199bb417455e6dbd017db3d6f1237b": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"there"
+				"here (in indirect speech)"
 			],
 			"fr": [
 				"là"
+			]
+		},
+		"place_this": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"this (in indirect speech)"
+			],
+			"fr": [
+				"cela"
+			]
+		},
+		"ex_next_day": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He said that he was leaving the next day."
+			],
+			"fr": [
+				"Il a dit qu'il partait le lendemain."
+			]
+		},
+		"ex_day_before": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He said that he was there the day before."
+			],
+			"fr": [
+				"Il a dit qu'il était là la veille."
+			]
+		},
+		"pron_ready": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He said that he was ready."
+			],
+			"fr": [
+				"Il a dit qu'il était prêt."
+			]
+		},
+		"pron_brother": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He said that his brother was arriving."
+			],
+			"fr": [
+				"Il a dit que son frère arrivait."
+			]
+		},
+		"pron_they": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"They said that they were leaving."
+			],
+			"fr": [
+				"Ils ont dit qu'ils partaient."
 			]
 		}
 	}

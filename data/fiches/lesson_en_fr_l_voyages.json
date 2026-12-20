@@ -12,7 +12,7 @@
 	"lesson": "l_voyages",
 	"curriculum": "en_fr",
 	"elements": {
-		"ae7e099e8887599d8b2ab3b2e0c3fc69": {
+		"trans_train": {
 			"importance": {
 				"default": 0.5
 			},
@@ -23,7 +23,7 @@
 				"le train"
 			]
 		},
-		"0cfe23b010ef52d99c0e02b7075f569f": {
+		"trans_bus": {
 			"importance": {
 				"default": 0.5
 			},
@@ -34,7 +34,7 @@
 				"le bus"
 			]
 		},
-		"4697c071e54259e586422245339a2f31": {
+		"trans_avion": {
 			"importance": {
 				"default": 0.5
 			},
@@ -45,7 +45,7 @@
 				"l'avion"
 			]
 		},
-		"3e0a733402845b4696a1502cffb2a360": {
+		"trans_voiture": {
 			"importance": {
 				"default": 0.5
 			},
@@ -56,7 +56,7 @@
 				"la voiture"
 			]
 		},
-		"2f806575ea17586097b98113b167ac58": {
+		"trans_velo": {
 			"importance": {
 				"default": 0.5
 			},
@@ -67,7 +67,7 @@
 				"le vélo"
 			]
 		},
-		"69c86efb35105203b46c0e23514f6818": {
+		"trans_bateau": {
 			"importance": {
 				"default": 0.5
 			},
@@ -78,18 +78,18 @@
 				"le bateau"
 			]
 		},
-		"1ed4a02b9cb152658fc1251cde542aea": {
+		"trans_metro": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"metro"
+				"metro / subway"
 			],
 			"fr": [
 				"le métro"
 			]
 		},
-		"e113cf00a9125001ad07ebd0a28bba2c": {
+		"trans_taxi": {
 			"importance": {
 				"default": 0.5
 			},
@@ -100,7 +100,40 @@
 				"le taxi"
 			]
 		},
-		"e0ca4e0e53de5170904a3ca5381c29e0": {
+		"ex_train": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I travel by train."
+			],
+			"fr": [
+				"Je voyage en train."
+			]
+		},
+		"ex_metro": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We take the metro."
+			],
+			"fr": [
+				"Nous prenons le métro."
+			]
+		},
+		"ex_avion": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He goes to Paris by plane."
+			],
+			"fr": [
+				"Il va à Paris en avion."
+			]
+		},
+		"ticket_billet": {
 			"importance": {
 				"default": 0.5
 			},
@@ -111,29 +144,29 @@
 				"le billet"
 			]
 		},
-		"36fa0a22724b596698b3b5c08961d2b5": {
+		"ticket_ar": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"return ticket"
+				"a return ticket"
 			],
 			"fr": [
 				"un billet aller-retour"
 			]
 		},
-		"8e846b139f145b53b3c8c68546509e2a": {
+		"ticket_simple": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"one-way ticket"
+				"a one-way ticket"
 			],
 			"fr": [
 				"un aller simple"
 			]
 		},
-		"7aff024e610f5307a3cf47ecac3c00b6": {
+		"station_quai": {
 			"importance": {
 				"default": 0.5
 			},
@@ -144,7 +177,7 @@
 				"le quai"
 			]
 		},
-		"15f30736e06451859914332a8c3344e9": {
+		"station_gare": {
 			"importance": {
 				"default": 0.5
 			},
@@ -155,7 +188,7 @@
 				"la gare"
 			]
 		},
-		"6a3e0158bfc85405a75b6750eca22da5": {
+		"station_aeroport": {
 			"importance": {
 				"default": 0.5
 			},
@@ -166,7 +199,7 @@
 				"l'aéroport"
 			]
 		},
-		"54c58ce1c6ea51709ec7ef3c05e3c8d7": {
+		"travel_passeport": {
 			"importance": {
 				"default": 0.5
 			},
@@ -177,7 +210,7 @@
 				"le passeport"
 			]
 		},
-		"dc47730d83af5cb4a2bc65b3e4284dfa": {
+		"travel_bagages": {
 			"importance": {
 				"default": 0.5
 			},
@@ -188,7 +221,7 @@
 				"les bagages"
 			]
 		},
-		"e7f1cf070d2c54b583f47240f5169177": {
+		"travel_valise": {
 			"importance": {
 				"default": 0.5
 			},
@@ -199,7 +232,7 @@
 				"la valise"
 			]
 		},
-		"3e0cea4137c755e39ce8c920a7397b74": {
+		"travel_depart": {
 			"importance": {
 				"default": 0.5
 			},
@@ -210,7 +243,7 @@
 				"le départ"
 			]
 		},
-		"87a90c7315b259e7bfc58d364f98bd17": {
+		"travel_arrivee": {
 			"importance": {
 				"default": 0.5
 			},
@@ -221,7 +254,7 @@
 				"l'arrivée"
 			]
 		},
-		"e28bcc15bd5757f19dde4bae93773b62": {
+		"travel_retard": {
 			"importance": {
 				"default": 0.5
 			},
@@ -232,7 +265,40 @@
 				"le retard"
 			]
 		},
-		"cb99b2cdff3151fca242049523f03156": {
+		"ex_lyon": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"A ticket to Lyon, please."
+			],
+			"fr": [
+				"Un billet pour Lyon, s'il vous plaît."
+			]
+		},
+		"ex_quai": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The train leaves from platform three."
+			],
+			"fr": [
+				"Le train part du quai numéro trois."
+			]
+		},
+		"ex_delai": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The train is delayed."
+			],
+			"fr": [
+				"Le train a du retard."
+			]
+		},
+		"hotel_hotel": {
 			"importance": {
 				"default": 0.5
 			},
@@ -243,7 +309,7 @@
 				"l'hôtel"
 			]
 		},
-		"cd8117487056595ebf8b73cc0e917a8d": {
+		"hotel_chambre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -254,7 +320,7 @@
 				"la chambre"
 			]
 		},
-		"0c901f74365d5d54b4850b29eb0d73ef": {
+		"hotel_cle": {
 			"importance": {
 				"default": 0.5
 			},
@@ -265,7 +331,7 @@
 				"la clé"
 			]
 		},
-		"a09cccbaf8b35f0db1e6a1e8e994bc59": {
+		"hotel_reservation": {
 			"importance": {
 				"default": 0.5
 			},
@@ -276,29 +342,29 @@
 				"la réservation"
 			]
 		},
-		"12d275dff22156cd82bed7c7b3bbba27": {
+		"hotel_simple": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"single room"
+				"a single room"
 			],
 			"fr": [
 				"une chambre simple"
 			]
 		},
-		"424fe163a4675c6c96cf90f225c51840": {
+		"hotel_double": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"double room"
+				"a double room"
 			],
 			"fr": [
 				"une chambre double"
 			]
 		},
-		"345ffccdcc5f5d1e96441e39419dc40a": {
+		"hotel_petitdej": {
 			"importance": {
 				"default": 0.5
 			},
@@ -309,7 +375,7 @@
 				"petit-déjeuner inclus"
 			]
 		},
-		"7ef08bf7e5b852d1ac837293b54ece75": {
+		"hotel_ascenseur": {
 			"importance": {
 				"default": 0.5
 			},
@@ -320,7 +386,7 @@
 				"l'ascenseur"
 			]
 		},
-		"bce6436929655773bff632a84c0c392c": {
+		"hotel_reception": {
 			"importance": {
 				"default": 0.5
 			},
@@ -331,7 +397,40 @@
 				"la réception"
 			]
 		},
-		"6faf7d41869f5d09bb6fe76011233d77": {
+		"ex_reservation": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I have a reservation under the name Martin."
+			],
+			"fr": [
+				"J'ai une réservation au nom de Martin."
+			]
+		},
+		"ex_etage": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"The room is on the second floor."
+			],
+			"fr": [
+				"La chambre est au deuxième étage."
+			]
+		},
+		"ex_petitdej": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"What time is breakfast?"
+			],
+			"fr": [
+				"À quelle heure est le petit-déjeuner ?"
+			]
+		},
+		"dir_gauche": {
 			"importance": {
 				"default": 0.5
 			},
@@ -342,7 +441,7 @@
 				"à gauche"
 			]
 		},
-		"16e303fe5b3e553b8201b9854be55b15": {
+		"dir_droite": {
 			"importance": {
 				"default": 0.5
 			},
@@ -353,7 +452,7 @@
 				"à droite"
 			]
 		},
-		"f60afe88b59550889076e08c6e9021d4": {
+		"dir_droit": {
 			"importance": {
 				"default": 0.5
 			},
@@ -364,7 +463,7 @@
 				"tout droit"
 			]
 		},
-		"0ed536600ddf513b986220717ff0cbc0": {
+		"dir_pres": {
 			"importance": {
 				"default": 0.5
 			},
@@ -375,7 +474,7 @@
 				"près"
 			]
 		},
-		"330241ed5947578681c3d35cc6deaeb2": {
+		"dir_loin": {
 			"importance": {
 				"default": 0.5
 			},
@@ -386,7 +485,7 @@
 				"loin"
 			]
 		},
-		"7f35ef21888c529c9b55940ad504d322": {
+		"dir_rue": {
 			"importance": {
 				"default": 0.5
 			},
@@ -397,7 +496,7 @@
 				"la rue"
 			]
 		},
-		"a1aeecc15aa1521abac8e771690a3090": {
+		"dir_place": {
 			"importance": {
 				"default": 0.5
 			},
@@ -408,7 +507,7 @@
 				"la place"
 			]
 		},
-		"1dea99df55775c6ba12676d2d0bb3c47": {
+		"dir_pont": {
 			"importance": {
 				"default": 0.5
 			},
@@ -419,7 +518,7 @@
 				"le pont"
 			]
 		},
-		"83edf7a70d5350c1b45813ae9da4a325": {
+		"dir_carte": {
 			"importance": {
 				"default": 0.5
 			},
@@ -430,73 +529,51 @@
 				"la carte"
 			]
 		},
-		"40d32686f95c513185cc835b9959ee5b": {
+		"ex_gare": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Where is...?"
+				"Where is the train station?"
 			],
 			"fr": [
-				"Où est...?"
+				"Où est la gare ?"
 			]
 		},
-		"4d1124d09b005575a6aad009c7fd6a08": {
+		"ex_musee": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"How do I get to...?"
+				"How do I get to the museum?"
 			],
 			"fr": [
-				"Comment aller à...?"
+				"Comment aller au musée ?"
 			]
 		},
-		"cfa4a918b9cd543783d3213a2e785ba7": {
+		"ex_tournez": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Turn left"
+				"Turn left, then go straight ahead."
 			],
 			"fr": [
-				"Tournez à gauche"
+				"Tournez à gauche, puis allez tout droit."
 			]
 		},
-		"7a3fd8c2b9525cebbc68c41827e3148c": {
+		"ex_perdu": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"Turn right"
+				"I am lost."
 			],
 			"fr": [
-				"Tournez à droite"
+				"Je suis perdu."
 			]
 		},
-		"4562ab8856985008b598b3373bc2d53b": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"Go straight ahead"
-			],
-			"fr": [
-				"Allez tout droit"
-			]
-		},
-		"4072215452f7563f9f072bec9fb39824": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I am lost"
-			],
-			"fr": [
-				"Je suis perdu"
-			]
-		},
-		"1d59a5fefa1e52bebc8d5d9c420b5857": {
+		"ex_aider": {
 			"importance": {
 				"default": 0.5
 			},
@@ -505,83 +582,6 @@
 			],
 			"fr": [
 				"Pouvez-vous m'aider ?"
-			]
-		},
-		"1a9275de21ea5df7b8a03008fcddf78a": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I travel by train"
-			],
-			"fr": [
-				"Je voyage en train"
-			]
-		},
-		"26c954b36052554498aa17a24298983f": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"We take the metro"
-			],
-			"fr": [
-				"Nous prenons le métro"
-			]
-		},
-		"d7e8b3ead1e45c2fa3c4ed6333bec1e4": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"He goes to Paris by plane"
-			],
-			"fr": [
-				"Il va à Paris en avion"
-			]
-		},
-		"743884d38678547ea01dcd5c92e1ecc2": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"A ticket to Lyon, please"
-			],
-			"fr": [
-				"Un billet pour Lyon, s'il vous plaît"
-			]
-		},
-		"81519ea0225d55f98302c246e78f24a8": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"The train is delayed"
-			],
-			"fr": [
-				"Le train a du retard"
-			]
-		},
-		"4731c5580a6a5618acd094fb02c77fe9": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"I have a reservation under the name Martin"
-			],
-			"fr": [
-				"J'ai une réservation au nom de Martin"
-			]
-		},
-		"ca246c27701150f796aeb9b80e0c4d8e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"What time is breakfast?"
-			],
-			"fr": [
-				"À quelle heure est le petit-déjeuner ?"
 			]
 		}
 	}

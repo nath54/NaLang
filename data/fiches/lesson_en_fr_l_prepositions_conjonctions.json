@@ -3,7 +3,7 @@
 	"id": "lesson_en_fr_l_prepositions_conjonctions",
 	"name": {
 		"en": "Prepositions and Conjunctions",
-		"fr": "Les prépositions et les conjonctions"
+		"fr": "Les prépositions et conjonctions"
 	},
 	"langs": [
 		"en",
@@ -12,216 +12,51 @@
 	"lesson": "l_prepositions_conjonctions",
 	"curriculum": "en_fr",
 	"elements": {
-		"271efd5acb1957938b55d8475cd83337": {
+		"prep_a": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"in France"
+				"to / at / in"
 			],
 			"fr": [
-				"en France"
+				"à"
 			]
 		},
-		"03c7d8d059db50c38752fbe6f1ed09dc": {
+		"prep_de": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to Paris"
+				"of / from"
 			],
 			"fr": [
-				"à Paris"
+				"de"
 			]
 		},
-		"65a344b6424e59faa780a15ea14ace97": {
+		"prep_en": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"to the cinema"
+				"in / to (countries, transport)"
 			],
 			"fr": [
-				"au cinéma"
+				"en"
 			]
 		},
-		"fbba1610f34c51b6b00a7d4a6d0ec87c": {
+		"prep_dans": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"from Canada"
+				"in / inside"
 			],
 			"fr": [
-				"du Canada"
+				"dans"
 			]
 		},
-		"0d381ed7a4c15777a6f9b3003a103636": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"from the United States"
-			],
-			"fr": [
-				"des États-Unis"
-			]
-		},
-		"94cd991990cc54969804e0a530e4d06d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"at his place"
-			],
-			"fr": [
-				"chez lui"
-			]
-		},
-		"b05d5da646f25c5e8336fc878fcd5944": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"with my friend"
-			],
-			"fr": [
-				"avec mon ami"
-			]
-		},
-		"977de6557b4c56ad8006b6d0568f198b": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"without"
-			],
-			"fr": [
-				"sans"
-			]
-		},
-		"4d69f79c1dd653e6b74870160179239e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"by train"
-			],
-			"fr": [
-				"en train"
-			]
-		},
-		"7f485ff4e0c35d0c9d74de1c1fe660d5": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"by car"
-			],
-			"fr": [
-				"en voiture"
-			]
-		},
-		"cc3169a5dedf543d9c66456161a75eca": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"on foot"
-			],
-			"fr": [
-				"à pied"
-			]
-		},
-		"7679448da1ad5fb0b16366a8ba375781": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"but"
-			],
-			"fr": [
-				"mais"
-			]
-		},
-		"7a5e27722c4456119439947d27c327a1": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"because"
-			],
-			"fr": [
-				"parce que"
-			]
-		},
-		"bb4cc0cdf7235b0cbfa664856f9a815e": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"and"
-			],
-			"fr": [
-				"et"
-			]
-		},
-		"ce8be61b187859eb93f41df1716f6413": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"or"
-			],
-			"fr": [
-				"ou"
-			]
-		},
-		"dafa59c891f25f4598884bd884a0c6af": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"so / therefore"
-			],
-			"fr": [
-				"donc"
-			]
-		},
-		"1734da9e3f7d5d26aa9458943fd15c59": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"when"
-			],
-			"fr": [
-				"quand"
-			]
-		},
-		"3735aabf22af5ecc9ee35edef962d13d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"if"
-			],
-			"fr": [
-				"si"
-			]
-		},
-		"54f1c9ec71835c088d2606c7d02dbd0d": {
-			"importance": {
-				"default": 0.5
-			},
-			"en": [
-				"under"
-			],
-			"fr": [
-				"sous"
-			]
-		},
-		"b8993d85bcce514abc885b11e52e72fe": {
+		"prep_sur": {
 			"importance": {
 				"default": 0.5
 			},
@@ -232,7 +67,73 @@
 				"sur"
 			]
 		},
-		"4630087e1d1f58eebf71221dbb4bb5ab": {
+		"prep_sous": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"under"
+			],
+			"fr": [
+				"sous"
+			]
+		},
+		"prep_avec": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"with"
+			],
+			"fr": [
+				"avec"
+			]
+		},
+		"prep_sans": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"without"
+			],
+			"fr": [
+				"sans"
+			]
+		},
+		"prep_pour": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"for / in order to"
+			],
+			"fr": [
+				"pour"
+			]
+		},
+		"prep_par": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"by / through"
+			],
+			"fr": [
+				"par"
+			]
+		},
+		"prep_chez": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"at someone's place"
+			],
+			"fr": [
+				"chez"
+			]
+		},
+		"prep_entre": {
 			"importance": {
 				"default": 0.5
 			},
@@ -243,29 +144,29 @@
 				"entre"
 			]
 		},
-		"09a138b8b5d25b28a8f3af0995dd255f": {
+		"prep_avant": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"before"
+				"before (preposition)"
 			],
 			"fr": [
 				"avant"
 			]
 		},
-		"8c5528a592735ea4adbb5a2594dbb1c7": {
+		"prep_apres": {
 			"importance": {
 				"default": 0.5
 			},
 			"en": [
-				"after"
+				"after (preposition)"
 			],
 			"fr": [
 				"après"
 			]
 		},
-		"27bc4ae8f5af54bfb1fe574971ae4a5c": {
+		"prep_depuis": {
 			"importance": {
 				"default": 0.5
 			},
@@ -276,7 +177,7 @@
 				"depuis"
 			]
 		},
-		"fdafd4be7bae5097840d1db0576dd7cb": {
+		"prep_pendant": {
 			"importance": {
 				"default": 0.5
 			},
@@ -287,7 +188,447 @@
 				"pendant"
 			]
 		},
-		"33675b4fc1185e8a8654e6f49421738f": {
+		"prep_contre": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"against"
+			],
+			"fr": [
+				"contre"
+			]
+		},
+		"prep_vers": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"towards"
+			],
+			"fr": [
+				"vers"
+			]
+		},
+		"place_paris": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to / in Paris"
+			],
+			"fr": [
+				"à Paris"
+			]
+		},
+		"place_france": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to / in France"
+			],
+			"fr": [
+				"en France"
+			]
+		},
+		"place_canada": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to / in Canada"
+			],
+			"fr": [
+				"au Canada"
+			]
+		},
+		"place_usa": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"to / in the United States"
+			],
+			"fr": [
+				"aux États-Unis"
+			]
+		},
+		"from_paris": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"from Paris"
+			],
+			"fr": [
+				"de Paris"
+			]
+		},
+		"from_canada": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"from Canada"
+			],
+			"fr": [
+				"du Canada"
+			]
+		},
+		"from_usa": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"from the United States"
+			],
+			"fr": [
+				"des États-Unis"
+			]
+		},
+		"ex_paris": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am going to Paris."
+			],
+			"fr": [
+				"Je vais à Paris."
+			]
+		},
+		"ex_france": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She lives in France."
+			],
+			"fr": [
+				"Elle habite en France."
+			]
+		},
+		"ex_cinema": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"We are going to the cinema."
+			],
+			"fr": [
+				"Nous allons au cinéma."
+			]
+		},
+		"ex_canada": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"He comes from Canada."
+			],
+			"fr": [
+				"Il vient du Canada."
+			]
+		},
+		"coord_et": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"and"
+			],
+			"fr": [
+				"et"
+			]
+		},
+		"coord_ou": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"or"
+			],
+			"fr": [
+				"ou"
+			]
+		},
+		"coord_mais": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"but"
+			],
+			"fr": [
+				"mais"
+			]
+		},
+		"coord_donc": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"so / therefore"
+			],
+			"fr": [
+				"donc"
+			]
+		},
+		"coord_car": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"because / for"
+			],
+			"fr": [
+				"car"
+			]
+		},
+		"coord_ni": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"nor"
+			],
+			"fr": [
+				"ni"
+			]
+		},
+		"ex_paresseuse": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She is intelligent but lazy."
+			],
+			"fr": [
+				"Elle est intelligente mais paresseuse."
+			]
+		},
+		"ex_pleut_car": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am leaving because it is raining. (with car)"
+			],
+			"fr": [
+				"Je pars car il pleut."
+			]
+		},
+		"ex_the_cafe": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"Do you want tea or coffee?"
+			],
+			"fr": [
+				"Tu veux du thé ou du café ?"
+			]
+		},
+		"sub_parce_que": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"because"
+			],
+			"fr": [
+				"parce que"
+			]
+		},
+		"sub_puisque": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"since / because (given that)"
+			],
+			"fr": [
+				"puisque"
+			]
+		},
+		"sub_quand": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"when (quand)"
+			],
+			"fr": [
+				"quand"
+			]
+		},
+		"sub_lorsque": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"when (lorsque)"
+			],
+			"fr": [
+				"lorsque"
+			]
+		},
+		"sub_si": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"if"
+			],
+			"fr": [
+				"si"
+			]
+		},
+		"sub_comme": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"as / since"
+			],
+			"fr": [
+				"comme"
+			]
+		},
+		"sub_pendant_que": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"while"
+			],
+			"fr": [
+				"pendant que"
+			]
+		},
+		"sub_avant_que": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"before (conjunction)"
+			],
+			"fr": [
+				"avant que"
+			]
+		},
+		"sub_apres_que": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"after (conjunction)"
+			],
+			"fr": [
+				"après que"
+			]
+		},
+		"ex_parce_que_pleut": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"I am leaving because it is raining. (with parce que)"
+			],
+			"fr": [
+				"Je pars parce qu'il pleut."
+			]
+		},
+		"ex_quand_arrive": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"When I arrive, I will call you."
+			],
+			"fr": [
+				"Quand j'arrive, je t'appelle."
+			]
+		},
+		"ex_si_tu_veux": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"If you want, we can leave."
+			],
+			"fr": [
+				"Si tu veux, nous pouvons partir."
+			]
+		},
+		"ex_lit_cuisine": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"She reads while I cook."
+			],
+			"fr": [
+				"Elle lit pendant que je cuisine."
+			]
+		},
+		"expr_pied": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"on foot"
+			],
+			"fr": [
+				"à pied"
+			]
+		},
+		"expr_train": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"by train"
+			],
+			"fr": [
+				"en train"
+			]
+		},
+		"expr_voiture": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"by car"
+			],
+			"fr": [
+				"en voiture"
+			]
+		},
+		"expr_chez_moi": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"at my place"
+			],
+			"fr": [
+				"chez moi"
+			]
+		},
+		"expr_accord": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"all right / agreed"
+			],
+			"fr": [
+				"d'accord"
+			]
+		},
+		"expr_exemple": {
 			"importance": {
 				"default": 0.5
 			},
@@ -296,6 +637,17 @@
 			],
 			"fr": [
 				"par exemple"
+			]
+		},
+		"expr_tout_de_suite": {
+			"importance": {
+				"default": 0.5
+			},
+			"en": [
+				"right away"
+			],
+			"fr": [
+				"tout de suite"
 			]
 		}
 	}
