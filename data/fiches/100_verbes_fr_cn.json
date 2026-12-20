@@ -1,0 +1,1694 @@
+{
+	"schema": 2,
+	"id": "100_verbes_fr_cn",
+	"name": {
+		"fr": "100 verbes les plus utilisés (fr → cn)",
+		"cn": "最常用的100个动词 (FR → CN)"
+	},
+	"langs": [
+		"fr",
+		"cn"
+	],
+	"elements": {
+		"100_verbes_fr_cn_001": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.769,
+				"cn": 0.881
+			},
+			"frequency": {
+				"fr": 6.38,
+				"cn": 7.17
+			},
+			"fr": [
+				"Être"
+			],
+			"cn": [
+				"是"
+			]
+		},
+		"100_verbes_fr_cn_002": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.726,
+				"cn": 0.833
+			},
+			"frequency": {
+				"fr": 6.08,
+				"cn": 6.83
+			},
+			"fr": [
+				"Avoir"
+			],
+			"cn": [
+				"有"
+			]
+		},
+		"100_verbes_fr_cn_003": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.763,
+				"cn": 0.726
+			},
+			"frequency": {
+				"fr": 6.34,
+				"cn": 6.08
+			},
+			"fr": [
+				"Faire"
+			],
+			"cn": [
+				"做"
+			]
+		},
+		"100_verbes_fr_cn_004": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.709,
+				"cn": 0.793
+			},
+			"frequency": {
+				"fr": 5.96,
+				"cn": 6.55
+			},
+			"fr": [
+				"Dire"
+			],
+			"cn": [
+				"说"
+			]
+		},
+		"100_verbes_fr_cn_005": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.659,
+				"cn": 0.737
+			},
+			"frequency": {
+				"fr": 5.61,
+				"cn": 6.16
+			},
+			"fr": [
+				"Aller"
+			],
+			"cn": [
+				"去"
+			]
+		},
+		"100_verbes_fr_cn_006": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.643,
+				"cn": 0.756
+			},
+			"frequency": {
+				"fr": 5.5,
+				"cn": 6.29
+			},
+			"fr": [
+				"Pouvoir"
+			],
+			"cn": [
+				"能"
+			]
+		},
+		"100_verbes_fr_cn_007": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.706,
+				"cn": 0.737
+			},
+			"frequency": {
+				"fr": 5.94,
+				"cn": 6.16
+			},
+			"fr": [
+				"Voir"
+			],
+			"cn": [
+				"看见"
+			]
+		},
+		"100_verbes_fr_cn_008": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.554,
+				"cn": 0.719
+			},
+			"frequency": {
+				"fr": 4.88,
+				"cn": 6.03
+			},
+			"fr": [
+				"Vouloir"
+			],
+			"cn": [
+				"想要"
+			]
+		},
+		"100_verbes_fr_cn_009": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.644,
+				"cn": 0.71
+			},
+			"frequency": {
+				"fr": 5.51,
+				"cn": 5.97
+			},
+			"fr": [
+				"Savoir"
+			],
+			"cn": [
+				"知道"
+			]
+		},
+		"100_verbes_fr_cn_010": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.57,
+				"cn": 0.529
+			},
+			"frequency": {
+				"fr": 4.99,
+				"cn": 4.7
+			},
+			"fr": [
+				"Arriver"
+			],
+			"cn": [
+				"到达"
+			]
+		},
+		"100_verbes_fr_cn_011": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.636,
+				"cn": 0.686
+			},
+			"frequency": {
+				"fr": 5.45,
+				"cn": 5.8
+			},
+			"fr": [
+				"Passer"
+			],
+			"cn": [
+				"通过"
+			]
+		},
+		"100_verbes_fr_cn_012": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.57,
+				"cn": 0.693
+			},
+			"frequency": {
+				"fr": 4.99,
+				"cn": 5.85
+			},
+			"fr": [
+				"Devoir"
+			],
+			"cn": [
+				"应该"
+			]
+		},
+		"100_verbes_fr_cn_013": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.65,
+				"cn": 0.601
+			},
+			"frequency": {
+				"fr": 5.55,
+				"cn": 5.21
+			},
+			"fr": [
+				"Mettre"
+			],
+			"cn": [
+				"放"
+			]
+		},
+		"100_verbes_fr_cn_014": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.474,
+				"cn": 0.581
+			},
+			"frequency": {
+				"fr": 4.32,
+				"cn": 5.07
+			},
+			"fr": [
+				"Paraître"
+			],
+			"cn": [
+				"似乎"
+			]
+		},
+		"100_verbes_fr_cn_015": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.586,
+				"cn": 0.596
+			},
+			"frequency": {
+				"fr": 5.1,
+				"cn": 5.17
+			},
+			"fr": [
+				"Rester"
+			],
+			"cn": [
+				"保持"
+			]
+		},
+		"100_verbes_fr_cn_016": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.593,
+				"cn": 0.629
+			},
+			"frequency": {
+				"fr": 5.15,
+				"cn": 5.4
+			},
+			"fr": [
+				"Croire"
+			],
+			"cn": [
+				"相信"
+			]
+		},
+		"100_verbes_fr_cn_017": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.646,
+				"cn": 0.59
+			},
+			"frequency": {
+				"fr": 5.52,
+				"cn": 5.13
+			},
+			"fr": [
+				"Parler"
+			],
+			"cn": [
+				"说话"
+			]
+		},
+		"100_verbes_fr_cn_018": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.569,
+				"cn": 0.631
+			},
+			"frequency": {
+				"fr": 4.98,
+				"cn": 5.42
+			},
+			"fr": [
+				"Porter"
+			],
+			"cn": [
+				"携带"
+			]
+		},
+		"100_verbes_fr_cn_019": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.593,
+				"cn": 0.621
+			},
+			"frequency": {
+				"fr": 5.15,
+				"cn": 5.35
+			},
+			"fr": [
+				"Laisser"
+			],
+			"cn": [
+				"让"
+			]
+		},
+		"100_verbes_fr_cn_020": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.573,
+				"cn": 0.48
+			},
+			"frequency": {
+				"fr": 5.01,
+				"cn": 4.36
+			},
+			"fr": [
+				"Suivre"
+			],
+			"cn": [
+				"跟随"
+			]
+		},
+		"100_verbes_fr_cn_021": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.633,
+				"cn": 0.61
+			},
+			"frequency": {
+				"fr": 5.43,
+				"cn": 5.27
+			},
+			"fr": [
+				"Trouver"
+			],
+			"cn": [
+				"找到"
+			]
+		},
+		"100_verbes_fr_cn_022": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.536,
+				"cn": 0.654
+			},
+			"frequency": {
+				"fr": 4.75,
+				"cn": 5.58
+			},
+			"fr": [
+				"Appeler"
+			],
+			"cn": [
+				"叫"
+			]
+		},
+		"100_verbes_fr_cn_023": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.597,
+				"cn": 0.779
+			},
+			"frequency": {
+				"fr": 5.18,
+				"cn": 6.45
+			},
+			"fr": [
+				"Venir"
+			],
+			"cn": [
+				"来"
+			]
+		},
+		"100_verbes_fr_cn_024": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.583,
+				"cn": 0.719
+			},
+			"frequency": {
+				"fr": 5.08,
+				"cn": 6.03
+			},
+			"fr": [
+				"Penser"
+			],
+			"cn": [
+				"想"
+			]
+		},
+		"100_verbes_fr_cn_025": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.599,
+				"cn": 0.561
+			},
+			"frequency": {
+				"fr": 5.19,
+				"cn": 4.93
+			},
+			"fr": [
+				"Sortir"
+			],
+			"cn": [
+				"出去"
+			]
+		},
+		"100_verbes_fr_cn_026": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.556,
+				"cn": 0.626
+			},
+			"frequency": {
+				"fr": 4.89,
+				"cn": 5.38
+			},
+			"fr": [
+				"Revenir"
+			],
+			"cn": [
+				"回"
+			]
+		},
+		"100_verbes_fr_cn_027": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.66,
+				"cn": 0.631
+			},
+			"frequency": {
+				"fr": 5.62,
+				"cn": 5.42
+			},
+			"fr": [
+				"Prendre"
+			],
+			"cn": [
+				"拿"
+			]
+		},
+		"100_verbes_fr_cn_028": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.56,
+				"cn": 0.637
+			},
+			"frequency": {
+				"fr": 4.92,
+				"cn": 5.46
+			},
+			"fr": [
+				"Connaître"
+			],
+			"cn": [
+				"认识"
+			]
+		},
+		"100_verbes_fr_cn_029": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.601,
+				"cn": 0.627
+			},
+			"frequency": {
+				"fr": 5.21,
+				"cn": 5.39
+			},
+			"fr": [
+				"Vivre"
+			],
+			"cn": [
+				"住"
+			]
+		},
+		"100_verbes_fr_cn_030": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.526,
+				"cn": 0.634
+			},
+			"frequency": {
+				"fr": 4.68,
+				"cn": 5.44
+			},
+			"fr": [
+				"Sentir"
+			],
+			"cn": [
+				"感觉"
+			]
+		},
+		"100_verbes_fr_cn_031": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.507,
+				"cn": 0.634
+			},
+			"frequency": {
+				"fr": 4.55,
+				"cn": 5.44
+			},
+			"fr": [
+				"Traiter"
+			],
+			"cn": [
+				"处理"
+			]
+		},
+		"100_verbes_fr_cn_032": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.576,
+				"cn": 0.737
+			},
+			"frequency": {
+				"fr": 5.03,
+				"cn": 6.16
+			},
+			"fr": [
+				"Regarder"
+			],
+			"cn": [
+				"看"
+			]
+		},
+		"100_verbes_fr_cn_033": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.494,
+				"cn": 0.586
+			},
+			"frequency": {
+				"fr": 4.46,
+				"cn": 5.1
+			},
+			"fr": [
+				"Raconter"
+			],
+			"cn": [
+				"讲述"
+			]
+		},
+		"100_verbes_fr_cn_034": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.561,
+				"cn": 0.719
+			},
+			"frequency": {
+				"fr": 4.93,
+				"cn": 6.03
+			},
+			"fr": [
+				"Commencer"
+			],
+			"cn": [
+				"开始"
+			]
+		},
+		"100_verbes_fr_cn_035": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.574,
+				"cn": 0.547
+			},
+			"frequency": {
+				"fr": 5.02,
+				"cn": 4.83
+			},
+			"fr": [
+				"Attendre"
+			],
+			"cn": [
+				"等待"
+			]
+		},
+		"100_verbes_fr_cn_036": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.58,
+				"cn": 0.579
+			},
+			"frequency": {
+				"fr": 5.06,
+				"cn": 5.05
+			},
+			"fr": [
+				"Chercher"
+			],
+			"cn": [
+				"寻找"
+			]
+		},
+		"100_verbes_fr_cn_037": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.461,
+				"cn": 0.64
+			},
+			"frequency": {
+				"fr": 4.23,
+				"cn": 5.48
+			},
+			"fr": [
+				"Exister"
+			],
+			"cn": [
+				"存在"
+			]
+		},
+		"100_verbes_fr_cn_038": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.539,
+				"cn": 0.641
+			},
+			"frequency": {
+				"fr": 4.77,
+				"cn": 5.49
+			},
+			"fr": [
+				"Entrer"
+			],
+			"cn": [
+				"进"
+			]
+		},
+		"100_verbes_fr_cn_039": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.576,
+				"cn": 0.713
+			},
+			"frequency": {
+				"fr": 5.03,
+				"cn": 5.99
+			},
+			"fr": [
+				"Travailler"
+			],
+			"cn": [
+				"工作"
+			]
+		},
+		"100_verbes_fr_cn_040": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.553,
+				"cn": 0.659
+			},
+			"frequency": {
+				"fr": 4.87,
+				"cn": 5.61
+			},
+			"fr": [
+				"Écrire"
+			],
+			"cn": [
+				"写"
+			]
+		},
+		"100_verbes_fr_cn_041": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.574,
+				"cn": 0.539
+			},
+			"frequency": {
+				"fr": 5.02,
+				"cn": 4.77
+			},
+			"fr": [
+				"Perdre"
+			],
+			"cn": [
+				"丢"
+			]
+		},
+		"100_verbes_fr_cn_042": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.519,
+				"cn": 0.651
+			},
+			"frequency": {
+				"fr": 4.63,
+				"cn": 5.56
+			},
+			"fr": [
+				"Produire"
+			],
+			"cn": [
+				"生产"
+			]
+		},
+		"100_verbes_fr_cn_043": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.519,
+				"cn": 0.69
+			},
+			"frequency": {
+				"fr": 4.63,
+				"cn": 5.83
+			},
+			"fr": [
+				"Se produire"
+			],
+			"cn": [
+				"发生"
+			]
+		},
+		"100_verbes_fr_cn_044": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.591,
+				"cn": 0.597
+			},
+			"frequency": {
+				"fr": 5.14,
+				"cn": 5.18
+			},
+			"fr": [
+				"Comprendre"
+			],
+			"cn": [
+				"理解"
+			]
+		},
+		"100_verbes_fr_cn_045": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.591,
+				"cn": 0.541
+			},
+			"frequency": {
+				"fr": 5.14,
+				"cn": 4.79
+			},
+			"fr": [
+				"Demander (quelque chose)"
+			],
+			"cn": [
+				"请求"
+			]
+		},
+		"100_verbes_fr_cn_046": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.541,
+				"cn": 0.561
+			},
+			"frequency": {
+				"fr": 4.79,
+				"cn": 4.93
+			},
+			"fr": [
+				"Recevoir"
+			],
+			"cn": [
+				"收到"
+			]
+		},
+		"100_verbes_fr_cn_047": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.529,
+				"cn": 0.581
+			},
+			"frequency": {
+				"fr": 4.7,
+				"cn": 5.07
+			},
+			"fr": [
+				"Se rappeler"
+			],
+			"cn": [
+				"记得"
+			]
+		},
+		"100_verbes_fr_cn_048": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.483,
+				"cn": 0.627
+			},
+			"frequency": {
+				"fr": 4.38,
+				"cn": 5.39
+			},
+			"fr": [
+				"Terminer"
+			],
+			"cn": [
+				"结束"
+			]
+		},
+		"100_verbes_fr_cn_049": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.554,
+				"cn": 0.587
+			},
+			"frequency": {
+				"fr": 4.88,
+				"cn": 5.11
+			},
+			"fr": [
+				"Permettre"
+			],
+			"cn": [
+				"允许"
+			]
+		},
+		"100_verbes_fr_cn_050": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.46,
+				"cn": 0.68
+			},
+			"frequency": {
+				"fr": 4.22,
+				"cn": 5.76
+			},
+			"fr": [
+				"Apparaître"
+			],
+			"cn": [
+				"出现"
+			]
+		},
+		"100_verbes_fr_cn_051": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.567,
+				"cn": 0.651
+			},
+			"frequency": {
+				"fr": 4.97,
+				"cn": 5.56
+			},
+			"fr": [
+				"Obtenir"
+			],
+			"cn": [
+				"得到"
+			]
+		},
+		"100_verbes_fr_cn_052": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"cn": 0.65
+			},
+			"fr": [
+				"Apprendre"
+			],
+			"cn": [
+				"学会"
+			]
+		},
+		"100_verbes_fr_cn_053": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.541,
+				"cn": 0.667
+			},
+			"frequency": {
+				"fr": 4.79,
+				"cn": 5.67
+			},
+			"fr": [
+				"Servir"
+			],
+			"cn": [
+				"服务"
+			]
+		},
+		"100_verbes_fr_cn_054": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"cn": 0.65
+			},
+			"fr": [
+				"Devenir"
+			],
+			"cn": [
+				"成为"
+			]
+		},
+		"100_verbes_fr_cn_055": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.63,
+				"cn": 0.704
+			},
+			"frequency": {
+				"fr": 5.41,
+				"cn": 5.93
+			},
+			"fr": [
+				"Avoir besoin"
+			],
+			"cn": [
+				"需要"
+			]
+		},
+		"100_verbes_fr_cn_056": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.51,
+				"cn": 0.561
+			},
+			"frequency": {
+				"fr": 4.57,
+				"cn": 4.93
+			},
+			"fr": [
+				"Maintenir"
+			],
+			"cn": [
+				"维持"
+			]
+		},
+		"100_verbes_fr_cn_057": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.31,
+				"cn": 0.667
+			},
+			"frequency": {
+				"fr": 3.17,
+				"cn": 5.67
+			},
+			"fr": [
+				"Résulter"
+			],
+			"cn": [
+				"结果"
+			]
+		},
+		"100_verbes_fr_cn_058": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.603,
+				"cn": 0.579
+			},
+			"frequency": {
+				"fr": 5.22,
+				"cn": 5.05
+			},
+			"fr": [
+				"Lire"
+			],
+			"cn": [
+				"读"
+			]
+		},
+		"100_verbes_fr_cn_059": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.559,
+				"cn": 0.426
+			},
+			"frequency": {
+				"fr": 4.91,
+				"cn": 3.98
+			},
+			"fr": [
+				"Tomber"
+			],
+			"cn": [
+				"落下"
+			]
+		},
+		"100_verbes_fr_cn_060": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.587,
+				"cn": 0.639
+			},
+			"frequency": {
+				"fr": 5.11,
+				"cn": 5.47
+			},
+			"fr": [
+				"Changer"
+			],
+			"cn": [
+				"改变"
+			]
+		},
+		"100_verbes_fr_cn_061": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.54,
+				"cn": 0.61
+			},
+			"frequency": {
+				"fr": 4.78,
+				"cn": 5.27
+			},
+			"fr": [
+				"Présenter"
+			],
+			"cn": [
+				"介绍"
+			]
+		},
+		"100_verbes_fr_cn_062": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.567,
+				"cn": 0.527
+			},
+			"frequency": {
+				"fr": 4.97,
+				"cn": 4.69
+			},
+			"fr": [
+				"Créer"
+			],
+			"cn": [
+				"创建"
+			]
+		},
+		"100_verbes_fr_cn_063": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.55,
+				"cn": 0.571
+			},
+			"frequency": {
+				"fr": 4.85,
+				"cn": 5.0
+			},
+			"fr": [
+				"Ouvrir"
+			],
+			"cn": [
+				"打开"
+			]
+		},
+		"100_verbes_fr_cn_064": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.487,
+				"cn": 0.607
+			},
+			"frequency": {
+				"fr": 4.41,
+				"cn": 5.25
+			},
+			"fr": [
+				"Considérer"
+			],
+			"cn": [
+				"考虑"
+			]
+		},
+		"100_verbes_fr_cn_065": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.569,
+				"cn": 0.67
+			},
+			"frequency": {
+				"fr": 4.98,
+				"cn": 5.69
+			},
+			"fr": [
+				"Entendre"
+			],
+			"cn": [
+				"听见"
+			]
+		},
+		"100_verbes_fr_cn_066": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"cn": 0.65
+			},
+			"fr": [
+				"Répondre"
+			],
+			"cn": [
+				"回答"
+			]
+		},
+		"100_verbes_fr_cn_067": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.407,
+				"cn": 0.509
+			},
+			"frequency": {
+				"fr": 3.85,
+				"cn": 4.56
+			},
+			"fr": [
+				"Convertir"
+			],
+			"cn": [
+				"转换"
+			]
+		},
+		"100_verbes_fr_cn_068": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.571,
+				"cn": 0.571
+			},
+			"frequency": {
+				"fr": 5.0,
+				"cn": 5.0
+			},
+			"fr": [
+				"Gagner"
+			],
+			"cn": [
+				"赢"
+			]
+		},
+		"100_verbes_fr_cn_069": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.503,
+				"cn": 0.62
+			},
+			"frequency": {
+				"fr": 4.52,
+				"cn": 5.34
+			},
+			"fr": [
+				"Former"
+			],
+			"cn": [
+				"形成"
+			]
+		},
+		"100_verbes_fr_cn_070": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.514,
+				"cn": 0.666
+			},
+			"frequency": {
+				"fr": 4.6,
+				"cn": 5.66
+			},
+			"fr": [
+				"Apporter"
+			],
+			"cn": [
+				"带"
+			]
+		},
+		"100_verbes_fr_cn_071": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.64,
+				"cn": 0.621
+			},
+			"frequency": {
+				"fr": 5.48,
+				"cn": 5.35
+			},
+			"fr": [
+				"Partir"
+			],
+			"cn": [
+				"离开"
+			]
+		},
+		"100_verbes_fr_cn_072": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.536,
+				"cn": 0.656
+			},
+			"frequency": {
+				"fr": 4.75,
+				"cn": 5.59
+			},
+			"fr": [
+				"Mourir"
+			],
+			"cn": [
+				"死"
+			]
+		},
+		"100_verbes_fr_cn_073": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.523,
+				"cn": 0.639
+			},
+			"frequency": {
+				"fr": 4.66,
+				"cn": 5.47
+			},
+			"fr": [
+				"Accepter"
+			],
+			"cn": [
+				"接受"
+			]
+		},
+		"100_verbes_fr_cn_074": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.529,
+				"cn": 0.627
+			},
+			"frequency": {
+				"fr": 4.7,
+				"cn": 5.39
+			},
+			"fr": [
+				"Réaliser"
+			],
+			"cn": [
+				"实现"
+			]
+		},
+		"100_verbes_fr_cn_075": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.409,
+				"cn": 0.506
+			},
+			"frequency": {
+				"fr": 3.86,
+				"cn": 4.54
+			},
+			"fr": [
+				"Supposer"
+			],
+			"cn": [
+				"假设"
+			]
+		},
+		"100_verbes_fr_cn_076": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"cn": 0.65
+			},
+			"fr": [
+				"Manger"
+			],
+			"cn": [
+				"吃"
+			]
+		},
+		"100_verbes_fr_cn_077": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.501,
+				"cn": 0.624
+			},
+			"frequency": {
+				"fr": 4.51,
+				"cn": 5.37
+			},
+			"fr": [
+				"Réussir"
+			],
+			"cn": [
+				"成功"
+			]
+		},
+		"100_verbes_fr_cn_078": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.554,
+				"cn": 0.614
+			},
+			"frequency": {
+				"fr": 4.88,
+				"cn": 5.3
+			},
+			"fr": [
+				"Expliquer"
+			],
+			"cn": [
+				"解释"
+			]
+		},
+		"100_verbes_fr_cn_079": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.591,
+				"cn": 0.661
+			},
+			"frequency": {
+				"fr": 5.14,
+				"cn": 5.63
+			},
+			"fr": [
+				"Demander (une question)"
+			],
+			"cn": [
+				"问"
+			]
+		},
+		"100_verbes_fr_cn_080": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.513,
+				"cn": 0.384
+			},
+			"frequency": {
+				"fr": 4.59,
+				"cn": 3.69
+			},
+			"fr": [
+				"Toucher"
+			],
+			"cn": [
+				"触摸"
+			]
+		},
+		"100_verbes_fr_cn_081": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.5,
+				"cn": 0.314
+			},
+			"frequency": {
+				"fr": 4.5,
+				"cn": 3.2
+			},
+			"fr": [
+				"Reconnaître"
+			],
+			"cn": [
+				"认认"
+			]
+		},
+		"100_verbes_fr_cn_082": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.496,
+				"cn": 0.64
+			},
+			"frequency": {
+				"fr": 4.47,
+				"cn": 5.48
+			},
+			"fr": [
+				"Étudier"
+			],
+			"cn": [
+				"学习"
+			]
+		},
+		"100_verbes_fr_cn_083": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.533,
+				"cn": 0.624
+			},
+			"frequency": {
+				"fr": 4.73,
+				"cn": 5.37
+			},
+			"fr": [
+				"Atteindre"
+			],
+			"cn": [
+				"达到"
+			]
+		},
+		"100_verbes_fr_cn_084": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.421,
+				"cn": 0.544
+			},
+			"frequency": {
+				"fr": 3.95,
+				"cn": 4.81
+			},
+			"fr": [
+				"Naître"
+			],
+			"cn": [
+				"出生"
+			]
+		},
+		"100_verbes_fr_cn_085": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.47,
+				"cn": 0.649
+			},
+			"frequency": {
+				"fr": 4.29,
+				"cn": 5.54
+			},
+			"fr": [
+				"Diriger"
+			],
+			"cn": [
+				"领导"
+			]
+		},
+		"100_verbes_fr_cn_086": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.496,
+				"cn": 0.604
+			},
+			"frequency": {
+				"fr": 4.47,
+				"cn": 5.23
+			},
+			"fr": [
+				"Courir"
+			],
+			"cn": [
+				"跑"
+			]
+		},
+		"100_verbes_fr_cn_087": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.577,
+				"cn": 0.696
+			},
+			"frequency": {
+				"fr": 5.04,
+				"cn": 5.87
+			},
+			"fr": [
+				"Utiliser"
+			],
+			"cn": [
+				"使用"
+			]
+		},
+		"100_verbes_fr_cn_088": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.573,
+				"cn": 0.561
+			},
+			"frequency": {
+				"fr": 5.01,
+				"cn": 4.93
+			},
+			"fr": [
+				"Payer"
+			],
+			"cn": [
+				"支付"
+			]
+		},
+		"100_verbes_fr_cn_089": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.584,
+				"cn": 0.63
+			},
+			"frequency": {
+				"fr": 5.09,
+				"cn": 5.41
+			},
+			"fr": [
+				"Aider"
+			],
+			"cn": [
+				"帮助"
+			]
+		},
+		"100_verbes_fr_cn_090": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.521,
+				"cn": 0.676
+			},
+			"frequency": {
+				"fr": 4.65,
+				"cn": 5.73
+			},
+			"fr": [
+				"Aimer"
+			],
+			"cn": [
+				"喜欢"
+			]
+		},
+		"100_verbes_fr_cn_091": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.604,
+				"cn": 0.643
+			},
+			"frequency": {
+				"fr": 5.23,
+				"cn": 5.5
+			},
+			"fr": [
+				"Jouer"
+			],
+			"cn": [
+				"玩"
+			]
+		},
+		"100_verbes_fr_cn_092": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.53,
+				"cn": 0.67
+			},
+			"frequency": {
+				"fr": 4.71,
+				"cn": 5.69
+			},
+			"fr": [
+				"Écouter"
+			],
+			"cn": [
+				"听"
+			]
+		},
+		"100_verbes_fr_cn_093": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.439,
+				"cn": 0.646
+			},
+			"frequency": {
+				"fr": 4.07,
+				"cn": 5.52
+			},
+			"fr": [
+				"Accomplir"
+			],
+			"cn": [
+				"完成"
+			]
+		},
+		"100_verbes_fr_cn_094": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.533,
+				"cn": 0.674
+			},
+			"frequency": {
+				"fr": 4.73,
+				"cn": 5.72
+			},
+			"fr": [
+				"Offrir"
+			],
+			"cn": [
+				"提供"
+			]
+		},
+		"100_verbes_fr_cn_095": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.543,
+				"cn": 0.681
+			},
+			"frequency": {
+				"fr": 4.8,
+				"cn": 5.77
+			},
+			"fr": [
+				"Découvrir"
+			],
+			"cn": [
+				"发现"
+			]
+		},
+		"100_verbes_fr_cn_096": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.506,
+				"cn": 0.409
+			},
+			"frequency": {
+				"fr": 4.54,
+				"cn": 3.86
+			},
+			"fr": [
+				"Lever"
+			],
+			"cn": [
+				"举起"
+			]
+		},
+		"100_verbes_fr_cn_097": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.563,
+				"cn": 0.546
+			},
+			"frequency": {
+				"fr": 4.94,
+				"cn": 4.82
+			},
+			"fr": [
+				"Essayer"
+			],
+			"cn": [
+				"尝试"
+			]
+		},
+		"100_verbes_fr_cn_098": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"cn": 0.65
+			},
+			"fr": [
+				"Dormir"
+			],
+			"cn": [
+				"睡觉"
+			]
+		},
+		"100_verbes_fr_cn_099": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.549,
+				"cn": 0.556
+			},
+			"frequency": {
+				"fr": 4.84,
+				"cn": 4.89
+			},
+			"fr": [
+				"Oublier"
+			],
+			"cn": [
+				"忘记"
+			]
+		},
+		"100_verbes_fr_cn_100": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.439,
+				"cn": 0.581
+			},
+			"frequency": {
+				"fr": 4.07,
+				"cn": 5.07
+			},
+			"fr": [
+				"Enseigner"
+			],
+			"cn": [
+				"教"
+			]
+		}
+	}
+}

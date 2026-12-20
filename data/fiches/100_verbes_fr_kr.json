@@ -1,0 +1,1694 @@
+{
+	"schema": 2,
+	"id": "100_verbes_fr_kr",
+	"name": {
+		"fr": "100 verbes les plus utilisés (fr → kr)",
+		"kr": "가장 많이 사용되는 100개의 동사 (FR → KR)"
+	},
+	"langs": [
+		"fr",
+		"kr"
+	],
+	"elements": {
+		"100_verbes_fr_kr_001": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.769,
+				"kr": 0.34
+			},
+			"frequency": {
+				"fr": 6.38,
+				"kr": 3.38
+			},
+			"fr": [
+				"Être"
+			],
+			"kr": [
+				"이다"
+			]
+		},
+		"100_verbes_fr_kr_002": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.726,
+				"kr": 0.679
+			},
+			"frequency": {
+				"fr": 6.08,
+				"kr": 5.75
+			},
+			"fr": [
+				"Avoir"
+			],
+			"kr": [
+				"가지고 있다"
+			]
+		},
+		"100_verbes_fr_kr_003": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.763,
+				"kr": 0.853
+			},
+			"frequency": {
+				"fr": 6.34,
+				"kr": 6.97
+			},
+			"fr": [
+				"Faire"
+			],
+			"kr": [
+				"하다"
+			]
+		},
+		"100_verbes_fr_kr_004": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.709,
+				"kr": 0.757
+			},
+			"frequency": {
+				"fr": 5.96,
+				"kr": 6.3
+			},
+			"fr": [
+				"Dire"
+			],
+			"kr": [
+				"말하다"
+			]
+		},
+		"100_verbes_fr_kr_005": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.659,
+				"kr": 0.0
+			},
+			"frequency": {
+				"fr": 5.61,
+				"kr": 0.0
+			},
+			"fr": [
+				"Aller"
+			],
+			"kr": [
+				"가다"
+			]
+		},
+		"100_verbes_fr_kr_006": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.643,
+				"kr": 0.736
+			},
+			"frequency": {
+				"fr": 5.5,
+				"kr": 6.15
+			},
+			"fr": [
+				"Pouvoir"
+			],
+			"kr": [
+				"할 수 있다"
+			]
+		},
+		"100_verbes_fr_kr_007": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.706,
+				"kr": 0.686
+			},
+			"frequency": {
+				"fr": 5.94,
+				"kr": 5.8
+			},
+			"fr": [
+				"Voir"
+			],
+			"kr": [
+				"보다"
+			]
+		},
+		"100_verbes_fr_kr_008": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.554,
+				"kr": 0.701
+			},
+			"frequency": {
+				"fr": 4.88,
+				"kr": 5.91
+			},
+			"fr": [
+				"Vouloir"
+			],
+			"kr": [
+				"원하다"
+			]
+		},
+		"100_verbes_fr_kr_009": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.644,
+				"kr": 0.733
+			},
+			"frequency": {
+				"fr": 5.51,
+				"kr": 6.13
+			},
+			"fr": [
+				"Savoir"
+			],
+			"kr": [
+				"알다"
+			]
+		},
+		"100_verbes_fr_kr_010": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.57,
+				"kr": 0.57
+			},
+			"frequency": {
+				"fr": 4.99,
+				"kr": 4.99
+			},
+			"fr": [
+				"Arriver"
+			],
+			"kr": [
+				"도착하다"
+			]
+		},
+		"100_verbes_fr_kr_011": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.636,
+				"kr": 0.503
+			},
+			"frequency": {
+				"fr": 5.45,
+				"kr": 4.52
+			},
+			"fr": [
+				"Passer"
+			],
+			"kr": [
+				"지나가다"
+			]
+		},
+		"100_verbes_fr_kr_012": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.57,
+				"kr": 0.666
+			},
+			"frequency": {
+				"fr": 4.99,
+				"kr": 5.66
+			},
+			"fr": [
+				"Devoir"
+			],
+			"kr": [
+				"해야 한다"
+			]
+		},
+		"100_verbes_fr_kr_013": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.65,
+				"kr": 0.651
+			},
+			"frequency": {
+				"fr": 5.55,
+				"kr": 5.56
+			},
+			"fr": [
+				"Mettre"
+			],
+			"kr": [
+				"놓다"
+			]
+		},
+		"100_verbes_fr_kr_014": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.474,
+				"kr": 0.654
+			},
+			"frequency": {
+				"fr": 4.32,
+				"kr": 5.58
+			},
+			"fr": [
+				"Paraître"
+			],
+			"kr": [
+				"보이다"
+			]
+		},
+		"100_verbes_fr_kr_015": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.586,
+				"kr": 0.669
+			},
+			"frequency": {
+				"fr": 5.1,
+				"kr": 5.68
+			},
+			"fr": [
+				"Rester"
+			],
+			"kr": [
+				"남다"
+			]
+		},
+		"100_verbes_fr_kr_016": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.593,
+				"kr": 0.616
+			},
+			"frequency": {
+				"fr": 5.15,
+				"kr": 5.31
+			},
+			"fr": [
+				"Croire"
+			],
+			"kr": [
+				"믿다"
+			]
+		},
+		"100_verbes_fr_kr_017": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.646,
+				"kr": 0.757
+			},
+			"frequency": {
+				"fr": 5.52,
+				"kr": 6.3
+			},
+			"fr": [
+				"Parler"
+			],
+			"kr": [
+				"이야기하다"
+			]
+		},
+		"100_verbes_fr_kr_018": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.569,
+				"kr": 0.821
+			},
+			"frequency": {
+				"fr": 4.98,
+				"kr": 6.75
+			},
+			"fr": [
+				"Porter"
+			],
+			"kr": [
+				"들다"
+			]
+		},
+		"100_verbes_fr_kr_019": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.593,
+				"kr": 0.651
+			},
+			"frequency": {
+				"fr": 5.15,
+				"kr": 5.56
+			},
+			"fr": [
+				"Laisser"
+			],
+			"kr": [
+				"두다"
+			]
+		},
+		"100_verbes_fr_kr_020": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.573,
+				"kr": 0.597
+			},
+			"frequency": {
+				"fr": 5.01,
+				"kr": 5.18
+			},
+			"fr": [
+				"Suivre"
+			],
+			"kr": [
+				"따르다"
+			]
+		},
+		"100_verbes_fr_kr_021": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.633,
+				"kr": 0.679
+			},
+			"frequency": {
+				"fr": 5.43,
+				"kr": 5.75
+			},
+			"fr": [
+				"Trouver"
+			],
+			"kr": [
+				"찾아내다"
+			]
+		},
+		"100_verbes_fr_kr_022": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.536,
+				"kr": 0.6
+			},
+			"frequency": {
+				"fr": 4.75,
+				"kr": 5.2
+			},
+			"fr": [
+				"Appeler"
+			],
+			"kr": [
+				"부르다"
+			]
+		},
+		"100_verbes_fr_kr_023": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.597,
+				"kr": 0.384
+			},
+			"frequency": {
+				"fr": 5.18,
+				"kr": 3.69
+			},
+			"fr": [
+				"Venir"
+			],
+			"kr": [
+				"오다"
+			]
+		},
+		"100_verbes_fr_kr_024": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.583,
+				"kr": 0.723
+			},
+			"frequency": {
+				"fr": 5.08,
+				"kr": 6.06
+			},
+			"fr": [
+				"Penser"
+			],
+			"kr": [
+				"생각하다"
+			]
+		},
+		"100_verbes_fr_kr_025": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.599,
+				"kr": 0.0
+			},
+			"frequency": {
+				"fr": 5.19,
+				"kr": 0.0
+			},
+			"fr": [
+				"Sortir"
+			],
+			"kr": [
+				"나가다"
+			]
+		},
+		"100_verbes_fr_kr_026": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.556,
+				"kr": 0.551
+			},
+			"frequency": {
+				"fr": 4.89,
+				"kr": 4.86
+			},
+			"fr": [
+				"Revenir"
+			],
+			"kr": [
+				"돌아가다"
+			]
+		},
+		"100_verbes_fr_kr_027": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.66,
+				"kr": 0.664
+			},
+			"frequency": {
+				"fr": 5.62,
+				"kr": 5.65
+			},
+			"fr": [
+				"Prendre"
+			],
+			"kr": [
+				"잡다"
+			]
+		},
+		"100_verbes_fr_kr_028": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.56,
+				"kr": 0.733
+			},
+			"frequency": {
+				"fr": 4.92,
+				"kr": 6.13
+			},
+			"fr": [
+				"Connaître"
+			],
+			"kr": [
+				"알고 지내다"
+			]
+		},
+		"100_verbes_fr_kr_029": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.601,
+				"kr": 0.703
+			},
+			"frequency": {
+				"fr": 5.21,
+				"kr": 5.92
+			},
+			"fr": [
+				"Vivre"
+			],
+			"kr": [
+				"살다"
+			]
+		},
+		"100_verbes_fr_kr_030": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.526,
+				"kr": 0.571
+			},
+			"frequency": {
+				"fr": 4.68,
+				"kr": 5.0
+			},
+			"fr": [
+				"Sentir"
+			],
+			"kr": [
+				"느끼다"
+			]
+		},
+		"100_verbes_fr_kr_031": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.507,
+				"kr": 0.526
+			},
+			"frequency": {
+				"fr": 4.55,
+				"kr": 4.68
+			},
+			"fr": [
+				"Traiter"
+			],
+			"kr": [
+				"다루다"
+			]
+		},
+		"100_verbes_fr_kr_032": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.576,
+				"kr": 0.686
+			},
+			"frequency": {
+				"fr": 5.03,
+				"kr": 5.8
+			},
+			"fr": [
+				"Regarder"
+			],
+			"kr": [
+				"바라보다"
+			]
+		},
+		"100_verbes_fr_kr_033": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.494,
+				"kr": 0.0
+			},
+			"frequency": {
+				"fr": 4.46,
+				"kr": 0.0
+			},
+			"fr": [
+				"Raconter"
+			],
+			"kr": [
+				"들려주다"
+			]
+		},
+		"100_verbes_fr_kr_034": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.561,
+				"kr": 0.689
+			},
+			"frequency": {
+				"fr": 4.93,
+				"kr": 5.82
+			},
+			"fr": [
+				"Commencer"
+			],
+			"kr": [
+				"시작하다"
+			]
+		},
+		"100_verbes_fr_kr_035": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.574,
+				"kr": 0.579
+			},
+			"frequency": {
+				"fr": 5.02,
+				"kr": 5.05
+			},
+			"fr": [
+				"Attendre"
+			],
+			"kr": [
+				"기다리다"
+			]
+		},
+		"100_verbes_fr_kr_036": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.58,
+				"kr": 0.679
+			},
+			"frequency": {
+				"fr": 5.06,
+				"kr": 5.75
+			},
+			"fr": [
+				"Chercher"
+			],
+			"kr": [
+				"찾다"
+			]
+		},
+		"100_verbes_fr_kr_037": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.461,
+				"kr": 0.611
+			},
+			"frequency": {
+				"fr": 4.23,
+				"kr": 5.28
+			},
+			"fr": [
+				"Exister"
+			],
+			"kr": [
+				"존재하다"
+			]
+		},
+		"100_verbes_fr_kr_038": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.539,
+				"kr": 0.609
+			},
+			"frequency": {
+				"fr": 4.77,
+				"kr": 5.26
+			},
+			"fr": [
+				"Entrer"
+			],
+			"kr": [
+				"들어가다"
+			]
+		},
+		"100_verbes_fr_kr_039": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.576,
+				"kr": 0.794
+			},
+			"frequency": {
+				"fr": 5.03,
+				"kr": 6.56
+			},
+			"fr": [
+				"Travailler"
+			],
+			"kr": [
+				"일하다"
+			]
+		},
+		"100_verbes_fr_kr_040": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.553,
+				"kr": 0.657
+			},
+			"frequency": {
+				"fr": 4.87,
+				"kr": 5.6
+			},
+			"fr": [
+				"Écrire"
+			],
+			"kr": [
+				"쓰다"
+			]
+		},
+		"100_verbes_fr_kr_041": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.574,
+				"kr": 0.571
+			},
+			"frequency": {
+				"fr": 5.02,
+				"kr": 5.0
+			},
+			"fr": [
+				"Perdre"
+			],
+			"kr": [
+				"잃다"
+			]
+		},
+		"100_verbes_fr_kr_042": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.519,
+				"kr": 0.58
+			},
+			"frequency": {
+				"fr": 4.63,
+				"kr": 5.06
+			},
+			"fr": [
+				"Produire"
+			],
+			"kr": [
+				"생산하다"
+			]
+		},
+		"100_verbes_fr_kr_043": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.519,
+				"kr": 0.604
+			},
+			"frequency": {
+				"fr": 4.63,
+				"kr": 5.23
+			},
+			"fr": [
+				"Se produire"
+			],
+			"kr": [
+				"발생하다"
+			]
+		},
+		"100_verbes_fr_kr_044": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.591,
+				"kr": 0.617
+			},
+			"frequency": {
+				"fr": 5.14,
+				"kr": 5.32
+			},
+			"fr": [
+				"Comprendre"
+			],
+			"kr": [
+				"이해하다"
+			]
+		},
+		"100_verbes_fr_kr_045": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.591,
+				"kr": 0.559
+			},
+			"frequency": {
+				"fr": 5.14,
+				"kr": 4.91
+			},
+			"fr": [
+				"Demander (quelque chose)"
+			],
+			"kr": [
+				"요청하다"
+			]
+		},
+		"100_verbes_fr_kr_046": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.541,
+				"kr": 0.73
+			},
+			"frequency": {
+				"fr": 4.79,
+				"kr": 6.11
+			},
+			"fr": [
+				"Recevoir"
+			],
+			"kr": [
+				"받다"
+			]
+		},
+		"100_verbes_fr_kr_047": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.529,
+				"kr": 0.617
+			},
+			"frequency": {
+				"fr": 4.7,
+				"kr": 5.32
+			},
+			"fr": [
+				"Se rappeler"
+			],
+			"kr": [
+				"기억하다"
+			]
+		},
+		"100_verbes_fr_kr_048": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.483,
+				"kr": 0.506
+			},
+			"frequency": {
+				"fr": 4.38,
+				"kr": 4.54
+			},
+			"fr": [
+				"Terminer"
+			],
+			"kr": [
+				"끝내다"
+			]
+		},
+		"100_verbes_fr_kr_049": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.554,
+				"kr": 0.499
+			},
+			"frequency": {
+				"fr": 4.88,
+				"kr": 4.49
+			},
+			"fr": [
+				"Permettre"
+			],
+			"kr": [
+				"허락하다"
+			]
+		},
+		"100_verbes_fr_kr_050": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.46,
+				"kr": 0.56
+			},
+			"frequency": {
+				"fr": 4.22,
+				"kr": 4.92
+			},
+			"fr": [
+				"Apparaître"
+			],
+			"kr": [
+				"나타나다"
+			]
+		},
+		"100_verbes_fr_kr_051": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.567,
+				"kr": 0.627
+			},
+			"frequency": {
+				"fr": 4.97,
+				"kr": 5.39
+			},
+			"fr": [
+				"Obtenir"
+			],
+			"kr": [
+				"얻다"
+			]
+		},
+		"100_verbes_fr_kr_052": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"kr": 0.65
+			},
+			"fr": [
+				"Apprendre"
+			],
+			"kr": [
+				"배우다"
+			]
+		},
+		"100_verbes_fr_kr_053": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.541,
+				"kr": 0.484
+			},
+			"frequency": {
+				"fr": 4.79,
+				"kr": 4.39
+			},
+			"fr": [
+				"Servir"
+			],
+			"kr": [
+				"봉사하다"
+			]
+		},
+		"100_verbes_fr_kr_054": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"kr": 0.65
+			},
+			"fr": [
+				"Devenir"
+			],
+			"kr": [
+				"되다"
+			]
+		},
+		"100_verbes_fr_kr_055": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.63,
+				"kr": 0.674
+			},
+			"frequency": {
+				"fr": 5.41,
+				"kr": 5.72
+			},
+			"fr": [
+				"Avoir besoin"
+			],
+			"kr": [
+				"필요하다"
+			]
+		},
+		"100_verbes_fr_kr_056": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.51,
+				"kr": 0.589
+			},
+			"frequency": {
+				"fr": 4.57,
+				"kr": 5.12
+			},
+			"fr": [
+				"Maintenir"
+			],
+			"kr": [
+				"유지하다"
+			]
+		},
+		"100_verbes_fr_kr_057": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.31,
+				"kr": 0.541
+			},
+			"frequency": {
+				"fr": 3.17,
+				"kr": 4.79
+			},
+			"fr": [
+				"Résulter"
+			],
+			"kr": [
+				"결과로 나타나다"
+			]
+		},
+		"100_verbes_fr_kr_058": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.603,
+				"kr": 0.624
+			},
+			"frequency": {
+				"fr": 5.22,
+				"kr": 5.37
+			},
+			"fr": [
+				"Lire"
+			],
+			"kr": [
+				"읽다"
+			]
+		},
+		"100_verbes_fr_kr_059": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.559,
+				"kr": 0.541
+			},
+			"frequency": {
+				"fr": 4.91,
+				"kr": 4.79
+			},
+			"fr": [
+				"Tomber"
+			],
+			"kr": [
+				"떨어지다"
+			]
+		},
+		"100_verbes_fr_kr_060": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.587,
+				"kr": 0.503
+			},
+			"frequency": {
+				"fr": 5.11,
+				"kr": 4.52
+			},
+			"fr": [
+				"Changer"
+			],
+			"kr": [
+				"변하다"
+			]
+		},
+		"100_verbes_fr_kr_061": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.54,
+				"kr": 0.576
+			},
+			"frequency": {
+				"fr": 4.78,
+				"kr": 5.03
+			},
+			"fr": [
+				"Présenter"
+			],
+			"kr": [
+				"소개하다"
+			]
+		},
+		"100_verbes_fr_kr_062": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.567,
+				"kr": 0.517
+			},
+			"frequency": {
+				"fr": 4.97,
+				"kr": 4.62
+			},
+			"fr": [
+				"Créer"
+			],
+			"kr": [
+				"창조하다"
+			]
+		},
+		"100_verbes_fr_kr_063": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.55,
+				"kr": 0.646
+			},
+			"frequency": {
+				"fr": 4.85,
+				"kr": 5.52
+			},
+			"fr": [
+				"Ouvrir"
+			],
+			"kr": [
+				"열다"
+			]
+		},
+		"100_verbes_fr_kr_064": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.487,
+				"kr": 0.571
+			},
+			"frequency": {
+				"fr": 4.41,
+				"kr": 5.0
+			},
+			"fr": [
+				"Considérer"
+			],
+			"kr": [
+				"고려하다"
+			]
+		},
+		"100_verbes_fr_kr_065": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.569,
+				"kr": 0.627
+			},
+			"frequency": {
+				"fr": 4.98,
+				"kr": 5.39
+			},
+			"fr": [
+				"Entendre"
+			],
+			"kr": [
+				"들리다"
+			]
+		},
+		"100_verbes_fr_kr_066": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"kr": 0.65
+			},
+			"fr": [
+				"Répondre"
+			],
+			"kr": [
+				"대답하다"
+			]
+		},
+		"100_verbes_fr_kr_067": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.407,
+				"kr": 0.469
+			},
+			"frequency": {
+				"fr": 3.85,
+				"kr": 4.28
+			},
+			"fr": [
+				"Convertir"
+			],
+			"kr": [
+				"변환하다"
+			]
+		},
+		"100_verbes_fr_kr_068": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.571,
+				"kr": 0.514
+			},
+			"frequency": {
+				"fr": 5.0,
+				"kr": 4.6
+			},
+			"fr": [
+				"Gagner"
+			],
+			"kr": [
+				"이기다"
+			]
+		},
+		"100_verbes_fr_kr_069": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.503,
+				"kr": 0.546
+			},
+			"frequency": {
+				"fr": 4.52,
+				"kr": 4.82
+			},
+			"fr": [
+				"Former"
+			],
+			"kr": [
+				"형성하다"
+			]
+		},
+		"100_verbes_fr_kr_070": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.514,
+				"kr": 0.459
+			},
+			"frequency": {
+				"fr": 4.6,
+				"kr": 4.21
+			},
+			"fr": [
+				"Apporter"
+			],
+			"kr": [
+				"가져오다"
+			]
+		},
+		"100_verbes_fr_kr_071": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.64,
+				"kr": 0.559
+			},
+			"frequency": {
+				"fr": 5.48,
+				"kr": 4.91
+			},
+			"fr": [
+				"Partir"
+			],
+			"kr": [
+				"떠나다"
+			]
+		},
+		"100_verbes_fr_kr_072": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.536,
+				"kr": 0.674
+			},
+			"frequency": {
+				"fr": 4.75,
+				"kr": 5.72
+			},
+			"fr": [
+				"Mourir"
+			],
+			"kr": [
+				"죽다"
+			]
+		},
+		"100_verbes_fr_kr_073": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.523,
+				"kr": 0.0
+			},
+			"frequency": {
+				"fr": 4.66,
+				"kr": 0.0
+			},
+			"fr": [
+				"Accepter"
+			],
+			"kr": [
+				"받아들이다"
+			]
+		},
+		"100_verbes_fr_kr_074": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.529,
+				"kr": 0.476
+			},
+			"frequency": {
+				"fr": 4.7,
+				"kr": 4.33
+			},
+			"fr": [
+				"Réaliser"
+			],
+			"kr": [
+				"실현하다"
+			]
+		},
+		"100_verbes_fr_kr_075": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.409,
+				"kr": 0.547
+			},
+			"frequency": {
+				"fr": 3.86,
+				"kr": 4.83
+			},
+			"fr": [
+				"Supposer"
+			],
+			"kr": [
+				"가정하다"
+			]
+		},
+		"100_verbes_fr_kr_076": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"kr": 0.65
+			},
+			"fr": [
+				"Manger"
+			],
+			"kr": [
+				"먹다"
+			]
+		},
+		"100_verbes_fr_kr_077": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.501,
+				"kr": 0.429
+			},
+			"frequency": {
+				"fr": 4.51,
+				"kr": 4.0
+			},
+			"fr": [
+				"Réussir"
+			],
+			"kr": [
+				"성취하다"
+			]
+		},
+		"100_verbes_fr_kr_078": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.554,
+				"kr": 0.597
+			},
+			"frequency": {
+				"fr": 4.88,
+				"kr": 5.18
+			},
+			"fr": [
+				"Expliquer"
+			],
+			"kr": [
+				"설명하다"
+			]
+		},
+		"100_verbes_fr_kr_079": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.591,
+				"kr": 0.599
+			},
+			"frequency": {
+				"fr": 5.14,
+				"kr": 5.19
+			},
+			"fr": [
+				"Demander (une question)"
+			],
+			"kr": [
+				"질문하다"
+			]
+		},
+		"100_verbes_fr_kr_080": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.513,
+				"kr": 0.466
+			},
+			"frequency": {
+				"fr": 4.59,
+				"kr": 4.26
+			},
+			"fr": [
+				"Toucher"
+			],
+			"kr": [
+				"만지다"
+			]
+		},
+		"100_verbes_fr_kr_081": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.5,
+				"kr": 0.533
+			},
+			"frequency": {
+				"fr": 4.5,
+				"kr": 4.73
+			},
+			"fr": [
+				"Reconnaître"
+			],
+			"kr": [
+				"알아보다"
+			]
+		},
+		"100_verbes_fr_kr_082": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.496,
+				"kr": 0.58
+			},
+			"frequency": {
+				"fr": 4.47,
+				"kr": 5.06
+			},
+			"fr": [
+				"Étudier"
+			],
+			"kr": [
+				"공부하다"
+			]
+		},
+		"100_verbes_fr_kr_083": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.533,
+				"kr": 0.49
+			},
+			"frequency": {
+				"fr": 4.73,
+				"kr": 4.43
+			},
+			"fr": [
+				"Atteindre"
+			],
+			"kr": [
+				"도달하다"
+			]
+		},
+		"100_verbes_fr_kr_084": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.421,
+				"kr": 0.519
+			},
+			"frequency": {
+				"fr": 3.95,
+				"kr": 4.63
+			},
+			"fr": [
+				"Naître"
+			],
+			"kr": [
+				"태어나다"
+			]
+		},
+		"100_verbes_fr_kr_085": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.47,
+				"kr": 0.579
+			},
+			"frequency": {
+				"fr": 4.29,
+				"kr": 5.05
+			},
+			"fr": [
+				"Diriger"
+			],
+			"kr": [
+				"지도하다"
+			]
+		},
+		"100_verbes_fr_kr_086": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.496,
+				"kr": 0.583
+			},
+			"frequency": {
+				"fr": 4.47,
+				"kr": 5.08
+			},
+			"fr": [
+				"Courir"
+			],
+			"kr": [
+				"달리다"
+			]
+		},
+		"100_verbes_fr_kr_087": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.577,
+				"kr": 0.684
+			},
+			"frequency": {
+				"fr": 5.04,
+				"kr": 5.79
+			},
+			"fr": [
+				"Utiliser"
+			],
+			"kr": [
+				"사용하다"
+			]
+		},
+		"100_verbes_fr_kr_088": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.573,
+				"kr": 0.489
+			},
+			"frequency": {
+				"fr": 5.01,
+				"kr": 4.42
+			},
+			"fr": [
+				"Payer"
+			],
+			"kr": [
+				"지불하다"
+			]
+		},
+		"100_verbes_fr_kr_089": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.584,
+				"kr": 0.556
+			},
+			"frequency": {
+				"fr": 5.09,
+				"kr": 4.89
+			},
+			"fr": [
+				"Aider"
+			],
+			"kr": [
+				"도와주다"
+			]
+		},
+		"100_verbes_fr_kr_090": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.521,
+				"kr": 0.734
+			},
+			"frequency": {
+				"fr": 4.65,
+				"kr": 6.14
+			},
+			"fr": [
+				"Aimer"
+			],
+			"kr": [
+				"좋아하다"
+			]
+		},
+		"100_verbes_fr_kr_091": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.604,
+				"kr": 0.583
+			},
+			"frequency": {
+				"fr": 5.23,
+				"kr": 5.08
+			},
+			"fr": [
+				"Jouer"
+			],
+			"kr": [
+				"놀다"
+			]
+		},
+		"100_verbes_fr_kr_092": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.53,
+				"kr": 0.627
+			},
+			"frequency": {
+				"fr": 4.71,
+				"kr": 5.39
+			},
+			"fr": [
+				"Écouter"
+			],
+			"kr": [
+				"듣다"
+			]
+		},
+		"100_verbes_fr_kr_093": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.439,
+				"kr": 0.397
+			},
+			"frequency": {
+				"fr": 4.07,
+				"kr": 3.78
+			},
+			"fr": [
+				"Accomplir"
+			],
+			"kr": [
+				"완수하다"
+			]
+		},
+		"100_verbes_fr_kr_094": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.533,
+				"kr": 0.584
+			},
+			"frequency": {
+				"fr": 4.73,
+				"kr": 5.09
+			},
+			"fr": [
+				"Offrir"
+			],
+			"kr": [
+				"제공하다"
+			]
+		},
+		"100_verbes_fr_kr_095": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.543,
+				"kr": 0.62
+			},
+			"frequency": {
+				"fr": 4.8,
+				"kr": 5.34
+			},
+			"fr": [
+				"Découvrir"
+			],
+			"kr": [
+				"발견하다"
+			]
+		},
+		"100_verbes_fr_kr_096": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.506,
+				"kr": 0.821
+			},
+			"frequency": {
+				"fr": 4.54,
+				"kr": 6.75
+			},
+			"fr": [
+				"Lever"
+			],
+			"kr": [
+				"올리다"
+			]
+		},
+		"100_verbes_fr_kr_097": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.563,
+				"kr": 0.569
+			},
+			"frequency": {
+				"fr": 4.94,
+				"kr": 4.98
+			},
+			"fr": [
+				"Essayer"
+			],
+			"kr": [
+				"시도하다"
+			]
+		},
+		"100_verbes_fr_kr_098": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"kr": 0.65
+			},
+			"fr": [
+				"Dormir"
+			],
+			"kr": [
+				"자다"
+			]
+		},
+		"100_verbes_fr_kr_099": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.549,
+				"kr": 0.583
+			},
+			"frequency": {
+				"fr": 4.84,
+				"kr": 5.08
+			},
+			"fr": [
+				"Oublier"
+			],
+			"kr": [
+				"잊다"
+			]
+		},
+		"100_verbes_fr_kr_100": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.439,
+				"kr": 0.487
+			},
+			"frequency": {
+				"fr": 4.07,
+				"kr": 4.41
+			},
+			"fr": [
+				"Enseigner"
+			],
+			"kr": [
+				"가르치다"
+			]
+		}
+	}
+}

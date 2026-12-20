@@ -1,0 +1,1314 @@
+{
+	"schema": 2,
+	"id": "100_noms_fr_it",
+	"name": {
+		"fr": "100 noms les plus utilisés (fr → it)",
+		"it": "100 nomi più usati (FR → IT)"
+	},
+	"langs": [
+		"fr",
+		"it"
+	],
+	"elements": {
+		"100_noms_fr_it_001": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"l'homme"
+			],
+			"it": [
+				"l'uomo"
+			]
+		},
+		"100_noms_fr_it_002": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la femme"
+			],
+			"it": [
+				"la donna"
+			]
+		},
+		"100_noms_fr_it_003": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la personne"
+			],
+			"it": [
+				"la persona"
+			]
+		},
+		"100_noms_fr_it_004": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"l'enfant"
+			],
+			"it": [
+				"il bambino"
+			]
+		},
+		"100_noms_fr_it_005": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la famille"
+			],
+			"it": [
+				"la famiglia"
+			]
+		},
+		"100_noms_fr_it_006": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le père"
+			],
+			"it": [
+				"il padre"
+			]
+		},
+		"100_noms_fr_it_007": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la mère"
+			],
+			"it": [
+				"la madre"
+			]
+		},
+		"100_noms_fr_it_008": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le frère"
+			],
+			"it": [
+				"il fratello"
+			]
+		},
+		"100_noms_fr_it_009": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la sœur"
+			],
+			"it": [
+				"la sorella"
+			]
+		},
+		"100_noms_fr_it_010": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le fils"
+			],
+			"it": [
+				"il figlio"
+			]
+		},
+		"100_noms_fr_it_011": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la fille"
+			],
+			"it": [
+				"la figlia"
+			]
+		},
+		"100_noms_fr_it_012": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"l'ami"
+			],
+			"it": [
+				"l'amico"
+			]
+		},
+		"100_noms_fr_it_013": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la maison"
+			],
+			"it": [
+				"la casa"
+			]
+		},
+		"100_noms_fr_it_014": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"l'appartement"
+			],
+			"it": [
+				"l'appartamento"
+			]
+		},
+		"100_noms_fr_it_015": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la chambre"
+			],
+			"it": [
+				"la camera"
+			]
+		},
+		"100_noms_fr_it_016": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la cuisine"
+			],
+			"it": [
+				"la cucina"
+			]
+		},
+		"100_noms_fr_it_017": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la salle de bain"
+			],
+			"it": [
+				"il bagno"
+			]
+		},
+		"100_noms_fr_it_018": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la porte"
+			],
+			"it": [
+				"la porta"
+			]
+		},
+		"100_noms_fr_it_019": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la fenêtre"
+			],
+			"it": [
+				"la finestra"
+			]
+		},
+		"100_noms_fr_it_020": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la table"
+			],
+			"it": [
+				"il tavolo"
+			]
+		},
+		"100_noms_fr_it_021": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la chaise"
+			],
+			"it": [
+				"la sedia"
+			]
+		},
+		"100_noms_fr_it_022": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le lit"
+			],
+			"it": [
+				"il letto"
+			]
+		},
+		"100_noms_fr_it_023": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la voiture"
+			],
+			"it": [
+				"la macchina"
+			]
+		},
+		"100_noms_fr_it_024": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le train"
+			],
+			"it": [
+				"il treno"
+			]
+		},
+		"100_noms_fr_it_025": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"l'avion"
+			],
+			"it": [
+				"l'aereo"
+			]
+		},
+		"100_noms_fr_it_026": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la rue"
+			],
+			"it": [
+				"la strada"
+			]
+		},
+		"100_noms_fr_it_027": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la ville"
+			],
+			"it": [
+				"la città"
+			]
+		},
+		"100_noms_fr_it_028": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le pays"
+			],
+			"it": [
+				"il paese"
+			]
+		},
+		"100_noms_fr_it_029": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le monde"
+			],
+			"it": [
+				"il mondo"
+			]
+		},
+		"100_noms_fr_it_030": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la vie"
+			],
+			"it": [
+				"la vita"
+			]
+		},
+		"100_noms_fr_it_031": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le temps"
+			],
+			"it": [
+				"il tempo"
+			]
+		},
+		"100_noms_fr_it_032": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le jour"
+			],
+			"it": [
+				"il giorno"
+			]
+		},
+		"100_noms_fr_it_033": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la nuit"
+			],
+			"it": [
+				"la notte"
+			]
+		},
+		"100_noms_fr_it_034": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le matin"
+			],
+			"it": [
+				"la mattina"
+			]
+		},
+		"100_noms_fr_it_035": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le soir"
+			],
+			"it": [
+				"la sera"
+			]
+		},
+		"100_noms_fr_it_036": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"l'année"
+			],
+			"it": [
+				"l'anno"
+			]
+		},
+		"100_noms_fr_it_037": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le mois"
+			],
+			"it": [
+				"il mese"
+			]
+		},
+		"100_noms_fr_it_038": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la semaine"
+			],
+			"it": [
+				"la settimana"
+			]
+		},
+		"100_noms_fr_it_039": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"l'heure"
+			],
+			"it": [
+				"l'ora"
+			]
+		},
+		"100_noms_fr_it_040": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le moment"
+			],
+			"it": [
+				"il momento"
+			]
+		},
+		"100_noms_fr_it_041": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le travail"
+			],
+			"it": [
+				"il lavoro"
+			]
+		},
+		"100_noms_fr_it_042": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"l'école"
+			],
+			"it": [
+				"la scuola"
+			]
+		},
+		"100_noms_fr_it_043": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"l'université"
+			],
+			"it": [
+				"l'università"
+			]
+		},
+		"100_noms_fr_it_044": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le professeur"
+			],
+			"it": [
+				"il professore"
+			]
+		},
+		"100_noms_fr_it_045": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"l'étudiant"
+			],
+			"it": [
+				"lo studente"
+			]
+		},
+		"100_noms_fr_it_046": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le livre"
+			],
+			"it": [
+				"il libro"
+			]
+		},
+		"100_noms_fr_it_047": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la page"
+			],
+			"it": [
+				"la pagina"
+			]
+		},
+		"100_noms_fr_it_048": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le mot"
+			],
+			"it": [
+				"la parola"
+			]
+		},
+		"100_noms_fr_it_049": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la langue"
+			],
+			"it": [
+				"la lingua"
+			]
+		},
+		"100_noms_fr_it_050": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la phrase"
+			],
+			"it": [
+				"la frase"
+			]
+		},
+		"100_noms_fr_it_051": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le nom"
+			],
+			"it": [
+				"il nome"
+			]
+		},
+		"100_noms_fr_it_052": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le numéro"
+			],
+			"it": [
+				"il numero"
+			]
+		},
+		"100_noms_fr_it_053": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"l'eau"
+			],
+			"it": [
+				"l'acqua"
+			]
+		},
+		"100_noms_fr_it_054": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le pain"
+			],
+			"it": [
+				"il pane"
+			]
+		},
+		"100_noms_fr_it_055": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le vin"
+			],
+			"it": [
+				"il vino"
+			]
+		},
+		"100_noms_fr_it_056": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le café"
+			],
+			"it": [
+				"il caffè"
+			]
+		},
+		"100_noms_fr_it_057": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le lait"
+			],
+			"it": [
+				"il latte"
+			]
+		},
+		"100_noms_fr_it_058": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la viande"
+			],
+			"it": [
+				"la carne"
+			]
+		},
+		"100_noms_fr_it_059": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le poisson"
+			],
+			"it": [
+				"il pesce"
+			]
+		},
+		"100_noms_fr_it_060": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le fruit"
+			],
+			"it": [
+				"la frutta"
+			]
+		},
+		"100_noms_fr_it_061": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le légume"
+			],
+			"it": [
+				"la verdura"
+			]
+		},
+		"100_noms_fr_it_062": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le repas"
+			],
+			"it": [
+				"il pasto"
+			]
+		},
+		"100_noms_fr_it_063": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le petit-déjeuner"
+			],
+			"it": [
+				"la colazione"
+			]
+		},
+		"100_noms_fr_it_064": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le déjeuner"
+			],
+			"it": [
+				"il pranzo"
+			]
+		},
+		"100_noms_fr_it_065": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le dîner"
+			],
+			"it": [
+				"la cena"
+			]
+		},
+		"100_noms_fr_it_066": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le restaurant"
+			],
+			"it": [
+				"il ristorante"
+			]
+		},
+		"100_noms_fr_it_067": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le magasin"
+			],
+			"it": [
+				"il negozio"
+			]
+		},
+		"100_noms_fr_it_068": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le marché"
+			],
+			"it": [
+				"il mercato"
+			]
+		},
+		"100_noms_fr_it_069": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"l'argent"
+			],
+			"it": [
+				"i soldi"
+			]
+		},
+		"100_noms_fr_it_070": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le prix"
+			],
+			"it": [
+				"il prezzo"
+			]
+		},
+		"100_noms_fr_it_071": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le billet"
+			],
+			"it": [
+				"il biglietto"
+			]
+		},
+		"100_noms_fr_it_072": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le médecin"
+			],
+			"it": [
+				"il medico"
+			]
+		},
+		"100_noms_fr_it_073": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"l'hôpital"
+			],
+			"it": [
+				"l'ospedale"
+			]
+		},
+		"100_noms_fr_it_074": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la santé"
+			],
+			"it": [
+				"la salute"
+			]
+		},
+		"100_noms_fr_it_075": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le corps"
+			],
+			"it": [
+				"il corpo"
+			]
+		},
+		"100_noms_fr_it_076": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la tête"
+			],
+			"it": [
+				"la testa"
+			]
+		},
+		"100_noms_fr_it_077": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la main"
+			],
+			"it": [
+				"la mano"
+			]
+		},
+		"100_noms_fr_it_078": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le pied"
+			],
+			"it": [
+				"il piede"
+			]
+		},
+		"100_noms_fr_it_079": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le cœur"
+			],
+			"it": [
+				"il cuore"
+			]
+		},
+		"100_noms_fr_it_080": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"l'œil"
+			],
+			"it": [
+				"l'occhio"
+			]
+		},
+		"100_noms_fr_it_081": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la musique"
+			],
+			"it": [
+				"la musica"
+			]
+		},
+		"100_noms_fr_it_082": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la chanson"
+			],
+			"it": [
+				"la canzone"
+			]
+		},
+		"100_noms_fr_it_083": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le film"
+			],
+			"it": [
+				"il film"
+			]
+		},
+		"100_noms_fr_it_084": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le jeu"
+			],
+			"it": [
+				"il gioco"
+			]
+		},
+		"100_noms_fr_it_085": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le sport"
+			],
+			"it": [
+				"lo sport"
+			]
+		},
+		"100_noms_fr_it_086": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le voyage"
+			],
+			"it": [
+				"il viaggio"
+			]
+		},
+		"100_noms_fr_it_087": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"les vacances"
+			],
+			"it": [
+				"le vacanze"
+			]
+		},
+		"100_noms_fr_it_088": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la mer"
+			],
+			"it": [
+				"il mare"
+			]
+		},
+		"100_noms_fr_it_089": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la montagne"
+			],
+			"it": [
+				"la montagna"
+			]
+		},
+		"100_noms_fr_it_090": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le soleil"
+			],
+			"it": [
+				"il sole"
+			]
+		},
+		"100_noms_fr_it_091": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la pluie"
+			],
+			"it": [
+				"la pioggia"
+			]
+		},
+		"100_noms_fr_it_092": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le vent"
+			],
+			"it": [
+				"il vento"
+			]
+		},
+		"100_noms_fr_it_093": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"l'arbre"
+			],
+			"it": [
+				"l'albero"
+			]
+		},
+		"100_noms_fr_it_094": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la fleur"
+			],
+			"it": [
+				"il fiore"
+			]
+		},
+		"100_noms_fr_it_095": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"l'animal"
+			],
+			"it": [
+				"l'animale"
+			]
+		},
+		"100_noms_fr_it_096": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le chien"
+			],
+			"it": [
+				"il cane"
+			]
+		},
+		"100_noms_fr_it_097": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"le chat"
+			],
+			"it": [
+				"il gatto"
+			]
+		},
+		"100_noms_fr_it_098": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"l'histoire"
+			],
+			"it": [
+				"la storia"
+			]
+		},
+		"100_noms_fr_it_099": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la question"
+			],
+			"it": [
+				"la domanda"
+			]
+		},
+		"100_noms_fr_it_100": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"it": 0.6
+			},
+			"fr": [
+				"la réponse"
+			],
+			"it": [
+				"la risposta"
+			]
+		}
+	}
+}

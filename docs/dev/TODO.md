@@ -5,7 +5,7 @@
 > This is the current, prioritized roadmap. Completed release history is in git;
 > finished implementation checklists are intentionally not kept here.
 
-## Current state (0.9.9.0)
+## Current state (0.9.9.0.1)
 
 - `fr→de` and `en→fr` courses are complete with exercises and handcrafted lesson sheets.
 - Lesson sheet validation is wired into quiz results and counts toward mastery statistics.
@@ -78,6 +78,7 @@ See `docs/dev/CONTENT_GUIDE.md` for the detailed content inventory and expansion
 
 ### 4. Statistics follow-ups — P2
 
+- [ ] Deduplicate mastered and available vocabulary globally in statistics using a stable vocabulary hash (language pair + normalized source word + normalized target word) instead of counting `sheet|elt` separately across sheets.
 - [ ] Add optional sheet/lesson filtering on the global statistics page.
 - [ ] Add date/value hover or tap details on curves if useful on mobile.
 - [ ] Add remaining breakdowns (by unit, exercise type, most-practiced words).

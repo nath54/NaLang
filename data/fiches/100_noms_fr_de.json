@@ -1,0 +1,1314 @@
+{
+	"schema": 2,
+	"id": "100_noms_fr_de",
+	"name": {
+		"fr": "100 noms les plus utilisés (fr → de)",
+		"de": "100 meistbenutzte Substantive (FR → DE)"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"elements": {
+		"100_noms_fr_de_001": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"l'homme"
+			],
+			"de": [
+				"der Mann"
+			]
+		},
+		"100_noms_fr_de_002": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la femme"
+			],
+			"de": [
+				"die Frau"
+			]
+		},
+		"100_noms_fr_de_003": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la personne"
+			],
+			"de": [
+				"die Person"
+			]
+		},
+		"100_noms_fr_de_004": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"l'enfant"
+			],
+			"de": [
+				"das Kind"
+			]
+		},
+		"100_noms_fr_de_005": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la famille"
+			],
+			"de": [
+				"die Familie"
+			]
+		},
+		"100_noms_fr_de_006": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le père"
+			],
+			"de": [
+				"der Vater"
+			]
+		},
+		"100_noms_fr_de_007": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la mère"
+			],
+			"de": [
+				"die Mutter"
+			]
+		},
+		"100_noms_fr_de_008": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le frère"
+			],
+			"de": [
+				"der Bruder"
+			]
+		},
+		"100_noms_fr_de_009": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la sœur"
+			],
+			"de": [
+				"die Schwester"
+			]
+		},
+		"100_noms_fr_de_010": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le fils"
+			],
+			"de": [
+				"der Sohn"
+			]
+		},
+		"100_noms_fr_de_011": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la fille"
+			],
+			"de": [
+				"die Tochter"
+			]
+		},
+		"100_noms_fr_de_012": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"l'ami"
+			],
+			"de": [
+				"der Freund"
+			]
+		},
+		"100_noms_fr_de_013": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la maison"
+			],
+			"de": [
+				"das Haus"
+			]
+		},
+		"100_noms_fr_de_014": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"l'appartement"
+			],
+			"de": [
+				"die Wohnung"
+			]
+		},
+		"100_noms_fr_de_015": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la chambre"
+			],
+			"de": [
+				"das Schlafzimmer"
+			]
+		},
+		"100_noms_fr_de_016": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la cuisine"
+			],
+			"de": [
+				"die Küche"
+			]
+		},
+		"100_noms_fr_de_017": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la salle de bain"
+			],
+			"de": [
+				"das Badezimmer"
+			]
+		},
+		"100_noms_fr_de_018": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la porte"
+			],
+			"de": [
+				"die Tür"
+			]
+		},
+		"100_noms_fr_de_019": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la fenêtre"
+			],
+			"de": [
+				"das Fenster"
+			]
+		},
+		"100_noms_fr_de_020": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la table"
+			],
+			"de": [
+				"der Tisch"
+			]
+		},
+		"100_noms_fr_de_021": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la chaise"
+			],
+			"de": [
+				"der Stuhl"
+			]
+		},
+		"100_noms_fr_de_022": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le lit"
+			],
+			"de": [
+				"das Bett"
+			]
+		},
+		"100_noms_fr_de_023": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la voiture"
+			],
+			"de": [
+				"das Auto"
+			]
+		},
+		"100_noms_fr_de_024": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le train"
+			],
+			"de": [
+				"der Zug"
+			]
+		},
+		"100_noms_fr_de_025": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"l'avion"
+			],
+			"de": [
+				"das Flugzeug"
+			]
+		},
+		"100_noms_fr_de_026": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la rue"
+			],
+			"de": [
+				"die Straße"
+			]
+		},
+		"100_noms_fr_de_027": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la ville"
+			],
+			"de": [
+				"die Stadt"
+			]
+		},
+		"100_noms_fr_de_028": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le pays"
+			],
+			"de": [
+				"das Land"
+			]
+		},
+		"100_noms_fr_de_029": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le monde"
+			],
+			"de": [
+				"die Welt"
+			]
+		},
+		"100_noms_fr_de_030": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la vie"
+			],
+			"de": [
+				"das Leben"
+			]
+		},
+		"100_noms_fr_de_031": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le temps"
+			],
+			"de": [
+				"die Zeit"
+			]
+		},
+		"100_noms_fr_de_032": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le jour"
+			],
+			"de": [
+				"der Tag"
+			]
+		},
+		"100_noms_fr_de_033": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la nuit"
+			],
+			"de": [
+				"die Nacht"
+			]
+		},
+		"100_noms_fr_de_034": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le matin"
+			],
+			"de": [
+				"der Morgen"
+			]
+		},
+		"100_noms_fr_de_035": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le soir"
+			],
+			"de": [
+				"der Abend"
+			]
+		},
+		"100_noms_fr_de_036": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"l'année"
+			],
+			"de": [
+				"das Jahr"
+			]
+		},
+		"100_noms_fr_de_037": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le mois"
+			],
+			"de": [
+				"der Monat"
+			]
+		},
+		"100_noms_fr_de_038": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la semaine"
+			],
+			"de": [
+				"die Woche"
+			]
+		},
+		"100_noms_fr_de_039": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"l'heure"
+			],
+			"de": [
+				"die Stunde"
+			]
+		},
+		"100_noms_fr_de_040": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le moment"
+			],
+			"de": [
+				"der Moment"
+			]
+		},
+		"100_noms_fr_de_041": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le travail"
+			],
+			"de": [
+				"die Arbeit"
+			]
+		},
+		"100_noms_fr_de_042": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"l'école"
+			],
+			"de": [
+				"die Schule"
+			]
+		},
+		"100_noms_fr_de_043": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"l'université"
+			],
+			"de": [
+				"die Universität"
+			]
+		},
+		"100_noms_fr_de_044": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le professeur"
+			],
+			"de": [
+				"der Lehrer"
+			]
+		},
+		"100_noms_fr_de_045": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"l'étudiant"
+			],
+			"de": [
+				"der Student"
+			]
+		},
+		"100_noms_fr_de_046": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le livre"
+			],
+			"de": [
+				"das Buch"
+			]
+		},
+		"100_noms_fr_de_047": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la page"
+			],
+			"de": [
+				"die Seite"
+			]
+		},
+		"100_noms_fr_de_048": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le mot"
+			],
+			"de": [
+				"das Wort"
+			]
+		},
+		"100_noms_fr_de_049": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la langue"
+			],
+			"de": [
+				"die Sprache"
+			]
+		},
+		"100_noms_fr_de_050": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la phrase"
+			],
+			"de": [
+				"der Satz"
+			]
+		},
+		"100_noms_fr_de_051": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le nom"
+			],
+			"de": [
+				"der Name"
+			]
+		},
+		"100_noms_fr_de_052": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le numéro"
+			],
+			"de": [
+				"die Nummer"
+			]
+		},
+		"100_noms_fr_de_053": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"l'eau"
+			],
+			"de": [
+				"das Wasser"
+			]
+		},
+		"100_noms_fr_de_054": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le pain"
+			],
+			"de": [
+				"das Brot"
+			]
+		},
+		"100_noms_fr_de_055": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le vin"
+			],
+			"de": [
+				"der Wein"
+			]
+		},
+		"100_noms_fr_de_056": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le café"
+			],
+			"de": [
+				"der Kaffee"
+			]
+		},
+		"100_noms_fr_de_057": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le lait"
+			],
+			"de": [
+				"die Milch"
+			]
+		},
+		"100_noms_fr_de_058": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la viande"
+			],
+			"de": [
+				"das Fleisch"
+			]
+		},
+		"100_noms_fr_de_059": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le poisson"
+			],
+			"de": [
+				"der Fisch"
+			]
+		},
+		"100_noms_fr_de_060": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le fruit"
+			],
+			"de": [
+				"das Obst"
+			]
+		},
+		"100_noms_fr_de_061": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le légume"
+			],
+			"de": [
+				"das Gemüse"
+			]
+		},
+		"100_noms_fr_de_062": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le repas"
+			],
+			"de": [
+				"die Mahlzeit"
+			]
+		},
+		"100_noms_fr_de_063": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le petit-déjeuner"
+			],
+			"de": [
+				"das Frühstück"
+			]
+		},
+		"100_noms_fr_de_064": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le déjeuner"
+			],
+			"de": [
+				"das Mittagessen"
+			]
+		},
+		"100_noms_fr_de_065": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le dîner"
+			],
+			"de": [
+				"das Abendessen"
+			]
+		},
+		"100_noms_fr_de_066": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le restaurant"
+			],
+			"de": [
+				"das Restaurant"
+			]
+		},
+		"100_noms_fr_de_067": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le magasin"
+			],
+			"de": [
+				"das Geschäft"
+			]
+		},
+		"100_noms_fr_de_068": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le marché"
+			],
+			"de": [
+				"der Markt"
+			]
+		},
+		"100_noms_fr_de_069": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"l'argent"
+			],
+			"de": [
+				"das Geld"
+			]
+		},
+		"100_noms_fr_de_070": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le prix"
+			],
+			"de": [
+				"der Preis"
+			]
+		},
+		"100_noms_fr_de_071": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le billet"
+			],
+			"de": [
+				"die Fahrkarte"
+			]
+		},
+		"100_noms_fr_de_072": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le médecin"
+			],
+			"de": [
+				"der Arzt"
+			]
+		},
+		"100_noms_fr_de_073": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"l'hôpital"
+			],
+			"de": [
+				"das Krankenhaus"
+			]
+		},
+		"100_noms_fr_de_074": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la santé"
+			],
+			"de": [
+				"die Gesundheit"
+			]
+		},
+		"100_noms_fr_de_075": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le corps"
+			],
+			"de": [
+				"der Körper"
+			]
+		},
+		"100_noms_fr_de_076": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la tête"
+			],
+			"de": [
+				"der Kopf"
+			]
+		},
+		"100_noms_fr_de_077": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la main"
+			],
+			"de": [
+				"die Hand"
+			]
+		},
+		"100_noms_fr_de_078": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le pied"
+			],
+			"de": [
+				"der Fuß"
+			]
+		},
+		"100_noms_fr_de_079": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le cœur"
+			],
+			"de": [
+				"das Herz"
+			]
+		},
+		"100_noms_fr_de_080": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"l'œil"
+			],
+			"de": [
+				"das Auge"
+			]
+		},
+		"100_noms_fr_de_081": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la musique"
+			],
+			"de": [
+				"die Musik"
+			]
+		},
+		"100_noms_fr_de_082": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la chanson"
+			],
+			"de": [
+				"das Lied"
+			]
+		},
+		"100_noms_fr_de_083": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le film"
+			],
+			"de": [
+				"der Film"
+			]
+		},
+		"100_noms_fr_de_084": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le jeu"
+			],
+			"de": [
+				"das Spiel"
+			]
+		},
+		"100_noms_fr_de_085": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le sport"
+			],
+			"de": [
+				"der Sport"
+			]
+		},
+		"100_noms_fr_de_086": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le voyage"
+			],
+			"de": [
+				"die Reise"
+			]
+		},
+		"100_noms_fr_de_087": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"les vacances"
+			],
+			"de": [
+				"die Ferien"
+			]
+		},
+		"100_noms_fr_de_088": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la mer"
+			],
+			"de": [
+				"das Meer"
+			]
+		},
+		"100_noms_fr_de_089": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la montagne"
+			],
+			"de": [
+				"der Berg"
+			]
+		},
+		"100_noms_fr_de_090": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le soleil"
+			],
+			"de": [
+				"die Sonne"
+			]
+		},
+		"100_noms_fr_de_091": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la pluie"
+			],
+			"de": [
+				"der Regen"
+			]
+		},
+		"100_noms_fr_de_092": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le vent"
+			],
+			"de": [
+				"der Wind"
+			]
+		},
+		"100_noms_fr_de_093": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"l'arbre"
+			],
+			"de": [
+				"der Baum"
+			]
+		},
+		"100_noms_fr_de_094": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la fleur"
+			],
+			"de": [
+				"die Blume"
+			]
+		},
+		"100_noms_fr_de_095": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"l'animal"
+			],
+			"de": [
+				"das Tier"
+			]
+		},
+		"100_noms_fr_de_096": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le chien"
+			],
+			"de": [
+				"der Hund"
+			]
+		},
+		"100_noms_fr_de_097": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"le chat"
+			],
+			"de": [
+				"die Katze"
+			]
+		},
+		"100_noms_fr_de_098": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"l'histoire"
+			],
+			"de": [
+				"die Geschichte"
+			]
+		},
+		"100_noms_fr_de_099": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la question"
+			],
+			"de": [
+				"die Frage"
+			]
+		},
+		"100_noms_fr_de_100": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"la réponse"
+			],
+			"de": [
+				"die Antwort"
+			]
+		}
+	}
+}

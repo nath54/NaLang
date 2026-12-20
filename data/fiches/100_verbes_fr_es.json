@@ -1,0 +1,1694 @@
+{
+	"schema": 2,
+	"id": "100_verbes_fr_es",
+	"name": {
+		"fr": "100 verbes les plus utilisés (fr → es)",
+		"es": "100 verbos más usados (FR → ES)"
+	},
+	"langs": [
+		"fr",
+		"es"
+	],
+	"elements": {
+		"100_verbes_fr_es_001": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.769,
+				"es": 0.753
+			},
+			"frequency": {
+				"fr": 6.38,
+				"es": 6.27
+			},
+			"fr": [
+				"Être"
+			],
+			"es": [
+				"Ser"
+			]
+		},
+		"100_verbes_fr_es_002": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.726,
+				"es": 0.687
+			},
+			"frequency": {
+				"fr": 6.08,
+				"es": 5.81
+			},
+			"fr": [
+				"Avoir"
+			],
+			"es": [
+				"Tener"
+			]
+		},
+		"100_verbes_fr_es_003": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.763,
+				"es": 0.724
+			},
+			"frequency": {
+				"fr": 6.34,
+				"es": 6.07
+			},
+			"fr": [
+				"Faire"
+			],
+			"es": [
+				"Hacer"
+			]
+		},
+		"100_verbes_fr_es_004": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.709,
+				"es": 0.683
+			},
+			"frequency": {
+				"fr": 5.96,
+				"es": 5.78
+			},
+			"fr": [
+				"Dire"
+			],
+			"es": [
+				"Decir"
+			]
+		},
+		"100_verbes_fr_es_005": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.659,
+				"es": 0.664
+			},
+			"frequency": {
+				"fr": 5.61,
+				"es": 5.65
+			},
+			"fr": [
+				"Aller"
+			],
+			"es": [
+				"Ir"
+			]
+		},
+		"100_verbes_fr_es_006": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.643,
+				"es": 0.669
+			},
+			"frequency": {
+				"fr": 5.5,
+				"es": 5.68
+			},
+			"fr": [
+				"Pouvoir"
+			],
+			"es": [
+				"Poder"
+			]
+		},
+		"100_verbes_fr_es_007": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.706,
+				"es": 0.707
+			},
+			"frequency": {
+				"fr": 5.94,
+				"es": 5.95
+			},
+			"fr": [
+				"Voir"
+			],
+			"es": [
+				"Ver"
+			]
+		},
+		"100_verbes_fr_es_008": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.554,
+				"es": 0.536
+			},
+			"frequency": {
+				"fr": 4.88,
+				"es": 4.75
+			},
+			"fr": [
+				"Vouloir"
+			],
+			"es": [
+				"Querer"
+			]
+		},
+		"100_verbes_fr_es_009": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.644,
+				"es": 0.641
+			},
+			"frequency": {
+				"fr": 5.51,
+				"es": 5.49
+			},
+			"fr": [
+				"Savoir"
+			],
+			"es": [
+				"Saber"
+			]
+		},
+		"100_verbes_fr_es_010": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.57,
+				"es": 0.626
+			},
+			"frequency": {
+				"fr": 4.99,
+				"es": 5.38
+			},
+			"fr": [
+				"Arriver"
+			],
+			"es": [
+				"Llegar"
+			]
+		},
+		"100_verbes_fr_es_011": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.636,
+				"es": 0.62
+			},
+			"frequency": {
+				"fr": 5.45,
+				"es": 5.34
+			},
+			"fr": [
+				"Passer"
+			],
+			"es": [
+				"Pasar"
+			]
+		},
+		"100_verbes_fr_es_012": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.57,
+				"es": 0.489
+			},
+			"frequency": {
+				"fr": 4.99,
+				"es": 4.42
+			},
+			"fr": [
+				"Devoir"
+			],
+			"es": [
+				"Deber"
+			]
+		},
+		"100_verbes_fr_es_013": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.65,
+				"es": 0.606
+			},
+			"frequency": {
+				"fr": 5.55,
+				"es": 5.24
+			},
+			"fr": [
+				"Mettre"
+			],
+			"es": [
+				"Poner"
+			]
+		},
+		"100_verbes_fr_es_014": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.474,
+				"es": 0.546
+			},
+			"frequency": {
+				"fr": 4.32,
+				"es": 4.82
+			},
+			"fr": [
+				"Paraître"
+			],
+			"es": [
+				"Parecer"
+			]
+		},
+		"100_verbes_fr_es_015": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.586,
+				"es": 0.534
+			},
+			"frequency": {
+				"fr": 5.1,
+				"es": 4.74
+			},
+			"fr": [
+				"Rester"
+			],
+			"es": [
+				"Quedar"
+			]
+		},
+		"100_verbes_fr_es_016": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.593,
+				"es": 0.573
+			},
+			"frequency": {
+				"fr": 5.15,
+				"es": 5.01
+			},
+			"fr": [
+				"Croire"
+			],
+			"es": [
+				"Creer"
+			]
+		},
+		"100_verbes_fr_es_017": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.646,
+				"es": 0.636
+			},
+			"frequency": {
+				"fr": 5.52,
+				"es": 5.45
+			},
+			"fr": [
+				"Parler"
+			],
+			"es": [
+				"Hablar"
+			]
+		},
+		"100_verbes_fr_es_018": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.569,
+				"es": 0.593
+			},
+			"frequency": {
+				"fr": 4.98,
+				"es": 5.15
+			},
+			"fr": [
+				"Porter"
+			],
+			"es": [
+				"Llevar"
+			]
+		},
+		"100_verbes_fr_es_019": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.593,
+				"es": 0.617
+			},
+			"frequency": {
+				"fr": 5.15,
+				"es": 5.32
+			},
+			"fr": [
+				"Laisser"
+			],
+			"es": [
+				"Dejar"
+			]
+		},
+		"100_verbes_fr_es_020": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.573,
+				"es": 0.62
+			},
+			"frequency": {
+				"fr": 5.01,
+				"es": 5.34
+			},
+			"fr": [
+				"Suivre"
+			],
+			"es": [
+				"Seguir"
+			]
+		},
+		"100_verbes_fr_es_021": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.633,
+				"es": 0.603
+			},
+			"frequency": {
+				"fr": 5.43,
+				"es": 5.22
+			},
+			"fr": [
+				"Trouver"
+			],
+			"es": [
+				"Encontrar"
+			]
+		},
+		"100_verbes_fr_es_022": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.536,
+				"es": 0.55
+			},
+			"frequency": {
+				"fr": 4.75,
+				"es": 4.85
+			},
+			"fr": [
+				"Appeler"
+			],
+			"es": [
+				"Llamar"
+			]
+		},
+		"100_verbes_fr_es_023": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.597,
+				"es": 0.546
+			},
+			"frequency": {
+				"fr": 5.18,
+				"es": 4.82
+			},
+			"fr": [
+				"Venir"
+			],
+			"es": [
+				"Venir"
+			]
+		},
+		"100_verbes_fr_es_024": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.583,
+				"es": 0.61
+			},
+			"frequency": {
+				"fr": 5.08,
+				"es": 5.27
+			},
+			"fr": [
+				"Penser"
+			],
+			"es": [
+				"Pensar"
+			]
+		},
+		"100_verbes_fr_es_025": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.599,
+				"es": 0.623
+			},
+			"frequency": {
+				"fr": 5.19,
+				"es": 5.36
+			},
+			"fr": [
+				"Sortir"
+			],
+			"es": [
+				"Salir"
+			]
+		},
+		"100_verbes_fr_es_026": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.556,
+				"es": 0.6
+			},
+			"frequency": {
+				"fr": 4.89,
+				"es": 5.2
+			},
+			"fr": [
+				"Revenir"
+			],
+			"es": [
+				"Volver"
+			]
+		},
+		"100_verbes_fr_es_027": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.66,
+				"es": 0.611
+			},
+			"frequency": {
+				"fr": 5.62,
+				"es": 5.28
+			},
+			"fr": [
+				"Prendre"
+			],
+			"es": [
+				"Tomar"
+			]
+		},
+		"100_verbes_fr_es_028": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.56,
+				"es": 0.59
+			},
+			"frequency": {
+				"fr": 4.92,
+				"es": 5.13
+			},
+			"fr": [
+				"Connaître"
+			],
+			"es": [
+				"Conocer"
+			]
+		},
+		"100_verbes_fr_es_029": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.601,
+				"es": 0.609
+			},
+			"frequency": {
+				"fr": 5.21,
+				"es": 5.26
+			},
+			"fr": [
+				"Vivre"
+			],
+			"es": [
+				"Vivir"
+			]
+		},
+		"100_verbes_fr_es_030": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.526,
+				"es": 0.556
+			},
+			"frequency": {
+				"fr": 4.68,
+				"es": 4.89
+			},
+			"fr": [
+				"Sentir"
+			],
+			"es": [
+				"Sentir"
+			]
+		},
+		"100_verbes_fr_es_031": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.507,
+				"es": 0.551
+			},
+			"frequency": {
+				"fr": 4.55,
+				"es": 4.86
+			},
+			"fr": [
+				"Traiter"
+			],
+			"es": [
+				"Tratar"
+			]
+		},
+		"100_verbes_fr_es_032": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.576,
+				"es": 0.534
+			},
+			"frequency": {
+				"fr": 5.03,
+				"es": 4.74
+			},
+			"fr": [
+				"Regarder"
+			],
+			"es": [
+				"Mirar"
+			]
+		},
+		"100_verbes_fr_es_033": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.494,
+				"es": 0.553
+			},
+			"frequency": {
+				"fr": 4.46,
+				"es": 4.87
+			},
+			"fr": [
+				"Raconter"
+			],
+			"es": [
+				"Contar"
+			]
+		},
+		"100_verbes_fr_es_034": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.561,
+				"es": 0.574
+			},
+			"frequency": {
+				"fr": 4.93,
+				"es": 5.02
+			},
+			"fr": [
+				"Commencer"
+			],
+			"es": [
+				"Empezar"
+			]
+		},
+		"100_verbes_fr_es_035": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.574,
+				"es": 0.576
+			},
+			"frequency": {
+				"fr": 5.02,
+				"es": 5.03
+			},
+			"fr": [
+				"Attendre"
+			],
+			"es": [
+				"Esperar"
+			]
+		},
+		"100_verbes_fr_es_036": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.58,
+				"es": 0.583
+			},
+			"frequency": {
+				"fr": 5.06,
+				"es": 5.08
+			},
+			"fr": [
+				"Chercher"
+			],
+			"es": [
+				"Buscar"
+			]
+		},
+		"100_verbes_fr_es_037": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.461,
+				"es": 0.489
+			},
+			"frequency": {
+				"fr": 4.23,
+				"es": 4.42
+			},
+			"fr": [
+				"Exister"
+			],
+			"es": [
+				"Existir"
+			]
+		},
+		"100_verbes_fr_es_038": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.539,
+				"es": 0.581
+			},
+			"frequency": {
+				"fr": 4.77,
+				"es": 5.07
+			},
+			"fr": [
+				"Entrer"
+			],
+			"es": [
+				"Entrar"
+			]
+		},
+		"100_verbes_fr_es_039": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.576,
+				"es": 0.603
+			},
+			"frequency": {
+				"fr": 5.03,
+				"es": 5.22
+			},
+			"fr": [
+				"Travailler"
+			],
+			"es": [
+				"Trabajar"
+			]
+		},
+		"100_verbes_fr_es_040": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.553,
+				"es": 0.566
+			},
+			"frequency": {
+				"fr": 4.87,
+				"es": 4.96
+			},
+			"fr": [
+				"Écrire"
+			],
+			"es": [
+				"Escribir"
+			]
+		},
+		"100_verbes_fr_es_041": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.574,
+				"es": 0.574
+			},
+			"frequency": {
+				"fr": 5.02,
+				"es": 5.02
+			},
+			"fr": [
+				"Perdre"
+			],
+			"es": [
+				"Perder"
+			]
+		},
+		"100_verbes_fr_es_042": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.519,
+				"es": 0.506
+			},
+			"frequency": {
+				"fr": 4.63,
+				"es": 4.54
+			},
+			"fr": [
+				"Produire"
+			],
+			"es": [
+				"Producir"
+			]
+		},
+		"100_verbes_fr_es_043": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.519,
+				"es": 0.461
+			},
+			"frequency": {
+				"fr": 4.63,
+				"es": 4.23
+			},
+			"fr": [
+				"Se produire"
+			],
+			"es": [
+				"Ocurrir"
+			]
+		},
+		"100_verbes_fr_es_044": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.591,
+				"es": 0.574
+			},
+			"frequency": {
+				"fr": 5.14,
+				"es": 5.02
+			},
+			"fr": [
+				"Comprendre"
+			],
+			"es": [
+				"Entender"
+			]
+		},
+		"100_verbes_fr_es_045": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.591,
+				"es": 0.557
+			},
+			"frequency": {
+				"fr": 5.14,
+				"es": 4.9
+			},
+			"fr": [
+				"Demander (quelque chose)"
+			],
+			"es": [
+				"Pedir"
+			]
+		},
+		"100_verbes_fr_es_046": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.541,
+				"es": 0.549
+			},
+			"frequency": {
+				"fr": 4.79,
+				"es": 4.84
+			},
+			"fr": [
+				"Recevoir"
+			],
+			"es": [
+				"Recibir"
+			]
+		},
+		"100_verbes_fr_es_047": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.529,
+				"es": 0.537
+			},
+			"frequency": {
+				"fr": 4.7,
+				"es": 4.76
+			},
+			"fr": [
+				"Se rappeler"
+			],
+			"es": [
+				"Recordar"
+			]
+		},
+		"100_verbes_fr_es_048": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.483,
+				"es": 0.556
+			},
+			"frequency": {
+				"fr": 4.38,
+				"es": 4.89
+			},
+			"fr": [
+				"Terminer"
+			],
+			"es": [
+				"Terminar"
+			]
+		},
+		"100_verbes_fr_es_049": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.554,
+				"es": 0.507
+			},
+			"frequency": {
+				"fr": 4.88,
+				"es": 4.55
+			},
+			"fr": [
+				"Permettre"
+			],
+			"es": [
+				"Permitir"
+			]
+		},
+		"100_verbes_fr_es_050": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.46,
+				"es": 0.484
+			},
+			"frequency": {
+				"fr": 4.22,
+				"es": 4.39
+			},
+			"fr": [
+				"Apparaître"
+			],
+			"es": [
+				"Aparecer"
+			]
+		},
+		"100_verbes_fr_es_051": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.567,
+				"es": 0.577
+			},
+			"frequency": {
+				"fr": 4.97,
+				"es": 5.04
+			},
+			"fr": [
+				"Obtenir"
+			],
+			"es": [
+				"Conseguir"
+			]
+		},
+		"100_verbes_fr_es_052": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"es": 0.65
+			},
+			"fr": [
+				"Apprendre"
+			],
+			"es": [
+				"Aprender"
+			]
+		},
+		"100_verbes_fr_es_053": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.541,
+				"es": 0.506
+			},
+			"frequency": {
+				"fr": 4.79,
+				"es": 4.54
+			},
+			"fr": [
+				"Servir"
+			],
+			"es": [
+				"Servir"
+			]
+		},
+		"100_verbes_fr_es_054": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"es": 0.65
+			},
+			"fr": [
+				"Devenir"
+			],
+			"es": [
+				"Convertirse en"
+			]
+		},
+		"100_verbes_fr_es_055": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.63,
+				"es": 0.441
+			},
+			"frequency": {
+				"fr": 5.41,
+				"es": 4.09
+			},
+			"fr": [
+				"Avoir besoin"
+			],
+			"es": [
+				"Necesitar"
+			]
+		},
+		"100_verbes_fr_es_056": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.51,
+				"es": 0.576
+			},
+			"frequency": {
+				"fr": 4.57,
+				"es": 5.03
+			},
+			"fr": [
+				"Maintenir"
+			],
+			"es": [
+				"Mantener"
+			]
+		},
+		"100_verbes_fr_es_057": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.31,
+				"es": 0.44
+			},
+			"frequency": {
+				"fr": 3.17,
+				"es": 4.08
+			},
+			"fr": [
+				"Résulter"
+			],
+			"es": [
+				"Resultar"
+			]
+		},
+		"100_verbes_fr_es_058": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.603,
+				"es": 0.593
+			},
+			"frequency": {
+				"fr": 5.22,
+				"es": 5.15
+			},
+			"fr": [
+				"Lire"
+			],
+			"es": [
+				"Leer"
+			]
+		},
+		"100_verbes_fr_es_059": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.559,
+				"es": 0.531
+			},
+			"frequency": {
+				"fr": 4.91,
+				"es": 4.72
+			},
+			"fr": [
+				"Tomber"
+			],
+			"es": [
+				"Caer"
+			]
+		},
+		"100_verbes_fr_es_060": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.587,
+				"es": 0.587
+			},
+			"frequency": {
+				"fr": 5.11,
+				"es": 5.11
+			},
+			"fr": [
+				"Changer"
+			],
+			"es": [
+				"Cambiar"
+			]
+		},
+		"100_verbes_fr_es_061": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.54,
+				"es": 0.526
+			},
+			"frequency": {
+				"fr": 4.78,
+				"es": 4.68
+			},
+			"fr": [
+				"Présenter"
+			],
+			"es": [
+				"Presentar"
+			]
+		},
+		"100_verbes_fr_es_062": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.567,
+				"es": 0.576
+			},
+			"frequency": {
+				"fr": 4.97,
+				"es": 5.03
+			},
+			"fr": [
+				"Créer"
+			],
+			"es": [
+				"Crear"
+			]
+		},
+		"100_verbes_fr_es_063": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.55,
+				"es": 0.539
+			},
+			"frequency": {
+				"fr": 4.85,
+				"es": 4.77
+			},
+			"fr": [
+				"Ouvrir"
+			],
+			"es": [
+				"Abrir"
+			]
+		},
+		"100_verbes_fr_es_064": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.487,
+				"es": 0.506
+			},
+			"frequency": {
+				"fr": 4.41,
+				"es": 4.54
+			},
+			"fr": [
+				"Considérer"
+			],
+			"es": [
+				"Considerar"
+			]
+		},
+		"100_verbes_fr_es_065": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.569,
+				"es": 0.474
+			},
+			"frequency": {
+				"fr": 4.98,
+				"es": 4.32
+			},
+			"fr": [
+				"Entendre"
+			],
+			"es": [
+				"Oír"
+			]
+		},
+		"100_verbes_fr_es_066": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"es": 0.65
+			},
+			"fr": [
+				"Répondre"
+			],
+			"es": [
+				"Responder"
+			]
+		},
+		"100_verbes_fr_es_067": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.407,
+				"es": 0.47
+			},
+			"frequency": {
+				"fr": 3.85,
+				"es": 4.29
+			},
+			"fr": [
+				"Convertir"
+			],
+			"es": [
+				"Convertir"
+			]
+		},
+		"100_verbes_fr_es_068": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.571,
+				"es": 0.584
+			},
+			"frequency": {
+				"fr": 5.0,
+				"es": 5.09
+			},
+			"fr": [
+				"Gagner"
+			],
+			"es": [
+				"Ganar"
+			]
+		},
+		"100_verbes_fr_es_069": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.503,
+				"es": 0.526
+			},
+			"frequency": {
+				"fr": 4.52,
+				"es": 4.68
+			},
+			"fr": [
+				"Former"
+			],
+			"es": [
+				"Formar"
+			]
+		},
+		"100_verbes_fr_es_070": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.514,
+				"es": 0.503
+			},
+			"frequency": {
+				"fr": 4.6,
+				"es": 4.52
+			},
+			"fr": [
+				"Apporter"
+			],
+			"es": [
+				"Traer"
+			]
+		},
+		"100_verbes_fr_es_071": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.64,
+				"es": 0.596
+			},
+			"frequency": {
+				"fr": 5.48,
+				"es": 5.17
+			},
+			"fr": [
+				"Partir"
+			],
+			"es": [
+				"Partir"
+			]
+		},
+		"100_verbes_fr_es_072": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.536,
+				"es": 0.55
+			},
+			"frequency": {
+				"fr": 4.75,
+				"es": 4.85
+			},
+			"fr": [
+				"Mourir"
+			],
+			"es": [
+				"Morir"
+			]
+		},
+		"100_verbes_fr_es_073": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.523,
+				"es": 0.53
+			},
+			"frequency": {
+				"fr": 4.66,
+				"es": 4.71
+			},
+			"fr": [
+				"Accepter"
+			],
+			"es": [
+				"Aceptar"
+			]
+		},
+		"100_verbes_fr_es_074": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.529,
+				"es": 0.556
+			},
+			"frequency": {
+				"fr": 4.7,
+				"es": 4.89
+			},
+			"fr": [
+				"Réaliser"
+			],
+			"es": [
+				"Realizar"
+			]
+		},
+		"100_verbes_fr_es_075": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.409,
+				"es": 0.431
+			},
+			"frequency": {
+				"fr": 3.86,
+				"es": 4.02
+			},
+			"fr": [
+				"Supposer"
+			],
+			"es": [
+				"Suponer"
+			]
+		},
+		"100_verbes_fr_es_076": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"es": 0.65
+			},
+			"fr": [
+				"Manger"
+			],
+			"es": [
+				"Comer"
+			]
+		},
+		"100_verbes_fr_es_077": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.501,
+				"es": 0.543
+			},
+			"frequency": {
+				"fr": 4.51,
+				"es": 4.8
+			},
+			"fr": [
+				"Réussir"
+			],
+			"es": [
+				"Lograr"
+			]
+		},
+		"100_verbes_fr_es_078": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.554,
+				"es": 0.524
+			},
+			"frequency": {
+				"fr": 4.88,
+				"es": 4.67
+			},
+			"fr": [
+				"Expliquer"
+			],
+			"es": [
+				"Explicar"
+			]
+		},
+		"100_verbes_fr_es_079": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.591,
+				"es": 0.503
+			},
+			"frequency": {
+				"fr": 5.14,
+				"es": 4.52
+			},
+			"fr": [
+				"Demander (une question)"
+			],
+			"es": [
+				"Preguntar"
+			]
+		},
+		"100_verbes_fr_es_080": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.513,
+				"es": 0.516
+			},
+			"frequency": {
+				"fr": 4.59,
+				"es": 4.61
+			},
+			"fr": [
+				"Toucher"
+			],
+			"es": [
+				"Tocar"
+			]
+		},
+		"100_verbes_fr_es_081": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.5,
+				"es": 0.51
+			},
+			"frequency": {
+				"fr": 4.5,
+				"es": 4.57
+			},
+			"fr": [
+				"Reconnaître"
+			],
+			"es": [
+				"Reconocer"
+			]
+		},
+		"100_verbes_fr_es_082": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.496,
+				"es": 0.547
+			},
+			"frequency": {
+				"fr": 4.47,
+				"es": 4.83
+			},
+			"fr": [
+				"Étudier"
+			],
+			"es": [
+				"Estudiar"
+			]
+		},
+		"100_verbes_fr_es_083": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.533,
+				"es": 0.524
+			},
+			"frequency": {
+				"fr": 4.73,
+				"es": 4.67
+			},
+			"fr": [
+				"Atteindre"
+			],
+			"es": [
+				"Alcanzar"
+			]
+		},
+		"100_verbes_fr_es_084": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.421,
+				"es": 0.45
+			},
+			"frequency": {
+				"fr": 3.95,
+				"es": 4.15
+			},
+			"fr": [
+				"Naître"
+			],
+			"es": [
+				"Nacer"
+			]
+		},
+		"100_verbes_fr_es_085": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.47,
+				"es": 0.469
+			},
+			"frequency": {
+				"fr": 4.29,
+				"es": 4.28
+			},
+			"fr": [
+				"Diriger"
+			],
+			"es": [
+				"Dirigir"
+			]
+		},
+		"100_verbes_fr_es_086": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.496,
+				"es": 0.514
+			},
+			"frequency": {
+				"fr": 4.47,
+				"es": 4.6
+			},
+			"fr": [
+				"Courir"
+			],
+			"es": [
+				"Correr"
+			]
+		},
+		"100_verbes_fr_es_087": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.577,
+				"es": 0.53
+			},
+			"frequency": {
+				"fr": 5.04,
+				"es": 4.71
+			},
+			"fr": [
+				"Utiliser"
+			],
+			"es": [
+				"Utilizar"
+			]
+		},
+		"100_verbes_fr_es_088": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.573,
+				"es": 0.57
+			},
+			"frequency": {
+				"fr": 5.01,
+				"es": 4.99
+			},
+			"fr": [
+				"Payer"
+			],
+			"es": [
+				"Pagar"
+			]
+		},
+		"100_verbes_fr_es_089": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.584,
+				"es": 0.58
+			},
+			"frequency": {
+				"fr": 5.09,
+				"es": 5.06
+			},
+			"fr": [
+				"Aider"
+			],
+			"es": [
+				"Ayudar"
+			]
+		},
+		"100_verbes_fr_es_090": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.521,
+				"es": 0.436
+			},
+			"frequency": {
+				"fr": 4.65,
+				"es": 4.05
+			},
+			"fr": [
+				"Aimer"
+			],
+			"es": [
+				"Gustar"
+			]
+		},
+		"100_verbes_fr_es_091": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.604,
+				"es": 0.579
+			},
+			"frequency": {
+				"fr": 5.23,
+				"es": 5.05
+			},
+			"fr": [
+				"Jouer"
+			],
+			"es": [
+				"Jugar"
+			]
+		},
+		"100_verbes_fr_es_092": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.53,
+				"es": 0.559
+			},
+			"frequency": {
+				"fr": 4.71,
+				"es": 4.91
+			},
+			"fr": [
+				"Écouter"
+			],
+			"es": [
+				"Escuchar"
+			]
+		},
+		"100_verbes_fr_es_093": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.439,
+				"es": 0.547
+			},
+			"frequency": {
+				"fr": 4.07,
+				"es": 4.83
+			},
+			"fr": [
+				"Accomplir"
+			],
+			"es": [
+				"Cumplir"
+			]
+		},
+		"100_verbes_fr_es_094": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.533,
+				"es": 0.506
+			},
+			"frequency": {
+				"fr": 4.73,
+				"es": 4.54
+			},
+			"fr": [
+				"Offrir"
+			],
+			"es": [
+				"Ofrecer"
+			]
+		},
+		"100_verbes_fr_es_095": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.543,
+				"es": 0.5
+			},
+			"frequency": {
+				"fr": 4.8,
+				"es": 4.5
+			},
+			"fr": [
+				"Découvrir"
+			],
+			"es": [
+				"Descubrir"
+			]
+		},
+		"100_verbes_fr_es_096": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.506,
+				"es": 0.486
+			},
+			"frequency": {
+				"fr": 4.54,
+				"es": 4.4
+			},
+			"fr": [
+				"Lever"
+			],
+			"es": [
+				"Levantar"
+			]
+		},
+		"100_verbes_fr_es_097": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.563,
+				"es": 0.526
+			},
+			"frequency": {
+				"fr": 4.94,
+				"es": 4.68
+			},
+			"fr": [
+				"Essayer"
+			],
+			"es": [
+				"Intentar"
+			]
+		},
+		"100_verbes_fr_es_098": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"es": 0.65
+			},
+			"fr": [
+				"Dormir"
+			],
+			"es": [
+				"Dormir"
+			]
+		},
+		"100_verbes_fr_es_099": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.549,
+				"es": 0.504
+			},
+			"frequency": {
+				"fr": 4.84,
+				"es": 4.53
+			},
+			"fr": [
+				"Oublier"
+			],
+			"es": [
+				"Olvidar"
+			]
+		},
+		"100_verbes_fr_es_100": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.439,
+				"es": 0.48
+			},
+			"frequency": {
+				"fr": 4.07,
+				"es": 4.36
+			},
+			"fr": [
+				"Enseigner"
+			],
+			"es": [
+				"Enseñar"
+			]
+		}
+	}
+}

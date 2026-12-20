@@ -1,0 +1,1694 @@
+{
+	"schema": 2,
+	"id": "100_verbes_fr_jp",
+	"name": {
+		"fr": "100 verbes les plus utilisés (fr → jp)",
+		"jp": "最も使われる100の動詞 (FR → JP)"
+	},
+	"langs": [
+		"fr",
+		"jp"
+	],
+	"elements": {
+		"100_verbes_fr_jp_001": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.769,
+				"jp": 0.809
+			},
+			"frequency": {
+				"fr": 6.38,
+				"jp": 6.66
+			},
+			"fr": [
+				"Être"
+			],
+			"jp": [
+				"いる"
+			]
+		},
+		"100_verbes_fr_jp_002": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.726,
+				"jp": 0.647
+			},
+			"frequency": {
+				"fr": 6.08,
+				"jp": 5.53
+			},
+			"fr": [
+				"Avoir"
+			],
+			"jp": [
+				"持っている"
+			]
+		},
+		"100_verbes_fr_jp_003": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.763,
+				"jp": 0.823
+			},
+			"frequency": {
+				"fr": 6.34,
+				"jp": 6.76
+			},
+			"fr": [
+				"Faire"
+			],
+			"jp": [
+				"する"
+			]
+		},
+		"100_verbes_fr_jp_004": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.709,
+				"jp": 0.669
+			},
+			"frequency": {
+				"fr": 5.96,
+				"jp": 5.68
+			},
+			"fr": [
+				"Dire"
+			],
+			"jp": [
+				"言う"
+			]
+		},
+		"100_verbes_fr_jp_005": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.659,
+				"jp": 0.646
+			},
+			"frequency": {
+				"fr": 5.61,
+				"jp": 5.52
+			},
+			"fr": [
+				"Aller"
+			],
+			"jp": [
+				"行く"
+			]
+		},
+		"100_verbes_fr_jp_006": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.643,
+				"jp": 0.7
+			},
+			"frequency": {
+				"fr": 5.5,
+				"jp": 5.9
+			},
+			"fr": [
+				"Pouvoir"
+			],
+			"jp": [
+				"できる"
+			]
+		},
+		"100_verbes_fr_jp_007": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.706,
+				"jp": 0.643
+			},
+			"frequency": {
+				"fr": 5.94,
+				"jp": 5.5
+			},
+			"fr": [
+				"Voir"
+			],
+			"jp": [
+				"見る"
+			]
+		},
+		"100_verbes_fr_jp_008": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.554,
+				"jp": 0.644
+			},
+			"frequency": {
+				"fr": 4.88,
+				"jp": 5.51
+			},
+			"fr": [
+				"Vouloir"
+			],
+			"jp": [
+				"欲しい"
+			]
+		},
+		"100_verbes_fr_jp_009": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.644,
+				"jp": 0.631
+			},
+			"frequency": {
+				"fr": 5.51,
+				"jp": 5.42
+			},
+			"fr": [
+				"Savoir"
+			],
+			"jp": [
+				"知っている"
+			]
+		},
+		"100_verbes_fr_jp_010": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.57,
+				"jp": 0.529
+			},
+			"frequency": {
+				"fr": 4.99,
+				"jp": 4.7
+			},
+			"fr": [
+				"Arriver"
+			],
+			"jp": [
+				"到着する"
+			]
+		},
+		"100_verbes_fr_jp_011": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.636,
+				"jp": 0.477
+			},
+			"frequency": {
+				"fr": 5.45,
+				"jp": 4.34
+			},
+			"fr": [
+				"Passer"
+			],
+			"jp": [
+				"通る"
+			]
+		},
+		"100_verbes_fr_jp_012": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.57,
+				"jp": 0.607
+			},
+			"frequency": {
+				"fr": 4.99,
+				"jp": 5.25
+			},
+			"fr": [
+				"Devoir"
+			],
+			"jp": [
+				"しなければならない"
+			]
+		},
+		"100_verbes_fr_jp_013": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.65,
+				"jp": 0.499
+			},
+			"frequency": {
+				"fr": 5.55,
+				"jp": 4.49
+			},
+			"fr": [
+				"Mettre"
+			],
+			"jp": [
+				"置く"
+			]
+		},
+		"100_verbes_fr_jp_014": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.474,
+				"jp": 0.591
+			},
+			"frequency": {
+				"fr": 4.32,
+				"jp": 5.14
+			},
+			"fr": [
+				"Paraître"
+			],
+			"jp": [
+				"見える"
+			]
+		},
+		"100_verbes_fr_jp_015": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.586,
+				"jp": 0.516
+			},
+			"frequency": {
+				"fr": 5.1,
+				"jp": 4.61
+			},
+			"fr": [
+				"Rester"
+			],
+			"jp": [
+				"残る"
+			]
+		},
+		"100_verbes_fr_jp_016": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.593,
+				"jp": 0.467
+			},
+			"frequency": {
+				"fr": 5.15,
+				"jp": 4.27
+			},
+			"fr": [
+				"Croire"
+			],
+			"jp": [
+				"信じる"
+			]
+		},
+		"100_verbes_fr_jp_017": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.646,
+				"jp": 0.516
+			},
+			"frequency": {
+				"fr": 5.52,
+				"jp": 4.61
+			},
+			"fr": [
+				"Parler"
+			],
+			"jp": [
+				"話す"
+			]
+		},
+		"100_verbes_fr_jp_018": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.569,
+				"jp": 0.581
+			},
+			"frequency": {
+				"fr": 4.98,
+				"jp": 5.07
+			},
+			"fr": [
+				"Porter"
+			],
+			"jp": [
+				"持つ"
+			]
+		},
+		"100_verbes_fr_jp_019": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.593,
+				"jp": 0.521
+			},
+			"frequency": {
+				"fr": 5.15,
+				"jp": 4.65
+			},
+			"fr": [
+				"Laisser"
+			],
+			"jp": [
+				"置いておく"
+			]
+		},
+		"100_verbes_fr_jp_020": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.573,
+				"jp": 0.537
+			},
+			"frequency": {
+				"fr": 5.01,
+				"jp": 4.76
+			},
+			"fr": [
+				"Suivre"
+			],
+			"jp": [
+				"続く"
+			]
+		},
+		"100_verbes_fr_jp_021": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.633,
+				"jp": 0.477
+			},
+			"frequency": {
+				"fr": 5.43,
+				"jp": 4.34
+			},
+			"fr": [
+				"Trouver"
+			],
+			"jp": [
+				"見つける"
+			]
+		},
+		"100_verbes_fr_jp_022": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.536,
+				"jp": 0.533
+			},
+			"frequency": {
+				"fr": 4.75,
+				"jp": 4.73
+			},
+			"fr": [
+				"Appeler"
+			],
+			"jp": [
+				"呼ぶ"
+			]
+		},
+		"100_verbes_fr_jp_023": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.597,
+				"jp": 0.597
+			},
+			"frequency": {
+				"fr": 5.18,
+				"jp": 5.18
+			},
+			"fr": [
+				"Venir"
+			],
+			"jp": [
+				"来る"
+			]
+		},
+		"100_verbes_fr_jp_024": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.583,
+				"jp": 0.586
+			},
+			"frequency": {
+				"fr": 5.08,
+				"jp": 5.1
+			},
+			"fr": [
+				"Penser"
+			],
+			"jp": [
+				"考える"
+			]
+		},
+		"100_verbes_fr_jp_025": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.599,
+				"jp": 0.604
+			},
+			"frequency": {
+				"fr": 5.19,
+				"jp": 5.23
+			},
+			"fr": [
+				"Sortir"
+			],
+			"jp": [
+				"出る"
+			]
+		},
+		"100_verbes_fr_jp_026": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.556,
+				"jp": 0.497
+			},
+			"frequency": {
+				"fr": 4.89,
+				"jp": 4.48
+			},
+			"fr": [
+				"Revenir"
+			],
+			"jp": [
+				"戻る"
+			]
+		},
+		"100_verbes_fr_jp_027": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.66,
+				"jp": 0.533
+			},
+			"frequency": {
+				"fr": 5.62,
+				"jp": 4.73
+			},
+			"fr": [
+				"Prendre"
+			],
+			"jp": [
+				"取る"
+			]
+		},
+		"100_verbes_fr_jp_028": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.56,
+				"jp": 0.531
+			},
+			"frequency": {
+				"fr": 4.92,
+				"jp": 4.72
+			},
+			"fr": [
+				"Connaître"
+			],
+			"jp": [
+				"知る"
+			]
+		},
+		"100_verbes_fr_jp_029": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.601,
+				"jp": 0.517
+			},
+			"frequency": {
+				"fr": 5.21,
+				"jp": 4.62
+			},
+			"fr": [
+				"Vivre"
+			],
+			"jp": [
+				"生きる"
+			]
+		},
+		"100_verbes_fr_jp_030": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.526,
+				"jp": 0.573
+			},
+			"frequency": {
+				"fr": 4.68,
+				"jp": 5.01
+			},
+			"fr": [
+				"Sentir"
+			],
+			"jp": [
+				"感じる"
+			]
+		},
+		"100_verbes_fr_jp_031": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.507,
+				"jp": 0.477
+			},
+			"frequency": {
+				"fr": 4.55,
+				"jp": 4.34
+			},
+			"fr": [
+				"Traiter"
+			],
+			"jp": [
+				"扱う"
+			]
+		},
+		"100_verbes_fr_jp_032": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.576,
+				"jp": 0.643
+			},
+			"frequency": {
+				"fr": 5.03,
+				"jp": 5.5
+			},
+			"fr": [
+				"Regarder"
+			],
+			"jp": [
+				"眺める"
+			]
+		},
+		"100_verbes_fr_jp_033": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.494,
+				"jp": 0.384
+			},
+			"frequency": {
+				"fr": 4.46,
+				"jp": 3.69
+			},
+			"fr": [
+				"Raconter"
+			],
+			"jp": [
+				"語る"
+			]
+		},
+		"100_verbes_fr_jp_034": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.561,
+				"jp": 0.539
+			},
+			"frequency": {
+				"fr": 4.93,
+				"jp": 4.77
+			},
+			"fr": [
+				"Commencer"
+			],
+			"jp": [
+				"始める"
+			]
+		},
+		"100_verbes_fr_jp_035": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.574,
+				"jp": 0.486
+			},
+			"frequency": {
+				"fr": 5.02,
+				"jp": 4.4
+			},
+			"fr": [
+				"Attendre"
+			],
+			"jp": [
+				"待つ"
+			]
+		},
+		"100_verbes_fr_jp_036": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.58,
+				"jp": 0.526
+			},
+			"frequency": {
+				"fr": 5.06,
+				"jp": 4.68
+			},
+			"fr": [
+				"Chercher"
+			],
+			"jp": [
+				"探す"
+			]
+		},
+		"100_verbes_fr_jp_037": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.461,
+				"jp": 0.617
+			},
+			"frequency": {
+				"fr": 4.23,
+				"jp": 5.32
+			},
+			"fr": [
+				"Exister"
+			],
+			"jp": [
+				"存在する"
+			]
+		},
+		"100_verbes_fr_jp_038": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.539,
+				"jp": 0.577
+			},
+			"frequency": {
+				"fr": 4.77,
+				"jp": 5.04
+			},
+			"fr": [
+				"Entrer"
+			],
+			"jp": [
+				"入る"
+			]
+		},
+		"100_verbes_fr_jp_039": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.576,
+				"jp": 0.514
+			},
+			"frequency": {
+				"fr": 5.03,
+				"jp": 4.6
+			},
+			"fr": [
+				"Travailler"
+			],
+			"jp": [
+				"働く"
+			]
+		},
+		"100_verbes_fr_jp_040": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.553,
+				"jp": 0.524
+			},
+			"frequency": {
+				"fr": 4.87,
+				"jp": 4.67
+			},
+			"fr": [
+				"Écrire"
+			],
+			"jp": [
+				"書く"
+			]
+		},
+		"100_verbes_fr_jp_041": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.574,
+				"jp": 0.45
+			},
+			"frequency": {
+				"fr": 5.02,
+				"jp": 4.15
+			},
+			"fr": [
+				"Perdre"
+			],
+			"jp": [
+				"失う"
+			]
+		},
+		"100_verbes_fr_jp_042": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.519,
+				"jp": 0.556
+			},
+			"frequency": {
+				"fr": 4.63,
+				"jp": 4.89
+			},
+			"fr": [
+				"Produire"
+			],
+			"jp": [
+				"生産する"
+			]
+		},
+		"100_verbes_fr_jp_043": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.519,
+				"jp": 0.503
+			},
+			"frequency": {
+				"fr": 4.63,
+				"jp": 4.52
+			},
+			"fr": [
+				"Se produire"
+			],
+			"jp": [
+				"起こる"
+			]
+		},
+		"100_verbes_fr_jp_044": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.591,
+				"jp": 0.606
+			},
+			"frequency": {
+				"fr": 5.14,
+				"jp": 5.24
+			},
+			"fr": [
+				"Comprendre"
+			],
+			"jp": [
+				"理解する"
+			]
+		},
+		"100_verbes_fr_jp_045": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.591,
+				"jp": 0.506
+			},
+			"frequency": {
+				"fr": 5.14,
+				"jp": 4.54
+			},
+			"fr": [
+				"Demander (quelque chose)"
+			],
+			"jp": [
+				"頼む"
+			]
+		},
+		"100_verbes_fr_jp_046": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.541,
+				"jp": 0.423
+			},
+			"frequency": {
+				"fr": 4.79,
+				"jp": 3.96
+			},
+			"fr": [
+				"Recevoir"
+			],
+			"jp": [
+				"受け取る"
+			]
+		},
+		"100_verbes_fr_jp_047": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.529,
+				"jp": 0.586
+			},
+			"frequency": {
+				"fr": 4.7,
+				"jp": 5.1
+			},
+			"fr": [
+				"Se rappeler"
+			],
+			"jp": [
+				"覚えている"
+			]
+		},
+		"100_verbes_fr_jp_048": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.483,
+				"jp": 0.539
+			},
+			"frequency": {
+				"fr": 4.38,
+				"jp": 4.77
+			},
+			"fr": [
+				"Terminer"
+			],
+			"jp": [
+				"終わる"
+			]
+		},
+		"100_verbes_fr_jp_049": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.554,
+				"jp": 0.457
+			},
+			"frequency": {
+				"fr": 4.88,
+				"jp": 4.2
+			},
+			"fr": [
+				"Permettre"
+			],
+			"jp": [
+				"許す"
+			]
+		},
+		"100_verbes_fr_jp_050": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.46,
+				"jp": 0.477
+			},
+			"frequency": {
+				"fr": 4.22,
+				"jp": 4.34
+			},
+			"fr": [
+				"Apparaître"
+			],
+			"jp": [
+				"現れる"
+			]
+		},
+		"100_verbes_fr_jp_051": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.567,
+				"jp": 0.546
+			},
+			"frequency": {
+				"fr": 4.97,
+				"jp": 4.82
+			},
+			"fr": [
+				"Obtenir"
+			],
+			"jp": [
+				"手に入れる"
+			]
+		},
+		"100_verbes_fr_jp_052": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"jp": 0.65
+			},
+			"fr": [
+				"Apprendre"
+			],
+			"jp": [
+				"学ぶ"
+			]
+		},
+		"100_verbes_fr_jp_053": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.541,
+				"jp": 0.379
+			},
+			"frequency": {
+				"fr": 4.79,
+				"jp": 3.65
+			},
+			"fr": [
+				"Servir"
+			],
+			"jp": [
+				"仕える"
+			]
+		},
+		"100_verbes_fr_jp_054": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"jp": 0.65
+			},
+			"fr": [
+				"Devenir"
+			],
+			"jp": [
+				"なる"
+			]
+		},
+		"100_verbes_fr_jp_055": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.63,
+				"jp": 0.667
+			},
+			"frequency": {
+				"fr": 5.41,
+				"jp": 5.67
+			},
+			"fr": [
+				"Avoir besoin"
+			],
+			"jp": [
+				"必要がある"
+			]
+		},
+		"100_verbes_fr_jp_056": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.51,
+				"jp": 0.54
+			},
+			"frequency": {
+				"fr": 4.57,
+				"jp": 4.78
+			},
+			"fr": [
+				"Maintenir"
+			],
+			"jp": [
+				"維持する"
+			]
+		},
+		"100_verbes_fr_jp_057": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.31,
+				"jp": 0.616
+			},
+			"frequency": {
+				"fr": 3.17,
+				"jp": 5.31
+			},
+			"fr": [
+				"Résulter"
+			],
+			"jp": [
+				"結果としてなる"
+			]
+		},
+		"100_verbes_fr_jp_058": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.603,
+				"jp": 0.553
+			},
+			"frequency": {
+				"fr": 5.22,
+				"jp": 4.87
+			},
+			"fr": [
+				"Lire"
+			],
+			"jp": [
+				"読む"
+			]
+		},
+		"100_verbes_fr_jp_059": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.559,
+				"jp": 0.496
+			},
+			"frequency": {
+				"fr": 4.91,
+				"jp": 4.47
+			},
+			"fr": [
+				"Tomber"
+			],
+			"jp": [
+				"落ちる"
+			]
+		},
+		"100_verbes_fr_jp_060": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.587,
+				"jp": 0.523
+			},
+			"frequency": {
+				"fr": 5.11,
+				"jp": 4.66
+			},
+			"fr": [
+				"Changer"
+			],
+			"jp": [
+				"変える"
+			]
+		},
+		"100_verbes_fr_jp_061": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.54,
+				"jp": 0.599
+			},
+			"frequency": {
+				"fr": 4.78,
+				"jp": 5.19
+			},
+			"fr": [
+				"Présenter"
+			],
+			"jp": [
+				"紹介する"
+			]
+		},
+		"100_verbes_fr_jp_062": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.567,
+				"jp": 0.483
+			},
+			"frequency": {
+				"fr": 4.97,
+				"jp": 4.38
+			},
+			"fr": [
+				"Créer"
+			],
+			"jp": [
+				"創造する"
+			]
+		},
+		"100_verbes_fr_jp_063": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.55,
+				"jp": 0.441
+			},
+			"frequency": {
+				"fr": 4.85,
+				"jp": 4.09
+			},
+			"fr": [
+				"Ouvrir"
+			],
+			"jp": [
+				"開ける"
+			]
+		},
+		"100_verbes_fr_jp_064": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.487,
+				"jp": 0.487
+			},
+			"frequency": {
+				"fr": 4.41,
+				"jp": 4.41
+			},
+			"fr": [
+				"Considérer"
+			],
+			"jp": [
+				"考慮する"
+			]
+		},
+		"100_verbes_fr_jp_065": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.569,
+				"jp": 0.559
+			},
+			"frequency": {
+				"fr": 4.98,
+				"jp": 4.91
+			},
+			"fr": [
+				"Entendre"
+			],
+			"jp": [
+				"聞こえる"
+			]
+		},
+		"100_verbes_fr_jp_066": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"jp": 0.65
+			},
+			"fr": [
+				"Répondre"
+			],
+			"jp": [
+				"答える"
+			]
+		},
+		"100_verbes_fr_jp_067": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.407,
+				"jp": 0.523
+			},
+			"frequency": {
+				"fr": 3.85,
+				"jp": 4.66
+			},
+			"fr": [
+				"Convertir"
+			],
+			"jp": [
+				"変換する"
+			]
+		},
+		"100_verbes_fr_jp_068": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.571,
+				"jp": 0.48
+			},
+			"frequency": {
+				"fr": 5.0,
+				"jp": 4.36
+			},
+			"fr": [
+				"Gagner"
+			],
+			"jp": [
+				"勝つ"
+			]
+		},
+		"100_verbes_fr_jp_069": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.503,
+				"jp": 0.484
+			},
+			"frequency": {
+				"fr": 4.52,
+				"jp": 4.39
+			},
+			"fr": [
+				"Former"
+			],
+			"jp": [
+				"形成する"
+			]
+		},
+		"100_verbes_fr_jp_070": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.514,
+				"jp": 0.613
+			},
+			"frequency": {
+				"fr": 4.6,
+				"jp": 5.29
+			},
+			"fr": [
+				"Apporter"
+			],
+			"jp": [
+				"持ってくる"
+			]
+		},
+		"100_verbes_fr_jp_071": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.64,
+				"jp": 0.414
+			},
+			"frequency": {
+				"fr": 5.48,
+				"jp": 3.9
+			},
+			"fr": [
+				"Partir"
+			],
+			"jp": [
+				"去る"
+			]
+		},
+		"100_verbes_fr_jp_072": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.536,
+				"jp": 0.581
+			},
+			"frequency": {
+				"fr": 4.75,
+				"jp": 5.07
+			},
+			"fr": [
+				"Mourir"
+			],
+			"jp": [
+				"死ぬ"
+			]
+		},
+		"100_verbes_fr_jp_073": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.523,
+				"jp": 0.439
+			},
+			"frequency": {
+				"fr": 4.66,
+				"jp": 4.07
+			},
+			"fr": [
+				"Accepter"
+			],
+			"jp": [
+				"受け入れる"
+			]
+		},
+		"100_verbes_fr_jp_074": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.529,
+				"jp": 0.53
+			},
+			"frequency": {
+				"fr": 4.7,
+				"jp": 4.71
+			},
+			"fr": [
+				"Réaliser"
+			],
+			"jp": [
+				"実現する"
+			]
+		},
+		"100_verbes_fr_jp_075": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.409,
+				"jp": 0.413
+			},
+			"frequency": {
+				"fr": 3.86,
+				"jp": 3.89
+			},
+			"fr": [
+				"Supposer"
+			],
+			"jp": [
+				"仮定する"
+			]
+		},
+		"100_verbes_fr_jp_076": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"jp": 0.65
+			},
+			"fr": [
+				"Manger"
+			],
+			"jp": [
+				"食べる"
+			]
+		},
+		"100_verbes_fr_jp_077": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.501,
+				"jp": 0.526
+			},
+			"frequency": {
+				"fr": 4.51,
+				"jp": 4.68
+			},
+			"fr": [
+				"Réussir"
+			],
+			"jp": [
+				"達成する"
+			]
+		},
+		"100_verbes_fr_jp_078": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.554,
+				"jp": 0.603
+			},
+			"frequency": {
+				"fr": 4.88,
+				"jp": 5.22
+			},
+			"fr": [
+				"Expliquer"
+			],
+			"jp": [
+				"説明する"
+			]
+		},
+		"100_verbes_fr_jp_079": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.591,
+				"jp": 0.591
+			},
+			"frequency": {
+				"fr": 5.14,
+				"jp": 5.14
+			},
+			"fr": [
+				"Demander (une question)"
+			],
+			"jp": [
+				"質問する"
+			]
+		},
+		"100_verbes_fr_jp_080": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.513,
+				"jp": 0.421
+			},
+			"frequency": {
+				"fr": 4.59,
+				"jp": 3.95
+			},
+			"fr": [
+				"Toucher"
+			],
+			"jp": [
+				"触る"
+			]
+		},
+		"100_verbes_fr_jp_081": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.5,
+				"jp": 0.481
+			},
+			"frequency": {
+				"fr": 4.5,
+				"jp": 4.37
+			},
+			"fr": [
+				"Reconnaître"
+			],
+			"jp": [
+				"認める"
+			]
+		},
+		"100_verbes_fr_jp_082": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.496,
+				"jp": 0.574
+			},
+			"frequency": {
+				"fr": 4.47,
+				"jp": 5.02
+			},
+			"fr": [
+				"Étudier"
+			],
+			"jp": [
+				"勉強する"
+			]
+		},
+		"100_verbes_fr_jp_083": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.533,
+				"jp": 0.4
+			},
+			"frequency": {
+				"fr": 4.73,
+				"jp": 3.8
+			},
+			"fr": [
+				"Atteindre"
+			],
+			"jp": [
+				"達する"
+			]
+		},
+		"100_verbes_fr_jp_084": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.421,
+				"jp": 0.483
+			},
+			"frequency": {
+				"fr": 3.95,
+				"jp": 4.38
+			},
+			"fr": [
+				"Naître"
+			],
+			"jp": [
+				"生まれる"
+			]
+		},
+		"100_verbes_fr_jp_085": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.47,
+				"jp": 0.543
+			},
+			"frequency": {
+				"fr": 4.29,
+				"jp": 4.8
+			},
+			"fr": [
+				"Diriger"
+			],
+			"jp": [
+				"指導する"
+			]
+		},
+		"100_verbes_fr_jp_086": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.496,
+				"jp": 0.494
+			},
+			"frequency": {
+				"fr": 4.47,
+				"jp": 4.46
+			},
+			"fr": [
+				"Courir"
+			],
+			"jp": [
+				"走る"
+			]
+		},
+		"100_verbes_fr_jp_087": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.577,
+				"jp": 0.597
+			},
+			"frequency": {
+				"fr": 5.04,
+				"jp": 5.18
+			},
+			"fr": [
+				"Utiliser"
+			],
+			"jp": [
+				"使う"
+			]
+		},
+		"100_verbes_fr_jp_088": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.573,
+				"jp": 0.431
+			},
+			"frequency": {
+				"fr": 5.01,
+				"jp": 4.02
+			},
+			"fr": [
+				"Payer"
+			],
+			"jp": [
+				"支払う"
+			]
+		},
+		"100_verbes_fr_jp_089": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.584,
+				"jp": 0.431
+			},
+			"frequency": {
+				"fr": 5.09,
+				"jp": 4.02
+			},
+			"fr": [
+				"Aider"
+			],
+			"jp": [
+				"助ける"
+			]
+		},
+		"100_verbes_fr_jp_090": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.521,
+				"jp": 0.681
+			},
+			"frequency": {
+				"fr": 4.65,
+				"jp": 5.77
+			},
+			"fr": [
+				"Aimer"
+			],
+			"jp": [
+				"好き"
+			]
+		},
+		"100_verbes_fr_jp_091": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.604,
+				"jp": 0.473
+			},
+			"frequency": {
+				"fr": 5.23,
+				"jp": 4.31
+			},
+			"fr": [
+				"Jouer"
+			],
+			"jp": [
+				"遊ぶ"
+			]
+		},
+		"100_verbes_fr_jp_092": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.53,
+				"jp": 0.559
+			},
+			"frequency": {
+				"fr": 4.71,
+				"jp": 4.91
+			},
+			"fr": [
+				"Écouter"
+			],
+			"jp": [
+				"聞く"
+			]
+		},
+		"100_verbes_fr_jp_093": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.439,
+				"jp": 0.43
+			},
+			"frequency": {
+				"fr": 4.07,
+				"jp": 4.01
+			},
+			"fr": [
+				"Accomplir"
+			],
+			"jp": [
+				"果たす"
+			]
+		},
+		"100_verbes_fr_jp_094": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.533,
+				"jp": 0.57
+			},
+			"frequency": {
+				"fr": 4.73,
+				"jp": 4.99
+			},
+			"fr": [
+				"Offrir"
+			],
+			"jp": [
+				"提供する"
+			]
+		},
+		"100_verbes_fr_jp_095": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.543,
+				"jp": 0.58
+			},
+			"frequency": {
+				"fr": 4.8,
+				"jp": 5.06
+			},
+			"fr": [
+				"Découvrir"
+			],
+			"jp": [
+				"発見する"
+			]
+		},
+		"100_verbes_fr_jp_096": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.506,
+				"jp": 0.333
+			},
+			"frequency": {
+				"fr": 4.54,
+				"jp": 3.33
+			},
+			"fr": [
+				"Lever"
+			],
+			"jp": [
+				"持ち上げる"
+			]
+		},
+		"100_verbes_fr_jp_097": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.563,
+				"jp": 0.361
+			},
+			"frequency": {
+				"fr": 4.94,
+				"jp": 3.53
+			},
+			"fr": [
+				"Essayer"
+			],
+			"jp": [
+				"試みる"
+			]
+		},
+		"100_verbes_fr_jp_098": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"jp": 0.65
+			},
+			"fr": [
+				"Dormir"
+			],
+			"jp": [
+				"寝る"
+			]
+		},
+		"100_verbes_fr_jp_099": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.549,
+				"jp": 0.47
+			},
+			"frequency": {
+				"fr": 4.84,
+				"jp": 4.29
+			},
+			"fr": [
+				"Oublier"
+			],
+			"jp": [
+				"忘れる"
+			]
+		},
+		"100_verbes_fr_jp_100": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.439,
+				"jp": 0.473
+			},
+			"frequency": {
+				"fr": 4.07,
+				"jp": 4.31
+			},
+			"fr": [
+				"Enseigner"
+			],
+			"jp": [
+				"教える"
+			]
+		}
+	}
+}

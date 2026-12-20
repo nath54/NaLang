@@ -14,6 +14,15 @@ DATA = ROOT / "data"
 PAIRS = [("fr", "de"), ("en", "fr"), ("fr", "es"), ("fr", "en"), ("fr", "kr"), ("fr", "cn"), ("fr", "jp"), ("de", "fr"), ("fr", "it")]
 FICHE_FILES = sorted((DATA / "fiches").glob("*.json"))
 LESSON_SHEET_FILES = sorted((DATA / "fiches").glob("lesson_*.json"))
+PAIR_VOCAB_SHEETS = sorted(
+    path
+    for pattern in (
+        "100_verbes_fr_*.json",
+        "100_noms_fr_*.json",
+        "100_adjectifs_fr_*.json",
+    )
+    for path in (DATA / "fiches").glob(pattern)
+)
 COURSE_FILES = sorted(
     path
     for src, dst in PAIRS
@@ -308,3 +317,31 @@ def test_data_paths_are_portable() -> None:
         assert relative.isascii(), f"non-ASCII path: {relative}"
         assert " " not in relative, f"space in path: {relative}"
         assert "'" not in relative, f"apostrophe in path: {relative}"
+
+@pytest.mark.parametrize("path", PAIR_VOCAB_SHEETS, ids=lambda p: p.name)
+def test_pair_vocab_sheets_have_no_duplicates(path: Path) -> None:
+    fiche = _load(path)
+    langs = fiche.get("langs")
+    assert isinstance(langs, list) and len(langs) == 2, (
+        f"{path.name}: expected exactly two languages"
+    )
+    elements = fiche.get("elements", {})
+    assert len(elements) == 100, f"{path.name}: expected 100 words"
+    seen_by_lang: dict[str, dict[str, str]] = {lang: {} for lang in langs}
+    for element_id, element in elements.items():
+        for lang in langs:
+            words = element.get(lang)
+            assert isinstance(words, list) and len(words) == 1, (
+                f"{path.name}/{element_id}: expected one {lang} word"
+            )
+            word = words[0]
+            assert isinstance(word, str) and word.strip(), (
+                f"{path.name}/{element_id}: empty {lang} word"
+            )
+            previous = seen_by_lang[lang].get(word)
+            assert previous is None, (
+                f"{path.name}: duplicate {lang} word {word!r} in "
+                f"{previous} and {element_id}"
+            )
+            seen_by_lang[lang][word] = element_id
+

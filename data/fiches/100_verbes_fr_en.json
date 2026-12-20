@@ -1,0 +1,1694 @@
+{
+	"schema": 2,
+	"id": "100_verbes_fr_en",
+	"name": {
+		"fr": "100 verbes les plus utilisés (fr → en)",
+		"en": "100 most used verbs (FR → EN)"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"elements": {
+		"100_verbes_fr_en_001": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.769,
+				"en": 0.814
+			},
+			"frequency": {
+				"fr": 6.38,
+				"en": 6.7
+			},
+			"fr": [
+				"Être"
+			],
+			"en": [
+				"To be"
+			]
+		},
+		"100_verbes_fr_en_002": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.726,
+				"en": 0.804
+			},
+			"frequency": {
+				"fr": 6.08,
+				"en": 6.63
+			},
+			"fr": [
+				"Avoir"
+			],
+			"en": [
+				"To have"
+			]
+		},
+		"100_verbes_fr_en_003": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.763,
+				"en": 0.76
+			},
+			"frequency": {
+				"fr": 6.34,
+				"en": 6.32
+			},
+			"fr": [
+				"Faire"
+			],
+			"en": [
+				"To do"
+			]
+		},
+		"100_verbes_fr_en_004": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.709,
+				"en": 0.697
+			},
+			"frequency": {
+				"fr": 5.96,
+				"en": 5.88
+			},
+			"fr": [
+				"Dire"
+			],
+			"en": [
+				"To say"
+			]
+		},
+		"100_verbes_fr_en_005": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.659,
+				"en": 0.716
+			},
+			"frequency": {
+				"fr": 5.61,
+				"en": 6.01
+			},
+			"fr": [
+				"Aller"
+			],
+			"en": [
+				"To go"
+			]
+		},
+		"100_verbes_fr_en_006": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.643,
+				"en": 0.63
+			},
+			"frequency": {
+				"fr": 5.5,
+				"en": 5.41
+			},
+			"fr": [
+				"Pouvoir"
+			],
+			"en": [
+				"To be able"
+			]
+		},
+		"100_verbes_fr_en_007": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.706,
+				"en": 0.726
+			},
+			"frequency": {
+				"fr": 5.94,
+				"en": 6.08
+			},
+			"fr": [
+				"Voir"
+			],
+			"en": [
+				"To see"
+			]
+		},
+		"100_verbes_fr_en_008": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.554,
+				"en": 0.717
+			},
+			"frequency": {
+				"fr": 4.88,
+				"en": 6.02
+			},
+			"fr": [
+				"Vouloir"
+			],
+			"en": [
+				"To want"
+			]
+		},
+		"100_verbes_fr_en_009": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.644,
+				"en": 0.726
+			},
+			"frequency": {
+				"fr": 5.51,
+				"en": 6.08
+			},
+			"fr": [
+				"Savoir"
+			],
+			"en": [
+				"To know (facts)"
+			]
+		},
+		"100_verbes_fr_en_010": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.57,
+				"en": 0.483
+			},
+			"frequency": {
+				"fr": 4.99,
+				"en": 4.38
+			},
+			"fr": [
+				"Arriver"
+			],
+			"en": [
+				"To arrive"
+			]
+		},
+		"100_verbes_fr_en_011": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.636,
+				"en": 0.579
+			},
+			"frequency": {
+				"fr": 5.45,
+				"en": 5.05
+			},
+			"fr": [
+				"Passer"
+			],
+			"en": [
+				"To pass"
+			]
+		},
+		"100_verbes_fr_en_012": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.57,
+				"en": 0.667
+			},
+			"frequency": {
+				"fr": 4.99,
+				"en": 5.67
+			},
+			"fr": [
+				"Devoir"
+			],
+			"en": [
+				"To have to"
+			]
+		},
+		"100_verbes_fr_en_013": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.65,
+				"en": 0.664
+			},
+			"frequency": {
+				"fr": 5.55,
+				"en": 5.65
+			},
+			"fr": [
+				"Mettre"
+			],
+			"en": [
+				"To put"
+			]
+		},
+		"100_verbes_fr_en_014": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.474,
+				"en": 0.583
+			},
+			"frequency": {
+				"fr": 4.32,
+				"en": 5.08
+			},
+			"fr": [
+				"Paraître"
+			],
+			"en": [
+				"To seem"
+			]
+		},
+		"100_verbes_fr_en_015": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.586,
+				"en": 0.619
+			},
+			"frequency": {
+				"fr": 5.1,
+				"en": 5.33
+			},
+			"fr": [
+				"Rester"
+			],
+			"en": [
+				"To stay"
+			]
+		},
+		"100_verbes_fr_en_016": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.593,
+				"en": 0.644
+			},
+			"frequency": {
+				"fr": 5.15,
+				"en": 5.51
+			},
+			"fr": [
+				"Croire"
+			],
+			"en": [
+				"To believe"
+			]
+		},
+		"100_verbes_fr_en_017": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.646,
+				"en": 0.576
+			},
+			"frequency": {
+				"fr": 5.52,
+				"en": 5.03
+			},
+			"fr": [
+				"Parler"
+			],
+			"en": [
+				"To speak"
+			]
+		},
+		"100_verbes_fr_en_018": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.569,
+				"en": 0.556
+			},
+			"frequency": {
+				"fr": 4.98,
+				"en": 4.89
+			},
+			"fr": [
+				"Porter"
+			],
+			"en": [
+				"To carry"
+			]
+		},
+		"100_verbes_fr_en_019": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.593,
+				"en": 0.62
+			},
+			"frequency": {
+				"fr": 5.15,
+				"en": 5.34
+			},
+			"fr": [
+				"Laisser"
+			],
+			"en": [
+				"To let"
+			]
+		},
+		"100_verbes_fr_en_020": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.573,
+				"en": 0.591
+			},
+			"frequency": {
+				"fr": 5.01,
+				"en": 5.14
+			},
+			"fr": [
+				"Suivre"
+			],
+			"en": [
+				"To follow"
+			]
+		},
+		"100_verbes_fr_en_021": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.633,
+				"en": 0.679
+			},
+			"frequency": {
+				"fr": 5.43,
+				"en": 5.75
+			},
+			"fr": [
+				"Trouver"
+			],
+			"en": [
+				"To find"
+			]
+		},
+		"100_verbes_fr_en_022": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.536,
+				"en": 0.644
+			},
+			"frequency": {
+				"fr": 4.75,
+				"en": 5.51
+			},
+			"fr": [
+				"Appeler"
+			],
+			"en": [
+				"To call"
+			]
+		},
+		"100_verbes_fr_en_023": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.597,
+				"en": 0.681
+			},
+			"frequency": {
+				"fr": 5.18,
+				"en": 5.77
+			},
+			"fr": [
+				"Venir"
+			],
+			"en": [
+				"To come"
+			]
+		},
+		"100_verbes_fr_en_024": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.583,
+				"en": 0.723
+			},
+			"frequency": {
+				"fr": 5.08,
+				"en": 6.06
+			},
+			"fr": [
+				"Penser"
+			],
+			"en": [
+				"To think"
+			]
+		},
+		"100_verbes_fr_en_025": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.599,
+				"en": 0.62
+			},
+			"frequency": {
+				"fr": 5.19,
+				"en": 5.34
+			},
+			"fr": [
+				"Sortir"
+			],
+			"en": [
+				"To go out"
+			]
+		},
+		"100_verbes_fr_en_026": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.556,
+				"en": 0.599
+			},
+			"frequency": {
+				"fr": 4.89,
+				"en": 5.19
+			},
+			"fr": [
+				"Revenir"
+			],
+			"en": [
+				"To return"
+			]
+		},
+		"100_verbes_fr_en_027": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.66,
+				"en": 0.701
+			},
+			"frequency": {
+				"fr": 5.62,
+				"en": 5.91
+			},
+			"fr": [
+				"Prendre"
+			],
+			"en": [
+				"To take"
+			]
+		},
+		"100_verbes_fr_en_028": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.56,
+				"en": 0.61
+			},
+			"frequency": {
+				"fr": 4.92,
+				"en": 5.27
+			},
+			"fr": [
+				"Connaître"
+			],
+			"en": [
+				"To know (someone)"
+			]
+		},
+		"100_verbes_fr_en_029": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.601,
+				"en": 0.647
+			},
+			"frequency": {
+				"fr": 5.21,
+				"en": 5.53
+			},
+			"fr": [
+				"Vivre"
+			],
+			"en": [
+				"To live"
+			]
+		},
+		"100_verbes_fr_en_030": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.526,
+				"en": 0.666
+			},
+			"frequency": {
+				"fr": 4.68,
+				"en": 5.66
+			},
+			"fr": [
+				"Sentir"
+			],
+			"en": [
+				"To feel"
+			]
+		},
+		"100_verbes_fr_en_031": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.507,
+				"en": 0.536
+			},
+			"frequency": {
+				"fr": 4.55,
+				"en": 4.75
+			},
+			"fr": [
+				"Traiter"
+			],
+			"en": [
+				"To treat"
+			]
+		},
+		"100_verbes_fr_en_032": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.576,
+				"en": 0.62
+			},
+			"frequency": {
+				"fr": 5.03,
+				"en": 5.34
+			},
+			"fr": [
+				"Regarder"
+			],
+			"en": [
+				"To watch"
+			]
+		},
+		"100_verbes_fr_en_033": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.494,
+				"en": 0.547
+			},
+			"frequency": {
+				"fr": 4.46,
+				"en": 4.83
+			},
+			"fr": [
+				"Raconter"
+			],
+			"en": [
+				"To tell"
+			]
+		},
+		"100_verbes_fr_en_034": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.561,
+				"en": 0.65
+			},
+			"frequency": {
+				"fr": 4.93,
+				"en": 5.55
+			},
+			"fr": [
+				"Commencer"
+			],
+			"en": [
+				"To start"
+			]
+		},
+		"100_verbes_fr_en_035": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.574,
+				"en": 0.621
+			},
+			"frequency": {
+				"fr": 5.02,
+				"en": 5.35
+			},
+			"fr": [
+				"Attendre"
+			],
+			"en": [
+				"To wait"
+			]
+		},
+		"100_verbes_fr_en_036": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.58,
+				"en": 0.681
+			},
+			"frequency": {
+				"fr": 5.06,
+				"en": 5.77
+			},
+			"fr": [
+				"Chercher"
+			],
+			"en": [
+				"To look for"
+			]
+		},
+		"100_verbes_fr_en_037": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.461,
+				"en": 0.533
+			},
+			"frequency": {
+				"fr": 4.23,
+				"en": 4.73
+			},
+			"fr": [
+				"Exister"
+			],
+			"en": [
+				"To exist"
+			]
+		},
+		"100_verbes_fr_en_038": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.539,
+				"en": 0.544
+			},
+			"frequency": {
+				"fr": 4.77,
+				"en": 4.81
+			},
+			"fr": [
+				"Entrer"
+			],
+			"en": [
+				"To enter"
+			]
+		},
+		"100_verbes_fr_en_039": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.576,
+				"en": 0.707
+			},
+			"frequency": {
+				"fr": 5.03,
+				"en": 5.95
+			},
+			"fr": [
+				"Travailler"
+			],
+			"en": [
+				"To work"
+			]
+		},
+		"100_verbes_fr_en_040": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.553,
+				"en": 0.576
+			},
+			"frequency": {
+				"fr": 4.87,
+				"en": 5.03
+			},
+			"fr": [
+				"Écrire"
+			],
+			"en": [
+				"To write"
+			]
+		},
+		"100_verbes_fr_en_041": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.574,
+				"en": 0.583
+			},
+			"frequency": {
+				"fr": 5.02,
+				"en": 5.08
+			},
+			"fr": [
+				"Perdre"
+			],
+			"en": [
+				"To lose"
+			]
+		},
+		"100_verbes_fr_en_042": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.519,
+				"en": 0.54
+			},
+			"frequency": {
+				"fr": 4.63,
+				"en": 4.78
+			},
+			"fr": [
+				"Produire"
+			],
+			"en": [
+				"To produce"
+			]
+		},
+		"100_verbes_fr_en_043": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.519,
+				"en": 0.599
+			},
+			"frequency": {
+				"fr": 4.63,
+				"en": 5.19
+			},
+			"fr": [
+				"Se produire"
+			],
+			"en": [
+				"To happen"
+			]
+		},
+		"100_verbes_fr_en_044": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.591,
+				"en": 0.624
+			},
+			"frequency": {
+				"fr": 5.14,
+				"en": 5.37
+			},
+			"fr": [
+				"Comprendre"
+			],
+			"en": [
+				"To understand"
+			]
+		},
+		"100_verbes_fr_en_045": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.591,
+				"en": 0.619
+			},
+			"frequency": {
+				"fr": 5.14,
+				"en": 5.33
+			},
+			"fr": [
+				"Demander (quelque chose)"
+			],
+			"en": [
+				"To ask for"
+			]
+		},
+		"100_verbes_fr_en_046": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.541,
+				"en": 0.55
+			},
+			"frequency": {
+				"fr": 4.79,
+				"en": 4.85
+			},
+			"fr": [
+				"Recevoir"
+			],
+			"en": [
+				"To receive"
+			]
+		},
+		"100_verbes_fr_en_047": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.529,
+				"en": 0.626
+			},
+			"frequency": {
+				"fr": 4.7,
+				"en": 5.38
+			},
+			"fr": [
+				"Se rappeler"
+			],
+			"en": [
+				"To remember"
+			]
+		},
+		"100_verbes_fr_en_048": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.483,
+				"en": 0.559
+			},
+			"frequency": {
+				"fr": 4.38,
+				"en": 4.91
+			},
+			"fr": [
+				"Terminer"
+			],
+			"en": [
+				"To finish"
+			]
+		},
+		"100_verbes_fr_en_049": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.554,
+				"en": 0.573
+			},
+			"frequency": {
+				"fr": 4.88,
+				"en": 5.01
+			},
+			"fr": [
+				"Permettre"
+			],
+			"en": [
+				"To allow"
+			]
+		},
+		"100_verbes_fr_en_050": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.46,
+				"en": 0.55
+			},
+			"frequency": {
+				"fr": 4.22,
+				"en": 4.85
+			},
+			"fr": [
+				"Apparaître"
+			],
+			"en": [
+				"To appear"
+			]
+		},
+		"100_verbes_fr_en_051": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.567,
+				"en": 0.75
+			},
+			"frequency": {
+				"fr": 4.97,
+				"en": 6.25
+			},
+			"fr": [
+				"Obtenir"
+			],
+			"en": [
+				"To obtain"
+			]
+		},
+		"100_verbes_fr_en_052": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"en": 0.65
+			},
+			"fr": [
+				"Apprendre"
+			],
+			"en": [
+				"To learn"
+			]
+		},
+		"100_verbes_fr_en_053": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.541,
+				"en": 0.55
+			},
+			"frequency": {
+				"fr": 4.79,
+				"en": 4.85
+			},
+			"fr": [
+				"Servir"
+			],
+			"en": [
+				"To serve"
+			]
+		},
+		"100_verbes_fr_en_054": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"en": 0.65
+			},
+			"fr": [
+				"Devenir"
+			],
+			"en": [
+				"To become"
+			]
+		},
+		"100_verbes_fr_en_055": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.63,
+				"en": 0.709
+			},
+			"frequency": {
+				"fr": 5.41,
+				"en": 5.96
+			},
+			"fr": [
+				"Avoir besoin"
+			],
+			"en": [
+				"To need"
+			]
+		},
+		"100_verbes_fr_en_056": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.51,
+				"en": 0.521
+			},
+			"frequency": {
+				"fr": 4.57,
+				"en": 4.65
+			},
+			"fr": [
+				"Maintenir"
+			],
+			"en": [
+				"To maintain"
+			]
+		},
+		"100_verbes_fr_en_057": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.31,
+				"en": 0.611
+			},
+			"frequency": {
+				"fr": 3.17,
+				"en": 5.28
+			},
+			"fr": [
+				"Résulter"
+			],
+			"en": [
+				"To turn out"
+			]
+		},
+		"100_verbes_fr_en_058": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.603,
+				"en": 0.647
+			},
+			"frequency": {
+				"fr": 5.22,
+				"en": 5.53
+			},
+			"fr": [
+				"Lire"
+			],
+			"en": [
+				"To read"
+			]
+		},
+		"100_verbes_fr_en_059": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.559,
+				"en": 0.59
+			},
+			"frequency": {
+				"fr": 4.91,
+				"en": 5.13
+			},
+			"fr": [
+				"Tomber"
+			],
+			"en": [
+				"To fall"
+			]
+		},
+		"100_verbes_fr_en_060": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.587,
+				"en": 0.647
+			},
+			"frequency": {
+				"fr": 5.11,
+				"en": 5.53
+			},
+			"fr": [
+				"Changer"
+			],
+			"en": [
+				"To change"
+			]
+		},
+		"100_verbes_fr_en_061": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.54,
+				"en": 0.597
+			},
+			"frequency": {
+				"fr": 4.78,
+				"en": 5.18
+			},
+			"fr": [
+				"Présenter"
+			],
+			"en": [
+				"To present"
+			]
+		},
+		"100_verbes_fr_en_062": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.567,
+				"en": 0.574
+			},
+			"frequency": {
+				"fr": 4.97,
+				"en": 5.02
+			},
+			"fr": [
+				"Créer"
+			],
+			"en": [
+				"To create"
+			]
+		},
+		"100_verbes_fr_en_063": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.55,
+				"en": 0.64
+			},
+			"frequency": {
+				"fr": 4.85,
+				"en": 5.48
+			},
+			"fr": [
+				"Ouvrir"
+			],
+			"en": [
+				"To open"
+			]
+		},
+		"100_verbes_fr_en_064": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.487,
+				"en": 0.57
+			},
+			"frequency": {
+				"fr": 4.41,
+				"en": 4.99
+			},
+			"fr": [
+				"Considérer"
+			],
+			"en": [
+				"To consider"
+			]
+		},
+		"100_verbes_fr_en_065": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.569,
+				"en": 0.604
+			},
+			"frequency": {
+				"fr": 4.98,
+				"en": 5.23
+			},
+			"fr": [
+				"Entendre"
+			],
+			"en": [
+				"To hear"
+			]
+		},
+		"100_verbes_fr_en_066": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"en": 0.65
+			},
+			"fr": [
+				"Répondre"
+			],
+			"en": [
+				"To answer"
+			]
+		},
+		"100_verbes_fr_en_067": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.407,
+				"en": 0.444
+			},
+			"frequency": {
+				"fr": 3.85,
+				"en": 4.11
+			},
+			"fr": [
+				"Convertir"
+			],
+			"en": [
+				"To convert"
+			]
+		},
+		"100_verbes_fr_en_068": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.571,
+				"en": 0.627
+			},
+			"frequency": {
+				"fr": 5.0,
+				"en": 5.39
+			},
+			"fr": [
+				"Gagner"
+			],
+			"en": [
+				"To win"
+			]
+		},
+		"100_verbes_fr_en_069": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.503,
+				"en": 0.616
+			},
+			"frequency": {
+				"fr": 4.52,
+				"en": 5.31
+			},
+			"fr": [
+				"Former"
+			],
+			"en": [
+				"To form"
+			]
+		},
+		"100_verbes_fr_en_070": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.514,
+				"en": 0.61
+			},
+			"frequency": {
+				"fr": 4.6,
+				"en": 5.27
+			},
+			"fr": [
+				"Apporter"
+			],
+			"en": [
+				"To bring"
+			]
+		},
+		"100_verbes_fr_en_071": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.64,
+				"en": 0.62
+			},
+			"frequency": {
+				"fr": 5.48,
+				"en": 5.34
+			},
+			"fr": [
+				"Partir"
+			],
+			"en": [
+				"To leave"
+			]
+		},
+		"100_verbes_fr_en_072": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.536,
+				"en": 0.581
+			},
+			"frequency": {
+				"fr": 4.75,
+				"en": 5.07
+			},
+			"fr": [
+				"Mourir"
+			],
+			"en": [
+				"To die"
+			]
+		},
+		"100_verbes_fr_en_073": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.523,
+				"en": 0.55
+			},
+			"frequency": {
+				"fr": 4.66,
+				"en": 4.85
+			},
+			"fr": [
+				"Accepter"
+			],
+			"en": [
+				"To accept"
+			]
+		},
+		"100_verbes_fr_en_074": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.529,
+				"en": 0.547
+			},
+			"frequency": {
+				"fr": 4.7,
+				"en": 4.83
+			},
+			"fr": [
+				"Réaliser"
+			],
+			"en": [
+				"To realize"
+			]
+		},
+		"100_verbes_fr_en_075": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.409,
+				"en": 0.509
+			},
+			"frequency": {
+				"fr": 3.86,
+				"en": 4.56
+			},
+			"fr": [
+				"Supposer"
+			],
+			"en": [
+				"To suppose"
+			]
+		},
+		"100_verbes_fr_en_076": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"en": 0.65
+			},
+			"fr": [
+				"Manger"
+			],
+			"en": [
+				"To eat"
+			]
+		},
+		"100_verbes_fr_en_077": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.501,
+				"en": 0.51
+			},
+			"frequency": {
+				"fr": 4.51,
+				"en": 4.57
+			},
+			"fr": [
+				"Réussir"
+			],
+			"en": [
+				"To succeed"
+			]
+		},
+		"100_verbes_fr_en_078": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.554,
+				"en": 0.556
+			},
+			"frequency": {
+				"fr": 4.88,
+				"en": 4.89
+			},
+			"fr": [
+				"Expliquer"
+			],
+			"en": [
+				"To explain"
+			]
+		},
+		"100_verbes_fr_en_079": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.591,
+				"en": 0.62
+			},
+			"frequency": {
+				"fr": 5.14,
+				"en": 5.34
+			},
+			"fr": [
+				"Demander (une question)"
+			],
+			"en": [
+				"To ask"
+			]
+		},
+		"100_verbes_fr_en_080": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.513,
+				"en": 0.559
+			},
+			"frequency": {
+				"fr": 4.59,
+				"en": 4.91
+			},
+			"fr": [
+				"Toucher"
+			],
+			"en": [
+				"To touch"
+			]
+		},
+		"100_verbes_fr_en_081": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.5,
+				"en": 0.503
+			},
+			"frequency": {
+				"fr": 4.5,
+				"en": 4.52
+			},
+			"fr": [
+				"Reconnaître"
+			],
+			"en": [
+				"To recognize"
+			]
+		},
+		"100_verbes_fr_en_082": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.496,
+				"en": 0.609
+			},
+			"frequency": {
+				"fr": 4.47,
+				"en": 5.26
+			},
+			"fr": [
+				"Étudier"
+			],
+			"en": [
+				"To study"
+			]
+		},
+		"100_verbes_fr_en_083": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.533,
+				"en": 0.563
+			},
+			"frequency": {
+				"fr": 4.73,
+				"en": 4.94
+			},
+			"fr": [
+				"Atteindre"
+			],
+			"en": [
+				"To reach"
+			]
+		},
+		"100_verbes_fr_en_084": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.421,
+				"en": 0.583
+			},
+			"frequency": {
+				"fr": 3.95,
+				"en": 5.08
+			},
+			"fr": [
+				"Naître"
+			],
+			"en": [
+				"To be born"
+			]
+		},
+		"100_verbes_fr_en_085": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.47,
+				"en": 0.559
+			},
+			"frequency": {
+				"fr": 4.29,
+				"en": 4.91
+			},
+			"fr": [
+				"Diriger"
+			],
+			"en": [
+				"To direct"
+			]
+		},
+		"100_verbes_fr_en_086": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.496,
+				"en": 0.641
+			},
+			"frequency": {
+				"fr": 4.47,
+				"en": 5.49
+			},
+			"fr": [
+				"Courir"
+			],
+			"en": [
+				"To run"
+			]
+		},
+		"100_verbes_fr_en_087": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.577,
+				"en": 0.686
+			},
+			"frequency": {
+				"fr": 5.04,
+				"en": 5.8
+			},
+			"fr": [
+				"Utiliser"
+			],
+			"en": [
+				"To use"
+			]
+		},
+		"100_verbes_fr_en_088": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.573,
+				"en": 0.629
+			},
+			"frequency": {
+				"fr": 5.01,
+				"en": 5.4
+			},
+			"fr": [
+				"Payer"
+			],
+			"en": [
+				"To pay"
+			]
+		},
+		"100_verbes_fr_en_089": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.584,
+				"en": 0.677
+			},
+			"frequency": {
+				"fr": 5.09,
+				"en": 5.74
+			},
+			"fr": [
+				"Aider"
+			],
+			"en": [
+				"To help"
+			]
+		},
+		"100_verbes_fr_en_090": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.521,
+				"en": 0.767
+			},
+			"frequency": {
+				"fr": 4.65,
+				"en": 6.37
+			},
+			"fr": [
+				"Aimer"
+			],
+			"en": [
+				"To like"
+			]
+		},
+		"100_verbes_fr_en_091": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.604,
+				"en": 0.657
+			},
+			"frequency": {
+				"fr": 5.23,
+				"en": 5.6
+			},
+			"fr": [
+				"Jouer"
+			],
+			"en": [
+				"To play"
+			]
+		},
+		"100_verbes_fr_en_092": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.53,
+				"en": 0.58
+			},
+			"frequency": {
+				"fr": 4.71,
+				"en": 5.06
+			},
+			"fr": [
+				"Écouter"
+			],
+			"en": [
+				"To listen"
+			]
+		},
+		"100_verbes_fr_en_093": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.439,
+				"en": 0.409
+			},
+			"frequency": {
+				"fr": 4.07,
+				"en": 3.86
+			},
+			"fr": [
+				"Accomplir"
+			],
+			"en": [
+				"To fulfill"
+			]
+		},
+		"100_verbes_fr_en_094": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.533,
+				"en": 0.579
+			},
+			"frequency": {
+				"fr": 4.73,
+				"en": 5.05
+			},
+			"fr": [
+				"Offrir"
+			],
+			"en": [
+				"To offer"
+			]
+		},
+		"100_verbes_fr_en_095": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.543,
+				"en": 0.484
+			},
+			"frequency": {
+				"fr": 4.8,
+				"en": 4.39
+			},
+			"fr": [
+				"Découvrir"
+			],
+			"en": [
+				"To discover"
+			]
+		},
+		"100_verbes_fr_en_096": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.506,
+				"en": 0.5
+			},
+			"frequency": {
+				"fr": 4.54,
+				"en": 4.5
+			},
+			"fr": [
+				"Lever"
+			],
+			"en": [
+				"To lift"
+			]
+		},
+		"100_verbes_fr_en_097": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.563,
+				"en": 0.643
+			},
+			"frequency": {
+				"fr": 4.94,
+				"en": 5.5
+			},
+			"fr": [
+				"Essayer"
+			],
+			"en": [
+				"To try"
+			]
+		},
+		"100_verbes_fr_en_098": {
+			"importance": {
+				"default": 0.55,
+				"fr": 0.65,
+				"en": 0.65
+			},
+			"fr": [
+				"Dormir"
+			],
+			"en": [
+				"To sleep"
+			]
+		},
+		"100_verbes_fr_en_099": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.549,
+				"en": 0.58
+			},
+			"frequency": {
+				"fr": 4.84,
+				"en": 5.06
+			},
+			"fr": [
+				"Oublier"
+			],
+			"en": [
+				"To forget"
+			]
+		},
+		"100_verbes_fr_en_100": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.439,
+				"en": 0.524
+			},
+			"frequency": {
+				"fr": 4.07,
+				"en": 4.67
+			},
+			"fr": [
+				"Enseigner"
+			],
+			"en": [
+				"To teach"
+			]
+		}
+	}
+}

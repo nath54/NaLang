@@ -1,0 +1,1314 @@
+{
+	"schema": 2,
+	"id": "100_adjectifs_fr_de",
+	"name": {
+		"fr": "100 adjectifs les plus utilisés — masculin singulier (fr → de)",
+		"de": "100 meistbenutzte Adjektive — Maskulinum Singular (FR → DE)"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"elements": {
+		"100_adjectifs_fr_de_001": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"grand"
+			],
+			"de": [
+				"groß"
+			]
+		},
+		"100_adjectifs_fr_de_002": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"petit"
+			],
+			"de": [
+				"klein"
+			]
+		},
+		"100_adjectifs_fr_de_003": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"bon"
+			],
+			"de": [
+				"gut"
+			]
+		},
+		"100_adjectifs_fr_de_004": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"mauvais"
+			],
+			"de": [
+				"schlecht"
+			]
+		},
+		"100_adjectifs_fr_de_005": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"beau"
+			],
+			"de": [
+				"schön"
+			]
+		},
+		"100_adjectifs_fr_de_006": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"laid"
+			],
+			"de": [
+				"hässlich"
+			]
+		},
+		"100_adjectifs_fr_de_007": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"nouveau"
+			],
+			"de": [
+				"neu"
+			]
+		},
+		"100_adjectifs_fr_de_008": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"ancien"
+			],
+			"de": [
+				"früher"
+			]
+		},
+		"100_adjectifs_fr_de_009": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"vieux"
+			],
+			"de": [
+				"alt"
+			]
+		},
+		"100_adjectifs_fr_de_010": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"jeune"
+			],
+			"de": [
+				"jung"
+			]
+		},
+		"100_adjectifs_fr_de_011": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"heureux"
+			],
+			"de": [
+				"glücklich"
+			]
+		},
+		"100_adjectifs_fr_de_012": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"malheureux"
+			],
+			"de": [
+				"unglücklich"
+			]
+		},
+		"100_adjectifs_fr_de_013": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"triste"
+			],
+			"de": [
+				"traurig"
+			]
+		},
+		"100_adjectifs_fr_de_014": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"content"
+			],
+			"de": [
+				"zufrieden"
+			]
+		},
+		"100_adjectifs_fr_de_015": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"mécontent"
+			],
+			"de": [
+				"unzufrieden"
+			]
+		},
+		"100_adjectifs_fr_de_016": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"facile"
+			],
+			"de": [
+				"einfach"
+			]
+		},
+		"100_adjectifs_fr_de_017": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"difficile"
+			],
+			"de": [
+				"schwierig"
+			]
+		},
+		"100_adjectifs_fr_de_018": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"important"
+			],
+			"de": [
+				"wichtig"
+			]
+		},
+		"100_adjectifs_fr_de_019": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"nécessaire"
+			],
+			"de": [
+				"notwendig"
+			]
+		},
+		"100_adjectifs_fr_de_020": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"possible"
+			],
+			"de": [
+				"möglich"
+			]
+		},
+		"100_adjectifs_fr_de_021": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"impossible"
+			],
+			"de": [
+				"unmöglich"
+			]
+		},
+		"100_adjectifs_fr_de_022": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"vrai"
+			],
+			"de": [
+				"wahr"
+			]
+		},
+		"100_adjectifs_fr_de_023": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"faux"
+			],
+			"de": [
+				"falsch"
+			]
+		},
+		"100_adjectifs_fr_de_024": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"juste"
+			],
+			"de": [
+				"gerecht"
+			]
+		},
+		"100_adjectifs_fr_de_025": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"injuste"
+			],
+			"de": [
+				"ungerecht"
+			]
+		},
+		"100_adjectifs_fr_de_026": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"gentil"
+			],
+			"de": [
+				"freundlich"
+			]
+		},
+		"100_adjectifs_fr_de_027": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"méchant"
+			],
+			"de": [
+				"böse"
+			]
+		},
+		"100_adjectifs_fr_de_028": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"haut"
+			],
+			"de": [
+				"hoch"
+			]
+		},
+		"100_adjectifs_fr_de_029": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"bas"
+			],
+			"de": [
+				"niedrig"
+			]
+		},
+		"100_adjectifs_fr_de_030": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"long"
+			],
+			"de": [
+				"lang"
+			]
+		},
+		"100_adjectifs_fr_de_031": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"court"
+			],
+			"de": [
+				"kurz"
+			]
+		},
+		"100_adjectifs_fr_de_032": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"large"
+			],
+			"de": [
+				"breit"
+			]
+		},
+		"100_adjectifs_fr_de_033": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"étroit"
+			],
+			"de": [
+				"eng"
+			]
+		},
+		"100_adjectifs_fr_de_034": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"gros"
+			],
+			"de": [
+				"dick"
+			]
+		},
+		"100_adjectifs_fr_de_035": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"mince"
+			],
+			"de": [
+				"dünn"
+			]
+		},
+		"100_adjectifs_fr_de_036": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"lourd"
+			],
+			"de": [
+				"schwer"
+			]
+		},
+		"100_adjectifs_fr_de_037": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"léger"
+			],
+			"de": [
+				"leicht"
+			]
+		},
+		"100_adjectifs_fr_de_038": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"fort"
+			],
+			"de": [
+				"stark"
+			]
+		},
+		"100_adjectifs_fr_de_039": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"faible"
+			],
+			"de": [
+				"schwach"
+			]
+		},
+		"100_adjectifs_fr_de_040": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"rapide"
+			],
+			"de": [
+				"schnell"
+			]
+		},
+		"100_adjectifs_fr_de_041": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"lent"
+			],
+			"de": [
+				"langsam"
+			]
+		},
+		"100_adjectifs_fr_de_042": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"chaud"
+			],
+			"de": [
+				"heiß"
+			]
+		},
+		"100_adjectifs_fr_de_043": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"froid"
+			],
+			"de": [
+				"kalt"
+			]
+		},
+		"100_adjectifs_fr_de_044": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"tiède"
+			],
+			"de": [
+				"lauwarm"
+			]
+		},
+		"100_adjectifs_fr_de_045": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"sec"
+			],
+			"de": [
+				"trocken"
+			]
+		},
+		"100_adjectifs_fr_de_046": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"humide"
+			],
+			"de": [
+				"feucht"
+			]
+		},
+		"100_adjectifs_fr_de_047": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"propre"
+			],
+			"de": [
+				"sauber"
+			]
+		},
+		"100_adjectifs_fr_de_048": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"sale"
+			],
+			"de": [
+				"schmutzig"
+			]
+		},
+		"100_adjectifs_fr_de_049": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"plein"
+			],
+			"de": [
+				"voll"
+			]
+		},
+		"100_adjectifs_fr_de_050": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"vide"
+			],
+			"de": [
+				"leer"
+			]
+		},
+		"100_adjectifs_fr_de_051": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"ouvert"
+			],
+			"de": [
+				"offen"
+			]
+		},
+		"100_adjectifs_fr_de_052": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"fermé"
+			],
+			"de": [
+				"geschlossen"
+			]
+		},
+		"100_adjectifs_fr_de_053": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"clair"
+			],
+			"de": [
+				"hell"
+			]
+		},
+		"100_adjectifs_fr_de_054": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"sombre"
+			],
+			"de": [
+				"dunkel"
+			]
+		},
+		"100_adjectifs_fr_de_055": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"blanc"
+			],
+			"de": [
+				"weiß"
+			]
+		},
+		"100_adjectifs_fr_de_056": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"noir"
+			],
+			"de": [
+				"schwarz"
+			]
+		},
+		"100_adjectifs_fr_de_057": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"rouge"
+			],
+			"de": [
+				"rot"
+			]
+		},
+		"100_adjectifs_fr_de_058": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"bleu"
+			],
+			"de": [
+				"blau"
+			]
+		},
+		"100_adjectifs_fr_de_059": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"vert"
+			],
+			"de": [
+				"grün"
+			]
+		},
+		"100_adjectifs_fr_de_060": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"jaune"
+			],
+			"de": [
+				"gelb"
+			]
+		},
+		"100_adjectifs_fr_de_061": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"gris"
+			],
+			"de": [
+				"grau"
+			]
+		},
+		"100_adjectifs_fr_de_062": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"marron"
+			],
+			"de": [
+				"braun"
+			]
+		},
+		"100_adjectifs_fr_de_063": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"rose"
+			],
+			"de": [
+				"rosa"
+			]
+		},
+		"100_adjectifs_fr_de_064": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"cher"
+			],
+			"de": [
+				"teuer"
+			]
+		},
+		"100_adjectifs_fr_de_065": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"bon marché"
+			],
+			"de": [
+				"billig"
+			]
+		},
+		"100_adjectifs_fr_de_066": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"riche"
+			],
+			"de": [
+				"reich"
+			]
+		},
+		"100_adjectifs_fr_de_067": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"pauvre"
+			],
+			"de": [
+				"arm"
+			]
+		},
+		"100_adjectifs_fr_de_068": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"âgé"
+			],
+			"de": [
+				"betagt"
+			]
+		},
+		"100_adjectifs_fr_de_069": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"énorme"
+			],
+			"de": [
+				"riesig"
+			]
+		},
+		"100_adjectifs_fr_de_070": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"minuscule"
+			],
+			"de": [
+				"winzig"
+			]
+		},
+		"100_adjectifs_fr_de_071": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"immense"
+			],
+			"de": [
+				"gewaltig"
+			]
+		},
+		"100_adjectifs_fr_de_072": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"sûr"
+			],
+			"de": [
+				"sicher"
+			]
+		},
+		"100_adjectifs_fr_de_073": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"dangereux"
+			],
+			"de": [
+				"gefährlich"
+			]
+		},
+		"100_adjectifs_fr_de_074": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"utile"
+			],
+			"de": [
+				"nützlich"
+			]
+		},
+		"100_adjectifs_fr_de_075": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"inutile"
+			],
+			"de": [
+				"nutzlos"
+			]
+		},
+		"100_adjectifs_fr_de_076": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"simple"
+			],
+			"de": [
+				"schlicht"
+			]
+		},
+		"100_adjectifs_fr_de_077": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"compliqué"
+			],
+			"de": [
+				"kompliziert"
+			]
+		},
+		"100_adjectifs_fr_de_078": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"moderne"
+			],
+			"de": [
+				"modern"
+			]
+		},
+		"100_adjectifs_fr_de_079": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"récent"
+			],
+			"de": [
+				"aktuell"
+			]
+		},
+		"100_adjectifs_fr_de_080": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"célèbre"
+			],
+			"de": [
+				"berühmt"
+			]
+		},
+		"100_adjectifs_fr_de_081": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"inconnu"
+			],
+			"de": [
+				"unbekannt"
+			]
+		},
+		"100_adjectifs_fr_de_082": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"libre"
+			],
+			"de": [
+				"frei"
+			]
+		},
+		"100_adjectifs_fr_de_083": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"occupé"
+			],
+			"de": [
+				"beschäftigt"
+			]
+		},
+		"100_adjectifs_fr_de_084": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"prêt"
+			],
+			"de": [
+				"bereit"
+			]
+		},
+		"100_adjectifs_fr_de_085": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"satisfait"
+			],
+			"de": [
+				"befriedigt"
+			]
+		},
+		"100_adjectifs_fr_de_086": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"sérieux"
+			],
+			"de": [
+				"ernst"
+			]
+		},
+		"100_adjectifs_fr_de_087": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"drôle"
+			],
+			"de": [
+				"lustig"
+			]
+		},
+		"100_adjectifs_fr_de_088": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"ennuyeux"
+			],
+			"de": [
+				"langweilig"
+			]
+		},
+		"100_adjectifs_fr_de_089": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"intéressant"
+			],
+			"de": [
+				"interessant"
+			]
+		},
+		"100_adjectifs_fr_de_090": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"différent"
+			],
+			"de": [
+				"verschieden"
+			]
+		},
+		"100_adjectifs_fr_de_091": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"même"
+			],
+			"de": [
+				"gleich"
+			]
+		},
+		"100_adjectifs_fr_de_092": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"premier"
+			],
+			"de": [
+				"erste"
+			]
+		},
+		"100_adjectifs_fr_de_093": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"dernier"
+			],
+			"de": [
+				"letzte"
+			]
+		},
+		"100_adjectifs_fr_de_094": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"prochain"
+			],
+			"de": [
+				"nächste"
+			]
+		},
+		"100_adjectifs_fr_de_095": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"suivant"
+			],
+			"de": [
+				"folgende"
+			]
+		},
+		"100_adjectifs_fr_de_096": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"nombreux"
+			],
+			"de": [
+				"zahlreich"
+			]
+		},
+		"100_adjectifs_fr_de_097": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"puissant"
+			],
+			"de": [
+				"mächtig"
+			]
+		},
+		"100_adjectifs_fr_de_098": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"calme"
+			],
+			"de": [
+				"ruhig"
+			]
+		},
+		"100_adjectifs_fr_de_099": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"doux"
+			],
+			"de": [
+				"sanft"
+			]
+		},
+		"100_adjectifs_fr_de_100": {
+			"importance": {
+				"default": 0.5,
+				"fr": 0.6,
+				"de": 0.6
+			},
+			"fr": [
+				"extraordinaire"
+			],
+			"de": [
+				"außergewöhnlich"
+			]
+		}
+	}
+}
