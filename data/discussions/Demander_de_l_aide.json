@@ -7,11 +7,20 @@
         "de": "Um Hilfe bitten",
         "jp": "助けを求める (Tasuke o motomeru)",
         "kr": "도움 요청하기 (Doum yocheong-hagi)",
-        "ru": "Просить о помощи (Prosit' o pomoshchi)",
         "ar": "طلب المساعدة (talab almusaeada)",
         "el": "Ζητώντας βοήθεια (Zitóntas voítheia)"
     },
-    "langs": ["fr", "es", "en", "cn", "de", "jp", "kr", "ru", "ar", "el"],
+    "langs": [
+        "fr",
+        "es",
+        "en",
+        "cn",
+        "de",
+        "jp",
+        "kr",
+        "ar",
+        "el"
+    ],
     "discussion": {
         "fr": [
             "Au secours ! J'ai besoin d'aide !",
@@ -180,30 +189,6 @@
             "네, 도와드릴 수 있어요. 구체적으로 무엇을 해야 하나요? (Ne, dowadeuril su isseoyo. Guchejeogeuro mueos-eul haeya hanayo?)",
             "<작업 설명>을 해야 해요. 할 수 있을 것 같나요? (<Jag-eob seolmyeong>eul haeya haeyo. Hal su isseul geot gathnayo?)",
             "네, 문제없습니다. 기꺼이 도와드리겠습니다. (Ne, munjeobsseumnida. Gikkeoi dowadeurigetseumnida.)"
-        ],
-        "ru": [
-            "На помощь! Мне нужна помощь! (Na pomoshch'! Mne nuzhna pomoshch'!)",
-            "Что случилось? Чем я могу помочь? (Chto sluchilos'? Chem ya mogu pomoch'?)",
-            "У меня <Срочная Проблема>. Вы можете вызвать <Экстренную Службу>? (U menya <Srochnaya Problema>. Vy mozhete vyzvat' <Ekstrennuyu Sluzhbu>?)",
-            "Конечно, я сейчас же позвоню. Оставайтесь спокойны. (Konechno, ya seychas zhe pozvonyu. Ostavaytes' spokoyny.)",
-            "Извините, я заблудился. Вы можете мне помочь? (Izvinite, ya zabludilsya. Vy mozhete mne pomoch'?)",
-            "Конечно, куда вы хотите попасть? (Konechno, kuda vy khotite popast'?)",
-            "Я ищу <Место>. Вы знаете, где это? (Ya ishchu <Mesto>. Vy znayete, gde eto?)",
-            "Да, <Место> находится <Направление>. Хотите, я вас провожу? (Da, <Mesto> nakhoditsya <Napravleniye>. Khotite, ya vas provozhu?)",
-            "Нет, спасибо, я справлюсь. Большое спасибо за вашу помощь! (Net, spasibo, ya spravlyus'. Bol'shoye spasibo za vashu pomoshch'!)",
-            "Пожалуйста. Хорошего дня! (Pozhaluysta. Khoroshego dnya!)",
-            "Извините, у меня проблемы с этим упражнением. Вы можете мне помочь? (Izvinite, u menya problemy s etim uprazhneniyem. Vy mozhete mne pomoch'?)",
-            "Конечно, в чём проблема? (Konechno, v chom problema?)",
-            "Я не понимаю, как <Конкретная Задача>. (Ya ne ponimayu, kak <Konkretnaya Zadacha>.)",
-            "Хорошо, я объясню. Сначала нужно <Шаг 1>. Затем <Шаг 2>. (Khorosho, ya ob\"yasnyu.Snachala nuzhno < Shag 1 > .Zatem < Shag 2 > .)",
-            "А, понятно! Большое спасибо за объяснение. (A, ponyatno! Bol'shoye spasibo za ob\"yasneniye.)",
-            "Пожалуйста. Не стесняйтесь спрашивать, если у вас будут ещё вопросы. (Pozhaluysta. Ne stesnyaytes' sprashivat', yesli u vas budut yeshcho voprosy.)",
-            "Извините, не могли бы вы мне помочь? (Izvinite, ne mogli by vy mne pomoch'?)",
-            "Конечно, чем я могу вам помочь? (Konechno, chem ya mogu vam pomoch'?)",
-            "Мне нужна помощь с <Задача>. Вы можете мне помочь? (Mne nuzhna pomoshch' s <Zadacha>. Vy mozhete mne pomoch'?)",
-            "Да, я могу вам помочь. Что именно нужно сделать? (Da, ya mogu vam pomoch'. Chto imenno nuzhno sdelat'?)",
-            "Нужно <Описание Задачи>. Думаете, вы сможете это сделать? (Nuzhno <Opisaniye Zadachi>. Dumayete, vy smozhete eto sdelat'?)",
-            "Да, без проблем. Я с удовольствием вам помогу. (Da, bez problem. Ya s udovol'stviyem vam pomogu.)"
         ],
         "ar": [
             "النجدة! أحتاج إلى مساعدة! (Al-najda! Ahtaju ila musa'ada!)",

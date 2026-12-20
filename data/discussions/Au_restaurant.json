@@ -7,11 +7,20 @@
         "de": "Im Restaurant",
         "jp": "レストランで (Resutoran de)",
         "kr": "레스토랑에서 (Reseutolang-eseo)",
-        "ru": "В ресторане (V restorane)",
         "ar": "في المطعم (Fi al-mat'am)",
         "el": "Στο εστιατόριο (Sto estiatório)"
     },
-    "langs": ["fr", "es", "en", "cn", "de", "jp", "kr", "ru", "ar", "el"],
+    "langs": [
+        "fr",
+        "es",
+        "en",
+        "cn",
+        "de",
+        "jp",
+        "kr",
+        "ar",
+        "el"
+    ],
     "discussion": {
         "fr": [
             "Excusez-moi, connaissez-vous un bon restaurant dans le coin ?",
@@ -166,28 +175,6 @@
             "여기 있습니다. 잔돈은 됐습니다. (Yeogi issseumnida. Jandoneun dwaessseumnida.)",
             "감사합니다. 좋은 하루 되세요! (Gamsahabnida. Jo-eun halu doeseyo!)",
             "감사합니다. 안녕히 가세요! (Gamsahabnida. Annyeonghi gaseyo!)"
-        ],
-        "ru": [
-            "Извините, вы не знаете хороший ресторан поблизости? (Izvinite, vy ne znaete khoroshiy restoran poblizosti?)",
-            "Да, я рекомендую <Название Ресторана>. Это в <Расстояние> отсюда. (Da, ya rekomenduyu <Nazvanie Restorana>. Eto v <Rasstoyanie> otsyuda.)",
-            "Спасибо. Я пойду туда. (Spasibo. Ya poydu tuda.)",
-            "Здравствуйте, у вас есть столик на <Число> человек? (Zdravstvuyte, u vas yest' stolik na <Chislo> chelovek?)",
-            "Да, пройдите за мной, пожалуйста. (Da, proydite za mnoy, pozhaluysta.)",
-            "Вот меню. Что бы вы хотели заказать? (Vot menyu. Chto by vy khoteli zakazat'?)",
-            "Я возьму <Блюдо 1> на закуску и <Блюдо 2> на основное. (Ya voz'mu <Blyudo 1> na zakusku i <Blyudo 2> na osnovnoye.)",
-            "А что бы вы хотели выпить? (A chto by vy khoteli vypit'?)",
-            "Я бы хотел <Напиток 1>, пожалуйста. (Ya by khotel <Napitok 1>, pozhaluysta.)",
-            "Хорошо. Я сейчас всё принесу. (Khorosho. Ya seychas vsyo prinesu.)",
-            "Вот ваши блюда. Приятного аппетита! (Vot vashi blyuda. Priyatnogo appetita!)",
-            "Спасибо, очень вкусно! (Spasibo, ochen' vkusno!)",
-            "Хотите десерт? (Khotite desert?)",
-            "Да, я возьму <Десерт>, пожалуйста. (Da, ya voz'mu <Desert>, pozhaluysta.)",
-            "Отлично. Я принесу его через минуту. (Otlichno. Ya prinesu yego cherez minutu.)",
-            "Можно счёт, пожалуйста? (Mozhno schyot, pozhaluysta?)",
-            "Конечно. Вот ваш счёт. С вас <Сумма>, пожалуйста. (Konechno. Vot vash schyot. S vas <Summa>, pozhaluysta.)",
-            "Вот, сдачи не надо. (Vot, sdachi ne nado.)",
-            "Большое спасибо, хорошего вам дня! (Bol'shoye spasibo, khoroshego vam dnya!)",
-            "Вам тоже спасибо, до свидания! (Vam tozhe spasibo, do svidaniya!)"
         ],
         "ar": [
             "عفوا، هل تعرف مطعما جيدا في الجوار؟ (Afwan, hal ta'rif mat'aman jayyidan fi al-jiwar?)",

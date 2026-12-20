@@ -7,11 +7,20 @@
         "de": "Grüße und Auf Wiedersehen",
         "jp": "ご挨拶とさようなら (Go aisatsu to sayōnara)",
         "kr": "인사와 작별 인사 (insawa jagbyeol insa)",
-        "ru": "Приветствия и прощания (Privetstviya i proshchaniya)",
         "ar": "تحياتي ووداعا (tahiaati wawadaean)",
         "el": "Χαιρετισμούς και αντίο (Chairetismoús kai antío)"
     },
-    "langs": ["fr", "es", "en", "cn", "de", "jp", "kr", "ru", "ar", "el"],
+    "langs": [
+        "fr",
+        "es",
+        "en",
+        "cn",
+        "de",
+        "jp",
+        "kr",
+        "ar",
+        "el"
+    ],
     "discussion": {
         "fr": [
             "Bonjour <Nom>",
@@ -68,14 +77,6 @@
             "아주 잘 지내요, 감사합니다 (Aju jal jinaeyo, gamsahamnida)",
             "좋은 하루/저녁 되세요! 안녕히 가세요. (Joeun haru/jeonyeok doeseyo! Annyeonghi gaseyo.)",
             "감사합니다, 당신도요. 안녕! (Gamsahamnida, dangsin-do-yo. Annyeong!)"
-        ],
-        "ru": [
-            "Привет <Имя> (Privet <Imya>)",
-            "Привет <Имя>, как дела? (Privet <Imya>, kak dela?)",
-            "Хорошо, а у тебя? (Khorosho, a u tebya?)",
-            "Очень хорошо, спасибо (Ochen' khorosho, spasibo)",
-            "Хорошего дня/вечера! До свидания. (Khoroshego dnya/vechera! Do svidaniya.)",
-            "Спасибо, тебе тоже. Пока! (Spasibo, tebe tozhe. Poka!)"
         ],
         "ar": [
             "مرحبا <اسم> (Marhaban <Ism>)",

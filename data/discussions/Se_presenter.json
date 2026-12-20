@@ -7,11 +7,20 @@
         "de": "Sich präsentieren",
         "jp": "自分自身を提示すること (Jibun jishin o teiji suru koto)",
         "kr": "자신을 소개하기 위해 (jasin-eul sogaehagi wihae)",
-        "ru": "Чтобы представить себя (Chtoby predstavit' sebya)",
         "ar": "تقديم نفسه (taqdim nafsih)",
         "el": "Να παρουσιαστεί (Na parousiasteí)"
     },
-    "langs": ["fr", "es", "en", "cn", "de", "jp", "kr", "ru", "ar", "el"],
+    "langs": [
+        "fr",
+        "es",
+        "en",
+        "cn",
+        "de",
+        "jp",
+        "kr",
+        "ar",
+        "el"
+    ],
     "discussion": {
         "fr": [
             "Comment t’appelles tu ?",
@@ -138,24 +147,6 @@
             "저는 <...>을/를 좋아해요. / 저는 <...>을/를 해요. (Jeoneun <...>eul/leul johahaeyo. / Jeoneun <...>eul/leul haeyo.)",
             "어떤 언어를 할 줄 알아요? (Eotteon eoneoreul hal jul arayo?)",
             "저는 <언어>을/를 할 줄 알아요. (Jeoneun <Eoneo>eul/leul hal jul arayo.)"
-        ],
-        "ru": [
-            "Как тебя зовут? (Kak tebya zovut?)",
-            "Меня зовут <Имя>. (Menya zovut <Imya>.)",
-            "Сколько тебе лет? (Skol'ko tebe let?)",
-            "Мне <Возраст> лет. (Mne <Vozrast> let.)",
-            "Какая у тебя национальность? / Откуда ты? (Kakaya u tebya natsional'nost'? / Otkuda ty?)",
-            "Я <Национальность>. / Я из <Страна>. (Ya <Natsional'nost'>. / Ya iz <Strana>.)",
-            "Где ты живёшь? (Gde ty zhivyosh'?)",
-            "Я живу в <Место>. (Ya zhivu v <Mesto>.)",
-            "Кем ты работаешь? (Kem ty rabotayesh'?)",
-            "Я <Профессия>. Я работаю в <Область>. Я работаю в <Компания>. / Я студент на <Область>. Я учусь в <Школа>. (Ya <Professiya>. Ya rabotayu v <Oblast'>. Ya rabotayu v <Kompaniya>. / Ya student na <Oblast'>. Ya uchus' v <Shkola>.)",
-            "Ты женат / замужем? У тебя есть дети? (Ty zhenat / zamuzhem? U tebya yest' deti?)",
-            "Я <Семейное положение>. У меня <Число> ребёнок(дети). (Ya <Semeinoye polozheniye>. U menya <Chislo> rebyonok(deti).)",
-            "Какие у тебя хобби? (Kakie u tebya hobbi?)",
-            "Мне нравится <...>. / Я занимаюсь <...>. (Mne nravitsya <...>. / Ya zanimayus' <...>.)",
-            "Какие языки ты знаешь? (Kakie yazyki ty znayesh'?)",
-            "Я говорю на <Язык(и)>. (Ya govoryu na <Yazyk(i)>.)"
         ],
         "ar": [
             "ما اسمك؟ (ma asmuk?)",

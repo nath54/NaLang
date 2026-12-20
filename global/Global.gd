@@ -103,7 +103,6 @@ const LANGUAGES_NAMES: Dictionary = {
 	"es": "Spanish",
 	"en": "English",
 	"de": "German",
-	# "ru": "Russian",
 	"kr": "Korean"
 };
 

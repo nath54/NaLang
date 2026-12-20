@@ -68,15 +68,14 @@ and tracks per-word knowledge so practice focuses where it matters.
 **UI locales:** French (`fr`) and English (`en`). Translations live in `res/i18n/ui.csv`.
 
 **Learning languages:** Spanish, English, German, Chinese/Mandarin, Japanese, and Korean.
-Russian course data exists (`data/cours/fr_ru/`, `ru` fields in sheets) but is not exposed in
-the language selector yet.
 
 **Source language:** the app is built around a source/target pair
-(`current_lang_src` → `current_lang_dst`). Most shipped course content targets French speakers
-(`data/cours/fr_<target>/`), but an English → French beginner path now exists
-(`data/cours/en_fr/`, `data/curriculum/en_fr.json`). Sheets support arbitrary language pairs,
-so quizzes work for other source languages as soon as matching sheets exist. Adding a new
-source language requires:
+(`current_lang_src` → `current_lang_dst`). Complete courses with curricula, exercises and
+handcrafted lesson sheets currently exist for `fr→de` (68 lessons) and `en→fr` (80 lessons).
+Legacy course texts also exist for `fr→es`, `fr→en`, `fr→kr`, `fr→cn` and `fr→jp`; these are
+being audited and completed in the content roadmap (`docs/dev/CONTENT_GUIDE.md`). Sheets
+support arbitrary language pairs, so quizzes work for other source languages as soon as
+matching sheets exist. Adding a new source language requires:
 
 1. course content under `data/cours/<src>_<dst>/`;
 2. sheets containing both `<src>` and `<dst>`;
@@ -123,8 +122,7 @@ lesson’s target vocabulary/grammar. After the exercises, the user validates th
 sheet; validated words count in the statistics page. The existing base sheets (greetings,
 numbers, essential verbs, everyday objects, food, adjectives, grammar words) already
 include English and French, so they are usable in en→fr quizzes. See
-`docs/dev/TODO_en_fr.md` and `docs/dev/TODO_en_fr_lesson_sheets.md` for the roadmap and
-handcrafted-sheet pack progress.
+`docs/dev/CONTENT_GUIDE.md` for the content rules and coverage summary.
 
 **fr→de roadmap:** `data/curriculum/fr_de.json` now contains 68 lessons in 10 units, starting
 with `u0_debutant` in `data/cours/fr_de/Debutant/`. The beginner unit introduces noun gender
@@ -232,7 +230,7 @@ tools/                  Python maintenance scripts (incl. ascii_paths.py)
 tests/                  Headless GDScript tests + pytest suite
 .github/workflows/      CI (lint, pytest, headless Godot tests)
 Makefile                Local check targets
-docs/dev/TODO.md        Technical roadmap
+docs/dev/               Technical roadmap, content guide and codebase inventory
 ```
 
 ### Dictionary data
@@ -302,7 +300,7 @@ Any new theme must define the same variation names to switch cleanly at runtime.
 Each fr→de curriculum lesson has a matching sheet in `data/fiches/lesson_fr_de_<id>.json`.
 The curriculum lesson stores the filename in its `sheet` field. Lesson sheets use the same
 schema v2 and add `lesson` and `curriculum` metadata. They are handcrafted, not generated; see
-`docs/dev/TODO_lesson_sheets.md` for the curation plan and pack progress.
+`docs/dev/CONTENT_GUIDE.md` for the curation rules.
 
 Missing fr→de exercises can be generated deterministically with:
 

@@ -1,0 +1,157 @@
+# Content guide
+
+This document describes the shipped learning content and the rules for lesson
+vocabulary sheets, exercises and curricula.
+
+## Current course coverage
+
+| Pair | Lessons | Units | Exercises | Handcrafted lesson sheets |
+| --- | ---: | ---: | --- | --- |
+| `fr→de` | 68 | 10 | All lessons | Yes, all 68 |
+| `en→fr` | 80 | 43 | All lessons | Yes, all 80 |
+
+### Existing content inventory
+
+The application currently has two complete learning paths and five legacy course-only
+pairs:
+
+| Pair | Course texts | Curriculum | Exercises | Lesson sheets | Status |
+| --- | ---: | --- | --- | --- | --- |
+| `fr→de` | 68 | 10 units / 68 lessons | 68 lessons | 68 handcrafted | Complete |
+| `en→fr` | 80 | 44 units / 80 lessons | 80 lessons | 80 handcrafted | Complete |
+| `fr→es` | 40 | — | — | — | Legacy texts only |
+| `fr→en` | 49 | — | — | — | Legacy texts only |
+| `fr→kr` | 53 | — | — | — | Legacy texts only |
+| `fr→cn` | 61 | — | — | — | Legacy texts only |
+| `fr→jp` | 63 | — | — | — | Legacy texts only |
+
+There are 266 legacy lessons across the five course-only pairs that still need auditing,
+curriculum metadata, exercises and handcrafted lesson sheets.
+
+`ru` data has been removed from the source content.
+
+## Handcrafted lesson sheets
+
+Lesson sheets are stored in `data/fiches/lesson_<src>_<dst>_<lesson_id>.json` and must
+remain handcrafted. Do not reintroduce an automatic sheet generator.
+
+Rules:
+
+- Include only elements actually taught by the lesson: target vocabulary, table cells,
+  key forms and expressions explicitly presented as learning targets.
+- Do not include incidental words from example sentences unless they are taught as
+  vocabulary.
+- For declension/conjugation tables, use one element per cell. Put the grammatical
+  context on the source-language prompt side, e.g.
+  - `fr→de`: `article défini masculin (nominatif)` → `der`
+  - `en→fr`: `je (parler)` → `parle`
+- Keep source prompts unambiguous within a sheet: one source prompt must map to one
+  clear answer.
+- Keep schema v2 and include the `lesson` and `curriculum` metadata.
+- `tools/build_en_fr_content.py` must only rebuild curriculum/exercises and preserve
+  handcrafted sheets.
+- Missing `fr→de` exercises can be regenerated with `tools/generate_missing_exercises.py`.
+
+## Curriculum and exercises
+
+- Curriculum manifests live in `data/curriculum/<src>_<dst>.json`.
+- Courses live in `data/cours/<src>_<dst>/`.
+- Exercises live in `data/exercises/<src>_<dst>/`.
+- Keep every path under `data/` ASCII, without spaces or apostrophes.
+- `data/verify_errors.py` validates BBCode tags in course texts.
+
+## Validation
+
+Run before committing content changes:
+
+```bash
+pytest -q
+python data/verify_errors.py
+python -m pytest tests/test_data.py
+godot --headless --path . res://tests/test_runner.tscn
+```
+
+The data tests validate schema, curriculum references, exercise files and unique
+lesson-sheet prompts.
+
+## Adding a new language pair
+
+1. Add course texts under `data/cours/<src>_<dst>/`.
+2. Add matching exercises under `data/exercises/<src>_<dst>/`.
+3. Add a curriculum manifest under `data/curriculum/<src>_<dst>.json`.
+4. Add a sheet for each lesson, or reuse/create compatible sheets with both languages.
+5. Add UI translations if the source language needs a new UI locale.
+6. Validate BBCode, data tests and Godot headless tests.
+7. Document the pair's actual availability in README and in the app where relevant.
+
+## Content expansion plan
+
+Writing all remaining content is a large effort. Work should be done in small,
+validatable packs rather than in one large pass.
+
+### Definition of done for a language pair
+
+A pair is considered complete when:
+
+1. Its `data/curriculum/<src>_<dst>.json` manifest lists all units and lessons.
+2. Every lesson has an audited course text in `data/cours/<src>_<dst>/`.
+3. Every lesson has a valid exercise bank in `data/exercises/<src>_<dst>/`.
+4. Every lesson has a handcrafted sheet in `data/fiches/lesson_<src>_<dst>_*.json`.
+5. `pytest`, `data/verify_errors.py`, Godot headless tests and `gdlint` pass.
+6. The pair is documented in README and visible in the app.
+
+### Phase 0 — Content tooling and audit
+
+- [x] Add a lightweight content coverage report script showing, per pair, missing
+      curriculum entries, course texts, exercises and lesson sheets:
+      `python tools/content_coverage_report.py` (use `--pair fr_es --verbose` for details).
+- [ ] Make sure data tests report failures per pair and per lesson.
+- [ ] Keep the handcrafted lesson-sheet rules in this guide as the authoring reference.
+- [ ] Decide the order of legacy pairs with the maintainer before starting bulk work.
+
+### Phase 1 — Finish existing legacy pairs
+
+Recommended order (adjustable): complete the smallest legacy pair first to establish
+the workflow, then continue by priority.
+
+1. `fr→es` — 40 lessons
+2. `fr→en` — 49 lessons
+3. `fr→kr` — 53 lessons
+4. `fr→cn` — 61 lessons
+5. `fr→jp` — 63 lessons
+
+For each pair, work in packs:
+
+- **Pack A — audit and structure:** review legacy texts, fix BBCode/consistency issues,
+  group lessons into units and create the curriculum manifest.
+- **Pack B — beginner unit:** complete `u0_debutant` (6 lessons) with exercises and
+  handcrafted sheets so the pair is usable immediately.
+- **Pack C — core grammar and vocabulary:** add exercises/sheets lesson by lesson,
+  usually 5–10 lessons per batch, validating after every pack.
+- **Pack D — advanced lessons:** finish the remaining lessons and audit the whole pair.
+
+### Phase 2 — Add new source-language pairs
+
+Do not attempt all source/target combinations at once. Add a few high-value pairs,
+each starting with a small beginner path and expanding in packs.
+
+Suggested first candidates:
+
+1. `en→es` — English source, Spanish target; six-lesson beginner unit first.
+2. `en→de` — English source, German target; six-lesson beginner unit first.
+3. Then choose additional pairs such as `es→en`, `de→en`, `es→fr` or `de→fr`
+   based on demand.
+
+For each new pair:
+
+- create `data/cours/<src>_<dst>/`, `data/curriculum/<src>_<dst>.json` and
+  `data/exercises/<src>_<dst>/`;
+- adapt explanations, examples and prompts to the source language;
+- create handcrafted lesson sheets scoped to each lesson;
+- test the pair end-to-end in the app before expanding further units.
+
+### Phase 3 — Continuous quality
+
+- Release after each complete pair or meaningful batch of lessons.
+- Keep the coverage inventory here up to date.
+- Prefer fixing content in small commits with tests rather than large unreviewed batches.
