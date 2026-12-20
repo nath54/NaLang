@@ -11,7 +11,7 @@ GODOT ?= godot
 PYTHON ?= python
 VERSION := $(shell sed -n 's/^config\/version="\(.*\)"//p' project.godot)
 
-.PHONY: check lint python-test data smoke import exports web
+.PHONY: check check-webapp lint python-test data smoke import exports web
 
 check: lint python-test data smoke
 
@@ -39,3 +39,6 @@ exports:
 
 web:
 	$(GODOT) --headless --path . --export-release "Web" build/web/index.html
+
+check-webapp:
+	$(PYTHON) tools/check_webapp.py --godot "$(GODOT)"
