@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_en_debutant_pronoms_verbes",
+	"src": "fr",
+	"dst": "en",
+	"title": "Pronoms et verbes essentiels — exercices",
+	"subtopics": [
+		{
+			"id": "pronoms",
+			"title": "Pronoms personnels",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel pronom signifie « nous » ?",
+					"choices": [
+						"we",
+						"they",
+						"you"
+					],
+					"answer": 0,
+					"explanation": "we = nous.",
+					"id": "l_en_debutant_pronoms_verbes_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« je » en anglais est ___.",
+					"translation": "« je » en anglais est I.",
+					"answer": [
+						"I"
+					],
+					"explanation": "I = je.",
+					"id": "l_en_debutant_pronoms_verbes_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« tu / vous » en anglais est ___.",
+					"translation": "« tu / vous » en anglais est you.",
+					"answer": [
+						"you"
+					],
+					"explanation": "you = tu / vous.",
+					"id": "l_en_debutant_pronoms_verbes_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : ils / elles.",
+					"answer": [
+						"they"
+					],
+					"explanation": "they = ils / elles.",
+					"id": "l_en_debutant_pronoms_verbes_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "to_be_have",
+			"title": "be et have",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Je suis étudiant. = I ___ a student.",
+					"choices": [
+						"am",
+						"is",
+						"are"
+					],
+					"answer": 0,
+					"explanation": "I am = je suis.",
+					"id": "l_en_debutant_pronoms_verbes_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "She ___ a teacher. (be)",
+					"translation": "Elle est enseignante. = She is a teacher.",
+					"answer": [
+						"is"
+					],
+					"explanation": "she is = elle est.",
+					"id": "l_en_debutant_pronoms_verbes_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "J'ai un livre. = I ___ a book.",
+					"translation": "J'ai un livre. = I have a book.",
+					"answer": [
+						"have"
+					],
+					"explanation": "I have = j'ai.",
+					"id": "l_en_debutant_pronoms_verbes_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Nous sommes contents.",
+					"answer": [
+						"We are happy"
+					],
+					"explanation": "we are = nous sommes.",
+					"id": "l_en_debutant_pronoms_verbes_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "verbes",
+			"title": "Verbes simples",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Je travaille ici. = I ___ here.",
+					"choices": [
+						"work",
+						"works",
+						"working"
+					],
+					"answer": 0,
+					"explanation": "I work = je travaille.",
+					"id": "l_en_debutant_pronoms_verbes_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "He ___ in London. (live)",
+					"translation": "Il vit à Londres. = He lives in London.",
+					"answer": [
+						"lives"
+					],
+					"explanation": "he lives = il vit.",
+					"id": "l_en_debutant_pronoms_verbes_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "They ___ English. (speak)",
+					"translation": "Ils parlent anglais. = They speak English.",
+					"answer": [
+						"speak"
+					],
+					"explanation": "they speak = ils parlent.",
+					"id": "l_en_debutant_pronoms_verbes_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Elle aime le café.",
+					"answer": [
+						"She likes coffee"
+					],
+					"explanation": "she likes = elle aime.",
+					"id": "l_en_debutant_pronoms_verbes_s03_ex04"
+				}
+			]
+		}
+	]
+}

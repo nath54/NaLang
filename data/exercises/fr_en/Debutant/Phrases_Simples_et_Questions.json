@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_en_debutant_phrases_questions",
+	"src": "fr",
+	"dst": "en",
+	"title": "Phrases simples et questions — exercices",
+	"subtopics": [
+		{
+			"id": "affirmatif",
+			"title": "Phrases affirmatives",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quelle phrase est correcte ?",
+					"choices": [
+						"She reads a book.",
+						"She read a book every day.",
+						"Reads she a book."
+					],
+					"answer": 0,
+					"explanation": "Au présent simple, le verbe prend -s avec she.",
+					"id": "l_en_debutant_phrases_questions_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous habitons à Madrid. = We ___ in Madrid.",
+					"translation": "Nous habitons à Madrid. = We live in Madrid.",
+					"answer": [
+						"live"
+					],
+					"explanation": "we live = nous habitons.",
+					"id": "l_en_debutant_phrases_questions_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il étudie l'anglais. = He ___ English.",
+					"translation": "Il étudie l'anglais. = He studies English.",
+					"answer": [
+						"studies"
+					],
+					"explanation": "study → studies avec he.",
+					"id": "l_en_debutant_phrases_questions_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : J'aime le café.",
+					"answer": [
+						"I like coffee"
+					],
+					"explanation": "I like = j'aime.",
+					"id": "l_en_debutant_phrases_questions_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Négation",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Je ne parle pas anglais. = ___",
+					"choices": [
+						"I don't speak English.",
+						"I speak not English.",
+						"Not I speak English."
+					],
+					"answer": 0,
+					"explanation": "Négation avec don't + base verbale.",
+					"id": "l_en_debutant_phrases_questions_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Il n'aime pas le thé. = He ___ like tea.",
+					"translation": "Il n'aime pas le thé. = He doesn't like tea.",
+					"answer": [
+						"doesn't"
+					],
+					"explanation": "he doesn't like = il n'aime pas.",
+					"id": "l_en_debutant_phrases_questions_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Nous n'avons pas de temps. = We ___ have time.",
+					"translation": "Nous n'avons pas de temps. = We don't have time.",
+					"answer": [
+						"don't"
+					],
+					"explanation": "we don't have = nous n'avons pas.",
+					"id": "l_en_debutant_phrases_questions_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je ne comprends pas.",
+					"answer": [
+						"I don't understand"
+					],
+					"explanation": "I don't understand.",
+					"id": "l_en_debutant_phrases_questions_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "questions",
+			"title": "Questions",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment demander « Où habites-tu ? »",
+					"choices": [
+						"Where do you live?",
+						"What do you live?",
+						"When do you live?"
+					],
+					"answer": 0,
+					"explanation": "Where = où.",
+					"id": "l_en_debutant_phrases_questions_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Qu'est-ce que tu fais ? = ___ do you do?",
+					"translation": "Qu'est-ce que tu fais ? = What do you do?",
+					"answer": [
+						"What"
+					],
+					"explanation": "What = quoi / qu'est-ce que.",
+					"id": "l_en_debutant_phrases_questions_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Quand viens-tu ? = ___ do you come?",
+					"translation": "Quand viens-tu ? = When do you come?",
+					"answer": [
+						"When"
+					],
+					"explanation": "When = quand.",
+					"id": "l_en_debutant_phrases_questions_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Qui es-tu ?",
+					"answer": [
+						"Who are you?"
+					],
+					"explanation": "Who = qui.",
+					"id": "l_en_debutant_phrases_questions_s03_ex04"
+				}
+			]
+		}
+	]
+}

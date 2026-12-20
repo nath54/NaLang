@@ -1,0 +1,192 @@
+{
+	"schema": 2,
+	"id": "l_en_articles",
+	"name": {
+		"fr": "Les articles anglais",
+		"en": "English articles"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_articles",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_articles_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un chien"
+			],
+			"en": [
+				"a dog"
+			]
+		},
+		"l_en_articles_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un livre"
+			],
+			"en": [
+				"a book"
+			]
+		},
+		"l_en_articles_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une pomme"
+			],
+			"en": [
+				"an apple"
+			]
+		},
+		"l_en_articles_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une heure"
+			],
+			"en": [
+				"an hour"
+			]
+		},
+		"l_en_articles_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la voiture"
+			],
+			"en": [
+				"the car"
+			]
+		},
+		"l_en_articles_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les voitures"
+			],
+			"en": [
+				"the cars"
+			]
+		},
+		"l_en_articles_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'œuf"
+			],
+			"en": [
+				"the egg"
+			]
+		},
+		"l_en_articles_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les œufs"
+			],
+			"en": [
+				"the eggs"
+			]
+		},
+		"l_en_articles_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a une idée."
+			],
+			"en": [
+				"She has an idea."
+			]
+		},
+		"l_en_articles_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le livre sur la table est le mien."
+			],
+			"en": [
+				"The book on the table is mine."
+			]
+		},
+		"l_en_articles_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"L'eau est essentielle à la vie."
+			],
+			"en": [
+				"Water is essential for life."
+			]
+		},
+		"l_en_articles_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le bonheur est la clé du succès."
+			],
+			"en": [
+				"Happiness is the key to success."
+			]
+		},
+		"l_en_articles_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le lait est bon pour la santé."
+			],
+			"en": [
+				"Milk is good for health."
+			]
+		},
+		"l_en_articles_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le sucre est sucré."
+			],
+			"en": [
+				"Sugar is sweet."
+			]
+		},
+		"l_en_articles_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"L'amour est important."
+			],
+			"en": [
+				"Love is important."
+			]
+		},
+		"l_en_articles_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La liberté est précieuse."
+			],
+			"en": [
+				"Freedom is precious."
+			]
+		}
+	}
+}

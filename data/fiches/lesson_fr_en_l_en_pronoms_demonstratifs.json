@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_en_pronoms_demonstratifs",
+	"name": {
+		"fr": "Les pronoms démonstratifs",
+		"en": "Demonstratives"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_pronoms_demonstratifs",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_pronoms_demonstratifs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ceci est mon livre."
+			],
+			"en": [
+				"This is my book."
+			]
+		},
+		"l_en_pronoms_demonstratifs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cela est ta voiture."
+			],
+			"en": [
+				"That is your car."
+			]
+		},
+		"l_en_pronoms_demonstratifs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ceux-ci sont mes amis."
+			],
+			"en": [
+				"These are my friends."
+			]
+		},
+		"l_en_pronoms_demonstratifs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ceux-là sont leurs maisons."
+			],
+			"en": [
+				"Those are their houses."
+			]
+		},
+		"l_en_pronoms_demonstratifs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cette pomme est délicieuse."
+			],
+			"en": [
+				"This apple is delicious."
+			]
+		},
+		"l_en_pronoms_demonstratifs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ces livres sont intéressants."
+			],
+			"en": [
+				"These books are interesting."
+			]
+		},
+		"l_en_pronoms_demonstratifs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce bâtiment est grand."
+			],
+			"en": [
+				"That building is tall."
+			]
+		},
+		"l_en_pronoms_demonstratifs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ces étoiles sont belles."
+			],
+			"en": [
+				"Those stars are beautiful."
+			]
+		},
+		"l_en_pronoms_demonstratifs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ceci est un excellent film."
+			],
+			"en": [
+				"This is a great movie."
+			]
+		},
+		"l_en_pronoms_demonstratifs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"près du locuteur"
+			],
+			"en": [
+				"near the speaker"
+			]
+		},
+		"l_en_pronoms_demonstratifs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"loin du locuteur"
+			],
+			"en": [
+				"far from the speaker"
+			]
+		},
+		"l_en_pronoms_demonstratifs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cette voiture"
+			],
+			"en": [
+				"this car"
+			]
+		}
+	}
+}

@@ -4,6 +4,71 @@
 	"dst": "en",
 	"units": [
 		{
+			"id": "u0_debutant",
+			"title": "Débutant — les vraies bases",
+			"description": "Alphabet, salutations, pronoms et verbes essentiels, nombres, phrases simples, articles et pluriels.",
+			"lessons": [
+				{
+					"id": "l_en_debutant_alphabet",
+					"title": "Alphabet et prononciation",
+					"course": "Debutant/Alphabet_et_Prononciation.txt",
+					"exercises": "Debutant/Alphabet_et_Prononciation.json",
+					"prerequisites": [],
+					"sheet": "lesson_fr_en_l_en_debutant_alphabet.json"
+				},
+				{
+					"id": "l_en_debutant_salutations",
+					"title": "Salutations et se présenter",
+					"course": "Debutant/Salutations_et_Se_Presenter.txt",
+					"exercises": "Debutant/Salutations_et_Se_Presenter.json",
+					"prerequisites": [
+						"l_en_debutant_alphabet"
+					],
+					"sheet": "lesson_fr_en_l_en_debutant_salutations.json"
+				},
+				{
+					"id": "l_en_debutant_pronoms_verbes",
+					"title": "Pronoms et verbes essentiels",
+					"course": "Debutant/Pronoms_et_Verbes_Essentiels.txt",
+					"exercises": "Debutant/Pronoms_et_Verbes_Essentiels.json",
+					"prerequisites": [
+						"l_en_debutant_salutations"
+					],
+					"sheet": "lesson_fr_en_l_en_debutant_pronoms_verbes.json"
+				},
+				{
+					"id": "l_en_debutant_nombres",
+					"title": "Nombres et âge",
+					"course": "Debutant/Nombres_et_Age.txt",
+					"exercises": "Debutant/Nombres_et_Age.json",
+					"prerequisites": [
+						"l_en_debutant_pronoms_verbes"
+					],
+					"sheet": "lesson_fr_en_l_en_debutant_nombres.json"
+				},
+				{
+					"id": "l_en_debutant_phrases_questions",
+					"title": "Phrases simples et questions",
+					"course": "Debutant/Phrases_Simples_et_Questions.txt",
+					"exercises": "Debutant/Phrases_Simples_et_Questions.json",
+					"prerequisites": [
+						"l_en_debutant_nombres"
+					],
+					"sheet": "lesson_fr_en_l_en_debutant_phrases_questions.json"
+				},
+				{
+					"id": "l_en_debutant_articles_pluriels",
+					"title": "Articles et pluriels",
+					"course": "Debutant/Articles_et_Pluriels.txt",
+					"exercises": "Debutant/Articles_et_Pluriels.json",
+					"prerequisites": [
+						"l_en_debutant_phrases_questions"
+					],
+					"sheet": "lesson_fr_en_l_en_debutant_articles_pluriels.json"
+				}
+			]
+		},
+		{
 			"id": "u1_prononciation",
 			"title": "Prononciation",
 			"description": "Alphabet, accentuation, intonation, liaisons et sons anglais.",
@@ -13,7 +78,10 @@
 					"title": "L'alphabet anglais",
 					"course": "Prononciation/Alphabet.txt",
 					"exercises": "Prononciation/Alphabet.json",
-					"prerequisites": []
+					"prerequisites": [
+						"l_en_debutant_articles_pluriels"
+					],
+					"sheet": "lesson_fr_en_l_en_alphabet.json"
 				},
 				{
 					"id": "l_en_accentuation",
@@ -117,7 +185,8 @@
 					"exercises": "Grammaire/Articles.json",
 					"prerequisites": [
 						"l_en_expressions_quantite"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_articles.json"
 				},
 				{
 					"id": "l_en_adjectifs",
@@ -126,7 +195,8 @@
 					"exercises": "Grammaire/Adjectifs.json",
 					"prerequisites": [
 						"l_en_articles"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_adjectifs.json"
 				},
 				{
 					"id": "l_en_pronoms_personnels",
@@ -135,7 +205,8 @@
 					"exercises": "Grammaire/Pronoms_Personnels.json",
 					"prerequisites": [
 						"l_en_adjectifs"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_pronoms_personnels.json"
 				},
 				{
 					"id": "l_en_pronoms_demonstratifs",
@@ -144,7 +215,8 @@
 					"exercises": "Grammaire/Pronoms_Demonstratifs.json",
 					"prerequisites": [
 						"l_en_pronoms_personnels"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_pronoms_demonstratifs.json"
 				},
 				{
 					"id": "l_en_questions",
@@ -153,7 +225,8 @@
 					"exercises": "Grammaire/Questions.json",
 					"prerequisites": [
 						"l_en_pronoms_demonstratifs"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_questions.json"
 				},
 				{
 					"id": "l_en_negation",
@@ -162,7 +235,8 @@
 					"exercises": "Grammaire/Negation.json",
 					"prerequisites": [
 						"l_en_questions"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_negation.json"
 				},
 				{
 					"id": "l_en_conjonctions",
@@ -171,7 +245,8 @@
 					"exercises": "Grammaire/Conjonctions.json",
 					"prerequisites": [
 						"l_en_negation"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_conjonctions.json"
 				},
 				{
 					"id": "l_en_construction_phrase",
@@ -180,7 +255,8 @@
 					"exercises": "Grammaire/Construction_de_la_phrase.json",
 					"prerequisites": [
 						"l_en_conjonctions"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_construction_phrase.json"
 				},
 				{
 					"id": "l_en_prepositions",
@@ -205,7 +281,8 @@
 					"exercises": "Grammaire/Adverbes.json",
 					"prerequisites": [
 						"l_en_prepositions"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_adverbes.json"
 				},
 				{
 					"id": "l_en_comparatifs_superlatifs",
@@ -214,7 +291,8 @@
 					"exercises": "Grammaire/Comparatifs_et_Superlatifs.json",
 					"prerequisites": [
 						"l_en_adverbes"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_comparatifs_superlatifs.json"
 				},
 				{
 					"id": "l_en_verbes_irreguliers",
@@ -223,7 +301,8 @@
 					"exercises": "Grammaire/Verbes_Irreguliers.json",
 					"prerequisites": [
 						"l_en_comparatifs_superlatifs"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_verbes_irreguliers.json"
 				},
 				{
 					"id": "l_en_phrasal_verbs",
@@ -232,7 +311,8 @@
 					"exercises": "Grammaire/Phrasal_Verbs.json",
 					"prerequisites": [
 						"l_en_verbes_irreguliers"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_phrasal_verbs.json"
 				},
 				{
 					"id": "l_en_voix_passive",
@@ -241,7 +321,8 @@
 					"exercises": "Grammaire/Voix_Passive.json",
 					"prerequisites": [
 						"l_en_phrasal_verbs"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_voix_passive.json"
 				}
 			]
 		},
@@ -257,7 +338,8 @@
 					"exercises": "Conjugaison/Indicatif/Present_Simple.json",
 					"prerequisites": [
 						"l_en_voix_passive"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_present_simple.json"
 				},
 				{
 					"id": "l_en_present_continuous",
@@ -275,7 +357,8 @@
 					"exercises": "Conjugaison/Indicatif/Present_Perfect.json",
 					"prerequisites": [
 						"l_en_present_continuous"
-					]
+					],
+					"sheet": "lesson_fr_en_l_en_present_perfect.json"
 				},
 				{
 					"id": "l_en_present_perfect_continuous",

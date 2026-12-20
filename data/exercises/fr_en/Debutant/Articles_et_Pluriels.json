@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_en_debutant_articles_pluriels",
+	"src": "fr",
+	"dst": "en",
+	"title": "Articles et pluriels — exercices",
+	"subtopics": [
+		{
+			"id": "articles",
+			"title": "Articles",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel article précède « apple » ?",
+					"choices": [
+						"an",
+						"a",
+						"the"
+					],
+					"answer": 0,
+					"explanation": "Devant un son voyelle, on utilise an : an apple.",
+					"id": "l_en_debutant_articles_pluriels_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Un livre = ___ book.",
+					"translation": "Un livre = a book.",
+					"answer": [
+						"a"
+					],
+					"explanation": "a book = un livre.",
+					"id": "l_en_debutant_articles_pluriels_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Une pomme = ___ apple.",
+					"translation": "Une pomme = an apple.",
+					"answer": [
+						"an"
+					],
+					"explanation": "an apple = une pomme.",
+					"id": "l_en_debutant_articles_pluriels_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : la voiture.",
+					"answer": [
+						"the car"
+					],
+					"explanation": "the = le / la / les.",
+					"id": "l_en_debutant_articles_pluriels_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "pluriel",
+			"title": "Pluriel",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel est le pluriel de « book » ?",
+					"choices": [
+						"books",
+						"bookes",
+						"bookies"
+					],
+					"answer": 0,
+					"explanation": "book → books.",
+					"id": "l_en_debutant_articles_pluriels_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Le pluriel de « box » est ___.",
+					"translation": "Le pluriel de « box » est boxes.",
+					"answer": [
+						"boxes"
+					],
+					"explanation": "box → boxes.",
+					"id": "l_en_debutant_articles_pluriels_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Le pluriel de « child » est ___.",
+					"translation": "Le pluriel de « child » est children.",
+					"answer": [
+						"children"
+					],
+					"explanation": "child → children.",
+					"id": "l_en_debutant_articles_pluriels_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : les voitures.",
+					"answer": [
+						"the cars"
+					],
+					"explanation": "the cars = les voitures.",
+					"id": "l_en_debutant_articles_pluriels_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "quantite",
+			"title": "Quelques déterminants",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Quel mot signifie « beaucoup de » devant un nom dénombrable ?",
+					"choices": [
+						"many",
+						"much",
+						"a"
+					],
+					"answer": 0,
+					"explanation": "many books = beaucoup de livres.",
+					"id": "l_en_debutant_articles_pluriels_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Beaucoup de temps = ___ time.",
+					"translation": "Beaucoup de temps = much time.",
+					"answer": [
+						"much"
+					],
+					"explanation": "much time = beaucoup de temps.",
+					"id": "l_en_debutant_articles_pluriels_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Quelques amis = ___ friends.",
+					"translation": "Quelques amis = some friends.",
+					"answer": [
+						"some"
+					],
+					"explanation": "some friends = quelques amis.",
+					"id": "l_en_debutant_articles_pluriels_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : trois pommes.",
+					"answer": [
+						"three apples"
+					],
+					"explanation": "three apples = trois pommes.",
+					"id": "l_en_debutant_articles_pluriels_s03_ex04"
+				}
+			]
+		}
+	]
+}

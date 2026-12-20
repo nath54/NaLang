@@ -1,0 +1,159 @@
+{
+	"schema": 2,
+	"id": "l_en_comparatifs_superlatifs",
+	"name": {
+		"fr": "Comparatifs et superlatifs",
+		"en": "Comparatives and superlatives"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_comparatifs_superlatifs",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_comparatifs_superlatifs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est plus grande que son frère."
+			],
+			"en": [
+				"She is taller than her brother."
+			]
+		},
+		"l_en_comparatifs_superlatifs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ce livre est plus intéressant que le film."
+			],
+			"en": [
+				"This book is more interesting than the film."
+			]
+		},
+		"l_en_comparatifs_superlatifs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est la plus grande de sa classe."
+			],
+			"en": [
+				"She is the tallest in her class."
+			]
+		},
+		"l_en_comparatifs_superlatifs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"C'est l'endroit le plus beau que j'aie jamais vu."
+			],
+			"en": [
+				"This is the most beautiful place I have ever seen."
+			]
+		},
+		"l_en_comparatifs_superlatifs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est le meilleur joueur de l'équipe."
+			],
+			"en": [
+				"He is the best player in the team."
+			]
+		},
+		"l_en_comparatifs_superlatifs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"grand"
+			],
+			"en": [
+				"tall"
+			]
+		},
+		"l_en_comparatifs_superlatifs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"court"
+			],
+			"en": [
+				"short"
+			]
+		},
+		"l_en_comparatifs_superlatifs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rapide"
+			],
+			"en": [
+				"fast"
+			]
+		},
+		"l_en_comparatifs_superlatifs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"belle"
+			],
+			"en": [
+				"beautiful"
+			]
+		},
+		"l_en_comparatifs_superlatifs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"intéressant"
+			],
+			"en": [
+				"interesting"
+			]
+		},
+		"l_en_comparatifs_superlatifs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bon"
+			],
+			"en": [
+				"good"
+			]
+		},
+		"l_en_comparatifs_superlatifs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mauvais"
+			],
+			"en": [
+				"bad"
+			]
+		},
+		"l_en_comparatifs_superlatifs_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"loin"
+			],
+			"en": [
+				"far"
+			]
+		}
+	}
+}

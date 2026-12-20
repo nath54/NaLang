@@ -1,0 +1,137 @@
+{
+	"schema": 2,
+	"id": "l_en_adverbes",
+	"name": {
+		"fr": "Les adverbes anglais",
+		"en": "English adverbs"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_adverbes",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_adverbes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle chante magnifiquement."
+			],
+			"en": [
+				"She sings beautifully."
+			]
+		},
+		"l_en_adverbes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a cherché partout."
+			],
+			"en": [
+				"He looked everywhere."
+			]
+		},
+		"l_en_adverbes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous nous rencontrerons demain."
+			],
+			"en": [
+				"We will meet tomorrow."
+			]
+		},
+		"l_en_adverbes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle va souvent à la salle de sport."
+			],
+			"en": [
+				"She often goes to the gym."
+			]
+		},
+		"l_en_adverbes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est très grand."
+			],
+			"en": [
+				"He is very tall."
+			]
+		},
+		"l_en_adverbes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle parle couramment l'anglais."
+			],
+			"en": [
+				"She speaks English fluently."
+			]
+		},
+		"l_en_adverbes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Hier, nous avons visité le musée."
+			],
+			"en": [
+				"Yesterday, we visited the museum."
+			]
+		},
+		"l_en_adverbes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous avons visité le musée hier."
+			],
+			"en": [
+				"We visited the museum yesterday."
+			]
+		},
+		"l_en_adverbes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle arrive toujours à l'heure."
+			],
+			"en": [
+				"She always arrives on time."
+			]
+		},
+		"l_en_adverbes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils ne sont jamais en retard."
+			],
+			"en": [
+				"They are never late."
+			]
+		},
+		"l_en_adverbes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est assez intelligente."
+			],
+			"en": [
+				"She is quite intelligent."
+			]
+		}
+	}
+}

@@ -1,0 +1,181 @@
+{
+	"schema": 2,
+	"id": "l_en_questions",
+	"name": {
+		"fr": "Les questions anglaises",
+		"en": "English questions"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_questions",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_questions_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Es-tu heureux ?"
+			],
+			"en": [
+				"Are you happy?"
+			]
+		},
+		"l_en_questions_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Sait-elle nager ?"
+			],
+			"en": [
+				"Can she swim?"
+			]
+		},
+		"l_en_questions_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Aimes-tu la pizza ?"
+			],
+			"en": [
+				"Do you like pizza?"
+			]
+		},
+		"l_en_questions_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Est-il allé au magasin ?"
+			],
+			"en": [
+				"Did he go to the store?"
+			]
+		},
+		"l_en_questions_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Qui es-tu ?"
+			],
+			"en": [
+				"Who are you?"
+			]
+		},
+		"l_en_questions_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Qu'est-ce que c'est ?"
+			],
+			"en": [
+				"What is this?"
+			]
+		},
+		"l_en_questions_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Où allons-nous ?"
+			],
+			"en": [
+				"Where are we going?"
+			]
+		},
+		"l_en_questions_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quand commence le film ?"
+			],
+			"en": [
+				"When does the movie start?"
+			]
+		},
+		"l_en_questions_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pourquoi es-tu en retard ?"
+			],
+			"en": [
+				"Why are you late?"
+			]
+		},
+		"l_en_questions_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Comment fais-tu cela ?"
+			],
+			"en": [
+				"How do you do this?"
+			]
+		},
+		"l_en_questions_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Que peux-tu voir ?"
+			],
+			"en": [
+				"What can you see?"
+			]
+		},
+		"l_en_questions_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Où habite-t-elle ?"
+			],
+			"en": [
+				"Where does she live?"
+			]
+		},
+		"l_en_questions_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pourquoi m'as-tu appelé ?"
+			],
+			"en": [
+				"Why did you call me?"
+			]
+		},
+		"l_en_questions_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il pleut, n'est-ce pas ?"
+			],
+			"en": [
+				"It is raining, isn't it?"
+			]
+		},
+		"l_en_questions_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Tu as fini, n'est-ce pas ?"
+			],
+			"en": [
+				"You have finished, haven't you?"
+			]
+		}
+	}
+}

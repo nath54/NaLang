@@ -1,0 +1,214 @@
+{
+	"schema": 2,
+	"id": "l_en_pronoms_personnels",
+	"name": {
+		"fr": "Les pronoms personnels",
+		"en": "Personal pronouns"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_pronoms_personnels",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_pronoms_personnels_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je"
+			],
+			"en": [
+				"I"
+			]
+		},
+		"l_en_pronoms_personnels_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu / vous"
+			],
+			"en": [
+				"you"
+			]
+		},
+		"l_en_pronoms_personnels_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il, pour un homme"
+			],
+			"en": [
+				"he"
+			]
+		},
+		"l_en_pronoms_personnels_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"elle, pour une femme"
+			],
+			"en": [
+				"she"
+			]
+		},
+		"l_en_pronoms_personnels_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle, pour une chose ou un animal"
+			],
+			"en": [
+				"it"
+			]
+		},
+		"l_en_pronoms_personnels_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous"
+			],
+			"en": [
+				"we"
+			]
+		},
+		"l_en_pronoms_personnels_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles"
+			],
+			"en": [
+				"they"
+			]
+		},
+		"l_en_pronoms_personnels_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"me / moi"
+			],
+			"en": [
+				"me"
+			]
+		},
+		"l_en_pronoms_personnels_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"te / toi / vous"
+			],
+			"en": [
+				"you (object)"
+			]
+		},
+		"l_en_pronoms_personnels_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le / lui, pour un homme"
+			],
+			"en": [
+				"him"
+			]
+		},
+		"l_en_pronoms_personnels_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la / lui, pour une femme"
+			],
+			"en": [
+				"her"
+			]
+		},
+		"l_en_pronoms_personnels_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous (objet)"
+			],
+			"en": [
+				"us"
+			]
+		},
+		"l_en_pronoms_personnels_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les / leur"
+			],
+			"en": [
+				"them"
+			]
+		},
+		"l_en_pronoms_personnels_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je l'ai vu au magasin."
+			],
+			"en": [
+				"I saw him at the store."
+			]
+		},
+		"l_en_pronoms_personnels_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Peux-tu m'aider ?"
+			],
+			"en": [
+				"Can you help me?"
+			]
+		},
+		"l_en_pronoms_personnels_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je l'ai trouvé intéressant."
+			],
+			"en": [
+				"I found it interesting."
+			]
+		},
+		"l_en_pronoms_personnels_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quelqu'un a laissé son parapluie ici."
+			],
+			"en": [
+				"Someone left their umbrella here."
+			]
+		},
+		"l_en_pronoms_personnels_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est enseignante."
+			],
+			"en": [
+				"She is a teacher."
+			]
+		}
+	}
+}

@@ -1,0 +1,170 @@
+{
+	"schema": 2,
+	"id": "l_en_construction_phrase",
+	"name": {
+		"fr": "La construction de la phrase",
+		"en": "Sentence construction"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_construction_phrase",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_construction_phrase_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle court."
+			],
+			"en": [
+				"She runs."
+			]
+		},
+		"l_en_construction_phrase_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils mangent."
+			],
+			"en": [
+				"They eat."
+			]
+		},
+		"l_en_construction_phrase_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il lit un livre."
+			],
+			"en": [
+				"He reads a book."
+			]
+		},
+		"l_en_construction_phrase_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils courent rapidement."
+			],
+			"en": [
+				"They run quickly."
+			]
+		},
+		"l_en_construction_phrase_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle est assise sur la chaise."
+			],
+			"en": [
+				"She sits on the chair."
+			]
+		},
+		"l_en_construction_phrase_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Est-ce que tu manges ?"
+			],
+			"en": [
+				"Do you eat?"
+			]
+		},
+		"l_en_construction_phrase_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Est-il ici ?"
+			],
+			"en": [
+				"Is he here?"
+			]
+		},
+		"l_en_construction_phrase_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Est-ce qu'elle court ?"
+			],
+			"en": [
+				"Does she run?"
+			]
+		},
+		"l_en_construction_phrase_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils ne mangent pas."
+			],
+			"en": [
+				"They do not eat."
+			]
+		},
+		"l_en_construction_phrase_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je"
+			],
+			"en": [
+				"I"
+			]
+		},
+		"l_en_construction_phrase_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu / vous"
+			],
+			"en": [
+				"You"
+			]
+		},
+		"l_en_construction_phrase_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle"
+			],
+			"en": [
+				"He / She"
+			]
+		},
+		"l_en_construction_phrase_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous"
+			],
+			"en": [
+				"We"
+			]
+		},
+		"l_en_construction_phrase_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles"
+			],
+			"en": [
+				"They"
+			]
+		}
+	}
+}

@@ -1,0 +1,151 @@
+{
+	"schema": 1,
+	"lesson": "l_en_debutant_salutations",
+	"src": "fr",
+	"dst": "en",
+	"title": "Salutations et se présenter — exercices",
+	"subtopics": [
+		{
+			"id": "salutations",
+			"title": "Salutations",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dire « bonjour » le matin ?",
+					"choices": [
+						"Good morning",
+						"Good night",
+						"Goodbye"
+					],
+					"answer": 0,
+					"explanation": "Good morning = bonjour le matin.",
+					"id": "l_en_debutant_salutations_s01_ex01"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Comment dire « au revoir » ?",
+					"choices": [
+						"Goodbye",
+						"Hello",
+						"Please"
+					],
+					"answer": 0,
+					"explanation": "Goodbye = au revoir.",
+					"id": "l_en_debutant_salutations_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Bonne nuit = ___.",
+					"translation": "Bonne nuit = Good night.",
+					"answer": [
+						"Good night"
+					],
+					"explanation": "Good night = bonne nuit.",
+					"id": "l_en_debutant_salutations_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : bonjour / salut.",
+					"answer": [
+						"Hello"
+					],
+					"explanation": "Hello = bonjour / salut.",
+					"id": "l_en_debutant_salutations_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "presentation",
+			"title": "Se présenter",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment demander son nom ?",
+					"choices": [
+						"What's your name?",
+						"How old are you?",
+						"Where are you from?"
+					],
+					"answer": 0,
+					"explanation": "What's your name? = comment tu t'appelles ?",
+					"id": "l_en_debutant_salutations_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je m'appelle Anna. = ___ Anna.",
+					"translation": "Je m'appelle Anna. = My name is Anna.",
+					"answer": [
+						"My name is"
+					],
+					"explanation": "My name is = je m'appelle.",
+					"id": "l_en_debutant_salutations_s02_ex02"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Enchanté(e).",
+					"answer": [
+						"Nice to meet you"
+					],
+					"explanation": "Nice to meet you = enchanté(e).",
+					"id": "l_en_debutant_salutations_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Je viens de France.",
+					"answer": [
+						"I am from France"
+					],
+					"explanation": "I am from = je viens de.",
+					"id": "l_en_debutant_salutations_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "politesse",
+			"title": "Politesse",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment dire « merci » ?",
+					"choices": [
+						"Thank you",
+						"Please",
+						"Sorry"
+					],
+					"answer": 0,
+					"explanation": "Thank you = merci.",
+					"id": "l_en_debutant_salutations_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "S'il te plaît = ___.",
+					"translation": "S'il te plaît = Please.",
+					"answer": [
+						"Please"
+					],
+					"explanation": "Please = s'il te plaît.",
+					"id": "l_en_debutant_salutations_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Je suis désolé(e). = ___.",
+					"translation": "Je suis désolé(e). = Sorry.",
+					"answer": [
+						"Sorry"
+					],
+					"explanation": "Sorry = désolé(e).",
+					"id": "l_en_debutant_salutations_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : Comment vas-tu ?",
+					"answer": [
+						"How are you?"
+					],
+					"explanation": "How are you? = comment vas-tu ?",
+					"id": "l_en_debutant_salutations_s03_ex04"
+				}
+			]
+		}
+	]
+}

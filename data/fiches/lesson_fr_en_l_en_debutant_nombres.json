@@ -1,0 +1,203 @@
+{
+	"schema": 2,
+	"id": "l_en_debutant_nombres",
+	"name": {
+		"fr": "Nombres et âge",
+		"en": "Numbers and age"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_debutant_nombres",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_debutant_nombres_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"zéro"
+			],
+			"en": [
+				"zero"
+			]
+		},
+		"l_en_debutant_nombres_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un"
+			],
+			"en": [
+				"one"
+			]
+		},
+		"l_en_debutant_nombres_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"deux"
+			],
+			"en": [
+				"two"
+			]
+		},
+		"l_en_debutant_nombres_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trois"
+			],
+			"en": [
+				"three"
+			]
+		},
+		"l_en_debutant_nombres_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quatre"
+			],
+			"en": [
+				"four"
+			]
+		},
+		"l_en_debutant_nombres_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cinq"
+			],
+			"en": [
+				"five"
+			]
+		},
+		"l_en_debutant_nombres_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sept"
+			],
+			"en": [
+				"seven"
+			]
+		},
+		"l_en_debutant_nombres_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"dix"
+			],
+			"en": [
+				"ten"
+			]
+		},
+		"l_en_debutant_nombres_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"douze"
+			],
+			"en": [
+				"twelve"
+			]
+		},
+		"l_en_debutant_nombres_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quinze"
+			],
+			"en": [
+				"fifteen"
+			]
+		},
+		"l_en_debutant_nombres_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vingt"
+			],
+			"en": [
+				"twenty"
+			]
+		},
+		"l_en_debutant_nombres_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"trente-cinq"
+			],
+			"en": [
+				"thirty-five"
+			]
+		},
+		"l_en_debutant_nombres_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"cent"
+			],
+			"en": [
+				"one hundred"
+			]
+		},
+		"l_en_debutant_nombres_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mille"
+			],
+			"en": [
+				"one thousand"
+			]
+		},
+		"l_en_debutant_nombres_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai quinze ans"
+			],
+			"en": [
+				"I am fifteen years old."
+			]
+		},
+		"l_en_debutant_nombres_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quel âge as-tu ?"
+			],
+			"en": [
+				"How old are you?"
+			]
+		},
+		"l_en_debutant_nombres_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mon frère a huit ans"
+			],
+			"en": [
+				"My brother is eight years old."
+			]
+		}
+	}
+}

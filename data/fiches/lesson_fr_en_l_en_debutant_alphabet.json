@@ -1,0 +1,181 @@
+{
+	"schema": 2,
+	"id": "l_en_debutant_alphabet",
+	"name": {
+		"fr": "Alphabet et prononciation",
+		"en": "The alphabet and pronunciation"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_debutant_alphabet",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_debutant_alphabet_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'alphabet"
+			],
+			"en": [
+				"the alphabet"
+			]
+		},
+		"l_en_debutant_alphabet_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une voyelle"
+			],
+			"en": [
+				"a vowel"
+			]
+		},
+		"l_en_debutant_alphabet_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une consonne"
+			],
+			"en": [
+				"a consonant"
+			]
+		},
+		"l_en_debutant_alphabet_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pomme"
+			],
+			"en": [
+				"apple"
+			]
+		},
+		"l_en_debutant_alphabet_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ballon"
+			],
+			"en": [
+				"ball"
+			]
+		},
+		"l_en_debutant_alphabet_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chat"
+			],
+			"en": [
+				"cat"
+			]
+		},
+		"l_en_debutant_alphabet_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chien"
+			],
+			"en": [
+				"dog"
+			]
+		},
+		"l_en_debutant_alphabet_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"poisson"
+			],
+			"en": [
+				"fish"
+			]
+		},
+		"l_en_debutant_alphabet_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"maison"
+			],
+			"en": [
+				"house"
+			]
+		},
+		"l_en_debutant_alphabet_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"soleil"
+			],
+			"en": [
+				"sun"
+			]
+		},
+		"l_en_debutant_alphabet_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ceci"
+			],
+			"en": [
+				"this"
+			]
+		},
+		"l_en_debutant_alphabet_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"penser"
+			],
+			"en": [
+				"think"
+			]
+		},
+		"l_en_debutant_alphabet_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"elle"
+			],
+			"en": [
+				"she"
+			]
+		},
+		"l_en_debutant_alphabet_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chaise"
+			],
+			"en": [
+				"chair"
+			]
+		},
+		"l_en_debutant_alphabet_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la lettre W"
+			],
+			"en": [
+				"the letter W"
+			]
+		}
+	}
+}

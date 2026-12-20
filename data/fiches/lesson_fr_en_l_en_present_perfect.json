@@ -1,0 +1,115 @@
+{
+	"schema": 2,
+	"id": "l_en_present_perfect",
+	"name": {
+		"fr": "Le present perfect",
+		"en": "Present perfect"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_present_perfect",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_present_perfect_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai visité Paris."
+			],
+			"en": [
+				"I have visited Paris."
+			]
+		},
+		"l_en_present_perfect_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a perdu ses clés."
+			],
+			"en": [
+				"She has lost her keys."
+			]
+		},
+		"l_en_present_perfect_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils viennent d'arriver."
+			],
+			"en": [
+				"They have just arrived."
+			]
+		},
+		"l_en_present_perfect_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis allé au Japon."
+			],
+			"en": [
+				"I have been to Japan."
+			]
+		},
+		"l_en_present_perfect_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il a visité ce musée plusieurs fois."
+			],
+			"en": [
+				"He has visited that museum several times."
+			]
+		},
+		"l_en_present_perfect_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"As-tu déjà été à New York ?"
+			],
+			"en": [
+				"Have you ever been to New York?"
+			]
+		},
+		"l_en_present_perfect_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je n'ai jamais vu ce film."
+			],
+			"en": [
+				"I have never seen that movie."
+			]
+		},
+		"l_en_present_perfect_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a déjà fini ses devoirs."
+			],
+			"en": [
+				"She has already finished her homework."
+			]
+		},
+		"l_en_present_perfect_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils ne sont pas encore arrivés."
+			],
+			"en": [
+				"They haven't arrived yet."
+			]
+		}
+	}
+}

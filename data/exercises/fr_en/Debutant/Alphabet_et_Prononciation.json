@@ -1,0 +1,154 @@
+{
+	"schema": 1,
+	"lesson": "l_en_debutant_alphabet",
+	"src": "fr",
+	"dst": "en",
+	"title": "Alphabet et prononciation — exercices",
+	"subtopics": [
+		{
+			"id": "alphabet",
+			"title": "Les lettres",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Combien de lettres compte l'alphabet anglais ?",
+					"choices": [
+						"26",
+						"24",
+						"28"
+					],
+					"answer": 0,
+					"explanation": "L'alphabet anglais utilise les 26 lettres latines.",
+					"id": "l_en_debutant_alphabet_s01_ex01"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Combien de voyelles compte l'anglais ?",
+					"choices": [
+						"5",
+						"6",
+						"4"
+					],
+					"answer": 0,
+					"explanation": "Les voyelles sont A, E, I, O, U.",
+					"id": "l_en_debutant_alphabet_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "La lettre « W » se prononce ___.",
+					"translation": "La lettre « W » se prononce dabl-you.",
+					"answer": [
+						"dabl-you"
+					],
+					"explanation": "W se dit « dabl-you ».",
+					"id": "l_en_debutant_alphabet_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Écrire « pomme » en anglais.",
+					"answer": [
+						"apple"
+					],
+					"explanation": "apple = pomme.",
+					"id": "l_en_debutant_alphabet_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "sons",
+			"title": "Quelques sons",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "Comment se prononce le « th » de « this » ?",
+					"choices": [
+						"comme un « z » avec la langue entre les dents",
+						"comme un « t »",
+						"comme un « s »"
+					],
+					"answer": 0,
+					"explanation": "Le th sonore de this se prononce avec la langue entre les dents.",
+					"id": "l_en_debutant_alphabet_s02_ex01"
+				},
+				{
+					"type": "mcq",
+					"prompt": "Le « h » de « house » est-il muet ?",
+					"choices": [
+						"non, il est aspiré",
+						"oui, il est muet",
+						"il se prononce comme un r"
+					],
+					"answer": 0,
+					"explanation": "En anglais, le h de house est aspiré.",
+					"id": "l_en_debutant_alphabet_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "La lettre « Y » peut se prononcer comme un ___.",
+					"translation": "La lettre « Y » peut se prononcer comme un i.",
+					"answer": [
+						"i"
+					],
+					"explanation": "Y peut noter le son /i/ ou /aï/.",
+					"id": "l_en_debutant_alphabet_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : maison.",
+					"answer": [
+						"house"
+					],
+					"explanation": "house = maison.",
+					"id": "l_en_debutant_alphabet_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "exemples",
+			"title": "Mots d'exemple",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "« Dog » signifie ___",
+					"choices": [
+						"chien",
+						"chat",
+						"oiseau"
+					],
+					"answer": 0,
+					"explanation": "dog = chien.",
+					"id": "l_en_debutant_alphabet_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« Fish » signifie ___.",
+					"translation": "« Fish » signifie poisson.",
+					"answer": [
+						"poisson"
+					],
+					"explanation": "fish = poisson.",
+					"id": "l_en_debutant_alphabet_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "« Queen » signifie ___.",
+					"translation": "« Queen » signifie reine.",
+					"answer": [
+						"reine"
+					],
+					"explanation": "queen = reine.",
+					"id": "l_en_debutant_alphabet_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : soleil.",
+					"answer": [
+						"sun"
+					],
+					"explanation": "sun = soleil.",
+					"id": "l_en_debutant_alphabet_s03_ex04"
+				}
+			]
+		}
+	]
+}

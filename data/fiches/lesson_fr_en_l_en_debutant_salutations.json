@@ -1,0 +1,214 @@
+{
+	"schema": 2,
+	"id": "l_en_debutant_salutations",
+	"name": {
+		"fr": "Salutations et se présenter",
+		"en": "Greetings and introductions"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_debutant_salutations",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_debutant_salutations_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonjour / salut"
+			],
+			"en": [
+				"Hello"
+			]
+		},
+		"l_en_debutant_salutations_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonjour (le matin)"
+			],
+			"en": [
+				"Good morning"
+			]
+		},
+		"l_en_debutant_salutations_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonjour (l'après-midi)"
+			],
+			"en": [
+				"Good afternoon"
+			]
+		},
+		"l_en_debutant_salutations_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonsoir"
+			],
+			"en": [
+				"Good evening"
+			]
+		},
+		"l_en_debutant_salutations_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bonne nuit"
+			],
+			"en": [
+				"Good night"
+			]
+		},
+		"l_en_debutant_salutations_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"au revoir"
+			],
+			"en": [
+				"Goodbye"
+			]
+		},
+		"l_en_debutant_salutations_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"à plus tard"
+			],
+			"en": [
+				"See you later"
+			]
+		},
+		"l_en_debutant_salutations_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment tu t'appelles ?"
+			],
+			"en": [
+				"What's your name?"
+			]
+		},
+		"l_en_debutant_salutations_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je m'appelle Anna"
+			],
+			"en": [
+				"My name is Anna."
+			]
+		},
+		"l_en_debutant_salutations_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"enchanté(e)"
+			],
+			"en": [
+				"Nice to meet you."
+			]
+		},
+		"l_en_debutant_salutations_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"d'où viens-tu ?"
+			],
+			"en": [
+				"Where are you from?"
+			]
+		},
+		"l_en_debutant_salutations_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je viens de France"
+			],
+			"en": [
+				"I am from France."
+			]
+		},
+		"l_en_debutant_salutations_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment vas-tu ?"
+			],
+			"en": [
+				"How are you?"
+			]
+		},
+		"l_en_debutant_salutations_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"s'il te plaît / s'il vous plaît"
+			],
+			"en": [
+				"Please"
+			]
+		},
+		"l_en_debutant_salutations_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"merci"
+			],
+			"en": [
+				"Thank you"
+			]
+		},
+		"l_en_debutant_salutations_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"de rien"
+			],
+			"en": [
+				"You're welcome"
+			]
+		},
+		"l_en_debutant_salutations_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"désolé(e)"
+			],
+			"en": [
+				"Sorry"
+			]
+		},
+		"l_en_debutant_salutations_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"excusez-moi"
+			],
+			"en": [
+				"Excuse me"
+			]
+		}
+	}
+}

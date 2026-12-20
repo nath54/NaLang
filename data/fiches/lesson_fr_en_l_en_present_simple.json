@@ -1,0 +1,104 @@
+{
+	"schema": 2,
+	"id": "l_en_present_simple",
+	"name": {
+		"fr": "Le présent simple",
+		"en": "Present simple"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_present_simple",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_present_simple_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle lit tous les jours."
+			],
+			"en": [
+				"She reads every day."
+			]
+		},
+		"l_en_present_simple_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il ne joue pas au football."
+			],
+			"en": [
+				"He does not play football."
+			]
+		},
+		"l_en_present_simple_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Est-ce qu'ils vivent à Paris ?"
+			],
+			"en": [
+				"Do they live in Paris?"
+			]
+		},
+		"l_en_present_simple_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle boit du café tous les matins."
+			],
+			"en": [
+				"She drinks coffee every morning."
+			]
+		},
+		"l_en_present_simple_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le soleil se lève à l'est."
+			],
+			"en": [
+				"The sun rises in the east."
+			]
+		},
+		"l_en_present_simple_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils travaillent dans une banque."
+			],
+			"en": [
+				"They work in a bank."
+			]
+		},
+		"l_en_present_simple_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Le train part à 18 heures."
+			],
+			"en": [
+				"The train leaves at 6 PM."
+			]
+		},
+		"l_en_present_simple_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle a un stylo."
+			],
+			"en": [
+				"She has a pen."
+			]
+		}
+	}
+}

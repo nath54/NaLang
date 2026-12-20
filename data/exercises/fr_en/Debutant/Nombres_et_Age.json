@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_en_debutant_nombres",
+	"src": "fr",
+	"dst": "en",
+	"title": "Nombres et âge — exercices",
+	"subtopics": [
+		{
+			"id": "0_12",
+			"title": "De 0 à 12",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "3 en anglais = ___",
+					"choices": [
+						"three",
+						"four",
+						"two"
+					],
+					"answer": 0,
+					"explanation": "three = trois.",
+					"id": "l_en_debutant_nombres_s01_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "5 = ___.",
+					"translation": "5 = five.",
+					"answer": [
+						"five"
+					],
+					"explanation": "five = cinq.",
+					"id": "l_en_debutant_nombres_s01_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "10 = ___.",
+					"translation": "10 = ten.",
+					"answer": [
+						"ten"
+					],
+					"explanation": "ten = dix.",
+					"id": "l_en_debutant_nombres_s01_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : sept.",
+					"answer": [
+						"seven"
+					],
+					"explanation": "seven = sept.",
+					"id": "l_en_debutant_nombres_s01_ex04"
+				}
+			]
+		},
+		{
+			"id": "13_1000",
+			"title": "De 13 à 1000",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "20 s'écrit ___ en anglais.",
+					"choices": [
+						"twenty",
+						"twelve",
+						"thirty"
+					],
+					"answer": 0,
+					"explanation": "twenty = vingt.",
+					"id": "l_en_debutant_nombres_s02_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "15 = ___.",
+					"translation": "15 = fifteen.",
+					"answer": [
+						"fifteen"
+					],
+					"explanation": "fifteen = quinze.",
+					"id": "l_en_debutant_nombres_s02_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "100 = ___.",
+					"translation": "100 = one hundred.",
+					"answer": [
+						"one hundred"
+					],
+					"explanation": "one hundred = cent.",
+					"id": "l_en_debutant_nombres_s02_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : trente-cinq.",
+					"answer": [
+						"thirty-five"
+					],
+					"explanation": "thirty-five = trente-cinq.",
+					"id": "l_en_debutant_nombres_s02_ex04"
+				}
+			]
+		},
+		{
+			"id": "age",
+			"title": "L'âge",
+			"exercises": [
+				{
+					"type": "mcq",
+					"prompt": "J'ai vingt ans. = ___",
+					"choices": [
+						"I am twenty years old.",
+						"I have twenty years.",
+						"I am twenty years."
+					],
+					"answer": 0,
+					"explanation": "En anglais, on utilise be pour l'âge.",
+					"id": "l_en_debutant_nombres_s03_ex01"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Quel âge as-tu ? = How ___ are you?",
+					"translation": "Quel âge as-tu ? = How old are you?",
+					"answer": [
+						"old"
+					],
+					"explanation": "How old are you? = quel âge as-tu ?",
+					"id": "l_en_debutant_nombres_s03_ex02"
+				},
+				{
+					"type": "cloze",
+					"prompt": "Mon frère a huit ans. = My brother ___ eight years old.",
+					"translation": "Mon frère a huit ans. = My brother is eight years old.",
+					"answer": [
+						"is"
+					],
+					"explanation": "he is eight years old.",
+					"id": "l_en_debutant_nombres_s03_ex03"
+				},
+				{
+					"type": "typing",
+					"prompt": "Traduire : J'ai quinze ans.",
+					"answer": [
+						"I am fifteen years old"
+					],
+					"explanation": "I am ... years old.",
+					"id": "l_en_debutant_nombres_s03_ex04"
+				}
+			]
+		}
+	]
+}

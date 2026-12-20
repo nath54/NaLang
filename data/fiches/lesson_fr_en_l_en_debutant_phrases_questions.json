@@ -1,0 +1,148 @@
+{
+	"schema": 2,
+	"id": "l_en_debutant_phrases_questions",
+	"name": {
+		"fr": "Phrases simples et questions",
+		"en": "Simple sentences and questions"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_debutant_phrases_questions",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_debutant_phrases_questions_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"elle lit un livre"
+			],
+			"en": [
+				"She reads a book."
+			]
+		},
+		"l_en_debutant_phrases_questions_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous habitons à Madrid"
+			],
+			"en": [
+				"We live in Madrid."
+			]
+		},
+		"l_en_debutant_phrases_questions_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il étudie l'anglais"
+			],
+			"en": [
+				"He studies English."
+			]
+		},
+		"l_en_debutant_phrases_questions_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'aime le café"
+			],
+			"en": [
+				"I like coffee."
+			]
+		},
+		"l_en_debutant_phrases_questions_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je ne parle pas anglais"
+			],
+			"en": [
+				"I don't speak English."
+			]
+		},
+		"l_en_debutant_phrases_questions_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il n'aime pas le thé"
+			],
+			"en": [
+				"He doesn't like tea."
+			]
+		},
+		"l_en_debutant_phrases_questions_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous n'avons pas de temps"
+			],
+			"en": [
+				"We don't have time."
+			]
+		},
+		"l_en_debutant_phrases_questions_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je ne comprends pas"
+			],
+			"en": [
+				"I don't understand."
+			]
+		},
+		"l_en_debutant_phrases_questions_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"où habites-tu ?"
+			],
+			"en": [
+				"Where do you live?"
+			]
+		},
+		"l_en_debutant_phrases_questions_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qu'est-ce que tu fais ?"
+			],
+			"en": [
+				"What do you do?"
+			]
+		},
+		"l_en_debutant_phrases_questions_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quand viens-tu ?"
+			],
+			"en": [
+				"When do you come?"
+			]
+		},
+		"l_en_debutant_phrases_questions_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qui es-tu ?"
+			],
+			"en": [
+				"Who are you?"
+			]
+		}
+	}
+}

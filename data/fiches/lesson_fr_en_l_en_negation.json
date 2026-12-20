@@ -1,0 +1,126 @@
+{
+	"schema": 2,
+	"id": "l_en_negation",
+	"name": {
+		"fr": "La négation anglaise",
+		"en": "English negation"
+	},
+	"langs": [
+		"fr",
+		"en"
+	],
+	"lesson": "l_en_negation",
+	"curriculum": "fr_en",
+	"elements": {
+		"l_en_negation_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je n'aime pas les pommes."
+			],
+			"en": [
+				"I don't like apples."
+			]
+		},
+		"l_en_negation_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il n'est pas allé à l'école hier."
+			],
+			"en": [
+				"He didn't go to school yesterday."
+			]
+		},
+		"l_en_negation_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils ne sont pas encore prêts."
+			],
+			"en": [
+				"They aren't ready yet."
+			]
+		},
+		"l_en_negation_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Elle ne trouve pas ses clés."
+			],
+			"en": [
+				"She can't find her keys."
+			]
+		},
+		"l_en_negation_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous n'assisterons pas à la réunion."
+			],
+			"en": [
+				"We won't attend the meeting."
+			]
+		},
+		"l_en_negation_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je n'ai pas de voiture."
+			],
+			"en": [
+				"I don't have a car."
+			]
+		},
+		"l_en_negation_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Ils n'ont pas fini leurs devoirs."
+			],
+			"en": [
+				"They haven't finished their homework."
+			]
+		},
+		"l_en_negation_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne parle pas anglais."
+			],
+			"en": [
+				"I don't speak English."
+			]
+		},
+		"l_en_negation_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il ne vient pas aujourd'hui."
+			],
+			"en": [
+				"He isn't coming today."
+			]
+		},
+		"l_en_negation_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous n'avons pas de temps."
+			],
+			"en": [
+				"We don't have time."
+			]
+		}
+	}
+}
