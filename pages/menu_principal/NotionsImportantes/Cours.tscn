@@ -2,10 +2,10 @@
 
 [ext_resource type="Script" uid="uid://kllol3st40ro" path="res://pages/menu_principal/NotionsImportantes/Cours.gd" id="1_15o7o"]
 [ext_resource type="Texture2D" uid="uid://dx8ler07liq0p" path="res://res/icons/back.svg" id="2_reeix"]
-[ext_resource type="FontFile" uid="uid://d4ccl5aysy53m" path="res://res/Merriweather/Merriweather-Bold.ttf" id="2_t0v1v"]
-[ext_resource type="FontFile" uid="uid://bsr8nhufh0a8q" path="res://res/Merriweather/Merriweather-Regular.ttf" id="4_8p5yh"]
-[ext_resource type="FontFile" uid="uid://yt2613vljm7s" path="res://res/Merriweather/Merriweather-Italic.ttf" id="5_trt75"]
-[ext_resource type="FontFile" uid="uid://b4lyjsycmvjsi" path="res://res/Merriweather/Merriweather-BoldItalic.ttf" id="6_eq7s0"]
+[ext_resource type="FontVariation" path="res://res/Fonts/NaLangFont-Bold.tres" id="2_t0v1v"]
+[ext_resource type="FontVariation" path="res://res/Fonts/NaLangFont.tres" id="4_8p5yh"]
+[ext_resource type="FontVariation" path="res://res/Fonts/NaLangFont-Italic.tres" id="5_trt75"]
+[ext_resource type="FontVariation" path="res://res/Fonts/NaLangFont-BoldItalic.tres" id="6_eq7s0"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_aest7"]
 font = ExtResource("2_t0v1v")

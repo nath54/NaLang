@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://da3jg405lfl0h" path="res://pages/menu_principal/Parametres/Change_Languages_To_Learn.gd" id="1_bfp82"]
 [ext_resource type="Texture2D" uid="uid://csfumuixporbi" path="res://res/Flags/fr.svg" id="3_n738d"]
-[ext_resource type="FontFile" uid="uid://bsr8nhufh0a8q" path="res://res/Merriweather/Merriweather-Regular.ttf" id="4_1tnei"]
+[ext_resource type="FontVariation" path="res://res/Fonts/NaLangFont.tres" id="4_1tnei"]
 [ext_resource type="Texture2D" uid="uid://dx8ler07liq0p" path="res://res/icons/back.svg" id="5_2jd12"]
 [ext_resource type="Texture2D" uid="uid://bughjxo6wga5s" path="res://res/Flags/es.svg" id="5_7s0t3"]
 [ext_resource type="Texture2D" uid="uid://54evjn4djwmm" path="res://res/Flags/fr.png" id="5_ymxjo"]

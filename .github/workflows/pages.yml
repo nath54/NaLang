@@ -52,7 +52,7 @@ jobs:
           git fetch origin gh-pages
           rm -rf /tmp/gh-pages
           git worktree add --detach /tmp/gh-pages origin/gh-pages
-          find /tmp/gh-pages -mindepth 1 -maxdepth 1 ! -name privacy.html -exec rm -rf {} +
+          find /tmp/gh-pages -mindepth 1 -maxdepth 1 ! -name privacy.html ! -name .git -exec rm -rf {} +
           cp -a build/web/. /tmp/gh-pages/
           touch /tmp/gh-pages/.nojekyll
           cd /tmp/gh-pages

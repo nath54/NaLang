@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://stcusqdmtyrl"]
 
 [ext_resource type="Script" path="res://pages/menu_principal/Discussions/Elt_Discussion.gd" id="1_7wilj"]
-[ext_resource type="FontFile" uid="uid://bsr8nhufh0a8q" path="res://res/Merriweather/Merriweather-Regular.ttf" id="2_6uojr"]
+[ext_resource type="FontVariation" path="res://res/Fonts/NaLangFont.tres" id="2_6uojr"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_tuvmt"]
 font = ExtResource("2_6uojr")

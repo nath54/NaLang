@@ -453,7 +453,8 @@ Released under the **MIT License** — see [LICENSE](LICENSE).
 
 ## Credits
 
-- Font: **Merriweather**, SIL Open Font License (`res/Merriweather/OFL.txt`).
+- Font: **Merriweather** as the main font, SIL Open Font License (`res/Merriweather/OFL.txt`).
+- CJK fallback font: **Noto Sans CJK**, SIL Open Font License (`res/Fonts/NotoSansCJK-LICENSE.txt`).
 - Language flags: see `res/Flags/` (verify and credit the original icon set before
   redistribution).
 - Built with [Godot Engine](https://godotengine.org).

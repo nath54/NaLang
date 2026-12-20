@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://d013h3og61ea2"]
 
 [ext_resource type="Script" uid="uid://bllmdpycnoiqp" path="res://pages/menu_principal/MainMenu.gd" id="1_ai6pd"]
-[ext_resource type="FontFile" uid="uid://yt2613vljm7s" path="res://res/Merriweather/Merriweather-Italic.ttf" id="1_cuyiy"]
+[ext_resource type="FontVariation" path="res://res/Fonts/NaLangFont-Italic.tres" id="1_cuyiy"]
 [ext_resource type="Texture2D" uid="uid://csfumuixporbi" path="res://res/Flags/fr.svg" id="3_ihvs5"]
-[ext_resource type="FontFile" uid="uid://bsr8nhufh0a8q" path="res://res/Merriweather/Merriweather-Regular.ttf" id="4_2f6tj"]
+[ext_resource type="FontVariation" path="res://res/Fonts/NaLangFont.tres" id="4_2f6tj"]
 [ext_resource type="Texture2D" uid="uid://bughjxo6wga5s" path="res://res/Flags/es.svg" id="4_625v4"]
 [ext_resource type="Texture2D" uid="uid://5h37bbapcb7u" path="res://res/icons/language_change.svg" id="6_5vp33"]
 [ext_resource type="Texture2D" uid="uid://c7meyldu3ontw" path="res://res/icons/main_bt_lessons.svg" id="6_cn1g1"]

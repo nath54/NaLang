@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://d4b7vy2b7qt7f" path="res://res/icons/ok.svg" id="1_anptl"]
 [ext_resource type="Script" uid="uid://dkheqd18tur4l" path="res://pages/menu_principal/Welcoming/welcoming.gd" id="1_djae3"]
 [ext_resource type="PackedScene" uid="uid://b0vl1pdlfdfbg" path="res://pages/menu_principal/Welcoming/WelcomingAnimation.tscn" id="2_36rfu"]
-[ext_resource type="FontFile" uid="uid://yt2613vljm7s" path="res://res/Merriweather/Merriweather-Italic.ttf" id="2_jssks"]
+[ext_resource type="FontVariation" path="res://res/Fonts/NaLangFont-Italic.tres" id="2_jssks"]
 [ext_resource type="Texture2D" uid="uid://gpaaoih118xc" path="res://res/Flags/us.png" id="2_py2in"]
 [ext_resource type="Texture2D" uid="uid://54evjn4djwmm" path="res://res/Flags/fr.png" id="3_36rfu"]
 [ext_resource type="Script" uid="uid://8wrxh4mntblx" path="res://pages/menu_principal/Welcoming/welcome_background.gd" id="3_bg"]
