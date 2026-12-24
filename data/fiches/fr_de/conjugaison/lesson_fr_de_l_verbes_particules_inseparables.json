@@ -22,7 +22,7 @@
 			"de": [
 				"besuchen"
 			],
-			"difficulty": 7
+			"difficulty": 22
 		},
 		"v_empfehlen": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"empfehlen"
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"v_entdecken": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"entdecken"
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"v_erklaeren": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"erklären"
 			],
-			"difficulty": 6
+			"difficulty": 22
 		},
 		"v_geniessen": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"genießen"
 			],
-			"difficulty": 7
+			"difficulty": 26
 		},
 		"v_missverstehen": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"missverstehen"
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"v_vergessen": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"vergessen"
 			],
-			"difficulty": 6
+			"difficulty": 24
 		},
 		"v_zerstoeren": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"zerstören"
 			],
-			"difficulty": 8
+			"difficulty": 22
 		},
 		"v_messen": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"messen"
 			],
-			"difficulty": 6
+			"difficulty": 22
 		},
 		"v_zerbeissen": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"zerbeißen"
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"ex_zoo": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"Wir besuchen morgen den Zoo."
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"ex_probleme": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"Ich erkläre das Problem."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"ex_chateau": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"Wir haben das Schloss entdeckt."
 			],
-			"difficulty": 11
+			"difficulty": 30
 		},
 		"ex_table": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"Er misst den Tisch."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"ex_tache": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"Er missversteht die Aufgabe."
 			],
-			"difficulty": 11
+			"difficulty": 34
 		},
 		"ex_chaussure": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"Der Hund zerbeißt den Schuh."
 			],
-			"difficulty": 11
+			"difficulty": 34
 		}
 	}
 }

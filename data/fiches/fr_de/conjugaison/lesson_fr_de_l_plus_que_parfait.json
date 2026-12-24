@@ -22,7 +22,7 @@
 			"de": [
 				"machen"
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"v_sagen": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"sagen"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"v_gehen": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"gehen"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"v_sehen": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"sehen"
 			],
-			"difficulty": 6
+			"difficulty": 14
 		},
 		"v_ankommen": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"ankommen"
 			],
-			"difficulty": 8
+			"difficulty": 16
 		},
 		"v_vergessen": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"vergessen"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"pp_gemacht": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"gemacht"
 			],
-			"difficulty": 7
+			"difficulty": 22
 		},
 		"pp_gesagt": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"gesagt"
 			],
-			"difficulty": 7
+			"difficulty": 22
 		},
 		"pp_gegangen": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"gegangen"
 			],
-			"difficulty": 8
+			"difficulty": 22
 		},
 		"pp_gesehen": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"gesehen"
 			],
-			"difficulty": 8
+			"difficulty": 22
 		},
 		"form_hatte": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"ich hatte gemacht"
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"form_war": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"er war gegangen"
 			],
-			"difficulty": 11
+			"difficulty": 36
 		},
 		"form_angekommen": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"ich war angekommen"
 			],
-			"difficulty": 11
+			"difficulty": 36
 		},
 		"form_vergessen": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"ich hatte vergessen"
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"ex_cinema": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"Nachdem er gekommen war, gingen wir ins Kino."
 			],
-			"difficulty": 16
+			"difficulty": 42
 		},
 		"ex_livre": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"Er hatte das Buch gelesen, bevor er schlafen ging."
 			],
-			"difficulty": 14
+			"difficulty": 42
 		}
 	}
 }

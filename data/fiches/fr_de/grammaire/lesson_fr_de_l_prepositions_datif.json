@@ -22,7 +22,7 @@
 			"de": [
 				"aus"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"bei": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"bei"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"mit": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"mit"
 			],
-			"difficulty": 3
+			"difficulty": 16
 		},
 		"nach": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"nach"
 			],
-			"difficulty": 4
+			"difficulty": 18
 		},
 		"seit": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"seit"
 			],
-			"difficulty": 4
+			"difficulty": 22
 		},
 		"von": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"von"
 			],
-			"difficulty": 4
+			"difficulty": 18
 		},
 		"zu": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"zu"
 			],
-			"difficulty": 4
+			"difficulty": 18
 		},
 		"ausser": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"außer"
 			],
-			"difficulty": 6
+			"difficulty": 24
 		},
 		"gegenueber": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"gegenüber"
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"ex_kino": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"Ich gehe mit meinem Freund ins Kino."
 			],
-			"difficulty": 12
+			"difficulty": 34
 		},
 		"ex_wetter": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"Trotz des schlechten Wetters gingen wir spazieren."
 			],
-			"difficulty": 15
+			"difficulty": 38
 		},
 		"ex_berlin": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"Ich wohne seit einem Jahr in Berlin."
 			],
-			"difficulty": 11
+			"difficulty": 40
 		},
 		"ex_freundin": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"Er geht zu seiner Freundin."
 			],
-			"difficulty": 11
+			"difficulty": 38
 		},
 		"ex_lehrer": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"Wir sprechen mit unserem Lehrer."
 			],
-			"difficulty": 12
+			"difficulty": 36
 		},
 		"ex_eltern": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"Ich bin seit Montag bei meinen Eltern."
 			],
-			"difficulty": 13
+			"difficulty": 42
 		},
 		"ex_bahnhof": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"Der Park ist gegenüber dem Bahnhof."
 			],
-			"difficulty": 12
+			"difficulty": 40
 		}
 	}
 }

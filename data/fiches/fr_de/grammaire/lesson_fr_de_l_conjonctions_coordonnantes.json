@@ -22,7 +22,7 @@
 			"de": [
 				"und"
 			],
-			"difficulty": 1
+			"difficulty": 4
 		},
 		"oder": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"oder"
 			],
-			"difficulty": 2
+			"difficulty": 4
 		},
 		"aber": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"aber"
 			],
-			"difficulty": 2
+			"difficulty": 4
 		},
 		"denn": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"denn"
 			],
-			"difficulty": 3
+			"difficulty": 6
 		},
 		"sondern": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"sondern"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"doch": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"doch"
 			],
-			"difficulty": 8
+			"difficulty": 10
 		},
 		"ex_tee_kaffee": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"Ich mag Tee und Kaffee."
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"ex_piano_guitare": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"Sie spielt Klavier und Gitarre."
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"ex_oder": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"Möchtest du Tee oder Kaffee?"
 			],
-			"difficulty": 9
+			"difficulty": 16
 		},
 		"ex_muede": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"Er ist müde, aber glücklich."
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"ex_krank": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"Ich bleibe zu Hause, denn ich bin krank."
 			],
-			"difficulty": 11
+			"difficulty": 22
 		},
 		"ex_morgen": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"Er kommt nicht heute, sondern morgen."
 			],
-			"difficulty": 11
+			"difficulty": 24
 		},
 		"ex_regnet": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"Es regnet, doch wir gehen spazieren."
 			],
-			"difficulty": 12
+			"difficulty": 26
 		},
 		"ex_kuchen": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"Ich besuche meine Eltern und sie backen Kuchen."
 			],
-			"difficulty": 13
+			"difficulty": 28
 		},
 		"ex_hunger": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"Ich habe Hunger, aber ich esse nicht."
 			],
-			"difficulty": 10
+			"difficulty": 24
 		}
 	}
 }
