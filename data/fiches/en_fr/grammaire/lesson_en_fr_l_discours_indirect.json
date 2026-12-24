@@ -22,7 +22,7 @@
 			"fr": [
 				"Il a dit qu'il parlait français."
 			],
-			"difficulty": 12
+			"difficulty": 36
 		},
 		"shift_pc": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"Il a dit qu'il avait fini."
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"shift_futur": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"Il a dit qu'il finirait."
 			],
-			"difficulty": 13
+			"difficulty": 42
 		},
 		"shift_conditionnel": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"Il a dit qu'il viendrait."
 			],
-			"difficulty": 13
+			"difficulty": 44
 		},
 		"q_yesno": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"Il demande si tu viens."
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"q_where": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"Il demande où tu habites."
 			],
-			"difficulty": 12
+			"difficulty": 42
 		},
 		"q_when": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"Il demande quand tu arrives."
 			],
-			"difficulty": 12
+			"difficulty": 42
 		},
 		"q_why": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"Il demande pourquoi tu pleures."
 			],
-			"difficulty": 12
+			"difficulty": 44
 		},
 		"q_what": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"Il demande ce que tu veux."
 			],
-			"difficulty": 13
+			"difficulty": 42
 		},
 		"cmd_close": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"Il me dit de fermer la porte."
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"cmd_leave": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"Il me dit de ne pas partir."
 			],
-			"difficulty": 13
+			"difficulty": 42
 		},
 		"cmd_sit": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"Il nous dit de nous asseoir."
 			],
-			"difficulty": 13
+			"difficulty": 42
 		},
 		"time_now": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"alors"
 			],
-			"difficulty": 7
+			"difficulty": 26
 		},
 		"time_today": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"ce jour-là"
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"time_tomorrow": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"le lendemain"
 			],
-			"difficulty": 9
+			"difficulty": 30
 		},
 		"time_yesterday": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"la veille"
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"place_here": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"là"
 			],
-			"difficulty": 6
+			"difficulty": 26
 		},
 		"place_this": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"cela"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"ex_next_day": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"Il a dit qu'il partait le lendemain."
 			],
-			"difficulty": 14
+			"difficulty": 46
 		},
 		"ex_day_before": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"Il a dit qu'il était là la veille."
 			],
-			"difficulty": 14
+			"difficulty": 48
 		},
 		"pron_ready": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"Il a dit qu'il était prêt."
 			],
-			"difficulty": 11
+			"difficulty": 38
 		},
 		"pron_brother": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Il a dit que son frère arrivait."
 			],
-			"difficulty": 13
+			"difficulty": 40
 		},
 		"pron_they": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Ils ont dit qu'ils partaient."
 			],
-			"difficulty": 12
+			"difficulty": 42
 		}
 	}
 }

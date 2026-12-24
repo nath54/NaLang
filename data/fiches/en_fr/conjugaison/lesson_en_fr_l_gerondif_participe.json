@@ -22,7 +22,7 @@
 			"fr": [
 				"parlant"
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"ant_finir": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"finissant"
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"ant_vendre": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"vendant"
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"ant_etre": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"étant"
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"ant_avoir": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"ayant"
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"ant_savoir": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"sachant"
 			],
-			"difficulty": 9
+			"difficulty": 24
 		},
 		"ger_parlant": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"En parlant, il gesticule."
 			],
-			"difficulty": 12
+			"difficulty": 30
 		},
 		"ger_films": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"Elle apprend le français en regardant des films."
 			],
-			"difficulty": 13
+			"difficulty": 32
 		},
 		"ger_paris": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"En arrivant à Paris, il a appelé sa famille."
 			],
-			"difficulty": 14
+			"difficulty": 32
 		},
 		"ger_travaillant": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"En travaillant, on progresse."
 			],
-			"difficulty": 12
+			"difficulty": 32
 		},
 		"part_histoire": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"une histoire intéressante"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"part_personne": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"une personne souriante"
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"part_etudiants": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"Les étudiants travaillant ici sont sérieux."
 			],
-			"difficulty": 14
+			"difficulty": 34
 		},
 		"part_courant": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"Il est parti en courant."
 			],
-			"difficulty": 11
+			"difficulty": 32
 		},
 		"adj_interessant": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"intéressant"
 			],
-			"difficulty": 5
+			"difficulty": 20
 		},
 		"adj_ennuyant": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"ennuyant"
 			],
-			"difficulty": 7
+			"difficulty": 22
 		},
 		"adj_amusant": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"amusant"
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"adj_fatigant": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"fatigant"
 			],
-			"difficulty": 7
+			"difficulty": 22
 		},
 		"expr_attendant": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"en attendant"
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"expr_passant": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"en passant"
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"expr_marchant": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"en marchant"
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"expr_chantant": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"en chantant"
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"expr_mangeant": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"en mangeant"
 			],
-			"difficulty": 8
+			"difficulty": 24
 		}
 	}
 }

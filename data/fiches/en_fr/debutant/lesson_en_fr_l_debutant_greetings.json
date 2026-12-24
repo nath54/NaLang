@@ -22,7 +22,7 @@
 			"fr": [
 				"Bonjour"
 			],
-			"difficulty": 3
+			"difficulty": 4
 		},
 		"bonsoir": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"Salut"
 			],
-			"difficulty": 3
+			"difficulty": 4
 		},
 		"au_revoir": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"À bientôt"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"a_demain": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"À demain"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"bonne_nuit": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"Merci"
 			],
-			"difficulty": 3
+			"difficulty": 2
 		},
 		"svp": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"Je suis ..."
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"comment_tu": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"Comment tu t'appelles ?"
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"comment_vous": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"Comment vous appelez-vous ?"
 			],
-			"difficulty": 9
+			"difficulty": 16
 		},
 		"enchante": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"Enchanté(e)"
 			],
-			"difficulty": 6
+			"difficulty": 12
 		},
 		"d_ou_viens": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"D'où viens-tu ?"
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"je_viens_france": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"Je viens de France."
 			],
-			"difficulty": 8
+			"difficulty": 16
 		},
 		"ou_habites": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"Où habites-tu ?"
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"j_habite_paris": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"J'habite à Paris."
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"et_toi": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"Et toi ?"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"je_viens_usa": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"Je viens des États-Unis."
 			],
-			"difficulty": 10
+			"difficulty": 20
 		}
 	}
 }

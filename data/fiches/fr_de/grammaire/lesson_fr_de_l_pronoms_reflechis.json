@@ -22,7 +22,7 @@
 			"de": [
 				"mich"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"dat_ich": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"mir"
 			],
-			"difficulty": 5
+			"difficulty": 20
 		},
 		"acc_du": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"dich"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"dat_du": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"dir"
 			],
-			"difficulty": 5
+			"difficulty": 20
 		},
 		"acc_er": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"sich"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"dat_er": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"sich"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"acc_wir": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"uns"
 			],
-			"difficulty": 3
+			"difficulty": 16
 		},
 		"dat_wir": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"uns"
 			],
-			"difficulty": 3
+			"difficulty": 16
 		},
 		"acc_ihr": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"euch"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"dat_ihr": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"euch"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"acc_sie": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"sich"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"dat_sie": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"sich"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"verb_waschen": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"sich waschen"
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"phrase_waschen_ich": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"ich wasche mich"
 			],
-			"difficulty": 9
+			"difficulty": 24
 		},
 		"phrase_waschen_du": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"du wäschst dich"
 			],
-			"difficulty": 10
+			"difficulty": 24
 		},
 		"verb_ansehen": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"sich etwas ansehen"
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"phrase_ansehen_ich": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"ich sehe mir etwas an"
 			],
-			"difficulty": 13
+			"difficulty": 32
 		},
 		"phrase_ansehen_du": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"du siehst dir etwas an"
 			],
-			"difficulty": 14
+			"difficulty": 32
 		},
 		"phrase_film": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"Ich sehe mir einen Film an."
 			],
-			"difficulty": 13
+			"difficulty": 34
 		},
 		"verb_erinnern": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"sich erinnern"
 			],
-			"difficulty": 9
+			"difficulty": 30
 		},
 		"phrase_erinnern": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"Ich erinnere mich daran."
 			],
-			"difficulty": 14
+			"difficulty": 34
 		},
 		"verb_beeilen": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"sich beeilen"
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"phrase_beeilen": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"Ich beeile mich."
 			],
-			"difficulty": 9
+			"difficulty": 30
 		}
 	}
 }

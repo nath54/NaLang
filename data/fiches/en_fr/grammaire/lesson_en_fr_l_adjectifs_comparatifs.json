@@ -22,7 +22,7 @@
 			"fr": [
 				"plus + adjectif + que"
 			],
-			"difficulty": 5
+			"difficulty": 26
 		},
 		"less_than": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"moins + adjectif + que"
 			],
-			"difficulty": 6
+			"difficulty": 26
 		},
 		"as_as": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"aussi + adjectif + que"
 			],
-			"difficulty": 5
+			"difficulty": 26
 		},
 		"taller": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"Elle est plus grande que moi."
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"book_interesting": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"Ce livre est plus intéressant que l'autre."
 			],
-			"difficulty": 11
+			"difficulty": 30
 		},
 		"intelligent_before": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"plus intelligent qu'avant"
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"less_tall": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"Il est moins grand que toi."
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"less_expensive": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"Cette voiture est moins chère."
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"as_intelligent": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"Elle est aussi intelligente que lui."
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"as_interesting": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"Mon livre est aussi intéressant."
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"not_as_tall": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"Il n'est pas si grand que toi."
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"good": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"bon"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"better_adj": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"meilleur"
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"bad": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"mauvais"
 			],
-			"difficulty": 4
+			"difficulty": 18
 		},
 		"worse": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"pire"
 			],
-			"difficulty": 7
+			"difficulty": 22
 		},
 		"well": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"bien"
 			],
-			"difficulty": 4
+			"difficulty": 20
 		},
 		"better_adv": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"mieux"
 			],
-			"difficulty": 6
+			"difficulty": 22
 		},
 		"better_restaurant": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"Ce restaurant est meilleur que l'autre."
 			],
-			"difficulty": 10
+			"difficulty": 32
 		},
 		"works_better": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"Elle travaille mieux que moi."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"more_books": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"J'ai plus de livres que toi."
 			],
-			"difficulty": 10
+			"difficulty": 32
 		},
 		"less_time": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"Elle a moins de temps que moi."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"as_many_friends": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Nous avons autant d'amis que vous."
 			],
-			"difficulty": 12
+			"difficulty": 36
 		}
 	}
 }

@@ -22,7 +22,7 @@
 			"de": [
 				"mich"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"pr_du": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"dich"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"pr_er": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"sich"
 			],
-			"difficulty": 6
+			"difficulty": 14
 		},
 		"pr_wir": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"uns"
 			],
-			"difficulty": 3
+			"difficulty": 16
 		},
 		"pr_ihr": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"euch"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"pr_sie": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"sich"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"v_waschen": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"sich waschen"
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"ex_waschen": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"Ich wasche mich."
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"v_zaehne": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"sich die Zähne putzen"
 			],
-			"difficulty": 9
+			"difficulty": 22
 		},
 		"ex_zaehne_ich": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"Ich putze mir die Zähne."
 			],
-			"difficulty": 11
+			"difficulty": 28
 		},
 		"ex_zaehne_du": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"Du putzt dir die Zähne."
 			],
-			"difficulty": 12
+			"difficulty": 28
 		},
 		"ex_zaehne_er": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"Er putzt sich die Zähne."
 			],
-			"difficulty": 11
+			"difficulty": 28
 		},
 		"v_aufwachen": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"aufwachen"
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"ex_aufwachen_ich": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"Ich wache auf."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"ex_aufwachen_du": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"Du wachst auf."
 			],
-			"difficulty": 9
+			"difficulty": 24
 		},
 		"ex_aufwachen_wir": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"Wir wachen auf."
 			],
-			"difficulty": 9
+			"difficulty": 24
 		},
 		"v_erinnern": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"sich erinnern"
 			],
-			"difficulty": 9
+			"difficulty": 24
 		},
 		"ex_erinnern_dich": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"Ich erinnere mich an dich."
 			],
-			"difficulty": 12
+			"difficulty": 28
 		},
 		"ex_erinnern_kindheit": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"Er erinnert sich an seine Kindheit."
 			],
-			"difficulty": 13
+			"difficulty": 30
 		},
 		"ex_erinnern_ferien": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"Sie erinnern sich an ihre Ferien."
 			],
-			"difficulty": 13
+			"difficulty": 32
 		}
 	}
 }

@@ -22,7 +22,7 @@
 			"fr": [
 				"un"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"art_une": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"une"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"art_des": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"des"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"a_book": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"un livre"
 			],
-			"difficulty": 5
+			"difficulty": 10
 		},
 		"a_table": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"une table"
 			],
-			"difficulty": 5
+			"difficulty": 10
 		},
 		"some_books": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"des livres"
 			],
-			"difficulty": 6
+			"difficulty": 12
 		},
 		"have_friends": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"J'ai des amis."
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"see_man": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"Je vois un homme."
 			],
-			"difficulty": 8
+			"difficulty": 16
 		},
 		"buys_car": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"Elle achète une voiture."
 			],
-			"difficulty": 9
+			"difficulty": 18
 		},
 		"have_ideas": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"Nous avons des idées."
 			],
-			"difficulty": 9
+			"difficulty": 18
 		},
 		"have_dog": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"J'ai un chien."
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"have_car": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"J'ai une voiture."
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"neg_dog": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"Je n'ai pas de chien."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"neg_car": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"Je n'ai pas de voiture."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"neg_friends": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"Je n'ai pas d'amis."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"neg_time": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"Je n'ai pas de temps."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"student": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"Je suis étudiant."
 			],
-			"difficulty": 6
+			"difficulty": 14
 		},
 		"teacher": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"Elle est professeur."
 			],
-			"difficulty": 6
+			"difficulty": 14
 		},
 		"french": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"Il est français."
 			],
-			"difficulty": 6
+			"difficulty": 12
 		},
 		"brother_sister": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"J'ai un frère et une sœur."
 			],
-			"difficulty": 9
+			"difficulty": 24
 		}
 	}
 }

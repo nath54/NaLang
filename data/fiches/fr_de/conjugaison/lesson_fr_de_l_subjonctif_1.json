@@ -22,7 +22,7 @@
 			"de": [
 				"machen"
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"v_sein": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"sein"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"v_haben": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"haben"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"machen_ich": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"ich mache"
 			],
-			"difficulty": 12
+			"difficulty": 36
 		},
 		"machen_du": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"du machest"
 			],
-			"difficulty": 13
+			"difficulty": 36
 		},
 		"machen_er": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"er / sie / es mache"
 			],
-			"difficulty": 12
+			"difficulty": 36
 		},
 		"machen_wir": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"wir machen"
 			],
-			"difficulty": 13
+			"difficulty": 38
 		},
 		"machen_ihr": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"ihr machet"
 			],
-			"difficulty": 14
+			"difficulty": 38
 		},
 		"machen_sie": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"sie / Sie machen"
 			],
-			"difficulty": 12
+			"difficulty": 38
 		},
 		"sein_ich": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"ich sei"
 			],
-			"difficulty": 12
+			"difficulty": 38
 		},
 		"sein_du": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"du seist"
 			],
-			"difficulty": 13
+			"difficulty": 38
 		},
 		"sein_er": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"er / sie / es sei"
 			],
-			"difficulty": 12
+			"difficulty": 38
 		},
 		"sein_wir": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"wir seien"
 			],
-			"difficulty": 13
+			"difficulty": 40
 		},
 		"sein_ihr": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"ihr seiet"
 			],
-			"difficulty": 14
+			"difficulty": 40
 		},
 		"sein_sie": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"sie / Sie seien"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"haben_ich": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"ich habe"
 			],
-			"difficulty": 12
+			"difficulty": 38
 		},
 		"haben_du": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"du habest"
 			],
-			"difficulty": 13
+			"difficulty": 38
 		},
 		"haben_er": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"er / sie / es habe"
 			],
-			"difficulty": 12
+			"difficulty": 38
 		},
 		"haben_wir": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"wir haben"
 			],
-			"difficulty": 13
+			"difficulty": 40
 		},
 		"haben_ihr": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"ihr habet"
 			],
-			"difficulty": 14
+			"difficulty": 40
 		},
 		"haben_sie": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"sie / Sie haben"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"ex_heureux": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"Er sagte, er sei glücklich."
 			],
-			"difficulty": 15
+			"difficulty": 44
 		},
 		"ex_vive": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"Er lebe hoch!"
 			],
-			"difficulty": 14
+			"difficulty": 44
 		}
 	}
 }

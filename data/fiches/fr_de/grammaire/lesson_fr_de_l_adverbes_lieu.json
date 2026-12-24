@@ -22,7 +22,7 @@
 			"de": [
 				"hier"
 			],
-			"difficulty": 3
+			"difficulty": 10
 		},
 		"dort": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"dort"
 			],
-			"difficulty": 4
+			"difficulty": 10
 		},
 		"ueberall": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"überall"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"nirgends": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"nirgends"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"oben": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"oben"
 			],
-			"difficulty": 4
+			"difficulty": 12
 		},
 		"unten": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"unten"
 			],
-			"difficulty": 4
+			"difficulty": 12
 		},
 		"drinnen": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"drinnen"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"draussen": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"draußen"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"aufwaerts": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"aufwärts"
 			],
-			"difficulty": 7
+			"difficulty": 18
 		},
 		"abwaerts": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"abwärts"
 			],
-			"difficulty": 7
+			"difficulty": 18
 		},
 		"vorwaerts": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"vorwärts"
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"rueckwaerts": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"rückwärts"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"innen": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"innen"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"aussen": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"außen"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"innerhalb": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"innerhalb"
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"ausserhalb": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"außerhalb"
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"ex_ici": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"Ich bin hier."
 			],
-			"difficulty": 5
+			"difficulty": 24
 		},
 		"ex_exterieur": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"Er ging nach draußen."
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"ex_livre": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"Das Buch ist dort."
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"ex_haut": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"Sie läuft aufwärts."
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"ex_ville": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"Er wohnt außerhalb der Stadt."
 			],
-			"difficulty": 11
+			"difficulty": 30
 		},
 		"ex_demain": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"Wir treffen uns morgen hier."
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"ex_voiture": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"Er fährt mit dem Auto nach draußen."
 			],
-			"difficulty": 13
+			"difficulty": 30
 		}
 	}
 }

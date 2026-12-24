@@ -22,7 +22,7 @@
 			"fr": [
 				"je parle"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"parler_tu": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"tu parles"
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"parler_il": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"il / elle / on parle"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"parler_nous": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"nous parlons"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"parler_vous": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"vous parlez"
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"parler_ils": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"ils / elles parlent"
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"v_habiter": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"habiter"
 			],
-			"difficulty": 4
+			"difficulty": 14
 		},
 		"v_aimer": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"aimer"
 			],
-			"difficulty": 4
+			"difficulty": 14
 		},
 		"v_travailler": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"travailler"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"v_etudier": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"étudier"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"v_manger": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"manger"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"v_commencer": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"commencer"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"v_regarder": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"regarder"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"v_ecouter": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"écouter"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"ex_habite": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"J'habite à Paris."
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"ex_aimes": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"Tu aimes la musique."
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"ex_travaille": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"Elle travaille ici."
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"ex_etudions": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"Nous étudions le français."
 			],
-			"difficulty": 9
+			"difficulty": 22
 		},
 		"nous_mangeons": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"nous mangeons"
 			],
-			"difficulty": 7
+			"difficulty": 26
 		},
 		"nous_commencons": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"nous commençons"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"q_parles": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"Tu parles français ?"
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"a_parle": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Oui, je parle français."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"q_travaillez": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Est-ce que vous travaillez ici ?"
 			],
-			"difficulty": 9
+			"difficulty": 26
 		}
 	}
 }

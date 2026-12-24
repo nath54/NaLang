@@ -22,7 +22,7 @@
 			"fr": [
 				"Je vais parler."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"ex_finir": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"Tu vas finir."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"ex_vendre": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"Il va vendre sa voiture."
 			],
-			"difficulty": 10
+			"difficulty": 26
 		},
 		"ex_partir": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"Nous allons partir."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"ex_arriver": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"Vous allez arriver bientôt."
 			],
-			"difficulty": 10
+			"difficulty": 26
 		},
 		"ex_manger": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"Ils vont manger."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"neg_venir": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"Je ne vais pas venir."
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"neg_travailler": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"Elle ne va pas travailler."
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"neg_rester": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"Nous n'allons pas rester."
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"q_int": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"Tu vas venir ?"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"q_est_ce_que": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"Est-ce que tu vas venir ?"
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"q_inversion": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"Vas-tu venir ?"
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"time_demain": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"demain"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"time_soir": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"ce soir"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"time_semaine": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"cette semaine"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"time_prochaine": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"la semaine prochaine"
 			],
-			"difficulty": 6
+			"difficulty": 22
 		},
 		"time_mois": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"le mois prochain"
 			],
-			"difficulty": 6
+			"difficulty": 24
 		},
 		"time_bientot": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"bientôt"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"time_tout_de_suite": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"tout de suite"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"ex_demain": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"Je vais partir demain."
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"ex_un_jour": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"Je partirai un jour."
 			],
-			"difficulty": 10
+			"difficulty": 24
 		},
 		"ex_cinq_minutes": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Je vais partir dans cinq minutes."
 			],
-			"difficulty": 12
+			"difficulty": 30
 		},
 		"ex_annee_prochaine": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Je partirai l'année prochaine."
 			],
-			"difficulty": 11
+			"difficulty": 26
 		}
 	}
 }

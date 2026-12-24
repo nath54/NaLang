@@ -22,7 +22,7 @@
 			"de": [
 				"machen"
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"v_gehen": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"gehen"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"pp_gemacht": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"gemacht"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"pp_gegangen": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"gegangen"
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"pp_gelesen": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"gelesen"
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"pp_gereist": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"gereist"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"haben_ich": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"ich hätte"
 			],
-			"difficulty": 9
+			"difficulty": 36
 		},
 		"haben_du": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"du hättest"
 			],
-			"difficulty": 10
+			"difficulty": 36
 		},
 		"haben_er": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"er / sie / es hätte"
 			],
-			"difficulty": 9
+			"difficulty": 36
 		},
 		"haben_wir": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"wir hätten"
 			],
-			"difficulty": 9
+			"difficulty": 38
 		},
 		"haben_ihr": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"ihr hättet"
 			],
-			"difficulty": 10
+			"difficulty": 38
 		},
 		"haben_sie": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"sie / Sie hätten"
 			],
-			"difficulty": 9
+			"difficulty": 38
 		},
 		"sein_ich": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"ich wäre"
 			],
-			"difficulty": 9
+			"difficulty": 38
 		},
 		"sein_du": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"du wärst"
 			],
-			"difficulty": 10
+			"difficulty": 38
 		},
 		"sein_er": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"er / sie / es wäre"
 			],
-			"difficulty": 9
+			"difficulty": 38
 		},
 		"sein_wir": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"wir wären"
 			],
-			"difficulty": 9
+			"difficulty": 40
 		},
 		"sein_ihr": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"ihr wärt"
 			],
-			"difficulty": 10
+			"difficulty": 40
 		},
 		"sein_sie": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"sie / Sie wären"
 			],
-			"difficulty": 9
+			"difficulty": 40
 		},
 		"ex_livre": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"Ich hätte das Buch gelesen."
 			],
-			"difficulty": 12
+			"difficulty": 44
 		},
 		"ex_allemagne": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"Ich wäre gern nach Deutschland gereist."
 			],
-			"difficulty": 14
+			"difficulty": 44
 		},
 		"ex_temps": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"Wenn ich mehr Zeit gehabt hätte, hätte ich dir geholfen."
 			],
-			"difficulty": 18
+			"difficulty": 50
 		},
 		"ex_gateau": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"Ich hätte den Kuchen gegessen."
 			],
-			"difficulty": 12
+			"difficulty": 46
 		},
 		"ex_maison": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"Ich wäre nach Hause gegangen."
 			],
-			"difficulty": 13
+			"difficulty": 46
 		}
 	}
 }
