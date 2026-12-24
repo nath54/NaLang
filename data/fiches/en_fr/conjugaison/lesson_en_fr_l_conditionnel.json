@@ -21,7 +21,8 @@
 			],
 			"fr": [
 				"je parlerais"
-			]
+			],
+			"difficulty": 8
 		},
 		"ex_finirais": {
 			"importance": {
@@ -32,7 +33,8 @@
 			],
 			"fr": [
 				"tu finirais"
-			]
+			],
+			"difficulty": 9
 		},
 		"ex_vendrait": {
 			"importance": {
@@ -43,7 +45,8 @@
 			],
 			"fr": [
 				"il / elle / on vendrait"
-			]
+			],
+			"difficulty": 9
 		},
 		"ex_partirions": {
 			"importance": {
@@ -54,7 +57,8 @@
 			],
 			"fr": [
 				"nous partirions"
-			]
+			],
+			"difficulty": 9
 		},
 		"ex_viendriez": {
 			"importance": {
@@ -65,7 +69,8 @@
 			],
 			"fr": [
 				"vous viendriez"
-			]
+			],
+			"difficulty": 10
 		},
 		"ex_auraient": {
 			"importance": {
@@ -76,7 +81,8 @@
 			],
 			"fr": [
 				"ils / elles auraient"
-			]
+			],
+			"difficulty": 8
 		},
 		"irr_etre": {
 			"importance": {
@@ -87,7 +93,8 @@
 			],
 			"fr": [
 				"je serais"
-			]
+			],
+			"difficulty": 8
 		},
 		"irr_avoir": {
 			"importance": {
@@ -98,7 +105,8 @@
 			],
 			"fr": [
 				"j'aurais"
-			]
+			],
+			"difficulty": 8
 		},
 		"irr_aller": {
 			"importance": {
@@ -109,7 +117,8 @@
 			],
 			"fr": [
 				"j'irais"
-			]
+			],
+			"difficulty": 8
 		},
 		"irr_faire": {
 			"importance": {
@@ -120,7 +129,8 @@
 			],
 			"fr": [
 				"je ferais"
-			]
+			],
+			"difficulty": 8
 		},
 		"irr_pouvoir": {
 			"importance": {
@@ -131,7 +141,8 @@
 			],
 			"fr": [
 				"je pourrais"
-			]
+			],
+			"difficulty": 8
 		},
 		"irr_vouloir": {
 			"importance": {
@@ -142,7 +153,8 @@
 			],
 			"fr": [
 				"je voudrais"
-			]
+			],
+			"difficulty": 8
 		},
 		"irr_devoir": {
 			"importance": {
@@ -153,7 +165,8 @@
 			],
 			"fr": [
 				"je devrais"
-			]
+			],
+			"difficulty": 8
 		},
 		"irr_venir": {
 			"importance": {
@@ -164,7 +177,8 @@
 			],
 			"fr": [
 				"je viendrais"
-			]
+			],
+			"difficulty": 9
 		},
 		"irr_voir": {
 			"importance": {
@@ -175,7 +189,8 @@
 			],
 			"fr": [
 				"je verrais"
-			]
+			],
+			"difficulty": 8
 		},
 		"irr_savoir": {
 			"importance": {
@@ -186,7 +201,8 @@
 			],
 			"fr": [
 				"je saurais"
-			]
+			],
+			"difficulty": 8
 		},
 		"use_cafe": {
 			"importance": {
@@ -197,7 +213,8 @@
 			],
 			"fr": [
 				"Je voudrais un café, s'il vous plaît."
-			]
+			],
+			"difficulty": 9
 		},
 		"use_temps": {
 			"importance": {
@@ -208,7 +225,8 @@
 			],
 			"fr": [
 				"Si j'avais le temps, je voyagerais."
-			]
+			],
+			"difficulty": 12
 		},
 		"use_paris": {
 			"importance": {
@@ -219,7 +237,8 @@
 			],
 			"fr": [
 				"J'aimerais habiter à Paris."
-			]
+			],
+			"difficulty": 10
 		},
 		"use_dit": {
 			"importance": {
@@ -230,7 +249,8 @@
 			],
 			"fr": [
 				"Il a dit qu'il viendrait."
-			]
+			],
+			"difficulty": 12
 		},
 		"ex_aider": {
 			"importance": {
@@ -241,7 +261,8 @@
 			],
 			"fr": [
 				"Pourriez-vous m'aider ?"
-			]
+			],
+			"difficulty": 10
 		},
 		"ex_partir": {
 			"importance": {
@@ -252,7 +273,8 @@
 			],
 			"fr": [
 				"Nous devrions partir."
-			]
+			],
+			"difficulty": 10
 		},
 		"ex_apprendre": {
 			"importance": {
@@ -263,7 +285,8 @@
 			],
 			"fr": [
 				"Elle aimerait apprendre le français."
-			]
+			],
+			"difficulty": 11
 		},
 		"neg_deranger": {
 			"importance": {
@@ -274,7 +297,8 @@
 			],
 			"fr": [
 				"Je ne voudrais pas déranger."
-			]
+			],
+			"difficulty": 11
 		},
 		"neg_venir": {
 			"importance": {
@@ -285,7 +309,8 @@
 			],
 			"fr": [
 				"Il ne viendrait pas."
-			]
+			],
+			"difficulty": 10
 		},
 		"neg_rester": {
 			"importance": {
@@ -296,7 +321,8 @@
 			],
 			"fr": [
 				"Nous ne pourrions pas rester."
-			]
+			],
+			"difficulty": 11
 		},
 		"si_present": {
 			"importance": {
@@ -307,7 +333,8 @@
 			],
 			"fr": [
 				"Si tu veux, je viendrai."
-			]
+			],
+			"difficulty": 11
 		},
 		"si_imparfait": {
 			"importance": {
@@ -318,7 +345,8 @@
 			],
 			"fr": [
 				"Si tu voulais, je viendrais."
-			]
+			],
+			"difficulty": 12
 		}
 	}
 }

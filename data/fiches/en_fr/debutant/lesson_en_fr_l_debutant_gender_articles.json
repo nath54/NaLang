@@ -21,7 +21,8 @@
 			],
 			"fr": [
 				"le garçon"
-			]
+			],
+			"difficulty": 4
 		},
 		"n_girl": {
 			"importance": {
@@ -32,7 +33,8 @@
 			],
 			"fr": [
 				"la fille"
-			]
+			],
+			"difficulty": 4
 		},
 		"n_man": {
 			"importance": {
@@ -43,7 +45,8 @@
 			],
 			"fr": [
 				"l'homme"
-			]
+			],
+			"difficulty": 4
 		},
 		"n_woman": {
 			"importance": {
@@ -54,7 +57,8 @@
 			],
 			"fr": [
 				"la femme"
-			]
+			],
+			"difficulty": 4
 		},
 		"n_table": {
 			"importance": {
@@ -65,7 +69,8 @@
 			],
 			"fr": [
 				"la table"
-			]
+			],
+			"difficulty": 4
 		},
 		"n_book": {
 			"importance": {
@@ -76,7 +81,8 @@
 			],
 			"fr": [
 				"le livre"
-			]
+			],
+			"difficulty": 4
 		},
 		"n_school": {
 			"importance": {
@@ -87,7 +93,8 @@
 			],
 			"fr": [
 				"l'école"
-			]
+			],
+			"difficulty": 5
 		},
 		"n_friend": {
 			"importance": {
@@ -98,7 +105,8 @@
 			],
 			"fr": [
 				"l'ami"
-			]
+			],
+			"difficulty": 5
 		},
 		"n_hotel": {
 			"importance": {
@@ -109,7 +117,8 @@
 			],
 			"fr": [
 				"l'hôtel"
-			]
+			],
+			"difficulty": 5
 		},
 		"n_books": {
 			"importance": {
@@ -120,7 +129,8 @@
 			],
 			"fr": [
 				"les livres"
-			]
+			],
+			"difficulty": 4
 		},
 		"n_tables": {
 			"importance": {
@@ -131,7 +141,8 @@
 			],
 			"fr": [
 				"les tables"
-			]
+			],
+			"difficulty": 4
 		},
 		"art_le": {
 			"importance": {
@@ -142,7 +153,8 @@
 			],
 			"fr": [
 				"le"
-			]
+			],
+			"difficulty": 3
 		},
 		"art_la": {
 			"importance": {
@@ -153,7 +165,8 @@
 			],
 			"fr": [
 				"la"
-			]
+			],
+			"difficulty": 3
 		},
 		"art_l": {
 			"importance": {
@@ -164,7 +177,8 @@
 			],
 			"fr": [
 				"l'"
-			]
+			],
+			"difficulty": 4
 		},
 		"art_les": {
 			"importance": {
@@ -175,7 +189,8 @@
 			],
 			"fr": [
 				"les"
-			]
+			],
+			"difficulty": 3
 		},
 		"art_un": {
 			"importance": {
@@ -186,7 +201,8 @@
 			],
 			"fr": [
 				"un"
-			]
+			],
+			"difficulty": 4
 		},
 		"art_une": {
 			"importance": {
@@ -197,7 +213,8 @@
 			],
 			"fr": [
 				"une"
-			]
+			],
+			"difficulty": 4
 		},
 		"art_des": {
 			"importance": {
@@ -208,7 +225,8 @@
 			],
 			"fr": [
 				"des"
-			]
+			],
+			"difficulty": 5
 		},
 		"a_book": {
 			"importance": {
@@ -219,7 +237,8 @@
 			],
 			"fr": [
 				"un livre"
-			]
+			],
+			"difficulty": 5
 		},
 		"a_table": {
 			"importance": {
@@ -230,7 +249,8 @@
 			],
 			"fr": [
 				"une table"
-			]
+			],
+			"difficulty": 5
 		},
 		"some_books": {
 			"importance": {
@@ -241,7 +261,8 @@
 			],
 			"fr": [
 				"des livres"
-			]
+			],
+			"difficulty": 5
 		},
 		"friends_sentence": {
 			"importance": {
@@ -252,7 +273,8 @@
 			],
 			"fr": [
 				"J'ai des amis."
-			]
+			],
+			"difficulty": 8
 		},
 		"a_friend": {
 			"importance": {
@@ -263,7 +285,8 @@
 			],
 			"fr": [
 				"un ami"
-			]
+			],
+			"difficulty": 5
 		},
 		"friends": {
 			"importance": {
@@ -274,7 +297,8 @@
 			],
 			"fr": [
 				"des amis"
-			]
+			],
+			"difficulty": 5
 		},
 		"cheese": {
 			"importance": {
@@ -285,7 +309,8 @@
 			],
 			"fr": [
 				"le fromage"
-			]
+			],
+			"difficulty": 5
 		},
 		"movement": {
 			"importance": {
@@ -296,7 +321,8 @@
 			],
 			"fr": [
 				"le mouvement"
-			]
+			],
+			"difficulty": 6
 		},
 		"nation": {
 			"importance": {
@@ -307,7 +333,8 @@
 			],
 			"fr": [
 				"la nation"
-			]
+			],
+			"difficulty": 6
 		},
 		"beauty": {
 			"importance": {
@@ -318,7 +345,8 @@
 			],
 			"fr": [
 				"la beauté"
-			]
+			],
+			"difficulty": 6
 		},
 		"small_boy": {
 			"importance": {
@@ -329,7 +357,8 @@
 			],
 			"fr": [
 				"un petit garçon"
-			]
+			],
+			"difficulty": 7
 		},
 		"small_girl": {
 			"importance": {
@@ -340,7 +369,8 @@
 			],
 			"fr": [
 				"une petite fille"
-			]
+			],
+			"difficulty": 7
 		}
 	}
 }
