@@ -22,7 +22,7 @@
 			"de": [
 				"tragen"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"v_trinken": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"trinken"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"v_gehen": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"gehen"
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"v_oeffnen": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"öffnen"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"imp_trag": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"Trag!"
 			],
-			"difficulty": 7
+			"difficulty": 22
 		},
 		"imp_trinkt": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"Trinkt!"
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"imp_gehen_wir": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"Gehen wir!"
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"imp_ruhig": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"Sei ruhig!"
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"imp_buch": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"Gebt mir das Buch!"
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"imp_hausaufgaben": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"Mach deine Hausaufgaben!"
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"imp_aufschreiben": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"Schreibt das auf!"
 			],
-			"difficulty": 11
+			"difficulty": 26
 		},
 		"imp_kino": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"Gehen wir ins Kino!"
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"imp_schluessel": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"Bringt mir den Schlüssel!"
 			],
-			"difficulty": 11
+			"difficulty": 26
 		},
 		"imp_wasch": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"Wasch dich!"
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"imp_fenster": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"Öffnet das Fenster!"
 			],
-			"difficulty": 9
+			"difficulty": 26
 		}
 	}
 }

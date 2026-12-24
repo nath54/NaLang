@@ -22,7 +22,7 @@
 			"de": [
 				"morgen"
 			],
-			"difficulty": 3
+			"difficulty": 8
 		},
 		"en_ville": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"in die Stadt"
 			],
-			"difficulty": 6
+			"difficulty": 14
 		},
 		"maintenant": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"jetzt"
 			],
-			"difficulty": 3
+			"difficulty": 8
 		},
 		"fatigue": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"müde"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"en_train": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"mit dem Zug"
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"a_berlin": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"nach Berlin"
 			],
-			"difficulty": 6
+			"difficulty": 12
 		},
 		"ex_livre": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"Er liest ein Buch."
 			],
-			"difficulty": 6
+			"difficulty": 14
 		},
 		"ex_demain_ville": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"Morgen gehe ich in die Stadt."
 			],
-			"difficulty": 10
+			"difficulty": 22
 		},
 		"ex_question_livre": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"Liest er ein Buch?"
 			],
-			"difficulty": 9
+			"difficulty": 24
 		},
 		"ex_question_maintenant": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"Was liest er jetzt?"
 			],
-			"difficulty": 11
+			"difficulty": 26
 		},
 		"ex_parce_que": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"Weil er müde ist."
 			],
-			"difficulty": 9
+			"difficulty": 30
 		},
 		"ex_livre_relatif": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"Das Buch, das er liest."
 			],
-			"difficulty": 12
+			"difficulty": 32
 		},
 		"ex_berlin_train": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"Ich fahre morgen mit dem Zug nach Berlin."
 			],
-			"difficulty": 14
+			"difficulty": 28
 		},
 		"ex_berlin_insiste": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"Nach Berlin fahre ich morgen mit dem Zug."
 			],
-			"difficulty": 15
+			"difficulty": 32
 		}
 	}
 }
