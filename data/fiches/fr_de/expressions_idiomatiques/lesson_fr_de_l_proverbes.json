@@ -21,7 +21,8 @@
 			],
 			"de": [
 				"Der Apfel fällt nicht weit vom Stamm."
-			]
+			],
+			"difficulty": 14
 		},
 		"vf_morgenstund": {
 			"importance": {
@@ -32,7 +33,8 @@
 			],
 			"de": [
 				"Morgenstund hat Gold im Mund."
-			]
+			],
+			"difficulty": 16
 		},
 		"vf_grube": {
 			"importance": {
@@ -43,7 +45,8 @@
 			],
 			"de": [
 				"Wer anderen eine Grube gräbt, fällt selbst hinein."
-			]
+			],
+			"difficulty": 18
 		},
 		"vf_hand": {
 			"importance": {
@@ -54,7 +57,8 @@
 			],
 			"de": [
 				"Eine Hand wäscht die andere."
-			]
+			],
+			"difficulty": 15
 		},
 		"vf_uebung": {
 			"importance": {
@@ -65,7 +69,8 @@
 			],
 			"de": [
 				"Übung macht den Meister."
-			]
+			],
+			"difficulty": 14
 		},
 		"ex_uebung": {
 			"importance": {
@@ -76,7 +81,8 @@
 			],
 			"de": [
 				"Ich habe lange geübt; Übung macht den Meister!"
-			]
+			],
+			"difficulty": 15
 		},
 		"ex_vorsicht": {
 			"importance": {
@@ -87,7 +93,8 @@
 			],
 			"de": [
 				"Vorsicht! Wer anderen eine Grube gräbt, fällt selbst hinein."
-			]
+			],
+			"difficulty": 19
 		},
 		"ex_sorge": {
 			"importance": {
@@ -98,7 +105,8 @@
 			],
 			"de": [
 				"Keine Sorge, eine Hand wäscht die andere."
-			]
+			],
+			"difficulty": 16
 		},
 		"vorsicht": {
 			"importance": {
@@ -109,7 +117,8 @@
 			],
 			"de": [
 				"Vorsicht!"
-			]
+			],
+			"difficulty": 4
 		}
 	}
 }
