@@ -5,21 +5,156 @@
 		"de": "Objektpronomen",
 		"fr": "Pronoms compléments d'objet"
 	},
-	"langs": ["de", "fr"],
+	"langs": [
+		"de",
+		"fr"
+	],
 	"lesson": "l_fr_pronoms_objets",
 	"curriculum": "de_fr",
 	"elements": {
-		"l_fr_pronoms_objets_01": {"importance": {"default": 0.5}, "de": ["Ich sehe ihn."], "fr": ["Je le vois."]},
-		"l_fr_pronoms_objets_02": {"importance": {"default": 0.5}, "de": ["Ich sehe sie (Einzahl, feminin)."], "fr": ["Je la vois."]},
-		"l_fr_pronoms_objets_03": {"importance": {"default": 0.5}, "de": ["Ich sehe sie (Mehrzahl)."], "fr": ["Je les vois."]},
-		"l_fr_pronoms_objets_04": {"importance": {"default": 0.5}, "de": ["Ich spreche mit ihm/ihr."], "fr": ["Je lui parle."]},
-		"l_fr_pronoms_objets_05": {"importance": {"default": 0.5}, "de": ["Ich spreche mit ihnen."], "fr": ["Je leur parle."]},
-		"l_fr_pronoms_objets_06": {"importance": {"default": 0.5}, "de": ["Er kennt mich."], "fr": ["Il me connaît."]},
-		"l_fr_pronoms_objets_07": {"importance": {"default": 0.5}, "de": ["Ich verstehe dich."], "fr": ["Je te comprends."]},
-		"l_fr_pronoms_objets_08": {"importance": {"default": 0.5}, "de": ["Wir helfen euch/Ihnen."], "fr": ["Nous vous aidons."]},
-		"l_fr_pronoms_objets_09": {"importance": {"default": 0.5}, "de": ["Sie ruft sie (Mehrzahl) an."], "fr": ["Elle leur téléphone."]},
-		"l_fr_pronoms_objets_10": {"importance": {"default": 0.5}, "de": ["Ich werde ihn sehen."], "fr": ["Je vais le voir."]},
-		"l_fr_pronoms_objets_11": {"importance": {"default": 0.5}, "de": ["Ich habe ihn gesehen."], "fr": ["Je l'ai vu."]},
-		"l_fr_pronoms_objets_12": {"importance": {"default": 0.5}, "de": ["Ich sehe den Film."], "fr": ["Je vois le film."]}
+		"l_fr_pronoms_objets_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich sehe ihn."
+			],
+			"fr": [
+				"Je le vois."
+			],
+			"difficulty": 8
+		},
+		"l_fr_pronoms_objets_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich sehe sie (Einzahl, feminin)."
+			],
+			"fr": [
+				"Je la vois."
+			],
+			"difficulty": 8
+		},
+		"l_fr_pronoms_objets_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich sehe sie (Mehrzahl)."
+			],
+			"fr": [
+				"Je les vois."
+			],
+			"difficulty": 8
+		},
+		"l_fr_pronoms_objets_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich spreche mit ihm/ihr."
+			],
+			"fr": [
+				"Je lui parle."
+			],
+			"difficulty": 9
+		},
+		"l_fr_pronoms_objets_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich spreche mit ihnen."
+			],
+			"fr": [
+				"Je leur parle."
+			],
+			"difficulty": 10
+		},
+		"l_fr_pronoms_objets_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er kennt mich."
+			],
+			"fr": [
+				"Il me connaît."
+			],
+			"difficulty": 8
+		},
+		"l_fr_pronoms_objets_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich verstehe dich."
+			],
+			"fr": [
+				"Je te comprends."
+			],
+			"difficulty": 8
+		},
+		"l_fr_pronoms_objets_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wir helfen euch/Ihnen."
+			],
+			"fr": [
+				"Nous vous aidons."
+			],
+			"difficulty": 9
+		},
+		"l_fr_pronoms_objets_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie ruft sie (Mehrzahl) an."
+			],
+			"fr": [
+				"Elle leur téléphone."
+			],
+			"difficulty": 11
+		},
+		"l_fr_pronoms_objets_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich werde ihn sehen."
+			],
+			"fr": [
+				"Je vais le voir."
+			],
+			"difficulty": 10
+		},
+		"l_fr_pronoms_objets_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich habe ihn gesehen."
+			],
+			"fr": [
+				"Je l'ai vu."
+			],
+			"difficulty": 9
+		},
+		"l_fr_pronoms_objets_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich sehe den Film."
+			],
+			"fr": [
+				"Je vois le film."
+			],
+			"difficulty": 7
+		}
 	}
 }

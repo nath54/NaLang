@@ -5,20 +5,144 @@
 		"de": "Bedingungssätze mit si",
 		"fr": "Les phrases conditionnelles avec si"
 	},
-	"langs": ["de", "fr"],
+	"langs": [
+		"de",
+		"fr"
+	],
 	"lesson": "l_fr_si_conditions",
 	"curriculum": "de_fr",
 	"elements": {
-		"l_fr_si_conditions_01": {"importance": {"default": 0.5}, "de": ["Wenn du Zeit hast, ruf mich an."], "fr": ["Si tu as le temps, appelle-moi."]},
-		"l_fr_si_conditions_02": {"importance": {"default": 0.5}, "de": ["Wenn du Zeit hast, rufst du mich an."], "fr": ["Si tu as le temps, tu m'appelles."]},
-		"l_fr_si_conditions_03": {"importance": {"default": 0.5}, "de": ["Wenn das Wetter schön ist, fahren wir an den Strand."], "fr": ["S'il fait beau, nous irons à la plage."]},
-		"l_fr_si_conditions_04": {"importance": {"default": 0.5}, "de": ["Wenn du nicht kommst, bin ich traurig."], "fr": ["Si tu ne viens pas, je suis triste."]},
-		"l_fr_si_conditions_05": {"importance": {"default": 0.5}, "de": ["Wenn ich mehr Zeit hätte, würde ich reisen."], "fr": ["Si j'avais plus de temps, je voyagerais."]},
-		"l_fr_si_conditions_06": {"importance": {"default": 0.5}, "de": ["Wenn es regnen würde, würden wir zu Hause bleiben."], "fr": ["S'il pleuvait, nous resterions à la maison."]},
-		"l_fr_si_conditions_07": {"importance": {"default": 0.5}, "de": ["Wenn ich reich wäre, würde ich ein Haus kaufen."], "fr": ["Si j'étais riche, j'achèterais une maison."]},
-		"l_fr_si_conditions_08": {"importance": {"default": 0.5}, "de": ["Wenn wir Zeit hätten, würden wir dich besuchen."], "fr": ["Si nous avions le temps, nous te rendrions visite."]},
-		"l_fr_si_conditions_09": {"importance": {"default": 0.5}, "de": ["Wenn ich es gewusst hätte, wäre ich gekommen."], "fr": ["Si j'avais su, je serais venu."]},
-		"l_fr_si_conditions_10": {"importance": {"default": 0.5}, "de": ["Wenn sie gelernt hätte, hätte sie bestanden."], "fr": ["Si elle avait étudié, elle aurait réussi."]},
-		"l_fr_si_conditions_11": {"importance": {"default": 0.5}, "de": ["Ich hätte dir geholfen, wenn ich es gewusst hätte."], "fr": ["Je t'aurais aidé si j'avais su."]}
+		"l_fr_si_conditions_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wenn du Zeit hast, ruf mich an."
+			],
+			"fr": [
+				"Si tu as le temps, appelle-moi."
+			],
+			"difficulty": 11
+		},
+		"l_fr_si_conditions_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wenn du Zeit hast, rufst du mich an."
+			],
+			"fr": [
+				"Si tu as le temps, tu m'appelles."
+			],
+			"difficulty": 11
+		},
+		"l_fr_si_conditions_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wenn das Wetter schön ist, fahren wir an den Strand."
+			],
+			"fr": [
+				"S'il fait beau, nous irons à la plage."
+			],
+			"difficulty": 12
+		},
+		"l_fr_si_conditions_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wenn du nicht kommst, bin ich traurig."
+			],
+			"fr": [
+				"Si tu ne viens pas, je suis triste."
+			],
+			"difficulty": 11
+		},
+		"l_fr_si_conditions_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wenn ich mehr Zeit hätte, würde ich reisen."
+			],
+			"fr": [
+				"Si j'avais plus de temps, je voyagerais."
+			],
+			"difficulty": 14
+		},
+		"l_fr_si_conditions_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wenn es regnen würde, würden wir zu Hause bleiben."
+			],
+			"fr": [
+				"S'il pleuvait, nous resterions à la maison."
+			],
+			"difficulty": 15
+		},
+		"l_fr_si_conditions_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wenn ich reich wäre, würde ich ein Haus kaufen."
+			],
+			"fr": [
+				"Si j'étais riche, j'achèterais une maison."
+			],
+			"difficulty": 14
+		},
+		"l_fr_si_conditions_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wenn wir Zeit hätten, würden wir dich besuchen."
+			],
+			"fr": [
+				"Si nous avions le temps, nous te rendrions visite."
+			],
+			"difficulty": 15
+		},
+		"l_fr_si_conditions_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wenn ich es gewusst hätte, wäre ich gekommen."
+			],
+			"fr": [
+				"Si j'avais su, je serais venu."
+			],
+			"difficulty": 16
+		},
+		"l_fr_si_conditions_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wenn sie gelernt hätte, hätte sie bestanden."
+			],
+			"fr": [
+				"Si elle avait étudié, elle aurait réussi."
+			],
+			"difficulty": 16
+		},
+		"l_fr_si_conditions_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich hätte dir geholfen, wenn ich es gewusst hätte."
+			],
+			"fr": [
+				"Je t'aurais aidé si j'avais su."
+			],
+			"difficulty": 16
+		}
 	}
 }

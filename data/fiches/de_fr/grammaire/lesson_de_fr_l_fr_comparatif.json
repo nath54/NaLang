@@ -5,20 +5,144 @@
 		"de": "Komparativ – Vergleiche",
 		"fr": "Le comparatif"
 	},
-	"langs": ["de", "fr"],
+	"langs": [
+		"de",
+		"fr"
+	],
 	"lesson": "l_fr_comparatif",
 	"curriculum": "de_fr",
 	"elements": {
-		"l_fr_comparatif_01": {"importance": {"default": 0.5}, "de": ["Paul ist größer als Marie."], "fr": ["Paul est plus grand que Marie."]},
-		"l_fr_comparatif_02": {"importance": {"default": 0.5}, "de": ["Marie ist kleiner als Paul."], "fr": ["Marie est plus petite que Paul."]},
-		"l_fr_comparatif_03": {"importance": {"default": 0.5}, "de": ["Dieses Buch ist billiger als das andere."], "fr": ["Ce livre est moins cher que l'autre."]},
-		"l_fr_comparatif_04": {"importance": {"default": 0.5}, "de": ["Dieses Auto ist weniger schnell als das andere."], "fr": ["Cette voiture est moins rapide que l'autre."]},
-		"l_fr_comparatif_05": {"importance": {"default": 0.5}, "de": ["Sie ist genauso intelligent wie ihr Bruder."], "fr": ["Elle est aussi intelligente que son frère."]},
-		"l_fr_comparatif_06": {"importance": {"default": 0.5}, "de": ["Meine Schwester ist genauso groß wie ich."], "fr": ["Ma sœur est aussi grande que moi."]},
-		"l_fr_comparatif_07": {"importance": {"default": 0.5}, "de": ["Mein Handy ist besser als deins."], "fr": ["Mon téléphone est meilleur que le tien."]},
-		"l_fr_comparatif_08": {"importance": {"default": 0.5}, "de": ["Dieser Film ist schlechter als der erste."], "fr": ["Ce film est pire que le premier."]},
-		"l_fr_comparatif_09": {"importance": {"default": 0.5}, "de": ["Er singt besser als ich."], "fr": ["Il chante mieux que moi."]},
-		"l_fr_comparatif_10": {"importance": {"default": 0.5}, "de": ["Sie spricht besser Französisch als ich."], "fr": ["Elle parle mieux français que moi."]},
-		"l_fr_comparatif_11": {"importance": {"default": 0.5}, "de": ["Mein Bruder arbeitet mehr als ich."], "fr": ["Mon frère travaille plus que moi."]}
+		"l_fr_comparatif_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Paul ist größer als Marie."
+			],
+			"fr": [
+				"Paul est plus grand que Marie."
+			],
+			"difficulty": 8
+		},
+		"l_fr_comparatif_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Marie ist kleiner als Paul."
+			],
+			"fr": [
+				"Marie est plus petite que Paul."
+			],
+			"difficulty": 8
+		},
+		"l_fr_comparatif_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Dieses Buch ist billiger als das andere."
+			],
+			"fr": [
+				"Ce livre est moins cher que l'autre."
+			],
+			"difficulty": 10
+		},
+		"l_fr_comparatif_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Dieses Auto ist weniger schnell als das andere."
+			],
+			"fr": [
+				"Cette voiture est moins rapide que l'autre."
+			],
+			"difficulty": 10
+		},
+		"l_fr_comparatif_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie ist genauso intelligent wie ihr Bruder."
+			],
+			"fr": [
+				"Elle est aussi intelligente que son frère."
+			],
+			"difficulty": 10
+		},
+		"l_fr_comparatif_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Meine Schwester ist genauso groß wie ich."
+			],
+			"fr": [
+				"Ma sœur est aussi grande que moi."
+			],
+			"difficulty": 10
+		},
+		"l_fr_comparatif_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Mein Handy ist besser als deins."
+			],
+			"fr": [
+				"Mon téléphone est meilleur que le tien."
+			],
+			"difficulty": 11
+		},
+		"l_fr_comparatif_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Dieser Film ist schlechter als der erste."
+			],
+			"fr": [
+				"Ce film est pire que le premier."
+			],
+			"difficulty": 12
+		},
+		"l_fr_comparatif_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er singt besser als ich."
+			],
+			"fr": [
+				"Il chante mieux que moi."
+			],
+			"difficulty": 9
+		},
+		"l_fr_comparatif_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie spricht besser Französisch als ich."
+			],
+			"fr": [
+				"Elle parle mieux français que moi."
+			],
+			"difficulty": 11
+		},
+		"l_fr_comparatif_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Mein Bruder arbeitet mehr als ich."
+			],
+			"fr": [
+				"Mon frère travaille plus que moi."
+			],
+			"difficulty": 9
+		}
 	}
 }

@@ -5,19 +5,132 @@
 		"de": "Die Pronomen y und en",
 		"fr": "Les pronoms y et en"
 	},
-	"langs": ["de", "fr"],
+	"langs": [
+		"de",
+		"fr"
+	],
 	"lesson": "l_fr_pronoms_y_en",
 	"curriculum": "de_fr",
 	"elements": {
-		"l_fr_pronoms_y_en_01": {"importance": {"default": 0.5}, "de": ["Ich gehe dorthin."], "fr": ["J'y vais."]},
-		"l_fr_pronoms_y_en_02": {"importance": {"default": 0.5}, "de": ["Ich komme von dort."], "fr": ["J'en viens."]},
-		"l_fr_pronoms_y_en_03": {"importance": {"default": 0.5}, "de": ["Er denkt daran."], "fr": ["Il y pense."]},
-		"l_fr_pronoms_y_en_04": {"importance": {"default": 0.5}, "de": ["Ich esse welche (Äpfel)."], "fr": ["J'en mange."]},
-		"l_fr_pronoms_y_en_05": {"importance": {"default": 0.5}, "de": ["Ich habe drei (Bücher)."], "fr": ["J'en ai trois."]},
-		"l_fr_pronoms_y_en_06": {"importance": {"default": 0.5}, "de": ["Ich gehe nicht dorthin."], "fr": ["Je n'y vais pas."]},
-		"l_fr_pronoms_y_en_07": {"importance": {"default": 0.5}, "de": ["Ich habe keine (Bücher)."], "fr": ["Je n'en ai pas."]},
-		"l_fr_pronoms_y_en_08": {"importance": {"default": 0.5}, "de": ["Ich bleibe dort."], "fr": ["J'y reste."]},
-		"l_fr_pronoms_y_en_09": {"importance": {"default": 0.5}, "de": ["Wir gehen dorthin."], "fr": ["Nous y allons."]},
-		"l_fr_pronoms_y_en_10": {"importance": {"default": 0.5}, "de": ["Sie kommen von dort (Mehrzahl, feminin)."], "fr": ["Elles en viennent."]}
+		"l_fr_pronoms_y_en_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich gehe dorthin."
+			],
+			"fr": [
+				"J'y vais."
+			],
+			"difficulty": 10
+		},
+		"l_fr_pronoms_y_en_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich komme von dort."
+			],
+			"fr": [
+				"J'en viens."
+			],
+			"difficulty": 10
+		},
+		"l_fr_pronoms_y_en_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er denkt daran."
+			],
+			"fr": [
+				"Il y pense."
+			],
+			"difficulty": 10
+		},
+		"l_fr_pronoms_y_en_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich esse welche (Äpfel)."
+			],
+			"fr": [
+				"J'en mange."
+			],
+			"difficulty": 11
+		},
+		"l_fr_pronoms_y_en_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich habe drei (Bücher)."
+			],
+			"fr": [
+				"J'en ai trois."
+			],
+			"difficulty": 11
+		},
+		"l_fr_pronoms_y_en_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich gehe nicht dorthin."
+			],
+			"fr": [
+				"Je n'y vais pas."
+			],
+			"difficulty": 10
+		},
+		"l_fr_pronoms_y_en_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich habe keine (Bücher)."
+			],
+			"fr": [
+				"Je n'en ai pas."
+			],
+			"difficulty": 11
+		},
+		"l_fr_pronoms_y_en_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich bleibe dort."
+			],
+			"fr": [
+				"J'y reste."
+			],
+			"difficulty": 9
+		},
+		"l_fr_pronoms_y_en_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wir gehen dorthin."
+			],
+			"fr": [
+				"Nous y allons."
+			],
+			"difficulty": 9
+		},
+		"l_fr_pronoms_y_en_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie kommen von dort (Mehrzahl, feminin)."
+			],
+			"fr": [
+				"Elles en viennent."
+			],
+			"difficulty": 10
+		}
 	}
 }

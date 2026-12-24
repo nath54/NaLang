@@ -5,25 +5,204 @@
 		"de": "Adjektive und Angleichung",
 		"fr": "Adjectifs et accord"
 	},
-	"langs": ["de", "fr"],
+	"langs": [
+		"de",
+		"fr"
+	],
 	"lesson": "l_fr_adjectifs",
 	"curriculum": "de_fr",
 	"elements": {
-		"l_fr_adjectifs_01": {"importance": {"default": 0.5}, "de": ["ein großer Mann"], "fr": ["un grand homme"]},
-		"l_fr_adjectifs_02": {"importance": {"default": 0.5}, "de": ["eine große Frau"], "fr": ["une grande femme"]},
-		"l_fr_adjectifs_03": {"importance": {"default": 0.5}, "de": ["große Männer"], "fr": ["des grands hommes"]},
-		"l_fr_adjectifs_04": {"importance": {"default": 0.5}, "de": ["große Frauen"], "fr": ["des grandes femmes"]},
-		"l_fr_adjectifs_05": {"importance": {"default": 0.5}, "de": ["ein interessantes Buch"], "fr": ["un livre intéressant"]},
-		"l_fr_adjectifs_06": {"importance": {"default": 0.5}, "de": ["eine interessante Geschichte"], "fr": ["une histoire intéressante"]},
-		"l_fr_adjectifs_07": {"importance": {"default": 0.5}, "de": ["ein schöner Garten"], "fr": ["un beau jardin"]},
-		"l_fr_adjectifs_08": {"importance": {"default": 0.5}, "de": ["ein schönes Haus"], "fr": ["une belle maison"]},
-		"l_fr_adjectifs_09": {"importance": {"default": 0.5}, "de": ["ein altes Buch"], "fr": ["un vieux livre"]},
-		"l_fr_adjectifs_10": {"importance": {"default": 0.5}, "de": ["ein altes Auto"], "fr": ["une vieille voiture"]},
-		"l_fr_adjectifs_11": {"importance": {"default": 0.5}, "de": ["ein gutes Essen"], "fr": ["un bon repas"]},
-		"l_fr_adjectifs_12": {"importance": {"default": 0.5}, "de": ["eine gute Idee"], "fr": ["une bonne idée"]},
-		"l_fr_adjectifs_13": {"importance": {"default": 0.5}, "de": ["ein weißes Hemd"], "fr": ["une chemise blanche"]},
-		"l_fr_adjectifs_14": {"importance": {"default": 0.5}, "de": ["ein glückliches Kind"], "fr": ["un enfant heureux"]},
-		"l_fr_adjectifs_15": {"importance": {"default": 0.5}, "de": ["glückliche Kinder"], "fr": ["des enfants heureux"]},
-		"l_fr_adjectifs_16": {"importance": {"default": 0.5}, "de": ["glückliche Mädchen"], "fr": ["des filles heureuses"]}
+		"l_fr_adjectifs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ein großer Mann"
+			],
+			"fr": [
+				"un grand homme"
+			],
+			"difficulty": 9
+		},
+		"l_fr_adjectifs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"eine große Frau"
+			],
+			"fr": [
+				"une grande femme"
+			],
+			"difficulty": 9
+		},
+		"l_fr_adjectifs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"große Männer"
+			],
+			"fr": [
+				"des grands hommes"
+			],
+			"difficulty": 9
+		},
+		"l_fr_adjectifs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"große Frauen"
+			],
+			"fr": [
+				"des grandes femmes"
+			],
+			"difficulty": 9
+		},
+		"l_fr_adjectifs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ein interessantes Buch"
+			],
+			"fr": [
+				"un livre intéressant"
+			],
+			"difficulty": 9
+		},
+		"l_fr_adjectifs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"eine interessante Geschichte"
+			],
+			"fr": [
+				"une histoire intéressante"
+			],
+			"difficulty": 9
+		},
+		"l_fr_adjectifs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ein schöner Garten"
+			],
+			"fr": [
+				"un beau jardin"
+			],
+			"difficulty": 9
+		},
+		"l_fr_adjectifs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ein schönes Haus"
+			],
+			"fr": [
+				"une belle maison"
+			],
+			"difficulty": 9
+		},
+		"l_fr_adjectifs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ein altes Buch"
+			],
+			"fr": [
+				"un vieux livre"
+			],
+			"difficulty": 9
+		},
+		"l_fr_adjectifs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ein altes Auto"
+			],
+			"fr": [
+				"une vieille voiture"
+			],
+			"difficulty": 10
+		},
+		"l_fr_adjectifs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ein gutes Essen"
+			],
+			"fr": [
+				"un bon repas"
+			],
+			"difficulty": 8
+		},
+		"l_fr_adjectifs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"eine gute Idee"
+			],
+			"fr": [
+				"une bonne idée"
+			],
+			"difficulty": 8
+		},
+		"l_fr_adjectifs_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ein weißes Hemd"
+			],
+			"fr": [
+				"une chemise blanche"
+			],
+			"difficulty": 9
+		},
+		"l_fr_adjectifs_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ein glückliches Kind"
+			],
+			"fr": [
+				"un enfant heureux"
+			],
+			"difficulty": 10
+		},
+		"l_fr_adjectifs_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"glückliche Kinder"
+			],
+			"fr": [
+				"des enfants heureux"
+			],
+			"difficulty": 9
+		},
+		"l_fr_adjectifs_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"glückliche Mädchen"
+			],
+			"fr": [
+				"des filles heureuses"
+			],
+			"difficulty": 10
+		}
 	}
 }

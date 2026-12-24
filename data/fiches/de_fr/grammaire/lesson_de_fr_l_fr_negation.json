@@ -5,21 +5,156 @@
 		"de": "Verneinung und Einschränkung",
 		"fr": "Négation et restriction"
 	},
-	"langs": ["de", "fr"],
+	"langs": [
+		"de",
+		"fr"
+	],
 	"lesson": "l_fr_negation",
 	"curriculum": "de_fr",
 	"elements": {
-		"l_fr_negation_01": {"importance": {"default": 0.5}, "de": ["Ich spreche kein Englisch."], "fr": ["Je ne parle pas anglais."]},
-		"l_fr_negation_02": {"importance": {"default": 0.5}, "de": ["Ich rauche nie."], "fr": ["Je ne fume jamais."]},
-		"l_fr_negation_03": {"importance": {"default": 0.5}, "de": ["Er sagt nichts."], "fr": ["Il ne dit rien."]},
-		"l_fr_negation_04": {"importance": {"default": 0.5}, "de": ["Niemand kommt."], "fr": ["Personne ne vient."]},
-		"l_fr_negation_05": {"importance": {"default": 0.5}, "de": ["Ich habe keine Zeit mehr."], "fr": ["Je n'ai plus de temps."]},
-		"l_fr_negation_06": {"importance": {"default": 0.5}, "de": ["Er isst nur Gemüse."], "fr": ["Il ne mange que des légumes."]},
-		"l_fr_negation_07": {"importance": {"default": 0.5}, "de": ["Sie hat weder eine Katze noch einen Hund."], "fr": ["Elle n'a ni chat ni chien."]},
-		"l_fr_negation_08": {"importance": {"default": 0.5}, "de": ["Ich habe nichts gesagt."], "fr": ["Je n'ai rien dit."]},
-		"l_fr_negation_09": {"importance": {"default": 0.5}, "de": ["Wir sehen ihn nicht mehr."], "fr": ["Nous ne le voyons plus."]},
-		"l_fr_negation_10": {"importance": {"default": 0.5}, "de": ["Sie kommt nie zu spät."], "fr": ["Elle n'arrive jamais en retard."]},
-		"l_fr_negation_11": {"importance": {"default": 0.5}, "de": ["Ich habe nur einen Bruder."], "fr": ["Je n'ai qu'un frère."]},
-		"l_fr_negation_12": {"importance": {"default": 0.5}, "de": ["Er hat weder Geld noch Zeit."], "fr": ["Il n'a ni argent ni temps."]}
+		"l_fr_negation_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich spreche kein Englisch."
+			],
+			"fr": [
+				"Je ne parle pas anglais."
+			],
+			"difficulty": 11
+		},
+		"l_fr_negation_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich rauche nie."
+			],
+			"fr": [
+				"Je ne fume jamais."
+			],
+			"difficulty": 8
+		},
+		"l_fr_negation_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er sagt nichts."
+			],
+			"fr": [
+				"Il ne dit rien."
+			],
+			"difficulty": 8
+		},
+		"l_fr_negation_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Niemand kommt."
+			],
+			"fr": [
+				"Personne ne vient."
+			],
+			"difficulty": 10
+		},
+		"l_fr_negation_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich habe keine Zeit mehr."
+			],
+			"fr": [
+				"Je n'ai plus de temps."
+			],
+			"difficulty": 10
+		},
+		"l_fr_negation_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er isst nur Gemüse."
+			],
+			"fr": [
+				"Il ne mange que des légumes."
+			],
+			"difficulty": 10
+		},
+		"l_fr_negation_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie hat weder eine Katze noch einen Hund."
+			],
+			"fr": [
+				"Elle n'a ni chat ni chien."
+			],
+			"difficulty": 12
+		},
+		"l_fr_negation_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich habe nichts gesagt."
+			],
+			"fr": [
+				"Je n'ai rien dit."
+			],
+			"difficulty": 9
+		},
+		"l_fr_negation_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wir sehen ihn nicht mehr."
+			],
+			"fr": [
+				"Nous ne le voyons plus."
+			],
+			"difficulty": 10
+		},
+		"l_fr_negation_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie kommt nie zu spät."
+			],
+			"fr": [
+				"Elle n'arrive jamais en retard."
+			],
+			"difficulty": 11
+		},
+		"l_fr_negation_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich habe nur einen Bruder."
+			],
+			"fr": [
+				"Je n'ai qu'un frère."
+			],
+			"difficulty": 10
+		},
+		"l_fr_negation_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er hat weder Geld noch Zeit."
+			],
+			"fr": [
+				"Il n'a ni argent ni temps."
+			],
+			"difficulty": 11
+		}
 	}
 }

@@ -5,19 +5,132 @@
 		"de": "Relativpronomen qui, que, dont, où",
 		"fr": "Les pronoms relatifs"
 	},
-	"langs": ["de", "fr"],
+	"langs": [
+		"de",
+		"fr"
+	],
 	"lesson": "l_fr_relatifs",
 	"curriculum": "de_fr",
 	"elements": {
-		"l_fr_relatifs_01": {"importance": {"default": 0.5}, "de": ["Der Mann, der spricht, ist mein Nachbar."], "fr": ["L'homme qui parle est mon voisin."]},
-		"l_fr_relatifs_02": {"importance": {"default": 0.5}, "de": ["Das Buch, das ich lese, ist interessant."], "fr": ["Le livre que je lis est intéressant."]},
-		"l_fr_relatifs_03": {"importance": {"default": 0.5}, "de": ["Die Person, von der ich spreche, ist meine Schwester."], "fr": ["La personne dont je parle est ma sœur."]},
-		"l_fr_relatifs_04": {"importance": {"default": 0.5}, "de": ["Die Stadt, in der ich wohne, ist groß."], "fr": ["La ville où j'habite est grande."]},
-		"l_fr_relatifs_05": {"importance": {"default": 0.5}, "de": ["Der Tag, an dem wir abgereist sind, war schön."], "fr": ["Le jour où nous sommes partis était beau."]},
-		"l_fr_relatifs_06": {"importance": {"default": 0.5}, "de": ["Die Frau, die ich sehe, ist meine Mutter."], "fr": ["La femme que je vois est ma mère."]},
-		"l_fr_relatifs_07": {"importance": {"default": 0.5}, "de": ["Das Kind, das spielt, ist mein Bruder."], "fr": ["L'enfant qui joue est mon frère."]},
-		"l_fr_relatifs_08": {"importance": {"default": 0.5}, "de": ["Das Auto, von dem ich träume, ist rot."], "fr": ["La voiture dont je rêve est rouge."]},
-		"l_fr_relatifs_09": {"importance": {"default": 0.5}, "de": ["Der Film, den er ansieht, ist langweilig."], "fr": ["Le film qu'il regarde est ennuyeux."]},
-		"l_fr_relatifs_10": {"importance": {"default": 0.5}, "de": ["Der Ort, an dem ich arbeite, ist klein."], "fr": ["Le lieu où je travaille est petit."]}
+		"l_fr_relatifs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Der Mann, der spricht, ist mein Nachbar."
+			],
+			"fr": [
+				"L'homme qui parle est mon voisin."
+			],
+			"difficulty": 13
+		},
+		"l_fr_relatifs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Das Buch, das ich lese, ist interessant."
+			],
+			"fr": [
+				"Le livre que je lis est intéressant."
+			],
+			"difficulty": 12
+		},
+		"l_fr_relatifs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Die Person, von der ich spreche, ist meine Schwester."
+			],
+			"fr": [
+				"La personne dont je parle est ma sœur."
+			],
+			"difficulty": 14
+		},
+		"l_fr_relatifs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Die Stadt, in der ich wohne, ist groß."
+			],
+			"fr": [
+				"La ville où j'habite est grande."
+			],
+			"difficulty": 13
+		},
+		"l_fr_relatifs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Der Tag, an dem wir abgereist sind, war schön."
+			],
+			"fr": [
+				"Le jour où nous sommes partis était beau."
+			],
+			"difficulty": 15
+		},
+		"l_fr_relatifs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Die Frau, die ich sehe, ist meine Mutter."
+			],
+			"fr": [
+				"La femme que je vois est ma mère."
+			],
+			"difficulty": 12
+		},
+		"l_fr_relatifs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Das Kind, das spielt, ist mein Bruder."
+			],
+			"fr": [
+				"L'enfant qui joue est mon frère."
+			],
+			"difficulty": 11
+		},
+		"l_fr_relatifs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Das Auto, von dem ich träume, ist rot."
+			],
+			"fr": [
+				"La voiture dont je rêve est rouge."
+			],
+			"difficulty": 14
+		},
+		"l_fr_relatifs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Der Film, den er ansieht, ist langweilig."
+			],
+			"fr": [
+				"Le film qu'il regarde est ennuyeux."
+			],
+			"difficulty": 13
+		},
+		"l_fr_relatifs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Der Ort, an dem ich arbeite, ist klein."
+			],
+			"fr": [
+				"Le lieu où je travaille est petit."
+			],
+			"difficulty": 13
+		}
 	}
 }
