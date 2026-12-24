@@ -22,7 +22,7 @@
 			"de": [
 				"jemand"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"niemand": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"niemand"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"etwas": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"etwas"
 			],
-			"difficulty": 3
+			"difficulty": 16
 		},
 		"nichts": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"nichts"
 			],
-			"difficulty": 3
+			"difficulty": 16
 		},
 		"alle": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"alle"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"man": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"man"
 			],
-			"difficulty": 5
+			"difficulty": 22
 		},
 		"irgendjemand": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"irgendjemand"
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"irgendetwas": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"irgendetwas"
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"irgendwo": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"irgendwo"
 			],
-			"difficulty": 7
+			"difficulty": 26
 		},
 		"nirgendwo": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"nirgendwo"
 			],
-			"difficulty": 6
+			"difficulty": 26
 		},
 		"ex_frappe": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"Jemand hat geklopft."
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"ex_aider": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"Kann jemand mir helfen?"
 			],
-			"difficulty": 11
+			"difficulty": 32
 		},
 		"ex_personne": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"Niemand ist hier."
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"ex_manger": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"Ich will etwas essen."
 			],
-			"difficulty": 7
+			"difficulty": 30
 		},
 		"ex_frigo": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"Es gibt nichts im Kühlschrank."
 			],
-			"difficulty": 10
+			"difficulty": 32
 		},
 		"ex_quelque_part": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"Er muss irgendwo sein."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"ex_nulle_part": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"Ich habe ihn nirgendwo gesehen."
 			],
-			"difficulty": 12
+			"difficulty": 34
 		}
 	}
 }

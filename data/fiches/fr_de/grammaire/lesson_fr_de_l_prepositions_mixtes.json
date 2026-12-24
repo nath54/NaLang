@@ -22,7 +22,7 @@
 			"de": [
 				"an"
 			],
-			"difficulty": 5
+			"difficulty": 20
 		},
 		"auf": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"auf"
 			],
-			"difficulty": 4
+			"difficulty": 20
 		},
 		"hinter": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"hinter"
 			],
-			"difficulty": 4
+			"difficulty": 20
 		},
 		"in": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"in"
 			],
-			"difficulty": 3
+			"difficulty": 18
 		},
 		"neben": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"neben"
 			],
-			"difficulty": 5
+			"difficulty": 22
 		},
 		"ueber": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"über"
 			],
-			"difficulty": 18
+			"difficulty": 22
 		},
 		"unter": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"unter"
 			],
-			"difficulty": 4
+			"difficulty": 22
 		},
 		"vor": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"vor"
 			],
-			"difficulty": 4
+			"difficulty": 22
 		},
 		"zwischen": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"zwischen"
 			],
-			"difficulty": 4
+			"difficulty": 24
 		},
 		"wo": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"Wo?"
 			],
-			"difficulty": 4
+			"difficulty": 24
 		},
 		"wohin": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"Wohin?"
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"ex_tisch_liegt": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"Das Buch liegt auf dem Tisch."
 			],
-			"difficulty": 9
+			"difficulty": 30
 		},
 		"ex_tisch_legen": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"Ich lege das Buch auf den Tisch."
 			],
-			"difficulty": 11
+			"difficulty": 32
 		},
 		"ex_haus_steht": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"Er steht im Haus."
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"ex_haus_geht": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"Er geht ins Haus."
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"ex_bett_schlafen": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"Die Katzen schlafen unter dem Bett."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"ex_bett_laufen": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"Die Katzen laufen unter das Bett."
 			],
-			"difficulty": 11
+			"difficulty": 36
 		}
 	}
 }

@@ -22,7 +22,7 @@
 			"de": [
 				"lernen"
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"v_spielen": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"spielen"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"v_arbeiten": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"arbeiten"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"v_laufen": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"laufen"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"v_bellen": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"bellen"
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"v_lesen": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"lesen"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"pp_lernen": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"lernend"
 			],
-			"difficulty": 10
+			"difficulty": 26
 		},
 		"pp_spielen": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"spielend"
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"pp_arbeiten": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"arbeitend"
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"pp_laufen": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"laufend"
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"n_schueler": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"der lernende Schüler"
 			],
-			"difficulty": 12
+			"difficulty": 32
 		},
 		"n_spielende": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"der Spielende"
 			],
-			"difficulty": 11
+			"difficulty": 30
 		},
 		"n_arbeitende": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"die Arbeitende"
 			],
-			"difficulty": 12
+			"difficulty": 34
 		},
 		"n_laufende": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"das Laufende"
 			],
-			"difficulty": 12
+			"difficulty": 34
 		},
 		"ex_hund": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"Der Hund, bellend, lief weg."
 			],
-			"difficulty": 13
+			"difficulty": 36
 		},
 		"ex_frau": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"Eine laufende Frau."
 			],
-			"difficulty": 11
+			"difficulty": 32
 		},
 		"ex_lesenden": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"Das Buch gehört dem Lesenden."
 			],
-			"difficulty": 14
+			"difficulty": 36
 		}
 	}
 }
