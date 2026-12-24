@@ -5,26 +5,216 @@
 		"de": "Reflexive Verben",
 		"fr": "Verbes pronominaux"
 	},
-	"langs": ["de", "fr"],
+	"langs": [
+		"de",
+		"fr"
+	],
 	"lesson": "l_fr_reflechis",
 	"curriculum": "de_fr",
 	"elements": {
-		"l_fr_reflechis_01": {"importance": {"default": 0.5}, "de": ["ich wache auf"], "fr": ["je me réveille"]},
-		"l_fr_reflechis_02": {"importance": {"default": 0.5}, "de": ["du stehst auf"], "fr": ["tu te lèves"]},
-		"l_fr_reflechis_03": {"importance": {"default": 0.5}, "de": ["er steht auf"], "fr": ["il se lève"]},
-		"l_fr_reflechis_04": {"importance": {"default": 0.5}, "de": ["wir stehen auf"], "fr": ["nous nous levons"]},
-		"l_fr_reflechis_05": {"importance": {"default": 0.5}, "de": ["ihr steht auf"], "fr": ["vous vous levez"]},
-		"l_fr_reflechis_06": {"importance": {"default": 0.5}, "de": ["sie stehen auf"], "fr": ["ils se lèvent"]},
-		"l_fr_reflechis_07": {"importance": {"default": 0.5}, "de": ["ich wasche mich"], "fr": ["je me lave"]},
-		"l_fr_reflechis_08": {"importance": {"default": 0.5}, "de": ["du wäschst dich"], "fr": ["tu te laves"]},
-		"l_fr_reflechis_09": {"importance": {"default": 0.5}, "de": ["sie wäscht sich"], "fr": ["elle se lave"]},
-		"l_fr_reflechis_10": {"importance": {"default": 0.5}, "de": ["wir waschen uns"], "fr": ["nous nous lavons"]},
-		"l_fr_reflechis_11": {"importance": {"default": 0.5}, "de": ["ich ziehe mich an"], "fr": ["je m'habille"]},
-		"l_fr_reflechis_12": {"importance": {"default": 0.5}, "de": ["du ziehst dich an"], "fr": ["tu t'habilles"]},
-		"l_fr_reflechis_13": {"importance": {"default": 0.5}, "de": ["sie zieht sich an"], "fr": ["elle s'habille"]},
-		"l_fr_reflechis_14": {"importance": {"default": 0.5}, "de": ["ich gehe ins Bett"], "fr": ["je me couche"]},
-		"l_fr_reflechis_15": {"importance": {"default": 0.5}, "de": ["wir gehen ins Bett"], "fr": ["nous nous couchons"]},
-		"l_fr_reflechis_16": {"importance": {"default": 0.5}, "de": ["ich heiße"], "fr": ["je m'appelle"]},
-		"l_fr_reflechis_17": {"importance": {"default": 0.5}, "de": ["ich amüsiere mich"], "fr": ["je m'amuse"]}
+		"l_fr_reflechis_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich wache auf"
+			],
+			"fr": [
+				"je me réveille"
+			],
+			"difficulty": 8
+		},
+		"l_fr_reflechis_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"du stehst auf"
+			],
+			"fr": [
+				"tu te lèves"
+			],
+			"difficulty": 8
+		},
+		"l_fr_reflechis_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er steht auf"
+			],
+			"fr": [
+				"il se lève"
+			],
+			"difficulty": 8
+		},
+		"l_fr_reflechis_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir stehen auf"
+			],
+			"fr": [
+				"nous nous levons"
+			],
+			"difficulty": 8
+		},
+		"l_fr_reflechis_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ihr steht auf"
+			],
+			"fr": [
+				"vous vous levez"
+			],
+			"difficulty": 9
+		},
+		"l_fr_reflechis_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie stehen auf"
+			],
+			"fr": [
+				"ils se lèvent"
+			],
+			"difficulty": 8
+		},
+		"l_fr_reflechis_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich wasche mich"
+			],
+			"fr": [
+				"je me lave"
+			],
+			"difficulty": 9
+		},
+		"l_fr_reflechis_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"du wäschst dich"
+			],
+			"fr": [
+				"tu te laves"
+			],
+			"difficulty": 10
+		},
+		"l_fr_reflechis_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie wäscht sich"
+			],
+			"fr": [
+				"elle se lave"
+			],
+			"difficulty": 9
+		},
+		"l_fr_reflechis_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir waschen uns"
+			],
+			"fr": [
+				"nous nous lavons"
+			],
+			"difficulty": 9
+		},
+		"l_fr_reflechis_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich ziehe mich an"
+			],
+			"fr": [
+				"je m'habille"
+			],
+			"difficulty": 10
+		},
+		"l_fr_reflechis_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"du ziehst dich an"
+			],
+			"fr": [
+				"tu t'habilles"
+			],
+			"difficulty": 10
+		},
+		"l_fr_reflechis_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie zieht sich an"
+			],
+			"fr": [
+				"elle s'habille"
+			],
+			"difficulty": 10
+		},
+		"l_fr_reflechis_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich gehe ins Bett"
+			],
+			"fr": [
+				"je me couche"
+			],
+			"difficulty": 8
+		},
+		"l_fr_reflechis_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir gehen ins Bett"
+			],
+			"fr": [
+				"nous nous couchons"
+			],
+			"difficulty": 8
+		},
+		"l_fr_reflechis_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich heiße"
+			],
+			"fr": [
+				"je m'appelle"
+			],
+			"difficulty": 6
+		},
+		"l_fr_reflechis_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich amüsiere mich"
+			],
+			"fr": [
+				"je m'amuse"
+			],
+			"difficulty": 8
+		}
 	}
 }

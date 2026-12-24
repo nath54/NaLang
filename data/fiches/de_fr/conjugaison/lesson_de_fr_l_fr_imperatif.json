@@ -5,25 +5,204 @@
 		"de": "Imperativ – Befehle, Ratschläge, Bitten",
 		"fr": "L'impératif"
 	},
-	"langs": ["de", "fr"],
+	"langs": [
+		"de",
+		"fr"
+	],
 	"lesson": "l_fr_imperatif",
 	"curriculum": "de_fr",
 	"elements": {
-		"l_fr_imperatif_01": {"importance": {"default": 0.5}, "de": ["Sprich!"], "fr": ["Parle !"]},
-		"l_fr_imperatif_02": {"importance": {"default": 0.5}, "de": ["Sprechen wir!"], "fr": ["Parlons !"]},
-		"l_fr_imperatif_03": {"importance": {"default": 0.5}, "de": ["Sprechen Sie!"], "fr": ["Parlez !"]},
-		"l_fr_imperatif_04": {"importance": {"default": 0.5}, "de": ["Sprich nicht!"], "fr": ["Ne parle pas !"]},
-		"l_fr_imperatif_05": {"importance": {"default": 0.5}, "de": ["Sei!"], "fr": ["Sois !"]},
-		"l_fr_imperatif_06": {"importance": {"default": 0.5}, "de": ["Seien Sie!"], "fr": ["Soyez !"]},
-		"l_fr_imperatif_07": {"importance": {"default": 0.5}, "de": ["Hab keine Angst!"], "fr": ["N'aie pas peur !"]},
-		"l_fr_imperatif_08": {"importance": {"default": 0.5}, "de": ["Geh!"], "fr": ["Va !"]},
-		"l_fr_imperatif_09": {"importance": {"default": 0.5}, "de": ["Gehen wir!"], "fr": ["Allons !"]},
-		"l_fr_imperatif_10": {"importance": {"default": 0.5}, "de": ["Gehen Sie!"], "fr": ["Allez !"]},
-		"l_fr_imperatif_11": {"importance": {"default": 0.5}, "de": ["Mach!"], "fr": ["Fais !"]},
-		"l_fr_imperatif_12": {"importance": {"default": 0.5}, "de": ["Machen Sie!"], "fr": ["Faites !"]},
-		"l_fr_imperatif_13": {"importance": {"default": 0.5}, "de": ["Steh auf!"], "fr": ["Lève-toi !"]},
-		"l_fr_imperatif_14": {"importance": {"default": 0.5}, "de": ["Stehen wir auf!"], "fr": ["Levons-nous !"]},
-		"l_fr_imperatif_15": {"importance": {"default": 0.5}, "de": ["Stehen Sie auf!"], "fr": ["Levez-vous !"]},
-		"l_fr_imperatif_16": {"importance": {"default": 0.5}, "de": ["Bitte hilf mir."], "fr": ["S'il te plaît, aide-moi."]}
+		"l_fr_imperatif_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sprich!"
+			],
+			"fr": [
+				"Parle !"
+			],
+			"difficulty": 7
+		},
+		"l_fr_imperatif_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sprechen wir!"
+			],
+			"fr": [
+				"Parlons !"
+			],
+			"difficulty": 7
+		},
+		"l_fr_imperatif_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sprechen Sie!"
+			],
+			"fr": [
+				"Parlez !"
+			],
+			"difficulty": 8
+		},
+		"l_fr_imperatif_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sprich nicht!"
+			],
+			"fr": [
+				"Ne parle pas !"
+			],
+			"difficulty": 8
+		},
+		"l_fr_imperatif_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sei!"
+			],
+			"fr": [
+				"Sois !"
+			],
+			"difficulty": 7
+		},
+		"l_fr_imperatif_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Seien Sie!"
+			],
+			"fr": [
+				"Soyez !"
+			],
+			"difficulty": 8
+		},
+		"l_fr_imperatif_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Hab keine Angst!"
+			],
+			"fr": [
+				"N'aie pas peur !"
+			],
+			"difficulty": 10
+		},
+		"l_fr_imperatif_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Geh!"
+			],
+			"fr": [
+				"Va !"
+			],
+			"difficulty": 7
+		},
+		"l_fr_imperatif_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Gehen wir!"
+			],
+			"fr": [
+				"Allons !"
+			],
+			"difficulty": 8
+		},
+		"l_fr_imperatif_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Gehen Sie!"
+			],
+			"fr": [
+				"Allez !"
+			],
+			"difficulty": 8
+		},
+		"l_fr_imperatif_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Mach!"
+			],
+			"fr": [
+				"Fais !"
+			],
+			"difficulty": 7
+		},
+		"l_fr_imperatif_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Machen Sie!"
+			],
+			"fr": [
+				"Faites !"
+			],
+			"difficulty": 8
+		},
+		"l_fr_imperatif_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Steh auf!"
+			],
+			"fr": [
+				"Lève-toi !"
+			],
+			"difficulty": 9
+		},
+		"l_fr_imperatif_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Stehen wir auf!"
+			],
+			"fr": [
+				"Levons-nous !"
+			],
+			"difficulty": 9
+		},
+		"l_fr_imperatif_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Stehen Sie auf!"
+			],
+			"fr": [
+				"Levez-vous !"
+			],
+			"difficulty": 9
+		},
+		"l_fr_imperatif_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Bitte hilf mir."
+			],
+			"fr": [
+				"S'il te plaît, aide-moi."
+			],
+			"difficulty": 9
+		}
 	}
 }

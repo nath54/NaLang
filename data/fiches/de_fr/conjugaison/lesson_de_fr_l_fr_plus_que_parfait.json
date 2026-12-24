@@ -5,23 +5,180 @@
 		"de": "Plus-que-parfait – die Vorvergangenheit",
 		"fr": "Le plus-que-parfait"
 	},
-	"langs": ["de", "fr"],
+	"langs": [
+		"de",
+		"fr"
+	],
 	"lesson": "l_fr_plus_que_parfait",
 	"curriculum": "de_fr",
 	"elements": {
-		"l_fr_plus_que_parfait_01": {"importance": {"default": 0.5}, "de": ["ich hatte gegessen"], "fr": ["j'avais mangé"]},
-		"l_fr_plus_que_parfait_02": {"importance": {"default": 0.5}, "de": ["du hattest gegessen"], "fr": ["tu avais mangé"]},
-		"l_fr_plus_que_parfait_03": {"importance": {"default": 0.5}, "de": ["er hatte gegessen"], "fr": ["il avait mangé"]},
-		"l_fr_plus_que_parfait_04": {"importance": {"default": 0.5}, "de": ["wir hatten gegessen"], "fr": ["nous avions mangé"]},
-		"l_fr_plus_que_parfait_05": {"importance": {"default": 0.5}, "de": ["er war angekommen"], "fr": ["il était arrivé"]},
-		"l_fr_plus_que_parfait_06": {"importance": {"default": 0.5}, "de": ["sie war gegangen"], "fr": ["elle était allée"]},
-		"l_fr_plus_que_parfait_07": {"importance": {"default": 0.5}, "de": ["sie (Mehrzahl) waren gegangen"], "fr": ["ils étaient partis"]},
-		"l_fr_plus_que_parfait_08": {"importance": {"default": 0.5}, "de": ["wir waren geblieben"], "fr": ["nous étions restés"]},
-		"l_fr_plus_que_parfait_09": {"importance": {"default": 0.5}, "de": ["Ich hatte schon gegessen, als er ankam."], "fr": ["J'avais déjà mangé quand il est arrivé."]},
-		"l_fr_plus_que_parfait_10": {"importance": {"default": 0.5}, "de": ["Sie war vor meiner Ankunft gegangen."], "fr": ["Elle était partie avant mon arrivée."]},
-		"l_fr_plus_que_parfait_11": {"importance": {"default": 0.5}, "de": ["Wir hatten die Arbeit beendet."], "fr": ["Nous avions fini le travail."]},
-		"l_fr_plus_que_parfait_12": {"importance": {"default": 0.5}, "de": ["Sie waren früh aufgestanden."], "fr": ["Ils s'étaient levés tôt."]},
-		"l_fr_plus_que_parfait_13": {"importance": {"default": 0.5}, "de": ["Hattest du nicht verstanden?"], "fr": ["Tu n'avais pas compris ?"]},
-		"l_fr_plus_que_parfait_14": {"importance": {"default": 0.5}, "de": ["Er war schon gegangen."], "fr": ["Il était déjà parti."]}
+		"l_fr_plus_que_parfait_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich hatte gegessen"
+			],
+			"fr": [
+				"j'avais mangé"
+			],
+			"difficulty": 10
+		},
+		"l_fr_plus_que_parfait_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"du hattest gegessen"
+			],
+			"fr": [
+				"tu avais mangé"
+			],
+			"difficulty": 10
+		},
+		"l_fr_plus_que_parfait_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er hatte gegessen"
+			],
+			"fr": [
+				"il avait mangé"
+			],
+			"difficulty": 10
+		},
+		"l_fr_plus_que_parfait_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir hatten gegessen"
+			],
+			"fr": [
+				"nous avions mangé"
+			],
+			"difficulty": 10
+		},
+		"l_fr_plus_que_parfait_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er war angekommen"
+			],
+			"fr": [
+				"il était arrivé"
+			],
+			"difficulty": 11
+		},
+		"l_fr_plus_que_parfait_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie war gegangen"
+			],
+			"fr": [
+				"elle était allée"
+			],
+			"difficulty": 11
+		},
+		"l_fr_plus_que_parfait_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie (Mehrzahl) waren gegangen"
+			],
+			"fr": [
+				"ils étaient partis"
+			],
+			"difficulty": 11
+		},
+		"l_fr_plus_que_parfait_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir waren geblieben"
+			],
+			"fr": [
+				"nous étions restés"
+			],
+			"difficulty": 11
+		},
+		"l_fr_plus_que_parfait_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich hatte schon gegessen, als er ankam."
+			],
+			"fr": [
+				"J'avais déjà mangé quand il est arrivé."
+			],
+			"difficulty": 14
+		},
+		"l_fr_plus_que_parfait_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie war vor meiner Ankunft gegangen."
+			],
+			"fr": [
+				"Elle était partie avant mon arrivée."
+			],
+			"difficulty": 13
+		},
+		"l_fr_plus_que_parfait_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wir hatten die Arbeit beendet."
+			],
+			"fr": [
+				"Nous avions fini le travail."
+			],
+			"difficulty": 11
+		},
+		"l_fr_plus_que_parfait_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie waren früh aufgestanden."
+			],
+			"fr": [
+				"Ils s'étaient levés tôt."
+			],
+			"difficulty": 13
+		},
+		"l_fr_plus_que_parfait_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Hattest du nicht verstanden?"
+			],
+			"fr": [
+				"Tu n'avais pas compris ?"
+			],
+			"difficulty": 10
+		},
+		"l_fr_plus_que_parfait_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er war schon gegangen."
+			],
+			"fr": [
+				"Il était déjà parti."
+			],
+			"difficulty": 11
+		}
 	}
 }
