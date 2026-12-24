@@ -22,7 +22,7 @@
 			"fr": [
 				"Je viens de parler."
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"ex_partir": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"Tu viens de partir."
 			],
-			"difficulty": 10
+			"difficulty": 26
 		},
 		"ex_arriver": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"Il vient d'arriver."
 			],
-			"difficulty": 10
+			"difficulty": 26
 		},
 		"ex_finir": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"Nous venons de finir."
 			],
-			"difficulty": 10
+			"difficulty": 26
 		},
 		"ex_manger": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"Vous venez de manger."
 			],
-			"difficulty": 10
+			"difficulty": 26
 		},
 		"ex_sortir": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"Ils viennent de sortir."
 			],
-			"difficulty": 10
+			"difficulty": 26
 		},
 		"neg_partir": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"Je ne viens pas de partir."
 			],
-			"difficulty": 11
+			"difficulty": 30
 		},
 		"neg_arriver": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"Elle ne vient pas d'arriver."
 			],
-			"difficulty": 11
+			"difficulty": 30
 		},
 		"neg_finir": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"Nous ne venons pas de finir."
 			],
-			"difficulty": 11
+			"difficulty": 30
 		},
 		"use_train": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"Le train vient de partir."
 			],
-			"difficulty": 11
+			"difficulty": 28
 		},
 		"use_message": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"Je viens de recevoir ton message."
 			],
-			"difficulty": 12
+			"difficulty": 28
 		},
 		"use_appeler": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"Elle vient de téléphoner."
 			],
-			"difficulty": 10
+			"difficulty": 26
 		},
 		"use_paris": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"Nous venons d'arriver à Paris."
 			],
-			"difficulty": 12
+			"difficulty": 30
 		},
 		"contrast_recent": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"Je viens de manger."
 			],
-			"difficulty": 10
+			"difficulty": 24
 		},
 		"contrast_pc": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"J'ai mangé."
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"time_instant": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"à l'instant"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"time_juste": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"juste"
 			],
-			"difficulty": 5
+			"difficulty": 12
 		},
 		"time_tout_de_suite": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"tout de suite"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"time_matin": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"ce matin"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		}
 	}
 }

@@ -22,7 +22,7 @@
 			"de": [
 				"dass"
 			],
-			"difficulty": 4
+			"difficulty": 18
 		},
 		"weil": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"weil"
 			],
-			"difficulty": 4
+			"difficulty": 20
 		},
 		"wenn": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"wenn"
 			],
-			"difficulty": 4
+			"difficulty": 22
 		},
 		"ob": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"ob"
 			],
-			"difficulty": 6
+			"difficulty": 24
 		},
 		"obwohl": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"obwohl"
 			],
-			"difficulty": 7
+			"difficulty": 26
 		},
 		"bevor": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"bevor"
 			],
-			"difficulty": 6
+			"difficulty": 24
 		},
 		"nachdem": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"nachdem"
 			],
-			"difficulty": 7
+			"difficulty": 26
 		},
 		"ex_kommt": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"Ich denke, dass er kommt."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"ex_regnet": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"Ich bleibe zu Hause, weil es regnet."
 			],
-			"difficulty": 10
+			"difficulty": 36
 		},
 		"ex_wenn_regnet": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"Wenn es regnet, bleibe ich zu Hause."
 			],
-			"difficulty": 11
+			"difficulty": 34
 		},
 		"ex_ob_kommt": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"Ich weiß nicht, ob er kommt."
 			],
-			"difficulty": 11
+			"difficulty": 36
 		},
 		"ex_muede": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"Er geht ins Bett, weil er müde ist."
 			],
-			"difficulty": 11
+			"difficulty": 34
 		},
 		"ex_zeit": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"Wenn ich Zeit habe, besuche ich dich."
 			],
-			"difficulty": 15
+			"difficulty": 36
 		},
 		"ex_deutsch": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"Ich glaube, dass er Deutsch spricht."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"ex_besuche": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"Ich besuche dich, wenn ich Zeit habe."
 			],
-			"difficulty": 11
+			"difficulty": 36
 		},
 		"ex_obwohl": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"Er geht spazieren, obwohl es regnet."
 			],
-			"difficulty": 12
+			"difficulty": 38
 		},
 		"ex_bevor": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"Ich wasche mir die Hände, bevor ich esse."
 			],
-			"difficulty": 14
+			"difficulty": 38
 		},
 		"ex_nachdem": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"Wir gehen ins Kino, nachdem wir gegessen haben."
 			],
-			"difficulty": 15
+			"difficulty": 40
 		}
 	}
 }
