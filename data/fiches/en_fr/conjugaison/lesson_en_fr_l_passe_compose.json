@@ -22,7 +22,7 @@
 			"fr": [
 				"parlé"
 			],
-			"difficulty": 3
+			"difficulty": 18
 		},
 		"pp_finir": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"fini"
 			],
-			"difficulty": 3
+			"difficulty": 18
 		},
 		"pp_vendre": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"vendu"
 			],
-			"difficulty": 3
+			"difficulty": 18
 		},
 		"pp_etre": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"été"
 			],
-			"difficulty": 4
+			"difficulty": 24
 		},
 		"pp_avoir": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"eu"
 			],
-			"difficulty": 4
+			"difficulty": 24
 		},
 		"pp_faire": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"fait"
 			],
-			"difficulty": 4
+			"difficulty": 20
 		},
 		"pp_prendre": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"pris"
 			],
-			"difficulty": 4
+			"difficulty": 20
 		},
 		"pp_voir": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"vu"
 			],
-			"difficulty": 4
+			"difficulty": 20
 		},
 		"pp_dire": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"dit"
 			],
-			"difficulty": 4
+			"difficulty": 20
 		},
 		"pp_ecrire": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"écrit"
 			],
-			"difficulty": 5
+			"difficulty": 20
 		},
 		"pp_ouvrir": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"ouvert"
 			],
-			"difficulty": 5
+			"difficulty": 20
 		},
 		"pp_boire": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"bu"
 			],
-			"difficulty": 4
+			"difficulty": 20
 		},
 		"pp_venir": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"venu"
 			],
-			"difficulty": 4
+			"difficulty": 22
 		},
 		"avoir_je": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"j'ai parlé"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"avoir_tu": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"tu as parlé"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"avoir_il": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"il / elle / on a parlé"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"avoir_nous": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"nous avons parlé"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"avoir_vous": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"vous avez parlé"
 			],
-			"difficulty": 9
+			"difficulty": 30
 		},
 		"avoir_ils": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"ils / elles ont parlé"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"pp_aller": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"allé"
 			],
-			"difficulty": 4
+			"difficulty": 22
 		},
 		"pp_arriver": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"arrivé"
 			],
-			"difficulty": 4
+			"difficulty": 22
 		},
 		"pp_partir": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"parti"
 			],
-			"difficulty": 4
+			"difficulty": 22
 		},
 		"pp_entrer": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"entré"
 			],
-			"difficulty": 4
+			"difficulty": 22
 		},
 		"pp_sortir": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"sorti"
 			],
-			"difficulty": 4
+			"difficulty": 22
 		},
 		"pp_naitre": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"né"
 			],
-			"difficulty": 4
+			"difficulty": 22
 		},
 		"pp_mourir": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"mort"
 			],
-			"difficulty": 5
+			"difficulty": 22
 		},
 		"pp_rester": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"resté"
 			],
-			"difficulty": 4
+			"difficulty": 22
 		},
 		"pp_tomber": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"tombé"
 			],
-			"difficulty": 4
+			"difficulty": 26
 		},
 		"etre_je": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"je suis allé(e)"
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"etre_tu": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"tu es allé(e)"
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"etre_il": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"il / elle / on est allé(e)"
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"etre_nous": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"nous sommes allé(e)s"
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"etre_vous": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"vous êtes allé(e)(s)"
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"etre_ils": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"fr": [
 				"ils / elles sont allé(e)s"
 			],
-			"difficulty": 9
+			"difficulty": 30
 		},
 		"agr_il": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"fr": [
 				"Il est allé."
 			],
-			"difficulty": 8
+			"difficulty": 32
 		},
 		"agr_elle": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"fr": [
 				"Elle est allée."
 			],
-			"difficulty": 8
+			"difficulty": 32
 		},
 		"agr_ils": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"fr": [
 				"Ils sont allés."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"agr_elles": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"fr": [
 				"Elles sont allées."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"agr_elle_parle": {
 			"importance": {
@@ -478,7 +478,7 @@
 			"fr": [
 				"Elle a parlé."
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"agr_ils_fini": {
 			"importance": {
@@ -490,7 +490,7 @@
 			"fr": [
 				"Ils ont fini."
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"neg_parle": {
 			"importance": {
@@ -502,7 +502,7 @@
 			"fr": [
 				"Je n'ai pas parlé."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"neg_allee": {
 			"importance": {
@@ -514,7 +514,7 @@
 			"fr": [
 				"Elle n'est pas allée."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"neg_fini": {
 			"importance": {
@@ -526,7 +526,7 @@
 			"fr": [
 				"Nous n'avons pas fini."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"time_hier": {
 			"importance": {
@@ -538,7 +538,7 @@
 			"fr": [
 				"hier"
 			],
-			"difficulty": 5
+			"difficulty": 12
 		},
 		"time_hier_soir": {
 			"importance": {
@@ -550,7 +550,7 @@
 			"fr": [
 				"hier soir"
 			],
-			"difficulty": 6
+			"difficulty": 14
 		},
 		"time_semaine": {
 			"importance": {
@@ -562,7 +562,7 @@
 			"fr": [
 				"la semaine dernière"
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"time_annee": {
 			"importance": {
@@ -574,7 +574,7 @@
 			"fr": [
 				"l'année dernière"
 			],
-			"difficulty": 6
+			"difficulty": 22
 		},
 		"time_deja": {
 			"importance": {
@@ -586,7 +586,7 @@
 			"fr": [
 				"déjà"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"time_jamais": {
 			"importance": {
@@ -598,7 +598,7 @@
 			"fr": [
 				"jamais"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"time_recemment": {
 			"importance": {
@@ -610,7 +610,7 @@
 			"fr": [
 				"récemment"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		}
 	}
 }

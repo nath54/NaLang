@@ -22,7 +22,7 @@
 			"de": [
 				"sehen"
 			],
-			"difficulty": 6
+			"difficulty": 14
 		},
 		"v_lesen": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"lesen"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"v_schreiben": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"schreiben"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"v_singen": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"singen"
 			],
-			"difficulty": 6
+			"difficulty": 14
 		},
 		"v_nehmen": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"nehmen"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"v_finden": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"finden"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"v_fahren": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"fahren"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"sehen_p_ich": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"ich sehe"
 			],
-			"difficulty": 6
+			"difficulty": 28
 		},
 		"sehen_p_du": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"du siehst"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"sehen_p_er": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"er / sie / es sieht"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"sehen_t_ich": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"ich sah"
 			],
-			"difficulty": 7
+			"difficulty": 38
 		},
 		"sehen_t_du": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"du sahst"
 			],
-			"difficulty": 8
+			"difficulty": 38
 		},
 		"sehen_t_er": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"er / sie / es sah"
 			],
-			"difficulty": 7
+			"difficulty": 38
 		},
 		"sehen_pp": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"gesehen"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"lesen_p_ich": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"ich lese"
 			],
-			"difficulty": 6
+			"difficulty": 28
 		},
 		"lesen_p_du": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"du liest"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"lesen_p_er": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"er / sie / es liest"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"lesen_t_ich": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"ich las"
 			],
-			"difficulty": 7
+			"difficulty": 38
 		},
 		"lesen_t_du": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"du lasest"
 			],
-			"difficulty": 8
+			"difficulty": 38
 		},
 		"lesen_t_er": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"er / sie / es las"
 			],
-			"difficulty": 7
+			"difficulty": 38
 		},
 		"lesen_pp": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"gelesen"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"schreiben_p_ich": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"ich schreibe"
 			],
-			"difficulty": 6
+			"difficulty": 28
 		},
 		"schreiben_p_du": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"du schreibst"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"schreiben_p_er": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"de": [
 				"er / sie / es schreibt"
 			],
-			"difficulty": 6
+			"difficulty": 28
 		},
 		"schreiben_t_ich": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"de": [
 				"ich schrieb"
 			],
-			"difficulty": 7
+			"difficulty": 38
 		},
 		"schreiben_t_du": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"de": [
 				"du schriebst"
 			],
-			"difficulty": 8
+			"difficulty": 38
 		},
 		"schreiben_t_er": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"de": [
 				"er / sie / es schrieb"
 			],
-			"difficulty": 7
+			"difficulty": 38
 		},
 		"schreiben_pp": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"de": [
 				"geschrieben"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"singen_p_ich": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"de": [
 				"ich singe"
 			],
-			"difficulty": 6
+			"difficulty": 26
 		},
 		"singen_p_du": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"de": [
 				"du singst"
 			],
-			"difficulty": 7
+			"difficulty": 26
 		},
 		"singen_p_er": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"de": [
 				"er / sie / es singt"
 			],
-			"difficulty": 6
+			"difficulty": 26
 		},
 		"singen_t_ich": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"de": [
 				"ich sang"
 			],
-			"difficulty": 7
+			"difficulty": 38
 		},
 		"singen_t_du": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"de": [
 				"du sangst"
 			],
-			"difficulty": 8
+			"difficulty": 38
 		},
 		"singen_t_er": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"de": [
 				"er / sie / es sang"
 			],
-			"difficulty": 7
+			"difficulty": 38
 		},
 		"singen_pp": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"de": [
 				"gesungen"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"nehmen_p_ich": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"de": [
 				"ich nehme"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"nehmen_p_du": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"de": [
 				"du nimmst"
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"nehmen_p_er": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"de": [
 				"er / sie / es nimmt"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"nehmen_t_ich": {
 			"importance": {
@@ -478,7 +478,7 @@
 			"de": [
 				"ich nahm"
 			],
-			"difficulty": 8
+			"difficulty": 38
 		},
 		"nehmen_t_du": {
 			"importance": {
@@ -490,7 +490,7 @@
 			"de": [
 				"du nahmst"
 			],
-			"difficulty": 9
+			"difficulty": 38
 		},
 		"nehmen_t_er": {
 			"importance": {
@@ -502,7 +502,7 @@
 			"de": [
 				"er / sie / es nahm"
 			],
-			"difficulty": 8
+			"difficulty": 38
 		},
 		"nehmen_pp": {
 			"importance": {
@@ -514,7 +514,7 @@
 			"de": [
 				"genommen"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"finden_p_ich": {
 			"importance": {
@@ -526,7 +526,7 @@
 			"de": [
 				"ich finde"
 			],
-			"difficulty": 6
+			"difficulty": 26
 		},
 		"finden_p_du": {
 			"importance": {
@@ -538,7 +538,7 @@
 			"de": [
 				"du findest"
 			],
-			"difficulty": 7
+			"difficulty": 26
 		},
 		"finden_p_er": {
 			"importance": {
@@ -550,7 +550,7 @@
 			"de": [
 				"er / sie / es findet"
 			],
-			"difficulty": 6
+			"difficulty": 26
 		},
 		"finden_t_ich": {
 			"importance": {
@@ -562,7 +562,7 @@
 			"de": [
 				"ich fand"
 			],
-			"difficulty": 8
+			"difficulty": 38
 		},
 		"finden_t_du": {
 			"importance": {
@@ -574,7 +574,7 @@
 			"de": [
 				"du fandst"
 			],
-			"difficulty": 9
+			"difficulty": 38
 		},
 		"finden_t_er": {
 			"importance": {
@@ -586,7 +586,7 @@
 			"de": [
 				"er / sie / es fand"
 			],
-			"difficulty": 8
+			"difficulty": 38
 		},
 		"finden_pp": {
 			"importance": {
@@ -598,7 +598,7 @@
 			"de": [
 				"gefunden"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"fahren_p_du": {
 			"importance": {
@@ -610,7 +610,7 @@
 			"de": [
 				"du fährst"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"fahren_p_er": {
 			"importance": {
@@ -622,7 +622,7 @@
 			"de": [
 				"er / sie / es fährt"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		}
 	}
 }

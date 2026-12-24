@@ -22,7 +22,7 @@
 			"fr": [
 				"le temps"
 			],
-			"difficulty": 5
+			"difficulty": 10
 		},
 		"w_soleil": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"le soleil"
 			],
-			"difficulty": 4
+			"difficulty": 5
 		},
 		"w_pluie": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"la pluie"
 			],
-			"difficulty": 4
+			"difficulty": 5
 		},
 		"w_neige": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"la neige"
 			],
-			"difficulty": 4
+			"difficulty": 5
 		},
 		"w_vent": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"le vent"
 			],
-			"difficulty": 4
+			"difficulty": 5
 		},
 		"w_nuage": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"le nuage"
 			],
-			"difficulty": 4
+			"difficulty": 5
 		},
 		"w_orage": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"l'orage"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"w_tonnerre": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"le tonnerre"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"w_eclair": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"l'éclair"
 			],
-			"difficulty": 6
+			"difficulty": 26
 		},
 		"w_brouillard": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"le brouillard"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"t_temperature": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"la température"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"t_degre": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"le degré"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"t_chaud": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"doux"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"t_frais": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"frais"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"t_humide": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"humide"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"t_sec": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"sec"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"p_beau": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"Il fait beau."
 			],
-			"difficulty": 6
+			"difficulty": 14
 		},
 		"p_mauvais": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"Il fait mauvais."
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"p_chaud": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"Il fait chaud."
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"p_froid": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Il fait froid."
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"p_pleut": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Il pleut."
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"p_neige": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"Il neige."
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"p_vent": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"Il y a du vent."
 			],
-			"difficulty": 7
+			"difficulty": 10
 		},
 		"p_soleil": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Il y a du soleil."
 			],
-			"difficulty": 7
+			"difficulty": 10
 		},
 		"p_nuageux": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"Il est nuageux."
 			],
-			"difficulty": 8
+			"difficulty": 12
 		},
 		"p_20degres": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"Il fait vingt degrés."
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"p_quel": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"Quel temps fait-il ?"
 			],
-			"difficulty": 8
+			"difficulty": 16
 		},
 		"s_printemps": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"le printemps"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"s_ete": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"l'été"
 			],
-			"difficulty": 4
+			"difficulty": 6
 		},
 		"s_automne": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"l'automne"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"s_hiver": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"l'hiver"
 			],
-			"difficulty": 4
+			"difficulty": 6
 		},
 		"s_saison": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"fr": [
 				"la saison"
 			],
-			"difficulty": 4
+			"difficulty": 10
 		},
 		"ex_hiver": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"fr": [
 				"En hiver, il fait froid."
 			],
-			"difficulty": 9
+			"difficulty": 18
 		},
 		"ex_ete": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"fr": [
 				"En été, il fait chaud."
 			],
-			"difficulty": 9
+			"difficulty": 14
 		},
 		"ex_printemps": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"fr": [
 				"Au printemps, il pleut souvent."
 			],
-			"difficulty": 10
+			"difficulty": 20
 		},
 		"ex_automne": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"fr": [
 				"En automne, il y a du vent."
 			],
-			"difficulty": 10
+			"difficulty": 16
 		},
 		"f_prevision": {
 			"importance": {
@@ -478,7 +478,7 @@
 			"fr": [
 				"la prévision"
 			],
-			"difficulty": 6
+			"difficulty": 30
 		},
 		"f_bulletin": {
 			"importance": {
@@ -490,7 +490,7 @@
 			"fr": [
 				"le bulletin météo"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"f_parapluie": {
 			"importance": {
@@ -502,7 +502,7 @@
 			"fr": [
 				"le parapluie"
 			],
-			"difficulty": 5
+			"difficulty": 10
 		},
 		"f_impermeable": {
 			"importance": {
@@ -514,7 +514,7 @@
 			"fr": [
 				"l'imperméable"
 			],
-			"difficulty": 7
+			"difficulty": 18
 		},
 		"f_lunettes": {
 			"importance": {
@@ -526,7 +526,7 @@
 			"fr": [
 				"les lunettes de soleil"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"f_creme": {
 			"importance": {
@@ -538,7 +538,7 @@
 			"fr": [
 				"la crème solaire"
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"ex_demain": {
 			"importance": {
@@ -550,7 +550,7 @@
 			"fr": [
 				"Demain, il y aura du soleil."
 			],
-			"difficulty": 10
+			"difficulty": 42
 		},
 		"ex_weekend": {
 			"importance": {
@@ -562,7 +562,7 @@
 			"fr": [
 				"Ce week-end, il va pleuvoir."
 			],
-			"difficulty": 10
+			"difficulty": 40
 		},
 		"ex_parapluie": {
 			"importance": {
@@ -574,7 +574,7 @@
 			"fr": [
 				"Prends un parapluie, il pleut."
 			],
-			"difficulty": 10
+			"difficulty": 38
 		}
 	}
 }

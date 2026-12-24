@@ -22,7 +22,7 @@
 			"fr": [
 				"la famille"
 			],
-			"difficulty": 4
+			"difficulty": 5
 		},
 		"fam_parents": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"les parents"
 			],
-			"difficulty": 4
+			"difficulty": 6
 		},
 		"fam_mere": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"la mère"
 			],
-			"difficulty": 4
+			"difficulty": 5
 		},
 		"fam_pere": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"le père"
 			],
-			"difficulty": 4
+			"difficulty": 5
 		},
 		"fam_maman": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"maman"
 			],
-			"difficulty": 3
+			"difficulty": 2
 		},
 		"fam_papa": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"papa"
 			],
-			"difficulty": 3
+			"difficulty": 2
 		},
 		"fam_fils": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"le fils"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"fam_fille": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"la fille"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"fam_frere": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"le frère"
 			],
-			"difficulty": 4
+			"difficulty": 5
 		},
 		"fam_soeur": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"l'enfant"
 			],
-			"difficulty": 4
+			"difficulty": 5
 		},
 		"fam_bebe": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"J'ai deux frères et une sœur."
 			],
-			"difficulty": 9
+			"difficulty": 14
 		},
 		"ex_mere": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"C'est ma mère."
 			],
-			"difficulty": 6
+			"difficulty": 12
 		},
 		"ext_grandmere": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"la grand-mère"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"ext_grandpere": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"le grand-père"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"ext_petitfils": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"le petit-fils"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"ext_petitefille": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"la petite-fille"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"ext_oncle": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"l'oncle"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"ext_tante": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"la tante"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"ext_cousin": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"le cousin"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"ext_cousine": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"la cousine"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"ext_neveu": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"le neveu"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"ext_niece": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"la nièce"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"inlaw_parents": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"les beaux-parents"
 			],
-			"difficulty": 7
+			"difficulty": 22
 		},
 		"inlaw_mere": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"la belle-mère"
 			],
-			"difficulty": 8
+			"difficulty": 22
 		},
 		"inlaw_pere": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"le beau-père"
 			],
-			"difficulty": 8
+			"difficulty": 22
 		},
 		"inlaw_frere": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"le beau-frère"
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"inlaw_soeur": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"la belle-sœur"
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"rel_mari": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"le mari"
 			],
-			"difficulty": 5
+			"difficulty": 10
 		},
 		"rel_femme": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"la femme"
 			],
-			"difficulty": 4
+			"difficulty": 10
 		},
 		"rel_petitami": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"le petit ami"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"rel_petiteamie": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"la petite amie"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"rel_ami": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"fr": [
 				"l'ami"
 			],
-			"difficulty": 4
+			"difficulty": 6
 		},
 		"rel_meilleur": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"fr": [
 				"le meilleur ami"
 			],
-			"difficulty": 6
+			"difficulty": 14
 		},
 		"rel_celibataire": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"fr": [
 				"célibataire"
 			],
-			"difficulty": 7
+			"difficulty": 18
 		},
 		"rel_marie": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"fr": [
 				"marié"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"rel_divorce": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"fr": [
 				"divorcé"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"rel_fiance": {
 			"importance": {
@@ -478,7 +478,7 @@
 			"fr": [
 				"fiancé"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"rel_veuf": {
 			"importance": {
@@ -490,7 +490,7 @@
 			"fr": [
 				"veuf"
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"verb_marier": {
 			"importance": {
@@ -502,7 +502,7 @@
 			"fr": [
 				"se marier"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"verb_divorcer": {
 			"importance": {
@@ -514,7 +514,7 @@
 			"fr": [
 				"divorcer"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"verb_naitre": {
 			"importance": {
@@ -526,7 +526,7 @@
 			"fr": [
 				"naître"
 			],
-			"difficulty": 6
+			"difficulty": 14
 		},
 		"verb_grandir": {
 			"importance": {
@@ -538,7 +538,7 @@
 			"fr": [
 				"grandir"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"ex_soeur_mariee": {
 			"importance": {
@@ -550,7 +550,7 @@
 			"fr": [
 				"Ma sœur est mariée."
 			],
-			"difficulty": 9
+			"difficulty": 20
 		},
 		"ex_parents_paris": {
 			"importance": {
@@ -562,7 +562,7 @@
 			"fr": [
 				"Mes parents habitent à Paris."
 			],
-			"difficulty": 9
+			"difficulty": 18
 		},
 		"ex_deux_enfants": {
 			"importance": {
@@ -574,7 +574,7 @@
 			"fr": [
 				"Il a deux enfants."
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"ex_famille_quatre": {
 			"importance": {
@@ -586,7 +586,7 @@
 			"fr": [
 				"Nous sommes une famille de quatre personnes."
 			],
-			"difficulty": 11
+			"difficulty": 24
 		},
 		"ex_fille_frere": {
 			"importance": {
@@ -598,7 +598,7 @@
 			"fr": [
 				"Elle est la fille de mon frère."
 			],
-			"difficulty": 10
+			"difficulty": 26
 		}
 	}
 }

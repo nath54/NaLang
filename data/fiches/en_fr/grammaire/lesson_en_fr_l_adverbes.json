@@ -22,7 +22,7 @@
 			"fr": [
 				"lentement"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"heureusement": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"heureusement"
 			],
-			"difficulty": 6
+			"difficulty": 14
 		},
 		"poliment": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"poliment"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"vraiment": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"vraiment"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"recemment": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"récemment"
 			],
-			"difficulty": 6
+			"difficulty": 24
 		},
 		"couramment": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"couramment"
 			],
-			"difficulty": 6
+			"difficulty": 24
 		},
 		"violemment": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"violemment"
 			],
-			"difficulty": 6
+			"difficulty": 24
 		},
 		"bien": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"bien"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"mal": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"mal"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"vite": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"vite"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"mieux": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"mieux"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"beaucoup": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"beaucoup"
 			],
-			"difficulty": 4
+			"difficulty": 10
 		},
 		"peu": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"peu"
 			],
-			"difficulty": 4
+			"difficulty": 10
 		},
 		"tres": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"très"
 			],
-			"difficulty": 3
+			"difficulty": 6
 		},
 		"time_aujourdhui": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"aujourd'hui"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"time_hier": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"hier"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"time_demain": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"demain"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"time_maintenant": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"maintenant"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"time_souvent": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"souvent"
 			],
-			"difficulty": 4
+			"difficulty": 12
 		},
 		"time_toujours": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"toujours"
 			],
-			"difficulty": 4
+			"difficulty": 12
 		},
 		"time_jamais": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"jamais"
 			],
-			"difficulty": 4
+			"difficulty": 12
 		},
 		"time_deja": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"déjà"
 			],
-			"difficulty": 4
+			"difficulty": 14
 		},
 		"time_encore": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"encore"
 			],
-			"difficulty": 4
+			"difficulty": 14
 		},
 		"time_bientot": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"bientôt"
 			],
-			"difficulty": 4
+			"difficulty": 14
 		},
 		"time_tard": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"tard"
 			],
-			"difficulty": 4
+			"difficulty": 12
 		},
 		"time_tot": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"tôt"
 			],
-			"difficulty": 4
+			"difficulty": 12
 		},
 		"place_ici": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"ici"
 			],
-			"difficulty": 3
+			"difficulty": 8
 		},
 		"place_la": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"là"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"place_partout": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"partout"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"place_dehors": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"dehors"
 			],
-			"difficulty": 5
+			"difficulty": 12
 		},
 		"place_dedans": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"dedans"
 			],
-			"difficulty": 5
+			"difficulty": 12
 		},
 		"place_devant": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"devant"
 			],
-			"difficulty": 4
+			"difficulty": 10
 		},
 		"place_derriere": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"derrière"
 			],
-			"difficulty": 4
+			"difficulty": 12
 		},
 		"place_dessus": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"fr": [
 				"dessus"
 			],
-			"difficulty": 5
+			"difficulty": 12
 		},
 		"place_dessous": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"fr": [
 				"dessous"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"place_pres": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"fr": [
 				"près"
 			],
-			"difficulty": 4
+			"difficulty": 14
 		},
 		"place_loin": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"fr": [
 				"loin"
 			],
-			"difficulty": 4
+			"difficulty": 12
 		},
 		"manner_ensemble": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"fr": [
 				"ensemble"
 			],
-			"difficulty": 5
+			"difficulty": 12
 		},
 		"manner_doucement": {
 			"importance": {
@@ -478,7 +478,7 @@
 			"fr": [
 				"doucement"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"qty_trop": {
 			"importance": {
@@ -490,7 +490,7 @@
 			"fr": [
 				"trop"
 			],
-			"difficulty": 4
+			"difficulty": 10
 		},
 		"qty_assez": {
 			"importance": {
@@ -502,7 +502,7 @@
 			"fr": [
 				"assez"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"qty_presque": {
 			"importance": {
@@ -514,7 +514,7 @@
 			"fr": [
 				"presque"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"qty_plus": {
 			"importance": {
@@ -526,7 +526,7 @@
 			"fr": [
 				"plus"
 			],
-			"difficulty": 4
+			"difficulty": 12
 		},
 		"qty_moins": {
 			"importance": {
@@ -538,7 +538,7 @@
 			"fr": [
 				"moins"
 			],
-			"difficulty": 4
+			"difficulty": 12
 		},
 		"place_travaille": {
 			"importance": {
@@ -550,7 +550,7 @@
 			"fr": [
 				"Je travaille souvent ici."
 			],
-			"difficulty": 9
+			"difficulty": 30
 		},
 		"place_retard": {
 			"importance": {
@@ -562,7 +562,7 @@
 			"fr": [
 				"Il arrive toujours en retard."
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"place_bien": {
 			"importance": {
@@ -574,7 +574,7 @@
 			"fr": [
 				"Elle parle bien français."
 			],
-			"difficulty": 8
+			"difficulty": 32
 		},
 		"place_mange": {
 			"importance": {
@@ -586,7 +586,7 @@
 			"fr": [
 				"J'ai déjà mangé."
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"place_musique": {
 			"importance": {
@@ -598,7 +598,7 @@
 			"fr": [
 				"Il a toujours aimé la musique."
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"place_cinema": {
 			"importance": {
@@ -610,7 +610,7 @@
 			"fr": [
 				"Je vais souvent au cinéma."
 			],
-			"difficulty": 9
+			"difficulty": 30
 		},
 		"place_parler": {
 			"importance": {
@@ -622,7 +622,7 @@
 			"fr": [
 				"Elle essaie de bien parler français."
 			],
-			"difficulty": 11
+			"difficulty": 40
 		},
 		"place_heureusement": {
 			"importance": {
@@ -634,7 +634,7 @@
 			"fr": [
 				"Heureusement, il est arrivé."
 			],
-			"difficulty": 6
+			"difficulty": 42
 		},
 		"place_poliment": {
 			"importance": {
@@ -646,7 +646,7 @@
 			"fr": [
 				"Il a répondu poliment."
 			],
-			"difficulty": 8
+			"difficulty": 42
 		}
 	}
 }
