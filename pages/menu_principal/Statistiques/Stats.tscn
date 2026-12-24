@@ -224,9 +224,9 @@ selected = 0
 item_count = 3
 popup/item_0/text = "Both directions"
 popup/item_0/id = 0
-popup/item_1/text = "Recall (src -> dst)"
+popup/item_1/text = "Recall (src → dst)"
 popup/item_1/id = 1
-popup/item_2/text = "Recognition (dst -> src)"
+popup/item_2/text = "Recognition (dst → src)"
 popup/item_2/id = 2
 
 [node name="OverviewTitle" type="Label" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer" unique_id=476934057]
@@ -384,12 +384,12 @@ theme_override_constants/separation = 10
 [node name="CardRecall" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer/DirectionRow" unique_id=251464344 instance=ExtResource("2_card")]
 unique_name_in_owner = true
 layout_mode = 2
-card_title = "Recall (src -> dst)"
+card_title = "Recall (src → dst)"
 
 [node name="CardRecognition" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer/DirectionRow" unique_id=580703009 instance=ExtResource("2_card")]
 unique_name_in_owner = true
 layout_mode = 2
-card_title = "Recognition (dst -> src)"
+card_title = "Recognition (dst → src)"
 
 [node name="ProgressionTitle" type="Label" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer" unique_id=1372918733]
 unique_name_in_owner = true

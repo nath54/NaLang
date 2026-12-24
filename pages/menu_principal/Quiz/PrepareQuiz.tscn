@@ -44,12 +44,9 @@ size_flags_horizontal = 3
 layout_mode = 2
 theme_override_constants/separation = 15
 
-[node name="HSeparator2" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1977016091]
-custom_minimum_size = Vector2(500, 0)
-layout_mode = 2
-
 [node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=197201205]
 layout_mode = 2
+theme_override_constants/separation = 15
 
 [node name="Bt_Retour" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=2006050516]
 custom_minimum_size = Vector2(130, 40)
@@ -86,8 +83,9 @@ text = "Back"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Titre" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=971460415]
+[node name="Titre" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=971460415]
 layout_mode = 2
+size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 25
 text = "Quiz setup"
 horizontal_alignment = 1
@@ -100,18 +98,8 @@ layout_mode = 2
 [node name="DescrFiches" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=739754247]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
-text = "Select the sheets and discussions you want to be quizzed on:"
+text = "Select the sheets to be quizzed on:"
 autowrap_mode = 3
-
-[node name="HintLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=266484374]
-unique_name_in_owner = true
-layout_mode = 2
-theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
-theme_override_font_sizes/font_size = 14
-text = "Questions are weighted toward words you know less. Perfect answers earn a mastery bonus."
-horizontal_alignment = 1
-vertical_alignment = 1
-autowrap_mode = 2
 
 [node name="FicheBtSelecContainer" type="HFlowContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=704537697]
 unique_name_in_owner = true
@@ -119,32 +107,55 @@ layout_mode = 2
 theme_override_constants/h_separation = 15
 theme_override_constants/v_separation = 15
 
-[node name="Bt_plus" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FicheBtSelecContainer" unique_id=1565566625]
-custom_minimum_size = Vector2(40, 40)
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=767171893]
+layout_mode = 2
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="Bt_select_sheets" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer2" unique_id=1565566625]
+custom_minimum_size = Vector2(200, 40)
 layout_mode = 2
 size_flags_horizontal = 0
-text = "+"
+text = "Select sheets"
+
+[node name="TextNbSheets" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer2" unique_id=987543176]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
+theme_override_font_sizes/font_size = 14
+text = "Selected sheets: %d"
+vertical_alignment = 1
+autowrap_mode = 2
 
 [node name="HSeparator3" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1947337180]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
-[node name="DescrSens" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=688397852]
-custom_minimum_size = Vector2(500, 0)
+[node name="HBoxContainer3" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1366972530]
 layout_mode = 2
-text = "Select the quiz direction:"
+theme_override_constants/separation = 10
+
+[node name="DescrSens" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer3" unique_id=688397852]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.5
+text = "Direction:"
 autowrap_mode = 3
 
-[node name="OptSens" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=473676988]
+[node name="OptSens" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer3" unique_id=473676988]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
+size_flags_horizontal = 3
 alignment = 1
 selected = 0
 item_count = 3
-popup/item_0/text = "fr -> esp"
+popup/item_0/text = "fr → esp"
 popup/item_0/id = 0
-popup/item_1/text = "esp -> fr"
+popup/item_1/text = "esp → fr"
 popup/item_1/id = 1
 popup/item_2/text = "both directions"
 popup/item_2/id = 2
@@ -153,16 +164,24 @@ popup/item_2/id = 2
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
-[node name="DescrNbQuestions" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=2040932486]
-custom_minimum_size = Vector2(500, 0)
+[node name="HBoxContainer4" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1129654182]
 layout_mode = 2
-text = "Select the number of questions:"
+theme_override_constants/separation = 10
+
+[node name="DescrNbQuestions" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer4" unique_id=2040932486]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 6
+size_flags_stretch_ratio = 0.5
+text = "Number:"
 autowrap_mode = 3
 
-[node name="OptNbQts" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=2146494820]
+[node name="OptNbQts" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer4" unique_id=2146494820]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
+size_flags_horizontal = 3
 alignment = 1
 selected = 1
 item_count = 3
@@ -177,22 +196,28 @@ popup/item_2/id = 2
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
-[node name="DescrType" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1810545721]
-custom_minimum_size = Vector2(500, 0)
+[node name="HBoxContainer5" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=19650252]
 layout_mode = 2
-text = "Select the quiz type:"
+
+[node name="DescrType" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer5" unique_id=1810545721]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.5
+text = "Quiz type:"
 autowrap_mode = 3
 
-[node name="OptType" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=578600141]
+[node name="OptType" type="OptionButton" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer5" unique_id=578600141]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
+size_flags_horizontal = 3
 alignment = 1
 selected = 1
 item_count = 2
 popup/item_0/text = "cards"
 popup/item_0/id = 0
-popup/item_1/text = "write the text"
+popup/item_1/text = "write the answer"
 popup/item_1/id = 1
 
 [node name="HSeparator5" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1472070425]
@@ -207,7 +232,6 @@ text = "Allow repetitions"
 [node name="BtStartQuiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=523148846]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 50)
-focus_mode = 2
 layout_mode = 2
 text = "Start quiz"
 
@@ -275,17 +299,17 @@ layout_mode = 2
 [node name="Bt_ok" type="Button" parent="PopUpNoFicheSelected/MarginContainer/Control/CenterContainer/VBoxContainer/CenterContainer" unique_id=72076544]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 50)
-focus_mode = 2
 layout_mode = 2
 text = "OK"
 
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour" to="." method="_on_bt_retour_pressed"]
-[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FicheBtSelecContainer/Bt_plus" to="." method="_on_bt_plus_pressed"]
-[connection signal="item_selected" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OptSens" to="." method="_on_opt_sens_item_selected"]
-[connection signal="item_selected" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OptNbQts" to="." method="_on_opt_nb_qts_item_selected"]
-[connection signal="item_selected" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/OptType" to="." method="_on_opt_type_item_selected"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer2/Bt_select_sheets" to="." method="_on_bt_select_sheets_pressed"]
+[connection signal="item_selected" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer3/OptSens" to="." method="_on_opt_sens_item_selected"]
+[connection signal="item_selected" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer4/OptNbQts" to="." method="_on_opt_nb_qts_item_selected"]
+[connection signal="item_selected" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer5/OptType" to="." method="_on_opt_type_item_selected"]
 [connection signal="toggled" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/ChkAllowRepetitions" to="." method="_on_chk_allow_repetitions_toggled"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/BtStartQuiz" to="." method="_on_bt_start_quiz_pressed"]
 [connection signal="on_attempted_lessons_selected" from="AjoutFicheMenu" to="." method="_on_attempted_lessons_selected"]
+[connection signal="on_fiche_removed" from="AjoutFicheMenu" to="." method="_on_ajout_fiche_menu_on_fiche_removed"]
 [connection signal="on_fiche_selected" from="AjoutFicheMenu" to="." method="_on_ajout_fiche_menu_on_fiche_selected"]
 [connection signal="pressed" from="PopUpNoFicheSelected/MarginContainer/Control/CenterContainer/VBoxContainer/CenterContainer/Bt_ok" to="." method="_on_bt_ok_pressed"]

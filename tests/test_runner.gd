@@ -124,7 +124,7 @@ func _check(condition: bool, message: String) -> void:
 	_checks += 1
 	if not condition:
 		_failed += 1
-		printerr("  -> %s: %s" % [_current, message])
+		printerr("  → %s: %s" % [_current, message])
 
 
 func _eq(actual: Variant, expected: Variant, message: String) -> void:
@@ -1940,18 +1940,41 @@ func _test_quiz_settings_persistence() -> void:
 	var prepare_data: Dictionary = _load_settings_dict();
 	var prepare_selected: Array = prepare_data.get("quiz_selected_fiches", []);
 	_check(valid_path in prepare_selected, "PrepareQuiz saves added sheet");
-	var bt_container: Node = prepare.get_node("%FicheBtSelecContainer");
+	_eq(
+		prepare.get_node("%TextNbSheets").text,
+		tr("Selected sheets: %d") % 1,
+		"PrepareQuiz updates selected count after add"
+	);
+	var ajout_menu: Control = prepare.get_node("%AjoutFicheMenu");
+	ajout_menu.refresh_list();
+	var scroll: ScrollContainer = ajout_menu.get_node("%ScrollContainer");
+	var bt_container: Node = ajout_menu.get_node("%FichesBtContainer");
 	var added_bt: BoutonAjoutFicheQuiz = null;
 	for child in bt_container.get_children():
-		if child is BoutonAjoutFicheQuiz:
+		if child is BoutonAjoutFicheQuiz and child.fiche_path == valid_path:
 			added_bt = child;
 			break;
-	_check(added_bt != null, "PrepareQuiz adds a sheet button");
+	_check(added_bt != null, "AjoutsFichesQuiz creates a row for the selected sheet");
+	_check(scroll != null, "AjoutsFichesQuiz has a scroll container");
 	if added_bt != null:
-		prepare._on_bouton_fiche_deselectionne(valid_path, added_bt);
+		_check(added_bt.is_selected, "AjoutsFichesQuiz marks selected sheet");
+		_check(
+			added_bt.mouse_filter == Control.MOUSE_FILTER_PASS,
+			"AjoutsFichesQuiz row passes scroll input"
+		);
+		_check(
+			(added_bt.get_node("%Button") as Button).mouse_filter == Control.MOUSE_FILTER_IGNORE,
+			"AjoutsFichesQuiz row button does not block scrolling"
+		);
+		added_bt._on_button_pressed();
 		prepare_data = _load_settings_dict();
 		prepare_selected = prepare_data.get("quiz_selected_fiches", []);
 		_check(not valid_path in prepare_selected, "PrepareQuiz saves removed sheet");
+		_eq(
+			prepare.get_node("%TextNbSheets").text,
+			tr("Selected sheets: %d") % 0,
+			"PrepareQuiz updates selected count after removal"
+		);
 	var attempted_paths: Array[String] = [valid_path, valid_path];
 	prepare._on_attempted_lessons_selected(attempted_paths);
 	prepare_data = _load_settings_dict();

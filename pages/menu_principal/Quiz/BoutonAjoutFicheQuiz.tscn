@@ -1,32 +1,38 @@
-[gd_scene load_steps=2 format=3 uid="uid://53vcgsqbwpdm"]
+[gd_scene format=3 uid="uid://53vcgsqbwpdm"]
 
-[ext_resource type="Script" path="res://pages/menu_principal/Quiz/BoutonAjoutFicheQuiz.gd" id="1_2y6w5"]
+[ext_resource type="Script" uid="uid://i7spc4uwm08x" path="res://pages/menu_principal/Quiz/BoutonAjoutFicheQuiz.gd" id="1_2y6w5"]
 
-[node name="BoutonFiche" type="PanelContainer"]
+[node name="BoutonFiche" type="PanelContainer" unique_id=1248544964]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 74.0
+grow_horizontal = 2
+mouse_filter = 1
 size_flags_horizontal = 3
 size_flags_vertical = 4
 theme_type_variation = &"ListRow"
 script = ExtResource("1_2y6w5")
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1989512715]
 layout_mode = 2
 theme_override_constants/margin_left = 15
 theme_override_constants/margin_top = 15
 theme_override_constants/margin_right = 15
 theme_override_constants/margin_bottom = 15
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1270826254]
 layout_mode = 2
 theme_override_constants/separation = 15
 
-[node name="Button" type="Button" parent="MarginContainer/HBoxContainer"]
+[node name="Button" type="Button" parent="MarginContainer/HBoxContainer" unique_id=440687560]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 40)
 layout_mode = 2
 size_flags_vertical = 4
+mouse_filter = 2
 text = "add"
 
-[node name="Label" type="Label" parent="MarginContainer/HBoxContainer"]
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer" unique_id=1074283158]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3

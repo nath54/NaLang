@@ -104,8 +104,8 @@ func _refresh_texts() -> void:
 	_opt_quiz_type.set_item_text(1, tr("Typing"));
 	_opt_quiz_type.set_item_text(2, tr("Cards"));
 	_opt_direction.set_item_text(0, tr("Both directions"));
-	_opt_direction.set_item_text(1, tr("Recall (src -> dst)"));
-	_opt_direction.set_item_text(2, tr("Recognition (dst -> src)"));
+	_opt_direction.set_item_text(1, tr("Recall (src → dst)"));
+	_opt_direction.set_item_text(2, tr("Recognition (dst → src)"));
 
 
 func _current_filters() -> Dictionary:

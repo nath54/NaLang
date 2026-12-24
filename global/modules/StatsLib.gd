@@ -799,7 +799,7 @@ static func _compute_limits(
 		var parts: PackedStringArray = str(pair_key).split(">");
 		var pair_label: String = str(pair_key);
 		if parts.size() == 2:
-			pair_label = "%s -> %s" % [parts[0], parts[1]];
+			pair_label = "%s → %s" % [parts[0], parts[1]];
 		pair_distribution.append({
 			"pair": str(pair_key),
 			"label": pair_label,

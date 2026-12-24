@@ -3,6 +3,7 @@ extends CenterContainer
 var resbt = preload("res://pages/menu_principal/Quiz/BoutonAjoutFicheQuiz.tscn");
 
 signal on_fiche_selected(fiche_path: String);
+signal on_fiche_removed(fiche_path: String);
 
 signal on_attempted_lessons_selected(fiche_paths: Array[String]);
 
@@ -14,7 +15,6 @@ func _ready() -> void:
 
 func _on_visibility_changed() -> void:
 	if visible:
-		%StatusLabel.text = "";
 		refresh_list();
 
 
@@ -22,22 +22,43 @@ func refresh_list() -> void:
 	for child in %FichesBtContainer.get_children():
 		%FichesBtContainer.remove_child(child);
 		child.queue_free();
+
+	#
+	for fiche_path in Global.quiz_selected_fiches:
+		_add_fiche_button(fiche_path, true);
+
 	#
 	for fiche_path in Lib.get_fiches_availables_for_theses_langs():
 		if not fiche_path in Global.quiz_selected_fiches:
-			_add_button(fiche_path);
+			_add_fiche_button(fiche_path, false);
+	#
+	UiLib.configure_scroll_touch(%ScrollContainer);
+	for child in %FichesBtContainer.get_children():
+		if child is BoutonAjoutFicheQuiz:
+			(child as BoutonAjoutFicheQuiz).mouse_filter = Control.MOUSE_FILTER_PASS;
 
 
-func _add_button(fiche_path: String) -> void:
+func _add_fiche_button(
+	fiche_path: String,
+	selected: bool
+) -> void:
 	var bt: BoutonAjoutFicheQuiz = resbt.instantiate();
-	bt.setup(Lib.get_quiz_source_label(fiche_path), fiche_path);
-	bt.connect("on_ajout", _on_bt_pressed);
+	bt.setup(Lib.get_quiz_source_label(fiche_path), fiche_path, selected);
+	bt.connect("on_ajout", _on_fiche_add_selection);
+	bt.connect("on_remove", _on_fiche_remove_selection);
 	%FichesBtContainer.add_child(bt);
 
 
-func _on_bt_pressed(fiche_path: String, bt_node: BoutonAjoutFicheQuiz):
-	bt_node.queue_free();
+func _on_fiche_add_selection(fiche_path: String, bt_node: BoutonAjoutFicheQuiz):
 	on_fiche_selected.emit(fiche_path);
+	bt_node.is_selected = true;
+	bt_node.update_visual();
+
+
+func _on_fiche_remove_selection(fiche_path: String, bt_node: BoutonAjoutFicheQuiz):
+	on_fiche_removed.emit(fiche_path);
+	bt_node.is_selected = false;
+	bt_node.update_visual();
 
 
 func _on_bt_annuler_pressed():
@@ -63,14 +84,7 @@ func _on_bt_select_attempted_pressed() -> void:
 		paths.append(sheet_path);
 	#
 	if paths.is_empty():
-		%StatusLabel.text = tr("No attempted lesson sheets to add.");
 		return;
 	#
 	on_attempted_lessons_selected.emit(paths);
 	refresh_list();
-	%StatusLabel.text = tr("Sheets added: %d") % paths.size();
-
-
-func on_deselected_fiche(fiche_path: String):
-	if visible and not fiche_path in Global.quiz_selected_fiches:
-		_add_button(fiche_path);
