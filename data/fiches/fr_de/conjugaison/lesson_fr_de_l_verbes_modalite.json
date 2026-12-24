@@ -21,7 +21,8 @@
 			],
 			"de": [
 				"müssen"
-			]
+			],
+			"difficulty": 10
 		},
 		"inf_sollen": {
 			"importance": {
@@ -32,7 +33,8 @@
 			],
 			"de": [
 				"sollen"
-			]
+			],
+			"difficulty": 9
 		},
 		"inf_koennen": {
 			"importance": {
@@ -43,7 +45,8 @@
 			],
 			"de": [
 				"können"
-			]
+			],
+			"difficulty": 12
 		},
 		"inf_duerfen": {
 			"importance": {
@@ -54,7 +57,8 @@
 			],
 			"de": [
 				"dürfen"
-			]
+			],
+			"difficulty": 9
 		},
 		"inf_wollen": {
 			"importance": {
@@ -65,7 +69,8 @@
 			],
 			"de": [
 				"wollen"
-			]
+			],
+			"difficulty": 8
 		},
 		"inf_moegen": {
 			"importance": {
@@ -76,7 +81,8 @@
 			],
 			"de": [
 				"mögen"
-			]
+			],
+			"difficulty": 8
 		},
 		"muessen_ich": {
 			"importance": {
@@ -87,7 +93,8 @@
 			],
 			"de": [
 				"ich muss"
-			]
+			],
+			"difficulty": 10
 		},
 		"muessen_du": {
 			"importance": {
@@ -98,7 +105,8 @@
 			],
 			"de": [
 				"du musst"
-			]
+			],
+			"difficulty": 11
 		},
 		"muessen_er": {
 			"importance": {
@@ -109,7 +117,8 @@
 			],
 			"de": [
 				"er / sie / es muss"
-			]
+			],
+			"difficulty": 10
 		},
 		"muessen_wir": {
 			"importance": {
@@ -120,7 +129,8 @@
 			],
 			"de": [
 				"wir müssen"
-			]
+			],
+			"difficulty": 10
 		},
 		"muessen_ihr": {
 			"importance": {
@@ -131,7 +141,8 @@
 			],
 			"de": [
 				"ihr müsst"
-			]
+			],
+			"difficulty": 11
 		},
 		"muessen_sie": {
 			"importance": {
@@ -142,7 +153,8 @@
 			],
 			"de": [
 				"sie / Sie müssen"
-			]
+			],
+			"difficulty": 10
 		},
 		"sollen_ich": {
 			"importance": {
@@ -153,7 +165,8 @@
 			],
 			"de": [
 				"ich soll"
-			]
+			],
+			"difficulty": 10
 		},
 		"sollen_du": {
 			"importance": {
@@ -164,7 +177,8 @@
 			],
 			"de": [
 				"du sollst"
-			]
+			],
+			"difficulty": 11
 		},
 		"sollen_er": {
 			"importance": {
@@ -175,7 +189,8 @@
 			],
 			"de": [
 				"er / sie / es soll"
-			]
+			],
+			"difficulty": 10
 		},
 		"sollen_wir": {
 			"importance": {
@@ -186,7 +201,8 @@
 			],
 			"de": [
 				"wir sollen"
-			]
+			],
+			"difficulty": 10
 		},
 		"sollen_ihr": {
 			"importance": {
@@ -197,7 +213,8 @@
 			],
 			"de": [
 				"ihr sollt"
-			]
+			],
+			"difficulty": 11
 		},
 		"sollen_sie": {
 			"importance": {
@@ -208,7 +225,8 @@
 			],
 			"de": [
 				"sie / Sie sollen"
-			]
+			],
+			"difficulty": 10
 		},
 		"koennen_ich": {
 			"importance": {
@@ -219,7 +237,8 @@
 			],
 			"de": [
 				"ich kann"
-			]
+			],
+			"difficulty": 10
 		},
 		"koennen_du": {
 			"importance": {
@@ -230,7 +249,8 @@
 			],
 			"de": [
 				"du kannst"
-			]
+			],
+			"difficulty": 11
 		},
 		"koennen_er": {
 			"importance": {
@@ -241,7 +261,8 @@
 			],
 			"de": [
 				"er / sie / es kann"
-			]
+			],
+			"difficulty": 10
 		},
 		"koennen_wir": {
 			"importance": {
@@ -252,7 +273,8 @@
 			],
 			"de": [
 				"wir können"
-			]
+			],
+			"difficulty": 10
 		},
 		"koennen_ihr": {
 			"importance": {
@@ -263,7 +285,8 @@
 			],
 			"de": [
 				"ihr könnt"
-			]
+			],
+			"difficulty": 11
 		},
 		"koennen_sie": {
 			"importance": {
@@ -274,7 +297,8 @@
 			],
 			"de": [
 				"sie / Sie können"
-			]
+			],
+			"difficulty": 10
 		},
 		"duerfen_ich": {
 			"importance": {
@@ -285,7 +309,8 @@
 			],
 			"de": [
 				"ich darf"
-			]
+			],
+			"difficulty": 10
 		},
 		"duerfen_du": {
 			"importance": {
@@ -296,7 +321,8 @@
 			],
 			"de": [
 				"du darfst"
-			]
+			],
+			"difficulty": 11
 		},
 		"duerfen_er": {
 			"importance": {
@@ -307,7 +333,8 @@
 			],
 			"de": [
 				"er / sie / es darf"
-			]
+			],
+			"difficulty": 10
 		},
 		"duerfen_wir": {
 			"importance": {
@@ -318,7 +345,8 @@
 			],
 			"de": [
 				"wir dürfen"
-			]
+			],
+			"difficulty": 10
 		},
 		"duerfen_ihr": {
 			"importance": {
@@ -329,7 +357,8 @@
 			],
 			"de": [
 				"ihr dürft"
-			]
+			],
+			"difficulty": 11
 		},
 		"duerfen_sie": {
 			"importance": {
@@ -340,7 +369,8 @@
 			],
 			"de": [
 				"sie / Sie dürfen"
-			]
+			],
+			"difficulty": 10
 		},
 		"wollen_ich": {
 			"importance": {
@@ -351,7 +381,8 @@
 			],
 			"de": [
 				"ich will"
-			]
+			],
+			"difficulty": 9
 		},
 		"wollen_du": {
 			"importance": {
@@ -362,7 +393,8 @@
 			],
 			"de": [
 				"du willst"
-			]
+			],
+			"difficulty": 10
 		},
 		"wollen_er": {
 			"importance": {
@@ -373,7 +405,8 @@
 			],
 			"de": [
 				"er / sie / es will"
-			]
+			],
+			"difficulty": 9
 		},
 		"wollen_wir": {
 			"importance": {
@@ -384,7 +417,8 @@
 			],
 			"de": [
 				"wir wollen"
-			]
+			],
+			"difficulty": 9
 		},
 		"wollen_ihr": {
 			"importance": {
@@ -395,7 +429,8 @@
 			],
 			"de": [
 				"ihr wollt"
-			]
+			],
+			"difficulty": 10
 		},
 		"wollen_sie": {
 			"importance": {
@@ -406,7 +441,8 @@
 			],
 			"de": [
 				"sie / Sie wollen"
-			]
+			],
+			"difficulty": 9
 		},
 		"moegen_ich": {
 			"importance": {
@@ -417,7 +453,8 @@
 			],
 			"de": [
 				"ich mag"
-			]
+			],
+			"difficulty": 9
 		},
 		"moegen_du": {
 			"importance": {
@@ -428,7 +465,8 @@
 			],
 			"de": [
 				"du magst"
-			]
+			],
+			"difficulty": 10
 		},
 		"moegen_er": {
 			"importance": {
@@ -439,7 +477,8 @@
 			],
 			"de": [
 				"er / sie / es mag"
-			]
+			],
+			"difficulty": 9
 		},
 		"moegen_wir": {
 			"importance": {
@@ -450,7 +489,8 @@
 			],
 			"de": [
 				"wir mögen"
-			]
+			],
+			"difficulty": 9
 		},
 		"moegen_ihr": {
 			"importance": {
@@ -461,7 +501,8 @@
 			],
 			"de": [
 				"ihr mögt"
-			]
+			],
+			"difficulty": 10
 		},
 		"moegen_sie": {
 			"importance": {
@@ -472,7 +513,8 @@
 			],
 			"de": [
 				"sie / Sie mögen"
-			]
+			],
+			"difficulty": 9
 		},
 		"ex_arbeiten": {
 			"importance": {
@@ -483,7 +525,8 @@
 			],
 			"de": [
 				"Ich muss heute arbeiten."
-			]
+			],
+			"difficulty": 10
 		},
 		"ex_sprechen": {
 			"importance": {
@@ -494,7 +537,8 @@
 			],
 			"de": [
 				"Er kann Deutsch sprechen."
-			]
+			],
+			"difficulty": 11
 		},
 		"ex_rauchen": {
 			"importance": {
@@ -505,7 +549,8 @@
 			],
 			"de": [
 				"Darf ich hier rauchen?"
-			]
+			],
+			"difficulty": 11
 		},
 		"ex_aufstehen": {
 			"importance": {
@@ -516,7 +561,8 @@
 			],
 			"de": [
 				"Wir müssen morgen früh aufstehen."
-			]
+			],
+			"difficulty": 12
 		},
 		"ex_handy": {
 			"importance": {
@@ -527,7 +573,8 @@
 			],
 			"de": [
 				"Ich will ein neues Handy kaufen."
-			]
+			],
+			"difficulty": 12
 		},
 		"ex_wasser": {
 			"importance": {
@@ -538,7 +585,8 @@
 			],
 			"de": [
 				"Du sollst mehr Wasser trinken."
-			]
+			],
+			"difficulty": 11
 		},
 		"ex_schokolade": {
 			"importance": {
@@ -549,7 +597,8 @@
 			],
 			"de": [
 				"Ich mag Schokolade."
-			]
+			],
+			"difficulty": 8
 		},
 		"ex_musste": {
 			"importance": {
@@ -560,7 +609,8 @@
 			],
 			"de": [
 				"Ich musste gehen."
-			]
+			],
+			"difficulty": 9
 		},
 		"ex_kann_nicht": {
 			"importance": {
@@ -571,7 +621,8 @@
 			],
 			"de": [
 				"Ich kann nicht kommen."
-			]
+			],
+			"difficulty": 10
 		},
 		"ex_darf_nicht": {
 			"importance": {
@@ -582,7 +633,8 @@
 			],
 			"de": [
 				"Ich darf nicht kommen."
-			]
+			],
+			"difficulty": 11
 		}
 	}
 }
