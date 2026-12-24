@@ -22,7 +22,7 @@
 			"fr": [
 				"le magasin"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"shop_supermarche": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"le supermarché"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"shop_boulangerie": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"la boulangerie"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"shop_boucherie": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"la boucherie"
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"shop_pharmacie": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"la pharmacie"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"shop_marche": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"le marché"
 			],
-			"difficulty": 5
+			"difficulty": 7
 		},
 		"shop_centre": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"le centre commercial"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"shop_librairie": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"la librairie"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"shop_vetements": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"le magasin de vêtements"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"shop_chaussures": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"le magasin de chaussures"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"ex_marche": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"Je vais au marché le samedi."
 			],
-			"difficulty": 10
+			"difficulty": 18
 		},
 		"ex_boulangerie": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"La boulangerie est à côté de la pharmacie."
 			],
-			"difficulty": 12
+			"difficulty": 22
 		},
 		"cloth_chemise": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"la chemise"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"cloth_tshirt": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"le t-shirt"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"cloth_pantalon": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"le pantalon"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"cloth_robe": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"la robe"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"cloth_jupe": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"la jupe"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"cloth_veste": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"la veste"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"cloth_manteau": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"le manteau"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"cloth_chaussures": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"les chaussettes"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"cloth_chapeau": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"le chapeau"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"cloth_echarpe": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"l'écharpe"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"cloth_gants": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"les gants"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"cloth_ceinture": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"la ceinture"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"cloth_sac": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"la taille"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"size_pointure": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"la pointure"
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"size_petit": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"rouge"
 			],
-			"difficulty": 3
+			"difficulty": 2
 		},
 		"color_bleu": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"fr": [
 				"bleu"
 			],
-			"difficulty": 4
+			"difficulty": 2
 		},
 		"color_vert": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"fr": [
 				"vert"
 			],
-			"difficulty": 4
+			"difficulty": 2
 		},
 		"color_jaune": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"fr": [
 				"jaune"
 			],
-			"difficulty": 4
+			"difficulty": 2
 		},
 		"color_noir": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"fr": [
 				"noir"
 			],
-			"difficulty": 4
+			"difficulty": 3
 		},
 		"color_blanc": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"fr": [
 				"blanc"
 			],
-			"difficulty": 4
+			"difficulty": 3
 		},
 		"ex_chemise_blanche": {
 			"importance": {
@@ -478,7 +478,7 @@
 			"fr": [
 				"une chemise blanche"
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"ex_pantalon_noir": {
 			"importance": {
@@ -490,7 +490,7 @@
 			"fr": [
 				"un pantalon noir"
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"ex_chaussures_rouges": {
 			"importance": {
@@ -502,7 +502,7 @@
 			"fr": [
 				"des chaussures rouges"
 			],
-			"difficulty": 9
+			"difficulty": 16
 		},
 		"shop_prix": {
 			"importance": {
@@ -526,7 +526,7 @@
 			"fr": [
 				"bon marché"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"shop_cher": {
 			"importance": {
@@ -538,7 +538,7 @@
 			"fr": [
 				"cher"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"shop_soldes": {
 			"importance": {
@@ -550,7 +550,7 @@
 			"fr": [
 				"les soldes"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"shop_reduction": {
 			"importance": {
@@ -562,7 +562,7 @@
 			"fr": [
 				"la réduction"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"shop_recu": {
 			"importance": {
@@ -574,7 +574,7 @@
 			"fr": [
 				"le reçu"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"shop_addition": {
 			"importance": {
@@ -586,7 +586,7 @@
 			"fr": [
 				"l'addition"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"pay_cash": {
 			"importance": {
@@ -598,7 +598,7 @@
 			"fr": [
 				"l'argent liquide"
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"pay_carte": {
 			"importance": {
@@ -610,7 +610,7 @@
 			"fr": [
 				"la carte bancaire"
 			],
-			"difficulty": 8
+			"difficulty": 16
 		},
 		"pay_cheque": {
 			"importance": {
@@ -622,7 +622,7 @@
 			"fr": [
 				"le chèque"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"verb_payer": {
 			"importance": {
@@ -634,7 +634,7 @@
 			"fr": [
 				"payer"
 			],
-			"difficulty": 7
+			"difficulty": 8
 		},
 		"verb_acheter": {
 			"importance": {
@@ -658,7 +658,7 @@
 			"fr": [
 				"vendre"
 			],
-			"difficulty": 7
+			"difficulty": 8
 		},
 		"verb_essayer": {
 			"importance": {
@@ -670,7 +670,7 @@
 			"fr": [
 				"essayer"
 			],
-			"difficulty": 8
+			"difficulty": 12
 		},
 		"phrase_combien": {
 			"importance": {
@@ -682,7 +682,7 @@
 			"fr": [
 				"Combien ça coûte ?"
 			],
-			"difficulty": 7
+			"difficulty": 8
 		},
 		"phrase_acheter": {
 			"importance": {
@@ -694,7 +694,7 @@
 			"fr": [
 				"Je voudrais acheter cette chemise."
 			],
-			"difficulty": 11
+			"difficulty": 20
 		},
 		"phrase_essayer": {
 			"importance": {
@@ -706,7 +706,7 @@
 			"fr": [
 				"Puis-je l'essayer ?"
 			],
-			"difficulty": 10
+			"difficulty": 20
 		},
 		"phrase_taille": {
 			"importance": {
@@ -718,7 +718,7 @@
 			"fr": [
 				"Avez-vous ceci dans une taille plus grande ?"
 			],
-			"difficulty": 12
+			"difficulty": 26
 		},
 		"phrase_regarde": {
 			"importance": {
@@ -730,7 +730,7 @@
 			"fr": [
 				"Je regarde seulement."
 			],
-			"difficulty": 11
+			"difficulty": 22
 		},
 		"phrase_cher": {
 			"importance": {
@@ -742,7 +742,7 @@
 			"fr": [
 				"C'est trop cher."
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"phrase_prends": {
 			"importance": {
@@ -754,7 +754,7 @@
 			"fr": [
 				"Je le prends."
 			],
-			"difficulty": 8
+			"difficulty": 12
 		},
 		"phrase_caisse": {
 			"importance": {
@@ -766,7 +766,7 @@
 			"fr": [
 				"Où est la caisse ?"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		}
 	}
 }

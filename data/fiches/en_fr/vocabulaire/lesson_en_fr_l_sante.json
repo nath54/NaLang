@@ -22,7 +22,7 @@
 			"fr": [
 				"la santé"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"body_corps": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"le corps"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"body_tete": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"la gorge"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"body_cou": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"le cou"
 			],
-			"difficulty": 4
+			"difficulty": 5
 		},
 		"body_epaule": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"l'épaule"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"body_bras": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"la poitrine"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"body_estomac": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"l'estomac"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"body_dos": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"le dos"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"body_jambe": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"le genou"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"body_pied": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"le cœur"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"body_sang": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"le sang"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"body_peau": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"J'ai mal à la tête."
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"sym_ventre": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"J'ai mal au ventre."
 			],
-			"difficulty": 9
+			"difficulty": 14
 		},
 		"sym_fievre": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"J'ai de la fièvre."
 			],
-			"difficulty": 8
+			"difficulty": 16
 		},
 		"sym_rhume": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"J'ai un rhume."
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"sym_toux": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"J'ai une toux."
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"sym_malade": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"Je suis malade."
 			],
-			"difficulty": 7
+			"difficulty": 10
 		},
 		"sym_mieux": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"Je me sens mieux."
 			],
-			"difficulty": 9
+			"difficulty": 14
 		},
 		"sym_douleur": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"la douleur"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"sym_blessure": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"la blessure"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"sym_allergie": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"fr": [
 				"l'allergie"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"sym_faitmal": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"fr": [
 				"Ça fait mal."
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"doc_medecin": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"fr": [
 				"le médecin"
 			],
-			"difficulty": 5
+			"difficulty": 7
 		},
 		"doc_infirmier": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"fr": [
 				"l'infirmier"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"doc_hopital": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"fr": [
 				"l'hôpital"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"doc_pharmacie": {
 			"importance": {
@@ -478,7 +478,7 @@
 			"fr": [
 				"la pharmacie"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"doc_medicament": {
 			"importance": {
@@ -490,7 +490,7 @@
 			"fr": [
 				"le médicament"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"doc_ordonnance": {
 			"importance": {
@@ -502,7 +502,7 @@
 			"fr": [
 				"l'ordonnance"
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"doc_pilule": {
 			"importance": {
@@ -514,7 +514,7 @@
 			"fr": [
 				"la pilule"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"doc_rdv": {
 			"importance": {
@@ -526,7 +526,7 @@
 			"fr": [
 				"le rendez-vous"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"ex_rdv": {
 			"importance": {
@@ -538,7 +538,7 @@
 			"fr": [
 				"J'ai rendez-vous chez le médecin."
 			],
-			"difficulty": 11
+			"difficulty": 22
 		},
 		"ex_cacahuetes": {
 			"importance": {
@@ -550,7 +550,7 @@
 			"fr": [
 				"Je suis allergique aux cacahuètes."
 			],
-			"difficulty": 13
+			"difficulty": 26
 		},
 		"ex_medicament": {
 			"importance": {
@@ -562,7 +562,7 @@
 			"fr": [
 				"J'ai besoin de ce médicament."
 			],
-			"difficulty": 9
+			"difficulty": 18
 		},
 		"em_urgence": {
 			"importance": {
@@ -574,7 +574,7 @@
 			"fr": [
 				"l'urgence"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"em_ambulance": {
 			"importance": {
@@ -586,7 +586,7 @@
 			"fr": [
 				"l'ambulance"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"em_medecin": {
 			"importance": {
@@ -598,7 +598,7 @@
 			"fr": [
 				"Appelez un médecin !"
 			],
-			"difficulty": 9
+			"difficulty": 14
 		},
 		"em_aide": {
 			"importance": {
@@ -610,7 +610,7 @@
 			"fr": [
 				"J'ai besoin d'aide."
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"em_urgent": {
 			"importance": {
@@ -622,7 +622,7 @@
 			"fr": [
 				"C'est urgent."
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"verb_reposer": {
 			"importance": {
@@ -634,7 +634,7 @@
 			"fr": [
 				"se reposer"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"verb_guerir": {
 			"importance": {
@@ -646,7 +646,7 @@
 			"fr": [
 				"guérir"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"healthy": {
 			"importance": {
@@ -658,7 +658,7 @@
 			"fr": [
 				"en bonne santé"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		}
 	}
 }

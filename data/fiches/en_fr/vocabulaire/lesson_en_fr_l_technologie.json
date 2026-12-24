@@ -22,7 +22,7 @@
 			"fr": [
 				"la technologie"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"dev_ordi": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"un ordinateur"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"dev_portable": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"un ordinateur portable"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"dev_smartphone": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"un smartphone"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"dev_mobile": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"un téléphone portable"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"dev_tablette": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"une tablette"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"dev_ecran": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"l'écran"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"dev_clavier": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"le clavier"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"dev_souris": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"la souris"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"dev_imprimante": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"l'imprimante"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"dev_chargeur": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"un chargeur"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"dev_batterie": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"la batterie"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"dev_ecouteurs": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"les écouteurs"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"dev_appareil": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"l'appareil photo"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"dev_tele": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"Je charge mon téléphone."
 			],
-			"difficulty": 9
+			"difficulty": 14
 		},
 		"ex_lent": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"Mon ordinateur est lent."
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"net_internet": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"Internet"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"net_site": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"un site web"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"net_email": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"un e-mail"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"net_mdp": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"le mot de passe"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"net_user": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"le nom d'utilisateur"
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"net_lien": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"le lien"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"net_fichier": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"le fichier"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"net_dossier": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"le dossier"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"net_reseau": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"le réseau"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"net_connexion": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"la connexion"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"net_wifi": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"le Wi-Fi"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"verb_connecter": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"se connecter"
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"verb_deconnecter": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"se déconnecter"
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"verb_telecharger": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"télécharger"
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"verb_televerser": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"téléverser"
 			],
-			"difficulty": 10
+			"difficulty": 26
 		},
 		"verb_cliquer": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"cliquer"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"verb_rechercher": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"fr": [
 				"rechercher"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"ex_cherche": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"fr": [
 				"Je cherche sur Internet."
 			],
-			"difficulty": 9
+			"difficulty": 16
 		},
 		"ex_oublie": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"fr": [
 				"J'ai oublié mon mot de passe."
 			],
-			"difficulty": 10
+			"difficulty": 18
 		},
 		"ex_clique": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"fr": [
 				"Clique sur le lien."
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"soc_reseaux": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"fr": [
 				"les réseaux sociaux"
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"soc_publication": {
 			"importance": {
@@ -478,7 +478,7 @@
 			"fr": [
 				"une publication"
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"soc_photo": {
 			"importance": {
@@ -502,7 +502,7 @@
 			"fr": [
 				"une vidéo"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"soc_message": {
 			"importance": {
@@ -514,7 +514,7 @@
 			"fr": [
 				"un message"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"soc_commentaire": {
 			"importance": {
@@ -526,7 +526,7 @@
 			"fr": [
 				"un commentaire"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"soc_abonne": {
 			"importance": {
@@ -538,7 +538,7 @@
 			"fr": [
 				"un abonné"
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"soc_notification": {
 			"importance": {
@@ -550,7 +550,7 @@
 			"fr": [
 				"une notification"
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"soc_compte": {
 			"importance": {
@@ -562,7 +562,7 @@
 			"fr": [
 				"un compte"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"soc_confidentialite": {
 			"importance": {
@@ -574,7 +574,7 @@
 			"fr": [
 				"la confidentialité"
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"verb_partager": {
 			"importance": {
@@ -586,7 +586,7 @@
 			"fr": [
 				"partager"
 			],
-			"difficulty": 8
+			"difficulty": 12
 		},
 		"verb_aimer": {
 			"importance": {
@@ -610,7 +610,7 @@
 			"fr": [
 				"suivre"
 			],
-			"difficulty": 7
+			"difficulty": 10
 		},
 		"verb_publier": {
 			"importance": {
@@ -622,7 +622,7 @@
 			"fr": [
 				"publier"
 			],
-			"difficulty": 9
+			"difficulty": 16
 		},
 		"ex_publie": {
 			"importance": {
@@ -634,7 +634,7 @@
 			"fr": [
 				"Je publie une photo sur les réseaux sociaux."
 			],
-			"difficulty": 11
+			"difficulty": 24
 		},
 		"ex_suit": {
 			"importance": {
@@ -646,7 +646,7 @@
 			"fr": [
 				"Elle suit beaucoup de comptes."
 			],
-			"difficulty": 9
+			"difficulty": 18
 		},
 		"expr_ligne": {
 			"importance": {
@@ -658,7 +658,7 @@
 			"fr": [
 				"en ligne"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"expr_hors_ligne": {
 			"importance": {
@@ -670,7 +670,7 @@
 			"fr": [
 				"hors ligne"
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"expr_ecran": {
 			"importance": {
@@ -682,7 +682,7 @@
 			"fr": [
 				"le temps d'écran"
 			],
-			"difficulty": 10
+			"difficulty": 24
 		},
 		"ex_utilise": {
 			"importance": {
@@ -694,7 +694,7 @@
 			"fr": [
 				"J'utilise mon ordinateur pour travailler."
 			],
-			"difficulty": 10
+			"difficulty": 18
 		},
 		"ex_trop": {
 			"importance": {
@@ -706,7 +706,7 @@
 			"fr": [
 				"Je passe trop de temps en ligne."
 			],
-			"difficulty": 13
+			"difficulty": 26
 		}
 	}
 }

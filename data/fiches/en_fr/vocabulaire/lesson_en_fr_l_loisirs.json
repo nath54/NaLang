@@ -34,7 +34,7 @@
 			"fr": [
 				"le football"
 			],
-			"difficulty": 4
+			"difficulty": 5
 		},
 		"sport_tennis": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"le tennis"
 			],
-			"difficulty": 4
+			"difficulty": 5
 		},
 		"sport_basket": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"le basket-ball"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"sport_natation": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"la natation"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"sport_cyclisme": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"le cyclisme"
 			],
-			"difficulty": 5
+			"difficulty": 10
 		},
 		"sport_course": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"la course"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"sport_equipe": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"l'équipe"
 			],
-			"difficulty": 5
+			"difficulty": 7
 		},
 		"sport_match": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"le match"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"sport_salle": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"la salle de sport"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"act_foot": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"jouer au football"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"act_tennis": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"jouer au tennis"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"act_velo": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"faire du vélo"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"act_nager": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"nager"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"act_courir": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"courir"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"ex_tennis": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"Je joue au tennis le samedi."
 			],
-			"difficulty": 10
+			"difficulty": 18
 		},
 		"ex_velo": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"Elle fait du vélo tous les jours."
 			],
-			"difficulty": 10
+			"difficulty": 18
 		},
 		"art_lecture": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"la lecture"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"art_livre": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"la peinture"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"art_dessin": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"le dessin"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"art_cinema": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"le cinéma"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"art_film": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"le film"
 			],
-			"difficulty": 4
+			"difficulty": 5
 		},
 		"art_concert": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"le concert"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"art_musee": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"le musée"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"art_theatre": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"le théâtre"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"verb_lire": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"jouer de la guitare"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"verb_dessiner": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"dessiner"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"verb_peindre": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"peindre"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"verb_chanter": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"chanter"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"verb_danser": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"danser"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"ex_romans": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"fr": [
 				"J'aime lire des romans."
 			],
-			"difficulty": 9
+			"difficulty": 16
 		},
 		"ex_guitare": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"fr": [
 				"Il joue de la guitare."
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"leis_jeu": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"fr": [
 				"le jeu"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"leis_video": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"fr": [
 				"le jeu vidéo"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"leis_societe": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"fr": [
 				"le jeu de société"
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"leis_randonnee": {
 			"importance": {
@@ -478,7 +478,7 @@
 			"fr": [
 				"la randonnée"
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"leis_marche": {
 			"importance": {
@@ -490,7 +490,7 @@
 			"fr": [
 				"la marche"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"leis_peche": {
 			"importance": {
@@ -502,7 +502,7 @@
 			"fr": [
 				"la pêche"
 			],
-			"difficulty": 6
+			"difficulty": 8
 		},
 		"leis_camping": {
 			"importance": {
@@ -514,7 +514,7 @@
 			"fr": [
 				"le camping"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"leis_plage": {
 			"importance": {
@@ -538,7 +538,7 @@
 			"fr": [
 				"le parc"
 			],
-			"difficulty": 4
+			"difficulty": 5
 		},
 		"leis_jardin": {
 			"importance": {
@@ -550,7 +550,7 @@
 			"fr": [
 				"le jardin"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"leis_photo": {
 			"importance": {
@@ -562,7 +562,7 @@
 			"fr": [
 				"la photographie"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"leis_collection": {
 			"importance": {
@@ -574,7 +574,7 @@
 			"fr": [
 				"la collection"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"verb_collectionner": {
 			"importance": {
@@ -586,7 +586,7 @@
 			"fr": [
 				"collectionner"
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"verb_cuisiner": {
 			"importance": {
@@ -598,7 +598,7 @@
 			"fr": [
 				"cuisiner"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"verb_promener": {
 			"importance": {
@@ -610,7 +610,7 @@
 			"fr": [
 				"se promener"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"talk_passe_temps": {
 			"importance": {
@@ -622,7 +622,7 @@
 			"fr": [
 				"le passe-temps"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"talk_temps_libre": {
 			"importance": {
@@ -634,7 +634,7 @@
 			"fr": [
 				"le temps libre"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"talk_aime": {
 			"importance": {
@@ -646,7 +646,7 @@
 			"fr": [
 				"J'aime..."
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"talk_aime_pas": {
 			"importance": {
@@ -658,7 +658,7 @@
 			"fr": [
 				"Je n'aime pas..."
 			],
-			"difficulty": 7
+			"difficulty": 10
 		},
 		"talk_prefere": {
 			"importance": {
@@ -670,7 +670,7 @@
 			"fr": [
 				"Je préfère..."
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"talk_question": {
 			"importance": {
@@ -682,7 +682,7 @@
 			"fr": [
 				"Que fais-tu pendant ton temps libre ?"
 			],
-			"difficulty": 11
+			"difficulty": 26
 		},
 		"ex_libre": {
 			"importance": {
@@ -694,7 +694,7 @@
 			"fr": [
 				"Pendant mon temps libre, je lis et je fais du sport."
 			],
-			"difficulty": 13
+			"difficulty": 28
 		},
 		"ex_plage": {
 			"importance": {
@@ -706,7 +706,7 @@
 			"fr": [
 				"Nous allons à la plage en été."
 			],
-			"difficulty": 10
+			"difficulty": 20
 		},
 		"ex_timbres": {
 			"importance": {
@@ -718,7 +718,7 @@
 			"fr": [
 				"Elle collectionne les timbres."
 			],
-			"difficulty": 11
+			"difficulty": 24
 		}
 	}
 }
