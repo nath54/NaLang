@@ -5,27 +5,228 @@
 		"de": "Freizeit und Hobbys",
 		"fr": "Les loisirs et les hobbies"
 	},
-	"langs": ["de", "fr"],
+	"langs": [
+		"de",
+		"fr"
+	],
 	"lesson": "l_fr_loisirs",
 	"curriculum": "de_fr",
 	"elements": {
-		"l_fr_loisirs_01": {"importance": {"default": 0.5}, "de": ["Freizeit"], "fr": ["les loisirs"]},
-		"l_fr_loisirs_02": {"importance": {"default": 0.5}, "de": ["Sport"], "fr": ["le sport"]},
-		"l_fr_loisirs_03": {"importance": {"default": 0.5}, "de": ["Fußball"], "fr": ["le football"]},
-		"l_fr_loisirs_04": {"importance": {"default": 0.5}, "de": ["Tennis"], "fr": ["le tennis"]},
-		"l_fr_loisirs_05": {"importance": {"default": 0.5}, "de": ["Schwimmen"], "fr": ["la natation"]},
-		"l_fr_loisirs_06": {"importance": {"default": 0.5}, "de": ["Lesen"], "fr": ["la lecture"]},
-		"l_fr_loisirs_07": {"importance": {"default": 0.5}, "de": ["Musik"], "fr": ["la musique"]},
-		"l_fr_loisirs_08": {"importance": {"default": 0.5}, "de": ["Kino"], "fr": ["le cinéma"]},
-		"l_fr_loisirs_09": {"importance": {"default": 0.5}, "de": ["Fotografie"], "fr": ["la photographie"]},
-		"l_fr_loisirs_10": {"importance": {"default": 0.5}, "de": ["Kochen"], "fr": ["la cuisine"]},
-		"l_fr_loisirs_11": {"importance": {"default": 0.5}, "de": ["Reisen"], "fr": ["les voyages"]},
-		"l_fr_loisirs_12": {"importance": {"default": 0.5}, "de": ["Malerei"], "fr": ["la peinture"]},
-		"l_fr_loisirs_13": {"importance": {"default": 0.5}, "de": ["Was machst du in deiner Freizeit?"], "fr": ["Qu'est-ce que tu fais pendant ton temps libre ?"]},
-		"l_fr_loisirs_14": {"importance": {"default": 0.5}, "de": ["Ich lese sehr gern."], "fr": ["J'aime beaucoup lire."]},
-		"l_fr_loisirs_15": {"importance": {"default": 0.5}, "de": ["Ich spiele Fußball."], "fr": ["Je joue au football."]},
-		"l_fr_loisirs_16": {"importance": {"default": 0.5}, "de": ["Ich schwimme."], "fr": ["Je fais de la natation."]},
-		"l_fr_loisirs_17": {"importance": {"default": 0.5}, "de": ["Ich gehe ins Kino."], "fr": ["Je vais au cinéma."]},
-		"l_fr_loisirs_18": {"importance": {"default": 0.5}, "de": ["Am Wochenende erhole ich mich."], "fr": ["Le week-end, je me repose."]}
+		"l_fr_loisirs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Freizeit"
+			],
+			"fr": [
+				"les loisirs"
+			],
+			"difficulty": 6
+		},
+		"l_fr_loisirs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sport"
+			],
+			"fr": [
+				"le sport"
+			],
+			"difficulty": 3
+		},
+		"l_fr_loisirs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Fußball"
+			],
+			"fr": [
+				"le football"
+			],
+			"difficulty": 5
+		},
+		"l_fr_loisirs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Tennis"
+			],
+			"fr": [
+				"le tennis"
+			],
+			"difficulty": 3
+		},
+		"l_fr_loisirs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Schwimmen"
+			],
+			"fr": [
+				"la natation"
+			],
+			"difficulty": 6
+		},
+		"l_fr_loisirs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Lesen"
+			],
+			"fr": [
+				"la lecture"
+			],
+			"difficulty": 5
+		},
+		"l_fr_loisirs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Musik"
+			],
+			"fr": [
+				"la musique"
+			],
+			"difficulty": 3
+		},
+		"l_fr_loisirs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Kino"
+			],
+			"fr": [
+				"le cinéma"
+			],
+			"difficulty": 4
+		},
+		"l_fr_loisirs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Fotografie"
+			],
+			"fr": [
+				"la photographie"
+			],
+			"difficulty": 5
+		},
+		"l_fr_loisirs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Kochen"
+			],
+			"fr": [
+				"la cuisine"
+			],
+			"difficulty": 5
+		},
+		"l_fr_loisirs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Reisen"
+			],
+			"fr": [
+				"les voyages"
+			],
+			"difficulty": 5
+		},
+		"l_fr_loisirs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Malerei"
+			],
+			"fr": [
+				"la peinture"
+			],
+			"difficulty": 6
+		},
+		"l_fr_loisirs_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Was machst du in deiner Freizeit?"
+			],
+			"fr": [
+				"Qu'est-ce que tu fais pendant ton temps libre ?"
+			],
+			"difficulty": 12
+		},
+		"l_fr_loisirs_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich lese sehr gern."
+			],
+			"fr": [
+				"J'aime beaucoup lire."
+			],
+			"difficulty": 10
+		},
+		"l_fr_loisirs_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich spiele Fußball."
+			],
+			"fr": [
+				"Je joue au football."
+			],
+			"difficulty": 8
+		},
+		"l_fr_loisirs_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich schwimme."
+			],
+			"fr": [
+				"Je fais de la natation."
+			],
+			"difficulty": 8
+		},
+		"l_fr_loisirs_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich gehe ins Kino."
+			],
+			"fr": [
+				"Je vais au cinéma."
+			],
+			"difficulty": 8
+		},
+		"l_fr_loisirs_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Am Wochenende erhole ich mich."
+			],
+			"fr": [
+				"Le week-end, je me repose."
+			],
+			"difficulty": 12
+		}
 	}
 }

@@ -5,26 +5,216 @@
 		"de": "Im Restaurant",
 		"fr": "Au restaurant"
 	},
-	"langs": ["de", "fr"],
+	"langs": [
+		"de",
+		"fr"
+	],
 	"lesson": "l_fr_restaurant",
 	"curriculum": "de_fr",
 	"elements": {
-		"l_fr_restaurant_01": {"importance": {"default": 0.5}, "de": ["Speisekarte"], "fr": ["la carte"]},
-		"l_fr_restaurant_02": {"importance": {"default": 0.5}, "de": ["Menü"], "fr": ["le menu"]},
-		"l_fr_restaurant_03": {"importance": {"default": 0.5}, "de": ["Tisch"], "fr": ["une table"]},
-		"l_fr_restaurant_04": {"importance": {"default": 0.5}, "de": ["Kellner"], "fr": ["un serveur"]},
-		"l_fr_restaurant_05": {"importance": {"default": 0.5}, "de": ["Rechnung"], "fr": ["l'addition"]},
-		"l_fr_restaurant_06": {"importance": {"default": 0.5}, "de": ["Frühstück"], "fr": ["le petit déjeuner"]},
-		"l_fr_restaurant_07": {"importance": {"default": 0.5}, "de": ["Mittagessen"], "fr": ["le déjeuner"]},
-		"l_fr_restaurant_08": {"importance": {"default": 0.5}, "de": ["Abendessen"], "fr": ["le dîner"]},
-		"l_fr_restaurant_09": {"importance": {"default": 0.5}, "de": ["Vorspeise"], "fr": ["l'entrée"]},
-		"l_fr_restaurant_10": {"importance": {"default": 0.5}, "de": ["Hauptgericht"], "fr": ["le plat principal"]},
-		"l_fr_restaurant_11": {"importance": {"default": 0.5}, "de": ["Nachspeise"], "fr": ["le dessert"]},
-		"l_fr_restaurant_12": {"importance": {"default": 0.5}, "de": ["Getränk"], "fr": ["une boisson"]},
-		"l_fr_restaurant_13": {"importance": {"default": 0.5}, "de": ["Einen Tisch für zwei, bitte."], "fr": ["Une table pour deux, s'il vous plaît."]},
-		"l_fr_restaurant_14": {"importance": {"default": 0.5}, "de": ["Ich möchte bestellen."], "fr": ["Je voudrais commander."]},
-		"l_fr_restaurant_15": {"importance": {"default": 0.5}, "de": ["Was empfehlen Sie?"], "fr": ["Qu'est-ce que vous recommandez ?"]},
-		"l_fr_restaurant_16": {"importance": {"default": 0.5}, "de": ["Die Rechnung, bitte."], "fr": ["L'addition, s'il vous plaît."]},
-		"l_fr_restaurant_17": {"importance": {"default": 0.5}, "de": ["Es war köstlich."], "fr": ["C'était délicieux."]}
+		"l_fr_restaurant_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Speisekarte"
+			],
+			"fr": [
+				"la carte"
+			],
+			"difficulty": 7
+		},
+		"l_fr_restaurant_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Menü"
+			],
+			"fr": [
+				"le menu"
+			],
+			"difficulty": 5
+		},
+		"l_fr_restaurant_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Tisch"
+			],
+			"fr": [
+				"une table"
+			],
+			"difficulty": 4
+		},
+		"l_fr_restaurant_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Kellner"
+			],
+			"fr": [
+				"un serveur"
+			],
+			"difficulty": 6
+		},
+		"l_fr_restaurant_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Rechnung"
+			],
+			"fr": [
+				"l'addition"
+			],
+			"difficulty": 7
+		},
+		"l_fr_restaurant_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Frühstück"
+			],
+			"fr": [
+				"le petit déjeuner"
+			],
+			"difficulty": 6
+		},
+		"l_fr_restaurant_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Mittagessen"
+			],
+			"fr": [
+				"le déjeuner"
+			],
+			"difficulty": 6
+		},
+		"l_fr_restaurant_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Abendessen"
+			],
+			"fr": [
+				"le dîner"
+			],
+			"difficulty": 5
+		},
+		"l_fr_restaurant_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Vorspeise"
+			],
+			"fr": [
+				"l'entrée"
+			],
+			"difficulty": 7
+		},
+		"l_fr_restaurant_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Hauptgericht"
+			],
+			"fr": [
+				"le plat principal"
+			],
+			"difficulty": 7
+		},
+		"l_fr_restaurant_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Nachspeise"
+			],
+			"fr": [
+				"le dessert"
+			],
+			"difficulty": 5
+		},
+		"l_fr_restaurant_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Getränk"
+			],
+			"fr": [
+				"une boisson"
+			],
+			"difficulty": 5
+		},
+		"l_fr_restaurant_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Einen Tisch für zwei, bitte."
+			],
+			"fr": [
+				"Une table pour deux, s'il vous plaît."
+			],
+			"difficulty": 10
+		},
+		"l_fr_restaurant_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich möchte bestellen."
+			],
+			"fr": [
+				"Je voudrais commander."
+			],
+			"difficulty": 9
+		},
+		"l_fr_restaurant_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Was empfehlen Sie?"
+			],
+			"fr": [
+				"Qu'est-ce que vous recommandez ?"
+			],
+			"difficulty": 10
+		},
+		"l_fr_restaurant_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Die Rechnung, bitte."
+			],
+			"fr": [
+				"L'addition, s'il vous plaît."
+			],
+			"difficulty": 9
+		},
+		"l_fr_restaurant_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Es war köstlich."
+			],
+			"fr": [
+				"C'était délicieux."
+			],
+			"difficulty": 8
+		}
 	}
 }

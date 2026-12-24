@@ -5,26 +5,216 @@
 		"de": "Possessivbegleiter",
 		"fr": "Déterminants possessifs"
 	},
-	"langs": ["de", "fr"],
+	"langs": [
+		"de",
+		"fr"
+	],
 	"lesson": "l_fr_possessifs",
 	"curriculum": "de_fr",
 	"elements": {
-		"l_fr_possessifs_01": {"importance": {"default": 0.5}, "de": ["mein Buch"], "fr": ["mon livre"]},
-		"l_fr_possessifs_02": {"importance": {"default": 0.5}, "de": ["mein Haus"], "fr": ["ma maison"]},
-		"l_fr_possessifs_03": {"importance": {"default": 0.5}, "de": ["meine Bücher"], "fr": ["mes livres"]},
-		"l_fr_possessifs_04": {"importance": {"default": 0.5}, "de": ["dein Buch"], "fr": ["ton livre"]},
-		"l_fr_possessifs_05": {"importance": {"default": 0.5}, "de": ["deine Schule"], "fr": ["ton école"]},
-		"l_fr_possessifs_06": {"importance": {"default": 0.5}, "de": ["sein Haus"], "fr": ["sa maison"]},
-		"l_fr_possessifs_07": {"importance": {"default": 0.5}, "de": ["seine Bücher"], "fr": ["ses livres"]},
-		"l_fr_possessifs_08": {"importance": {"default": 0.5}, "de": ["unser Haus"], "fr": ["notre maison"]},
-		"l_fr_possessifs_09": {"importance": {"default": 0.5}, "de": ["unsere Bücher"], "fr": ["nos livres"]},
-		"l_fr_possessifs_10": {"importance": {"default": 0.5}, "de": ["euer Haus"], "fr": ["votre maison"]},
-		"l_fr_possessifs_11": {"importance": {"default": 0.5}, "de": ["eure Bücher"], "fr": ["vos livres"]},
-		"l_fr_possessifs_12": {"importance": {"default": 0.5}, "de": ["ihr Haus (mehrere Besitzer)"], "fr": ["leur maison"]},
-		"l_fr_possessifs_13": {"importance": {"default": 0.5}, "de": ["ihre Bücher (mehrere Besitzer)"], "fr": ["leurs livres"]},
-		"l_fr_possessifs_14": {"importance": {"default": 0.5}, "de": ["meine Freundin"], "fr": ["mon amie"]},
-		"l_fr_possessifs_15": {"importance": {"default": 0.5}, "de": ["Mein Bruder wohnt in Lyon."], "fr": ["Mon frère habite à Lyon."]},
-		"l_fr_possessifs_16": {"importance": {"default": 0.5}, "de": ["Meine Schwester mag Tee."], "fr": ["Ma sœur aime le thé."]},
-		"l_fr_possessifs_17": {"importance": {"default": 0.5}, "de": ["Ihre Kinder spielen im Garten."], "fr": ["Leurs enfants jouent dans le jardin."]}
+		"l_fr_possessifs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"mein Buch"
+			],
+			"fr": [
+				"mon livre"
+			],
+			"difficulty": 6
+		},
+		"l_fr_possessifs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"mein Haus"
+			],
+			"fr": [
+				"ma maison"
+			],
+			"difficulty": 6
+		},
+		"l_fr_possessifs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"meine Bücher"
+			],
+			"fr": [
+				"mes livres"
+			],
+			"difficulty": 7
+		},
+		"l_fr_possessifs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"dein Buch"
+			],
+			"fr": [
+				"ton livre"
+			],
+			"difficulty": 6
+		},
+		"l_fr_possessifs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"deine Schule"
+			],
+			"fr": [
+				"ton école"
+			],
+			"difficulty": 6
+		},
+		"l_fr_possessifs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sein Haus"
+			],
+			"fr": [
+				"sa maison"
+			],
+			"difficulty": 7
+		},
+		"l_fr_possessifs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"seine Bücher"
+			],
+			"fr": [
+				"ses livres"
+			],
+			"difficulty": 8
+		},
+		"l_fr_possessifs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"unser Haus"
+			],
+			"fr": [
+				"notre maison"
+			],
+			"difficulty": 7
+		},
+		"l_fr_possessifs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"unsere Bücher"
+			],
+			"fr": [
+				"nos livres"
+			],
+			"difficulty": 8
+		},
+		"l_fr_possessifs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"euer Haus"
+			],
+			"fr": [
+				"votre maison"
+			],
+			"difficulty": 8
+		},
+		"l_fr_possessifs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"eure Bücher"
+			],
+			"fr": [
+				"vos livres"
+			],
+			"difficulty": 9
+		},
+		"l_fr_possessifs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ihr Haus (mehrere Besitzer)"
+			],
+			"fr": [
+				"leur maison"
+			],
+			"difficulty": 9
+		},
+		"l_fr_possessifs_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ihre Bücher (mehrere Besitzer)"
+			],
+			"fr": [
+				"leurs livres"
+			],
+			"difficulty": 9
+		},
+		"l_fr_possessifs_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"meine Freundin"
+			],
+			"fr": [
+				"mon amie"
+			],
+			"difficulty": 7
+		},
+		"l_fr_possessifs_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Mein Bruder wohnt in Lyon."
+			],
+			"fr": [
+				"Mon frère habite à Lyon."
+			],
+			"difficulty": 10
+		},
+		"l_fr_possessifs_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Meine Schwester mag Tee."
+			],
+			"fr": [
+				"Ma sœur aime le thé."
+			],
+			"difficulty": 10
+		},
+		"l_fr_possessifs_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ihre Kinder spielen im Garten."
+			],
+			"fr": [
+				"Leurs enfants jouent dans le jardin."
+			],
+			"difficulty": 12
+		}
 	}
 }

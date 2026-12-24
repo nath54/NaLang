@@ -5,27 +5,228 @@
 		"de": "Unterwegs und Verkehr",
 		"fr": "Se déplacer et les transports"
 	},
-	"langs": ["de", "fr"],
+	"langs": [
+		"de",
+		"fr"
+	],
 	"lesson": "l_fr_transports",
 	"curriculum": "de_fr",
 	"elements": {
-		"l_fr_transports_01": {"importance": {"default": 0.5}, "de": ["Auto"], "fr": ["une voiture"]},
-		"l_fr_transports_02": {"importance": {"default": 0.5}, "de": ["Bus"], "fr": ["un bus"]},
-		"l_fr_transports_03": {"importance": {"default": 0.5}, "de": ["Zug"], "fr": ["un train"]},
-		"l_fr_transports_04": {"importance": {"default": 0.5}, "de": ["U-Bahn"], "fr": ["un métro"]},
-		"l_fr_transports_05": {"importance": {"default": 0.5}, "de": ["Fahrrad"], "fr": ["un vélo"]},
-		"l_fr_transports_06": {"importance": {"default": 0.5}, "de": ["Flugzeug"], "fr": ["un avion"]},
-		"l_fr_transports_07": {"importance": {"default": 0.5}, "de": ["Bahnhof"], "fr": ["une gare"]},
-		"l_fr_transports_08": {"importance": {"default": 0.5}, "de": ["Flughafen"], "fr": ["un aéroport"]},
-		"l_fr_transports_09": {"importance": {"default": 0.5}, "de": ["Fahrkarte"], "fr": ["un billet"]},
-		"l_fr_transports_10": {"importance": {"default": 0.5}, "de": ["Haltestelle"], "fr": ["un arrêt"]},
-		"l_fr_transports_11": {"importance": {"default": 0.5}, "de": ["Wo ist der Bahnhof?"], "fr": ["Où est la gare ?"]},
-		"l_fr_transports_12": {"importance": {"default": 0.5}, "de": ["Eine Fahrkarte nach Paris, bitte."], "fr": ["Un billet pour Paris, s'il vous plaît."]},
-		"l_fr_transports_13": {"importance": {"default": 0.5}, "de": ["Wann fährt der Zug ab?"], "fr": ["À quelle heure part le train ?"]},
-		"l_fr_transports_14": {"importance": {"default": 0.5}, "de": ["Der Zug fährt um neun Uhr ab."], "fr": ["Le train part à neuf heures."]},
-		"l_fr_transports_15": {"importance": {"default": 0.5}, "de": ["Ich gehe zu Fuß."], "fr": ["Je vais à pied."]},
-		"l_fr_transports_16": {"importance": {"default": 0.5}, "de": ["Ich nehme die U-Bahn."], "fr": ["Je prends le métro."]},
-		"l_fr_transports_17": {"importance": {"default": 0.5}, "de": ["Biegen Sie rechts ab."], "fr": ["Tournez à droite."]},
-		"l_fr_transports_18": {"importance": {"default": 0.5}, "de": ["Es ist geradeaus."], "fr": ["C'est tout droit."]}
+		"l_fr_transports_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Auto"
+			],
+			"fr": [
+				"une voiture"
+			],
+			"difficulty": 3
+		},
+		"l_fr_transports_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Bus"
+			],
+			"fr": [
+				"un bus"
+			],
+			"difficulty": 2
+		},
+		"l_fr_transports_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Zug"
+			],
+			"fr": [
+				"un train"
+			],
+			"difficulty": 4
+		},
+		"l_fr_transports_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"U-Bahn"
+			],
+			"fr": [
+				"un métro"
+			],
+			"difficulty": 5
+		},
+		"l_fr_transports_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Fahrrad"
+			],
+			"fr": [
+				"un vélo"
+			],
+			"difficulty": 5
+		},
+		"l_fr_transports_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Flugzeug"
+			],
+			"fr": [
+				"un avion"
+			],
+			"difficulty": 5
+		},
+		"l_fr_transports_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Bahnhof"
+			],
+			"fr": [
+				"une gare"
+			],
+			"difficulty": 5
+		},
+		"l_fr_transports_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Flughafen"
+			],
+			"fr": [
+				"un aéroport"
+			],
+			"difficulty": 5
+		},
+		"l_fr_transports_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Fahrkarte"
+			],
+			"fr": [
+				"un billet"
+			],
+			"difficulty": 6
+		},
+		"l_fr_transports_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Haltestelle"
+			],
+			"fr": [
+				"un arrêt"
+			],
+			"difficulty": 6
+		},
+		"l_fr_transports_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wo ist der Bahnhof?"
+			],
+			"fr": [
+				"Où est la gare ?"
+			],
+			"difficulty": 8
+		},
+		"l_fr_transports_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Eine Fahrkarte nach Paris, bitte."
+			],
+			"fr": [
+				"Un billet pour Paris, s'il vous plaît."
+			],
+			"difficulty": 11
+		},
+		"l_fr_transports_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wann fährt der Zug ab?"
+			],
+			"fr": [
+				"À quelle heure part le train ?"
+			],
+			"difficulty": 11
+		},
+		"l_fr_transports_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Der Zug fährt um neun Uhr ab."
+			],
+			"fr": [
+				"Le train part à neuf heures."
+			],
+			"difficulty": 11
+		},
+		"l_fr_transports_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich gehe zu Fuß."
+			],
+			"fr": [
+				"Je vais à pied."
+			],
+			"difficulty": 8
+		},
+		"l_fr_transports_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich nehme die U-Bahn."
+			],
+			"fr": [
+				"Je prends le métro."
+			],
+			"difficulty": 8
+		},
+		"l_fr_transports_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Biegen Sie rechts ab."
+			],
+			"fr": [
+				"Tournez à droite."
+			],
+			"difficulty": 10
+		},
+		"l_fr_transports_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Es ist geradeaus."
+			],
+			"fr": [
+				"C'est tout droit."
+			],
+			"difficulty": 8
+		}
 	}
 }

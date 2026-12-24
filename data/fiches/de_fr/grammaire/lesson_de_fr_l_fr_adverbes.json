@@ -5,29 +5,252 @@
 		"de": "Adverbien",
 		"fr": "Les adverbes"
 	},
-	"langs": ["de", "fr"],
+	"langs": [
+		"de",
+		"fr"
+	],
 	"lesson": "l_fr_adverbes",
 	"curriculum": "de_fr",
 	"elements": {
-		"l_fr_adverbes_01": {"importance": {"default": 0.5}, "de": ["langsam"], "fr": ["lentement"]},
-		"l_fr_adverbes_02": {"importance": {"default": 0.5}, "de": ["glücklicherweise"], "fr": ["heureusement"]},
-		"l_fr_adverbes_03": {"importance": {"default": 0.5}, "de": ["leicht / einfach"], "fr": ["facilement"]},
-		"l_fr_adverbes_04": {"importance": {"default": 0.5}, "de": ["wirklich"], "fr": ["vraiment"]},
-		"l_fr_adverbes_05": {"importance": {"default": 0.5}, "de": ["kürzlich"], "fr": ["récemment"]},
-		"l_fr_adverbes_06": {"importance": {"default": 0.5}, "de": ["viel"], "fr": ["beaucoup"]},
-		"l_fr_adverbes_07": {"importance": {"default": 0.5}, "de": ["wenig"], "fr": ["peu"]},
-		"l_fr_adverbes_08": {"importance": {"default": 0.5}, "de": ["sehr"], "fr": ["très"]},
-		"l_fr_adverbes_09": {"importance": {"default": 0.5}, "de": ["zu"], "fr": ["trop"]},
-		"l_fr_adverbes_10": {"importance": {"default": 0.5}, "de": ["oft"], "fr": ["souvent"]},
-		"l_fr_adverbes_11": {"importance": {"default": 0.5}, "de": ["immer"], "fr": ["toujours"]},
-		"l_fr_adverbes_12": {"importance": {"default": 0.5}, "de": ["nie"], "fr": ["jamais"]},
-		"l_fr_adverbes_13": {"importance": {"default": 0.5}, "de": ["schon"], "fr": ["déjà"]},
-		"l_fr_adverbes_14": {"importance": {"default": 0.5}, "de": ["noch"], "fr": ["encore"]},
-		"l_fr_adverbes_15": {"importance": {"default": 0.5}, "de": ["hier"], "fr": ["ici"]},
-		"l_fr_adverbes_16": {"importance": {"default": 0.5}, "de": ["dort"], "fr": ["là"]},
-		"l_fr_adverbes_17": {"importance": {"default": 0.5}, "de": ["gut"], "fr": ["bien"]},
-		"l_fr_adverbes_18": {"importance": {"default": 0.5}, "de": ["schlecht"], "fr": ["mal"]},
-		"l_fr_adverbes_19": {"importance": {"default": 0.5}, "de": ["Er spricht langsam."], "fr": ["Il parle lentement."]},
-		"l_fr_adverbes_20": {"importance": {"default": 0.5}, "de": ["Sie hat viel gearbeitet."], "fr": ["Elle a beaucoup travaillé."]}
+		"l_fr_adverbes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"langsam"
+			],
+			"fr": [
+				"lentement"
+			],
+			"difficulty": 4
+		},
+		"l_fr_adverbes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"glücklicherweise"
+			],
+			"fr": [
+				"heureusement"
+			],
+			"difficulty": 10
+		},
+		"l_fr_adverbes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"leicht / einfach"
+			],
+			"fr": [
+				"facilement"
+			],
+			"difficulty": 5
+		},
+		"l_fr_adverbes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wirklich"
+			],
+			"fr": [
+				"vraiment"
+			],
+			"difficulty": 5
+		},
+		"l_fr_adverbes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"kürzlich"
+			],
+			"fr": [
+				"récemment"
+			],
+			"difficulty": 6
+		},
+		"l_fr_adverbes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"viel"
+			],
+			"fr": [
+				"beaucoup"
+			],
+			"difficulty": 4
+		},
+		"l_fr_adverbes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wenig"
+			],
+			"fr": [
+				"peu"
+			],
+			"difficulty": 4
+		},
+		"l_fr_adverbes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sehr"
+			],
+			"fr": [
+				"très"
+			],
+			"difficulty": 3
+		},
+		"l_fr_adverbes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"zu"
+			],
+			"fr": [
+				"trop"
+			],
+			"difficulty": 4
+		},
+		"l_fr_adverbes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"oft"
+			],
+			"fr": [
+				"souvent"
+			],
+			"difficulty": 4
+		},
+		"l_fr_adverbes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"immer"
+			],
+			"fr": [
+				"toujours"
+			],
+			"difficulty": 4
+		},
+		"l_fr_adverbes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"nie"
+			],
+			"fr": [
+				"jamais"
+			],
+			"difficulty": 4
+		},
+		"l_fr_adverbes_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"schon"
+			],
+			"fr": [
+				"déjà"
+			],
+			"difficulty": 4
+		},
+		"l_fr_adverbes_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"noch"
+			],
+			"fr": [
+				"encore"
+			],
+			"difficulty": 4
+		},
+		"l_fr_adverbes_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"hier"
+			],
+			"fr": [
+				"ici"
+			],
+			"difficulty": 3
+		},
+		"l_fr_adverbes_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"dort"
+			],
+			"fr": [
+				"là"
+			],
+			"difficulty": 4
+		},
+		"l_fr_adverbes_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"gut"
+			],
+			"fr": [
+				"bien"
+			],
+			"difficulty": 4
+		},
+		"l_fr_adverbes_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"schlecht"
+			],
+			"fr": [
+				"mal"
+			],
+			"difficulty": 3
+		},
+		"l_fr_adverbes_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Er spricht langsam."
+			],
+			"fr": [
+				"Il parle lentement."
+			],
+			"difficulty": 8
+		},
+		"l_fr_adverbes_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Sie hat viel gearbeitet."
+			],
+			"fr": [
+				"Elle a beaucoup travaillé."
+			],
+			"difficulty": 9
+		}
 	}
 }

@@ -5,25 +5,204 @@
 		"de": "Einkaufen und Preise",
 		"fr": "Faire des achats et les prix"
 	},
-	"langs": ["de", "fr"],
+	"langs": [
+		"de",
+		"fr"
+	],
 	"lesson": "l_fr_achats",
 	"curriculum": "de_fr",
 	"elements": {
-		"l_fr_achats_01": {"importance": {"default": 0.5}, "de": ["einkaufen"], "fr": ["faire des achats"]},
-		"l_fr_achats_02": {"importance": {"default": 0.5}, "de": ["Geschäft"], "fr": ["un magasin"]},
-		"l_fr_achats_03": {"importance": {"default": 0.5}, "de": ["Markt"], "fr": ["un marché"]},
-		"l_fr_achats_04": {"importance": {"default": 0.5}, "de": ["Bäckerei"], "fr": ["une boulangerie"]},
-		"l_fr_achats_05": {"importance": {"default": 0.5}, "de": ["Apotheke"], "fr": ["une pharmacie"]},
-		"l_fr_achats_06": {"importance": {"default": 0.5}, "de": ["Brot"], "fr": ["le pain"]},
-		"l_fr_achats_07": {"importance": {"default": 0.5}, "de": ["Käse"], "fr": ["le fromage"]},
-		"l_fr_achats_08": {"importance": {"default": 0.5}, "de": ["Gemüse"], "fr": ["les légumes"]},
-		"l_fr_achats_09": {"importance": {"default": 0.5}, "de": ["Obst"], "fr": ["les fruits"]},
-		"l_fr_achats_10": {"importance": {"default": 0.5}, "de": ["Wie viel kostet das?"], "fr": ["Combien ça coûte ?"]},
-		"l_fr_achats_11": {"importance": {"default": 0.5}, "de": ["Das kostet zehn Euro."], "fr": ["Ça coûte dix euros."]},
-		"l_fr_achats_12": {"importance": {"default": 0.5}, "de": ["Das ist zu teuer."], "fr": ["C'est trop cher."]},
-		"l_fr_achats_13": {"importance": {"default": 0.5}, "de": ["Ich hätte gern ein Brot, bitte."], "fr": ["Je voudrais un pain, s'il vous plaît."]},
-		"l_fr_achats_14": {"importance": {"default": 0.5}, "de": ["Ich suche eine Bäckerei."], "fr": ["Je cherche une boulangerie."]},
-		"l_fr_achats_15": {"importance": {"default": 0.5}, "de": ["Haben Sie Äpfel?"], "fr": ["Avez-vous des pommes ?"]},
-		"l_fr_achats_16": {"importance": {"default": 0.5}, "de": ["Ich nehme das."], "fr": ["Je prends ceci."]}
+		"l_fr_achats_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"einkaufen"
+			],
+			"fr": [
+				"faire des achats"
+			],
+			"difficulty": 7
+		},
+		"l_fr_achats_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Geschäft"
+			],
+			"fr": [
+				"un magasin"
+			],
+			"difficulty": 5
+		},
+		"l_fr_achats_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Markt"
+			],
+			"fr": [
+				"un marché"
+			],
+			"difficulty": 4
+		},
+		"l_fr_achats_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Bäckerei"
+			],
+			"fr": [
+				"une boulangerie"
+			],
+			"difficulty": 6
+		},
+		"l_fr_achats_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Apotheke"
+			],
+			"fr": [
+				"une pharmacie"
+			],
+			"difficulty": 6
+		},
+		"l_fr_achats_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Brot"
+			],
+			"fr": [
+				"le pain"
+			],
+			"difficulty": 4
+		},
+		"l_fr_achats_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Käse"
+			],
+			"fr": [
+				"le fromage"
+			],
+			"difficulty": 6
+		},
+		"l_fr_achats_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Gemüse"
+			],
+			"fr": [
+				"les légumes"
+			],
+			"difficulty": 6
+		},
+		"l_fr_achats_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Obst"
+			],
+			"fr": [
+				"les fruits"
+			],
+			"difficulty": 7
+		},
+		"l_fr_achats_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wie viel kostet das?"
+			],
+			"fr": [
+				"Combien ça coûte ?"
+			],
+			"difficulty": 9
+		},
+		"l_fr_achats_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Das kostet zehn Euro."
+			],
+			"fr": [
+				"Ça coûte dix euros."
+			],
+			"difficulty": 10
+		},
+		"l_fr_achats_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Das ist zu teuer."
+			],
+			"fr": [
+				"C'est trop cher."
+			],
+			"difficulty": 8
+		},
+		"l_fr_achats_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich hätte gern ein Brot, bitte."
+			],
+			"fr": [
+				"Je voudrais un pain, s'il vous plaît."
+			],
+			"difficulty": 11
+		},
+		"l_fr_achats_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich suche eine Bäckerei."
+			],
+			"fr": [
+				"Je cherche une boulangerie."
+			],
+			"difficulty": 10
+		},
+		"l_fr_achats_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Haben Sie Äpfel?"
+			],
+			"fr": [
+				"Avez-vous des pommes ?"
+			],
+			"difficulty": 9
+		},
+		"l_fr_achats_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich nehme das."
+			],
+			"fr": [
+				"Je prends ceci."
+			],
+			"difficulty": 8
+		}
 	}
 }

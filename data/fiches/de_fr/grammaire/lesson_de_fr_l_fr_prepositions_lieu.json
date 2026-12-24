@@ -5,26 +5,216 @@
 		"de": "Präpositionen und Artikelverschmelzungen",
 		"fr": "Prépositions et contractions"
 	},
-	"langs": ["de", "fr"],
+	"langs": [
+		"de",
+		"fr"
+	],
 	"lesson": "l_fr_prepositions_lieu",
 	"curriculum": "de_fr",
 	"elements": {
-		"l_fr_prepositions_lieu_01": {"importance": {"default": 0.5}, "de": ["in"], "fr": ["dans"]},
-		"l_fr_prepositions_lieu_02": {"importance": {"default": 0.5}, "de": ["auf"], "fr": ["sur"]},
-		"l_fr_prepositions_lieu_03": {"importance": {"default": 0.5}, "de": ["unter"], "fr": ["sous"]},
-		"l_fr_prepositions_lieu_04": {"importance": {"default": 0.5}, "de": ["vor"], "fr": ["devant"]},
-		"l_fr_prepositions_lieu_05": {"importance": {"default": 0.5}, "de": ["hinter"], "fr": ["derrière"]},
-		"l_fr_prepositions_lieu_06": {"importance": {"default": 0.5}, "de": ["zwischen"], "fr": ["entre"]},
-		"l_fr_prepositions_lieu_07": {"importance": {"default": 0.5}, "de": ["bei"], "fr": ["chez"]},
-		"l_fr_prepositions_lieu_08": {"importance": {"default": 0.5}, "de": ["neben"], "fr": ["à côté de"]},
-		"l_fr_prepositions_lieu_09": {"importance": {"default": 0.5}, "de": ["gegenüber"], "fr": ["en face de"]},
-		"l_fr_prepositions_lieu_10": {"importance": {"default": 0.5}, "de": ["nahe bei"], "fr": ["près de"]},
-		"l_fr_prepositions_lieu_11": {"importance": {"default": 0.5}, "de": ["weit von"], "fr": ["loin de"]},
-		"l_fr_prepositions_lieu_12": {"importance": {"default": 0.5}, "de": ["zum Markt"], "fr": ["au marché"]},
-		"l_fr_prepositions_lieu_13": {"importance": {"default": 0.5}, "de": ["vom Büro"], "fr": ["du bureau"]},
-		"l_fr_prepositions_lieu_14": {"importance": {"default": 0.5}, "de": ["mit den Kindern"], "fr": ["aux enfants"]},
-		"l_fr_prepositions_lieu_15": {"importance": {"default": 0.5}, "de": ["aus dem Urlaub"], "fr": ["des vacances"]},
-		"l_fr_prepositions_lieu_16": {"importance": {"default": 0.5}, "de": ["Das Buch ist auf dem Tisch."], "fr": ["Le livre est sur la table."]},
-		"l_fr_prepositions_lieu_17": {"importance": {"default": 0.5}, "de": ["Die Katze ist unter dem Stuhl."], "fr": ["Le chat est sous la chaise."]}
+		"l_fr_prepositions_lieu_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"in"
+			],
+			"fr": [
+				"dans"
+			],
+			"difficulty": 3
+		},
+		"l_fr_prepositions_lieu_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"auf"
+			],
+			"fr": [
+				"sur"
+			],
+			"difficulty": 4
+		},
+		"l_fr_prepositions_lieu_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"unter"
+			],
+			"fr": [
+				"sous"
+			],
+			"difficulty": 4
+		},
+		"l_fr_prepositions_lieu_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"vor"
+			],
+			"fr": [
+				"devant"
+			],
+			"difficulty": 4
+		},
+		"l_fr_prepositions_lieu_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"hinter"
+			],
+			"fr": [
+				"derrière"
+			],
+			"difficulty": 4
+		},
+		"l_fr_prepositions_lieu_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"zwischen"
+			],
+			"fr": [
+				"entre"
+			],
+			"difficulty": 4
+		},
+		"l_fr_prepositions_lieu_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"bei"
+			],
+			"fr": [
+				"chez"
+			],
+			"difficulty": 4
+		},
+		"l_fr_prepositions_lieu_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"neben"
+			],
+			"fr": [
+				"à côté de"
+			],
+			"difficulty": 5
+		},
+		"l_fr_prepositions_lieu_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"gegenüber"
+			],
+			"fr": [
+				"en face de"
+			],
+			"difficulty": 8
+		},
+		"l_fr_prepositions_lieu_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"nahe bei"
+			],
+			"fr": [
+				"près de"
+			],
+			"difficulty": 6
+		},
+		"l_fr_prepositions_lieu_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"weit von"
+			],
+			"fr": [
+				"loin de"
+			],
+			"difficulty": 6
+		},
+		"l_fr_prepositions_lieu_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"zum Markt"
+			],
+			"fr": [
+				"au marché"
+			],
+			"difficulty": 7
+		},
+		"l_fr_prepositions_lieu_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"vom Büro"
+			],
+			"fr": [
+				"du bureau"
+			],
+			"difficulty": 7
+		},
+		"l_fr_prepositions_lieu_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"mit den Kindern"
+			],
+			"fr": [
+				"aux enfants"
+			],
+			"difficulty": 8
+		},
+		"l_fr_prepositions_lieu_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"aus dem Urlaub"
+			],
+			"fr": [
+				"des vacances"
+			],
+			"difficulty": 7
+		},
+		"l_fr_prepositions_lieu_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Das Buch ist auf dem Tisch."
+			],
+			"fr": [
+				"Le livre est sur la table."
+			],
+			"difficulty": 9
+		},
+		"l_fr_prepositions_lieu_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Die Katze ist unter dem Stuhl."
+			],
+			"fr": [
+				"Le chat est sous la chaise."
+			],
+			"difficulty": 9
+		}
 	}
 }
