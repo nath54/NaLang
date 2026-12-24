@@ -21,7 +21,8 @@
 			],
 			"fr": [
 				"Je ne parle pas."
-			]
+			],
+			"difficulty": 7
 		},
 		"neg_comprends": {
 			"importance": {
@@ -32,7 +33,8 @@
 			],
 			"fr": [
 				"Tu ne comprends pas."
-			]
+			],
+			"difficulty": 8
 		},
 		"neg_travaille": {
 			"importance": {
@@ -43,7 +45,8 @@
 			],
 			"fr": [
 				"Il ne travaille pas."
-			]
+			],
+			"difficulty": 8
 		},
 		"word_jamais": {
 			"importance": {
@@ -54,7 +57,8 @@
 			],
 			"fr": [
 				"ne ... jamais"
-			]
+			],
+			"difficulty": 6
 		},
 		"word_plus": {
 			"importance": {
@@ -65,7 +69,8 @@
 			],
 			"fr": [
 				"ne ... plus"
-			]
+			],
+			"difficulty": 6
 		},
 		"word_rien": {
 			"importance": {
@@ -76,7 +81,8 @@
 			],
 			"fr": [
 				"ne ... rien"
-			]
+			],
+			"difficulty": 6
 		},
 		"word_personne": {
 			"importance": {
@@ -87,7 +93,8 @@
 			],
 			"fr": [
 				"ne ... personne"
-			]
+			],
+			"difficulty": 7
 		},
 		"word_aucun": {
 			"importance": {
@@ -98,7 +105,8 @@
 			],
 			"fr": [
 				"ne ... aucun(e)"
-			]
+			],
+			"difficulty": 8
 		},
 		"ex_viande": {
 			"importance": {
@@ -109,7 +117,8 @@
 			],
 			"fr": [
 				"Je ne mange jamais de viande."
-			]
+			],
+			"difficulty": 10
 		},
 		"ex_plus_ici": {
 			"importance": {
@@ -120,7 +129,8 @@
 			],
 			"fr": [
 				"Elle ne travaille plus ici."
-			]
+			],
+			"difficulty": 10
 		},
 		"ex_rien": {
 			"importance": {
@@ -131,7 +141,8 @@
 			],
 			"fr": [
 				"Je ne vois rien."
-			]
+			],
+			"difficulty": 9
 		},
 		"ex_personne": {
 			"importance": {
@@ -142,7 +153,8 @@
 			],
 			"fr": [
 				"Il n'y a personne."
-			]
+			],
+			"difficulty": 9
 		},
 		"inf_partir": {
 			"importance": {
@@ -153,7 +165,8 @@
 			],
 			"fr": [
 				"Je préfère ne pas partir."
-			]
+			],
+			"difficulty": 10
 		},
 		"inf_fumer": {
 			"importance": {
@@ -164,7 +177,8 @@
 			],
 			"fr": [
 				"Il essaie de ne pas fumer."
-			]
+			],
+			"difficulty": 11
 		},
 		"q_int": {
 			"importance": {
@@ -175,7 +189,8 @@
 			],
 			"fr": [
 				"Tu parles français ?"
-			]
+			],
+			"difficulty": 8
 		},
 		"q_est_ce_que": {
 			"importance": {
@@ -186,7 +201,8 @@
 			],
 			"fr": [
 				"Est-ce que tu parles français ?"
-			]
+			],
+			"difficulty": 9
 		},
 		"q_inversion": {
 			"importance": {
@@ -197,7 +213,8 @@
 			],
 			"fr": [
 				"Parles-tu français ?"
-			]
+			],
+			"difficulty": 9
 		},
 		"qw_qui": {
 			"importance": {
@@ -208,7 +225,8 @@
 			],
 			"fr": [
 				"qui"
-			]
+			],
+			"difficulty": 4
 		},
 		"qw_que": {
 			"importance": {
@@ -219,7 +237,8 @@
 			],
 			"fr": [
 				"que / quoi"
-			]
+			],
+			"difficulty": 4
 		},
 		"qw_ou": {
 			"importance": {
@@ -230,7 +249,8 @@
 			],
 			"fr": [
 				"où"
-			]
+			],
+			"difficulty": 4
 		},
 		"qw_quand": {
 			"importance": {
@@ -241,7 +261,8 @@
 			],
 			"fr": [
 				"quand"
-			]
+			],
+			"difficulty": 4
 		},
 		"qw_comment": {
 			"importance": {
@@ -252,7 +273,8 @@
 			],
 			"fr": [
 				"comment"
-			]
+			],
+			"difficulty": 5
 		},
 		"qw_pourquoi": {
 			"importance": {
@@ -263,7 +285,8 @@
 			],
 			"fr": [
 				"pourquoi"
-			]
+			],
+			"difficulty": 5
 		},
 		"qw_combien": {
 			"importance": {
@@ -274,7 +297,8 @@
 			],
 			"fr": [
 				"combien"
-			]
+			],
+			"difficulty": 5
 		},
 		"q_ou_habites": {
 			"importance": {
@@ -285,7 +309,8 @@
 			],
 			"fr": [
 				"Où habites-tu ?"
-			]
+			],
+			"difficulty": 8
 		},
 		"q_quand_arrives": {
 			"importance": {
@@ -296,7 +321,8 @@
 			],
 			"fr": [
 				"Quand est-ce que tu arrives ?"
-			]
+			],
+			"difficulty": 9
 		},
 		"q_pourquoi_francais": {
 			"importance": {
@@ -307,7 +333,8 @@
 			],
 			"fr": [
 				"Pourquoi apprends-tu le français ?"
-			]
+			],
+			"difficulty": 10
 		},
 		"q_combien_freres": {
 			"importance": {
@@ -318,7 +345,8 @@
 			],
 			"fr": [
 				"Combien de frères as-tu ?"
-			]
+			],
+			"difficulty": 10
 		},
 		"wo_parle": {
 			"importance": {
@@ -329,7 +357,8 @@
 			],
 			"fr": [
 				"Je parle français."
-			]
+			],
+			"difficulty": 7
 		},
 		"wo_regarde": {
 			"importance": {
@@ -340,7 +369,8 @@
 			],
 			"fr": [
 				"Elle regarde la télévision."
-			]
+			],
+			"difficulty": 8
 		},
 		"wo_musique": {
 			"importance": {
@@ -351,7 +381,8 @@
 			],
 			"fr": [
 				"Nous aimons la musique."
-			]
+			],
+			"difficulty": 8
 		},
 		"pron_le": {
 			"importance": {
@@ -362,7 +393,8 @@
 			],
 			"fr": [
 				"Je le vois."
-			]
+			],
+			"difficulty": 8
 		},
 		"pron_la": {
 			"importance": {
@@ -373,7 +405,8 @@
 			],
 			"fr": [
 				"Je la vois."
-			]
+			],
+			"difficulty": 8
 		},
 		"pron_les": {
 			"importance": {
@@ -384,7 +417,8 @@
 			],
 			"fr": [
 				"Je les vois."
-			]
+			],
+			"difficulty": 8
 		},
 		"neg_pron_le": {
 			"importance": {
@@ -395,7 +429,8 @@
 			],
 			"fr": [
 				"Je ne le vois pas."
-			]
+			],
+			"difficulty": 9
 		},
 		"neg_pron_la": {
 			"importance": {
@@ -406,7 +441,8 @@
 			],
 			"fr": [
 				"Elle ne la voit pas."
-			]
+			],
+			"difficulty": 10
 		},
 		"adv_souvent": {
 			"importance": {
@@ -417,7 +453,8 @@
 			],
 			"fr": [
 				"Je travaille souvent ici."
-			]
+			],
+			"difficulty": 9
 		},
 		"adv_toujours": {
 			"importance": {
@@ -428,7 +465,8 @@
 			],
 			"fr": [
 				"Il arrive toujours en retard."
-			]
+			],
+			"difficulty": 10
 		},
 		"adv_deja": {
 			"importance": {
@@ -439,7 +477,8 @@
 			],
 			"fr": [
 				"Nous mangeons déjà."
-			]
+			],
+			"difficulty": 9
 		}
 	}
 }

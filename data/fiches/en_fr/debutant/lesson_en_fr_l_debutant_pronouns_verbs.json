@@ -21,7 +21,8 @@
 			],
 			"fr": [
 				"je"
-			]
+			],
+			"difficulty": 3
 		},
 		"pr_tu": {
 			"importance": {
@@ -32,7 +33,8 @@
 			],
 			"fr": [
 				"tu"
-			]
+			],
+			"difficulty": 3
 		},
 		"pr_il": {
 			"importance": {
@@ -43,7 +45,8 @@
 			],
 			"fr": [
 				"il"
-			]
+			],
+			"difficulty": 3
 		},
 		"pr_elle": {
 			"importance": {
@@ -54,7 +57,8 @@
 			],
 			"fr": [
 				"elle"
-			]
+			],
+			"difficulty": 3
 		},
 		"pr_on": {
 			"importance": {
@@ -65,7 +69,8 @@
 			],
 			"fr": [
 				"on"
-			]
+			],
+			"difficulty": 5
 		},
 		"pr_nous": {
 			"importance": {
@@ -76,7 +81,8 @@
 			],
 			"fr": [
 				"nous"
-			]
+			],
+			"difficulty": 3
 		},
 		"pr_vous": {
 			"importance": {
@@ -87,7 +93,8 @@
 			],
 			"fr": [
 				"vous"
-			]
+			],
+			"difficulty": 4
 		},
 		"pr_ils": {
 			"importance": {
@@ -98,7 +105,8 @@
 			],
 			"fr": [
 				"ils"
-			]
+			],
+			"difficulty": 3
 		},
 		"pr_elles": {
 			"importance": {
@@ -109,7 +117,8 @@
 			],
 			"fr": [
 				"elles"
-			]
+			],
+			"difficulty": 3
 		},
 		"v_etre": {
 			"importance": {
@@ -120,7 +129,8 @@
 			],
 			"fr": [
 				"être"
-			]
+			],
+			"difficulty": 4
 		},
 		"v_avoir": {
 			"importance": {
@@ -131,7 +141,8 @@
 			],
 			"fr": [
 				"avoir"
-			]
+			],
+			"difficulty": 4
 		},
 		"v_aller": {
 			"importance": {
@@ -142,7 +153,8 @@
 			],
 			"fr": [
 				"aller"
-			]
+			],
+			"difficulty": 4
 		},
 		"v_faire": {
 			"importance": {
@@ -153,7 +165,8 @@
 			],
 			"fr": [
 				"faire"
-			]
+			],
+			"difficulty": 4
 		},
 		"etre_je": {
 			"importance": {
@@ -164,7 +177,8 @@
 			],
 			"fr": [
 				"suis"
-			]
+			],
+			"difficulty": 4
 		},
 		"etre_tu": {
 			"importance": {
@@ -175,7 +189,8 @@
 			],
 			"fr": [
 				"es"
-			]
+			],
+			"difficulty": 4
 		},
 		"etre_il": {
 			"importance": {
@@ -186,7 +201,8 @@
 			],
 			"fr": [
 				"est"
-			]
+			],
+			"difficulty": 4
 		},
 		"etre_nous": {
 			"importance": {
@@ -197,7 +213,8 @@
 			],
 			"fr": [
 				"sommes"
-			]
+			],
+			"difficulty": 4
 		},
 		"etre_vous": {
 			"importance": {
@@ -208,7 +225,8 @@
 			],
 			"fr": [
 				"êtes"
-			]
+			],
+			"difficulty": 5
 		},
 		"etre_ils": {
 			"importance": {
@@ -219,7 +237,8 @@
 			],
 			"fr": [
 				"sont"
-			]
+			],
+			"difficulty": 4
 		},
 		"avoir_je": {
 			"importance": {
@@ -230,7 +249,8 @@
 			],
 			"fr": [
 				"ai"
-			]
+			],
+			"difficulty": 4
 		},
 		"avoir_tu": {
 			"importance": {
@@ -241,7 +261,8 @@
 			],
 			"fr": [
 				"as"
-			]
+			],
+			"difficulty": 4
 		},
 		"avoir_il": {
 			"importance": {
@@ -252,7 +273,8 @@
 			],
 			"fr": [
 				"a"
-			]
+			],
+			"difficulty": 4
 		},
 		"avoir_nous": {
 			"importance": {
@@ -263,7 +285,8 @@
 			],
 			"fr": [
 				"avons"
-			]
+			],
+			"difficulty": 4
 		},
 		"avoir_vous": {
 			"importance": {
@@ -274,7 +297,8 @@
 			],
 			"fr": [
 				"avez"
-			]
+			],
+			"difficulty": 5
 		},
 		"avoir_ils": {
 			"importance": {
@@ -285,7 +309,8 @@
 			],
 			"fr": [
 				"ont"
-			]
+			],
+			"difficulty": 4
 		},
 		"aller_je": {
 			"importance": {
@@ -296,7 +321,8 @@
 			],
 			"fr": [
 				"vais"
-			]
+			],
+			"difficulty": 4
 		},
 		"aller_tu": {
 			"importance": {
@@ -307,7 +333,8 @@
 			],
 			"fr": [
 				"vas"
-			]
+			],
+			"difficulty": 4
 		},
 		"aller_il": {
 			"importance": {
@@ -318,7 +345,8 @@
 			],
 			"fr": [
 				"va"
-			]
+			],
+			"difficulty": 4
 		},
 		"aller_nous": {
 			"importance": {
@@ -329,7 +357,8 @@
 			],
 			"fr": [
 				"allons"
-			]
+			],
+			"difficulty": 5
 		},
 		"aller_vous": {
 			"importance": {
@@ -340,7 +369,8 @@
 			],
 			"fr": [
 				"allez"
-			]
+			],
+			"difficulty": 5
 		},
 		"aller_ils": {
 			"importance": {
@@ -351,7 +381,8 @@
 			],
 			"fr": [
 				"vont"
-			]
+			],
+			"difficulty": 4
 		},
 		"faire_je": {
 			"importance": {
@@ -362,7 +393,8 @@
 			],
 			"fr": [
 				"fais"
-			]
+			],
+			"difficulty": 5
 		},
 		"faire_tu": {
 			"importance": {
@@ -373,7 +405,8 @@
 			],
 			"fr": [
 				"fais"
-			]
+			],
+			"difficulty": 5
 		},
 		"faire_il": {
 			"importance": {
@@ -384,7 +417,8 @@
 			],
 			"fr": [
 				"fait"
-			]
+			],
+			"difficulty": 5
 		},
 		"faire_nous": {
 			"importance": {
@@ -395,7 +429,8 @@
 			],
 			"fr": [
 				"faisons"
-			]
+			],
+			"difficulty": 6
 		},
 		"faire_vous": {
 			"importance": {
@@ -406,7 +441,8 @@
 			],
 			"fr": [
 				"faites"
-			]
+			],
+			"difficulty": 6
 		},
 		"faire_ils": {
 			"importance": {
@@ -417,7 +453,8 @@
 			],
 			"fr": [
 				"font"
-			]
+			],
+			"difficulty": 5
 		},
 		"parler_je": {
 			"importance": {
@@ -428,7 +465,8 @@
 			],
 			"fr": [
 				"parle"
-			]
+			],
+			"difficulty": 5
 		},
 		"parler_tu": {
 			"importance": {
@@ -439,7 +477,8 @@
 			],
 			"fr": [
 				"parles"
-			]
+			],
+			"difficulty": 5
 		},
 		"parler_il": {
 			"importance": {
@@ -450,7 +489,8 @@
 			],
 			"fr": [
 				"parle"
-			]
+			],
+			"difficulty": 5
 		},
 		"parler_nous": {
 			"importance": {
@@ -461,7 +501,8 @@
 			],
 			"fr": [
 				"parlons"
-			]
+			],
+			"difficulty": 6
 		},
 		"parler_vous": {
 			"importance": {
@@ -472,7 +513,8 @@
 			],
 			"fr": [
 				"parlez"
-			]
+			],
+			"difficulty": 6
 		},
 		"parler_ils": {
 			"importance": {
@@ -483,7 +525,8 @@
 			],
 			"fr": [
 				"parlent"
-			]
+			],
+			"difficulty": 6
 		},
 		"v_habiter": {
 			"importance": {
@@ -494,7 +537,8 @@
 			],
 			"fr": [
 				"habiter"
-			]
+			],
+			"difficulty": 4
 		},
 		"v_aimer": {
 			"importance": {
@@ -505,7 +549,8 @@
 			],
 			"fr": [
 				"aimer"
-			]
+			],
+			"difficulty": 4
 		},
 		"v_travailler": {
 			"importance": {
@@ -516,7 +561,8 @@
 			],
 			"fr": [
 				"travailler"
-			]
+			],
+			"difficulty": 5
 		},
 		"v_etudier": {
 			"importance": {
@@ -527,7 +573,8 @@
 			],
 			"fr": [
 				"étudier"
-			]
+			],
+			"difficulty": 5
 		}
 	}
 }
