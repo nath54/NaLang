@@ -22,7 +22,7 @@
 			"fr": [
 				"j'aurai fini"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"avoir_tu": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"tu auras fini"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"avoir_il": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"il / elle aura fini"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"avoir_nous": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"nous aurons fini"
 			],
-			"difficulty": 12
+			"difficulty": 42
 		},
 		"avoir_vous": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"vous aurez fini"
 			],
-			"difficulty": 13
+			"difficulty": 42
 		},
 		"avoir_ils": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"ils / elles auront fini"
 			],
-			"difficulty": 12
+			"difficulty": 42
 		},
 		"etre_je": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"je serai parti(e)"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"etre_tu": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"tu seras parti(e)"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"etre_il": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"il / elle sera parti(e)"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"etre_nous": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"nous serons parti(e)s"
 			],
-			"difficulty": 13
+			"difficulty": 42
 		},
 		"etre_vous": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"vous serez parti(e)(s)"
 			],
-			"difficulty": 13
+			"difficulty": 42
 		},
 		"etre_ils": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"ils / elles seront parti(e)s"
 			],
-			"difficulty": 12
+			"difficulty": 42
 		},
 		"use_mange": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"Quand tu arriveras, j'aurai déjà mangé."
 			],
-			"difficulty": 15
+			"difficulty": 50
 		},
 		"use_partie": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"Elle sera partie quand tu appelleras."
 			],
-			"difficulty": 15
+			"difficulty": 50
 		},
 		"use_huit": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"Nous aurons terminé avant huit heures."
 			],
-			"difficulty": 14
+			"difficulty": 50
 		},
 		"sup_cles": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"Il aura oublié ses clés."
 			],
-			"difficulty": 12
+			"difficulty": 46
 		},
 		"sup_train": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"Elle aura manqué le train."
 			],
-			"difficulty": 12
+			"difficulty": 44
 		},
 		"contrast_simple": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"Je lirai le livre demain."
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"contrast_anterieur": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"J'aurai lu le livre avant demain."
 			],
-			"difficulty": 13
+			"difficulty": 46
 		},
 		"time_avant": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"avant"
 			],
-			"difficulty": 4
+			"difficulty": 22
 		},
 		"time_apres": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"après"
 			],
-			"difficulty": 4
+			"difficulty": 20
 		},
 		"time_ici_la": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"d'ici là"
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"time_deja": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"déjà"
 			],
-			"difficulty": 5
+			"difficulty": 20
 		},
 		"time_quand": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"quand"
 			],
-			"difficulty": 4
+			"difficulty": 26
 		},
 		"ex_ici_la": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"D'ici là, il aura fini."
 			],
-			"difficulty": 12
+			"difficulty": 46
 		},
 		"ex_apres_mange": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Après qu'elle aura mangé, nous partirons."
 			],
-			"difficulty": 15
+			"difficulty": 48
 		}
 	}
 }

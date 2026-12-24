@@ -22,7 +22,7 @@
 			"fr": [
 				"J'habite ici depuis cinq ans."
 			],
-			"difficulty": 10
+			"difficulty": 44
 		},
 		"depuis_lundi": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"Elle travaille ici depuis lundi."
 			],
-			"difficulty": 10
+			"difficulty": 46
 		},
 		"depuis_heure": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"Nous attendons depuis une heure."
 			],
-			"difficulty": 10
+			"difficulty": 44
 		},
 		"pendant_deux": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"J'ai travaillé pendant deux heures."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"pendant_nuit": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"Il a plu pendant la nuit."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"pendant_vacances": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"Pendant les vacances, nous avons voyagé."
 			],
-			"difficulty": 11
+			"difficulty": 34
 		},
 		"ilya_deux": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"Je suis arrivé il y a deux jours."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"ilya_longtemps": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"Il y a longtemps, j'habitais à Paris."
 			],
-			"difficulty": 11
+			"difficulty": 38
 		},
 		"dans_dix": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"Le film commence dans dix minutes."
 			],
-			"difficulty": 9
+			"difficulty": 38
 		},
 		"dans_semaine": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"Je pars dans une semaine."
 			],
-			"difficulty": 9
+			"difficulty": 38
 		},
 		"en_heure": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"J'ai fini en une heure."
 			],
-			"difficulty": 9
+			"difficulty": 38
 		},
 		"en_deuxans": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"Il apprend le français en deux ans."
 			],
-			"difficulty": 11
+			"difficulty": 40
 		},
 		"pour_semaine": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"Je pars pour une semaine."
 			],
-			"difficulty": 9
+			"difficulty": 38
 		},
 		"pour_deuxmois": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"Nous avons réservé pour deux mois."
 			],
-			"difficulty": 10
+			"difficulty": 38
 		},
 		"expr_de_a": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"de... à..."
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"expr_jusqua": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"jusqu'à"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"expr_avant": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"avant"
 			],
-			"difficulty": 4
+			"difficulty": 12
 		},
 		"expr_apres": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"après"
 			],
-			"difficulty": 4
+			"difficulty": 12
 		},
 		"expr_deja": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"déjà"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"expr_encore": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"encore"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"expr_pas_encore": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"pas encore"
 			],
-			"difficulty": 6
+			"difficulty": 22
 		},
 		"ex_neuf_cinq": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Je travaille de neuf heures à cinq heures."
 			],
-			"difficulty": 11
+			"difficulty": 38
 		},
 		"ex_demain": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Attends jusqu'à demain."
 			],
-			"difficulty": 8
+			"difficulty": 32
 		},
 		"ex_pas_arrive": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"Il n'est pas encore arrivé."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		}
 	}
 }

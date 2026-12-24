@@ -34,7 +34,7 @@
 			"fr": [
 				"Comment vas-tu ?"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"punct_said": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"Il a dit : « Je viens. »"
 			],
-			"difficulty": 9
+			"difficulty": 24
 		},
 		"punct_yesno": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"Oui ; non."
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"quote_hello": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"« Bonjour ! »"
 			],
-			"difficulty": 5
+			"difficulty": 4
 		},
 		"quote_said": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"Il a dit : « Je viens demain. »"
 			],
-			"difficulty": 10
+			"difficulty": 26
 		},
 		"apostrophe_today": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"aujourd'hui"
 			],
-			"difficulty": 5
+			"difficulty": 12
 		},
 		"apostrophe_school": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"l'école"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"apostrophe_like": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"j'aime"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"capital_student": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"Étudiant"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"capital_bientot": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"À bientôt"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"capital_cava": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"Ça va"
 			],
-			"difficulty": 5
+			"difficulty": 10
 		},
 		"formal_start_all": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"Madame, Monsieur,"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"formal_start_madam": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"Madame,"
 			],
-			"difficulty": 6
+			"difficulty": 26
 		},
 		"formal_start_sir": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"Monsieur,"
 			],
-			"difficulty": 6
+			"difficulty": 28
 		},
 		"formal_close_cordial": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"Cordialement,"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"formal_close_bien": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"Bien à vous,"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"formal_close_sincere": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
 			],
-			"difficulty": 16
+			"difficulty": 56
 		},
 		"email_ecris": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"Je vous écris pour..."
 			],
-			"difficulty": 10
+			"difficulty": 44
 		},
 		"email_merci": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"Merci pour votre réponse."
 			],
-			"difficulty": 9
+			"difficulty": 40
 		},
 		"email_attente": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"Dans l'attente de votre réponse,..."
 			],
-			"difficulty": 12
+			"difficulty": 46
 		},
 		"email_joint": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Veuillez trouver ci-joint..."
 			],
-			"difficulty": 12
+			"difficulty": 44
 		},
 		"informal_salut": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Salut,"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"informal_bientot": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"À bientôt,"
 			],
-			"difficulty": 5
+			"difficulty": 10
 		},
 		"informal_bisous": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"Bisous,"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"informal_ecris": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Je t'écris pour..."
 			],
-			"difficulty": 9
+			"difficulty": 44
 		},
 		"informal_reponds": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"Réponds-moi vite !"
 			],
-			"difficulty": 8
+			"difficulty": 32
 		}
 	}
 }

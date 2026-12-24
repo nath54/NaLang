@@ -22,7 +22,7 @@
 			"de": [
 				"nicht"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"kein_m_nom": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"kein Mann"
 			],
-			"difficulty": 12
+			"difficulty": 22
 		},
 		"keine_f_nom": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"keine Frau"
 			],
-			"difficulty": 11
+			"difficulty": 22
 		},
 		"kein_n_nom": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"kein Buch"
 			],
-			"difficulty": 12
+			"difficulty": 22
 		},
 		"keine_pl_nom": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"keine Bücher"
 			],
-			"difficulty": 12
+			"difficulty": 24
 		},
 		"keinen_m_acc": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"keinen Mann"
 			],
-			"difficulty": 17
+			"difficulty": 26
 		},
 		"keine_f_acc": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"keine Frau"
 			],
-			"difficulty": 11
+			"difficulty": 26
 		},
 		"kein_n_acc": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"kein Buch"
 			],
-			"difficulty": 12
+			"difficulty": 26
 		},
 		"keine_pl_acc": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"keine Bücher"
 			],
-			"difficulty": 12
+			"difficulty": 26
 		},
 		"ex_parle": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"Ich spreche nicht."
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"ex_heureux": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"Er ist nicht glücklich."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"ex_travaille": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"Sie arbeitet heute nicht."
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"ex_film": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"Der Film war nicht interessant."
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"ex_lis_pas": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"Nicht lies das Buch."
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"ex_lu_objet": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"Er hat nicht das Buch gelesen."
 			],
-			"difficulty": 14
+			"difficulty": 34
 		},
 		"ex_lu_verbe": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"Er hat das Buch nicht gelesen."
 			],
-			"difficulty": 13
+			"difficulty": 36
 		},
 		"ex_livre": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"Ich habe kein Buch."
 			],
-			"difficulty": 14
+			"difficulty": 30
 		},
 		"ex_temps": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"Du hast keine Zeit."
 			],
-			"difficulty": 13
+			"difficulty": 30
 		},
 		"ex_chien": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"Er hat keinen Hund."
 			],
-			"difficulty": 13
+			"difficulty": 32
 		},
 		"ex_amis": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"Sie hat keine Freunde."
 			],
-			"difficulty": 11
+			"difficulty": 32
 		},
 		"ex_fatigue": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"Ich bin nicht müde."
 			],
-			"difficulty": 8
+			"difficulty": 22
 		},
 		"ex_argent": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"Ich habe kein Geld."
 			],
-			"difficulty": 9
+			"difficulty": 30
 		},
 		"ex_ami": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"Ich habe keinen einzigen Freund."
 			],
-			"difficulty": 13
+			"difficulty": 34
 		},
 		"ex_menti": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"de": [
 				"Niemals hat er nicht gelogen."
 			],
-			"difficulty": 15
+			"difficulty": 44
 		}
 	}
 }

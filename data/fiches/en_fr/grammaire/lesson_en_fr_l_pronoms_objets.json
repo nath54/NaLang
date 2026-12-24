@@ -22,7 +22,7 @@
 			"fr": [
 				"me"
 			],
-			"difficulty": 4
+			"difficulty": 14
 		},
 		"do_te": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"te"
 			],
-			"difficulty": 4
+			"difficulty": 14
 		},
 		"do_le": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"le"
 			],
-			"difficulty": 4
+			"difficulty": 14
 		},
 		"do_la": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"la"
 			],
-			"difficulty": 4
+			"difficulty": 14
 		},
 		"do_nous": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"nous"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"do_vous": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"vous"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"do_les": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"les"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"see_it": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"Je le vois."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"see_her": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"Je la vois."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"see_them": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"Je les vois."
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"io_me": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"me"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"io_te": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"te"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"io_lui": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"lui"
 			],
-			"difficulty": 5
+			"difficulty": 22
 		},
 		"io_nous": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"nous"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"io_vous": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"vous"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"io_leur": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"leur"
 			],
-			"difficulty": 5
+			"difficulty": 22
 		},
 		"speak_her": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"Je lui parle."
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"speak_them": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"Je leur parle."
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"placement_see": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"Je le vois."
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"calls_me": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"Elle me téléphone."
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"answer_them": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"Nous leur répondons."
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"neg_see": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Je ne le vois pas."
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"two_give_me": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Il me le donne."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"two_show_us": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"Elle nous les montre."
 			],
-			"difficulty": 10
+			"difficulty": 36
 		},
 		"two_give_him": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"Je le lui donne."
 			],
-			"difficulty": 11
+			"difficulty": 34
 		},
 		"see_marie": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Je la vois."
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"speak_marie": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"Je lui parle."
 			],
-			"difficulty": 9
+			"difficulty": 28
 		}
 	}
 }

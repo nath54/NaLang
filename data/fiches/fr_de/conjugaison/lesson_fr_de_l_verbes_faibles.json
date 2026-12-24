@@ -22,7 +22,7 @@
 			"de": [
 				"machen"
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"v_spielen": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"spielen"
 			],
-			"difficulty": 5
+			"difficulty": 12
 		},
 		"v_lachen": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"lachen"
 			],
-			"difficulty": 5
+			"difficulty": 12
 		},
 		"v_lernen": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"lernen"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"v_kaufen": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"kaufen"
 			],
-			"difficulty": 5
+			"difficulty": 12
 		},
 		"v_wohnen": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"wohnen"
 			],
-			"difficulty": 6
+			"difficulty": 12
 		},
 		"v_fragen": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"fragen"
 			],
-			"difficulty": 5
+			"difficulty": 12
 		},
 		"v_antworten": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"antworten"
 			],
-			"difficulty": 6
+			"difficulty": 12
 		},
 		"pres_ich": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"ich mache"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"pres_du": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"du machst"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"pres_er": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"er / sie / es macht"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"pres_wir": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"wir machen"
 			],
-			"difficulty": 7
+			"difficulty": 32
 		},
 		"pres_ihr": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"ihr macht"
 			],
-			"difficulty": 8
+			"difficulty": 32
 		},
 		"pres_sie": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"sie / Sie machen"
 			],
-			"difficulty": 8
+			"difficulty": 32
 		},
 		"pret_ich": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"ich machte"
 			],
-			"difficulty": 7
+			"difficulty": 42
 		},
 		"pret_du": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"du machtest"
 			],
-			"difficulty": 8
+			"difficulty": 44
 		},
 		"pret_er": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"er / sie / es machte"
 			],
-			"difficulty": 7
+			"difficulty": 44
 		},
 		"pret_wir": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"wir machten"
 			],
-			"difficulty": 7
+			"difficulty": 46
 		},
 		"pret_ihr": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"ihr machtet"
 			],
-			"difficulty": 8
+			"difficulty": 48
 		},
 		"pret_sie": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"sie / Sie machten"
 			],
-			"difficulty": 8
+			"difficulty": 48
 		},
 		"pp_gemacht": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"gemacht"
 			],
-			"difficulty": 7
+			"difficulty": 30
 		},
 		"pp_gespielt": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"gespielt"
 			],
-			"difficulty": 6
+			"difficulty": 30
 		},
 		"pp_gelernt": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"gelernt"
 			],
-			"difficulty": 7
+			"difficulty": 30
 		},
 		"ex_devoirs": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"de": [
 				"Er macht seine Hausaufgaben jeden Tag."
 			],
-			"difficulty": 11
+			"difficulty": 36
 		},
 		"ex_fussball": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"de": [
 				"Wir haben gestern Fußball gespielt."
 			],
-			"difficulty": 11
+			"difficulty": 38
 		},
 		"ex_ecole": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"de": [
 				"Sie lernt Deutsch in der Schule."
 			],
-			"difficulty": 10
+			"difficulty": 36
 		},
 		"ex_berlin": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"de": [
 				"Er wohnt in Berlin."
 			],
-			"difficulty": 7
+			"difficulty": 30
 		}
 	}
 }

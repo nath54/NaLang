@@ -22,7 +22,7 @@
 			"fr": [
 				"je finis"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"finir_tu": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"tu finis"
 			],
-			"difficulty": 7
+			"difficulty": 18
 		},
 		"finir_il": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"il / elle / on finit"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"finir_nous": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"nous finissons"
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"finir_vous": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"vous finissez"
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"finir_ils": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"ils / elles finissent"
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"v_choisir": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"choisir"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"v_reussir": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"réussir"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"v_grandir": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"grandir"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"v_obeir": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"obéir"
 			],
-			"difficulty": 7
+			"difficulty": 18
 		},
 		"ex_finis": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"Je finis le travail."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"ex_choisissons": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"Nous choisissons un livre."
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"vendre_je": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"je vends"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"vendre_tu": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"tu vends"
 			],
-			"difficulty": 7
+			"difficulty": 18
 		},
 		"vendre_il": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"il / elle / on vend"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"vendre_nous": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"nous vendons"
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"vendre_vous": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"vous vendez"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"vendre_ils": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"ils / elles vendent"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"v_attendre": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"attendre"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"v_repondre": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"répondre"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"v_descendre": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"descendre"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"v_perdre": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"perdre"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"ex_vend": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Il vend des livres."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"ex_attendons": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"Nous attendons le bus."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"ex_finit_six": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"Elle finit à six heures."
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"ex_repondons": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Nous répondons à la question."
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"ex_choisissent": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"Ils choisissent le menu."
 			],
-			"difficulty": 10
+			"difficulty": 30
 		}
 	}
 }

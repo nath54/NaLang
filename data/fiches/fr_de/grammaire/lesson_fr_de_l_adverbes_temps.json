@@ -22,7 +22,7 @@
 			"de": [
 				"heute"
 			],
-			"difficulty": 3
+			"difficulty": 12
 		},
 		"gestern": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"gestern"
 			],
-			"difficulty": 3
+			"difficulty": 12
 		},
 		"morgen": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"morgen"
 			],
-			"difficulty": 3
+			"difficulty": 12
 		},
 		"jetzt": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"jetzt"
 			],
-			"difficulty": 3
+			"difficulty": 12
 		},
 		"bald": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"bald"
 			],
-			"difficulty": 4
+			"difficulty": 12
 		},
 		"frueher": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"früher"
 			],
-			"difficulty": 5
+			"difficulty": 12
 		},
 		"spaeter": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"später"
 			],
-			"difficulty": 5
+			"difficulty": 12
 		},
 		"immer": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"immer"
 			],
-			"difficulty": 4
+			"difficulty": 12
 		},
 		"nie": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"nie"
 			],
-			"difficulty": 4
+			"difficulty": 12
 		},
 		"manchmal": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"manchmal"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"oft": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"oft"
 			],
-			"difficulty": 4
+			"difficulty": 12
 		},
 		"selten": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"selten"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"zuerst": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"zuerst"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"dann": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"dann"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"endlich": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"endlich"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"vorher": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"Vorher"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"nachher": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"Nachher"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"waehrenddessen": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"Währenddessen"
 			],
-			"difficulty": 10
+			"difficulty": 20
 		},
 		"mittlerweile": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"Mittlerweile"
 			],
-			"difficulty": 10
+			"difficulty": 22
 		},
 		"seitdem": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"Seitdem"
 			],
-			"difficulty": 9
+			"difficulty": 24
 		},
 		"bis_dahin": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"Bis dahin"
 			],
-			"difficulty": 9
+			"difficulty": 24
 		},
 		"damals": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"Damals"
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"ex_cinema": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"Ich gehe heute ins Kino."
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"ex_travailler": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"de": [
 				"Morgen werde ich arbeiten."
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"ex_demain": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"de": [
 				"Ich werde morgen arbeiten."
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"ex_avant": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"de": [
 				"Ich habe vorher gegessen."
 			],
-			"difficulty": 8
+			"difficulty": 28
 		}
 	}
 }

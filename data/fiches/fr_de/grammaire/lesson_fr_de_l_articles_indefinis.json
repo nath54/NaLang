@@ -22,7 +22,7 @@
 			"de": [
 				"ein"
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"ind_m_acc": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"einen"
 			],
-			"difficulty": 11
+			"difficulty": 22
 		},
 		"ind_m_dat": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"einem"
 			],
-			"difficulty": 12
+			"difficulty": 22
 		},
 		"ind_m_gen": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"eines"
 			],
-			"difficulty": 13
+			"difficulty": 22
 		},
 		"ind_f_nom": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"eine"
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"ind_f_acc": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"eine"
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"ind_f_dat": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"einer"
 			],
-			"difficulty": 11
+			"difficulty": 20
 		},
 		"ind_f_gen": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"einer"
 			],
-			"difficulty": 12
+			"difficulty": 20
 		},
 		"ind_n_nom": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"ein"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"ind_n_acc": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"ein"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"ind_n_dat": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"einem"
 			],
-			"difficulty": 12
+			"difficulty": 16
 		},
 		"ind_n_gen": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"eines"
 			],
-			"difficulty": 13
+			"difficulty": 16
 		},
 		"adj_m_nom": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"ein guter Mann"
 			],
-			"difficulty": 10
+			"difficulty": 32
 		},
 		"adj_m_acc": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"einen guten Mann"
 			],
-			"difficulty": 14
+			"difficulty": 34
 		},
 		"adj_m_dat": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"einem guten Mann"
 			],
-			"difficulty": 15
+			"difficulty": 34
 		},
 		"adj_m_gen": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"eines guten Mannes"
 			],
-			"difficulty": 17
+			"difficulty": 34
 		},
 		"adj_f_nom": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"eine gute Frau"
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"adj_f_acc": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"eine gute Frau"
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"adj_f_dat": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"einer guten Frau"
 			],
-			"difficulty": 14
+			"difficulty": 34
 		},
 		"adj_f_gen": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"einer guten Frau"
 			],
-			"difficulty": 15
+			"difficulty": 34
 		},
 		"adj_n_nom": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"ein gutes Kind"
 			],
-			"difficulty": 10
+			"difficulty": 32
 		},
 		"adj_n_acc": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"ein gutes Kind"
 			],
-			"difficulty": 10
+			"difficulty": 32
 		},
 		"adj_n_dat": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"einem guten Kind"
 			],
-			"difficulty": 15
+			"difficulty": 34
 		},
 		"adj_n_gen": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"de": [
 				"eines guten Kindes"
 			],
-			"difficulty": 17
+			"difficulty": 34
 		}
 	}
 }

@@ -22,7 +22,7 @@
 			"de": [
 				"an"
 			],
-			"difficulty": 4
+			"difficulty": 26
 		},
 		"p_auf": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"auf"
 			],
-			"difficulty": 4
+			"difficulty": 24
 		},
 		"p_aus": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"aus"
 			],
-			"difficulty": 4
+			"difficulty": 26
 		},
 		"p_ein": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"ein"
 			],
-			"difficulty": 5
+			"difficulty": 24
 		},
 		"p_mit": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"mit"
 			],
-			"difficulty": 3
+			"difficulty": 24
 		},
 		"p_nach": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"nach"
 			],
-			"difficulty": 4
+			"difficulty": 28
 		},
 		"p_vor": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"vor"
 			],
-			"difficulty": 4
+			"difficulty": 28
 		},
 		"p_zu": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"zu"
 			],
-			"difficulty": 4
+			"difficulty": 28
 		},
 		"p_zurueck": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"zurück"
 			],
-			"difficulty": 6
+			"difficulty": 30
 		},
 		"p_weg": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"weg"
 			],
-			"difficulty": 6
+			"difficulty": 28
 		},
 		"v_mitkommen": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"mitkommen"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"v_anrufen": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"anrufen"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"v_aufstehen": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"aufstehen"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"v_stehen": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"stehen"
 			],
-			"difficulty": 4
+			"difficulty": 18
 		},
 		"ex_maria": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"Ich rufe Maria an."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"ex_freund": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"Du rufst deinen Freund an."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"ex_uns": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"Er / Sie ruft uns an."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"ex_euch": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"Wir rufen euch an."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"ex_ihn": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"Ihr ruft ihn an."
 			],
-			"difficulty": 11
+			"difficulty": 34
 		},
 		"ex_eltern": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"Sie rufen ihre Eltern an."
 			],
-			"difficulty": 11
+			"difficulty": 36
 		},
 		"ex_angerufen": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"Ich habe Maria angerufen."
 			],
-			"difficulty": 10
+			"difficulty": 36
 		},
 		"ex_freund_pp": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"Du hast deinen Freund angerufen."
 			],
-			"difficulty": 11
+			"difficulty": 36
 		},
 		"ex_6h": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"Ich stehe um 6 Uhr auf."
 			],
-			"difficulty": 9
+			"difficulty": 40
 		},
 		"ex_7h": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"de": [
 				"Ich weiß, dass du um 7 Uhr aufstehst."
 			],
-			"difficulty": 13
+			"difficulty": 42
 		},
 		"ex_tuer": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"de": [
 				"Er bricht die Tür durch."
 			],
-			"difficulty": 10
+			"difficulty": 44
 		},
 		"ex_mauer": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"de": [
 				"Er durchbricht die Mauer."
 			],
-			"difficulty": 12
+			"difficulty": 44
 		}
 	}
 }

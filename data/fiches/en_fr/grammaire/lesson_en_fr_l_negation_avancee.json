@@ -22,7 +22,7 @@
 			"fr": [
 				"Je n'ai que deux frères."
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"que_francais": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"Je ne parle que français."
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"que_eau": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"Il ne boit que de l'eau."
 			],
-			"difficulty": 11
+			"difficulty": 32
 		},
 		"que_matin": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"Elle ne travaille que le matin."
 			],
-			"difficulty": 10
+			"difficulty": 32
 		},
 		"que_question": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"Je n'ai qu'une question."
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"que_cinq_heures": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"Il n'est que cinq heures."
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"ni_cafe": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"Je n'aime ni le café ni le thé."
 			],
-			"difficulty": 11
+			"difficulty": 36
 		},
 		"ni_fume": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"Il ne fume ni ne boit."
 			],
-			"difficulty": 12
+			"difficulty": 36
 		},
 		"ni_frere": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"Elle n'a ni frère ni sœur."
 			],
-			"difficulty": 10
+			"difficulty": 36
 		},
 		"ni_venus": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"Ni lui ni elle ne sont venus."
 			],
-			"difficulty": 13
+			"difficulty": 38
 		},
 		"pc_mange": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"Je n'ai pas mangé."
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"pc_alle": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"Je ne suis pas allé."
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"pc_fini": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"Elle n'a pas fini."
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"de_pain": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"Je n'ai pas de pain."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"de_amis": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"Je n'ai pas d'amis ici."
 			],
-			"difficulty": 9
+			"difficulty": 24
 		},
 		"de_probleme": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"Il n'y a pas de problème."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"positive_pain": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"J'ai du pain."
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"positive_amis": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"J'ai des amis."
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"lit_point": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"ne...point"
 			],
-			"difficulty": 9
+			"difficulty": 44
 		},
 		"lit_guere": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"ne...guère"
 			],
-			"difficulty": 10
+			"difficulty": 46
 		},
 		"lit_aucun": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"ne...aucun"
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"ex_point": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Je ne comprends point."
 			],
-			"difficulty": 11
+			"difficulty": 52
 		},
 		"ex_guere": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Il ne parle guère français."
 			],
-			"difficulty": 12
+			"difficulty": 48
 		},
 		"ex_aucune": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"Je n'ai aucune idée."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		}
 	}
 }

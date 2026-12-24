@@ -22,7 +22,7 @@
 			"fr": [
 				"J'y vais."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"y_travail": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"Il y pense."
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"y_question": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"Elle y répond."
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"y_ilya": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"il y a"
 			],
-			"difficulty": 5
+			"difficulty": 22
 		},
 		"y_aller": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"aller y"
 			],
-			"difficulty": 7
+			"difficulty": 26
 		},
 		"y_penser": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"y penser"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"y_repondre": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"y répondre"
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"y_habituer": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"s'y habituer"
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"ex_probleme": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"Il y a un problème."
 			],
-			"difficulty": 7
+			"difficulty": 26
 		},
 		"ex_habitue": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"J'y suis habitué."
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"en_cafe": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"J'en veux."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"en_voyage": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"Elle en parle."
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"en_livres": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"J'en ai."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"en_deux": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"J'en ai deux."
 			],
-			"difficulty": 9
+			"difficulty": 30
 		},
 		"en_trois": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"Il en veut trois."
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"en_beaucoup": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"J'en ai beaucoup."
 			],
-			"difficulty": 9
+			"difficulty": 30
 		},
 		"place_pense": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"Je n'y pense pas."
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"place_ai": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"Je n'en ai pas."
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"pc_alle": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"J'y suis allé."
 			],
-			"difficulty": 9
+			"difficulty": 30
 		},
 		"pc_mange": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"J'en ai mangé."
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"pc_pas_mange": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"Je n'en ai pas mangé."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"inf_aller": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Je vais y aller."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"inf_acheter": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Je vais en acheter."
 			],
-			"difficulty": 10
+			"difficulty": 36
 		},
 		"imp_vas_y": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"Vas-y !"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"imp_donnes_en": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"Donnes-en !"
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"imp_ny_va_pas": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"N'y va pas !"
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"imp_nen_donne_pas": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"N'en donne pas !"
 			],
-			"difficulty": 10
+			"difficulty": 32
 		}
 	}
 }

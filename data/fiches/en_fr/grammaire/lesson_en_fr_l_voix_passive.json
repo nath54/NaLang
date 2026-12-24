@@ -22,7 +22,7 @@
 			"fr": [
 				"Le chef prépare le repas."
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"passive_repas": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"Le repas est préparé par le chef."
 			],
-			"difficulty": 11
+			"difficulty": 30
 		},
 		"tense_present": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"Le livre est écrit par l'auteur."
 			],
-			"difficulty": 11
+			"difficulty": 34
 		},
 		"tense_imparfait": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"Le livre était écrit par l'auteur."
 			],
-			"difficulty": 12
+			"difficulty": 36
 		},
 		"tense_pc": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"Le livre a été écrit par l'auteur."
 			],
-			"difficulty": 12
+			"difficulty": 36
 		},
 		"tense_futur": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"Le livre sera écrit par l'auteur."
 			],
-			"difficulty": 12
+			"difficulty": 38
 		},
 		"agr_livre": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"Le livre est écrit."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"agr_lettre": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"La lettre est écrite."
 			],
-			"difficulty": 9
+			"difficulty": 24
 		},
 		"agr_livres": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"Les livres sont écrits."
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"agr_lettres": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"Les lettres sont écrites."
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"agent_maison": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"La maison a été construite par mon père."
 			],
-			"difficulty": 13
+			"difficulty": 36
 		},
 		"agent_film": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"Le film a été réalisé par une jeune réalisatrice."
 			],
-			"difficulty": 15
+			"difficulty": 38
 		},
 		"de_enfants": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"Les enfants sont aimés de leurs parents."
 			],
-			"difficulty": 13
+			"difficulty": 38
 		},
 		"de_montagne": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"La montagne est couverte de neige."
 			],
-			"difficulty": 12
+			"difficulty": 38
 		},
 		"de_vase": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"Le vase est rempli d'eau."
 			],
-			"difficulty": 11
+			"difficulty": 38
 		},
 		"v_construire": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"être construit"
 			],
-			"difficulty": 8
+			"difficulty": 22
 		},
 		"v_ecrire": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"être écrit"
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"v_vendre": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"être vendu"
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"v_inviter": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"être invité"
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"v_respecter": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"être respecté"
 			],
-			"difficulty": 9
+			"difficulty": 22
 		},
 		"v_oublier": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"être oublié"
 			],
-			"difficulty": 9
+			"difficulty": 22
 		},
 		"ex_ecole": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Cette école a été construite en 1900."
 			],
-			"difficulty": 13
+			"difficulty": 34
 		},
 		"ex_gateau": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Le gâteau est vendu à la boulangerie."
 			],
-			"difficulty": 12
+			"difficulty": 32
 		},
 		"ex_invites": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"Nous avons été invités à la fête."
 			],
-			"difficulty": 13
+			"difficulty": 36
 		},
 		"ex_probleme": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"Ce problème est souvent oublié."
 			],
-			"difficulty": 13
+			"difficulty": 32
 		},
 		"on_passive": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Le français est parlé ici."
 			],
-			"difficulty": 11
+			"difficulty": 34
 		},
 		"on_active": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"On parle français ici."
 			],
-			"difficulty": 9
+			"difficulty": 24
 		}
 	}
 }

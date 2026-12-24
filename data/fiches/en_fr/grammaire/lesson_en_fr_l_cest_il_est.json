@@ -22,7 +22,7 @@
 			"fr": [
 				"C'est un médecin."
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"c_frere": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"C'est mon frère."
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"c_marie": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"C'est Marie."
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"c_moi": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"C'est moi."
 			],
-			"difficulty": 6
+			"difficulty": 22
 		},
 		"c_difficile": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"C'est difficile."
 			],
-			"difficulty": 7
+			"difficulty": 22
 		},
 		"c_idee": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"C'est une bonne idée."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"c_interessant": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"C'est intéressant."
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"c_amis": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"Ce sont mes amis."
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"c_livres": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"Ce sont des livres."
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"il_grand": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"Il est grand."
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"elle_intelligente": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"Elle est intelligente."
 			],
-			"difficulty": 7
+			"difficulty": 18
 		},
 		"il_francais_adj": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"Il est français."
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"il_medecin": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"Il est médecin."
 			],
-			"difficulty": 7
+			"difficulty": 22
 		},
 		"elle_prof": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"Elle est professeure."
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"il_francais_nat": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"Il est français."
 			],
-			"difficulty": 6
+			"difficulty": 26
 		},
 		"il_3h": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"Il est trois heures."
 			],
-			"difficulty": 7
+			"difficulty": 18
 		},
 		"il_important": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"Il est important de pratiquer."
 			],
-			"difficulty": 10
+			"difficulty": 32
 		},
 		"il_facile": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"Il est facile de comprendre."
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"contrast_c": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"C'est un professeur."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"contrast_il": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"Il est professeur."
 			],
-			"difficulty": 7
+			"difficulty": 26
 		},
 		"contrast_difficile_c": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"C'est difficile."
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"contrast_difficile_il": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Il est difficile."
 			],
-			"difficulty": 8
+			"difficulty": 36
 		},
 		"phrase_ca": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"C'est ça."
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"phrase_lui": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"C'est lui."
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"phrase_maison_il": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"Il est à la maison."
 			],
-			"difficulty": 8
+			"difficulty": 22
 		},
 		"phrase_maison_c": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"C'est à la maison."
 			],
-			"difficulty": 8
+			"difficulty": 22
 		}
 	}
 }

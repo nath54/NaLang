@@ -22,7 +22,7 @@
 			"fr": [
 				"me, te, se, nous, vous"
 			],
-			"difficulty": 6
+			"difficulty": 26
 		},
 		"order_dir": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"le, la, les"
 			],
-			"difficulty": 6
+			"difficulty": 26
 		},
 		"order_indir": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"lui, leur"
 			],
-			"difficulty": 6
+			"difficulty": 28
 		},
 		"order_place": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"y, en"
 			],
-			"difficulty": 7
+			"difficulty": 30
 		},
 		"ex_donne": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"Il me le donne."
 			],
-			"difficulty": 10
+			"difficulty": 42
 		},
 		"ex_envoie": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"Elle le lui envoie."
 			],
-			"difficulty": 11
+			"difficulty": 46
 		},
 		"ex_parlons": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"Nous lui en parlons."
 			],
-			"difficulty": 11
+			"difficulty": 46
 		},
 		"ex_donne_te": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"Je te les donne."
 			],
-			"difficulty": 10
+			"difficulty": 44
 		},
 		"y_en_a": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"Il y en a."
 			],
-			"difficulty": 9
+			"difficulty": 48
 		},
 		"y_en_mettre": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"Je vais y en mettre."
 			],
-			"difficulty": 11
+			"difficulty": 50
 		},
 		"imp_livre": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"Donne-moi le livre."
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"imp_donne_le_moi": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"Donne-le-moi."
 			],
-			"difficulty": 10
+			"difficulty": 44
 		},
 		"imp_parle_lui_en": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"Parle-lui-en."
 			],
-			"difficulty": 11
+			"difficulty": 46
 		},
 		"imp_vas_y": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"Vas-y !"
 			],
-			"difficulty": 9
+			"difficulty": 42
 		},
 		"imp_donnes_en": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"Donnes-en !"
 			],
-			"difficulty": 10
+			"difficulty": 36
 		},
 		"imp_donne_les_lui": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"Donne-les-lui."
 			],
-			"difficulty": 11
+			"difficulty": 42
 		},
 		"imp_envoie_le_moi": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"Envoie-le-moi."
 			],
-			"difficulty": 10
+			"difficulty": 44
 		},
 		"neg_donne": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"Ne me le donne pas."
 			],
-			"difficulty": 10
+			"difficulty": 46
 		},
 		"neg_parle": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"Ne lui en parle pas."
 			],
-			"difficulty": 12
+			"difficulty": 48
 		},
 		"neg_vas_y": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"N'y va pas !"
 			],
-			"difficulty": 10
+			"difficulty": 36
 		},
 		"neg_donnes_en": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"N'en donne pas !"
 			],
-			"difficulty": 11
+			"difficulty": 38
 		},
 		"pc_envoye": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Je le lui ai déjà envoyé."
 			],
-			"difficulty": 13
+			"difficulty": 50
 		},
 		"pc_donne_nous": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Il nous l'a donné."
 			],
-			"difficulty": 11
+			"difficulty": 44
 		},
 		"pc_donne_leur": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"Elle les leur a donnés."
 			],
-			"difficulty": 13
+			"difficulty": 44
 		},
 		"inf_donner": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"Je vais le lui donner."
 			],
-			"difficulty": 12
+			"difficulty": 42
 		},
 		"inf_viens_donner": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Je viens de le lui donner."
 			],
-			"difficulty": 13
+			"difficulty": 46
 		}
 	}
 }

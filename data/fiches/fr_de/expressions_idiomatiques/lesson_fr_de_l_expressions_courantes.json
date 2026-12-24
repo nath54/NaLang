@@ -46,7 +46,7 @@
 			"de": [
 				"Guten Abend"
 			],
-			"difficulty": 3
+			"difficulty": 4
 		},
 		"gute_nacht": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"Gute Nacht"
 			],
-			"difficulty": 3
+			"difficulty": 4
 		},
 		"auf_wiedersehen": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"Bis bald"
 			],
-			"difficulty": 4
+			"difficulty": 6
 		},
 		"bis_spaeter": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"Bis später"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"danke": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"Bitte"
 			],
-			"difficulty": 5
+			"difficulty": 4
 		},
 		"alles_gute": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"Alles Gute"
 			],
-			"difficulty": 7
+			"difficulty": 8
 		},
 		"gute_besserung": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"Gute Besserung"
 			],
-			"difficulty": 9
+			"difficulty": 14
 		},
 		"entschuldigung": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"Entschuldigung"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"es_tut_mir_leid": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"Es tut mir leid"
 			],
-			"difficulty": 8
+			"difficulty": 10
 		},
 		"leider": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"Leider"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"kein_problem": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"Kein Problem"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"baer": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"Da steppt der Bär"
 			],
-			"difficulty": 14
+			"difficulty": 58
 		},
 		"frosch": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"Einen Frosch im Hals haben"
 			],
-			"difficulty": 13
+			"difficulty": 64
 		},
 		"bahnhof": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"Ich verstehe nur Bahnhof"
 			],
-			"difficulty": 14
+			"difficulty": 66
 		},
 		"gras": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"Ins Gras beißen"
 			],
-			"difficulty": 13
+			"difficulty": 58
 		},
 		"ex_ihnen": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"Guten Morgen, wie geht es Ihnen?"
 			],
-			"difficulty": 12
+			"difficulty": 18
 		},
 		"ex_morgen": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"Auf Wiedersehen! Bis morgen."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"ex_hilfe": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"de": [
 				"Vielen Dank für Ihre Hilfe."
 			],
-			"difficulty": 11
+			"difficulty": 20
 		},
 		"ex_retard": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"de": [
 				"Es tut mir leid, dass ich zu spät bin."
 			],
-			"difficulty": 12
+			"difficulty": 20
 		},
 		"ex_party": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"de": [
 				"Auf der Party gestern, da hat wirklich der Bär gesteppt!"
 			],
-			"difficulty": 15
+			"difficulty": 62
 		},
 		"ex_complique": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"de": [
 				"Er hat so kompliziert gesprochen, ich habe nur Bahnhof verstanden."
 			],
-			"difficulty": 16
+			"difficulty": 68
 		}
 	}
 }
