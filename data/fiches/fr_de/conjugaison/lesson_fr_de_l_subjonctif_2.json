@@ -22,7 +22,7 @@
 			"de": [
 				"kommen"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"v_sehen": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"sehen"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"v_sein": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"sein"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"v_haben": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"haben"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"v_werden": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"werden"
 			],
-			"difficulty": 7
+			"difficulty": 18
 		},
 		"kommen_ich": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"ich käme"
 			],
-			"difficulty": 10
+			"difficulty": 46
 		},
 		"kommen_du": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"du kämest"
 			],
-			"difficulty": 11
+			"difficulty": 46
 		},
 		"kommen_er": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"er / sie / es käme"
 			],
-			"difficulty": 10
+			"difficulty": 46
 		},
 		"kommen_wir": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"wir kämen"
 			],
-			"difficulty": 10
+			"difficulty": 48
 		},
 		"kommen_ihr": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"ihr kämet"
 			],
-			"difficulty": 11
+			"difficulty": 48
 		},
 		"kommen_sie": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"sie / Sie kämen"
 			],
-			"difficulty": 10
+			"difficulty": 48
 		},
 		"sehen_ich": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"ich sähe"
 			],
-			"difficulty": 11
+			"difficulty": 46
 		},
 		"sehen_du": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"du sähest"
 			],
-			"difficulty": 12
+			"difficulty": 46
 		},
 		"sehen_er": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"er / sie / es sähe"
 			],
-			"difficulty": 11
+			"difficulty": 46
 		},
 		"sehen_wir": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"wir sähen"
 			],
-			"difficulty": 11
+			"difficulty": 48
 		},
 		"sehen_ihr": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"ihr sähet"
 			],
-			"difficulty": 12
+			"difficulty": 48
 		},
 		"sehen_sie": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"sie / Sie sähen"
 			],
-			"difficulty": 11
+			"difficulty": 48
 		},
 		"sein_ich": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"ich wäre"
 			],
-			"difficulty": 9
+			"difficulty": 42
 		},
 		"sein_du": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"du wärst"
 			],
-			"difficulty": 10
+			"difficulty": 42
 		},
 		"sein_er": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"er / sie / es wäre"
 			],
-			"difficulty": 9
+			"difficulty": 42
 		},
 		"sein_wir": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"wir wären"
 			],
-			"difficulty": 9
+			"difficulty": 44
 		},
 		"sein_ihr": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"ihr wärt"
 			],
-			"difficulty": 10
+			"difficulty": 44
 		},
 		"sein_sie": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"sie / Sie wären"
 			],
-			"difficulty": 9
+			"difficulty": 44
 		},
 		"haben_ich": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"de": [
 				"ich hätte"
 			],
-			"difficulty": 9
+			"difficulty": 42
 		},
 		"haben_du": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"de": [
 				"du hättest"
 			],
-			"difficulty": 10
+			"difficulty": 42
 		},
 		"haben_er": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"de": [
 				"er / sie / es hätte"
 			],
-			"difficulty": 9
+			"difficulty": 42
 		},
 		"haben_wir": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"de": [
 				"wir hätten"
 			],
-			"difficulty": 9
+			"difficulty": 44
 		},
 		"haben_ihr": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"de": [
 				"ihr hättet"
 			],
-			"difficulty": 10
+			"difficulty": 44
 		},
 		"haben_sie": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"de": [
 				"sie / Sie hätten"
 			],
-			"difficulty": 9
+			"difficulty": 44
 		},
 		"werden_ich": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"de": [
 				"ich würde"
 			],
-			"difficulty": 10
+			"difficulty": 44
 		},
 		"werden_du": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"de": [
 				"du würdest"
 			],
-			"difficulty": 11
+			"difficulty": 44
 		},
 		"werden_er": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"de": [
 				"er / sie / es würde"
 			],
-			"difficulty": 10
+			"difficulty": 44
 		},
 		"werden_wir": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"de": [
 				"wir würden"
 			],
-			"difficulty": 10
+			"difficulty": 46
 		},
 		"werden_ihr": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"de": [
 				"ihr würdet"
 			],
-			"difficulty": 11
+			"difficulty": 46
 		},
 		"werden_sie": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"de": [
 				"sie / Sie würden"
 			],
-			"difficulty": 10
+			"difficulty": 46
 		},
 		"ex_argent": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"de": [
 				"Wenn ich mehr Geld hätte, käme ich früher."
 			],
-			"difficulty": 16
+			"difficulty": 56
 		},
 		"ex_la": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"de": [
 				"Wenn ich dort wäre, sähe ich es selbst."
 			],
-			"difficulty": 16
+			"difficulty": 56
 		},
 		"ex_rever": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"de": [
 				"Ich würde gerne reisen."
 			],
-			"difficulty": 11
+			"difficulty": 48
 		},
 		"ex_test": {
 			"importance": {
@@ -478,7 +478,7 @@
 			"de": [
 				"Wenn ich früher gelernt hätte, hätte ich den Test bestanden."
 			],
-			"difficulty": 19
+			"difficulty": 58
 		},
 		"ex_mer": {
 			"importance": {
@@ -490,7 +490,7 @@
 			"de": [
 				"Wenn ich ein Auto hätte, würde ich ans Meer fahren."
 			],
-			"difficulty": 15
+			"difficulty": 56
 		}
 	}
 }

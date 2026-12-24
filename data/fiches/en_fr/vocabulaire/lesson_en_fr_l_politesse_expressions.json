@@ -22,7 +22,7 @@
 			"fr": [
 				"bonjour"
 			],
-			"difficulty": 3
+			"difficulty": 2
 		},
 		"good_evening": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"merci"
 			],
-			"difficulty": 3
+			"difficulty": 2
 		},
 		"thank_you_much": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"de rien"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"welcome_please": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"je vous en prie"
 			],
-			"difficulty": 8
+			"difficulty": 12
 		},
 		"excuse_formal": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"excusez-moi"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"excuse_informal": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"excuse-moi"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"pardon": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"pardon"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"sorry": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"je suis désolé"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"ex_coffee": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"Un café, s'il vous plaît."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"ex_help": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"Merci pour votre aide."
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"ex_station": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"Excusez-moi, où est la gare ?"
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"req_pourriez": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"Pourriez-vous... ?"
 			],
-			"difficulty": 10
+			"difficulty": 38
 		},
 		"req_voudriez": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"Voudriez-vous... ?"
 			],
-			"difficulty": 10
+			"difficulty": 38
 		},
 		"req_auriez": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"Auriez-vous... ?"
 			],
-			"difficulty": 11
+			"difficulty": 38
 		},
 		"req_voudrais": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"Je voudrais..."
 			],
-			"difficulty": 8
+			"difficulty": 42
 		},
 		"req_pouvez": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Pouvez-vous m'aider ?"
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"ex_aider": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Pourriez-vous m'aider ?"
 			],
-			"difficulty": 10
+			"difficulty": 36
 		},
 		"ex_billet": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"Je voudrais un billet pour Lyon."
 			],
-			"difficulty": 11
+			"difficulty": 40
 		},
 		"ex_chambre": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"Auriez-vous une chambre libre ?"
 			],
-			"difficulty": 12
+			"difficulty": 42
 		},
 		"everyday_cava": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Ça va ?"
 			],
-			"difficulty": 5
+			"difficulty": 24
 		},
 		"everyday_fine": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"Ça va, merci."
 			],
-			"difficulty": 6
+			"difficulty": 26
 		},
 		"everyday_marche": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"Ça marche."
 			],
-			"difficulty": 5
+			"difficulty": 28
 		},
 		"everyday_accord": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"D'accord."
 			],
-			"difficulty": 4
+			"difficulty": 28
 		},
 		"everyday_sur": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"Bien sûr."
 			],
-			"difficulty": 4
+			"difficulty": 28
 		},
 		"everyday_probleme": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"Pas de problème."
 			],
-			"difficulty": 5
+			"difficulty": 28
 		},
 		"everyday_pis": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"Tant pis."
 			],
-			"difficulty": 6
+			"difficulty": 26
 		},
 		"everyday_mieux": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"Tant mieux."
 			],
-			"difficulty": 6
+			"difficulty": 26
 		},
 		"everyday_effet": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"fr": [
 				"En effet."
 			],
-			"difficulty": 6
+			"difficulty": 28
 		},
 		"everyday_inquiete": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"fr": [
 				"Ne vous inquiétez pas."
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"social_bienvenue": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"fr": [
 				"Bienvenue !"
 			],
-			"difficulty": 5
+			"difficulty": 24
 		},
 		"social_enchante": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"fr": [
 				"Enchanté(e)."
 			],
-			"difficulty": 6
+			"difficulty": 30
 		},
 		"social_journee": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"fr": [
 				"Bonne journée !"
 			],
-			"difficulty": 5
+			"difficulty": 24
 		},
 		"social_chance": {
 			"importance": {
@@ -478,7 +478,7 @@
 			"fr": [
 				"Bonne chance !"
 			],
-			"difficulty": 5
+			"difficulty": 24
 		},
 		"social_felicitations": {
 			"importance": {
@@ -490,7 +490,7 @@
 			"fr": [
 				"Félicitations !"
 			],
-			"difficulty": 6
+			"difficulty": 28
 		},
 		"social_anniversaire": {
 			"importance": {
@@ -502,7 +502,7 @@
 			"fr": [
 				"Joyeux anniversaire !"
 			],
-			"difficulty": 6
+			"difficulty": 28
 		},
 		"social_annee": {
 			"importance": {
@@ -514,7 +514,7 @@
 			"fr": [
 				"Bonne année !"
 			],
-			"difficulty": 5
+			"difficulty": 28
 		},
 		"social_bientot": {
 			"importance": {
@@ -526,7 +526,7 @@
 			"fr": [
 				"À bientôt !"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"social_demain": {
 			"importance": {
@@ -538,7 +538,7 @@
 			"fr": [
 				"À demain !"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		}
 	}
 }

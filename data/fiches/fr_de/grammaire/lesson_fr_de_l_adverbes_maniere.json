@@ -22,7 +22,7 @@
 			"de": [
 				"klug"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"klugerweise": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"klugerweise"
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"schnell": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"schnell"
 			],
-			"difficulty": 4
+			"difficulty": 14
 		},
 		"schnellweise": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"schnellweise"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"vorsichtig": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"vorsichtig"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"vorsichtigerweise": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"vorsichtigerweise"
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"leise_adj": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"leis"
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"leise_adv": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"leise"
 			],
-			"difficulty": 6
+			"difficulty": 24
 		},
 		"gluecklich": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"glücklich"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"gluecklicherweise": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"glücklicherweise"
 			],
-			"difficulty": 10
+			"difficulty": 36
 		},
 		"traurig": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"traurig"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"traurigerweise": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"traurigerweise"
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"not": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"Not"
 			],
-			"difficulty": 7
+			"difficulty": 34
 		},
 		"notgedrungen": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"notgedrungen"
 			],
-			"difficulty": 11
+			"difficulty": 42
 		},
 		"uebung": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"Übung"
 			],
-			"difficulty": 5
+			"difficulty": 34
 		},
 		"uebungsweise": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"übungsweise"
 			],
-			"difficulty": 9
+			"difficulty": 40
 		},
 		"zufall": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"Zufall"
 			],
-			"difficulty": 6
+			"difficulty": 40
 		},
 		"zufaellig": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"zufällig"
 			],
-			"difficulty": 7
+			"difficulty": 38
 		},
 		"gut": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"gut"
 			],
-			"difficulty": 4
+			"difficulty": 18
 		},
 		"langsam": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"langsam"
 			],
-			"difficulty": 4
+			"difficulty": 20
 		},
 		"laut": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"laut"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"freundlich": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"freundlich"
 			],
-			"difficulty": 6
+			"difficulty": 24
 		},
 		"natuerlich": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"natürlich"
 			],
-			"difficulty": 5
+			"difficulty": 20
 		},
 		"ex_klug": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"de": [
 				"Er hat es klugerweise gemacht."
 			],
-			"difficulty": 12
+			"difficulty": 46
 		},
 		"ex_hasard": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"de": [
 				"Sie hat zufällig die Stadt besucht."
 			],
-			"difficulty": 12
+			"difficulty": 44
 		},
 		"ex_ruhig": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"de": [
 				"Er spricht ruhig."
 			],
-			"difficulty": 8
+			"difficulty": 34
 		},
 		"ex_lentement": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"de": [
 				"Langsam fuhren sie weiter."
 			],
-			"difficulty": 10
+			"difficulty": 38
 		},
 		"ex_comment": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"de": [
 				"Wie hat er das gemacht?"
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"ex_soigneusement": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"de": [
 				"Er hat es sorgfältig gemacht."
 			],
-			"difficulty": 11
+			"difficulty": 38
 		},
 		"ex_bien": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"de": [
 				"Er hat gut gespielt."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"ex_vite": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"de": [
 				"Sie läuft schnell."
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"ex_voiture": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"de": [
 				"Das Auto fährt langsam."
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"ex_fort": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"de": [
 				"Sie spricht laut."
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"ex_doucement": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"de": [
 				"Er spricht leise."
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"ex_salue": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"de": [
 				"Sie grüßt freundlich."
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"ex_naturel": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"de": [
 				"Er handelt natürlich."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		}
 	}
 }

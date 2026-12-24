@@ -22,7 +22,7 @@
 			"de": [
 				"mein"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"base_du": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"dein"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"base_er": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"sein"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"base_sie": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"ihr"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"base_es": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"sein"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"base_wir": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"unser"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"base_ihr": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"euer"
 			],
-			"difficulty": 7
+			"difficulty": 18
 		},
 		"base_sie_pl": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"ihr"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"base_Sie": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"Ihr"
 			],
-			"difficulty": 7
+			"difficulty": 22
 		},
 		"mein_m_nom": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"mein Vater"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"mein_f_nom": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"meine Mutter"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"mein_n_nom": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"mein Kind"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"mein_pl_nom": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"meine Kinder"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"mein_m_acc": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"meinen Vater"
 			],
-			"difficulty": 10
+			"difficulty": 20
 		},
 		"mein_f_acc": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"meine Mutter"
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"mein_n_acc": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"mein Kind"
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"mein_pl_acc": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"meine Kinder"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"mein_m_dat": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"meinem Vater"
 			],
-			"difficulty": 11
+			"difficulty": 22
 		},
 		"mein_f_dat": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"meiner Mutter"
 			],
-			"difficulty": 11
+			"difficulty": 22
 		},
 		"mein_n_dat": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"meinem Kind"
 			],
-			"difficulty": 11
+			"difficulty": 22
 		},
 		"mein_pl_dat": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"meinen Kindern"
 			],
-			"difficulty": 13
+			"difficulty": 22
 		},
 		"mein_m_gen": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"meines Vaters"
 			],
-			"difficulty": 14
+			"difficulty": 24
 		},
 		"mein_f_gen": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"meiner Mutter"
 			],
-			"difficulty": 13
+			"difficulty": 24
 		},
 		"mein_n_gen": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"de": [
 				"meines Kindes"
 			],
-			"difficulty": 14
+			"difficulty": 24
 		},
 		"mein_pl_gen": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"de": [
 				"meiner Kinder"
 			],
-			"difficulty": 13
+			"difficulty": 24
 		},
 		"dein_f": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"de": [
 				"deine Mutter"
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"dein_pl": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"de": [
 				"deine Kinder"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"sein_m_f": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"de": [
 				"seine Mutter"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"sein_m_pl": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"de": [
 				"seine Kinder"
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"ihr_f_f": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"de": [
 				"ihre Mutter"
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"ihr_f_pl": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"de": [
 				"ihre Kinder"
 			],
-			"difficulty": 9
+			"difficulty": 20
 		},
 		"sein_n_f": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"de": [
 				"seine Mutter"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"sein_n_pl": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"de": [
 				"seine Kinder"
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"unser_f": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"de": [
 				"unsere Mutter"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"unser_pl": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"de": [
 				"unsere Kinder"
 			],
-			"difficulty": 8
+			"difficulty": 22
 		},
 		"euer_f": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"de": [
 				"eure Mutter"
 			],
-			"difficulty": 8
+			"difficulty": 22
 		},
 		"euer_pl": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"de": [
 				"eure Kinder"
 			],
-			"difficulty": 9
+			"difficulty": 22
 		},
 		"ihr_pl_f": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"de": [
 				"ihre Mutter"
 			],
-			"difficulty": 9
+			"difficulty": 22
 		},
 		"ihr_pl_pl": {
 			"importance": {
@@ -478,7 +478,7 @@
 			"de": [
 				"ihre Kinder"
 			],
-			"difficulty": 9
+			"difficulty": 22
 		},
 		"Ihr_f": {
 			"importance": {
@@ -490,7 +490,7 @@
 			"de": [
 				"Ihre Mutter"
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"Ihr_pl": {
 			"importance": {
@@ -502,7 +502,7 @@
 			"de": [
 				"Ihre Kinder"
 			],
-			"difficulty": 9
+			"difficulty": 24
 		},
 		"idiom_biere": {
 			"importance": {
@@ -514,7 +514,7 @@
 			"de": [
 				"Das ist nicht mein Bier."
 			],
-			"difficulty": 11
+			"difficulty": 26
 		},
 		"idiom_bestes": {
 			"importance": {
@@ -526,7 +526,7 @@
 			"de": [
 				"Ich habe mein Bestes gegeben."
 			],
-			"difficulty": 12
+			"difficulty": 26
 		},
 		"idiom_tasche": {
 			"importance": {
@@ -538,7 +538,7 @@
 			"de": [
 				"Das ist ihre Tasche."
 			],
-			"difficulty": 9
+			"difficulty": 26
 		}
 	}
 }

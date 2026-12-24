@@ -22,7 +22,7 @@
 			"fr": [
 				"Je ne sais pas."
 			],
-			"difficulty": 7
+			"difficulty": 10
 		},
 		"sais_informal": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"Je sais pas."
 			],
-			"difficulty": 8
+			"difficulty": 12
 		},
 		"veux_formal": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"Je ne veux pas."
 			],
-			"difficulty": 7
+			"difficulty": 10
 		},
 		"veux_informal": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"Je veux pas."
 			],
-			"difficulty": 8
+			"difficulty": 12
 		},
 		"la_formal": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"Il n'est pas là."
 			],
-			"difficulty": 8
+			"difficulty": 12
 		},
 		"la_informal": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"Il est pas là."
 			],
-			"difficulty": 9
+			"difficulty": 14
 		},
 		"on_allons_formal": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"Nous y allons."
 			],
-			"difficulty": 8
+			"difficulty": 10
 		},
 		"on_allons_informal": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"On y va."
 			],
-			"difficulty": 8
+			"difficulty": 12
 		},
 		"on_mangeons_formal": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"Nous mangeons ensemble."
 			],
-			"difficulty": 8
+			"difficulty": 10
 		},
 		"on_mangeons_informal": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"On mange ensemble."
 			],
-			"difficulty": 8
+			"difficulty": 12
 		},
 		"t_es": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"t'es"
 			],
-			"difficulty": 7
+			"difficulty": 18
 		},
 		"t_as": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"t'as"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"j_sais": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"j'sais"
 			],
-			"difficulty": 8
+			"difficulty": 20
 		},
 		"j_sais_pas": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"j'sais pas"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"ex_film": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"T'as vu le film ?"
 			],
-			"difficulty": 10
+			"difficulty": 26
 		},
 		"ex_sais_pas": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"J'sais pas."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"slang_bosser": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"bosser"
 			],
-			"difficulty": 7
+			"difficulty": 32
 		},
 		"slang_bouffer": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"bouffer"
 			],
-			"difficulty": 7
+			"difficulty": 36
 		},
 		"slang_pioncer": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"pioncer"
 			],
-			"difficulty": 8
+			"difficulty": 34
 		},
 		"slang_barrer": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"se barrer"
 			],
-			"difficulty": 8
+			"difficulty": 38
 		},
 		"slang_mater": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"mater"
 			],
-			"difficulty": 7
+			"difficulty": 32
 		},
 		"slang_fric": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"le fric"
 			],
-			"difficulty": 7
+			"difficulty": 36
 		},
 		"slang_mec": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"un mec"
 			],
-			"difficulty": 7
+			"difficulty": 36
 		},
 		"slang_nana": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"une nana"
 			],
-			"difficulty": 7
+			"difficulty": 36
 		},
 		"slang_truc": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"un truc"
 			],
-			"difficulty": 6
+			"difficulty": 34
 		},
 		"slang_machin": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"un machin"
 			],
-			"difficulty": 7
+			"difficulty": 34
 		},
 		"slang_galere": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"une galère"
 			],
-			"difficulty": 8
+			"difficulty": 40
 		},
 		"slang_sympa": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"sympa"
 			],
-			"difficulty": 6
+			"difficulty": 24
 		},
 		"slang_genial": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"génial"
 			],
-			"difficulty": 6
+			"difficulty": 24
 		},
 		"slang_nul": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"nul"
 			],
-			"difficulty": 6
+			"difficulty": 28
 		},
 		"ex_banque": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"Je bosse dans une banque."
 			],
-			"difficulty": 9
+			"difficulty": 38
 		},
 		"ex_nana": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"C'est une nana sympa."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"ex_galere": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"C'est une galère."
 			],
-			"difficulty": 8
+			"difficulty": 36
 		},
 		"verlan_ouf": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"fr": [
 				"ouf"
 			],
-			"difficulty": 8
+			"difficulty": 54
 		},
 		"verlan_meuf": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"fr": [
 				"meuf"
 			],
-			"difficulty": 7
+			"difficulty": 46
 		},
 		"verlan_keuf": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"fr": [
 				"keuf"
 			],
-			"difficulty": 8
+			"difficulty": 46
 		},
 		"verlan_teuf": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"fr": [
 				"teuf"
 			],
-			"difficulty": 7
+			"difficulty": 42
 		},
 		"verlan_chelou": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"fr": [
 				"chelou"
 			],
-			"difficulty": 8
+			"difficulty": 50
 		},
 		"ex_ouf": {
 			"importance": {
@@ -478,7 +478,7 @@
 			"fr": [
 				"C'est ouf !"
 			],
-			"difficulty": 8
+			"difficulty": 46
 		},
 		"ex_chelou": {
 			"importance": {
@@ -490,7 +490,7 @@
 			"fr": [
 				"C'est chelou."
 			],
-			"difficulty": 8
+			"difficulty": 46
 		}
 	}
 }

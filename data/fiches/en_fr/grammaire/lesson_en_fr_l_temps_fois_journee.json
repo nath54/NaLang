@@ -22,7 +22,7 @@
 			"fr": [
 				"Je n'ai pas le temps."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"temps_vite": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"Le temps passe vite."
 			],
-			"difficulty": 9
+			"difficulty": 18
 		},
 		"temps_quel": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"Quel temps fait-il ?"
 			],
-			"difficulty": 8
+			"difficulty": 22
 		},
 		"fois_trois": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"Je suis allé en France trois fois."
 			],
-			"difficulty": 10
+			"difficulty": 24
 		},
 		"fois_premiere": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"C'est la première fois."
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"fois_cette": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"Cette fois, je vais réussir."
 			],
-			"difficulty": 9
+			"difficulty": 22
 		},
 		"q_temps": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"combien de temps ?"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"q_fois": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"combien de fois ?"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"parfois": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"parfois"
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"jour_trois": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"trois jours"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"an_vingt": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"vingt ans"
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"jour_tous": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"tous les jours"
 			],
-			"difficulty": 7
+			"difficulty": 22
 		},
 		"journee_toute": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"toute la journée"
 			],
-			"difficulty": 7
+			"difficulty": 22
 		},
 		"journee_bonne": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"une bonne journée"
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"annee_derniere": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"l'année dernière"
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"annee_difficile": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"une année difficile"
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"ex_bonne_journee": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"J'ai passé une bonne journée."
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"ex_toute_journee": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"Il travaille toute la journée."
 			],
-			"difficulty": 10
+			"difficulty": 32
 		},
 		"ex_vingt_ans": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"J'ai vingt ans."
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"soir_ce": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"ce soir"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"soir_hier": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"hier soir"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"matin_demain": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"demain matin"
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"soiree_bonne": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"une bonne soirée"
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"soiree_toute": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"toute la soirée"
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"matinee_calme": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"une matinée calme"
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"ex_bonne_soiree": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Bonne soirée !"
 			],
-			"difficulty": 6
+			"difficulty": 20
 		},
 		"ex_lire": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"J'ai passé toute la soirée à lire."
 			],
-			"difficulty": 12
+			"difficulty": 32
 		},
 		"ex_marcher": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"Nous avons passé toute la matinée à marcher."
 			],
-			"difficulty": 13
+			"difficulty": 34
 		},
 		"expr_longtemps": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"il y a longtemps"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"expr_temps_en_temps": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"de temps en temps"
 			],
-			"difficulty": 7
+			"difficulty": 30
 		},
 		"expr_a_temps": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"à temps"
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"expr_meme_temps": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"en même temps"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"expr_premiere_fois": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"la première fois"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"expr_derniere_fois": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"fr": [
 				"la dernière fois"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		}
 	}
 }
