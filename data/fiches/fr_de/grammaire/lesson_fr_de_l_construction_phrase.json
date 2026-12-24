@@ -21,7 +21,8 @@
 			],
 			"de": [
 				"dass"
-			]
+			],
+			"difficulty": 4
 		},
 		"weil": {
 			"importance": {
@@ -32,7 +33,8 @@
 			],
 			"de": [
 				"weil"
-			]
+			],
+			"difficulty": 4
 		},
 		"obwohl": {
 			"importance": {
@@ -43,7 +45,8 @@
 			],
 			"de": [
 				"obwohl"
-			]
+			],
+			"difficulty": 7
 		},
 		"wenn": {
 			"importance": {
@@ -54,7 +57,8 @@
 			],
 			"de": [
 				"wenn"
-			]
+			],
+			"difficulty": 4
 		},
 		"ex_cinema": {
 			"importance": {
@@ -65,7 +69,8 @@
 			],
 			"de": [
 				"Ich gehe ins Kino."
-			]
+			],
+			"difficulty": 7
 		},
 		"ex_livre": {
 			"importance": {
@@ -76,7 +81,8 @@
 			],
 			"de": [
 				"Er liest ein Buch."
-			]
+			],
+			"difficulty": 6
 		},
 		"ex_film": {
 			"importance": {
@@ -87,7 +93,8 @@
 			],
 			"de": [
 				"Ich will einen Film sehen."
-			]
+			],
+			"difficulty": 9
 		},
 		"ex_maison": {
 			"importance": {
@@ -98,7 +105,8 @@
 			],
 			"de": [
 				"Er hat das Haus verlassen."
-			]
+			],
+			"difficulty": 10
 		},
 		"ex_question_cinema": {
 			"importance": {
@@ -109,7 +117,8 @@
 			],
 			"de": [
 				"Gehen Sie ins Kino?"
-			]
+			],
+			"difficulty": 9
 		},
 		"ex_question_livre": {
 			"importance": {
@@ -120,7 +129,8 @@
 			],
 			"de": [
 				"Liest du ein Buch?"
-			]
+			],
+			"difficulty": 8
 		},
 		"ex_quand": {
 			"importance": {
@@ -131,7 +141,8 @@
 			],
 			"de": [
 				"Wann kommst du?"
-			]
+			],
+			"difficulty": 10
 		},
 		"ex_ou": {
 			"importance": {
@@ -142,7 +153,8 @@
 			],
 			"de": [
 				"Wo wohnt er?"
-			]
+			],
+			"difficulty": 7
 		},
 		"ex_sait_cinema": {
 			"importance": {
@@ -153,7 +165,8 @@
 			],
 			"de": [
 				"Ich weiß, dass er ins Kino geht."
-			]
+			],
+			"difficulty": 11
 		},
 		"ex_dit_livre": {
 			"importance": {
@@ -164,7 +177,8 @@
 			],
 			"de": [
 				"Er sagt, dass er ein Buch liest."
-			]
+			],
+			"difficulty": 11
 		},
 		"ex_bus": {
 			"importance": {
@@ -175,7 +189,8 @@
 			],
 			"de": [
 				"Er fährt jeden Tag mit dem Bus zur Arbeit."
-			]
+			],
+			"difficulty": 14
 		},
 		"ex_restes": {
 			"importance": {
@@ -186,7 +201,8 @@
 			],
 			"de": [
 				"Wir haben gestern wegen des Wetters zu Hause geblieben."
-			]
+			],
+			"difficulty": 15
 		}
 	}
 }
