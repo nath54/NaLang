@@ -22,7 +22,7 @@
 			"fr": [
 				"le garçon"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"n_girl": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"la fille"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"n_book": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"le livre"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"n_table": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"la table"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"n_man": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"l'homme"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"n_woman": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"la femme"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"fromage": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"le fromage"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"mouvement": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"le mouvement"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"bureau": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"le bureau"
 			],
-			"difficulty": 5
+			"difficulty": 10
 		},
 		"tourisme": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"le tourisme"
 			],
-			"difficulty": 6
+			"difficulty": 12
 		},
 		"miroir": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"le miroir"
 			],
-			"difficulty": 6
+			"difficulty": 12
 		},
 		"nation": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"la nation"
 			],
-			"difficulty": 6
+			"difficulty": 14
 		},
 		"decision": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"la décision"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"beaute": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"la beauté"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"baguette": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"la baguette"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"chance": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"la chance"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"patience": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"la patience"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"probleme": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"le problème"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"acteur": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"un acteur"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"actrice": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"une actrice"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"etudiant_m": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"un étudiant"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"etudiante_f": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"une étudiante"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"ami_m": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"un ami"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"amie_f": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"une amie"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"medecin": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"un médecin"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"small_boy": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"un petit garçon"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"small_girl": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"une petite fille"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"interesting_book": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"le livre intéressant"
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"interesting_table": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"la table intéressante"
 			],
-			"difficulty": 7
+			"difficulty": 24
 		}
 	}
 }

@@ -22,7 +22,7 @@
 			"de": [
 				"lernen"
 			],
-			"difficulty": 7
+			"difficulty": 18
 		},
 		"inf_essen": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"essen"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"inf_koennen": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"können"
 			],
-			"difficulty": 12
+			"difficulty": 18
 		},
 		"lernen_ich": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"ich lerne"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"lernen_du": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"du lernst"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"lernen_er": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"er / sie / es lernt"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"lernen_wir": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"wir lernen"
 			],
-			"difficulty": 7
+			"difficulty": 32
 		},
 		"lernen_ihr": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"ihr lernt"
 			],
-			"difficulty": 8
+			"difficulty": 32
 		},
 		"lernen_sie": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"sie / Sie lernen"
 			],
-			"difficulty": 8
+			"difficulty": 32
 		},
 		"essen_ich": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"ich esse"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"essen_du": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"du isst"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"essen_er": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"er / sie / es isst"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"essen_wir": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"wir essen"
 			],
-			"difficulty": 6
+			"difficulty": 30
 		},
 		"essen_ihr": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"ihr esst"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"essen_sie": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"sie / Sie essen"
 			],
-			"difficulty": 7
+			"difficulty": 30
 		},
 		"koennen_ich": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"ich kann"
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"koennen_du": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"du kannst"
 			],
-			"difficulty": 11
+			"difficulty": 28
 		},
 		"koennen_er": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"er / sie / es kann"
 			],
-			"difficulty": 10
+			"difficulty": 28
 		},
 		"koennen_wir": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"wir können"
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"koennen_ihr": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"ihr könnt"
 			],
-			"difficulty": 11
+			"difficulty": 30
 		},
 		"koennen_sie": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"sie / Sie können"
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"ex_lernen": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"Ich lerne Deutsch."
 			],
-			"difficulty": 9
+			"difficulty": 36
 		},
 		"ex_brot": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"Er isst gern Brot."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"ex_sprechen": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"de": [
 				"Wir können Deutsch sprechen."
 			],
-			"difficulty": 12
+			"difficulty": 36
 		},
 		"ex_buch": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"de": [
 				"Ich lese ein Buch."
 			],
-			"difficulty": 6
+			"difficulty": 32
 		},
 		"ex_kaffee": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"de": [
 				"Jeden Morgen trinke ich Kaffee."
 			],
-			"difficulty": 10
+			"difficulty": 36
 		},
 		"ex_erde": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"de": [
 				"Die Erde ist rund."
 			],
-			"difficulty": 7
+			"difficulty": 32
 		},
 		"ex_geht": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"de": [
 				"Wie geht es dir?"
 			],
-			"difficulty": 8
+			"difficulty": 34
 		},
 		"ex_regnet": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"de": [
 				"Es regnet."
 			],
-			"difficulty": 6
+			"difficulty": 32
 		},
 		"ex_hunger": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"de": [
 				"Ich habe Hunger."
 			],
-			"difficulty": 7
+			"difficulty": 32
 		},
 		"ex_nach_hause": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"de": [
 				"Wir fahren nach Hause."
 			],
-			"difficulty": 10
+			"difficulty": 36
 		}
 	}
 }

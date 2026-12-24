@@ -22,7 +22,7 @@
 			"fr": [
 				"L'homme qui parle est mon oncle."
 			],
-			"difficulty": 12
+			"difficulty": 34
 		},
 		"qui_medecin": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"La femme qui travaille ici est médecin."
 			],
-			"difficulty": 12
+			"difficulty": 34
 		},
 		"que_livre": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"Le livre que je lis est intéressant."
 			],
-			"difficulty": 12
+			"difficulty": 36
 		},
 		"que_femme": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"La femme que je connais est médecin."
 			],
-			"difficulty": 12
+			"difficulty": 36
 		},
 		"dont_livre": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"Le livre dont je parle est intéressant."
 			],
-			"difficulty": 13
+			"difficulty": 40
 		},
 		"dont_personne": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"La personne dont tu parles est mon amie."
 			],
-			"difficulty": 13
+			"difficulty": 40
 		},
 		"ou_maison": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"La maison où j'habite est petite."
 			],
-			"difficulty": 12
+			"difficulty": 38
 		},
 		"ou_jour": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"Le jour où nous sommes arrivés était pluvieux."
 			],
-			"difficulty": 12
+			"difficulty": 42
 		},
 		"leq_m": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"lequel"
 			],
-			"difficulty": 8
+			"difficulty": 32
 		},
 		"leq_f": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"laquelle"
 			],
-			"difficulty": 8
+			"difficulty": 32
 		},
 		"leq_mp": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"lesquels"
 			],
-			"difficulty": 8
+			"difficulty": 34
 		},
 		"leq_fp": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"lesquelles"
 			],
-			"difficulty": 8
+			"difficulty": 34
 		},
 		"contract_auquel": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"auquel"
 			],
-			"difficulty": 9
+			"difficulty": 36
 		},
 		"contract_alaquelle": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"à laquelle"
 			],
-			"difficulty": 9
+			"difficulty": 36
 		},
 		"contract_auxquels": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"auxquels"
 			],
-			"difficulty": 9
+			"difficulty": 36
 		},
 		"contract_auxquelles": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"auxquelles"
 			],
-			"difficulty": 9
+			"difficulty": 36
 		},
 		"contract_duquel": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"duquel"
 			],
-			"difficulty": 9
+			"difficulty": 38
 		},
 		"contract_delaquelle": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"de laquelle"
 			],
-			"difficulty": 9
+			"difficulty": 38
 		},
 		"ex_pense": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"La personne à laquelle je pense est mon amie."
 			],
-			"difficulty": 14
+			"difficulty": 48
 		},
 		"ex_projet": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"Le projet auquel je travaille est difficile."
 			],
-			"difficulty": 14
+			"difficulty": 48
 		},
 		"ce_qui_role": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"ce qui"
 			],
-			"difficulty": 8
+			"difficulty": 40
 		},
 		"ce_que_role": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"ce que"
 			],
-			"difficulty": 8
+			"difficulty": 40
 		},
 		"ce_dont_role": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"ce dont"
 			],
-			"difficulty": 9
+			"difficulty": 42
 		},
 		"ex_calme": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"Ce qui me surprend, c'est son calme."
 			],
-			"difficulty": 13
+			"difficulty": 48
 		},
 		"ex_apprendre": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"Ce que je veux, c'est apprendre."
 			],
-			"difficulty": 13
+			"difficulty": 46
 		},
 		"ex_repos": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Ce dont j'ai besoin, c'est de repos."
 			],
-			"difficulty": 14
+			"difficulty": 50
 		},
 		"ex_sante": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"Ce qui compte, c'est la santé."
 			],
-			"difficulty": 12
+			"difficulty": 42
 		},
 		"ex_vrai": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"Ce que tu dis est vrai."
 			],
-			"difficulty": 11
+			"difficulty": 42
 		},
 		"ex_important": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"Ce dont je parle est important."
 			],
-			"difficulty": 12
+			"difficulty": 46
 		}
 	}
 }

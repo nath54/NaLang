@@ -22,7 +22,7 @@
 			"fr": [
 				"j'aurais fini"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"avoir_tu": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"tu aurais fini"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"avoir_il": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"il / elle aurait fini"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"avoir_nous": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"nous aurions fini"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"avoir_vous": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"vous auriez fini"
 			],
-			"difficulty": 13
+			"difficulty": 40
 		},
 		"avoir_ils": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"ils / elles auraient fini"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"etre_je": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"je serais parti(e)"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"etre_tu": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"tu serais parti(e)"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"etre_il": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"il / elle serait parti(e)"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"etre_nous": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"nous serions parti(e)s"
 			],
-			"difficulty": 13
+			"difficulty": 42
 		},
 		"etre_vous": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"vous seriez parti(e)(s)"
 			],
-			"difficulty": 13
+			"difficulty": 42
 		},
 		"etre_ils": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"ils / elles seraient parti(e)s"
 			],
-			"difficulty": 12
+			"difficulty": 42
 		},
 		"ex_su": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"Si j'avais su, je serais venu."
 			],
-			"difficulty": 15
+			"difficulty": 50
 		},
 		"ex_etudie": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"Si elle avait étudié, elle aurait réussi."
 			],
-			"difficulty": 16
+			"difficulty": 50
 		},
 		"ex_prefere": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"Nous aurions préféré rester."
 			],
-			"difficulty": 14
+			"difficulty": 48
 		},
 		"ex_du": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"J'aurais dû étudier."
 			],
-			"difficulty": 13
+			"difficulty": 48
 		},
 		"ex_pu": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"Tu aurais pu appeler."
 			],
-			"difficulty": 13
+			"difficulty": 48
 		},
 		"ex_aime": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"J'aurais aimé venir."
 			],
-			"difficulty": 13
+			"difficulty": 48
 		},
 		"ex_elle_pu": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"Elle aurait pu venir."
 			],
-			"difficulty": 13
+			"difficulty": 46
 		},
 		"ex_cles": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"Il aurait oublié ses clés."
 			],
-			"difficulty": 13
+			"difficulty": 44
 		},
 		"ex_gagne": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"Ils auraient gagné."
 			],
-			"difficulty": 12
+			"difficulty": 44
 		},
 		"contrast_present": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Je pourrais venir demain."
 			],
-			"difficulty": 11
+			"difficulty": 36
 		},
 		"contrast_passe": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"J'aurais pu venir hier."
 			],
-			"difficulty": 13
+			"difficulty": 44
 		},
 		"pattern_du": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"j'aurais dû + infinitive"
 			],
-			"difficulty": 9
+			"difficulty": 36
 		},
 		"pattern_pu": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"j'aurais pu + infinitive"
 			],
-			"difficulty": 9
+			"difficulty": 36
 		},
 		"pattern_aime": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"j'aurais aimé + infinitive"
 			],
-			"difficulty": 9
+			"difficulty": 36
 		},
 		"pattern_si": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"si + plus-que-parfait, conditionnel passé"
 			],
-			"difficulty": 9
+			"difficulty": 42
 		},
 		"ex_plus_tot": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"J'aurais dû partir plus tôt."
 			],
-			"difficulty": 14
+			"difficulty": 50
 		},
 		"ex_aide": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"J'aurais pu aider."
 			],
-			"difficulty": 13
+			"difficulty": 46
 		},
 		"ex_voir": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"J'aurais aimé te voir."
 			],
-			"difficulty": 14
+			"difficulty": 50
 		}
 	}
 }

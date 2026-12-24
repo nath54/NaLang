@@ -22,7 +22,7 @@
 			"de": [
 				"Nacht"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"buch": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"Buch"
 			],
-			"difficulty": 5
+			"difficulty": 6
 		},
 		"achtung": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"Achtung"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"ich": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"Ich"
 			],
-			"difficulty": 2
+			"difficulty": 8
 		},
 		"moechte": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"Möchte"
 			],
-			"difficulty": 8
+			"difficulty": 10
 		},
 		"laecheln": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"Lächeln"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"rot": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"Rot"
 			],
-			"difficulty": 3
+			"difficulty": 8
 		},
 		"zimmer": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"Zimmer"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"auto": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"Auto"
 			],
-			"difficulty": 3
+			"difficulty": 8
 		},
 		"frau": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"Frau"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"tuer": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"Tür"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"reise": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"Reise"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"muede": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"Müde"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"gruen": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"Grün"
 			],
-			"difficulty": 4
+			"difficulty": 8
 		},
 		"suess": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"Süß"
 			],
-			"difficulty": 5
+			"difficulty": 10
 		},
 		"hoeren": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"Hören"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"schoen": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"Schön"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"koenig": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"König"
 			],
-			"difficulty": 5
+			"difficulty": 8
 		},
 		"baer": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"Bär"
 			],
-			"difficulty": 5
+			"difficulty": 12
 		},
 		"maedchen": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"Mädchen"
 			],
-			"difficulty": 5
+			"difficulty": 10
 		},
 		"kaese": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"Käse"
 			],
-			"difficulty": 6
+			"difficulty": 10
 		},
 		"ex_nacht": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"Die Nacht ist schön."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"ex_eis": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"Ich möchte ein Eis."
 			],
-			"difficulty": 11
+			"difficulty": 34
 		},
 		"ex_auto": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"de": [
 				"Das Auto ist rot."
 			],
-			"difficulty": 8
+			"difficulty": 32
 		},
 		"ex_reise": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"de": [
 				"Die Frau reist gerne."
 			],
-			"difficulty": 11
+			"difficulty": 36
 		},
 		"ex_fatigue": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"de": [
 				"Ich bin müde."
 			],
-			"difficulty": 7
+			"difficulty": 32
 		},
 		"ex_beau": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"de": [
 				"Das ist schön."
 			],
-			"difficulty": 6
+			"difficulty": 30
 		},
 		"ex_ours": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"de": [
 				"Der Bär ist groß."
 			],
-			"difficulty": 9
+			"difficulty": 32
 		}
 	}
 }

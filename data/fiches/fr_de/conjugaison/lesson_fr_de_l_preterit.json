@@ -22,7 +22,7 @@
 			"de": [
 				"machen"
 			],
-			"difficulty": 8
+			"difficulty": 12
 		},
 		"inf_gehen": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"gehen"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"inf_sein": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"sein"
 			],
-			"difficulty": 5
+			"difficulty": 12
 		},
 		"inf_haben": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"haben"
 			],
-			"difficulty": 5
+			"difficulty": 12
 		},
 		"inf_werden": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"werden"
 			],
-			"difficulty": 7
+			"difficulty": 12
 		},
 		"inf_kommen": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"kommen"
 			],
-			"difficulty": 6
+			"difficulty": 12
 		},
 		"inf_sehen": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"sehen"
 			],
-			"difficulty": 6
+			"difficulty": 12
 		},
 		"machen_ich": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"ich machte"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"machen_du": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"du machtest"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"machen_er": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"er / sie / es machte"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"machen_wir": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"wir machten"
 			],
-			"difficulty": 7
+			"difficulty": 30
 		},
 		"machen_ihr": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"ihr machtet"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"machen_sie": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"sie / Sie machten"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"gehen_ich": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"ich ging"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"gehen_du": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"du gingst"
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"gehen_er": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"er / sie / es ging"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"gehen_wir": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"wir gingen"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"gehen_ihr": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"ihr gingt"
 			],
-			"difficulty": 9
+			"difficulty": 30
 		},
 		"gehen_sie": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"sie / Sie gingen"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"sein_ich": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"ich war"
 			],
-			"difficulty": 7
+			"difficulty": 30
 		},
 		"haben_ich": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"ich hatte"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"werden_ich": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"ich wurde"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"kommen_ich": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"ich kam"
 			],
-			"difficulty": 7
+			"difficulty": 30
 		},
 		"sehen_ich": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"de": [
 				"ich sah"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"ex_devoirs": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"de": [
 				"Ich machte meine Hausaufgaben."
 			],
-			"difficulty": 10
+			"difficulty": 36
 		},
 		"ex_park": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"de": [
 				"Er ging in den Park."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"ex_berlin": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"de": [
 				"Letztes Jahr besuchten wir Berlin."
 			],
-			"difficulty": 13
+			"difficulty": 38
 		},
 		"ex_roi": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"de": [
 				"Es war einmal ein König."
 			],
-			"difficulty": 10
+			"difficulty": 42
 		},
 		"ex_muede": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"de": [
 				"Ich war gestern müde."
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"ex_spass": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"de": [
 				"Wir hatten viel Spaß."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		}
 	}
 }

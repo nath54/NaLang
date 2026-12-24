@@ -22,7 +22,7 @@
 			"de": [
 				"ich"
 			],
-			"difficulty": 2
+			"difficulty": 12
 		},
 		"pr_tu": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"du"
 			],
-			"difficulty": 2
+			"difficulty": 12
 		},
 		"pr_il": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"er"
 			],
-			"difficulty": 2
+			"difficulty": 12
 		},
 		"pr_elle": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"sie"
 			],
-			"difficulty": 3
+			"difficulty": 12
 		},
 		"pr_es": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"es"
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"pr_nous": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"wir"
 			],
-			"difficulty": 2
+			"difficulty": 12
 		},
 		"pr_ihr": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"ihr"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"pr_ils_elles": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"sie"
 			],
-			"difficulty": 3
+			"difficulty": 14
 		},
 		"pr_sie_formel": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"Sie"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"v_sein": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"sein"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"v_haben": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"haben"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"v_wohnen": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"wohnen"
 			],
-			"difficulty": 6
+			"difficulty": 14
 		},
 		"v_kommen": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"kommen"
 			],
-			"difficulty": 6
+			"difficulty": 14
 		},
 		"v_lernen": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"lernen"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"v_machen": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"machen"
 			],
-			"difficulty": 8
+			"difficulty": 14
 		},
 		"v_gehen": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"gehen"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"v_sprechen": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"sprechen"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"sein_ich": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"ich bin"
 			],
-			"difficulty": 6
+			"difficulty": 22
 		},
 		"sein_du": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"du bist"
 			],
-			"difficulty": 6
+			"difficulty": 22
 		},
 		"sein_er": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"er / sie / es ist"
 			],
-			"difficulty": 8
+			"difficulty": 22
 		},
 		"sein_wir": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"wir sind"
 			],
-			"difficulty": 6
+			"difficulty": 24
 		},
 		"sein_ihr": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"ihr seid"
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"sein_sie": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"sie sind"
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"sein_Sie": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"de": [
 				"Sie sind"
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"haben_ich": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"de": [
 				"ich habe"
 			],
-			"difficulty": 5
+			"difficulty": 24
 		},
 		"haben_du": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"de": [
 				"du hast"
 			],
-			"difficulty": 5
+			"difficulty": 24
 		},
 		"haben_er": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"de": [
 				"er / sie / es hat"
 			],
-			"difficulty": 6
+			"difficulty": 24
 		},
 		"haben_wir": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"de": [
 				"wir haben"
 			],
-			"difficulty": 5
+			"difficulty": 28
 		},
 		"haben_ihr": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"de": [
 				"ihr habt"
 			],
-			"difficulty": 6
+			"difficulty": 28
 		},
 		"haben_sie": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"de": [
 				"sie haben"
 			],
-			"difficulty": 6
+			"difficulty": 28
 		},
 		"haben_Sie": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"de": [
 				"Sie haben"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		}
 	}
 }

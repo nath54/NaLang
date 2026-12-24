@@ -22,7 +22,7 @@
 			"fr": [
 				"je parlerai"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"ex_finiras": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"tu finiras"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"ex_vendra": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"il / elle / on vendra"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"ex_partirons": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"nous partirons"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"ex_viendrez": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"vous viendrez"
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"ex_auront": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"ils / elles auront"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"irr_etre": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"je serai"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"irr_avoir": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"j'aurai"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"irr_aller": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"j'irai"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"irr_faire": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"je ferai"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"irr_pouvoir": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"je pourrai"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"irr_vouloir": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"je voudrai"
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"irr_devoir": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"je devrai"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"irr_venir": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"je viendrai"
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"irr_voir": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"je verrai"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"irr_savoir": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"je saurai"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"use_directeur": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"Je parlerai au directeur demain."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"use_semaine": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"Elle viendra la semaine prochaine."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"use_paris": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"Nous irons à Paris cet été."
 			],
-			"difficulty": 10
+			"difficulty": 36
 		},
 		"use_reponse": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"Ils auront une réponse bientôt."
 			],
-			"difficulty": 11
+			"difficulty": 34
 		},
 		"use_pluie": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"Il pleuvra demain."
 			],
-			"difficulty": 7
+			"difficulty": 32
 		},
 		"use_appeler": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Je t'appellerai."
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"use_projet": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Le projet sera terminé en 2030."
 			],
-			"difficulty": 11
+			"difficulty": 34
 		},
 		"neg_parlerai": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"Je ne parlerai pas."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"neg_viendra": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"Elle ne viendra pas."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"neg_oublierons": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Nous n'oublierons pas."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"contrast_proche": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"Je vais partir dans cinq minutes."
 			],
-			"difficulty": 9
+			"difficulty": 30
 		},
 		"contrast_simple": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"Je partirai l'année prochaine."
 			],
-			"difficulty": 10
+			"difficulty": 34
 		}
 	}
 }

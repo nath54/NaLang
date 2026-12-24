@@ -22,7 +22,7 @@
 			"fr": [
 				"avoir le coup de foudre"
 			],
-			"difficulty": 9
+			"difficulty": 52
 		},
 		"id_mal": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"avoir du mal à"
 			],
-			"difficulty": 8
+			"difficulty": 46
 		},
 		"id_lune": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"être dans la lune"
 			],
-			"difficulty": 8
+			"difficulty": 54
 		},
 		"id_lapin": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"poser un lapin"
 			],
-			"difficulty": 9
+			"difficulty": 50
 		},
 		"id_chat": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"avoir un chat dans la gorge"
 			],
-			"difficulty": 9
+			"difficulty": 64
 		},
 		"id_pieds": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"casser les pieds à quelqu'un"
 			],
-			"difficulty": 9
+			"difficulty": 46
 		},
 		"id_mouche": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"prendre la mouche"
 			],
-			"difficulty": 9
+			"difficulty": 50
 		},
 		"id_plat": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"mettre les pieds dans le plat"
 			],
-			"difficulty": 10
+			"difficulty": 58
 		},
 		"id_bras": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"avoir le bras long"
 			],
-			"difficulty": 9
+			"difficulty": 50
 		},
 		"id_peau": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"être bien dans sa peau"
 			],
-			"difficulty": 9
+			"difficulty": 52
 		},
 		"ex_foudre": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"J'ai eu le coup de foudre pour elle."
 			],
-			"difficulty": 12
+			"difficulty": 58
 		},
 		"ex_mal": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"J'ai du mal à me lever le matin."
 			],
-			"difficulty": 11
+			"difficulty": 52
 		},
 		"ex_lune": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"Il est toujours dans la lune."
 			],
-			"difficulty": 10
+			"difficulty": 50
 		},
 		"ex_lapin": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"Elle m'a posé un lapin hier."
 			],
-			"difficulty": 12
+			"difficulty": 54
 		},
 		"ex_pieds": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"Tu me casses les pieds !"
 			],
-			"difficulty": 10
+			"difficulty": 46
 		},
 		"body_coeur": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"avoir le cœur sur la main"
 			],
-			"difficulty": 10
+			"difficulty": 50
 		},
 		"body_terre": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"avoir les pieds sur terre"
 			],
-			"difficulty": 10
+			"difficulty": 52
 		},
 		"body_nuages": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"avoir la tête dans les nuages"
 			],
-			"difficulty": 10
+			"difficulty": 54
 		},
 		"body_pays": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"avoir le mal du pays"
 			],
-			"difficulty": 9
+			"difficulty": 56
 		},
 		"body_ventre": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"avoir les yeux plus gros que le ventre"
 			],
-			"difficulty": 12
+			"difficulty": 62
 		},
 		"prov_verra": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"Qui vivra verra."
 			],
-			"difficulty": 11
+			"difficulty": 58
 		},
 		"prov_fumee": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Il n'y a pas de fumée sans feu."
 			],
-			"difficulty": 12
+			"difficulty": 60
 		},
 		"prov_tard": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Mieux vaut tard que jamais."
 			],
-			"difficulty": 10
+			"difficulty": 44
 		},
 		"prov_moine": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"L'habit ne fait pas le moine."
 			],
-			"difficulty": 12
+			"difficulty": 56
 		},
 		"prov_nid": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"Petit à petit, l'oiseau fait son nid."
 			],
-			"difficulty": 13
+			"difficulty": 58
 		},
 		"prov_pluie": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Après la pluie, le beau temps."
 			],
-			"difficulty": 10
+			"difficulty": 52
 		},
 		"prov_vase": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"C'est la goutte d'eau qui fait déborder le vase."
 			],
-			"difficulty": 14
+			"difficulty": 62
 		},
 		"prov_pouvoir": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"Vouloir, c'est pouvoir."
 			],
-			"difficulty": 9
+			"difficulty": 54
 		},
 		"prov_veut": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"Quand on veut, on peut."
 			],
-			"difficulty": 9
+			"difficulty": 54
 		},
 		"expr_cordes": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"Il pleut des cordes."
 			],
-			"difficulty": 9
+			"difficulty": 50
 		},
 		"expr_yeux": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"Ça coûte les yeux de la tête."
 			],
-			"difficulty": 10
+			"difficulty": 64
 		},
 		"expr_creve": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"Je suis crevé(e)."
 			],
-			"difficulty": 8
+			"difficulty": 42
 		},
 		"expr_marche": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"Ça marche !"
 			],
-			"difficulty": 7
+			"difficulty": 34
 		},
 		"expr_mer": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"fr": [
 				"Ce n'est pas la mer à boire."
 			],
-			"difficulty": 11
+			"difficulty": 54
 		}
 	}
 }

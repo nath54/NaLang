@@ -22,7 +22,7 @@
 			"de": [
 				"eins"
 			],
-			"difficulty": 1
+			"difficulty": 14
 		},
 		"n2": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"zwei"
 			],
-			"difficulty": 1
+			"difficulty": 16
 		},
 		"n3": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"drei"
 			],
-			"difficulty": 1
+			"difficulty": 20
 		},
 		"n4": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"vier"
 			],
-			"difficulty": 2
+			"difficulty": 22
 		},
 		"n5": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"fünf"
 			],
-			"difficulty": 2
+			"difficulty": 24
 		},
 		"n6": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"sechs"
 			],
-			"difficulty": 2
+			"difficulty": 24
 		},
 		"n7": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"sieben"
 			],
-			"difficulty": 3
+			"difficulty": 26
 		},
 		"n8": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"acht"
 			],
-			"difficulty": 3
+			"difficulty": 26
 		},
 		"n9": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"neun"
 			],
-			"difficulty": 3
+			"difficulty": 28
 		},
 		"n10": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"zehn"
 			],
-			"difficulty": 3
+			"difficulty": 26
 		},
 		"viel": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"viel"
 			],
-			"difficulty": 4
+			"difficulty": 10
 		},
 		"wenig": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"wenig"
 			],
-			"difficulty": 4
+			"difficulty": 10
 		},
 		"einige": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"einige"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"mehrere": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"mehrere"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"ein_paar": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"ein paar"
 			],
-			"difficulty": 5
+			"difficulty": 22
 		},
 		"ein_bisschen": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"ein bisschen"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"eine_menge": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"eine Menge"
 			],
-			"difficulty": 7
+			"difficulty": 22
 		},
 		"kein": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"kein"
 			],
-			"difficulty": 12
+			"difficulty": 18
 		},
 		"nichts": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"nichts"
 			],
-			"difficulty": 3
+			"difficulty": 12
 		},
 		"ex_pommes": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"Ich habe drei Äpfel."
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"ex_eau": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"Es gibt viel Wasser."
 			],
-			"difficulty": 9
+			"difficulty": 24
 		},
 		"ex_lait": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"Er trinkt wenig Milch."
 			],
-			"difficulty": 9
+			"difficulty": 24
 		},
 		"ex_livres": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"Ich habe einige Bücher."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"ex_problemes": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"de": [
 				"Es gibt mehrere Probleme."
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"ex_minutes": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"de": [
 				"Ich brauche ein paar Minuten."
 			],
-			"difficulty": 11
+			"difficulty": 26
 		},
 		"ex_temps": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"de": [
 				"Hast du ein bisschen Zeit?"
 			],
-			"difficulty": 9
+			"difficulty": 24
 		},
 		"ex_argent": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"de": [
 				"Er hat eine Menge Geld."
 			],
-			"difficulty": 11
+			"difficulty": 30
 		},
 		"ex_pas_argent": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"de": [
 				"Ich habe kein Geld."
 			],
-			"difficulty": 9
+			"difficulty": 28
 		},
 		"ex_rien_faire": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"de": [
 				"Es gibt nichts zu tun."
 			],
-			"difficulty": 9
+			"difficulty": 26
 		}
 	}
 }

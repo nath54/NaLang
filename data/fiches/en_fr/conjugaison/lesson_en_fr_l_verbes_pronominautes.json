@@ -22,7 +22,7 @@
 			"fr": [
 				"me"
 			],
-			"difficulty": 4
+			"difficulty": 20
 		},
 		"pr_tu": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"te"
 			],
-			"difficulty": 4
+			"difficulty": 20
 		},
 		"pr_il": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"se"
 			],
-			"difficulty": 4
+			"difficulty": 20
 		},
 		"pr_nous": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"nous"
 			],
-			"difficulty": 4
+			"difficulty": 20
 		},
 		"pr_vous": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"vous"
 			],
-			"difficulty": 5
+			"difficulty": 20
 		},
 		"pr_ils": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"se"
 			],
-			"difficulty": 4
+			"difficulty": 20
 		},
 		"lever_je": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"je me lève"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"lever_tu": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"tu te lèves"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"lever_il": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"il / elle se lève"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"lever_nous": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"nous nous levons"
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"lever_vous": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"vous vous levez"
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"lever_ils": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"ils / elles se lèvent"
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"v_lever": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"se lever"
 			],
-			"difficulty": 7
+			"difficulty": 24
 		},
 		"v_coucher": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"se coucher"
 			],
-			"difficulty": 7
+			"difficulty": 26
 		},
 		"v_appeler": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"s'appeler"
 			],
-			"difficulty": 6
+			"difficulty": 30
 		},
 		"v_habiller": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"s'habiller"
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"v_laver": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"se laver"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"v_reveiller": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"se réveiller"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"v_reposer": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"se reposer"
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"v_amuser": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"s'amuser"
 			],
-			"difficulty": 7
+			"difficulty": 26
 		},
 		"v_souvenir": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"se souvenir"
 			],
-			"difficulty": 8
+			"difficulty": 30
 		},
 		"neg_lever": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Je ne me lève pas tôt."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"neg_coucher": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Il ne se couche pas tard."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"neg_reposer": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"Nous ne nous reposons pas."
 			],
-			"difficulty": 9
+			"difficulty": 36
 		},
 		"pc_lever": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"Je me suis levé(e)."
 			],
-			"difficulty": 10
+			"difficulty": 38
 		},
 		"pc_coucher": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Elle s'est couchée."
 			],
-			"difficulty": 10
+			"difficulty": 38
 		},
 		"pc_amuser": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"Nous nous sommes amusés."
 			],
-			"difficulty": 11
+			"difficulty": 40
 		},
 		"pc_reveiller": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"Ils se sont réveillés."
 			],
-			"difficulty": 11
+			"difficulty": 40
 		},
 		"imp_leve_toi": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"Lève-toi !"
 			],
-			"difficulty": 8
+			"difficulty": 40
 		},
 		"imp_levons_nous": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"Levons-nous !"
 			],
-			"difficulty": 9
+			"difficulty": 42
 		},
 		"imp_levez_vous": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"Levez-vous !"
 			],
-			"difficulty": 9
+			"difficulty": 42
 		},
 		"imp_neg": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"Ne te lève pas !"
 			],
-			"difficulty": 10
+			"difficulty": 44
 		},
 		"v_appeler_nonref": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"appeler"
 			],
-			"difficulty": 5
+			"difficulty": 24
 		}
 	}
 }

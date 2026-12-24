@@ -22,7 +22,7 @@
 			"fr": [
 				"du"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"part_de_la": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"de la"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"part_de_l": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"de l'"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"part_des": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"des"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"some_bread": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"du pain"
 			],
-			"difficulty": 5
+			"difficulty": 22
 		},
 		"some_soup": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"de la soupe"
 			],
-			"difficulty": 5
+			"difficulty": 22
 		},
 		"some_water": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"de l'eau"
 			],
-			"difficulty": 5
+			"difficulty": 22
 		},
 		"some_fruit": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"des fruits"
 			],
-			"difficulty": 5
+			"difficulty": 24
 		},
 		"eat_cheese": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"Je mange du fromage."
 			],
-			"difficulty": 8
+			"difficulty": 26
 		},
 		"drink_water": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"Elle boit de l'eau."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"buy_vegetables": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"Nous achetons des légumes."
 			],
-			"difficulty": 9
+			"difficulty": 26
 		},
 		"eat_bread": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"Je mange du pain."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"drink_coffee": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"Je bois du café."
 			],
-			"difficulty": 8
+			"difficulty": 24
 		},
 		"neg_bread": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"Je n'ai pas de pain."
 			],
-			"difficulty": 8
+			"difficulty": 32
 		},
 		"neg_water": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"Il n'y a pas d'eau."
 			],
-			"difficulty": 8
+			"difficulty": 32
 		},
 		"lot_work": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"J'ai beaucoup de travail."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"little_time": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"Elle a peu de temps."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"beaucoup_de": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"beaucoup de"
 			],
-			"difficulty": 5
+			"difficulty": 20
 		},
 		"peu_de": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"peu de"
 			],
-			"difficulty": 5
+			"difficulty": 22
 		},
 		"assez_de": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"assez de"
 			],
-			"difficulty": 5
+			"difficulty": 24
 		},
 		"verre_de": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"un verre de"
 			],
-			"difficulty": 6
+			"difficulty": 28
 		},
 		"a_plus_le": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"au"
 			],
-			"difficulty": 5
+			"difficulty": 22
 		},
 		"a_plus_les": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"aux"
 			],
-			"difficulty": 5
+			"difficulty": 22
 		},
 		"go_cinema": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"Je vais au cinéma."
 			],
-			"difficulty": 8
+			"difficulty": 32
 		},
 		"speak_children": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"Je parle aux enfants."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"go_beach": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Je vais à la plage."
 			],
-			"difficulty": 8
+			"difficulty": 34
 		},
 		"at_school": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"Je suis à l'école."
 			],
-			"difficulty": 8
+			"difficulty": 34
 		},
 		"de_plus_le": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"du"
 			],
-			"difficulty": 5
+			"difficulty": 34
 		},
 		"de_plus_les": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"des"
 			],
-			"difficulty": 5
+			"difficulty": 36
 		},
 		"from_market": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"Je viens du marché."
 			],
-			"difficulty": 9
+			"difficulty": 38
 		},
 		"about_books": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"Je parle des livres."
 			],
-			"difficulty": 9
+			"difficulty": 38
 		},
 		"from_beach": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"Je viens de la plage."
 			],
-			"difficulty": 9
+			"difficulty": 38
 		},
 		"leave_school": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"Je sors de l'école."
 			],
-			"difficulty": 9
+			"difficulty": 38
 		}
 	}
 }

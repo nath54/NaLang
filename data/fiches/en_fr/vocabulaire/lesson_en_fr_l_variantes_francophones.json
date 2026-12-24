@@ -22,7 +22,7 @@
 			"fr": [
 				"soixante-dix"
 			],
-			"difficulty": 7
+			"difficulty": 14
 		},
 		"num70_be_ch": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"septante"
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"num80_fr_be": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"quatre-vingts"
 			],
-			"difficulty": 8
+			"difficulty": 16
 		},
 		"num80_ch": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"huitante"
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"num90_fr": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"quatre-vingt-dix"
 			],
-			"difficulty": 8
+			"difficulty": 16
 		},
 		"num90_be_ch": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"nonante"
 			],
-			"difficulty": 8
+			"difficulty": 18
 		},
 		"ex_septante": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"En Belgique, 70 se dit septante."
 			],
-			"difficulty": 11
+			"difficulty": 34
 		},
 		"ex_huitante": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"En Suisse, 80 se dit huitante."
 			],
-			"difficulty": 11
+			"difficulty": 34
 		},
 		"ex_nonante": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"En Belgique, 90 se dit nonante."
 			],
-			"difficulty": 11
+			"difficulty": 34
 		},
 		"car_fr": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"une voiture"
 			],
-			"difficulty": 4
+			"difficulty": 10
 		},
 		"car_qc": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"un char"
 			],
-			"difficulty": 7
+			"difficulty": 10
 		},
 		"phone_fr": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"un portable"
 			],
-			"difficulty": 5
+			"difficulty": 14
 		},
 		"phone_qc": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"un cellulaire"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"phone_be": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"un GSM"
 			],
-			"difficulty": 6
+			"difficulty": 18
 		},
 		"gum_fr": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"un chewing-gum"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"gum_qc": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"une gomme"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"gum_be": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"une chique"
 			],
-			"difficulty": 7
+			"difficulty": 20
 		},
 		"ex_char": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"Au Québec, on dit « char » pour « voiture »."
 			],
-			"difficulty": 11
+			"difficulty": 34
 		},
 		"ex_gsm": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"En Belgique, on dit « GSM » pour « portable »."
 			],
-			"difficulty": 11
+			"difficulty": 36
 		},
 		"ex_tsu": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"Au Québec, « tu » se prononce souvent « tsu »."
 			],
-			"difficulty": 12
+			"difficulty": 38
 		},
 		"ex_accent": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"Il parle avec un accent québécois."
 			],
-			"difficulty": 11
+			"difficulty": 38
 		},
 		"region_be": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"la Belgique"
 			],
-			"difficulty": 4
+			"difficulty": 18
 		},
 		"region_ch": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"la Suisse"
 			],
-			"difficulty": 4
+			"difficulty": 18
 		},
 		"region_ca": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"le Canada"
 			],
-			"difficulty": 4
+			"difficulty": 16
 		},
 		"region_qc": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"le Québec"
 			],
-			"difficulty": 5
+			"difficulty": 16
 		},
 		"region_fr": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"la France"
 			],
-			"difficulty": 3
+			"difficulty": 16
 		},
 		"region_africa": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"l'Afrique francophone"
 			],
-			"difficulty": 7
+			"difficulty": 28
 		},
 		"ex_continents": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"Le français est parlé sur plusieurs continents."
 			],
-			"difficulty": 11
+			"difficulty": 42
 		},
 		"ex_region": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"Chaque région a son accent et son vocabulaire."
 			],
-			"difficulty": 13
+			"difficulty": 42
 		}
 	}
 }

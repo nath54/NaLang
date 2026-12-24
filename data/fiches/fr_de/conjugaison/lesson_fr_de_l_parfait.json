@@ -22,7 +22,7 @@
 			"de": [
 				"haben"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"aux_sein": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"sein"
 			],
-			"difficulty": 5
+			"difficulty": 18
 		},
 		"pp_machen": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"gemacht"
 			],
-			"difficulty": 7
+			"difficulty": 22
 		},
 		"pp_sehen": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"gesehen"
 			],
-			"difficulty": 8
+			"difficulty": 22
 		},
 		"pp_essen": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"gegessen"
 			],
-			"difficulty": 7
+			"difficulty": 22
 		},
 		"pp_gehen": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"gegangen"
 			],
-			"difficulty": 8
+			"difficulty": 22
 		},
 		"pp_bleiben": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"geblieben"
 			],
-			"difficulty": 8
+			"difficulty": 22
 		},
 		"pp_werden": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"geworden"
 			],
-			"difficulty": 8
+			"difficulty": 22
 		},
 		"v_kommen": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"kommen"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"v_gehen": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"gehen"
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"v_fahren": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"fahren"
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"v_werden": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"werden"
 			],
-			"difficulty": 7
+			"difficulty": 16
 		},
 		"v_sterben": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"sterben"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"v_bleiben": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"bleiben"
 			],
-			"difficulty": 6
+			"difficulty": 16
 		},
 		"v_passieren": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"passieren"
 			],
-			"difficulty": 8
+			"difficulty": 16
 		},
 		"haben_ich": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"ich habe gemacht"
 			],
-			"difficulty": 8
+			"difficulty": 40
 		},
 		"haben_du": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"de": [
 				"du hast gemacht"
 			],
-			"difficulty": 8
+			"difficulty": 40
 		},
 		"haben_er": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"de": [
 				"er / sie / es hat gemacht"
 			],
-			"difficulty": 9
+			"difficulty": 40
 		},
 		"haben_wir": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"wir haben gemacht"
 			],
-			"difficulty": 8
+			"difficulty": 42
 		},
 		"haben_ihr": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"de": [
 				"ihr habt gemacht"
 			],
-			"difficulty": 9
+			"difficulty": 42
 		},
 		"haben_sie": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"de": [
 				"sie haben gemacht"
 			],
-			"difficulty": 8
+			"difficulty": 42
 		},
 		"sein_ich": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"ich bin gegangen"
 			],
-			"difficulty": 10
+			"difficulty": 40
 		},
 		"sein_du": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"du bist gegangen"
 			],
-			"difficulty": 10
+			"difficulty": 40
 		},
 		"sein_er": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"de": [
 				"er / sie / es ist gegangen"
 			],
-			"difficulty": 11
+			"difficulty": 40
 		},
 		"sein_wir": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"de": [
 				"wir sind gegangen"
 			],
-			"difficulty": 10
+			"difficulty": 42
 		},
 		"sein_ihr": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"de": [
 				"ihr seid gegangen"
 			],
-			"difficulty": 11
+			"difficulty": 42
 		},
 		"sein_sie": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"de": [
 				"sie sind gegangen"
 			],
-			"difficulty": 10
+			"difficulty": 42
 		},
 		"ex_manger": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"de": [
 				"Ich habe gegessen."
 			],
-			"difficulty": 8
+			"difficulty": 38
 		},
 		"ex_aller": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"de": [
 				"Er ist gegangen."
 			],
-			"difficulty": 8
+			"difficulty": 34
 		},
 		"ex_rester": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"de": [
 				"Sie ist geblieben."
 			],
-			"difficulty": 9
+			"difficulty": 34
 		},
 		"ex_film": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"de": [
 				"Sie haben gestern einen Film gesehen."
 			],
-			"difficulty": 12
+			"difficulty": 38
 		},
 		"ex_medecin": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"de": [
 				"Er ist Arzt geworden."
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"ex_maison": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"de": [
 				"Ich bin nach Hause gegangen."
 			],
-			"difficulty": 11
+			"difficulty": 40
 		}
 	}
 }
