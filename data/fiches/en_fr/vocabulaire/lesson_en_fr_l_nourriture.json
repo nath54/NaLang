@@ -21,7 +21,8 @@
 			],
 			"fr": [
 				"le petit-déjeuner"
-			]
+			],
+			"difficulty": 5
 		},
 		"meal_lunch": {
 			"importance": {
@@ -32,7 +33,8 @@
 			],
 			"fr": [
 				"le déjeuner"
-			]
+			],
+			"difficulty": 5
 		},
 		"meal_dinner": {
 			"importance": {
@@ -43,7 +45,8 @@
 			],
 			"fr": [
 				"le dîner"
-			]
+			],
+			"difficulty": 5
 		},
 		"meal_snack": {
 			"importance": {
@@ -54,7 +57,8 @@
 			],
 			"fr": [
 				"le goûter"
-			]
+			],
+			"difficulty": 7
 		},
 		"meal_apero": {
 			"importance": {
@@ -65,7 +69,8 @@
 			],
 			"fr": [
 				"l'apéritif"
-			]
+			],
+			"difficulty": 9
 		},
 		"ex_breakfast": {
 			"importance": {
@@ -76,7 +81,8 @@
 			],
 			"fr": [
 				"Je prends le petit-déjeuner à sept heures."
-			]
+			],
+			"difficulty": 9
 		},
 		"ex_dinner": {
 			"importance": {
@@ -87,7 +93,8 @@
 			],
 			"fr": [
 				"Nous dînons à huit heures."
-			]
+			],
+			"difficulty": 9
 		},
 		"food_pain": {
 			"importance": {
@@ -98,7 +105,8 @@
 			],
 			"fr": [
 				"le pain"
-			]
+			],
+			"difficulty": 4
 		},
 		"food_fromage": {
 			"importance": {
@@ -109,7 +117,8 @@
 			],
 			"fr": [
 				"le fromage"
-			]
+			],
+			"difficulty": 5
 		},
 		"food_beurre": {
 			"importance": {
@@ -120,7 +129,8 @@
 			],
 			"fr": [
 				"le beurre"
-			]
+			],
+			"difficulty": 5
 		},
 		"food_oeuf": {
 			"importance": {
@@ -131,7 +141,8 @@
 			],
 			"fr": [
 				"un œuf"
-			]
+			],
+			"difficulty": 4
 		},
 		"food_viande": {
 			"importance": {
@@ -142,7 +153,8 @@
 			],
 			"fr": [
 				"la viande"
-			]
+			],
+			"difficulty": 4
 		},
 		"food_poulet": {
 			"importance": {
@@ -153,7 +165,8 @@
 			],
 			"fr": [
 				"le poulet"
-			]
+			],
+			"difficulty": 4
 		},
 		"food_poisson": {
 			"importance": {
@@ -164,7 +177,8 @@
 			],
 			"fr": [
 				"le poisson"
-			]
+			],
+			"difficulty": 4
 		},
 		"food_legumes": {
 			"importance": {
@@ -175,7 +189,8 @@
 			],
 			"fr": [
 				"les légumes"
-			]
+			],
+			"difficulty": 5
 		},
 		"food_fruits": {
 			"importance": {
@@ -186,7 +201,8 @@
 			],
 			"fr": [
 				"les fruits"
-			]
+			],
+			"difficulty": 4
 		},
 		"food_riz": {
 			"importance": {
@@ -197,7 +213,8 @@
 			],
 			"fr": [
 				"le riz"
-			]
+			],
+			"difficulty": 4
 		},
 		"food_pates": {
 			"importance": {
@@ -208,7 +225,8 @@
 			],
 			"fr": [
 				"les pâtes"
-			]
+			],
+			"difficulty": 4
 		},
 		"food_pomme": {
 			"importance": {
@@ -219,7 +237,8 @@
 			],
 			"fr": [
 				"une pomme"
-			]
+			],
+			"difficulty": 4
 		},
 		"food_banane": {
 			"importance": {
@@ -230,7 +249,8 @@
 			],
 			"fr": [
 				"une banane"
-			]
+			],
+			"difficulty": 4
 		},
 		"food_orange": {
 			"importance": {
@@ -241,7 +261,8 @@
 			],
 			"fr": [
 				"une orange"
-			]
+			],
+			"difficulty": 4
 		},
 		"food_fraise": {
 			"importance": {
@@ -252,7 +273,8 @@
 			],
 			"fr": [
 				"une fraise"
-			]
+			],
+			"difficulty": 5
 		},
 		"food_pdt": {
 			"importance": {
@@ -263,7 +285,8 @@
 			],
 			"fr": [
 				"une pomme de terre"
-			]
+			],
+			"difficulty": 5
 		},
 		"food_tomate": {
 			"importance": {
@@ -274,7 +297,8 @@
 			],
 			"fr": [
 				"une tomate"
-			]
+			],
+			"difficulty": 5
 		},
 		"food_carotte": {
 			"importance": {
@@ -285,7 +309,8 @@
 			],
 			"fr": [
 				"une carotte"
-			]
+			],
+			"difficulty": 5
 		},
 		"food_salade": {
 			"importance": {
@@ -296,7 +321,8 @@
 			],
 			"fr": [
 				"une salade"
-			]
+			],
+			"difficulty": 5
 		},
 		"food_soupe": {
 			"importance": {
@@ -307,7 +333,8 @@
 			],
 			"fr": [
 				"la soupe"
-			]
+			],
+			"difficulty": 5
 		},
 		"food_dessert": {
 			"importance": {
@@ -318,7 +345,8 @@
 			],
 			"fr": [
 				"le dessert"
-			]
+			],
+			"difficulty": 5
 		},
 		"food_gateau": {
 			"importance": {
@@ -329,7 +357,8 @@
 			],
 			"fr": [
 				"le gâteau"
-			]
+			],
+			"difficulty": 5
 		},
 		"food_glace": {
 			"importance": {
@@ -340,7 +369,8 @@
 			],
 			"fr": [
 				"la glace"
-			]
+			],
+			"difficulty": 4
 		},
 		"drink_eau": {
 			"importance": {
@@ -351,7 +381,8 @@
 			],
 			"fr": [
 				"l'eau"
-			]
+			],
+			"difficulty": 4
 		},
 		"drink_lait": {
 			"importance": {
@@ -362,7 +393,8 @@
 			],
 			"fr": [
 				"le lait"
-			]
+			],
+			"difficulty": 4
 		},
 		"drink_cafe": {
 			"importance": {
@@ -373,7 +405,8 @@
 			],
 			"fr": [
 				"le café"
-			]
+			],
+			"difficulty": 4
 		},
 		"drink_the": {
 			"importance": {
@@ -384,7 +417,8 @@
 			],
 			"fr": [
 				"le thé"
-			]
+			],
+			"difficulty": 4
 		},
 		"drink_jus": {
 			"importance": {
@@ -395,7 +429,8 @@
 			],
 			"fr": [
 				"le jus"
-			]
+			],
+			"difficulty": 5
 		},
 		"drink_vin": {
 			"importance": {
@@ -406,7 +441,8 @@
 			],
 			"fr": [
 				"le vin"
-			]
+			],
+			"difficulty": 5
 		},
 		"drink_biere": {
 			"importance": {
@@ -417,7 +453,8 @@
 			],
 			"fr": [
 				"la bière"
-			]
+			],
+			"difficulty": 5
 		},
 		"ex_cafe": {
 			"importance": {
@@ -428,7 +465,8 @@
 			],
 			"fr": [
 				"Je voudrais un café, s'il vous plaît."
-			]
+			],
+			"difficulty": 9
 		},
 		"ex_eau": {
 			"importance": {
@@ -439,7 +477,8 @@
 			],
 			"fr": [
 				"Un verre d'eau, s'il vous plaît."
-			]
+			],
+			"difficulty": 9
 		},
 		"rest_table": {
 			"importance": {
@@ -450,7 +489,8 @@
 			],
 			"fr": [
 				"une table pour deux"
-			]
+			],
+			"difficulty": 8
 		},
 		"rest_menu": {
 			"importance": {
@@ -461,7 +501,8 @@
 			],
 			"fr": [
 				"le menu"
-			]
+			],
+			"difficulty": 6
 		},
 		"rest_addition": {
 			"importance": {
@@ -472,7 +513,8 @@
 			],
 			"fr": [
 				"l'addition"
-			]
+			],
+			"difficulty": 7
 		},
 		"rest_voudrais": {
 			"importance": {
@@ -483,7 +525,8 @@
 			],
 			"fr": [
 				"Je voudrais..."
-			]
+			],
+			"difficulty": 6
 		},
 		"rest_recommandez": {
 			"importance": {
@@ -494,7 +537,8 @@
 			],
 			"fr": [
 				"Qu'est-ce que vous recommandez ?"
-			]
+			],
+			"difficulty": 11
 		},
 		"rest_delicieux": {
 			"importance": {
@@ -505,7 +549,8 @@
 			],
 			"fr": [
 				"C'est délicieux !"
-			]
+			],
+			"difficulty": 8
 		},
 		"rest_veg": {
 			"importance": {
@@ -516,7 +561,8 @@
 			],
 			"fr": [
 				"Je suis végétarien / végétarienne."
-			]
+			],
+			"difficulty": 8
 		},
 		"rest_allergique": {
 			"importance": {
@@ -527,7 +573,8 @@
 			],
 			"fr": [
 				"Je suis allergique à..."
-			]
+			],
+			"difficulty": 11
 		},
 		"qty_kilo": {
 			"importance": {
@@ -538,7 +585,8 @@
 			],
 			"fr": [
 				"un kilo de"
-			]
+			],
+			"difficulty": 6
 		},
 		"qty_bouteille": {
 			"importance": {
@@ -549,7 +597,8 @@
 			],
 			"fr": [
 				"une bouteille de"
-			]
+			],
+			"difficulty": 6
 		},
 		"qty_verre": {
 			"importance": {
@@ -560,7 +609,8 @@
 			],
 			"fr": [
 				"un verre de"
-			]
+			],
+			"difficulty": 6
 		},
 		"qty_tasse": {
 			"importance": {
@@ -571,7 +621,8 @@
 			],
 			"fr": [
 				"une tasse de"
-			]
+			],
+			"difficulty": 6
 		},
 		"qty_morceau": {
 			"importance": {
@@ -582,7 +633,8 @@
 			],
 			"fr": [
 				"un morceau de"
-			]
+			],
+			"difficulty": 7
 		},
 		"qty_paquet": {
 			"importance": {
@@ -593,7 +645,8 @@
 			],
 			"fr": [
 				"un paquet de"
-			]
+			],
+			"difficulty": 7
 		},
 		"qty_boite": {
 			"importance": {
@@ -604,7 +657,8 @@
 			],
 			"fr": [
 				"une boîte de"
-			]
+			],
+			"difficulty": 7
 		},
 		"ex_kilo_pommes": {
 			"importance": {
@@ -615,7 +669,8 @@
 			],
 			"fr": [
 				"un kilo de pommes"
-			]
+			],
+			"difficulty": 8
 		},
 		"ex_bouteille_eau": {
 			"importance": {
@@ -626,7 +681,8 @@
 			],
 			"fr": [
 				"une bouteille d'eau"
-			]
+			],
+			"difficulty": 8
 		},
 		"ex_morceau_fromage": {
 			"importance": {
@@ -637,7 +693,8 @@
 			],
 			"fr": [
 				"un morceau de fromage"
-			]
+			],
+			"difficulty": 9
 		},
 		"faim": {
 			"importance": {
@@ -648,7 +705,8 @@
 			],
 			"fr": [
 				"J'ai faim"
-			]
+			],
+			"difficulty": 6
 		},
 		"soif": {
 			"importance": {
@@ -659,7 +717,8 @@
 			],
 			"fr": [
 				"J'ai soif"
-			]
+			],
+			"difficulty": 6
 		}
 	}
 }
