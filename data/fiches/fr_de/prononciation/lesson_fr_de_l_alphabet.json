@@ -1,0 +1,376 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_alphabet",
+	"name": {
+		"fr": "Alphabet",
+		"de": "Das Alphabet"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_alphabet",
+	"curriculum": "fr_de",
+	"elements": {
+		"apfel": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pomme"
+			],
+			"de": [
+				"Apfel"
+			],
+			"difficulty": 4
+		},
+		"brot": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pain"
+			],
+			"de": [
+				"Brot"
+			],
+			"difficulty": 4
+		},
+		"cafe": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"café"
+			],
+			"de": [
+				"Café"
+			],
+			"difficulty": 3
+		},
+		"deutsch": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"allemand"
+			],
+			"de": [
+				"Deutsch"
+			],
+			"difficulty": 5
+		},
+		"elefant": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"éléphant"
+			],
+			"de": [
+				"Elefant"
+			],
+			"difficulty": 5
+		},
+		"fisch": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"poisson"
+			],
+			"de": [
+				"Fisch"
+			],
+			"difficulty": 5
+		},
+		"garten": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"jardin"
+			],
+			"de": [
+				"Garten"
+			],
+			"difficulty": 5
+		},
+		"haus": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"maison"
+			],
+			"de": [
+				"Haus"
+			],
+			"difficulty": 4
+		},
+		"insel": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"île"
+			],
+			"de": [
+				"Insel"
+			],
+			"difficulty": 5
+		},
+		"jahr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"année"
+			],
+			"de": [
+				"Jahr"
+			],
+			"difficulty": 5
+		},
+		"katze": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chat"
+			],
+			"de": [
+				"Katze"
+			],
+			"difficulty": 6
+		},
+		"lampe": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"lampe"
+			],
+			"de": [
+				"Lampe"
+			],
+			"difficulty": 3
+		},
+		"mann": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"homme"
+			],
+			"de": [
+				"Mann"
+			],
+			"difficulty": 4
+		},
+		"nacht": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nuit"
+			],
+			"de": [
+				"Nacht"
+			],
+			"difficulty": 5
+		},
+		"obst": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fruit"
+			],
+			"de": [
+				"Obst"
+			],
+			"difficulty": 7
+		},
+		"polizei": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"police"
+			],
+			"de": [
+				"Polizei"
+			],
+			"difficulty": 4
+		},
+		"quelle": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"source"
+			],
+			"de": [
+				"Quelle"
+			],
+			"difficulty": 6
+		},
+		"reise": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"voyage"
+			],
+			"de": [
+				"Reise"
+			],
+			"difficulty": 6
+		},
+		"sonne": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"soleil"
+			],
+			"de": [
+				"Sonne"
+			],
+			"difficulty": 5
+		},
+		"tisch": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"table"
+			],
+			"de": [
+				"Tisch"
+			],
+			"difficulty": 4
+		},
+		"uhr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"montre, horloge"
+			],
+			"de": [
+				"Uhr"
+			],
+			"difficulty": 6
+		},
+		"vater": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"père"
+			],
+			"de": [
+				"Vater"
+			],
+			"difficulty": 4
+		},
+		"wagen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"voiture"
+			],
+			"de": [
+				"Wagen"
+			],
+			"difficulty": 6
+		},
+		"xylophon": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"xylophone"
+			],
+			"de": [
+				"Xylophon"
+			],
+			"difficulty": 5
+		},
+		"yacht": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"yacht"
+			],
+			"de": [
+				"Yacht"
+			],
+			"difficulty": 4
+		},
+		"zeit": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"temps"
+			],
+			"de": [
+				"Zeit"
+			],
+			"difficulty": 5
+		},
+		"aepfel": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pommes"
+			],
+			"de": [
+				"Äpfel"
+			],
+			"difficulty": 7
+		},
+		"oel": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"huile"
+			],
+			"de": [
+				"Öl"
+			],
+			"difficulty": 6
+		},
+		"ueber": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sur, au-dessus"
+			],
+			"de": [
+				"Über"
+			],
+			"difficulty": 18
+		},
+		"strasse": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rue"
+			],
+			"de": [
+				"Straße"
+			],
+			"difficulty": 5
+		}
+	}
+}

@@ -90,7 +90,7 @@ def migrate(path: Path) -> bool:
 
 def main() -> None:
     changed = 0
-    for path in sorted(FICHES_DIR.glob("*.json")):
+    for path in sorted(FICHES_DIR.rglob("*.json")):
         if migrate(path):
             changed += 1
             print(f"migrated {path.name}")

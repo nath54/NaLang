@@ -37,7 +37,8 @@ banks and lesson sheets. A handcrafted `de→fr` path is in progress with 42 les
 
 ## Handcrafted lesson sheets
 
-Lesson sheets are stored in `data/fiches/lesson_<src>_<dst>_<lesson_id>.json` and must
+Lesson sheets are stored in
+`data/fiches/<src>_<dst>/<theme>/lesson_<src>_<dst>_<lesson_id>.json` and must
 remain handcrafted. Do not reintroduce an automatic sheet generator.
 
 Rules:
@@ -62,6 +63,20 @@ Rules:
 - Curriculum manifests live in `data/curriculum/<src>_<dst>.json`.
 - Courses live in `data/cours/<src>_<dst>/`.
 - Exercises live in `data/exercises/<src>_<dst>/`.
+- Fiches are organized under `data/fiches/` by language pair, then theme:
+  - lesson sheets: `data/fiches/<src>_<dst>/<theme>/lesson_<src>_<dst>_*.json`
+    where `<theme>` matches the top-level course folder in lower case
+    (`debutant`, `grammaire`, `conjugaison`, `vocabulaire`, etc.);
+  - dictionaries: `data/fiches/<src>_<dst>/dictionnaire/dictionary_*.json`;
+  - paired vocabulary: `data/fiches/<src>_<dst>/vocabulaire/100_*.json`;
+  - shared legacy sheets: `data/fiches/multilingue/<theme>/<name>.json`.
+- Discovery is recursive for both `data/fiches/` and `user://custom_fiches/`.
+  Fiche filenames must be unique within each root, so the app exposes stable
+  flat aliases (`<root>/<filename>.json`) and resolves them to real nested
+  paths via its startup index. Existing flat `sheet` references therefore
+  remain valid; the `sheet` field in a curriculum lesson is also accepted as a
+  path relative to `data/fiches/` (for example
+  `fr_de/debutant/lesson_fr_de_l_debutant_alphabet.json`).
 - Keep every path under `data/` ASCII, without spaces or apostrophes.
 - `data/verify_errors.py` validates BBCode tags in course texts.
 
@@ -101,7 +116,8 @@ A pair is considered complete when:
 1. Its `data/curriculum/<src>_<dst>.json` manifest lists all units and lessons.
 2. Every lesson has an audited course text in `data/cours/<src>_<dst>/`.
 3. Every lesson has a valid exercise bank in `data/exercises/<src>_<dst>/`.
-4. Every lesson has a handcrafted sheet in `data/fiches/lesson_<src>_<dst>_*.json`.
+4. Every lesson has a handcrafted sheet in
+   `data/fiches/<src>_<dst>/<theme>/lesson_<src>_<dst>_*.json`.
 5. `pytest`, `data/verify_errors.py`, Godot headless tests and `gdlint` pass.
 6. The pair is documented in README and visible in the app.
 

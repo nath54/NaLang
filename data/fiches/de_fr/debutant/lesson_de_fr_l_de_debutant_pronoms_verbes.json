@@ -1,0 +1,292 @@
+{
+	"schema": 2,
+	"id": "l_de_debutant_pronoms_verbes",
+	"name": {
+		"de": "Pronomen und Grundverben",
+		"fr": "Pronoms et verbes essentiels"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_de_debutant_pronoms_verbes",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_de_debutant_pronoms_verbes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich (Personalpronomen)"
+			],
+			"fr": [
+				"je"
+			],
+			"difficulty": 2
+		},
+		"l_de_debutant_pronoms_verbes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"du (Personalpronomen)"
+			],
+			"fr": [
+				"tu"
+			],
+			"difficulty": 2
+		},
+		"l_de_debutant_pronoms_verbes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er (Personalpronomen)"
+			],
+			"fr": [
+				"il"
+			],
+			"difficulty": 2
+		},
+		"l_de_debutant_pronoms_verbes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie (Personalpronomen, Einzahl)"
+			],
+			"fr": [
+				"elle"
+			],
+			"difficulty": 3
+		},
+		"l_de_debutant_pronoms_verbes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"man (Personalpronomen)"
+			],
+			"fr": [
+				"on"
+			],
+			"difficulty": 5
+		},
+		"l_de_debutant_pronoms_verbes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir (Personalpronomen)"
+			],
+			"fr": [
+				"nous"
+			],
+			"difficulty": 2
+		},
+		"l_de_debutant_pronoms_verbes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ihr/Sie (Personalpronomen)"
+			],
+			"fr": [
+				"vous"
+			],
+			"difficulty": 5
+		},
+		"l_de_debutant_pronoms_verbes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie (Personalpronomen, Mehrzahl maskulin)"
+			],
+			"fr": [
+				"ils"
+			],
+			"difficulty": 3
+		},
+		"l_de_debutant_pronoms_verbes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie (Personalpronomen, Mehrzahl feminin)"
+			],
+			"fr": [
+				"elles"
+			],
+			"difficulty": 3
+		},
+		"l_de_debutant_pronoms_verbes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich bin"
+			],
+			"fr": [
+				"je suis"
+			],
+			"difficulty": 6
+		},
+		"l_de_debutant_pronoms_verbes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"du bist"
+			],
+			"fr": [
+				"tu es"
+			],
+			"difficulty": 6
+		},
+		"l_de_debutant_pronoms_verbes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er ist"
+			],
+			"fr": [
+				"il est"
+			],
+			"difficulty": 6
+		},
+		"l_de_debutant_pronoms_verbes_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir sind"
+			],
+			"fr": [
+				"nous sommes"
+			],
+			"difficulty": 6
+		},
+		"l_de_debutant_pronoms_verbes_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ihr seid"
+			],
+			"fr": [
+				"vous êtes"
+			],
+			"difficulty": 7
+		},
+		"l_de_debutant_pronoms_verbes_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie sind (Mehrzahl)"
+			],
+			"fr": [
+				"ils sont"
+			],
+			"difficulty": 7
+		},
+		"l_de_debutant_pronoms_verbes_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich habe"
+			],
+			"fr": [
+				"j'ai"
+			],
+			"difficulty": 5
+		},
+		"l_de_debutant_pronoms_verbes_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"du hast"
+			],
+			"fr": [
+				"tu as"
+			],
+			"difficulty": 5
+		},
+		"l_de_debutant_pronoms_verbes_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er hat"
+			],
+			"fr": [
+				"il a"
+			],
+			"difficulty": 6
+		},
+		"l_de_debutant_pronoms_verbes_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir haben"
+			],
+			"fr": [
+				"nous avons"
+			],
+			"difficulty": 5
+		},
+		"l_de_debutant_pronoms_verbes_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie haben (Mehrzahl)"
+			],
+			"fr": [
+				"ils ont"
+			],
+			"difficulty": 6
+		},
+		"l_de_debutant_pronoms_verbes_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich spreche"
+			],
+			"fr": [
+				"je parle"
+			],
+			"difficulty": 7
+		},
+		"l_de_debutant_pronoms_verbes_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir wohnen"
+			],
+			"fr": [
+				"nous habitons"
+			],
+			"difficulty": 6
+		},
+		"l_de_debutant_pronoms_verbes_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie mögen (Mehrzahl)"
+			],
+			"fr": [
+				"ils aiment"
+			],
+			"difficulty": 8
+		}
+	}
+}

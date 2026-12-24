@@ -1,0 +1,352 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_sons_specifiques",
+	"name": {
+		"fr": "Sons spécifiques",
+		"de": "Besondere Laute"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_sons_specifiques",
+	"curriculum": "fr_de",
+	"elements": {
+		"nacht": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nuit"
+			],
+			"de": [
+				"Nacht"
+			],
+			"difficulty": 5
+		},
+		"buch": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"livre"
+			],
+			"de": [
+				"Buch"
+			],
+			"difficulty": 5
+		},
+		"achtung": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"attention"
+			],
+			"de": [
+				"Achtung"
+			],
+			"difficulty": 6
+		},
+		"ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je"
+			],
+			"de": [
+				"Ich"
+			],
+			"difficulty": 2
+		},
+		"moechte": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"voudrais"
+			],
+			"de": [
+				"Möchte"
+			],
+			"difficulty": 8
+		},
+		"laecheln": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"sourire"
+			],
+			"de": [
+				"Lächeln"
+			],
+			"difficulty": 7
+		},
+		"rot": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"rouge"
+			],
+			"de": [
+				"Rot"
+			],
+			"difficulty": 3
+		},
+		"zimmer": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"chambre"
+			],
+			"de": [
+				"Zimmer"
+			],
+			"difficulty": 5
+		},
+		"auto": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"voiture"
+			],
+			"de": [
+				"Auto"
+			],
+			"difficulty": 3
+		},
+		"frau": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"femme"
+			],
+			"de": [
+				"Frau"
+			],
+			"difficulty": 4
+		},
+		"tuer": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"porte"
+			],
+			"de": [
+				"Tür"
+			],
+			"difficulty": 5
+		},
+		"reise": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"voyage"
+			],
+			"de": [
+				"Reise"
+			],
+			"difficulty": 6
+		},
+		"muede": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fatigué"
+			],
+			"de": [
+				"Müde"
+			],
+			"difficulty": 6
+		},
+		"gruen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vert"
+			],
+			"de": [
+				"Grün"
+			],
+			"difficulty": 4
+		},
+		"suess": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"doux"
+			],
+			"de": [
+				"Süß"
+			],
+			"difficulty": 5
+		},
+		"hoeren": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"écouter"
+			],
+			"de": [
+				"Hören"
+			],
+			"difficulty": 6
+		},
+		"schoen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"beau"
+			],
+			"de": [
+				"Schön"
+			],
+			"difficulty": 5
+		},
+		"koenig": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"roi"
+			],
+			"de": [
+				"König"
+			],
+			"difficulty": 5
+		},
+		"baer": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ours"
+			],
+			"de": [
+				"Bär"
+			],
+			"difficulty": 5
+		},
+		"maedchen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fille"
+			],
+			"de": [
+				"Mädchen"
+			],
+			"difficulty": 5
+		},
+		"kaese": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"fromage"
+			],
+			"de": [
+				"Käse"
+			],
+			"difficulty": 6
+		},
+		"ex_nacht": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La nuit est belle."
+			],
+			"de": [
+				"Die Nacht ist schön."
+			],
+			"difficulty": 9
+		},
+		"ex_eis": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je voudrais une glace."
+			],
+			"de": [
+				"Ich möchte ein Eis."
+			],
+			"difficulty": 11
+		},
+		"ex_auto": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La voiture est rouge."
+			],
+			"de": [
+				"Das Auto ist rot."
+			],
+			"difficulty": 8
+		},
+		"ex_reise": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"La femme aime voyager."
+			],
+			"de": [
+				"Die Frau reist gerne."
+			],
+			"difficulty": 11
+		},
+		"ex_fatigue": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je suis fatigué."
+			],
+			"de": [
+				"Ich bin müde."
+			],
+			"difficulty": 7
+		},
+		"ex_beau": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"C'est beau."
+			],
+			"de": [
+				"Das ist schön."
+			],
+			"difficulty": 6
+		},
+		"ex_ours": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"L'ours est grand."
+			],
+			"de": [
+				"Der Bär ist groß."
+			],
+			"difficulty": 9
+		}
+	}
+}

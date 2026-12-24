@@ -1,0 +1,376 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_debutant_genres_articles",
+	"name": {
+		"fr": "Genres et articles (débutant)",
+		"de": "Genus und Artikel (Anfänger)"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_debutant_genres_articles",
+	"curriculum": "fr_de",
+	"elements": {
+		"art_def_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini masculin"
+			],
+			"de": [
+				"der"
+			],
+			"difficulty": 3
+		},
+		"art_def_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini féminin"
+			],
+			"de": [
+				"die"
+			],
+			"difficulty": 3
+		},
+		"art_def_n": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini neutre"
+			],
+			"de": [
+				"das"
+			],
+			"difficulty": 3
+		},
+		"art_def_pl": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini pluriel"
+			],
+			"de": [
+				"die"
+			],
+			"difficulty": 4
+		},
+		"art_indef_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini masculin"
+			],
+			"de": [
+				"ein"
+			],
+			"difficulty": 6
+		},
+		"art_indef_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini féminin"
+			],
+			"de": [
+				"eine"
+			],
+			"difficulty": 6
+		},
+		"art_indef_n": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini neutre"
+			],
+			"de": [
+				"ein"
+			],
+			"difficulty": 6
+		},
+		"neg_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aucun (masculin)"
+			],
+			"de": [
+				"kein"
+			],
+			"difficulty": 12
+		},
+		"neg_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aucune (féminin)"
+			],
+			"de": [
+				"keine"
+			],
+			"difficulty": 11
+		},
+		"neg_n": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aucun / aucune (neutre)"
+			],
+			"de": [
+				"kein"
+			],
+			"difficulty": 12
+		},
+		"n_man": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'homme"
+			],
+			"de": [
+				"der Mann"
+			],
+			"difficulty": 4
+		},
+		"n_frau": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la femme"
+			],
+			"de": [
+				"die Frau"
+			],
+			"difficulty": 4
+		},
+		"n_kind": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'enfant"
+			],
+			"de": [
+				"das Kind"
+			],
+			"difficulty": 4
+		},
+		"n_vater": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le père"
+			],
+			"de": [
+				"der Vater"
+			],
+			"difficulty": 4
+		},
+		"n_mutter": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la mère"
+			],
+			"de": [
+				"die Mutter"
+			],
+			"difficulty": 4
+		},
+		"n_tisch": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la table"
+			],
+			"de": [
+				"der Tisch"
+			],
+			"difficulty": 4
+		},
+		"n_lampe": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la lampe"
+			],
+			"de": [
+				"die Lampe"
+			],
+			"difficulty": 4
+		},
+		"n_buch": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le livre"
+			],
+			"de": [
+				"das Buch"
+			],
+			"difficulty": 5
+		},
+		"n_hund": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le chien"
+			],
+			"de": [
+				"der Hund"
+			],
+			"difficulty": 5
+		},
+		"n_katze": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le chat"
+			],
+			"de": [
+				"die Katze"
+			],
+			"difficulty": 6
+		},
+		"n_auto": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la voiture"
+			],
+			"de": [
+				"das Auto"
+			],
+			"difficulty": 3
+		},
+		"n_schule": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'école"
+			],
+			"de": [
+				"die Schule"
+			],
+			"difficulty": 4
+		},
+		"n_lehrer": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le professeur"
+			],
+			"de": [
+				"der Lehrer"
+			],
+			"difficulty": 6
+		},
+		"n_lehrerin": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la professeure"
+			],
+			"de": [
+				"die Lehrerin"
+			],
+			"difficulty": 7
+		},
+		"n_haus": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la maison"
+			],
+			"de": [
+				"das Haus"
+			],
+			"difficulty": 4
+		},
+		"n_tur": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la porte"
+			],
+			"de": [
+				"die Tür"
+			],
+			"difficulty": 5
+		},
+		"n_fenster": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la fenêtre"
+			],
+			"de": [
+				"das Fenster"
+			],
+			"difficulty": 5
+		},
+		"pl_maenner": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les hommes"
+			],
+			"de": [
+				"die Männer"
+			],
+			"difficulty": 6
+		},
+		"pl_frauen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les femmes"
+			],
+			"de": [
+				"die Frauen"
+			],
+			"difficulty": 5
+		},
+		"pl_kinder": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"les enfants"
+			],
+			"de": [
+				"die Kinder"
+			],
+			"difficulty": 5
+		}
+	}
+}

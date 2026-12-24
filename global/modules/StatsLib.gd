@@ -352,7 +352,9 @@ static func build_lesson_stats(
 		else:
 			lessons_not_started += 1;
 		var sheet_path: String = CurriculumLib.get_lesson_sheet_path(lesson);
-		if sheet_path.is_empty() or not FileAccess.file_exists(sheet_path):
+		if sheet_path.is_empty() or not FileAccess.file_exists(
+			FicheLib.resolve_fiche_path(sheet_path)
+		):
 			continue;
 		var sheet_mastery: Dictionary = MasteryLib.get_sheet_mastery(
 			sheet_path,
@@ -479,7 +481,7 @@ static func build_progression_curve(
 static func count_available_words(src: String, dst: String) -> int:
 	var total: int = 0;
 	for path in FicheLib.get_fiches():
-		var data: Dictionary = FileLib.load_file(path);
+		var data: Dictionary = FileLib.load_file(FicheLib.resolve_fiche_path(path));
 		if not StatsLib._has_languages(data, src, dst):
 			continue;
 		var raw_elements: Variant = data.get("elements", {});
@@ -507,11 +509,7 @@ static func count_available_words(src: String, dst: String) -> int:
 
 
 static func count_custom_sheets() -> int:
-	var count: int = 0;
-	for path in FileLib.list_files_in_directory(Global.dir_custom_fiches):
-		if path.ends_with(".json"):
-			count += 1;
-	return count;
+	return FileLib.list_files_recursive(Global.dir_custom_fiches, ".json").size();
 
 
 static func resolve_word_label(

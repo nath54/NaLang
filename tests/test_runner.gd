@@ -49,6 +49,7 @@ func _ready() -> void:
 	_run("uuid / sheet id", _test_uuid_and_sheet_id)
 	_run("load_file", _test_load_file)
 	_run("fiche accessors", _test_fiche_accessors)
+	_run("recursive fiche discovery", _test_recursive_fiche_discovery)
 	_run("dictionary sheets", _test_dictionary_sheets)
 	_run("sheet search", _test_sheet_search)
 	_run("sheet pagination", _test_sheet_pagination)
@@ -258,12 +259,57 @@ func _test_fiche_accessors() -> void:
 	_eq(Lib.get_fiche_nom(missing), "__missing__", "missing fiche name falls back to file name")
 
 
+func _test_recursive_fiche_discovery() -> void:
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	var nested_root: String = Global.dir_custom_fiches + "__nested_discovery/";
+	var nested_path: String = nested_root + "sub/nested_sheet.json";
+	var flat_path: String = Global.dir_custom_fiches + "nested_sheet.json";
+	var saved: int = Lib.save_json_file(nested_path, {
+		"schema": 2,
+		"id": "__nested_discovery",
+		"name": {"fr": "Nested"},
+		"langs": ["fr", "de"],
+		"elements": {
+			"e1": {"fr": ["chat"], "de": ["Katze"]},
+		},
+	});
+	_eq(saved, OK, "nested sheet saved");
+	FicheLib.refresh_fiche_index();
+	Lib.forget_fiche(flat_path);
+	#
+	var all: Array[String] = Lib.get_fiches();
+	_check(flat_path in all, "recursive discovery exposes nested sheet with flat path");
+	_check(
+		FicheLib.resolve_fiche_path(flat_path) == nested_path,
+		"flat fiche path resolves to nested real path"
+	);
+	_check(
+		FicheLib.to_flat_fiche_path(nested_path) == flat_path,
+		"nested real path maps back to flat path"
+	);
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	var available: Array[String] = Lib.get_fiches_availables_for_theses_langs();
+	_check(flat_path in available, "nested sheet available through flat path");
+	_check(Lib.charge_fiche(flat_path), "nested sheet loads through flat path");
+	_eq(Lib.get_fiche_id(flat_path), "__nested_discovery", "nested sheet id");
+	_check(Lib.is_custom_fiche(flat_path), "nested sheet is custom");
+	_check(Lib.delete_custom_fiche(flat_path), "nested custom sheet deletes");
+	_check(not FileAccess.file_exists(nested_path), "nested custom file removed");
+	SettingsLib._delete_dir_recursive(nested_root);
+	FicheLib.refresh_fiche_index();
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
+
+
 func _test_dictionary_sheets() -> void:
 	var paths: Array[String] = []
 	for pair in ["en_fr", "fr_en", "fr_de", "de_fr"]:
 		for chunk in range(1, 11):
 			var path: String = "res://data/fiches/dictionary_%s_%02d.json" % [pair, chunk]
-			_check(FileAccess.file_exists(path), "dictionary sheet exists: " + path.get_file())
+			var real_path: String = FicheLib.resolve_fiche_path(path)
+			_check(FileAccess.file_exists(real_path), "dictionary sheet exists: " + path.get_file())
 			paths.append(path)
 	_eq(paths.size(), 40, "four directions x ten chunks")
 	#
@@ -902,7 +948,7 @@ func _test_curriculum_paths() -> void:
 		_check(exercises_rel != "" and FileAccess.file_exists(exercises_path),
 				"exercise file exists: " + exercises_rel)
 		var sheet_rel: String = str(lesson.get("sheet", ""))
-		var sheet_path: String = "res://data/fiches/" + sheet_rel
+		var sheet_path: String = FicheLib.resolve_fiche_path("res://data/fiches/" + sheet_rel)
 		_check(sheet_rel != "" and FileAccess.file_exists(sheet_path),
 				"lesson sheet exists: " + sheet_rel)
 
@@ -943,9 +989,10 @@ func _test_lesson_sheet_validation() -> void:
 	);
 	_check(Global.lesson_validation_active, "validation flag enabled");
 	_eq(Global.lesson_validation_lesson_id, "l_cas", "validation lesson id");
-	_eq(Global.lesson_validation_sheet_path, "res://data/fiches/lesson_fr_de_l_cas.json", "validation sheet path");
+	var cas_sheet_path: String = FicheLib.resolve_fiche_path("res://data/fiches/lesson_fr_de_l_cas.json");
+	_eq(Global.lesson_validation_sheet_path, cas_sheet_path, "validation sheet path");
 	_eq(Global.quiz_selected_fiches.size(), 1, "validation uses only lesson sheet");
-	_eq(Global.quiz_selected_fiches[0], "res://data/fiches/lesson_fr_de_l_cas.json", "validation sheet selected");
+	_eq(Global.quiz_selected_fiches[0], cas_sheet_path, "validation sheet selected");
 	_eq(Global.quiz_sens, Global.QUIZ_SENS_SRC_DST, "validation forces recall direction");
 	_eq(Global.quiz_type, Global.QUIZ_TYPE_INPUT, "validation forces typing");
 	_eq(Global.quiz_tot_questions, 28, "validation asks every table cell");
@@ -978,7 +1025,8 @@ func _test_lesson_sheets() -> void:
 		_check(sheet_path != "" and FileAccess.file_exists(sheet_path),
 				"sheet path resolves: " + str(lesson.get("id", "")))
 		_check(Lib.charge_fiche(sheet_path), "sheet loads: " + sheet_path.get_file())
-		var fiche: Dictionary = Global.loaded_fiches.get(sheet_path, {})
+		var sheet_key: String = FicheLib.to_flat_fiche_path(sheet_path)
+		var fiche: Dictionary = Global.loaded_fiches.get(sheet_key, {})
 		_eq(fiche.get("schema"), 2, "sheet schema: " + sheet_path.get_file())
 		_check("fr" in fiche.get("langs", []), "sheet declares fr: " + sheet_path.get_file())
 		_check("de" in fiche.get("langs", []), "sheet declares de: " + sheet_path.get_file())
@@ -1026,7 +1074,7 @@ func _test_attempted_lesson_sheets() -> void:
 		node.connect("on_attempted_lessons_selected", _capture_attempted_sheets);
 		node._on_bt_select_attempted_pressed();
 		_eq(_captured_attempted_sheets.size(), 1, "bulk selection emits one sheet");
-		_eq(_captured_attempted_sheets[0], "res://data/fiches/lesson_fr_de_l_genres.json",
+		_eq(_captured_attempted_sheets[0], FicheLib.resolve_fiche_path("res://data/fiches/lesson_fr_de_l_genres.json"),
 				"bulk selection sheet path");
 		CurriculumLib._curriculum_cache["fr_de"] = old_curriculum;
 		DirAccess.remove_absolute(history_path)

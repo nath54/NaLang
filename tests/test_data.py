@@ -12,8 +12,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
 PAIRS = [("fr", "de"), ("en", "fr"), ("fr", "es"), ("fr", "en"), ("fr", "kr"), ("fr", "cn"), ("fr", "jp"), ("de", "fr"), ("fr", "it")]
-FICHE_FILES = sorted((DATA / "fiches").glob("*.json"))
-LESSON_SHEET_FILES = sorted((DATA / "fiches").glob("lesson_*.json"))
+FICHE_FILES = sorted((DATA / "fiches").rglob("*.json"))
+LESSON_SHEET_FILES = sorted((DATA / "fiches").rglob("lesson_*.json"))
 PAIR_VOCAB_SHEETS = sorted(
     path
     for pattern in (
@@ -21,7 +21,7 @@ PAIR_VOCAB_SHEETS = sorted(
         "100_noms_fr_*.json",
         "100_adjectifs_fr_*.json",
     )
-    for path in (DATA / "fiches").glob(pattern)
+    for path in (DATA / "fiches").rglob(pattern)
 )
 COURSE_FILES = sorted(
     path
@@ -92,7 +92,7 @@ def test_fiche_schema(path: Path) -> None:
         assert isinstance(importance, (dict, int, float)), (
             f"{path.name}/{element_id}: bad importance {importance!r}"
         )
-        word_langs = [key for key in element if key not in {"importance", "frequency"}]
+        word_langs = [key for key in element if key not in {"importance", "frequency", "difficulty"}]
         assert word_langs, f"{path.name}/{element_id}: no words"
         assert all(isinstance(element[key], list) for key in word_langs), (
             f"{path.name}/{element_id}: words must be lists"
@@ -102,6 +102,23 @@ def test_fiche_schema(path: Path) -> None:
         )
         assert any(key in langs for key in word_langs), (
             f"{path.name}/{element_id}: no word in a declared lang {sorted(langs)}"
+        )
+
+
+@pytest.mark.parametrize("path", FICHE_FILES, ids=lambda p: p.name)
+def test_difficulty_score_schema(path: Path) -> None:
+    fiche = _load(path)
+    for element_id, element in fiche["elements"].items():
+        if "difficulty" not in element:
+            continue
+        difficulty = element["difficulty"]
+        if difficulty == "unknown":
+            continue
+        assert type(difficulty) is int, (
+            f"{path.name}/{element_id}: difficulty must be an integer or unknown"
+        )
+        assert 0 <= difficulty <= 100, (
+            f"{path.name}/{element_id}: difficulty out of range ({difficulty})"
         )
 
 
@@ -244,9 +261,11 @@ def test_curriculum_references_existing_files(path: Path) -> None:
             assert "\\" not in sheet, (
                 f"{path.name}/{lesson['id']}: sheet must use forward slashes"
             )
-            assert (DATA / "fiches" / sheet).exists(), (
-                f"{path.name}/{lesson['id']}: missing sheet {sheet}"
-            )
+            fiches_root = DATA / "fiches"
+            assert (fiches_root / sheet).exists() or any(
+                candidate.name == Path(sheet).name
+                for candidate in fiches_root.rglob(Path(sheet).name)
+            ), f"{path.name}/{lesson['id']}: missing sheet {sheet}"
 
 
 @pytest.mark.parametrize("path", EXERCISE_FILES, ids=lambda p: str(p.relative_to(DATA)))
@@ -308,6 +327,16 @@ def test_exercise_schema(path: Path) -> None:
                 assert all(isinstance(item, str) for item in answer), (
                     f"{path.name}/{exercise['id']}: answer items must be strings"
                 )
+
+
+def test_fiche_filenames_are_unique() -> None:
+    seen: dict[str, str] = {}
+    for path in FICHE_FILES:
+        previous = seen.get(path.name)
+        assert previous is None, (
+            f"duplicate fiche filename {path.name!r}: {previous} and {path}"
+        )
+        seen[path.name] = path.relative_to(DATA).as_posix()
 
 
 def test_data_paths_are_portable() -> None:

@@ -1,0 +1,172 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_salutations",
+	"name": {
+		"fr": "Salutations",
+		"de": "Begrüßungen"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_salutations",
+	"curriculum": "fr_de",
+	"elements": {
+		"guten_morgen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonjour (le matin)"
+			],
+			"de": [
+				"Guten Morgen"
+			],
+			"difficulty": 2
+		},
+		"guten_tag": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonne journée"
+			],
+			"de": [
+				"Guten Tag"
+			],
+			"difficulty": 3
+		},
+		"guten_abend": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonsoir"
+			],
+			"de": [
+				"Guten Abend"
+			],
+			"difficulty": 3
+		},
+		"gute_nacht": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonne nuit"
+			],
+			"de": [
+				"Gute Nacht"
+			],
+			"difficulty": 3
+		},
+		"hallo": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Salut / Bonjour (informel)"
+			],
+			"de": [
+				"Hallo"
+			],
+			"difficulty": 2
+		},
+		"tschuess": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Au revoir (informel)"
+			],
+			"de": [
+				"Tschüss"
+			],
+			"difficulty": 4
+		},
+		"auf_wiedersehen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Au revoir (formel)"
+			],
+			"de": [
+				"Auf Wiedersehen"
+			],
+			"difficulty": 4
+		},
+		"servus": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Salut / Au revoir (Bavière et Autriche)"
+			],
+			"de": [
+				"Servus"
+			],
+			"difficulty": 8
+		},
+		"gruess_gott": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonjour (Bavière et Autriche)"
+			],
+			"de": [
+				"Grüß Gott"
+			],
+			"difficulty": 8
+		},
+		"moin": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonjour (Nord de l'Allemagne)"
+			],
+			"de": [
+				"Moin"
+			],
+			"difficulty": 8
+		},
+		"weihnachten": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Joyeux Noël"
+			],
+			"de": [
+				"Frohe Weihnachten"
+			],
+			"difficulty": 6
+		},
+		"neues_jahr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bonne année"
+			],
+			"de": [
+				"Frohes Neues Jahr"
+			],
+			"difficulty": 6
+		},
+		"geburtstag": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bon anniversaire"
+			],
+			"de": [
+				"Alles Gute zum Geburtstag"
+			],
+			"difficulty": 8
+		}
+	}
+}

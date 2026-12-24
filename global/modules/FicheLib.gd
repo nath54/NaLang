@@ -3,17 +3,82 @@ extends RefCounted
 
 # Vocabulary sheet loading, lookup and custom-sheet helpers.
 
+static var _flat_to_real: Dictionary = {};
+static var _real_to_flat: Dictionary = {};
+static var _index_ready: bool = false;
+
+
+static func refresh_fiche_index() -> void:
+	_flat_to_real.clear();
+	_real_to_flat.clear();
+	FicheLib._index_fiche_root(Global.dir_fiches);
+	FicheLib._index_fiche_root(Global.dir_custom_fiches);
+	_index_ready = true;
+
+
+static func _ensure_fiche_index() -> void:
+	if not _index_ready:
+		FicheLib.refresh_fiche_index();
+
+
+static func _index_fiche_root(root: String) -> void:
+	var base: String = root;
+	if not base.ends_with("/"):
+		base += "/";
+	for real_path in FileLib.list_files_recursive(base, ".json"):
+		var flat_path: String = base + real_path.get_file();
+		if _flat_to_real.has(flat_path):
+			push_error(
+				"Duplicate fiche filename: %s (%s / %s)" % [
+					flat_path,
+					str(_flat_to_real[flat_path]),
+					real_path,
+				]
+			);
+			continue;
+		_flat_to_real[flat_path] = real_path;
+		_real_to_flat[real_path] = flat_path;
+
+
+static func resolve_fiche_path(path: String) -> String:
+	FicheLib._ensure_fiche_index();
+	if _flat_to_real.has(path):
+		return str(_flat_to_real[path]);
+	return path;
+
+
+static func to_flat_fiche_path(path: String) -> String:
+	FicheLib._ensure_fiche_index();
+	if _flat_to_real.has(path):
+		return path;
+	if _real_to_flat.has(path):
+		return str(_real_to_flat[path]);
+	if path.begins_with(Global.dir_fiches):
+		return Global.dir_fiches + path.get_file();
+	if path.begins_with(Global.dir_custom_fiches):
+		return Global.dir_custom_fiches + path.get_file();
+	return path;
+
+
+static func flat_fiche_exists(path: String) -> bool:
+	FicheLib._ensure_fiche_index();
+	if _flat_to_real.has(path) or _real_to_flat.has(path):
+		return true;
+	return FileAccess.file_exists(path);
+
 static func charge_fiche(path: String) -> bool:
-	if path in Global.loaded_fiches:
+	var key: String = FicheLib.to_flat_fiche_path(path);
+	if key in Global.loaded_fiches:
 		return true;
 	#
 	var fiche: Dictionary
 	if DiscussionLib.is_discussion_path(path):
 		fiche = FicheLib._discussion_to_fiche(path);
 	else:
-		if not FileAccess.file_exists(path):
+		var real_path: String = FicheLib.resolve_fiche_path(key);
+		if not FileAccess.file_exists(real_path):
 			return false;
-		fiche = FileLib.load_file(path);
+		fiche = FileLib.load_file(real_path);
 		if not fiche.is_empty():
 			FicheLib._normalize_fiche(fiche);
 	#
@@ -21,7 +86,7 @@ static func charge_fiche(path: String) -> bool:
 		push_error("Fiche invalide : " + path);
 		return false;
 	#
-	Global.loaded_fiches[path] = fiche;
+	Global.loaded_fiches[key] = fiche;
 	#
 	return true;
 
@@ -90,12 +155,11 @@ static func _discussion_to_fiche(path: String) -> Dictionary:
 	};
 
 static func get_fiches() -> Array[String]:
+	FicheLib.refresh_fiche_index();
 	var result: Array[String] = [];
-	var official: Array[String] = FileLib.list_files_in_directory(Global.dir_fiches);
-	var custom: Array[String] = FileLib.list_files_in_directory(Global.dir_custom_fiches);
-	for path in official + custom:
-		if path.ends_with(".json"):
-			result.append(path);
+	for raw_path in _flat_to_real.keys():
+		result.append(str(raw_path));
+	result.sort();
 	return result;
 
 static func get_fiches_availables_for_theses_langs() -> Array[String]:
@@ -121,11 +185,12 @@ static func get_quiz_source_label(path: String) -> String:
 	return name;
 
 static func get_fiche_nom(fiche_path: String) -> String:
+	var key: String = FicheLib.to_flat_fiche_path(fiche_path);
 	# On s'assure que la fiche soit bien chargée
-	if not FicheLib.charge_fiche(fiche_path):
+	if not FicheLib.charge_fiche(key):
 		return fiche_path.get_file().get_basename();
 	#
-	var names: Variant = Global.loaded_fiches[fiche_path].get("name", {});
+	var names: Variant = Global.loaded_fiches[key].get("name", {});
 	if typeof(names) != TYPE_DICTIONARY or names.is_empty():
 		return fiche_path.get_file().get_basename();
 	#
@@ -135,39 +200,45 @@ static func get_fiche_nom(fiche_path: String) -> String:
 
 static func get_fiche_langs(fiche_path: String) -> Array[String]:
 	var langs: Array[String] = [];
+	var key: String = FicheLib.to_flat_fiche_path(fiche_path);
 	# On s'assure que la fiche soit bien chargée
-	if not FicheLib.charge_fiche(fiche_path):
+	if not FicheLib.charge_fiche(key):
 		return langs;
 	#
-	var raw: Variant = Global.loaded_fiches[fiche_path].get("langs", []);
+	var raw: Variant = Global.loaded_fiches[key].get("langs", []);
 	if typeof(raw) == TYPE_ARRAY:
 		for lang in raw:
 			langs.append(str(lang));
 	return langs;
 
 static func get_fiche_elements(fiche_path: String) -> Dictionary:
+	var key: String = FicheLib.to_flat_fiche_path(fiche_path);
 	# On s'assure que la fiche soit bien chargée
-	if not FicheLib.charge_fiche(fiche_path):
+	if not FicheLib.charge_fiche(key):
 		return {};
 	#
-	var elements: Variant = Global.loaded_fiches[fiche_path].get("elements", {});
+	var elements: Variant = Global.loaded_fiches[key].get("elements", {});
 	if typeof(elements) != TYPE_DICTIONARY:
 		return {};
 	return elements;
 
 static func get_fiche_id(fiche_path: String) -> String:
-	if not FicheLib.charge_fiche(fiche_path):
+	var key: String = FicheLib.to_flat_fiche_path(fiche_path);
+	if not FicheLib.charge_fiche(key):
 		return fiche_path;
 	#
-	var fiche: Dictionary = Global.loaded_fiches[fiche_path];
+	var fiche: Dictionary = Global.loaded_fiches[key];
 	if fiche.has("id"):
 		return str(fiche["id"]);
 	return fiche_path;
 
 static func is_custom_fiche(path: String) -> bool:
-	return path.begins_with(Global.dir_custom_fiches);
+	if path.begins_with(Global.dir_custom_fiches):
+		return true;
+	return FicheLib.to_flat_fiche_path(path).begins_with(Global.dir_custom_fiches);
 
 static func forget_fiche(path: String) -> void:
+	Global.loaded_fiches.erase(FicheLib.to_flat_fiche_path(path));
 	Global.loaded_fiches.erase(path);
 
 static func generate_uuid() -> String:
@@ -192,15 +263,19 @@ static func make_sheet_id(title: String) -> String:
 	if slug.is_empty():
 		slug = "fiche";
 	var id := "%s_%s" % [slug, FicheLib.generate_uuid().substr(0, 6)];
-	while FileAccess.file_exists(Global.dir_custom_fiches + id + ".json"):
+	while FicheLib.flat_fiche_exists(Global.dir_custom_fiches + id + ".json"):
 		id = "%s_%s" % [slug, FicheLib.generate_uuid().substr(0, 6)];
 	return id;
 
 static func delete_custom_fiche(path: String) -> bool:
-	if not FicheLib.is_custom_fiche(path):
+	var flat_path: String = FicheLib.to_flat_fiche_path(path);
+	if not flat_path.begins_with(Global.dir_custom_fiches):
 		return false;
-	FicheLib.forget_fiche(path);
-	return DirAccess.remove_absolute(path) == OK;
+	var real_path: String = FicheLib.resolve_fiche_path(flat_path);
+	FicheLib.forget_fiche(flat_path);
+	var removed: bool = DirAccess.remove_absolute(real_path) == OK;
+	FicheLib.refresh_fiche_index();
+	return removed;
 
 static func get_element_key(fiche_id: String, element_id: String) -> String:
 	return "%s:%s" % [fiche_id, element_id];
@@ -284,10 +359,12 @@ static func build_sheet_data(
 				names[lang] = title;
 	#
 	var sheet_id: String = editing_sheet_id;
-	var path: String = editing_path;
+	var path: String = "";
 	if sheet_id.is_empty():
 		sheet_id = FicheLib.make_sheet_id(title);
 		path = Global.dir_custom_fiches + sheet_id + ".json";
+	else:
+		path = FicheLib.to_flat_fiche_path(editing_path);
 	#
 	var data: Dictionary = {
 		"schema": 2,

@@ -121,7 +121,7 @@ func _load_existing(path: String) -> void:
 		_add_row(Lib.generate_uuid(), {});
 		return;
 	#
-	var data: Dictionary = Global.loaded_fiches[path];
+	var data: Dictionary = Global.loaded_fiches[FicheLib.to_flat_fiche_path(path)];
 	editing_sheet_id = str(data.get("id", ""));
 	#
 	original_langs = [];
@@ -238,12 +238,14 @@ func _on_bt_save_pressed() -> void:
 
 	var path: String = result["path"];
 	var data: Dictionary = result["data"];
-	var err: int = Lib.save_json_file(path, data);
+	var save_path: String = FicheLib.resolve_fiche_path(path);
+	var err: int = Lib.save_json_file(save_path, data);
 	if err != OK:
 		_update_error(tr("Unable to save the sheet (error %d).") % err);
 		return;
 
 	Lib.forget_fiche(path);
+	FicheLib.refresh_fiche_index();
 	Global.ouverture_fiche = path;
 	Global.ouverture_fiche_readonly = false;
 	get_tree().change_scene_to_file("res://pages/menu_principal/FichesCustom/Fiche.tscn");

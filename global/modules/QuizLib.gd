@@ -30,10 +30,15 @@ static func sanitize_selected_fiches(
 			if path.begins_with(prefix):
 				allowed = true;
 				break;
-		if not allowed or not FileAccess.file_exists(path):
+		if not allowed:
 			continue;
 		#
-		var data: Dictionary = FileLib.load_file(path);
+		var canonical_path: String = FicheLib.to_flat_fiche_path(path);
+		var real_path: String = FicheLib.resolve_fiche_path(canonical_path);
+		if not FileAccess.file_exists(real_path):
+			continue;
+		#
+		var data: Dictionary = FileLib.load_file(real_path);
 		var raw_langs: Variant = data.get("langs", []);
 		if typeof(raw_langs) != TYPE_ARRAY:
 			continue;
@@ -43,7 +48,8 @@ static func sanitize_selected_fiches(
 			langs.append(str(lang));
 		#
 		if src in langs and dst in langs:
-			result.append(path);
+			if not canonical_path in result:
+				result.append(canonical_path);
 	return result;
 
 static func get_status_snapshot() -> Dictionary:

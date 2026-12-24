@@ -110,7 +110,7 @@ def build_pair_report(data_root: Path, pair: str) -> PairReport:
         report.exercise_files = len(list(exercise_root.rglob("*.json")))
     if fiches_root.is_dir():
         report.lesson_sheet_files = len(
-            list(fiches_root.glob(f"lesson_{pair}_*.json"))
+            list(fiches_root.rglob(f"lesson_{pair}_*.json"))
         )
 
     curriculum = _load_json(curriculum_path)
@@ -146,7 +146,10 @@ def build_pair_report(data_root: Path, pair: str) -> PairReport:
         sheet = str(lesson.get("sheet", ""))
         if not sheet:
             report.missing_sheets.append(f"{lesson_id} (no sheet)")
-        elif not (fiches_root / sheet).is_file():
+        elif not (fiches_root / sheet).is_file() and not any(
+            candidate.name == Path(sheet).name
+            for candidate in fiches_root.rglob(Path(sheet).name)
+        ):
             report.missing_sheets.append(sheet)
 
     report.unreferenced_courses = sorted(

@@ -1,0 +1,340 @@
+{
+	"schema": 2,
+	"id": "l_de_debutant_nombres",
+	"name": {
+		"de": "Zahlen und Alter",
+		"fr": "Nombres et âge"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_de_debutant_nombres",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_de_debutant_nombres_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"0"
+			],
+			"fr": [
+				"zéro"
+			],
+			"difficulty": 1
+		},
+		"l_de_debutant_nombres_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"1"
+			],
+			"fr": [
+				"un"
+			],
+			"difficulty": 1
+		},
+		"l_de_debutant_nombres_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"2"
+			],
+			"fr": [
+				"deux"
+			],
+			"difficulty": 1
+		},
+		"l_de_debutant_nombres_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"3"
+			],
+			"fr": [
+				"trois"
+			],
+			"difficulty": 1
+		},
+		"l_de_debutant_nombres_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"4"
+			],
+			"fr": [
+				"quatre"
+			],
+			"difficulty": 2
+		},
+		"l_de_debutant_nombres_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"5"
+			],
+			"fr": [
+				"cinq"
+			],
+			"difficulty": 2
+		},
+		"l_de_debutant_nombres_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"6"
+			],
+			"fr": [
+				"six"
+			],
+			"difficulty": 2
+		},
+		"l_de_debutant_nombres_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"7"
+			],
+			"fr": [
+				"sept"
+			],
+			"difficulty": 3
+		},
+		"l_de_debutant_nombres_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"8"
+			],
+			"fr": [
+				"huit"
+			],
+			"difficulty": 3
+		},
+		"l_de_debutant_nombres_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"9"
+			],
+			"fr": [
+				"neuf"
+			],
+			"difficulty": 3
+		},
+		"l_de_debutant_nombres_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"10"
+			],
+			"fr": [
+				"dix"
+			],
+			"difficulty": 3
+		},
+		"l_de_debutant_nombres_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"11"
+			],
+			"fr": [
+				"onze"
+			],
+			"difficulty": 5
+		},
+		"l_de_debutant_nombres_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"12"
+			],
+			"fr": [
+				"douze"
+			],
+			"difficulty": 5
+		},
+		"l_de_debutant_nombres_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"15"
+			],
+			"fr": [
+				"quinze"
+			],
+			"difficulty": 6
+		},
+		"l_de_debutant_nombres_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"20"
+			],
+			"fr": [
+				"vingt"
+			],
+			"difficulty": 5
+		},
+		"l_de_debutant_nombres_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"30"
+			],
+			"fr": [
+				"trente"
+			],
+			"difficulty": 7
+		},
+		"l_de_debutant_nombres_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"40"
+			],
+			"fr": [
+				"quarante"
+			],
+			"difficulty": 6
+		},
+		"l_de_debutant_nombres_18": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"50"
+			],
+			"fr": [
+				"cinquante"
+			],
+			"difficulty": 7
+		},
+		"l_de_debutant_nombres_19": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"60"
+			],
+			"fr": [
+				"soixante"
+			],
+			"difficulty": 7
+		},
+		"l_de_debutant_nombres_20": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"70"
+			],
+			"fr": [
+				"soixante-dix"
+			],
+			"difficulty": 8
+		},
+		"l_de_debutant_nombres_21": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"80"
+			],
+			"fr": [
+				"quatre-vingts"
+			],
+			"difficulty": 10
+		},
+		"l_de_debutant_nombres_22": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"90"
+			],
+			"fr": [
+				"quatre-vingt-dix"
+			],
+			"difficulty": 10
+		},
+		"l_de_debutant_nombres_23": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"100"
+			],
+			"fr": [
+				"cent"
+			],
+			"difficulty": 7
+		},
+		"l_de_debutant_nombres_24": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wie alt bist du?"
+			],
+			"fr": [
+				"Quel âge as-tu ?"
+			],
+			"difficulty": 10
+		},
+		"l_de_debutant_nombres_25": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich bin zwanzig Jahre alt."
+			],
+			"fr": [
+				"J'ai vingt ans."
+			],
+			"difficulty": 11
+		},
+		"l_de_debutant_nombres_26": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Mein Bruder ist acht Jahre alt."
+			],
+			"fr": [
+				"Mon frère a huit ans."
+			],
+			"difficulty": 12
+		},
+		"l_de_debutant_nombres_27": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich bin fünfzehn Jahre alt."
+			],
+			"fr": [
+				"J'ai quinze ans."
+			],
+			"difficulty": 11
+		}
+	}
+}

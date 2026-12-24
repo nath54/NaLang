@@ -35,13 +35,13 @@ func _review_sheet_path() -> String:
 	if Global.lesson_validation_active:
 		if Global.lesson_validation_sheet_path.is_empty():
 			return "";
-		if not FileAccess.file_exists(Global.lesson_validation_sheet_path):
+		if not FileAccess.file_exists(FicheLib.resolve_fiche_path(Global.lesson_validation_sheet_path)):
 			return "";
 		return Global.lesson_validation_sheet_path;
 	if Global.quiz_selected_fiches.size() != 1:
 		return "";
 	var sheet_path: String = Global.quiz_selected_fiches[0];
-	if not FileAccess.file_exists(sheet_path):
+	if not FileAccess.file_exists(FicheLib.resolve_fiche_path(sheet_path)):
 		return "";
 	return sheet_path;
 

@@ -1,0 +1,304 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_articles_indefinis",
+	"name": {
+		"fr": "Articles indéfinis",
+		"de": "Unbestimmte Artikel"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_articles_indefinis",
+	"curriculum": "fr_de",
+	"elements": {
+		"ind_m_nom": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini masculin (nominatif)"
+			],
+			"de": [
+				"ein"
+			],
+			"difficulty": 6
+		},
+		"ind_m_acc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini masculin (accusatif)"
+			],
+			"de": [
+				"einen"
+			],
+			"difficulty": 11
+		},
+		"ind_m_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini masculin (datif)"
+			],
+			"de": [
+				"einem"
+			],
+			"difficulty": 12
+		},
+		"ind_m_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini masculin (génitif)"
+			],
+			"de": [
+				"eines"
+			],
+			"difficulty": 13
+		},
+		"ind_f_nom": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini féminin (nominatif)"
+			],
+			"de": [
+				"eine"
+			],
+			"difficulty": 6
+		},
+		"ind_f_acc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini féminin (accusatif)"
+			],
+			"de": [
+				"eine"
+			],
+			"difficulty": 6
+		},
+		"ind_f_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini féminin (datif)"
+			],
+			"de": [
+				"einer"
+			],
+			"difficulty": 11
+		},
+		"ind_f_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini féminin (génitif)"
+			],
+			"de": [
+				"einer"
+			],
+			"difficulty": 12
+		},
+		"ind_n_nom": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini neutre (nominatif)"
+			],
+			"de": [
+				"ein"
+			],
+			"difficulty": 6
+		},
+		"ind_n_acc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini neutre (accusatif)"
+			],
+			"de": [
+				"ein"
+			],
+			"difficulty": 6
+		},
+		"ind_n_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini neutre (datif)"
+			],
+			"de": [
+				"einem"
+			],
+			"difficulty": 12
+		},
+		"ind_n_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini neutre (génitif)"
+			],
+			"de": [
+				"eines"
+			],
+			"difficulty": 13
+		},
+		"adj_m_nom": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un homme bon (nominatif)"
+			],
+			"de": [
+				"ein guter Mann"
+			],
+			"difficulty": 10
+		},
+		"adj_m_acc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un homme bon (accusatif)"
+			],
+			"de": [
+				"einen guten Mann"
+			],
+			"difficulty": 14
+		},
+		"adj_m_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un homme bon (datif)"
+			],
+			"de": [
+				"einem guten Mann"
+			],
+			"difficulty": 15
+		},
+		"adj_m_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"d'un homme bon (génitif)"
+			],
+			"de": [
+				"eines guten Mannes"
+			],
+			"difficulty": 17
+		},
+		"adj_f_nom": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une femme bonne (nominatif)"
+			],
+			"de": [
+				"eine gute Frau"
+			],
+			"difficulty": 9
+		},
+		"adj_f_acc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une femme bonne (accusatif)"
+			],
+			"de": [
+				"eine gute Frau"
+			],
+			"difficulty": 9
+		},
+		"adj_f_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"une femme bonne (datif)"
+			],
+			"de": [
+				"einer guten Frau"
+			],
+			"difficulty": 14
+		},
+		"adj_f_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"d'une femme bonne (génitif)"
+			],
+			"de": [
+				"einer guten Frau"
+			],
+			"difficulty": 15
+		},
+		"adj_n_nom": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un enfant bon (nominatif)"
+			],
+			"de": [
+				"ein gutes Kind"
+			],
+			"difficulty": 10
+		},
+		"adj_n_acc": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un enfant bon (accusatif)"
+			],
+			"de": [
+				"ein gutes Kind"
+			],
+			"difficulty": 10
+		},
+		"adj_n_dat": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"un enfant bon (datif)"
+			],
+			"de": [
+				"einem guten Kind"
+			],
+			"difficulty": 15
+		},
+		"adj_n_gen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"d'un enfant bon (génitif)"
+			],
+			"de": [
+				"eines guten Kindes"
+			],
+			"difficulty": 17
+		}
+	}
+}

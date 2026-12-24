@@ -218,7 +218,9 @@ static func finish_lesson_sheet_validation() -> String:
 
 static func _lesson_sheet_path(lesson: Dictionary) -> String:
 	var sheet_path: String = CurriculumLib.get_lesson_sheet_path(lesson);
-	if sheet_path.is_empty() or not FileAccess.file_exists(sheet_path):
+	if sheet_path.is_empty() or not FileAccess.file_exists(
+		FicheLib.resolve_fiche_path(sheet_path)
+	):
 		return "";
 	return sheet_path;
 

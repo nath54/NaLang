@@ -210,7 +210,9 @@ static func build_lesson_progression(
 		return empty;
 	var lesson_id: String = str(lesson.get("id", ""));
 	var sheet_path: String = CurriculumLib.get_lesson_sheet_path(lesson);
-	if not sheet_path.is_empty() and not FileAccess.file_exists(sheet_path):
+	if not sheet_path.is_empty() and not FileAccess.file_exists(
+		FicheLib.resolve_fiche_path(sheet_path)
+	):
 		sheet_path = "";
 	var has_sheet: bool = not sheet_path.is_empty();
 	var sheet_mastery: Dictionary = (

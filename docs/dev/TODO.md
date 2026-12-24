@@ -18,6 +18,8 @@
 
 ## Next priorities
 
+> Évaluation de niveau : voir `docs/dev/LEVEL_ASSESSMENT.md` (spécification prête ; annotation manuelle des fiches de vocabulaire à venir).
+
 ### 1. Mobile and UI verification — P1
 
 - [ ] Test the progression and review-sheet flow on Android.

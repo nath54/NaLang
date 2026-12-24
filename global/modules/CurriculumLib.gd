@@ -53,7 +53,7 @@ static func get_lesson_sheet_path(lesson: Dictionary) -> String:
 	var sheet: String = str(lesson.get("sheet", ""))
 	if sheet.is_empty():
 		return ""
-	return FICHES_DIR + sheet
+	return FicheLib.resolve_fiche_path(FICHES_DIR + sheet)
 
 
 static func find_lesson_by_course(curriculum: Dictionary, course_path: String, src: String, dst: String) -> Dictionary:

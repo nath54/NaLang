@@ -20,7 +20,10 @@ def _load(path: Path) -> dict:
 
 
 def _path(pair: str, chunk: int) -> Path:
-    return FICHES / f"dictionary_{pair}_{chunk:02d}.json"
+    name = f"dictionary_{pair}_{chunk:02d}.json"
+    matches = list(FICHES.rglob(name))
+    assert len(matches) == 1, f"expected exactly one {name}, found {len(matches)}"
+    return matches[0]
 
 
 @pytest.mark.parametrize("pair", PAIRS)
@@ -53,7 +56,7 @@ def test_dictionary_sheet_schema(pair: str, chunk: int) -> None:
 
 
 def test_dictionary_sheets_are_complete() -> None:
-    paths = sorted(FICHES.glob("dictionary_*.json"))
+    paths = sorted(FICHES.rglob("dictionary_*.json"))
     assert len(paths) == len(PAIRS) * len(CHUNKS) == 40
 
     ids = set()

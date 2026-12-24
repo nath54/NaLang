@@ -22,6 +22,45 @@ static func list_files_in_directory(path: String) -> Array[String]:
 	#
 	return dir_elts;
 
+static func list_files_recursive(path: String, suffix: String = "") -> Array[String]:
+	var result: Array[String] = [];
+	var base: String = path;
+	if not base.ends_with("/"):
+		base += "/";
+	FileLib._collect_files_recursive(base, suffix, result);
+	result.sort();
+	return result;
+
+
+static func _collect_files_recursive(
+	path: String,
+	suffix: String,
+	result: Array[String]
+) -> void:
+	var dir: DirAccess = DirAccess.open(path);
+	if dir == null:
+		return;
+	#
+	dir.list_dir_begin();
+	var names: PackedStringArray = [];
+	while true:
+		var dir_elt: String = dir.get_next();
+		if dir_elt == "":
+			break;
+		if dir_elt.begins_with("."):
+			continue;
+		names.append(dir_elt);
+	dir.list_dir_end();
+	names.sort();
+	#
+	for name in names:
+		var full_path: String = path + name;
+		if DirAccess.dir_exists_absolute(full_path):
+			FileLib._collect_files_recursive(full_path + "/", suffix, result);
+		elif suffix.is_empty() or full_path.ends_with(suffix):
+			result.append(full_path);
+
+
 static func load_text_file(path: String) -> String:
 	var txt: String = FileAccess.get_file_as_string(path);
 	return txt;

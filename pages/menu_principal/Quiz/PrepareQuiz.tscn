@@ -91,44 +91,6 @@ text = "Quiz setup"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="HSeparator" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=921912743]
-custom_minimum_size = Vector2(500, 0)
-layout_mode = 2
-
-[node name="DescrFiches" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=739754247]
-custom_minimum_size = Vector2(500, 0)
-layout_mode = 2
-text = "Select the sheets to be quizzed on:"
-autowrap_mode = 3
-
-[node name="FicheBtSelecContainer" type="HFlowContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=704537697]
-unique_name_in_owner = true
-layout_mode = 2
-theme_override_constants/h_separation = 15
-theme_override_constants/v_separation = 15
-
-[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=767171893]
-layout_mode = 2
-theme_override_constants/separation = 15
-alignment = 1
-
-[node name="Bt_select_sheets" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer2" unique_id=1565566625]
-custom_minimum_size = Vector2(200, 40)
-layout_mode = 2
-size_flags_horizontal = 0
-text = "Select sheets"
-
-[node name="TextNbSheets" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer2" unique_id=987543176]
-unique_name_in_owner = true
-custom_minimum_size = Vector2(250, 40)
-layout_mode = 2
-size_flags_horizontal = 3
-theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
-theme_override_font_sizes/font_size = 14
-text = "Selected sheets: %d"
-vertical_alignment = 1
-autowrap_mode = 2
-
 [node name="HSeparator3" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1947337180]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
@@ -229,15 +191,53 @@ unique_name_in_owner = true
 layout_mode = 2
 text = "Allow repetitions"
 
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=921912743]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+
+[node name="DescrFiches" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=739754247]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+text = "Select the sheets to be quizzed on:"
+autowrap_mode = 3
+
+[node name="FicheBtSelecContainer" type="HFlowContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=704537697]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 15
+theme_override_constants/v_separation = 15
+
+[node name="FicheSelectionRow" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=767171893]
+layout_mode = 2
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="Bt_select_sheets" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FicheSelectionRow" unique_id=1565566625]
+custom_minimum_size = Vector2(200, 40)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Select sheets"
+
+[node name="TextNbSheets" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FicheSelectionRow" unique_id=987543176]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
+theme_override_font_sizes/font_size = 14
+text = "Selected sheets: %d"
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="HSeparator6" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=329354446]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+
 [node name="BtStartQuiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=523148846]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 text = "Start quiz"
-
-[node name="HSeparator6" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=329354446]
-custom_minimum_size = Vector2(500, 0)
-layout_mode = 2
 
 [node name="AjoutFicheMenu" parent="." unique_id=344477360 instance=ExtResource("1_5wikr")]
 unique_name_in_owner = true
@@ -303,11 +303,11 @@ layout_mode = 2
 text = "OK"
 
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour" to="." method="_on_bt_retour_pressed"]
-[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer2/Bt_select_sheets" to="." method="_on_bt_select_sheets_pressed"]
 [connection signal="item_selected" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer3/OptSens" to="." method="_on_opt_sens_item_selected"]
 [connection signal="item_selected" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer4/OptNbQts" to="." method="_on_opt_nb_qts_item_selected"]
 [connection signal="item_selected" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer5/OptType" to="." method="_on_opt_type_item_selected"]
 [connection signal="toggled" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/ChkAllowRepetitions" to="." method="_on_chk_allow_repetitions_toggled"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/FicheSelectionRow/Bt_select_sheets" to="." method="_on_bt_select_sheets_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/BtStartQuiz" to="." method="_on_bt_start_quiz_pressed"]
 [connection signal="on_attempted_lessons_selected" from="AjoutFicheMenu" to="." method="_on_attempted_lessons_selected"]
 [connection signal="on_fiche_removed" from="AjoutFicheMenu" to="." method="_on_ajout_fiche_menu_on_fiche_removed"]

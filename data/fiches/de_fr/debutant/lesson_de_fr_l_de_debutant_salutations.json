@@ -1,0 +1,220 @@
+{
+	"schema": 2,
+	"id": "l_de_debutant_salutations",
+	"name": {
+		"de": "Begrüßung und Vorstellung",
+		"fr": "Salutations et se présenter"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_de_debutant_salutations",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_de_debutant_salutations_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Guten Tag"
+			],
+			"fr": [
+				"Bonjour"
+			],
+			"difficulty": 3
+		},
+		"l_de_debutant_salutations_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Guten Abend"
+			],
+			"fr": [
+				"Bonsoir"
+			],
+			"difficulty": 3
+		},
+		"l_de_debutant_salutations_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Gute Nacht"
+			],
+			"fr": [
+				"Bonne nuit"
+			],
+			"difficulty": 3
+		},
+		"l_de_debutant_salutations_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Auf Wiedersehen"
+			],
+			"fr": [
+				"Au revoir"
+			],
+			"difficulty": 4
+		},
+		"l_de_debutant_salutations_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Bis bald"
+			],
+			"fr": [
+				"À bientôt"
+			],
+			"difficulty": 4
+		},
+		"l_de_debutant_salutations_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Hallo / Tschüss (informell)"
+			],
+			"fr": [
+				"Salut"
+			],
+			"difficulty": 3
+		},
+		"l_de_debutant_salutations_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wie heißt du?"
+			],
+			"fr": [
+				"Comment tu t'appelles ?"
+			],
+			"difficulty": 9
+		},
+		"l_de_debutant_salutations_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich heiße Anna."
+			],
+			"fr": [
+				"Je m'appelle Anna."
+			],
+			"difficulty": 7
+		},
+		"l_de_debutant_salutations_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Freut mich."
+			],
+			"fr": [
+				"Enchanté(e)."
+			],
+			"difficulty": 7
+		},
+		"l_de_debutant_salutations_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wie geht es Ihnen?"
+			],
+			"fr": [
+				"Comment allez-vous ?"
+			],
+			"difficulty": 11
+		},
+		"l_de_debutant_salutations_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Mir geht es gut, danke."
+			],
+			"fr": [
+				"Je vais bien, merci."
+			],
+			"difficulty": 9
+		},
+		"l_de_debutant_salutations_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ich komme aus Deutschland."
+			],
+			"fr": [
+				"Je viens d'Allemagne."
+			],
+			"difficulty": 10
+		},
+		"l_de_debutant_salutations_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Bitte (höflich)"
+			],
+			"fr": [
+				"S'il vous plaît"
+			],
+			"difficulty": 5
+		},
+		"l_de_debutant_salutations_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Danke"
+			],
+			"fr": [
+				"Merci"
+			],
+			"difficulty": 2
+		},
+		"l_de_debutant_salutations_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Gern geschehen"
+			],
+			"fr": [
+				"De rien"
+			],
+			"difficulty": 6
+		},
+		"l_de_debutant_salutations_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Entschuldigung"
+			],
+			"fr": [
+				"Pardon"
+			],
+			"difficulty": 4
+		},
+		"l_de_debutant_salutations_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Entschuldigen Sie"
+			],
+			"fr": [
+				"Excusez-moi"
+			],
+			"difficulty": 7
+		}
+	}
+}

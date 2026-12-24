@@ -1,0 +1,388 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_debutant_pronoms_verbes",
+	"name": {
+		"fr": "Pronoms et verbes essentiels",
+		"de": "Pronomen und wichtige Verben"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_debutant_pronoms_verbes",
+	"curriculum": "fr_de",
+	"elements": {
+		"pr_je": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je"
+			],
+			"de": [
+				"ich"
+			],
+			"difficulty": 2
+		},
+		"pr_tu": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu"
+			],
+			"de": [
+				"du"
+			],
+			"difficulty": 2
+		},
+		"pr_il": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il"
+			],
+			"de": [
+				"er"
+			],
+			"difficulty": 2
+		},
+		"pr_elle": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"elle"
+			],
+			"de": [
+				"sie"
+			],
+			"difficulty": 3
+		},
+		"pr_es": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle (neutre)"
+			],
+			"de": [
+				"es"
+			],
+			"difficulty": 8
+		},
+		"pr_nous": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous"
+			],
+			"de": [
+				"wir"
+			],
+			"difficulty": 2
+		},
+		"pr_ihr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous (pluriel informel)"
+			],
+			"de": [
+				"ihr"
+			],
+			"difficulty": 5
+		},
+		"pr_ils_elles": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles"
+			],
+			"de": [
+				"sie"
+			],
+			"difficulty": 3
+		},
+		"pr_sie_formel": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous (formel)"
+			],
+			"de": [
+				"Sie"
+			],
+			"difficulty": 4
+		},
+		"v_sein": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"être"
+			],
+			"de": [
+				"sein"
+			],
+			"difficulty": 5
+		},
+		"v_haben": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"avoir"
+			],
+			"de": [
+				"haben"
+			],
+			"difficulty": 5
+		},
+		"v_wohnen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"habiter"
+			],
+			"de": [
+				"wohnen"
+			],
+			"difficulty": 6
+		},
+		"v_kommen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"venir"
+			],
+			"de": [
+				"kommen"
+			],
+			"difficulty": 6
+		},
+		"v_lernen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"apprendre"
+			],
+			"de": [
+				"lernen"
+			],
+			"difficulty": 7
+		},
+		"v_machen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"faire"
+			],
+			"de": [
+				"machen"
+			],
+			"difficulty": 8
+		},
+		"v_gehen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aller"
+			],
+			"de": [
+				"gehen"
+			],
+			"difficulty": 7
+		},
+		"v_sprechen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"parler"
+			],
+			"de": [
+				"sprechen"
+			],
+			"difficulty": 7
+		},
+		"sein_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je suis"
+			],
+			"de": [
+				"ich bin"
+			],
+			"difficulty": 6
+		},
+		"sein_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu es"
+			],
+			"de": [
+				"du bist"
+			],
+			"difficulty": 6
+		},
+		"sein_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle / on est"
+			],
+			"de": [
+				"er / sie / es ist"
+			],
+			"difficulty": 8
+		},
+		"sein_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous sommes"
+			],
+			"de": [
+				"wir sind"
+			],
+			"difficulty": 6
+		},
+		"sein_ihr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous êtes (pluriel informel)"
+			],
+			"de": [
+				"ihr seid"
+			],
+			"difficulty": 8
+		},
+		"sein_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles sont"
+			],
+			"de": [
+				"sie sind"
+			],
+			"difficulty": 7
+		},
+		"sein_Sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous êtes (formel)"
+			],
+			"de": [
+				"Sie sind"
+			],
+			"difficulty": 8
+		},
+		"haben_ich": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"j'ai"
+			],
+			"de": [
+				"ich habe"
+			],
+			"difficulty": 5
+		},
+		"haben_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"tu as"
+			],
+			"de": [
+				"du hast"
+			],
+			"difficulty": 5
+		},
+		"haben_er": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"il / elle / on a"
+			],
+			"de": [
+				"er / sie / es hat"
+			],
+			"difficulty": 6
+		},
+		"haben_wir": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nous avons"
+			],
+			"de": [
+				"wir haben"
+			],
+			"difficulty": 5
+		},
+		"haben_ihr": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous avez (pluriel informel)"
+			],
+			"de": [
+				"ihr habt"
+			],
+			"difficulty": 6
+		},
+		"haben_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ils / elles ont"
+			],
+			"de": [
+				"sie haben"
+			],
+			"difficulty": 6
+		},
+		"haben_Sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vous avez (formel)"
+			],
+			"de": [
+				"Sie haben"
+			],
+			"difficulty": 7
+		}
+	}
+}

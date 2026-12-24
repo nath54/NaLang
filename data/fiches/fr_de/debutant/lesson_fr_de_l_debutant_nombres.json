@@ -1,0 +1,544 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_debutant_nombres",
+	"name": {
+		"fr": "Nombres et âge",
+		"de": "Zahlen und Alter"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_debutant_nombres",
+	"curriculum": "fr_de",
+	"elements": {
+		"n0": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"0"
+			],
+			"de": [
+				"null"
+			],
+			"difficulty": 1
+		},
+		"n1": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"1"
+			],
+			"de": [
+				"eins"
+			],
+			"difficulty": 1
+		},
+		"n2": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"2"
+			],
+			"de": [
+				"zwei"
+			],
+			"difficulty": 1
+		},
+		"n3": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"3"
+			],
+			"de": [
+				"drei"
+			],
+			"difficulty": 1
+		},
+		"n4": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"4"
+			],
+			"de": [
+				"vier"
+			],
+			"difficulty": 2
+		},
+		"n5": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"5"
+			],
+			"de": [
+				"fünf"
+			],
+			"difficulty": 2
+		},
+		"n6": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"6"
+			],
+			"de": [
+				"sechs"
+			],
+			"difficulty": 2
+		},
+		"n7": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"7"
+			],
+			"de": [
+				"sieben"
+			],
+			"difficulty": 3
+		},
+		"n8": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"8"
+			],
+			"de": [
+				"acht"
+			],
+			"difficulty": 3
+		},
+		"n9": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"9"
+			],
+			"de": [
+				"neun"
+			],
+			"difficulty": 3
+		},
+		"n10": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"10"
+			],
+			"de": [
+				"zehn"
+			],
+			"difficulty": 3
+		},
+		"n11": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"11"
+			],
+			"de": [
+				"elf"
+			],
+			"difficulty": 5
+		},
+		"n12": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"12"
+			],
+			"de": [
+				"zwölf"
+			],
+			"difficulty": 5
+		},
+		"n13": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"13"
+			],
+			"de": [
+				"dreizehn"
+			],
+			"difficulty": 6
+		},
+		"n14": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"14"
+			],
+			"de": [
+				"vierzehn"
+			],
+			"difficulty": 6
+		},
+		"n15": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"15"
+			],
+			"de": [
+				"fünfzehn"
+			],
+			"difficulty": 6
+		},
+		"n16": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"16"
+			],
+			"de": [
+				"sechzehn"
+			],
+			"difficulty": 7
+		},
+		"n17": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"17"
+			],
+			"de": [
+				"siebzehn"
+			],
+			"difficulty": 7
+		},
+		"n18": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"18"
+			],
+			"de": [
+				"achtzehn"
+			],
+			"difficulty": 6
+		},
+		"n19": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"19"
+			],
+			"de": [
+				"neunzehn"
+			],
+			"difficulty": 6
+		},
+		"n20": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"20"
+			],
+			"de": [
+				"zwanzig"
+			],
+			"difficulty": 5
+		},
+		"n30": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"30"
+			],
+			"de": [
+				"dreißig"
+			],
+			"difficulty": 7
+		},
+		"n40": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"40"
+			],
+			"de": [
+				"vierzig"
+			],
+			"difficulty": 6
+		},
+		"n50": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"50"
+			],
+			"de": [
+				"fünfzig"
+			],
+			"difficulty": 7
+		},
+		"n60": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"60"
+			],
+			"de": [
+				"sechzig"
+			],
+			"difficulty": 7
+		},
+		"n70": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"70"
+			],
+			"de": [
+				"siebzig"
+			],
+			"difficulty": 7
+		},
+		"n80": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"80"
+			],
+			"de": [
+				"achtzig"
+			],
+			"difficulty": 7
+		},
+		"n90": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"90"
+			],
+			"de": [
+				"neunzig"
+			],
+			"difficulty": 7
+		},
+		"n100": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"100"
+			],
+			"de": [
+				"hundert"
+			],
+			"difficulty": 7
+		},
+		"n1000": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"1000"
+			],
+			"de": [
+				"tausend"
+			],
+			"difficulty": 8
+		},
+		"n21": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"21"
+			],
+			"de": [
+				"einundzwanzig"
+			],
+			"difficulty": 11
+		},
+		"n32": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"32"
+			],
+			"de": [
+				"zweiunddreißig"
+			],
+			"difficulty": 12
+		},
+		"n45": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"45"
+			],
+			"de": [
+				"fünfundvierzig"
+			],
+			"difficulty": 12
+		},
+		"n54": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"54"
+			],
+			"de": [
+				"vierundfünfzig"
+			],
+			"difficulty": 12
+		},
+		"n67": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"67"
+			],
+			"de": [
+				"siebenundsechzig"
+			],
+			"difficulty": 13
+		},
+		"n99": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"99"
+			],
+			"de": [
+				"neunundneunzig"
+			],
+			"difficulty": 13
+		},
+		"age_du": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quel âge as-tu ? (informel)"
+			],
+			"de": [
+				"Wie alt bist du?"
+			],
+			"difficulty": 10
+		},
+		"age_sie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quel âge avez-vous ? (formel)"
+			],
+			"de": [
+				"Wie alt sind Sie?"
+			],
+			"difficulty": 12
+		},
+		"age_ans": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai ... ans"
+			],
+			"de": [
+				"Ich bin ... Jahre alt."
+			],
+			"difficulty": 11
+		},
+		"age_dix": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai dix ans"
+			],
+			"de": [
+				"Ich bin zehn Jahre alt."
+			],
+			"difficulty": 11
+		},
+		"age_vingt": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"J'ai vingt ans"
+			],
+			"de": [
+				"Ich bin zwanzig Jahre alt."
+			],
+			"difficulty": 11
+		},
+		"prix_cinq": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Cela coûte cinq euros."
+			],
+			"de": [
+				"Das kostet fünf Euro."
+			],
+			"difficulty": 11
+		},
+		"numero": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Mon numéro est ..."
+			],
+			"de": [
+				"Meine Nummer ist ..."
+			],
+			"difficulty": 10
+		},
+		"heure_dix": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Il est dix heures."
+			],
+			"de": [
+				"Es ist zehn Uhr."
+			],
+			"difficulty": 10
+		}
+	}
+}

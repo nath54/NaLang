@@ -268,7 +268,7 @@ consistent.
 
 ### Lesson sheets
 
-Lesson sheets live in `data/fiches/lesson_<src>_<dst>_<lesson_id>.json`. Each curriculum
+Lesson sheets live in `data/fiches/<src>_<dst>/<theme>/lesson_<src>_<dst>_<lesson_id>.json`. Each curriculum
 lesson references its sheet in the `sheet` field. They use schema v2 plus `lesson` and
 `curriculum` metadata and remain handcrafted, not generated. See
 `docs/dev/CONTENT_GUIDE.md` for the curation rules.

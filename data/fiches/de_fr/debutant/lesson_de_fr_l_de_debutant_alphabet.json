@@ -1,0 +1,220 @@
+{
+	"schema": 2,
+	"id": "l_de_debutant_alphabet",
+	"name": {
+		"de": "Alphabet und Aussprache",
+		"fr": "Alphabet et prononciation"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_de_debutant_alphabet",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_de_debutant_alphabet_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Buchstabe A"
+			],
+			"fr": [
+				"a"
+			],
+			"difficulty": 2
+		},
+		"l_de_debutant_alphabet_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Buchstabe B"
+			],
+			"fr": [
+				"bé"
+			],
+			"difficulty": 3
+		},
+		"l_de_debutant_alphabet_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Buchstabe C"
+			],
+			"fr": [
+				"cé"
+			],
+			"difficulty": 3
+		},
+		"l_de_debutant_alphabet_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Buchstabe D"
+			],
+			"fr": [
+				"dé"
+			],
+			"difficulty": 3
+		},
+		"l_de_debutant_alphabet_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Buchstabe E"
+			],
+			"fr": [
+				"e"
+			],
+			"difficulty": 2
+		},
+		"l_de_debutant_alphabet_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Buchstabe G"
+			],
+			"fr": [
+				"gé"
+			],
+			"difficulty": 4
+		},
+		"l_de_debutant_alphabet_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Buchstabe J"
+			],
+			"fr": [
+				"ji"
+			],
+			"difficulty": 4
+		},
+		"l_de_debutant_alphabet_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Buchstabe W"
+			],
+			"fr": [
+				"double-vé"
+			],
+			"difficulty": 5
+		},
+		"l_de_debutant_alphabet_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Katze"
+			],
+			"fr": [
+				"chat"
+			],
+			"difficulty": 6
+		},
+		"l_de_debutant_alphabet_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Tag"
+			],
+			"fr": [
+				"jour"
+			],
+			"difficulty": 5
+		},
+		"l_de_debutant_alphabet_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Berg"
+			],
+			"fr": [
+				"montagne"
+			],
+			"difficulty": 5
+		},
+		"l_de_debutant_alphabet_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"vier"
+			],
+			"fr": [
+				"quatre"
+			],
+			"difficulty": 2
+		},
+		"l_de_debutant_alphabet_13": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Junge"
+			],
+			"fr": [
+				"garçon"
+			],
+			"difficulty": 5
+		},
+		"l_de_debutant_alphabet_14": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"gut"
+			],
+			"fr": [
+				"bon"
+			],
+			"difficulty": 4
+		},
+		"l_de_debutant_alphabet_15": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wein"
+			],
+			"fr": [
+				"vin"
+			],
+			"difficulty": 4
+		},
+		"l_de_debutant_alphabet_16": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"eins"
+			],
+			"fr": [
+				"un"
+			],
+			"difficulty": 1
+		},
+		"l_de_debutant_alphabet_17": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Freunde"
+			],
+			"fr": [
+				"les amis"
+			],
+			"difficulty": 6
+		}
+	}
+}

@@ -1,0 +1,112 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_accentuation",
+	"name": {
+		"fr": "Accentuation",
+		"de": "Akzentuierung"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_accentuation",
+	"curriculum": "fr_de",
+	"elements": {
+		"wasser": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"eau"
+			],
+			"de": [
+				"Wasser"
+			],
+			"difficulty": 4
+		},
+		"hausaufgabe": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"devoir à la maison"
+			],
+			"de": [
+				"Hausaufgabe"
+			],
+			"difficulty": 8
+		},
+		"verstehen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comprendre"
+			],
+			"de": [
+				"verstehen"
+			],
+			"difficulty": 8
+		},
+		"aufstehen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"se lever"
+			],
+			"de": [
+				"aufstehen"
+			],
+			"difficulty": 8
+		},
+		"restaurant": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"restaurant"
+			],
+			"de": [
+				"Restaurant"
+			],
+			"difficulty": 4
+		},
+		"buecherschrank": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"bibliothèque (meuble)"
+			],
+			"de": [
+				"Bücherschrank"
+			],
+			"difficulty": 12
+		},
+		"hochwertig": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"de haute qualité"
+			],
+			"de": [
+				"hochwertig"
+			],
+			"difficulty": 11
+		},
+		"prefixes": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"préfixes non accentués"
+			],
+			"de": [
+				"be-, ge-, er-, ver-"
+			],
+			"difficulty": 9
+		}
+	}
+}

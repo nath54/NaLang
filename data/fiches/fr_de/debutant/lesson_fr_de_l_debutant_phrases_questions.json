@@ -1,0 +1,424 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_debutant_phrases_questions",
+	"name": {
+		"fr": "Phrases simples et questions",
+		"de": "Einfache Sätze und Fragen"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_debutant_phrases_questions",
+	"curriculum": "fr_de",
+	"elements": {
+		"w_was": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quoi"
+			],
+			"de": [
+				"was"
+			],
+			"difficulty": 4
+		},
+		"w_wer": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"qui"
+			],
+			"de": [
+				"wer"
+			],
+			"difficulty": 4
+		},
+		"w_wo": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"où"
+			],
+			"de": [
+				"wo"
+			],
+			"difficulty": 4
+		},
+		"w_woher": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"d'où"
+			],
+			"de": [
+				"woher"
+			],
+			"difficulty": 7
+		},
+		"w_wohin": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vers où"
+			],
+			"de": [
+				"wohin"
+			],
+			"difficulty": 8
+		},
+		"w_wann": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"quand"
+			],
+			"de": [
+				"wann"
+			],
+			"difficulty": 5
+		},
+		"w_warum": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"pourquoi"
+			],
+			"de": [
+				"warum"
+			],
+			"difficulty": 8
+		},
+		"w_wie": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment"
+			],
+			"de": [
+				"wie"
+			],
+			"difficulty": 7
+		},
+		"ja": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"oui"
+			],
+			"de": [
+				"Ja"
+			],
+			"difficulty": 1
+		},
+		"nein": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"non"
+			],
+			"de": [
+				"Nein"
+			],
+			"difficulty": 1
+		},
+		"doch": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"si (pour contredire une négation)"
+			],
+			"de": [
+				"Doch"
+			],
+			"difficulty": 14
+		},
+		"nicht": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"ne ... pas (verbe, adjectif, adverbe)"
+			],
+			"de": [
+				"nicht"
+			],
+			"difficulty": 7
+		},
+		"kein": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aucun (masculin / neutre)"
+			],
+			"de": [
+				"kein"
+			],
+			"difficulty": 12
+		},
+		"keine": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aucune (féminin / pluriel)"
+			],
+			"de": [
+				"keine"
+			],
+			"difficulty": 11
+		},
+		"keinen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"aucun (accusatif masculin)"
+			],
+			"de": [
+				"keinen"
+			],
+			"difficulty": 17
+		},
+		"trinken": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"boire"
+			],
+			"de": [
+				"trinken"
+			],
+			"difficulty": 6
+		},
+		"lernen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"apprendre"
+			],
+			"de": [
+				"lernen"
+			],
+			"difficulty": 7
+		},
+		"wohnen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"habiter"
+			],
+			"de": [
+				"wohnen"
+			],
+			"difficulty": 6
+		},
+		"kommen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"venir"
+			],
+			"de": [
+				"kommen"
+			],
+			"difficulty": 6
+		},
+		"verstehen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comprendre"
+			],
+			"de": [
+				"verstehen"
+			],
+			"difficulty": 8
+		},
+		"phrase_eau": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je bois de l'eau."
+			],
+			"de": [
+				"Ich trinke Wasser."
+			],
+			"difficulty": 12
+		},
+		"phrase_deutsch": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Anna apprend l'allemand."
+			],
+			"de": [
+				"Anna lernt Deutsch."
+			],
+			"difficulty": 11
+		},
+		"phrase_berlin": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Nous habitons à Berlin."
+			],
+			"de": [
+				"Wir wohnen in Berlin."
+			],
+			"difficulty": 10
+		},
+		"q_eau": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Bois-tu de l'eau ?"
+			],
+			"de": [
+				"Trinkst du Wasser?"
+			],
+			"difficulty": 13
+		},
+		"q_deutsch": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Apprends-tu l'allemand ?"
+			],
+			"de": [
+				"Lernst du Deutsch?"
+			],
+			"difficulty": 12
+		},
+		"q_berlin": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Habites-tu à Berlin ?"
+			],
+			"de": [
+				"Wohnst du in Berlin?"
+			],
+			"difficulty": 11
+		},
+		"q_wo": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Où habites-tu ?"
+			],
+			"de": [
+				"Wo wohnst du?"
+			],
+			"difficulty": 9
+		},
+		"q_was": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Que bois-tu ?"
+			],
+			"de": [
+				"Was trinkst du?"
+			],
+			"difficulty": 12
+		},
+		"q_wann": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Quand viens-tu ?"
+			],
+			"de": [
+				"Wann kommst du?"
+			],
+			"difficulty": 10
+		},
+		"q_warum": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Pourquoi apprends-tu l'allemand ?"
+			],
+			"de": [
+				"Warum lernst du Deutsch?"
+			],
+			"difficulty": 13
+		},
+		"neg_boire": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne bois pas."
+			],
+			"de": [
+				"Ich trinke nicht."
+			],
+			"difficulty": 9
+		},
+		"neg_livre": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je n'ai pas de livre."
+			],
+			"de": [
+				"Ich habe kein Buch."
+			],
+			"difficulty": 14
+		},
+		"neg_temps": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je n'ai pas de temps."
+			],
+			"de": [
+				"Ich habe keine Zeit."
+			],
+			"difficulty": 14
+		},
+		"neg_comprendre": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"Je ne comprends pas."
+			],
+			"de": [
+				"Ich verstehe nicht."
+			],
+			"difficulty": 9
+		}
+	}
+}

@@ -217,13 +217,14 @@ def main() -> None:
                 start,
                 end,
             )
-            path = FICHES_DIR / f"{sheet['id']}.json"
+            path = FICHES_DIR / pair_id / "dictionnaire" / f"{sheet['id']}.json"
             print(
                 f"{path.name}: {len(chunk_elements)} elements "
                 f"({start}-{end})"
             )
             total_files += 1
             if args.apply:
+                path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text(
                     json.dumps(sheet, ensure_ascii=False, indent="\t") + "\n",
                     encoding="utf-8",

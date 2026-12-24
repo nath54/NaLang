@@ -1,0 +1,232 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_debutant_alphabet",
+	"name": {
+		"fr": "Alphabet et prononciation",
+		"de": "Alphabet und Aussprache"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_debutant_alphabet",
+	"curriculum": "fr_de",
+	"elements": {
+		"comment": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"comment"
+			],
+			"de": [
+				"wie"
+			],
+			"difficulty": 7
+		},
+		"pere": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le père"
+			],
+			"de": [
+				"Vater"
+			],
+			"difficulty": 4
+		},
+		"temps": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le temps"
+			],
+			"de": [
+				"Zeit"
+			],
+			"difficulty": 5
+		},
+		"soleil": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le soleil"
+			],
+			"de": [
+				"Sonne"
+			],
+			"difficulty": 5
+		},
+		"rue": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la rue"
+			],
+			"de": [
+				"Straße"
+			],
+			"difficulty": 5
+		},
+		"ruisseau": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le ruisseau"
+			],
+			"de": [
+				"Bach"
+			],
+			"difficulty": 38
+		},
+		"je": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"je"
+			],
+			"de": [
+				"ich"
+			],
+			"difficulty": 2
+		},
+		"ecole": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'école"
+			],
+			"de": [
+				"Schule"
+			],
+			"difficulty": 4
+		},
+		"mon": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"mon"
+			],
+			"de": [
+				"mein"
+			],
+			"difficulty": 4
+		},
+		"amour": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'amour"
+			],
+			"de": [
+				"Liebe"
+			],
+			"difficulty": 6
+		},
+		"nouveau": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"nouveau"
+			],
+			"de": [
+				"neu"
+			],
+			"difficulty": 5
+		},
+		"parler": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"parler"
+			],
+			"de": [
+				"sprechen"
+			],
+			"difficulty": 7
+		},
+		"ville": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la ville"
+			],
+			"de": [
+				"Stadt"
+			],
+			"difficulty": 4
+		},
+		"fille": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la fille"
+			],
+			"de": [
+				"das Mädchen"
+			],
+			"difficulty": 5
+		},
+		"beau": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"beau"
+			],
+			"de": [
+				"schön"
+			],
+			"difficulty": 5
+		},
+		"au_dessus": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"au-dessus"
+			],
+			"de": [
+				"über"
+			],
+			"difficulty": 18
+		},
+		"tasse": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la tasse"
+			],
+			"de": [
+				"Tasse"
+			],
+			"difficulty": 2
+		},
+		"vivre": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"vivre"
+			],
+			"de": [
+				"leben"
+			],
+			"difficulty": 7
+		}
+	}
+}

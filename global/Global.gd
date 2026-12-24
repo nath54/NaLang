@@ -112,6 +112,7 @@ func _ready() -> void:
 	if not DirAccess.dir_exists_absolute(dir_custom_fiches):
 		DirAccess.make_dir_recursive_absolute(dir_custom_fiches);
 	#
+	FicheLib.refresh_fiche_index();
 	rng.randomize();
 	_load_settings();
 	_load_translations();

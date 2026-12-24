@@ -1,0 +1,292 @@
+{
+	"schema": 2,
+	"id": "lesson_fr_de_l_genres",
+	"name": {
+		"fr": "Genres",
+		"de": "Genus"
+	},
+	"langs": [
+		"fr",
+		"de"
+	],
+	"lesson": "l_genres",
+	"curriculum": "fr_de",
+	"elements": {
+		"art_def_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini masculin"
+			],
+			"de": [
+				"der"
+			],
+			"difficulty": 3
+		},
+		"art_def_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini féminin"
+			],
+			"de": [
+				"die"
+			],
+			"difficulty": 3
+		},
+		"art_def_n": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article défini neutre"
+			],
+			"de": [
+				"das"
+			],
+			"difficulty": 3
+		},
+		"art_indef_m": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini masculin"
+			],
+			"de": [
+				"ein"
+			],
+			"difficulty": 6
+		},
+		"art_indef_f": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini féminin"
+			],
+			"de": [
+				"eine"
+			],
+			"difficulty": 6
+		},
+		"art_indef_n": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"article indéfini neutre"
+			],
+			"de": [
+				"ein"
+			],
+			"difficulty": 6
+		},
+		"n_mann": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'homme"
+			],
+			"de": [
+				"der Mann"
+			],
+			"difficulty": 4
+		},
+		"n_frau": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la femme"
+			],
+			"de": [
+				"die Frau"
+			],
+			"difficulty": 4
+		},
+		"n_kind": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'enfant"
+			],
+			"de": [
+				"das Kind"
+			],
+			"difficulty": 4
+		},
+		"n_vater": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le père"
+			],
+			"de": [
+				"der Vater"
+			],
+			"difficulty": 4
+		},
+		"n_mutter": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la mère"
+			],
+			"de": [
+				"die Mutter"
+			],
+			"difficulty": 4
+		},
+		"n_montag": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le lundi"
+			],
+			"de": [
+				"der Montag"
+			],
+			"difficulty": 5
+		},
+		"n_januar": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"janvier"
+			],
+			"de": [
+				"der Januar"
+			],
+			"difficulty": 4
+		},
+		"n_sommer": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'été"
+			],
+			"de": [
+				"der Sommer"
+			],
+			"difficulty": 5
+		},
+		"n_eins": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le un"
+			],
+			"de": [
+				"die Eins"
+			],
+			"difficulty": 6
+		},
+		"n_baby": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le bébé"
+			],
+			"de": [
+				"das Baby"
+			],
+			"difficulty": 3
+		},
+		"n_kaetzchen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le chaton"
+			],
+			"de": [
+				"das Kätzchen"
+			],
+			"difficulty": 8
+		},
+		"n_essen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le repas"
+			],
+			"de": [
+				"das Essen"
+			],
+			"difficulty": 5
+		},
+		"n_maedchen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la fille"
+			],
+			"de": [
+				"das Mädchen"
+			],
+			"difficulty": 5
+		},
+		"n_hund": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"le chien"
+			],
+			"de": [
+				"der Hund"
+			],
+			"difficulty": 5
+		},
+		"n_auto": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"la voiture"
+			],
+			"de": [
+				"das Auto"
+			],
+			"difficulty": 3
+		},
+		"n_schule": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"l'école"
+			],
+			"de": [
+				"die Schule"
+			],
+			"difficulty": 4
+		},
+		"v_essen": {
+			"importance": {
+				"default": 0.5
+			},
+			"fr": [
+				"manger"
+			],
+			"de": [
+				"essen"
+			],
+			"difficulty": 6
+		}
+	}
+}

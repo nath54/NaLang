@@ -77,7 +77,7 @@ func _on_bt_select_attempted_pressed() -> void:
 		if not CourseProgress.has_attempts(lesson_id, src, dst):
 			continue;
 		var sheet_path: String = CurriculumLib.get_lesson_sheet_path(lesson);
-		if sheet_path.is_empty() or not FileAccess.file_exists(sheet_path):
+		if sheet_path.is_empty() or not FileAccess.file_exists(FicheLib.resolve_fiche_path(sheet_path)):
 			continue;
 		if sheet_path in Global.quiz_selected_fiches or sheet_path in paths:
 			continue;

@@ -46,7 +46,9 @@ static func get_curriculum_lesson_mastery(
 		dst
 	);
 	var sheet_path: String = CurriculumLib.get_lesson_sheet_path(lesson);
-	if sheet_path.is_empty() or not FileAccess.file_exists(sheet_path):
+	if sheet_path.is_empty() or not FileAccess.file_exists(
+		FicheLib.resolve_fiche_path(sheet_path)
+	):
 		return exercise_mastery;
 	var sheet_mastery: Dictionary = MasteryLib.get_sheet_mastery(
 		sheet_path,
