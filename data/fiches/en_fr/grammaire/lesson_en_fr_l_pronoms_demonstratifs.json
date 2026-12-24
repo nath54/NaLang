@@ -21,7 +21,8 @@
 			],
 			"fr": [
 				"ce"
-			]
+			],
+			"difficulty": 5
 		},
 		"adj_cet": {
 			"importance": {
@@ -32,7 +33,8 @@
 			],
 			"fr": [
 				"cet"
-			]
+			],
+			"difficulty": 6
 		},
 		"adj_cette": {
 			"importance": {
@@ -43,7 +45,8 @@
 			],
 			"fr": [
 				"cette"
-			]
+			],
+			"difficulty": 5
 		},
 		"adj_ces": {
 			"importance": {
@@ -54,7 +57,8 @@
 			],
 			"fr": [
 				"ces"
-			]
+			],
+			"difficulty": 5
 		},
 		"book_ce": {
 			"importance": {
@@ -65,7 +69,8 @@
 			],
 			"fr": [
 				"ce livre"
-			]
+			],
+			"difficulty": 5
 		},
 		"man_cet": {
 			"importance": {
@@ -76,7 +81,8 @@
 			],
 			"fr": [
 				"cet homme"
-			]
+			],
+			"difficulty": 6
 		},
 		"woman_cette": {
 			"importance": {
@@ -87,7 +93,8 @@
 			],
 			"fr": [
 				"cette femme"
-			]
+			],
+			"difficulty": 5
 		},
 		"books_ces": {
 			"importance": {
@@ -98,7 +105,8 @@
 			],
 			"fr": [
 				"ces livres"
-			]
+			],
+			"difficulty": 5
 		},
 		"friend_cet": {
 			"importance": {
@@ -109,7 +117,8 @@
 			],
 			"fr": [
 				"cet ami"
-			]
+			],
+			"difficulty": 6
 		},
 		"hotel_cet": {
 			"importance": {
@@ -120,7 +129,8 @@
 			],
 			"fr": [
 				"cet hôtel"
-			]
+			],
+			"difficulty": 6
 		},
 		"this_book_here": {
 			"importance": {
@@ -131,7 +141,8 @@
 			],
 			"fr": [
 				"ce livre-ci"
-			]
+			],
+			"difficulty": 7
 		},
 		"that_book_there": {
 			"importance": {
@@ -142,7 +153,8 @@
 			],
 			"fr": [
 				"ce livre-là"
-			]
+			],
+			"difficulty": 7
 		},
 		"this_woman": {
 			"importance": {
@@ -153,7 +165,8 @@
 			],
 			"fr": [
 				"cette femme-ci"
-			]
+			],
+			"difficulty": 8
 		},
 		"those_books": {
 			"importance": {
@@ -164,7 +177,8 @@
 			],
 			"fr": [
 				"ces livres-là"
-			]
+			],
+			"difficulty": 8
 		},
 		"pron_celui": {
 			"importance": {
@@ -175,7 +189,8 @@
 			],
 			"fr": [
 				"celui"
-			]
+			],
+			"difficulty": 7
 		},
 		"pron_celle": {
 			"importance": {
@@ -186,7 +201,8 @@
 			],
 			"fr": [
 				"celle"
-			]
+			],
+			"difficulty": 7
 		},
 		"pron_ceux": {
 			"importance": {
@@ -197,7 +213,8 @@
 			],
 			"fr": [
 				"ceux"
-			]
+			],
+			"difficulty": 7
 		},
 		"pron_celles": {
 			"importance": {
@@ -208,7 +225,8 @@
 			],
 			"fr": [
 				"celles"
-			]
+			],
+			"difficulty": 7
 		},
 		"prefer_this": {
 			"importance": {
@@ -219,7 +237,8 @@
 			],
 			"fr": [
 				"Je préfère celui-ci."
-			]
+			],
+			"difficulty": 10
 		},
 		"chooses_that": {
 			"importance": {
@@ -230,7 +249,8 @@
 			],
 			"fr": [
 				"Elle choisit celle-là."
-			]
+			],
+			"difficulty": 10
 		},
 		"those_who": {
 			"importance": {
@@ -241,7 +261,8 @@
 			],
 			"fr": [
 				"Ceux qui travaillent..."
-			]
+			],
+			"difficulty": 11
 		},
 		"one_who_speaks": {
 			"importance": {
@@ -252,7 +273,8 @@
 			],
 			"fr": [
 				"Celui qui parle est mon ami."
-			]
+			],
+			"difficulty": 12
 		},
 		"one_i_prefer": {
 			"importance": {
@@ -263,7 +285,8 @@
 			],
 			"fr": [
 				"Celle que je préfère est rouge."
-			]
+			],
+			"difficulty": 12
 		}
 	}
 }

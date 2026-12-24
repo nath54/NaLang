@@ -21,7 +21,8 @@
 			],
 			"fr": [
 				"quelqu'un"
-			]
+			],
+			"difficulty": 5
 		},
 		"p_personne": {
 			"importance": {
@@ -32,7 +33,8 @@
 			],
 			"fr": [
 				"personne"
-			]
+			],
+			"difficulty": 5
 		},
 		"p_toutlemonde": {
 			"importance": {
@@ -43,7 +45,8 @@
 			],
 			"fr": [
 				"tout le monde"
-			]
+			],
+			"difficulty": 7
 		},
 		"p_chacun": {
 			"importance": {
@@ -54,7 +57,8 @@
 			],
 			"fr": [
 				"chacun / chacune"
-			]
+			],
+			"difficulty": 6
 		},
 		"p_nimportequi": {
 			"importance": {
@@ -65,7 +69,8 @@
 			],
 			"fr": [
 				"n'importe qui"
-			]
+			],
+			"difficulty": 7
 		},
 		"ex_porte": {
 			"importance": {
@@ -76,7 +81,8 @@
 			],
 			"fr": [
 				"Quelqu'un est à la porte."
-			]
+			],
+			"difficulty": 9
 		},
 		"ex_personne_la": {
 			"importance": {
@@ -87,7 +93,8 @@
 			],
 			"fr": [
 				"Personne n'est là."
-			]
+			],
+			"difficulty": 8
 		},
 		"ex_langue": {
 			"importance": {
@@ -98,7 +105,8 @@
 			],
 			"fr": [
 				"Tout le monde peut apprendre une langue."
-			]
+			],
+			"difficulty": 11
 		},
 		"ex_role": {
 			"importance": {
@@ -109,7 +117,8 @@
 			],
 			"fr": [
 				"Chacun a un rôle."
-			]
+			],
+			"difficulty": 9
 		},
 		"ex_repondu": {
 			"importance": {
@@ -120,7 +129,8 @@
 			],
 			"fr": [
 				"Personne n'a répondu."
-			]
+			],
+			"difficulty": 9
 		},
 		"ex_connais": {
 			"importance": {
@@ -131,7 +141,8 @@
 			],
 			"fr": [
 				"Je ne connais personne ici."
-			]
+			],
+			"difficulty": 9
 		},
 		"t_quelquechose": {
 			"importance": {
@@ -142,7 +153,8 @@
 			],
 			"fr": [
 				"quelque chose"
-			]
+			],
+			"difficulty": 5
 		},
 		"t_rien": {
 			"importance": {
@@ -153,7 +165,8 @@
 			],
 			"fr": [
 				"rien"
-			]
+			],
+			"difficulty": 5
 		},
 		"t_tout": {
 			"importance": {
@@ -164,7 +177,8 @@
 			],
 			"fr": [
 				"tout"
-			]
+			],
+			"difficulty": 5
 		},
 		"t_nimportequoi": {
 			"importance": {
@@ -175,7 +189,8 @@
 			],
 			"fr": [
 				"n'importe quoi"
-			]
+			],
+			"difficulty": 7
 		},
 		"ex_boire": {
 			"importance": {
@@ -186,7 +201,8 @@
 			],
 			"fr": [
 				"Je veux quelque chose à boire."
-			]
+			],
+			"difficulty": 9
 		},
 		"ex_rien_faire": {
 			"importance": {
@@ -197,7 +213,8 @@
 			],
 			"fr": [
 				"Il n'y a rien à faire."
-			]
+			],
+			"difficulty": 9
 		},
 		"ex_pret": {
 			"importance": {
@@ -208,7 +225,8 @@
 			],
 			"fr": [
 				"Tout est prêt."
-			]
+			],
+			"difficulty": 7
 		},
 		"ex_sais_rien": {
 			"importance": {
@@ -219,7 +237,8 @@
 			],
 			"fr": [
 				"Je ne sais rien."
-			]
+			],
+			"difficulty": 8
 		},
 		"q_aucun": {
 			"importance": {
@@ -230,7 +249,8 @@
 			],
 			"fr": [
 				"aucun / aucune"
-			]
+			],
+			"difficulty": 7
 		},
 		"q_plusieurs": {
 			"importance": {
@@ -241,7 +261,8 @@
 			],
 			"fr": [
 				"plusieurs"
-			]
+			],
+			"difficulty": 6
 		},
 		"q_certains": {
 			"importance": {
@@ -252,7 +273,8 @@
 			],
 			"fr": [
 				"certains / certaines"
-			]
+			],
+			"difficulty": 7
 		},
 		"q_quelquesuns": {
 			"importance": {
@@ -263,7 +285,8 @@
 			],
 			"fr": [
 				"quelques-uns / quelques-unes"
-			]
+			],
+			"difficulty": 8
 		},
 		"ex_etudiant": {
 			"importance": {
@@ -274,7 +297,8 @@
 			],
 			"fr": [
 				"Aucun étudiant n'est venu."
-			]
+			],
+			"difficulty": 10
 		},
 		"ex_plusieurs": {
 			"importance": {
@@ -285,7 +309,8 @@
 			],
 			"fr": [
 				"Plusieurs personnes sont venues."
-			]
+			],
+			"difficulty": 9
 		},
 		"ex_the": {
 			"importance": {
@@ -296,7 +321,8 @@
 			],
 			"fr": [
 				"Certaines personnes préfèrent le thé."
-			]
+			],
+			"difficulty": 10
 		},
 		"ex_repondu_pl": {
 			"importance": {
@@ -307,7 +333,8 @@
 			],
 			"fr": [
 				"Quelques-uns ont déjà répondu."
-			]
+			],
+			"difficulty": 11
 		}
 	}
 }
