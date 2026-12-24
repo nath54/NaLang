@@ -22,7 +22,7 @@
 			"fr": [
 				"je parlai"
 			],
-			"difficulty": 9
+			"difficulty": 30
 		},
 		"parler_tu": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"tu parlas"
 			],
-			"difficulty": 10
+			"difficulty": 32
 		},
 		"parler_il": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"il / elle parla"
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"parler_nous": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"nous parlâmes"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"parler_vous": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"vous parlâtes"
 			],
-			"difficulty": 12
+			"difficulty": 42
 		},
 		"parler_ils": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"ils / elles parlèrent"
 			],
-			"difficulty": 11
+			"difficulty": 36
 		},
 		"finir_je": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"je finis"
 			],
-			"difficulty": 9
+			"difficulty": 30
 		},
 		"finir_tu": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"tu finis"
 			],
-			"difficulty": 10
+			"difficulty": 32
 		},
 		"finir_il": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"il / elle finit"
 			],
-			"difficulty": 10
+			"difficulty": 30
 		},
 		"finir_nous": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"nous finîmes"
 			],
-			"difficulty": 12
+			"difficulty": 42
 		},
 		"finir_vous": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"vous finîtes"
 			],
-			"difficulty": 12
+			"difficulty": 44
 		},
 		"finir_ils": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"ils / elles finirent"
 			],
-			"difficulty": 11
+			"difficulty": 36
 		},
 		"vendre_je": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"je vendis"
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"vendre_tu": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"tu vendis"
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"vendre_il": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"il / elle vendit"
 			],
-			"difficulty": 10
+			"difficulty": 32
 		},
 		"vendre_nous": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"nous vendîmes"
 			],
-			"difficulty": 12
+			"difficulty": 44
 		},
 		"vendre_vous": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"vous vendîtes"
 			],
-			"difficulty": 12
+			"difficulty": 46
 		},
 		"vendre_ils": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"ils / elles vendirent"
 			],
-			"difficulty": 11
+			"difficulty": 38
 		},
 		"etre_je": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"je fus"
 			],
-			"difficulty": 12
+			"difficulty": 48
 		},
 		"etre_il": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"il fut"
 			],
-			"difficulty": 12
+			"difficulty": 46
 		},
 		"etre_ils": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"ils furent"
 			],
-			"difficulty": 12
+			"difficulty": 46
 		},
 		"avoir_je": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"j'eus"
 			],
-			"difficulty": 13
+			"difficulty": 50
 		},
 		"avoir_il": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"il eut"
 			],
-			"difficulty": 13
+			"difficulty": 48
 		},
 		"avoir_ils": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"ils eurent"
 			],
-			"difficulty": 13
+			"difficulty": 48
 		},
 		"faire_je": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"je fis"
 			],
-			"difficulty": 12
+			"difficulty": 50
 		},
 		"faire_il": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"il fit"
 			],
-			"difficulty": 12
+			"difficulty": 48
 		},
 		"faire_ils": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"ils firent"
 			],
-			"difficulty": 12
+			"difficulty": 48
 		},
 		"aller_je": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"j'allai"
 			],
-			"difficulty": 10
+			"difficulty": 36
 		},
 		"aller_il": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"il alla"
 			],
-			"difficulty": 10
+			"difficulty": 34
 		},
 		"aller_ils": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"ils allèrent"
 			],
-			"difficulty": 11
+			"difficulty": 38
 		},
 		"venir_je": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"je vins"
 			],
-			"difficulty": 13
+			"difficulty": 52
 		},
 		"venir_il": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"il vint"
 			],
-			"difficulty": 13
+			"difficulty": 50
 		},
 		"venir_ils": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"ils vinrent"
 			],
-			"difficulty": 13
+			"difficulty": 50
 		},
 		"voir_je": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"fr": [
 				"je vis"
 			],
-			"difficulty": 12
+			"difficulty": 50
 		},
 		"voir_il": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"fr": [
 				"il vit"
 			],
-			"difficulty": 12
+			"difficulty": 48
 		},
 		"voir_ils": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"fr": [
 				"ils virent"
 			],
-			"difficulty": 12
+			"difficulty": 48
 		},
 		"prendre_je": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"fr": [
 				"je pris"
 			],
-			"difficulty": 12
+			"difficulty": 48
 		},
 		"prendre_il": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"fr": [
 				"il prit"
 			],
-			"difficulty": 12
+			"difficulty": 46
 		},
 		"prendre_ils": {
 			"importance": {
@@ -478,7 +478,7 @@
 			"fr": [
 				"ils prirent"
 			],
-			"difficulty": 12
+			"difficulty": 46
 		},
 		"dire_je": {
 			"importance": {
@@ -490,7 +490,7 @@
 			"fr": [
 				"je dis"
 			],
-			"difficulty": 11
+			"difficulty": 42
 		},
 		"dire_il": {
 			"importance": {
@@ -502,7 +502,7 @@
 			"fr": [
 				"il dit"
 			],
-			"difficulty": 11
+			"difficulty": 40
 		},
 		"dire_ils": {
 			"importance": {
@@ -514,7 +514,7 @@
 			"fr": [
 				"ils dirent"
 			],
-			"difficulty": 11
+			"difficulty": 42
 		},
 		"ecrire_je": {
 			"importance": {
@@ -526,7 +526,7 @@
 			"fr": [
 				"j'écrivis"
 			],
-			"difficulty": 11
+			"difficulty": 38
 		},
 		"ecrire_il": {
 			"importance": {
@@ -538,7 +538,7 @@
 			"fr": [
 				"il écrivit"
 			],
-			"difficulty": 11
+			"difficulty": 36
 		},
 		"ecrire_ils": {
 			"importance": {
@@ -550,7 +550,7 @@
 			"fr": [
 				"ils écrivirent"
 			],
-			"difficulty": 12
+			"difficulty": 40
 		},
 		"naitre_je": {
 			"importance": {
@@ -562,7 +562,7 @@
 			"fr": [
 				"je naquis"
 			],
-			"difficulty": 16
+			"difficulty": 58
 		},
 		"naitre_il": {
 			"importance": {
@@ -574,7 +574,7 @@
 			"fr": [
 				"il naquit"
 			],
-			"difficulty": 16
+			"difficulty": 56
 		},
 		"naitre_ils": {
 			"importance": {
@@ -586,7 +586,7 @@
 			"fr": [
 				"ils naquirent"
 			],
-			"difficulty": 16
+			"difficulty": 56
 		},
 		"mourir_je": {
 			"importance": {
@@ -598,7 +598,7 @@
 			"fr": [
 				"je mourus"
 			],
-			"difficulty": 15
+			"difficulty": 54
 		},
 		"mourir_il": {
 			"importance": {
@@ -610,7 +610,7 @@
 			"fr": [
 				"il mourut"
 			],
-			"difficulty": 15
+			"difficulty": 52
 		},
 		"mourir_ils": {
 			"importance": {
@@ -622,7 +622,7 @@
 			"fr": [
 				"ils moururent"
 			],
-			"difficulty": 15
+			"difficulty": 52
 		},
 		"use_entra": {
 			"importance": {
@@ -634,7 +634,7 @@
 			"fr": [
 				"Il entra et sortit."
 			],
-			"difficulty": 9
+			"difficulty": 32
 		},
 		"use_roi": {
 			"importance": {
@@ -646,7 +646,7 @@
 			"fr": [
 				"Le roi mourut en 1715."
 			],
-			"difficulty": 11
+			"difficulty": 38
 		},
 		"use_lettre": {
 			"importance": {
@@ -658,7 +658,7 @@
 			"fr": [
 				"Elle écrivit une lettre."
 			],
-			"difficulty": 10
+			"difficulty": 36
 		},
 		"use_matin": {
 			"importance": {
@@ -670,7 +670,7 @@
 			"fr": [
 				"Ils partirent au matin."
 			],
-			"difficulty": 10
+			"difficulty": 36
 		},
 		"contrast_nuit": {
 			"importance": {
@@ -682,7 +682,7 @@
 			"fr": [
 				"Il faisait nuit. Soudain, elle entendit un bruit."
 			],
-			"difficulty": 15
+			"difficulty": 52
 		},
 		"contrast_pluie": {
 			"importance": {
@@ -694,7 +694,7 @@
 			"fr": [
 				"Il pleuvait. Le roi sortit."
 			],
-			"difficulty": 16
+			"difficulty": 54
 		},
 		"contrast_ps": {
 			"importance": {
@@ -706,7 +706,7 @@
 			"fr": [
 				"Il mourut."
 			],
-			"difficulty": 8
+			"difficulty": 28
 		},
 		"contrast_pc": {
 			"importance": {
@@ -718,7 +718,7 @@
 			"fr": [
 				"Il est mort."
 			],
-			"difficulty": 7
+			"difficulty": 20
 		}
 	}
 }
