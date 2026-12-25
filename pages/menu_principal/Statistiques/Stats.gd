@@ -24,6 +24,7 @@ const DIRECTION_OPTIONS: Array[String] = ["all", "src_dst", "dst_src"];
 @onready var _progression_title: Label = %ProgressionTitle;
 @onready var _mastered_curve_title: Label = %MasteredCurveTitle;
 @onready var _rates_curve_title: Label = %RatesCurveTitle;
+@onready var _level_curve_title: Label = %LevelCurveTitle;
 @onready var _half_mastered_title: Label = %HalfMasteredTitle;
 @onready var _half_mastered_hint: Label = %HalfMasteredHint;
 @onready var _hardest_title: Label = %HardestTitle;
@@ -65,6 +66,7 @@ const DIRECTION_OPTIONS: Array[String] = ["all", "src_dst", "dst_src"];
 @onready var _mastered_curve: StatsCurve = %StatsCurve;
 @onready var _rates_curve: StatsCurve = %RatesCurve;
 @onready var _exercise_curve: StatsCurve = %ExerciseCurve;
+@onready var _level_curve: StatsCurve = %LevelCurve;
 
 
 func _ready() -> void:
@@ -82,6 +84,7 @@ func _refresh_texts() -> void:
 	_progression_title.text = tr("Progression");
 	_mastered_curve_title.text = tr("Mastered words over time");
 	_rates_curve_title.text = tr("Success rate and mastery over time");
+	_level_curve_title.text = tr("Difficulty level over time");
 	_half_mastered_title.text = tr("Half-mastered words");
 	_half_mastered_hint.text = tr(
 		"Practice a sheet in Quiz to improve its mastery."
@@ -279,6 +282,7 @@ func _apply_stats(stats: Dictionary) -> void:
 	_mastered_curve.set_curve(curve, mastered_max);
 	_rates_curve.set_curve(curve, 0);
 	_exercise_curve.set_curve(lesson_stats.get("exercise_curve", []), 0);
+	_level_curve.set_curve(stats.get("level_curve", []), 0);
 	_populate_half_mastered(stats.get("half_mastered", []));
 	_populate_hardest(stats.get("hardest", []));
 	_populate_mastered(stats.get("mastered_words", []));

@@ -82,6 +82,17 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
+[node name="DifficultyLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=2100000202]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = ""
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
 [node name="Quiz_State_0" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1335417593]
 unique_name_in_owner = true
 layout_mode = 2

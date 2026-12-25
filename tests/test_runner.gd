@@ -69,6 +69,7 @@ func _ready() -> void:
 	_run("exercise module", _test_exercise_module)
 	_run("quiz module", _test_quiz_module)
 	_run("quiz: status hud", _test_quiz_status_hud)
+	_run("quiz: question difficulty", _test_quiz_question_difficulty_label)
 	_run("quiz: confusion module", _test_quiz_confusion_module)
 	_run("quiz: confusion message", _test_quiz_confusion_message)
 	_run("quiz: settings persistence", _test_quiz_settings_persistence)
@@ -424,6 +425,13 @@ func _test_level_assessment() -> void:
 		FileAccess.get_file_as_string(AssessmentLibScript.HISTORY_PATH)
 		if old_history_exists else ""
 	)
+	var old_level_history_exists: bool = FileAccess.file_exists(
+		AssessmentLibScript.LEVEL_HISTORY_PATH
+	)
+	var old_level_history: String = (
+		FileAccess.get_file_as_string(AssessmentLibScript.LEVEL_HISTORY_PATH)
+		if old_level_history_exists else ""
+	)
 	# User level defaults to unknown and is stored per language pair.
 	_eq(AssessmentLibScript.get_user_level("__xx", "__yy"), -1, "unknown user level by default")
 	AssessmentLibScript.set_user_level("__xx", "__yy", 72, 71.5)
@@ -515,6 +523,37 @@ func _test_level_assessment() -> void:
 		_check(not Global.current_quiz_element.is_empty(), "assessment selects a question")
 		AssessmentLibScript.finish_assessment_session()
 		_check(not Global.quiz_is_level_assessment, "assessment flag cleared after finish")
+	# Each quiz end logs a level snapshot; the stats curve reads that history.
+	AssessmentLibScript.set_user_level("fr", "de", 72, 71.5)
+	var logged: Dictionary = AssessmentLibScript.log_level_snapshot("quiz", 70)
+	_eq(int(logged.get("level", -1)), 72, "level snapshot stores current level")
+	_eq(int(logged.get("delta", 0)), 2, "level snapshot stores delta")
+	var level_history: Array[Dictionary] = AssessmentLibScript.load_level_history()
+	_check(not level_history.is_empty(), "level history is written")
+	if not level_history.is_empty():
+		_eq(
+			int(level_history[level_history.size() - 1].get("level", -1)),
+			72,
+			"level history last point is current level"
+		)
+	var level_curve: Array[Dictionary] = StatsLib.build_level_curve(
+		"fr",
+		"de",
+		{"pair": "current", "period_days": 0}
+	)
+	_check(not level_curve.is_empty(), "level curve contains logged snapshots")
+	if not level_curve.is_empty():
+		_eq(
+			int(level_curve[level_curve.size() - 1].get("level", -1)),
+			72,
+			"level curve last point is current level"
+		)
+	var stats: Dictionary = Lib.build_stats(
+		"fr",
+		"de",
+		{"pair": "current", "period_days": 0}
+	)
+	_check(stats.has("level_curve"), "stats include the level curve")
 	# Restore any pre-existing assessment profile/history.
 	if old_profile_exists:
 		AssessmentLibScript._ensure_dir()
@@ -530,6 +569,57 @@ func _test_level_assessment() -> void:
 		hf.close()
 	elif FileAccess.file_exists(AssessmentLibScript.HISTORY_PATH):
 		DirAccess.remove_absolute(AssessmentLibScript.HISTORY_PATH)
+	if old_level_history_exists:
+		AssessmentLibScript._ensure_dir()
+		var lhf: FileAccess = FileAccess.open(AssessmentLibScript.LEVEL_HISTORY_PATH, FileAccess.WRITE)
+		lhf.store_string(old_level_history)
+		lhf.close()
+	elif FileAccess.file_exists(AssessmentLibScript.LEVEL_HISTORY_PATH):
+		DirAccess.remove_absolute(AssessmentLibScript.LEVEL_HISTORY_PATH)
+
+
+func _test_quiz_question_difficulty_label() -> void:
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	var old_elements: Dictionary = Global.quiz_all_elements;
+	var old_refs: Dictionary = Global.quiz_all_element_refs;
+	var old_element: String = Global.current_quiz_element;
+	var old_sens: int = Global.current_quiz_question_sens;
+	var old_assessment: bool = Global.quiz_is_level_assessment;
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	Global.quiz_is_level_assessment = false;
+	Global.quiz_all_elements = {
+		"s:e": {
+			"importance": {"default": 0.5},
+			"fr": ["chat"],
+			"de": ["Katze"],
+			"difficulty": 42,
+		},
+	};
+	Global.quiz_all_element_refs = {"s:e": {"sheet": "s", "element": "e"}};
+	Global.current_quiz_element = "s:e";
+	Global.current_quiz_question_sens = Global.QUIZ_SENS_SRC_DST;
+	var scene: Control = QUIZ_ECRIRE_SCENE.instantiate();
+	add_child(scene);
+	scene.current_quiz_state = 1;
+	scene.call("update_display");
+	var label: Label = scene.get_node("%DifficultyLabel") as Label;
+	_check(label.visible, "quiz displays question difficulty label");
+	_eq(
+		label.text,
+		TranslationServer.translate("Question difficulty: %d") % 42,
+		"quiz displays numeric question difficulty"
+	);
+	remove_child(scene);
+	scene.queue_free();
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
+	Global.quiz_all_elements = old_elements;
+	Global.quiz_all_element_refs = old_refs;
+	Global.current_quiz_element = old_element;
+	Global.current_quiz_question_sens = old_sens;
+	Global.quiz_is_level_assessment = old_assessment;
 
 
 func _test_sheet_difficulty_and_sorting() -> void:

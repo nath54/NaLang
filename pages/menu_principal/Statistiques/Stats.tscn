@@ -423,6 +423,20 @@ show_mastered = false
 show_mastery = true
 show_success = true
 
+[node name="LevelCurveTitle" type="Label" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer" unique_id=2100000401]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Difficulty level over time"
+
+[node name="LevelCurve" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer" unique_id=2100000402 instance=ExtResource("3_curve")]
+unique_name_in_owner = true
+layout_mode = 2
+show_mastered = false
+show_mastery = false
+show_success = false
+show_level = true
+
 [node name="HalfMasteredTitle" type="Label" parent="MarginContainer/ScrollContainer/ContentMargin/VBoxContainer" unique_id=393719650]
 unique_name_in_owner = true
 layout_mode = 2

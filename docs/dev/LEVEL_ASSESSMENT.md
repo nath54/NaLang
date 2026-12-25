@@ -556,6 +556,10 @@ long terme.
   `level = clamp(round(theta), 0, 100)`, avec la correspondance CEFR de la
   section 2.2 (`Pre-A1`, `A1`, `A2`, `B1`, `B2`, `C1`, `C2`).
 - Chaque évaluation terminée est ajoutée à `user://assessment/history.jsonl`.
+- Chaque fin de quiz (quiz normal, validation de fiche de leçon ou évaluation
+  de niveau) ajoute également un instantané du niveau courant dans
+  `user://assessment/level_history.jsonl`. Un quiz normal ne modifie pas le
+  niveau : il enregistre le niveau courant avec `delta = 0`.
 
 ### 11.2 Session d'évaluation
 
@@ -618,6 +622,17 @@ long terme.
   niveau courant de la paire et un bouton « Level assessment ».
 - L'écran de résultats du quiz affiche le niveau estimé et le rappel des
   mises à jour de maîtrise lorsqu'il s'agit d'une évaluation de niveau.
+- Pendant un quiz (saisie ou cartes), le score de difficulté estimé de la
+  question courante est affiché au-dessus de la question (`Question difficulty:
+  N` ou `unknown` si la difficulté est absente).
+- À la fin de chaque quiz, l'écran de résultats affiche le niveau courant et,
+  lorsqu'il a changé pendant une évaluation, l'ancien niveau, le nouveau et le
+  delta (`niveau → niveau (+/-N)`). Les quiz normaux indiquent que le niveau
+  est inchangé.
+- La page Statistiques contient un nouveau graphe « Difficulty level over
+  time » alimenté par `level_history.jsonl` (échelle 0–100). Il respecte les
+  filtres de paire et de période de la page ; les points sans niveau connu ne
+  sont pas dessinés.
 - Sont encore reportés pour des itérations ultérieures : la pause/reprise de
   session via `user://assessment/session.json`, les paliers CEFR et le
   verrouillage de parcours, la validation automatique détaillée des fiches

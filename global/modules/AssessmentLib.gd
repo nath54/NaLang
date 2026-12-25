@@ -10,6 +10,7 @@ extends RefCounted
 const ASSESSMENT_DIR: String = "user://assessment/"
 const PROFILE_PATH: String = "user://assessment/profile.json"
 const HISTORY_PATH: String = "user://assessment/history.jsonl"
+const LEVEL_HISTORY_PATH: String = "user://assessment/level_history.jsonl"
 
 const ASSESSMENT_QUESTION_COUNT: int = 200
 const ASSESSMENT_MIN_QUESTIONS: int = 20
@@ -120,6 +121,8 @@ static func reset_assessment_data() -> void:
 		DirAccess.remove_absolute(PROFILE_PATH);
 	if FileAccess.file_exists(HISTORY_PATH):
 		DirAccess.remove_absolute(HISTORY_PATH);
+	if FileAccess.file_exists(LEVEL_HISTORY_PATH):
+		DirAccess.remove_absolute(LEVEL_HISTORY_PATH);
 	last_result = {};
 	_session_backup = {};
 
@@ -519,6 +522,88 @@ static func _append_history(result: Dictionary) -> void:
 	handle.store_line(JSON.stringify(result, "", false, true));
 	handle.close();
 
+static func load_level_history() -> Array[Dictionary]:
+	var result: Array[Dictionary] = [];
+	if not FileAccess.file_exists(LEVEL_HISTORY_PATH):
+		return result;
+	var file: FileAccess = FileAccess.open(LEVEL_HISTORY_PATH, FileAccess.READ);
+	if file == null:
+		return result;
+	while not file.eof_reached():
+		var line: String = file.get_line();
+		if line.strip_edges().is_empty():
+			continue;
+		var parsed: Variant = JSON.parse_string(line);
+		if typeof(parsed) != TYPE_DICTIONARY:
+			continue;
+		var record: Dictionary = parsed;
+		if not record.has("ts") or not record.has("level"):
+			continue;
+		result.append(record);
+	file.close();
+	result.sort_custom(func(a, b):
+		var ta: int = int(a.get("ts", 0));
+		var tb: int = int(b.get("ts", 0));
+		if ta != tb:
+			return ta < tb;
+		return str(a.get("pair", "")) < str(b.get("pair", ""));
+	);
+	return result;
+
+
+static func log_level_snapshot(
+	source: String,
+	previous_level: int = -2,
+	details: Dictionary = {}
+) -> Dictionary:
+	var src: String = Global.current_lang_src;
+	var dst: String = Global.current_lang_dst;
+	var pair: String = _pair_key(src, dst);
+	var current_level: int = get_user_level(src, dst);
+	var old_level: int = current_level if previous_level == -2 else previous_level;
+	var delta: int = 0;
+	if current_level >= 0 and old_level >= 0:
+		delta = current_level - old_level;
+	var theta: float = float(details.get("score", -1.0));
+	if theta < 0.0:
+		var profile: Dictionary = _read_profile();
+		var pairs: Dictionary = profile.get("pairs", {});
+		var entry: Variant = pairs.get(pair, {});
+		if typeof(entry) == TYPE_DICTIONARY:
+			theta = float((entry as Dictionary).get("theta", -1.0));
+	var success_rate: float = float(details.get("success_rate", 0.0));
+	if not details.has("success_rate") and int(Global.quiz_nb_answers) > 0:
+		success_rate = clampf(
+			float(Global.quiz_score) / float(Global.quiz_nb_answers),
+			0.0,
+			1.0
+		);
+	var record: Dictionary = {
+		"schema": 1,
+		"ts": int(Time.get_unix_time_from_system()),
+		"pair": pair,
+		"level": current_level,
+		"theta": theta,
+		"previous_level": old_level,
+		"delta": delta,
+		"source": source,
+		"questions": int(Global.quiz_tot_questions),
+		"answers": int(Global.quiz_nb_answers),
+		"success_rate": success_rate,
+	};
+	_ensure_dir();
+	var handle: FileAccess = FileAccess.open(LEVEL_HISTORY_PATH, FileAccess.READ_WRITE);
+	if handle == null:
+		handle = FileAccess.open(LEVEL_HISTORY_PATH, FileAccess.WRITE);
+	if handle == null:
+		push_error("AssessmentLib: impossible d'écrire " + LEVEL_HISTORY_PATH);
+		return record;
+	handle.seek_end();
+	handle.store_line(JSON.stringify(record, "", false, true));
+	handle.close();
+	return record;
+
+
 static func analyze_answers(
 	answer_scores: Dictionary,
 	elements_by_key: Dictionary,
@@ -565,6 +650,7 @@ static func analyze_answers(
 	var level: int = clampi(roundi(theta), 0, 100);
 	var words_mastered: int = 0;
 	var lessons_mastered: int = 0;
+	var previous_level: int = get_user_level(src, dst);
 	if apply_mastery:
 		# Mark lessons first: granting their sheet words would otherwise make the
 		# lesson look as if the user had already worked on it.
@@ -592,6 +678,10 @@ static func analyze_answers(
 		"recall_score": recall_score,
 		"recognition_score": recognition_score,
 		"mastery_threshold": level,
+		"previous_level": previous_level,
+		"level_change": (
+			level - previous_level if previous_level >= 0 else 0
+		),
 		"mastered_words": words_mastered,
 		"mastered_lessons": lessons_mastered,
 		"seed": Global.quiz_level_assessment_seed,

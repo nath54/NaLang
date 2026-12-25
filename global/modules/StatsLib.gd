@@ -1,6 +1,8 @@
 class_name StatsLib
 extends RefCounted
 
+const AssessmentLibScript = preload("res://global/modules/AssessmentLib.gd");
+
 # Read-only statistics aggregation from the tracking history/state files,
 # course progress and settings. Nothing in this module writes tracking data.
 
@@ -262,6 +264,52 @@ static func aggregate_records(
 	};
 
 
+static func build_level_curve(
+	src: String,
+	dst: String,
+	filters: Dictionary = {}
+) -> Array[Dictionary]:
+	var active: Dictionary = StatsLib.default_filters();
+	for key in filters.keys():
+		if active.has(key):
+			active[key] = filters[key];
+	var pair_mode: String = str(active.get("pair", StatsLib.PAIR_CURRENT));
+	var pair_key: String = "%s>%s" % [src, dst];
+	var period_days: int = int(active.get("period_days", 0));
+	var cutoff: int = 0;
+	if period_days > 0:
+		cutoff = int(Time.get_unix_time_from_system()) - period_days * StatsLib.SECONDS_PER_DAY;
+	var result: Array[Dictionary] = [];
+	for raw_record in AssessmentLibScript.load_level_history():
+		if typeof(raw_record) != TYPE_DICTIONARY:
+			continue;
+		var record: Dictionary = raw_record;
+		var record_pair: String = str(record.get("pair", ""));
+		if pair_mode == StatsLib.PAIR_CURRENT and record_pair != pair_key:
+			continue;
+		var level: int = int(record.get("level", -1));
+		if level < 0 or level > 100:
+			continue;
+		var ts: int = int(record.get("ts", 0));
+		if cutoff > 0 and ts < cutoff:
+			continue;
+		result.append({
+			"ts": ts,
+			"pair": record_pair,
+			"level": level,
+			"theta": float(record.get("theta", float(level))),
+			"previous_level": int(record.get("previous_level", -1)),
+			"delta": int(record.get("delta", 0)),
+			"source": str(record.get("source", "")),
+			"answers": int(record.get("answers", 0)),
+			"success_rate": float(record.get("success_rate", 0.0)),
+		});
+	result.sort_custom(func(a, b):
+		return int(a.get("ts", 0)) < int(b.get("ts", 0));
+	);
+	return result;
+
+
 static func build_stats(
 	src: String,
 	dst: String,
@@ -282,6 +330,7 @@ static func build_stats(
 		built_context
 	);
 	stats["lesson_stats"] = StatsLib.build_lesson_stats(src, dst, filters);
+	stats["level_curve"] = StatsLib.build_level_curve(src, dst, filters);
 	return stats;
 
 

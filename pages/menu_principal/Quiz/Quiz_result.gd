@@ -4,6 +4,9 @@ const AssessmentLibScript = preload("res://global/modules/AssessmentLib.gd");
 
 @onready var _title_label: Label = %Titre;
 @onready var _review_button: Button = %Bt_review_sheet;
+@onready var _level_change_label: Label = %LevelChangeLabel;
+
+var _assessment_result: Dictionary = {};
 
 
 # Called when the node enters the scene tree for the first time.
@@ -11,10 +14,15 @@ func _ready() -> void:
 	Tracking.flush();
 	%Label_Score.text = tr("Score: %1.1f / %d") % [Global.quiz_score, Global.quiz_nb_answers];
 	%Label_Commentaire.text = tr(Lib.get_quiz_result_comment_key());
+	var level_before: int = AssessmentLibScript.get_user_level(
+		Global.current_lang_src,
+		Global.current_lang_dst
+	);
 	if Global.quiz_is_level_assessment:
 		_title_label.text = tr("Level assessment results");
 		%AssessmentResultLabel.visible = true;
 		var result: Dictionary = AssessmentLibScript.analyze_score_level();
+		_assessment_result = result;
 		if bool(result.get("ok", false)):
 			var level_text: String = AssessmentLibScript.format_level(int(result.get("level", 0)));
 			%AssessmentResultLabel.text = tr("Estimated level: %s") % level_text;
@@ -39,8 +47,42 @@ func _ready() -> void:
 		%HintLabel.text = tr(
 			"Practice again to improve your mastery; perfect answers earn a bonus in course exercises."
 		);
+	_log_level_progress(level_before);
 	_configure_review_button();
 	%Bt_redo_Quiz.grab_focus();
+
+
+func _log_level_progress(previous_level: int) -> void:
+	var source: String = "quiz";
+	var details: Dictionary = {};
+	if Global.quiz_is_level_assessment:
+		source = "assessment";
+		details = _assessment_result;
+	elif Global.lesson_validation_active:
+		source = "lesson_validation";
+	var entry: Dictionary = AssessmentLibScript.log_level_snapshot(
+		source,
+		previous_level,
+		details
+	);
+	var current_level: int = int(entry.get("level", -1));
+	if current_level < 0:
+		_level_change_label.text = tr("Difficulty level: unknown");
+		return;
+	var current_text: String = AssessmentLibScript.format_level(current_level);
+	if previous_level < 0:
+		_level_change_label.text = tr("Difficulty level: %s (new assessment)") % current_text;
+		return;
+	if previous_level == current_level:
+		_level_change_label.text = tr("Difficulty level: %s (unchanged)") % current_text;
+		return;
+	var delta: int = current_level - previous_level;
+	var delta_text: String = ("+%d" % delta) if delta > 0 else str(delta);
+	_level_change_label.text = tr("Difficulty level: %s → %s (%s)") % [
+		AssessmentLibScript.format_level(previous_level),
+		current_text,
+		delta_text,
+	];
 
 
 func _configure_review_button() -> void:

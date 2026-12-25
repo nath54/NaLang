@@ -12,6 +12,7 @@ extends Control
 @export var mastered_color: Color = Color(0.3, 0.78, 0.45, 1.0);
 @export var mastery_color: Color = Color(0.42, 0.62, 0.98, 1.0);
 @export var success_color: Color = Color(0.96, 0.65, 0.24, 1.0);
+@export var level_color: Color = Color(0.62, 0.4, 0.95, 1.0);
 @export var line_width: float = 2.0;
 @export var point_radius: float = 3.0;
 @export var padding: float = 12.0;
@@ -19,6 +20,7 @@ extends Control
 @export var show_mastered: bool = true;
 @export var show_mastery: bool = true;
 @export var show_success: bool = true;
+@export var show_level: bool = false;
 @export var scale_font_size: int = 11;
 @export var scale_color: Color = Color(0.45, 0.45, 0.45, 0.9);
 
@@ -68,6 +70,7 @@ func _draw() -> void:
 	var mastered_points: PackedVector2Array = PackedVector2Array();
 	var mastery_points: PackedVector2Array = PackedVector2Array();
 	var success_points: PackedVector2Array = PackedVector2Array();
+	var level_points: PackedVector2Array = PackedVector2Array();
 	var count: int = _points.size();
 	var max_mastered: int = maxi(_mastered_max, 1);
 	for index in count:
@@ -106,12 +109,24 @@ func _draw() -> void:
 				x,
 				plot_rect.end.y - plot_rect.size.y * success_ratio
 			));
+		if show_level:
+			var level_ratio: float = clampf(
+				float(point.get("level", 0)) / 100.0,
+				0.0,
+				1.0
+			);
+			level_points.append(Vector2(
+				x,
+				plot_rect.end.y - plot_rect.size.y * level_ratio
+			));
 	if show_mastered:
 		_draw_series(mastered_points, mastered_color);
 	if show_mastery:
 		_draw_series(mastery_points, mastery_color);
 	if show_success:
 		_draw_series(success_points, success_color);
+	if show_level:
+		_draw_series(level_points, level_color);
 	_draw_scale_labels(plot_rect);
 
 
@@ -131,10 +146,13 @@ func _draw_scale_labels(plot_rect: Rect2) -> void:
 		return;
 	var top_text: String = "";
 	var bottom_text: String = "";
-	if show_mastered and not (show_mastery or show_success):
+	if show_level and not (show_mastered or show_mastery or show_success):
+		top_text = "100";
+		bottom_text = "0";
+	elif show_mastered and not (show_mastery or show_success or show_level):
 		top_text = str(maxi(_mastered_max, 0));
 		bottom_text = "0";
-	elif (show_mastery or show_success) and not show_mastered:
+	elif (show_mastery or show_success) and not (show_mastered or show_level):
 		top_text = "100 %";
 		bottom_text = "0 %";
 	else:

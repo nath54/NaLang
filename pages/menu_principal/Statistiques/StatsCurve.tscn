@@ -17,6 +17,13 @@ corner_radius_top_right = 2
 corner_radius_bottom_right = 2
 corner_radius_bottom_left = 2
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_swatch_level"]
+bg_color = Color(0.62, 0.4, 0.95, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_swatch_success"]
 bg_color = Color(0.96, 0.65, 0.24, 1)
 corner_radius_top_left = 2
@@ -96,6 +103,23 @@ unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 13
 text = "Success rate: 0 %"
+
+[node name="LevelItem" type="HBoxContainer" parent="MarginContainer/VBoxContainer/Legend" unique_id=2100000301]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Swatch" type="Panel" parent="MarginContainer/VBoxContainer/Legend/LevelItem" unique_id=2100000302]
+custom_minimum_size = Vector2(12, 12)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_swatch_level")
+
+[node name="LegendLevelLabel" type="Label" parent="MarginContainer/VBoxContainer/Legend/LevelItem" unique_id=2100000303]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Level: 0"
 
 [node name="EmptyLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=660978315]
 unique_name_in_owner = true

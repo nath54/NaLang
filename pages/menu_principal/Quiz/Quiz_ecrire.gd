@@ -1,5 +1,7 @@
 extends Control
 
+const AssessmentLibScript = preload("res://global/modules/AssessmentLib.gd");
+
 
 """
 Quiz states:
@@ -10,6 +12,7 @@ Quiz states:
 var current_quiz_state: int = 0;
 
 @onready var _title_label: Label = %Titre;
+@onready var _difficulty_label: Label = %DifficultyLabel;
 
 
 func _ready() -> void:
@@ -128,7 +131,26 @@ func update_display() -> void:
 		%Quiz_State_2.visible = true;
 	#
 	_update_quiz_status();
+	_update_difficulty_label();
 	_focus_active_control();
+
+
+func _update_difficulty_label() -> void:
+	if _difficulty_label == null:
+		return;
+	if current_quiz_state == 0 or Global.current_quiz_element.is_empty():
+		_difficulty_label.visible = false;
+		return;
+	var element: Variant = Global.quiz_all_elements.get(Global.current_quiz_element, {});
+	if typeof(element) != TYPE_DICTIONARY:
+		_difficulty_label.visible = false;
+		return;
+	var difficulty: int = AssessmentLibScript.get_element_difficulty(element as Dictionary);
+	_difficulty_label.visible = true;
+	if difficulty >= 0:
+		_difficulty_label.text = tr("Question difficulty: %d") % difficulty;
+	else:
+		_difficulty_label.text = tr("Question difficulty: unknown");
 
 
 func _focus_active_control() -> void:
