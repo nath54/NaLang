@@ -383,15 +383,27 @@ func _lesson_status_text(lesson: Dictionary, curriculum: Dictionary, mastery: Di
 	var coverage: float = float(mastery.get("coverage", 0.0));
 	var has_data: bool = bool(mastery.get("has_data", false));
 	var status: String = Tracking.get_mastery_status(score, has_data);
+	var threshold: float = Lib.get_green_threshold();
+	var threshold_pct: int = int(round(threshold * 100.0));
+	var score_pct: int = int(round(score * 100.0));
+	var status_text: String;
+	if has_data and score >= threshold:
+		status_text = tr("Status: %s (≥%d %%)") % [tr(status), threshold_pct];
+	else:
+		status_text = tr("Status: %s (<%d %%)") % [tr(status), threshold_pct];
 	var parts: PackedStringArray = [];
-	parts.append(tr("Score: %d %%") % int(round(score * 100.0)));
-	parts.append(tr("Status: %s") % tr(status));
+	parts.append(tr("Score: %d %%") % score_pct);
+	parts.append(status_text);
 	parts.append(tr("Coverage: %d %%") % int(round(coverage * 100.0)));
 	#
 	var next_lesson: Dictionary = Lib.get_next_lesson(curriculum, str(lesson.get("id", "")));
 	if next_lesson.is_empty():
 		parts.append(tr("Final lesson"));
 	return " · ".join(parts);
+
+
+func _mastery_percent(mastery: Dictionary) -> int:
+	return int(round(float(mastery.get("score", 0.0)) * 100.0));
 
 #
 func update_display() -> void:
@@ -487,13 +499,15 @@ func _update_train_button(course_path: String) -> void:
 	%Bt_Entrainer.text = tr("Practice");
 	%Bt_QuizFiche.visible = false;
 	%Bt_QuizFiche.disabled = false;
-	%Bt_QuizFiche.text = tr("Quick quiz");
+	%Bt_QuizFiche.text = tr("Lesson quiz");
 	%Bt_Progression.visible = false;
 	%Bt_Progression.disabled = false;
 	%Bt_Progression.text = tr("View progression");
 	%BottomBar.visible = false;
 	%LessonHintLabel.text = "";
+	%LessonHintLabel.visible = false;
 	%LessonStatusLabel.text = "";
+	%LessonStatusLabel.tooltip_text = "";
 	%LessonDifficultyLabel.visible = false;
 	%LessonDifficultyLabel.text = "";
 	Global.exercise_lesson_id = "";
@@ -543,19 +557,34 @@ func _update_train_button(course_path: String) -> void:
 	);
 	#
 	if not exercise_data.is_empty():
+		var exercise_mastery: Dictionary = Lib.get_lesson_exercise_mastery(
+			lesson,
+			Global.current_lang_src,
+			Global.current_lang_dst
+		);
 		%Bt_Entrainer.visible = true;
 		%Bt_Entrainer.disabled = false;
-		%Bt_Entrainer.text = tr("Practice");
+		%Bt_Entrainer.text = tr("Practice (%d %%)") % _mastery_percent(exercise_mastery);
 	%Bt_QuizFiche.visible = has_sheet_quiz;
 	%Bt_QuizFiche.disabled = not has_sheet_quiz;
+	if has_sheet_quiz:
+		var sheet_path: String = CurriculumLib.get_lesson_sheet_path(lesson);
+		var sheet_mastery: Dictionary = Lib.get_sheet_mastery(
+			sheet_path,
+			Global.current_lang_src,
+			Global.current_lang_dst
+		);
+		%Bt_QuizFiche.text = tr("Lesson quiz (%d %%)") % _mastery_percent(sheet_mastery);
 	%Bt_Progression.visible = true;
 	%Bt_Progression.disabled = false;
 	%BottomBar.visible = not exercise_data.is_empty() or has_sheet_quiz;
 	Global.exercise_lesson_id = lesson_id;
 	Global.exercise_course_path = course_path;
 	Global.exercise_title = str(lesson.get("title", ""));
-	%LessonHintLabel.text = _lesson_guidance(lesson, curriculum, mastery);
+	%LessonHintLabel.visible = false;
+	%LessonHintLabel.text = "";
 	%LessonStatusLabel.text = _lesson_status_text(lesson, curriculum, mastery);
+	%LessonStatusLabel.tooltip_text = _lesson_guidance(lesson, curriculum, mastery);
 
 func _on_bt_entrainer_pressed() -> void:
 	if Global.exercise_lesson_id.is_empty():

@@ -1131,11 +1131,37 @@ func _test_lesson_quick_quiz_button() -> void:
 	add_child(node);
 	node.current_file = "res://data/cours/fr_de/Grammaire/Bases/Genres.txt";
 	node.update_display();
+	var lesson: Dictionary = Lib.find_lesson_by_course(
+		Lib.load_curriculum("fr", "de"),
+		node.current_file,
+		"fr",
+		"de"
+	);
 	var quiz_button: Button = node.get_node("%Bt_QuizFiche") as Button;
-	_check(quiz_button != null, "lesson page has quick quiz button");
-	_check(quiz_button.visible, "quick quiz button visible for lesson with sheet");
-	_eq(quiz_button.text, tr("Quick quiz"), "quick quiz button label");
-	_check((node.get_node("%Bt_Entrainer") as Button).visible, "practice button still visible");
+	_check(quiz_button != null, "lesson page has quiz button");
+	_check(quiz_button.visible, "lesson quiz button visible for lesson with sheet");
+	var sheet_mastery: Dictionary = Lib.get_sheet_mastery(
+		CurriculumLib.get_lesson_sheet_path(lesson),
+		"fr",
+		"de"
+	);
+	_eq(
+		quiz_button.text,
+		tr("Lesson quiz (%d %%)") % int(round(float(sheet_mastery.get("score", 0.0)) * 100.0)),
+		"lesson quiz button shows sheet score"
+	);
+	var practice_button: Button = node.get_node("%Bt_Entrainer") as Button;
+	_check(practice_button.visible, "practice button still visible");
+	var exercise_mastery: Dictionary = Lib.get_lesson_exercise_mastery(lesson, "fr", "de");
+	_eq(
+		practice_button.text,
+		tr("Practice (%d %%)") % int(round(float(exercise_mastery.get("score", 0.0)) * 100.0)),
+		"practice button shows exercise score"
+	);
+	var hint_label: Label = node.get_node("%LessonHintLabel") as Label;
+	_check(not hint_label.visible, "duplicate lesson hint is hidden");
+	var status_label: Label = node.get_node("%LessonStatusLabel") as Label;
+	_check(status_label.text.contains("("), "lesson status shows mastery threshold");
 	var progression_button: Button = node.get_node("%Bt_Progression") as Button;
 	_check(progression_button != null, "lesson page has progression button");
 	_check(progression_button.visible, "progression button visible for lesson with sheet");

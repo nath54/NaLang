@@ -273,7 +273,7 @@ Sheet validation: %s,Validation de la fiche : %s,Sheet validation: %s,词表验�
 Lesson sheet validation,Validation de la fiche de la leçon,Lesson sheet validation,课程词表验证,レッスン単語帳の確認,Validación de la ficha de la lección,Bestätigung des Lektionslernblatts,레슨 단어장 확인
 Validated words now count in your mastered vocabulary statistics.,Les mots validés comptent désormais dans vos statistiques de vocabulaire maîtrisé.,Validated words now count in your mastered vocabulary statistics.,已验证的单词现在会计入您的已掌握词汇统计。,確認した単語が習得済み語彙の統計に反映されます。,Las palabras validadas ahora cuentan en sus estadísticas de vocabulario dominado.,Bestätigte Wörter zählen jetzt in Ihrer Statistik beherrschter Wörter.,확인한 단어가 이제 숙달 어휘 통계에 반영됩니다.
 Restart validation,Refaire la validation,Restart validation,重新验证,確認をやり直す,Reiniciar validación,Bestätigung wiederholen,확인 다시 시작
-Quick quiz,Quiz rapide,Quick quiz,快速测验,クイッククイズ,Cuestionario rápido,Schnellquiz,빠른 퀴즈
+Lesson quiz,Quiz d'évaluation,Lesson quiz,课程测验,レッスン確認クイズ,Cuestionario de la lección,Lektionsquiz,레슨 퀴즈
 Lessons and exercises,Leçons et exercices,Lessons and exercises,课程与练习,レッスンと演習,Lecciones y ejercicios,Lektionen und Übungen,레슨 및 연습
 Lessons mastered,Leçons maîtrisées,Lessons mastered,已掌握课程,習得済みレッスン,Lecciones dominadas,Beherrschte Lektionen,숙달한 레슨
 Lessons in progress,Leçons en cours,Lessons in progress,进行中的课程,学習中のレッスン,Lecciones en progreso,Lektionen in Bearbeitung,진행 중인 레슨
@@ -372,3 +372,7 @@ Go to lesson,Aller à la leçon,Go to lesson,前往课程,レッスンへ移動,
 Difficulty: %d · %s,Difficulté : %d · %s,Difficulty: %d · %s,难度：%d · %s,難易度：%d · %s,Dificultad: %d · %s,Schwierigkeit: %d · %s,난이도: %d · %s
 Progression cap,Plafond de progression,Progression cap,进度上限,進行上限,Límite de progreso,Fortschrittsgrenze,진행 상한
 Difficulty: %d.,Difficulté : %d.,Difficulty: %d.,难度：%d。,難易度：%d。,Dificultad: %d.,Schwierigkeit: %d.,난이도: %d.
+Practice (%d %%),S'entraîner (%d %%),Practice (%d %%),练习（%d %%）,練習（%d %%）,Practicar (%d %%),Üben (%d %%),연습 (%d %%)
+Lesson quiz (%d %%),Quiz d'évaluation (%d %%),Lesson quiz (%d %%),课程测验（%d %%）,レッスン確認クイズ（%d %%）,Cuestionario de la lección (%d %%),Lektionsquiz (%d %%),레슨 퀴즈 (%d %%)
+Status: %s (<%d %%),Statut : %s (<%d %%),Status: %s (<%d %%),状态：%s（<%d %%）,ステータス：%s（<%d %%）,Estado: %s (<%d %%),Status: %s (<%d %%),상태: %s (<%d %%)
+Status: %s (≥%d %%),Statut : %s (≥%d %%),Status: %s (≥%d %%),状态：%s（≥%d %%）,ステータス：%s（≥%d %%）,Estado: %s (≥%d %%),Status: %s (≥%d %%),상태: %s (≥%d %%)

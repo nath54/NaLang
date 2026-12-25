@@ -291,6 +291,7 @@ theme_override_constants/separation = 6
 
 [node name="LessonHintLabel" type="Label" parent="MarginContainer/CenterContainer/Container/VBoxContainer/BottomBar" unique_id=1424055409]
 unique_name_in_owner = true
+visible = false
 custom_minimum_size = Vector2(0, 20)
 layout_mode = 2
 horizontal_alignment = 1
@@ -321,7 +322,7 @@ text = "Practice"
 unique_name_in_owner = true
 custom_minimum_size = Vector2(150, 44)
 layout_mode = 2
-text = "Quick quiz"
+text = "Lesson quiz"
 
 [node name="Bt_Progression" type="Button" parent="MarginContainer/CenterContainer/Container/VBoxContainer/BottomBar/TrainCenter" unique_id=1938475622]
 unique_name_in_owner = true
