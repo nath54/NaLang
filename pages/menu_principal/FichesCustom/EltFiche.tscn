@@ -31,6 +31,16 @@ size_flags_horizontal = 3
 size_flags_vertical = 4
 theme_override_constants/separation = 10
 
+[node name="DifficultyLabel" type="Label" parent="Elt"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_font_sizes/font_size = 14
+text = "Difficulty: —"
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="Bts" type="VBoxContainer" parent="Elt"]
 layout_mode = 2
 theme_override_constants/separation = 8

@@ -53,6 +53,7 @@ func _ready() -> void:
 	_run("dictionary sheets", _test_dictionary_sheets)
 	_run("sheet search", _test_sheet_search)
 	_run("sheet pagination", _test_sheet_pagination)
+	_run("sheet difficulty and sorting", _test_sheet_difficulty_and_sorting)
 	_run("element importance", _test_importance)
 	_run("tracking: record_answer", _test_tracking_record)
 	_run("tracking: rebuild_state", _test_tracking_rebuild)
@@ -408,6 +409,103 @@ func _test_sheet_pagination() -> void:
 	Lib.forget_fiche(path)
 	Global.current_lang_src = old_src
 	Global.current_lang_dst = old_dst
+
+
+func _test_sheet_difficulty_and_sorting() -> void:
+	var old_src: String = Global.current_lang_src
+	var old_dst: String = Global.current_lang_dst
+	var old_locale: String = Global.ui_locale
+	var old_translation_locale: String = TranslationServer.get_locale()
+	var old_ouverture: String = Global.ouverture_fiche
+	var old_readonly: bool = Global.ouverture_fiche_readonly
+	var old_page: int = Global.ouverture_fiche_page
+	Global.current_lang_src = "fr"
+	Global.current_lang_dst = "de"
+	Global.ui_locale = "en"
+	TranslationServer.set_locale("en")
+	var sheet_id: String = "__test_sheet_sorting"
+	var path: String = _tmp_sheet(sheet_id, {
+		"e1": {
+			"importance": {"default": 0.5},
+			"fr": ["zèbre"],
+			"de": ["Zebra"],
+			"difficulty": 70,
+		},
+		"e2": {
+			"importance": {"default": 0.5},
+			"fr": ["arbre"],
+			"de": ["Baum"],
+			"difficulty": 20,
+		},
+		"e3": {
+			"importance": {"default": 0.5},
+			"fr": ["maison"],
+			"de": ["Haus"],
+			"difficulty": 50,
+		},
+		"e4": {
+			"importance": {"default": 0.5},
+			"fr": ["pomme"],
+			"de": ["Apfel"],
+		},
+	})
+	Tracking.delete_sheet(sheet_id)
+	Tracking.record_answer(sheet_id, "e1", "fr", "de", "input", 1.0, 100)
+	Tracking.record_answer(sheet_id, "e3", "fr", "de", "input", 0.4, 100)
+	Global.ouverture_fiche = path
+	Global.ouverture_fiche_readonly = true
+	Global.ouverture_fiche_page = -1
+	var fiche: Control = FICHE_SCENE.instantiate()
+	add_child(fiche)
+	var rows: VBoxContainer = fiche.get_node("%Elts_Container") as VBoxContainer
+	_eq(rows.get_child_count(), 4, "sorting test sheet lists all elements")
+	var first_row: EltFiche = rows.get_child(0) as EltFiche
+	var unknown_row: EltFiche = rows.get_child(3) as EltFiche
+	_eq((first_row.get_node("%DifficultyLabel") as Label).text, "Difficulty: 70", "row displays difficulty")
+	_eq(
+		(unknown_row.get_node("%DifficultyLabel") as Label).text,
+		"Difficulty: unknown",
+		"row displays unknown difficulty"
+	)
+	#
+	fiche.call("_on_option_sort_item_selected", 1)
+	_eq((rows.get_child(0) as EltFiche).element_id, "e2", "alphabetic src ascending first")
+	_eq((rows.get_child(3) as EltFiche).element_id, "e1", "alphabetic src ascending last")
+	fiche.call("_on_option_order_item_selected", 1)
+	_eq((rows.get_child(0) as EltFiche).element_id, "e1", "alphabetic src descending first")
+	fiche.call("_on_option_order_item_selected", 0)
+	#
+	fiche.call("_on_option_sort_item_selected", 2)
+	_eq((rows.get_child(0) as EltFiche).element_id, "e4", "alphabetic dst ascending first")
+	_eq((rows.get_child(3) as EltFiche).element_id, "e1", "alphabetic dst ascending last")
+	#
+	fiche.call("_on_option_sort_item_selected", 3)
+	_eq((rows.get_child(0) as EltFiche).element_id, "e2", "knowledge ascending first")
+	_eq((rows.get_child(3) as EltFiche).element_id, "e1", "knowledge ascending last")
+	fiche.call("_on_option_order_item_selected", 1)
+	_eq((rows.get_child(0) as EltFiche).element_id, "e1", "knowledge descending first")
+	fiche.call("_on_option_order_item_selected", 0)
+	#
+	fiche.call("_on_option_sort_item_selected", 4)
+	_eq((rows.get_child(0) as EltFiche).element_id, "e2", "difficulty ascending first")
+	_eq((rows.get_child(3) as EltFiche).element_id, "e4", "unknown difficulty sorted last")
+	fiche.call("_on_option_order_item_selected", 1)
+	_eq((rows.get_child(0) as EltFiche).element_id, "e1", "difficulty descending first")
+	_eq((rows.get_child(3) as EltFiche).element_id, "e4", "unknown difficulty stays last descending")
+	#
+	fiche.call("_on_option_sort_item_selected", 0)
+	_eq((rows.get_child(0) as EltFiche).element_id, "e4", "default descending reverses sheet order")
+	remove_child(fiche)
+	fiche.queue_free()
+	Tracking.delete_sheet(sheet_id)
+	_remove_sheet(path)
+	Global.current_lang_src = old_src
+	Global.current_lang_dst = old_dst
+	Global.ui_locale = old_locale
+	TranslationServer.set_locale(old_translation_locale)
+	Global.ouverture_fiche = old_ouverture
+	Global.ouverture_fiche_readonly = old_readonly
+	Global.ouverture_fiche_page = old_page
 
 
 func _test_importance() -> void:

@@ -1,10 +1,10 @@
-[gd_scene load_steps=4 format=3 uid="uid://j70883r4l81e"]
+[gd_scene format=3 uid="uid://j70883r4l81e"]
 
-[ext_resource type="Script" path="res://pages/menu_principal/FichesCustom/Fiche.gd" id="1_rkb5k"]
+[ext_resource type="Script" uid="uid://cvsojyn0eq8iy" path="res://pages/menu_principal/FichesCustom/Fiche.gd" id="1_rkb5k"]
 [ext_resource type="Texture2D" uid="uid://dx8ler07liq0p" path="res://res/icons/back.svg" id="2_7nqxe"]
 [ext_resource type="Texture2D" uid="uid://cpgsc887lxsts" path="res://res/icons/edit.svg" id="3_eun08"]
 
-[node name="Fiche" type="Control"]
+[node name="Fiche" type="Control" unique_id=1883468406]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -13,7 +13,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_rkb5k")
 
-[node name="Panel" type="Panel" parent="."]
+[node name="Panel" type="Panel" parent="." unique_id=1021197679]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -21,7 +21,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="CenterContainer" type="CenterContainer" parent="."]
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=716466927]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -31,23 +31,23 @@ grow_vertical = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="Container" type="VBoxContainer" parent="CenterContainer"]
+[node name="Container" type="VBoxContainer" parent="CenterContainer" unique_id=465041859]
 custom_minimum_size = Vector2(600, 900)
 layout_mode = 2
 theme_override_constants/separation = 15
 
-[node name="HSeparator3" type="HSeparator" parent="CenterContainer/Container"]
+[node name="HSeparator3" type="HSeparator" parent="CenterContainer/Container" unique_id=1318543456]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/Container"]
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/Container" unique_id=724456127]
 layout_mode = 2
 
-[node name="Bt_Retour" type="Button" parent="CenterContainer/Container/HBoxContainer"]
+[node name="Bt_Retour" type="Button" parent="CenterContainer/Container/HBoxContainer" unique_id=1206050992]
 custom_minimum_size = Vector2(140, 40)
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/Container/HBoxContainer/Bt_Retour"]
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/Container/HBoxContainer/Bt_Retour" unique_id=1241246455]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -59,18 +59,18 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/Container/HBoxContainer/Bt_Retour/MarginContainer"]
+[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/Container/HBoxContainer/Bt_Retour/MarginContainer" unique_id=1106409187]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="TextureRect" type="TextureRect" parent="CenterContainer/Container/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer"]
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/Container/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer" unique_id=339149314]
 custom_minimum_size = Vector2(30, 30)
 layout_mode = 2
 texture = ExtResource("2_7nqxe")
 expand_mode = 5
 stretch_mode = 5
 
-[node name="BackLabel" type="Label" parent="CenterContainer/Container/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer"]
+[node name="BackLabel" type="Label" parent="CenterContainer/Container/HBoxContainer/Bt_Retour/MarginContainer/VBoxContainer" unique_id=380768963]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 4
@@ -79,14 +79,14 @@ text = "Back"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="HSeparator2" type="HSeparator" parent="CenterContainer/Container"]
+[node name="HSeparator2" type="HSeparator" parent="CenterContainer/Container" unique_id=489126945]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="CenterContainer/Container"]
+[node name="HBoxContainer2" type="HBoxContainer" parent="CenterContainer/Container" unique_id=1504223934]
 layout_mode = 2
 
-[node name="Titre" type="Label" parent="CenterContainer/Container/HBoxContainer2"]
+[node name="Titre" type="Label" parent="CenterContainer/Container/HBoxContainer2" unique_id=185193375]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(250, 0)
 layout_mode = 2
@@ -96,18 +96,18 @@ text = "Sheet"
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="VSeparator" type="VSeparator" parent="CenterContainer/Container/HBoxContainer2"]
+[node name="VSeparator" type="VSeparator" parent="CenterContainer/Container/HBoxContainer2" unique_id=51631886]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 2
 size_flags_stretch_ratio = 2.0
 
-[node name="Bt_modif" type="Button" parent="CenterContainer/Container/HBoxContainer2"]
+[node name="Bt_modif" type="Button" parent="CenterContainer/Container/HBoxContainer2" unique_id=1398003646]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(160, 40)
 layout_mode = 2
 size_flags_vertical = 4
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/Container/HBoxContainer2/Bt_modif"]
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/Container/HBoxContainer2/Bt_modif" unique_id=1301534469]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -119,18 +119,18 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/Container/HBoxContainer2/Bt_modif/MarginContainer"]
+[node name="VBoxContainer" type="HBoxContainer" parent="CenterContainer/Container/HBoxContainer2/Bt_modif/MarginContainer" unique_id=1760983729]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="TextureRect" type="TextureRect" parent="CenterContainer/Container/HBoxContainer2/Bt_modif/MarginContainer/VBoxContainer"]
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/Container/HBoxContainer2/Bt_modif/MarginContainer/VBoxContainer" unique_id=178029157]
 custom_minimum_size = Vector2(30, 30)
 layout_mode = 2
 texture = ExtResource("3_eun08")
 expand_mode = 5
 stretch_mode = 5
 
-[node name="Label" type="Label" parent="CenterContainer/Container/HBoxContainer2/Bt_modif/MarginContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="CenterContainer/Container/HBoxContainer2/Bt_modif/MarginContainer/VBoxContainer" unique_id=975222497]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
@@ -138,15 +138,16 @@ text = "Edit"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Bt_progression" type="Button" parent="CenterContainer/Container/HBoxContainer2"]
+[node name="Bt_progression" type="Button" parent="CenterContainer/Container/HBoxContainer2" unique_id=453862172]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(190, 40)
 layout_mode = 2
 size_flags_vertical = 4
 text = "View progression"
 
-[node name="HintLabel" type="Label" parent="CenterContainer/Container"]
+[node name="HintLabel" type="Label" parent="CenterContainer/Container" unique_id=1825596601]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(10, 10)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
 theme_override_font_sizes/font_size = 14
@@ -155,57 +156,103 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="HSeparator" type="HSeparator" parent="CenterContainer/Container"]
+[node name="HSeparator" type="HSeparator" parent="CenterContainer/Container" unique_id=1024431116]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
-[node name="ScrollContainer" type="ScrollContainer" parent="CenterContainer/Container"]
+[node name="HBoxContainer3" type="HBoxContainer" parent="CenterContainer/Container" unique_id=1463788829]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="LabelSort" type="Label" parent="CenterContainer/Container/HBoxContainer3" unique_id=344992632]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Sort:"
+
+[node name="OptionSort" type="OptionButton" parent="CenterContainer/Container/HBoxContainer3" unique_id=1931662114]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+autowrap_mode = 3
+selected = 0
+item_count = 5
+popup/item_0/text = "default sheet order"
+popup/item_0/id = 0
+popup/item_1/text = "alphabetic src lang"
+popup/item_1/id = 1
+popup/item_2/text = "alphabetic dst lang"
+popup/item_2/id = 2
+popup/item_3/text = "knowledge score"
+popup/item_3/id = 3
+popup/item_4/text = "difficulty level"
+popup/item_4/id = 4
+
+[node name="LabelOrder" type="Label" parent="CenterContainer/Container/HBoxContainer3" unique_id=2097294593]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Order:"
+
+[node name="OptionOrder" type="OptionButton" parent="CenterContainer/Container/HBoxContainer3" unique_id=917030341]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+autowrap_mode = 3
+selected = 0
+item_count = 2
+popup/item_0/text = "ascending"
+popup/item_0/id = 0
+popup/item_1/text = "descending"
+popup/item_1/id = 1
+
+[node name="HSeparator5" type="HSeparator" parent="CenterContainer/Container" unique_id=176094986]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CenterContainer/Container" unique_id=4068353]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 follow_focus = true
 
-[node name="CenterContainer" type="CenterContainer" parent="CenterContainer/Container/ScrollContainer"]
+[node name="CenterContainer" type="CenterContainer" parent="CenterContainer/Container/ScrollContainer" unique_id=1510364434]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="Elts_Container" type="VBoxContainer" parent="CenterContainer/Container/ScrollContainer/CenterContainer"]
+[node name="Elts_Container" type="VBoxContainer" parent="CenterContainer/Container/ScrollContainer/CenterContainer" unique_id=2133619509]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="PageControls" type="HBoxContainer" parent="CenterContainer/Container"]
+[node name="PageControls" type="HBoxContainer" parent="CenterContainer/Container" unique_id=144924617]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
-alignment = 1
 theme_override_constants/separation = 15
+alignment = 1
 
-[node name="Bt_prev" type="Button" parent="CenterContainer/Container/PageControls"]
+[node name="Bt_prev" type="Button" parent="CenterContainer/Container/PageControls" unique_id=2124342053]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(120, 40)
 layout_mode = 2
 text = "Previous"
 
-[node name="PageSpinBox" type="SpinBox" parent="CenterContainer/Container/PageControls"]
+[node name="PageSpinBox" type="SpinBox" parent="CenterContainer/Container/PageControls" unique_id=1901310619]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(140, 40)
 layout_mode = 2
 min_value = 1.0
 max_value = 1.0
-step = 1.0
 value = 1.0
-allow_greater = false
-allow_lesser = false
 
-[node name="Bt_next" type="Button" parent="CenterContainer/Container/PageControls"]
+[node name="Bt_next" type="Button" parent="CenterContainer/Container/PageControls" unique_id=1747747984]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(120, 40)
 layout_mode = 2
 text = "Next"
 
-[node name="HSeparator4" type="HSeparator" parent="CenterContainer/Container"]
+[node name="HSeparator4" type="HSeparator" parent="CenterContainer/Container" unique_id=1519849829]
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
@@ -213,3 +260,5 @@ layout_mode = 2
 [connection signal="pressed" from="CenterContainer/Container/PageControls/Bt_prev" to="." method="_on_bt_prev_pressed"]
 [connection signal="value_changed" from="CenterContainer/Container/PageControls/PageSpinBox" to="." method="_on_page_spinbox_value_changed"]
 [connection signal="pressed" from="CenterContainer/Container/PageControls/Bt_next" to="." method="_on_bt_next_pressed"]
+[connection signal="item_selected" from="CenterContainer/Container/HBoxContainer3/OptionSort" to="." method="_on_option_sort_item_selected"]
+[connection signal="item_selected" from="CenterContainer/Container/HBoxContainer3/OptionOrder" to="." method="_on_option_order_item_selected"]

@@ -11,6 +11,7 @@ const TAP_MAX_DISTANCE: float = 12.0;
 @export var element_id: String = "";
 @export var lang_src: String = "";
 @export var lang_dst: String = "";
+var difficulty: int = -1;
 var readonly: bool = false;
 var _press_active: bool = false;
 var _press_position: Vector2 = Vector2.ZERO;
@@ -19,6 +20,7 @@ const MOT_SCENE: PackedScene = preload("res://pages/menu_principal/FichesCustom/
 const VIDE_SCENE: PackedScene = preload("res://pages/menu_principal/FichesCustom/Vide.tscn");
 
 @onready var _mastery_dot: KnowledgeDot = %KnowledgeDot;
+@onready var _difficulty_label: Label = %DifficultyLabel;
 
 
 func setup(
@@ -28,7 +30,8 @@ func setup(
 	element: String,
 	src_lang: String,
 	dst_lang: String,
-	is_readonly: bool
+	is_readonly: bool,
+	difficulty_value: Variant = null
 ) -> void:
 	words_1 = words_src;
 	words_2 = words_dst;
@@ -37,13 +40,33 @@ func setup(
 	lang_src = src_lang;
 	lang_dst = dst_lang;
 	readonly = is_readonly;
+	difficulty = _parse_difficulty(difficulty_value);
 	if is_node_ready():
 		_refresh_mastery_dot();
+		_refresh_difficulty_label();
 		set_words_col(%Col1, words_1);
 		set_words_col(%Col2, words_2);
 
 func _ready() -> void:
 	_refresh_mastery_dot();
+	_refresh_difficulty_label();
+
+func _parse_difficulty(value: Variant) -> int:
+	if typeof(value) == TYPE_INT:
+		return int(value);
+	if typeof(value) == TYPE_FLOAT:
+		var rounded: float = round(float(value));
+		if is_equal_approx(float(value), rounded):
+			return int(rounded);
+	return -1;
+
+func _refresh_difficulty_label() -> void:
+	if _difficulty_label == null:
+		return;
+	if difficulty >= 0:
+		_difficulty_label.text = tr("Difficulty: %d") % difficulty;
+	else:
+		_difficulty_label.text = tr("Difficulty: unknown");
 
 func _refresh_mastery_dot() -> void:
 	if _mastery_dot == null:
