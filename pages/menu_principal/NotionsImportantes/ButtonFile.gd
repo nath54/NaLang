@@ -13,9 +13,11 @@ var _mastery_coverage: float = 1.0;
 var _mastery_detail: String = "";
 var _icon_texture: Texture2D = null;
 var _mastery_visible: bool = true;
+var _difficulty: int = -1;
 
 @onready var _mastery_dot: KnowledgeDot = %KnowledgeDot;
 @onready var _icon: TextureRect = %TextureRect;
+@onready var _difficulty_label: Label = %DifficultyLabel;
 
 signal bt_pressed(content: String);
 
@@ -32,6 +34,7 @@ func _ready():
 	%StatusLabel.visible = not status_text.is_empty();
 	_apply_icon();
 	_apply_mastery();
+	_apply_difficulty();
 
 #
 func set_display_text(txt: String):
@@ -44,6 +47,11 @@ func set_status(txt: String) -> void:
 	if is_node_ready() and %StatusLabel != null:
 		%StatusLabel.text = status_text;
 		%StatusLabel.visible = not status_text.is_empty();
+
+func set_difficulty(value: int) -> void:
+	_difficulty = value;
+	if is_node_ready() and _difficulty_label != null:
+		_apply_difficulty();
 
 func set_mastery(score: float, has_data: bool, coverage: float = 1.0, detail: String = "") -> void:
 	_mastery_score = score;
@@ -67,6 +75,16 @@ func set_as_parent_folder(up_icon: Texture2D = null) -> void:
 	if up_icon != null:
 		set_icon(up_icon);
 	set_mastery_visible(false);
+
+func _apply_difficulty() -> void:
+	if _difficulty_label == null:
+		return;
+	if _difficulty >= 0:
+		_difficulty_label.text = tr("Difficulty: %d") % _difficulty;
+		_difficulty_label.visible = true;
+	else:
+		_difficulty_label.text = "";
+		_difficulty_label.visible = false;
 
 func _apply_icon() -> void:
 	if _icon != null and _icon_texture != null:

@@ -445,6 +445,71 @@ func _test_lesson_plan_module() -> void:
 		"fr", "de", 8.0, cleared
 	)
 	_check(far.is_empty(), "no suggestion when next lesson is too far")
+	#
+	var button_scene: PackedScene = load(
+		"res://pages/menu_principal/NotionsImportantes/ButtonFile.tscn"
+	) as PackedScene;
+	var button: ButtonFile = button_scene.instantiate() as ButtonFile;
+	add_child(button);
+	button.set_difficulty(42);
+	var button_label: Label = button.get_node("%DifficultyLabel") as Label;
+	_check(button_label.visible, "lesson button displays difficulty label");
+	_eq(
+		button_label.text,
+		TranslationServer.translate("Difficulty: %d") % 42,
+		"lesson button displays numeric difficulty"
+	);
+	button.set_difficulty(-1);
+	_check(not button_label.visible, "lesson button hides missing difficulty");
+	remove_child(button);
+	button.free();
+	#
+	var row_scene: PackedScene = load(
+		"res://pages/menu_principal/NotionsImportantes/RoadmapLessonRow.tscn"
+	) as PackedScene;
+	var row: RoadmapLessonRow = row_scene.instantiate() as RoadmapLessonRow;
+	add_child(row);
+	row.setup(
+		"res://data/cours/fr_de/Test.txt",
+		"Test lesson",
+		{},
+		"Not practiced yet",
+		"Coverage: 0 %",
+		"",
+		57
+	);
+	var button_file: ButtonFile = row.get_node("%ButtonFile") as ButtonFile;
+	_eq(
+		(button_file.get_node("%DifficultyLabel") as Label).text,
+		TranslationServer.translate("Difficulty: %d") % 57,
+		"roadmap lesson row forwards difficulty to button"
+	);
+	remove_child(row);
+	row.free();
+	#
+	var src: String = Global.current_lang_src;
+	var dst: String = Global.current_lang_dst;
+	var curriculum: Dictionary = Lib.load_curriculum(src, dst);
+	var course_lessons: Array[Dictionary] = Lib.get_curriculum_lessons(curriculum);
+	if not course_lessons.is_empty():
+		var lesson: Dictionary = course_lessons[0];
+		var old_return_path: String = Global.course_return_path;
+		var old_view: Variant = Global.course_view;
+		Global.course_return_path = LessonPlanLibScript.get_lesson_course_path(lesson, src, dst);
+		var course_page: Control = COURSE_SCENE.instantiate();
+		add_child(course_page);
+		var page_label: Label = course_page.get_node("%LessonDifficultyLabel") as Label;
+		_check(page_label.visible, "lesson page displays difficulty label");
+		_eq(
+			page_label.text,
+			TranslationServer.translate("Difficulty: %d")
+				% LessonPlanLibScript.get_lesson_difficulty(lesson),
+			"lesson page displays lesson difficulty"
+		);
+		remove_child(course_page);
+		course_page.free();
+		Global.course_return_path = old_return_path;
+		Global.course_view = old_view;
 
 
 func _test_level_assessment() -> void:

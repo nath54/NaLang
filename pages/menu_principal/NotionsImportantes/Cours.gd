@@ -111,6 +111,7 @@ func _show_explorer() -> void:
 	current_mode = MODE_EXPLORER;
 	current_file = "";
 	roadmap_course = false;
+	%LessonDifficultyLabel.visible = false;
 	_set_navigation_visible(true);
 	%FileExplorerScroll.visible = true;
 	%RoadmapScroll.visible = false;
@@ -128,6 +129,7 @@ func _show_roadmap() -> void:
 	_set_navigation_visible(true);
 	# The roadmap has its own title; only the explorer needs a path breadcrumb.
 	%Path.visible = false;
+	%LessonDifficultyLabel.visible = false;
 	%HSeparator2.visible = false;
 	%FileExplorerScroll.visible = false;
 	%RoadmapScroll.visible = true;
@@ -312,11 +314,6 @@ func _build_roadmap() -> void:
 			var row: RoadmapLessonRow = ROADMAP_LESSON_ROW_SCENE.instantiate();
 			var lesson_difficulty: int = LessonPlanLibScript.get_lesson_difficulty(lesson);
 			var status_text: String = _roadmap_status_text(mastery);
-			if lesson_difficulty >= 0:
-				status_text = tr("Difficulty: %d · %s") % [
-					lesson_difficulty,
-					status_text,
-				];
 			if str(lesson.get("id", "")) == cap_lesson_id:
 				status_text += " · " + tr("Progression cap");
 			row.setup(
@@ -325,7 +322,8 @@ func _build_roadmap() -> void:
 				mastery,
 				status_text,
 				_mastery_detail(mastery),
-				_lesson_tooltip(mastery, lesson_difficulty)
+				_lesson_tooltip(mastery, lesson_difficulty),
+				lesson_difficulty
 			);
 			row.lesson_pressed.connect(_on_roadmap_file_pressed);
 			%Roadmap_Container.add_child(row);
@@ -389,9 +387,6 @@ func _lesson_status_text(lesson: Dictionary, curriculum: Dictionary, mastery: Di
 	parts.append(tr("Score: %d %%") % int(round(score * 100.0)));
 	parts.append(tr("Status: %s") % tr(status));
 	parts.append(tr("Coverage: %d %%") % int(round(coverage * 100.0)));
-	var lesson_difficulty: int = LessonPlanLibScript.get_lesson_difficulty(lesson);
-	if lesson_difficulty >= 0:
-		parts.append(tr("Difficulty: %d") % lesson_difficulty);
 	#
 	var next_lesson: Dictionary = Lib.get_next_lesson(curriculum, str(lesson.get("id", "")));
 	if next_lesson.is_empty():
@@ -421,6 +416,10 @@ func update_display() -> void:
 		if current_path.size() > 0:
 			_add_parent_folder_button();
 		var dir_path: String = _explorer_dir_path();
+		var curriculum: Dictionary = Lib.load_curriculum(
+			Global.current_lang_src,
+			Global.current_lang_dst
+		);
 		for dir_elt in Lib.list_files_in_directory(dir_path):
 			var dir_elt_split: PackedStringArray = dir_elt.split("/");
 			var dir_elt_name: String = dir_elt_split[len(dir_elt_split) - 1];
@@ -429,6 +428,13 @@ func update_display() -> void:
 				var bt: ButtonFile = BT_FILE_SCENE.instantiate();
 				bt.content_return_on_pressed = dir_elt;
 				bt.set_display_text(dir_elt_name.substr(0, len(dir_elt_name) - 4).replace("_", " "));
+				var file_lesson: Dictionary = Lib.find_lesson_by_course(
+					curriculum,
+					dir_elt,
+					Global.current_lang_src,
+					Global.current_lang_dst
+				);
+				bt.set_difficulty(LessonPlanLibScript.get_lesson_difficulty(file_lesson));
 				var mastery: Dictionary = Lib.get_course_mastery(
 					dir_elt,
 					Global.current_lang_src,
@@ -488,6 +494,8 @@ func _update_train_button(course_path: String) -> void:
 	%BottomBar.visible = false;
 	%LessonHintLabel.text = "";
 	%LessonStatusLabel.text = "";
+	%LessonDifficultyLabel.visible = false;
+	%LessonDifficultyLabel.text = "";
 	Global.exercise_lesson_id = "";
 	Global.exercise_course_path = "";
 	Global.exercise_title = "";
@@ -509,6 +517,12 @@ func _update_train_button(course_path: String) -> void:
 		return;
 	#
 	var lesson_id: String = str(lesson.get("id", ""));
+	var lesson_difficulty: int = LessonPlanLibScript.get_lesson_difficulty(lesson);
+	if lesson_difficulty >= 0:
+		%LessonDifficultyLabel.text = tr("Difficulty: %d") % lesson_difficulty;
+		%LessonDifficultyLabel.visible = true;
+	else:
+		%LessonDifficultyLabel.visible = false;
 	var has_sheet_quiz: bool = Lib.has_lesson_sheet_validation(
 		lesson_id,
 		Global.current_lang_src,

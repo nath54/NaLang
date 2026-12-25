@@ -24,6 +24,7 @@ var _mastery_coverage: float = 1.0;
 var _mastery_detail: String = "";
 var _status_text: String = "";
 var _tooltip: String = "";
+var _difficulty: int = -1;
 
 @onready var _button: ButtonFile = %ButtonFile;
 
@@ -41,7 +42,8 @@ func setup(
 	mastery: Dictionary,
 	status_value: String,
 	detail_value: String,
-	tooltip_value: String
+	tooltip_value: String,
+	difficulty_value: int = -1
 ) -> void:
 	course_path = course_path_value;
 	title_text = title_value;
@@ -51,6 +53,7 @@ func setup(
 	_mastery_detail = detail_value;
 	_status_text = status_value;
 	_tooltip = tooltip_value;
+	_difficulty = difficulty_value;
 	if is_node_ready():
 		_apply();
 
@@ -66,6 +69,7 @@ func _apply() -> void:
 		_mastery_detail
 	);
 	_button.set_status(_status_text);
+	_button.set_difficulty(_difficulty);
 	_button.disabled = false;
 	_button.tooltip_text = _tooltip;
 
