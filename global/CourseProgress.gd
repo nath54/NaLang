@@ -158,6 +158,7 @@ func _new_state(lesson_id: String, src: String, dst: String) -> Dictionary:
 		"dst": dst,
 		"subtopics": {},
 		"assessment_mastered": false,
+		"ever_mastered": false,
 	}
 
 
@@ -261,6 +262,36 @@ func is_lesson_mastered_by_assessment(
 	return bool(state.get("assessment_mastered", false));
 
 
+func is_lesson_ever_mastered(
+	lesson_id: String,
+	src: String,
+	dst: String
+) -> bool:
+	if lesson_id.is_empty():
+		return false;
+	var state: Dictionary = _load_state(lesson_id, src, dst);
+	return (
+		bool(state.get("ever_mastered", false))
+		or bool(state.get("assessment_mastered", false))
+	);
+
+
+func mark_lesson_ever_mastered(
+	lesson_id: String,
+	src: String,
+	dst: String
+) -> bool:
+	if lesson_id.is_empty():
+		return false;
+	var state: Dictionary = _load_state(lesson_id, src, dst);
+	if bool(state.get("ever_mastered", false)):
+		return false;
+	state["ever_mastered"] = true;
+	_states[_state_key(lesson_id, src, dst)] = state;
+	_dirty[_state_key(lesson_id, src, dst)] = true;
+	return true;
+
+
 func mark_lesson_mastered(
 	lesson_id: String,
 	src: String,
@@ -269,9 +300,13 @@ func mark_lesson_mastered(
 	if lesson_id.is_empty():
 		return false;
 	var state: Dictionary = _load_state(lesson_id, src, dst);
-	if bool(state.get("assessment_mastered", false)):
+	if (
+		bool(state.get("assessment_mastered", false))
+		and bool(state.get("ever_mastered", false))
+	):
 		return false;
 	state["assessment_mastered"] = true;
+	state["ever_mastered"] = true;
 	_states[_state_key(lesson_id, src, dst)] = state;
 	_dirty[_state_key(lesson_id, src, dst)] = true;
 	return true;

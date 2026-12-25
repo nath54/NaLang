@@ -3,11 +3,12 @@ extends RefCounted
 
 # Lesson difficulty, hard caps and next-lesson suggestions.
 #
-# Each curriculum lesson carries a difficulty score 0..100. A non-mastered
-# lesson acts as a hard cap for progression: the effective user score is
-# min(user_score, lowest difficulty among non-mastered lessons). Advanced or
-# optional lessons are intentionally scored high (B1+) so vocabulary learners
-# are not forced through them early.
+# Each curriculum lesson carries a difficulty score 0..100. A lesson that has
+# never been mastered acts as a hard cap for progression: the effective user
+# score is min(user_score, lowest difficulty among never-mastered lessons).
+# Once a lesson has been mastered at least once, losing current mastery does
+# not re-apply the cap. Advanced or optional lessons are intentionally scored
+# high (B1+) so vocabulary learners are not forced through them early.
 
 const AssessmentLibScript = preload("res://global/modules/AssessmentLib.gd");
 
@@ -49,11 +50,41 @@ static func evaluate_progression(src: String, dst: String) -> Dictionary:
 	var curriculum: Dictionary = CurriculumLib.load_curriculum(src, dst);
 	var lessons: Array[Dictionary] = CurriculumLib.get_curriculum_lessons(curriculum);
 	var mastered_ids: Dictionary = {};
+	var ever_mastered_ids: Dictionary = {};
 	for lesson in lessons:
 		var lesson_id: String = str(lesson.get("id", ""));
-		if not lesson_id.is_empty() and is_lesson_mastered(lesson, src, dst):
+		if lesson_id.is_empty():
+			continue;
+		var mastery: Dictionary = MasteryLib.get_curriculum_lesson_mastery(
+			lesson,
+			src,
+			dst
+		);
+		if MasteryLib.is_mastered(
+			float(mastery.get("score", 0.0)),
+			bool(mastery.get("has_data", false))
+		):
 			mastered_ids[lesson_id] = true;
-	return evaluate_lessons(src, dst, raw_score, lessons, mastered_ids);
+		if CourseProgress.is_lesson_ever_mastered(lesson_id, src, dst):
+			ever_mastered_ids[lesson_id] = true;
+	return evaluate_lessons(
+		src,
+		dst,
+		raw_score,
+		lessons,
+		mastered_ids,
+		ever_mastered_ids
+	);
+
+
+static func _sort_progression_entries(entries: Array[Dictionary]) -> void:
+	entries.sort_custom(func(a, b):
+		var da: int = int(a.get("difficulty", 100));
+		var db: int = int(b.get("difficulty", 100));
+		if da != db:
+			return da < db;
+		return int(a.get("order", 0)) < int(b.get("order", 0));
+	);
 
 
 static func evaluate_lessons(
@@ -61,10 +92,16 @@ static func evaluate_lessons(
 	dst: String,
 	raw_score: float,
 	lessons: Array,
-	mastered_ids: Dictionary = {}
+	mastered_ids: Dictionary = {},
+	ever_mastered_ids: Variant = null
 ) -> Dictionary:
+	var ever_ids: Dictionary = mastered_ids;
+	if typeof(ever_mastered_ids) == TYPE_DICTIONARY:
+		ever_ids = ever_mastered_ids;
 	var unmastered: Array[Dictionary] = [];
+	var never_mastered: Array[Dictionary] = [];
 	var mastered_count: int = 0;
+	var ever_mastered_count: int = 0;
 	for index in range(lessons.size()):
 		var raw_lesson: Variant = lessons[index];
 		if typeof(raw_lesson) != TYPE_DICTIONARY:
@@ -74,26 +111,28 @@ static func evaluate_lessons(
 		if difficulty < 0:
 			continue;
 		var lesson_id: String = str(lesson.get("id", ""));
-		if mastered_ids.has(lesson_id):
+		var currently_mastered: bool = mastered_ids.has(lesson_id);
+		var ever_mastered: bool = currently_mastered or ever_ids.has(lesson_id);
+		if ever_mastered:
+			ever_mastered_count += 1;
+		if currently_mastered:
 			mastered_count += 1;
 			continue;
-		unmastered.append({
+		var entry: Dictionary = {
 			"lesson": lesson,
 			"difficulty": difficulty,
 			"order": index,
 			"id": lesson_id,
 			"title": str(lesson.get("title", "")),
 			"course_path": get_lesson_course_path(lesson, src, dst),
-		});
-	unmastered.sort_custom(func(a, b):
-		var da: int = int(a.get("difficulty", 100));
-		var db: int = int(b.get("difficulty", 100));
-		if da != db:
-			return da < db;
-		return int(a.get("order", 0)) < int(b.get("order", 0));
-	);
-	var has_cap: bool = not unmastered.is_empty();
-	var cap_entry: Dictionary = unmastered[0] if has_cap else {};
+		};
+		unmastered.append(entry);
+		if not ever_mastered:
+			never_mastered.append(entry);
+	_sort_progression_entries(unmastered);
+	_sort_progression_entries(never_mastered);
+	var has_cap: bool = not never_mastered.is_empty();
+	var cap_entry: Dictionary = never_mastered[0] if has_cap else {};
 	var cap_difficulty: int = int(cap_entry.get("difficulty", 100));
 	var effective_score: float = raw_score;
 	var capped: bool = false;
@@ -117,7 +156,9 @@ static func evaluate_lessons(
 		"cap_difficulty": cap_difficulty,
 		"lessons_total": lessons.size(),
 		"lessons_mastered": mastered_count,
+		"lessons_ever_mastered": ever_mastered_count,
 		"unmastered": unmastered,
+		"never_mastered": never_mastered,
 	};
 
 

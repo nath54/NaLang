@@ -143,7 +143,10 @@ func _apply_lesson(data: Dictionary, overview: Dictionary) -> void:
 			"No activity yet for this lesson. Practice or validate its sheet to see progression."
 		);
 	else:
-		_hint_label.text = tr("Exercises + lesson sheets");
+		var threshold_pct: int = int(round(Lib.get_green_threshold() * 100.0));
+		_hint_label.text = tr(
+			"Lesson mastery requires both exercises and the lesson quiz to reach %d %%."
+		) % threshold_pct;
 	_set_card(
 		0,
 		tr("Overall mastery"),

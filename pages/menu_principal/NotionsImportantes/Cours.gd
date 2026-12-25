@@ -335,6 +335,8 @@ func _lesson_tooltip(mastery: Dictionary, difficulty: int = -1) -> String:
 	var prefix: String = "";
 	if difficulty >= 0:
 		prefix = tr("Difficulty: %d.") % difficulty + " ";
+	if bool(mastery.get("assessment_granted", false)):
+		return prefix + tr("Mastered by level assessment");
 	if not bool(mastery.get("has_data", false)):
 		return prefix + tr("Practice this lesson to build mastery.");
 	if float(mastery.get("score", 0.0)) >= Lib.get_green_threshold():
@@ -348,6 +350,8 @@ func _roadmap_status_text(mastery: Dictionary) -> String:
 	var threshold_pct: int = int(round(Lib.get_green_threshold() * 100.0));
 	var score_pct: int = int(round(float(mastery.get("score", 0.0)) * 100.0));
 	var has_data: bool = bool(mastery.get("has_data", false));
+	if bool(mastery.get("assessment_granted", false)):
+		return tr("Mastered by assessment");
 	if not has_data:
 		return tr("Not practiced yet");
 	if float(mastery.get("score", 0.0)) >= Lib.get_green_threshold():
@@ -379,6 +383,8 @@ func _lesson_guidance(lesson: Dictionary, curriculum: Dictionary, mastery: Dicti
 	return tr("Current score: %d %%. Keep practicing to reach %d %%.") % [score_pct, threshold_pct];
 
 func _lesson_status_text(lesson: Dictionary, curriculum: Dictionary, mastery: Dictionary) -> String:
+	if bool(mastery.get("assessment_granted", false)):
+		return tr("Mastered by level assessment");
 	var score: float = float(mastery.get("score", 0.0));
 	var coverage: float = float(mastery.get("coverage", 0.0));
 	var has_data: bool = bool(mastery.get("has_data", false));
@@ -404,6 +410,27 @@ func _lesson_status_text(lesson: Dictionary, curriculum: Dictionary, mastery: Di
 
 func _mastery_percent(mastery: Dictionary) -> int:
 	return int(round(float(mastery.get("score", 0.0)) * 100.0));
+
+
+func _component_is_mastered(mastery: Dictionary) -> bool:
+	return Lib.is_mastered(
+		float(mastery.get("score", 0.0)),
+		bool(mastery.get("has_data", false))
+	);
+
+
+func _lesson_rule_tooltip(mastery: Dictionary) -> String:
+	if bool(mastery.get("assessment_granted", false)):
+		return tr("Mastered by level assessment");
+	var threshold_pct: int = int(round(Lib.get_green_threshold() * 100.0));
+	if (
+		bool(mastery.get("has_exercises", false))
+		and bool(mastery.get("has_sheet", false))
+	):
+		return tr(
+			"Lesson mastery requires both exercises and the lesson quiz to reach %d %%."
+		) % threshold_pct;
+	return tr("Lesson mastery requires the available activity to reach %d %%.") % threshold_pct;
 
 #
 func update_display() -> void:
@@ -564,7 +591,10 @@ func _update_train_button(course_path: String) -> void:
 		);
 		%Bt_Entrainer.visible = true;
 		%Bt_Entrainer.disabled = false;
-		%Bt_Entrainer.text = tr("Practice (%d %%)") % _mastery_percent(exercise_mastery);
+		var practice_label: String = tr("Practice (%d %%)") % _mastery_percent(exercise_mastery);
+		if _component_is_mastered(exercise_mastery):
+			practice_label += " ✓";
+		%Bt_Entrainer.text = practice_label;
 	%Bt_QuizFiche.visible = has_sheet_quiz;
 	%Bt_QuizFiche.disabled = not has_sheet_quiz;
 	if has_sheet_quiz:
@@ -574,7 +604,10 @@ func _update_train_button(course_path: String) -> void:
 			Global.current_lang_src,
 			Global.current_lang_dst
 		);
-		%Bt_QuizFiche.text = tr("Lesson quiz (%d %%)") % _mastery_percent(sheet_mastery);
+		var quiz_label: String = tr("Lesson quiz (%d %%)") % _mastery_percent(sheet_mastery);
+		if _component_is_mastered(sheet_mastery):
+			quiz_label += " ✓";
+		%Bt_QuizFiche.text = quiz_label;
 	%Bt_Progression.visible = true;
 	%Bt_Progression.disabled = false;
 	%BottomBar.visible = not exercise_data.is_empty() or has_sheet_quiz;
@@ -584,7 +617,11 @@ func _update_train_button(course_path: String) -> void:
 	%LessonHintLabel.visible = false;
 	%LessonHintLabel.text = "";
 	%LessonStatusLabel.text = _lesson_status_text(lesson, curriculum, mastery);
-	%LessonStatusLabel.tooltip_text = _lesson_guidance(lesson, curriculum, mastery);
+	%LessonStatusLabel.tooltip_text = (
+		_lesson_rule_tooltip(mastery)
+		+ "\n"
+		+ _lesson_guidance(lesson, curriculum, mastery)
+	);
 
 func _on_bt_entrainer_pressed() -> void:
 	if Global.exercise_lesson_id.is_empty():

@@ -679,11 +679,17 @@ Les scores peuvent être égaux ; ils restent des entiers 0–100.
 
 - Le score brut de l'utilisateur reste le score continu calculé par les quiz
   et les évaluations.
-- Chaque leçon non maîtrisée (maîtrise verte non atteinte, y compris les
-  grants d'évaluation) impose un plafond égal à sa difficulté.
+- Seules les leçons **qui n'ont jamais été maîtrisées** imposent un plafond
+  égal à leur difficulté. Une leçon maîtrisée au moins une fois reste
+  définitivement hors du plafond, même si sa maîtrise courante redescend
+  ensuite sous le seuil.
+- Le drapeau persistant `ever_mastered` est stocké dans l'état `CourseProgress`
+  de la leçon. Il est posé dès qu'une leçon est maîtrisée par ses composantes
+  ou par un grant d'évaluation de niveau, et n'est jamais retiré lors d'une
+  perte de maîtrise.
 - Le score effectif de progression vaut :
-  `effective_score = min(score_utilisateur, difficulté de la leçon non maîtrisée la plus basse)`.
-- La leçon bloquante est la leçon non maîtrisée de plus faible difficulté
+  `effective_score = min(score_utilisateur, difficulté de la leçon jamais maîtrisée la plus basse)`.
+- La leçon bloquante est la leçon jamais maîtrisée de plus faible difficulté
   (à égalité, la première dans l'ordre du curriculum).
 - Quand le score brut atteint ou dépasse ce plafond, la progression est
   signalée comme plafonnée :
@@ -695,6 +701,9 @@ Les scores peuvent être égaux ; ils restent des entiers 0–100.
     n'est pas maîtrisée, avec un bouton direct vers cette leçon.
 - Une évaluation de niveau peut toujours être lancée ; elle peut accorder la
   maîtrise de leçons via ses grants et ainsi lever un plafond.
+- Les leçons maîtrisées via évaluation de niveau affichent un état dédié
+  (« Mastered by level assessment ») au lieu de mélanger ce grant avec les
+  scores courants des exercices et du quiz.
 
 ### 12.3 Suggestion de leçon à la fin d'un quiz
 
@@ -704,3 +713,30 @@ effectif, avec une distance maximale de 8 points. Si elle existe, l'écran de
 résultats affiche son titre, sa difficulté et un bouton « Go to lesson » qui
 ouvre directement la leçon dans la page Cours. Un quiz normal peut donc
 suggérer naturellement la prochaine leçon proche du niveau courant.
+
+
+### 12.4 Maîtrise à deux composantes
+
+La maîtrise courante d'une leçon combine deux composantes indépendantes :
+
+- **Exercices** : score de `CourseProgress.get_lesson_mastery` pour les
+  exercices de la leçon ;
+- **Quiz d'évaluation de la leçon** : score de la fiche associée via
+  `MasteryLib.get_sheet_mastery`.
+
+Règles :
+
+- si la leçon possède les deux composantes, le score global de la leçon est
+  le **minimum** des deux scores ; la leçon n'est maîtrisée que si les deux
+  composantes ont des données et atteignent le seuil vert (80 % par défaut) ;
+- si une seule composante existe (pas de fiche ou pas d'exercices), elle seule
+  détermine le score et la maîtrise ;
+- la couverture globale reste le rapport `éléments tentés / éléments totaux`
+  sur les deux composantes ;
+- un grant d'évaluation de niveau reste prioritaire et affiche un état
+  spécifique.
+
+L'interface de la page leçon montre les scores des deux composantes directement
+dans les boutons (`Practice (%)` et `Lesson quiz (%)`), avec une coche `✓`
+lorsque la composante atteint le seuil. Le statut et l'infobulle expliquent que
+les deux composantes doivent atteindre le seuil pour valider la leçon.

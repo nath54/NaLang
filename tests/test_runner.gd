@@ -441,6 +441,29 @@ func _test_lesson_plan_module() -> void:
 		LessonPlanLibScript.evaluate_lessons("fr", "de", 26.0, lessons, {"a": true})
 	)
 	_eq(str(near.get("lesson_id", "")), "b", "close non-mastered lesson is suggested")
+	var ever_only: Dictionary = LessonPlanLibScript.evaluate_lessons(
+		"fr", "de", 10.0, lessons, {}, {"a": true}
+	)
+	_check(
+		not bool(ever_only.get("capped", false)),
+		"lesson mastered once does not cap after mastery loss"
+	)
+	_eq(
+		str(ever_only.get("cap_lesson_id", "")),
+		"b",
+		"next never-mastered lesson becomes the cap"
+	)
+	_approx(
+		float(ever_only.get("effective_score", -1.0)),
+		10.0,
+		"lost mastery does not lower effective score"
+	)
+	var ever_cap: Dictionary = LessonPlanLibScript.evaluate_lessons(
+		"fr", "de", 40.0, lessons, {}, {"a": true}
+	)
+	_check(bool(ever_cap.get("capped", false)), "never-mastered higher lesson still caps")
+	_eq(str(ever_cap.get("cap_lesson_id", "")), "b", "cap skips previously mastered lesson")
+	_approx(float(ever_cap.get("effective_score", -1.0)), 31.0, "cap uses next lesson difficulty")
 	var far: Dictionary = LessonPlanLibScript.get_lesson_suggestion(
 		"fr", "de", 8.0, cleared
 	)
@@ -627,6 +650,10 @@ func _test_level_assessment() -> void:
 	var lesson_mastery: Dictionary = Lib.get_curriculum_lesson_mastery(lesson, "fr", "de")
 	_check(bool(lesson_mastery.get("has_data", false)), "mastered lesson has data")
 	_approx(float(lesson_mastery.get("score", 0.0)), 1.0, "mastered lesson score is 1")
+	_check(
+		CourseProgress.is_lesson_ever_mastered(lesson_id, "fr", "de"),
+		"assessment mastery records ever-mastered flag"
+	)
 	CourseProgress.delete_lesson(lesson_id, "fr", "de")
 	# Level-assessment session preparation uses annotated non-dictionary sheets.
 	var prepared: bool = AssessmentLibScript.prepare_assessment("fr", "de")
@@ -1099,6 +1126,29 @@ func _test_course_progress() -> void:
 	mastery = CourseProgress.get_lesson_mastery(lesson, src, dst, subtopics)
 	_approx(float(mastery["score"]), 0.0, "lesson mastery cleared")
 	_check(not bool(mastery["has_data"]), "lesson data cleared")
+	var ever_lesson: String = "__test_ever_mastered"
+	CourseProgress.delete_lesson(ever_lesson, src, dst)
+	_check(
+		not CourseProgress.is_lesson_ever_mastered(ever_lesson, src, dst),
+		"lesson is not ever-mastered by default"
+	)
+	_check(
+		CourseProgress.mark_lesson_ever_mastered(ever_lesson, src, dst),
+		"ever-mastered flag can be recorded"
+	)
+	_check(
+		CourseProgress.is_lesson_ever_mastered(ever_lesson, src, dst),
+		"ever-mastered flag persists"
+	)
+	_check(
+		not CourseProgress.mark_lesson_ever_mastered(ever_lesson, src, dst),
+		"ever-mastered flag is idempotent"
+	)
+	CourseProgress.delete_lesson(ever_lesson, src, dst)
+	_check(
+		not CourseProgress.is_lesson_ever_mastered(ever_lesson, src, dst),
+		"deleting lesson clears ever-mastered flag"
+	)
 
 
 # ---------------------------------------------------------------------------
@@ -1157,17 +1207,31 @@ func _test_lesson_quick_quiz_button() -> void:
 		"fr",
 		"de"
 	);
-	_eq(
-		quiz_button.text,
-		tr("Lesson quiz (%d %%)") % int(round(float(sheet_mastery.get("score", 0.0)) * 100.0)),
-		"lesson quiz button shows sheet score"
+	var expected_quiz: String = (
+		tr("Lesson quiz (%d %%)")
+		% int(round(float(sheet_mastery.get("score", 0.0)) * 100.0))
 	);
+	if Lib.is_mastered(
+		float(sheet_mastery.get("score", 0.0)),
+		bool(sheet_mastery.get("has_data", false))
+	):
+		expected_quiz += " ✓";
+	_eq(quiz_button.text, expected_quiz, "lesson quiz button shows sheet score");
 	var practice_button: Button = node.get_node("%Bt_Entrainer") as Button;
 	_check(practice_button.visible, "practice button still visible");
 	var exercise_mastery: Dictionary = Lib.get_lesson_exercise_mastery(lesson, "fr", "de");
+	var expected_practice: String = (
+		tr("Practice (%d %%)")
+		% int(round(float(exercise_mastery.get("score", 0.0)) * 100.0))
+	);
+	if Lib.is_mastered(
+		float(exercise_mastery.get("score", 0.0)),
+		bool(exercise_mastery.get("has_data", false))
+	):
+		expected_practice += " ✓";
 	_eq(
 		practice_button.text,
-		tr("Practice (%d %%)") % int(round(float(exercise_mastery.get("score", 0.0)) * 100.0)),
+		expected_practice,
 		"practice button shows exercise score"
 	);
 	var hint_label: Label = node.get_node("%LessonHintLabel") as Label;
@@ -1860,6 +1924,36 @@ func _test_mastery_rules() -> void:
 		_check(mastery.has("score"), "lesson mastery exposes score");
 		_check(mastery.has("coverage"), "lesson mastery exposes coverage");
 		_check(mastery.has("has_data"), "lesson mastery exposes has_data");
+	var exercises_sample: Dictionary = {
+		"score": 1.0,
+		"coverage": 1.0,
+		"average": 1.0,
+		"attempted": 4,
+		"total": 4,
+		"has_data": true,
+	};
+	var sheet_sample: Dictionary = {
+		"score": 0.5,
+		"coverage": 0.5,
+		"average": 1.0,
+		"attempted": 1,
+		"total": 2,
+		"has_data": true,
+	};
+	var combined: Dictionary = MasteryLib._combine_masteries(exercises_sample, sheet_sample);
+	_approx(float(combined["score"]), 0.5, "combined mastery uses weakest component");
+	_approx(float(combined["coverage"]), 5.0 / 6.0, "combined mastery keeps combined coverage");
+	_check(
+		not MasteryLib.is_mastered(float(combined["score"]), bool(combined["has_data"])),
+		"one weak component prevents lesson mastery"
+	);
+	sheet_sample["score"] = 0.85;
+	combined = MasteryLib._combine_masteries(exercises_sample, sheet_sample);
+	_approx(float(combined["score"]), 0.85, "both valid components define combined mastery");
+	_check(
+		MasteryLib.is_mastered(float(combined["score"]), bool(combined["has_data"])),
+		"both components above threshold master the lesson"
+	);
 
 
 func _test_exercise_module() -> void:

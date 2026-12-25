@@ -41,10 +41,32 @@ static func get_curriculum_lesson_mastery(
 	dst: String
 ) -> Dictionary:
 	var lesson_id: String = str(lesson.get("id", ""));
-	if (
+	var exercise_mastery: Dictionary = MasteryLib._get_lesson_exercise_mastery(
+		lesson,
+		src,
+		dst
+	);
+	var sheet_mastery: Dictionary = MasteryLib._empty_mastery();
+	var sheet_path: String = CurriculumLib.get_lesson_sheet_path(lesson);
+	if not sheet_path.is_empty() and FileAccess.file_exists(
+		FicheLib.resolve_fiche_path(sheet_path)
+	):
+		var computed_sheet: Dictionary = MasteryLib.get_sheet_mastery(
+			sheet_path,
+			src,
+			dst
+		);
+		if int(computed_sheet.get("total", 0)) > 0:
+			sheet_mastery = computed_sheet;
+	var has_exercises: bool = int(exercise_mastery.get("total", 0)) > 0;
+	var has_sheet: bool = int(sheet_mastery.get("total", 0)) > 0;
+	var assessment_granted: bool = (
 		not lesson_id.is_empty()
 		and CourseProgress.is_lesson_mastered_by_assessment(lesson_id, src, dst)
-	):
+	);
+	if assessment_granted:
+		if not lesson_id.is_empty():
+			CourseProgress.mark_lesson_ever_mastered(lesson_id, src, dst);
 		return {
 			"score": 1.0,
 			"coverage": 1.0,
@@ -53,35 +75,54 @@ static func get_curriculum_lesson_mastery(
 			"total": 1,
 			"has_data": true,
 			"assessment_granted": true,
+			"exercise_mastery": exercise_mastery,
+			"sheet_mastery": sheet_mastery,
+			"has_exercises": has_exercises,
+			"has_sheet": has_sheet,
+			"ever_mastered": true,
 		};
-	var exercise_mastery: Dictionary = MasteryLib._get_lesson_exercise_mastery(
-		lesson,
-		src,
-		dst
+	var combined: Dictionary = MasteryLib._empty_mastery();
+	if has_exercises and has_sheet:
+		combined = MasteryLib._combine_masteries(exercise_mastery, sheet_mastery);
+	elif has_exercises:
+		combined = MasteryLib._copy_mastery(exercise_mastery);
+	elif has_sheet:
+		combined = MasteryLib._copy_mastery(sheet_mastery);
+	if MasteryLib.is_mastered(
+		float(combined.get("score", 0.0)),
+		bool(combined.get("has_data", false))
+	) and not lesson_id.is_empty():
+		CourseProgress.mark_lesson_ever_mastered(lesson_id, src, dst);
+	combined["assessment_granted"] = false;
+	combined["exercise_mastery"] = exercise_mastery;
+	combined["sheet_mastery"] = sheet_mastery;
+	combined["has_exercises"] = has_exercises;
+	combined["has_sheet"] = has_sheet;
+	combined["ever_mastered"] = (
+		not lesson_id.is_empty()
+		and CourseProgress.is_lesson_ever_mastered(lesson_id, src, dst)
 	);
-	var sheet_path: String = CurriculumLib.get_lesson_sheet_path(lesson);
-	if sheet_path.is_empty() or not FileAccess.file_exists(
-		FicheLib.resolve_fiche_path(sheet_path)
-	):
-		return exercise_mastery;
-	var sheet_mastery: Dictionary = MasteryLib.get_sheet_mastery(
-		sheet_path,
-		src,
-		dst
-	);
-	if int(sheet_mastery.get("total", 0)) == 0:
-		return exercise_mastery;
-	if int(exercise_mastery.get("total", 0)) == 0:
-		return sheet_mastery;
-	return MasteryLib._combine_masteries(exercise_mastery, sheet_mastery);
+	return combined;
+
+
+static func _copy_mastery(mastery: Dictionary) -> Dictionary:
+	return {
+		"score": clampf(float(mastery.get("score", 0.0)), 0.0, 1.0),
+		"coverage": clampf(float(mastery.get("coverage", 0.0)), 0.0, 1.0),
+		"average": clampf(float(mastery.get("average", 0.0)), 0.0, 1.0),
+		"attempted": int(mastery.get("attempted", 0)),
+		"total": int(mastery.get("total", 0)),
+		"has_data": bool(mastery.get("has_data", false)),
+	};
 
 
 static func _combine_masteries(first: Dictionary, second: Dictionary) -> Dictionary:
 	var total: int = int(first.get("total", 0)) + int(second.get("total", 0));
 	var attempted: int = int(first.get("attempted", 0)) + int(second.get("attempted", 0));
-	var score: float = (
-		float(first.get("score", 0.0)) + float(second.get("score", 0.0))
-	) * 0.5;
+	var score: float = minf(
+		float(first.get("score", 0.0)),
+		float(second.get("score", 0.0))
+	);
 	var coverage: float = 0.0;
 	if total > 0:
 		coverage = float(attempted) / float(total);
