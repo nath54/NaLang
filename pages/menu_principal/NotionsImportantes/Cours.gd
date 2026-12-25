@@ -1,5 +1,7 @@
 extends Control
 
+const LessonPlanLibScript = preload("res://global/modules/LessonPlanLib.gd");
+
 const BT_FILE_SCENE: PackedScene = preload("res://pages/menu_principal/NotionsImportantes/ButtonFile.tscn");
 const BT_DIR_SCENE: PackedScene = preload("res://pages/menu_principal/NotionsImportantes/ButtonDirectory.tscn");
 const ROADMAP_EMPTY_SCENE: PackedScene = preload(
@@ -268,6 +270,11 @@ func _build_roadmap() -> void:
 		return;
 	#
 	%RoadmapHintLabel.text = tr("All lessons are available. Practice at your own pace.");
+	var progression: Dictionary = LessonPlanLibScript.evaluate_progression(
+		Global.current_lang_src,
+		Global.current_lang_dst
+	);
+	var cap_lesson_id: String = str(progression.get("cap_lesson_id", ""));
 	#
 	var units: Variant = curriculum.get("units", []);
 	if typeof(units) != TYPE_ARRAY:
@@ -303,26 +310,41 @@ func _build_roadmap() -> void:
 				course
 			];
 			var row: RoadmapLessonRow = ROADMAP_LESSON_ROW_SCENE.instantiate();
+			var lesson_difficulty: int = LessonPlanLibScript.get_lesson_difficulty(lesson);
+			var status_text: String = _roadmap_status_text(mastery);
+			if lesson_difficulty >= 0:
+				status_text = tr("Difficulty: %d · %s") % [
+					lesson_difficulty,
+					status_text,
+				];
+			if str(lesson.get("id", "")) == cap_lesson_id:
+				status_text += " · " + tr("Progression cap");
 			row.setup(
 				course_path,
 				str(lesson.get("title", course)),
 				mastery,
-				_roadmap_status_text(mastery),
+				status_text,
 				_mastery_detail(mastery),
-				_lesson_tooltip(mastery)
+				_lesson_tooltip(mastery, lesson_difficulty)
 			);
 			row.lesson_pressed.connect(_on_roadmap_file_pressed);
 			%Roadmap_Container.add_child(row);
 	UiLib.configure_scroll_touch(%RoadmapScroll);
 
-func _lesson_tooltip(mastery: Dictionary) -> String:
+func _lesson_tooltip(mastery: Dictionary, difficulty: int = -1) -> String:
 	var threshold_pct: int = int(round(Lib.get_green_threshold() * 100.0));
 	var score_pct: int = int(round(float(mastery.get("score", 0.0)) * 100.0));
+	var prefix: String = "";
+	if difficulty >= 0:
+		prefix = tr("Difficulty: %d.") % difficulty + " ";
 	if not bool(mastery.get("has_data", false)):
-		return tr("Practice this lesson to build mastery.");
+		return prefix + tr("Practice this lesson to build mastery.");
 	if float(mastery.get("score", 0.0)) >= Lib.get_green_threshold():
-		return tr("Mastered with %d %%.") % score_pct;
-	return tr("Current score: %d %%. Reach %d %% for mastery.") % [score_pct, threshold_pct];
+		return prefix + tr("Mastered with %d %%.") % score_pct;
+	return prefix + tr("Current score: %d %%. Reach %d %% for mastery.") % [
+		score_pct,
+		threshold_pct,
+	];
 
 func _roadmap_status_text(mastery: Dictionary) -> String:
 	var threshold_pct: int = int(round(Lib.get_green_threshold() * 100.0));
@@ -367,6 +389,9 @@ func _lesson_status_text(lesson: Dictionary, curriculum: Dictionary, mastery: Di
 	parts.append(tr("Score: %d %%") % int(round(score * 100.0)));
 	parts.append(tr("Status: %s") % tr(status));
 	parts.append(tr("Coverage: %d %%") % int(round(coverage * 100.0)));
+	var lesson_difficulty: int = LessonPlanLibScript.get_lesson_difficulty(lesson);
+	if lesson_difficulty >= 0:
+		parts.append(tr("Difficulty: %d") % lesson_difficulty);
 	#
 	var next_lesson: Dictionary = Lib.get_next_lesson(curriculum, str(lesson.get("id", "")));
 	if next_lesson.is_empty():

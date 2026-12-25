@@ -42,6 +42,7 @@ const PROGRESSION_SCENE: PackedScene = preload(
 	"res://pages/menu_principal/Progression/Progression.tscn"
 )
 const AssessmentLibScript = preload("res://global/modules/AssessmentLib.gd")
+const LessonPlanLibScript = preload("res://global/modules/LessonPlanLib.gd")
 
 
 func _ready() -> void:
@@ -56,6 +57,7 @@ func _ready() -> void:
 	_run("sheet pagination", _test_sheet_pagination)
 	_run("sheet difficulty and sorting", _test_sheet_difficulty_and_sorting)
 	_run("level assessment module", _test_level_assessment)
+	_run("lesson plan difficulty and caps", _test_lesson_plan_module)
 	_run("element importance", _test_importance)
 	_run("tracking: record_answer", _test_tracking_record)
 	_run("tracking: rebuild_state", _test_tracking_rebuild)
@@ -412,6 +414,37 @@ func _test_sheet_pagination() -> void:
 	Lib.forget_fiche(path)
 	Global.current_lang_src = old_src
 	Global.current_lang_dst = old_dst
+
+
+func _test_lesson_plan_module() -> void:
+	var lessons: Array = [
+		{"id": "a", "title": "Lesson A", "course": "A.txt", "difficulty": 4},
+		{"id": "b", "title": "Lesson B", "course": "B.txt", "difficulty": 31},
+		{"id": "c", "title": "Lesson C", "course": "C.txt", "difficulty": 50},
+	]
+	_eq(LessonPlanLibScript.get_lesson_difficulty(lessons[1]), 31, "lesson difficulty read")
+	var capped: Dictionary = LessonPlanLibScript.evaluate_lessons(
+		"fr", "de", 10.0, lessons, {}
+	)
+	_check(bool(capped.get("capped", false)), "unmastered lesson caps progression")
+	_eq(str(capped.get("cap_lesson_id", "")), "a", "lowest unmastered lesson is the cap")
+	_approx(float(capped.get("effective_score", -1.0)), 4.0, "capped effective score")
+	var cleared: Dictionary = LessonPlanLibScript.evaluate_lessons(
+		"fr", "de", 10.0, lessons, {"a": true}
+	)
+	_check(not bool(cleared.get("capped", false)), "mastering cap lesson lifts the immediate cap")
+	_approx(float(cleared.get("effective_score", -1.0)), 10.0, "effective score follows raw score")
+	var near: Dictionary = LessonPlanLibScript.get_lesson_suggestion(
+		"fr",
+		"de",
+		8.0,
+		LessonPlanLibScript.evaluate_lessons("fr", "de", 26.0, lessons, {"a": true})
+	)
+	_eq(str(near.get("lesson_id", "")), "b", "close non-mastered lesson is suggested")
+	var far: Dictionary = LessonPlanLibScript.get_lesson_suggestion(
+		"fr", "de", 8.0, cleared
+	)
+	_check(far.is_empty(), "no suggestion when next lesson is too far")
 
 
 func _test_level_assessment() -> void:
@@ -3254,8 +3287,9 @@ func _test_quiz_keyboard_flow() -> void:
 	var result: Control = QUIZ_RESULT_SCENE.instantiate();
 	add_child(result);
 	_check(
-		_focus_is(result.get_node("%Bt_redo_Quiz")),
-		"quiz result focuses restart button"
+		_focus_is(result.get_node("%Bt_redo_Quiz"))
+		or _focus_is(result.get_node("%Bt_lesson_suggestion")),
+		"quiz result focuses restart or lesson suggestion button"
 	);
 	remove_child(result);
 	result.free();

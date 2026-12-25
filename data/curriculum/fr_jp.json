@@ -14,7 +14,8 @@
 					"course": "Debutant/Hiragana_et_Sons_de_Base.txt",
 					"exercises": "Debutant/Hiragana_et_Sons_de_Base.json",
 					"prerequisites": [],
-					"sheet": "lesson_fr_jp_l_jp_debutant_hiragana.json"
+					"sheet": "lesson_fr_jp_l_jp_debutant_hiragana.json",
+					"difficulty": 4
 				},
 				{
 					"id": "l_jp_debutant_salutations",
@@ -24,7 +25,8 @@
 					"prerequisites": [
 						"l_jp_debutant_hiragana"
 					],
-					"sheet": "lesson_fr_jp_l_jp_debutant_salutations.json"
+					"sheet": "lesson_fr_jp_l_jp_debutant_salutations.json",
+					"difficulty": 7
 				},
 				{
 					"id": "l_jp_debutant_pronoms_verbes",
@@ -34,7 +36,8 @@
 					"prerequisites": [
 						"l_jp_debutant_salutations"
 					],
-					"sheet": "lesson_fr_jp_l_jp_debutant_pronoms_verbes.json"
+					"sheet": "lesson_fr_jp_l_jp_debutant_pronoms_verbes.json",
+					"difficulty": 9
 				},
 				{
 					"id": "l_jp_debutant_nombres",
@@ -44,7 +47,8 @@
 					"prerequisites": [
 						"l_jp_debutant_pronoms_verbes"
 					],
-					"sheet": "lesson_fr_jp_l_jp_debutant_nombres.json"
+					"sheet": "lesson_fr_jp_l_jp_debutant_nombres.json",
+					"difficulty": 12
 				},
 				{
 					"id": "l_jp_debutant_phrases_questions",
@@ -54,7 +58,8 @@
 					"prerequisites": [
 						"l_jp_debutant_nombres"
 					],
-					"sheet": "lesson_fr_jp_l_jp_debutant_phrases_questions.json"
+					"sheet": "lesson_fr_jp_l_jp_debutant_phrases_questions.json",
+					"difficulty": 15
 				},
 				{
 					"id": "l_jp_debutant_particules_politesse",
@@ -64,7 +69,8 @@
 					"prerequisites": [
 						"l_jp_debutant_phrases_questions"
 					],
-					"sheet": "lesson_fr_jp_l_jp_debutant_particules_politesse.json"
+					"sheet": "lesson_fr_jp_l_jp_debutant_particules_politesse.json",
+					"difficulty": 18
 				}
 			]
 		},
@@ -81,7 +87,8 @@
 					"prerequisites": [
 						"l_jp_debutant_particules_politesse"
 					],
-					"sheet": "lesson_fr_jp_l_jp_adjectifs_adjectifs_en_i.json"
+					"sheet": "lesson_fr_jp_l_jp_adjectifs_adjectifs_en_i.json",
+					"difficulty": 31
 				},
 				{
 					"id": "l_jp_adjectifs_adjectifs_en_na",
@@ -91,7 +98,8 @@
 					"prerequisites": [
 						"l_jp_adjectifs_adjectifs_en_i"
 					],
-					"sheet": "lesson_fr_jp_l_jp_adjectifs_adjectifs_en_na.json"
+					"sheet": "lesson_fr_jp_l_jp_adjectifs_adjectifs_en_na.json",
+					"difficulty": 32
 				},
 				{
 					"id": "l_jp_adjectifs_conjugaison_des_adjectifs",
@@ -101,7 +109,8 @@
 					"prerequisites": [
 						"l_jp_adjectifs_adjectifs_en_na"
 					],
-					"sheet": "lesson_fr_jp_l_jp_adjectifs_conjugaison_des_adjectifs.json"
+					"sheet": "lesson_fr_jp_l_jp_adjectifs_conjugaison_des_adjectifs.json",
+					"difficulty": 33
 				}
 			]
 		},
@@ -118,7 +127,8 @@
 					"prerequisites": [
 						"l_jp_adjectifs_conjugaison_des_adjectifs"
 					],
-					"sheet": "lesson_fr_jp_l_jp_ecriture_kana_hiragana.json"
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kana_hiragana.json",
+					"difficulty": 20
 				},
 				{
 					"id": "l_jp_ecriture_kana_katakana",
@@ -128,7 +138,8 @@
 					"prerequisites": [
 						"l_jp_ecriture_kana_hiragana"
 					],
-					"sheet": "lesson_fr_jp_l_jp_ecriture_kana_katakana.json"
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kana_katakana.json",
+					"difficulty": 23
 				},
 				{
 					"id": "l_jp_ecriture_kanji_bases_ordre_des_traits",
@@ -138,7 +149,8 @@
 					"prerequisites": [
 						"l_jp_ecriture_kana_katakana"
 					],
-					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_bases_ordre_des_traits.json"
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_bases_ordre_des_traits.json",
+					"difficulty": 26
 				},
 				{
 					"id": "l_jp_ecriture_kanji_bases_radicaux_communs",
@@ -148,7 +160,8 @@
 					"prerequisites": [
 						"l_jp_ecriture_kanji_bases_ordre_des_traits"
 					],
-					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_bases_radicaux_communs.json"
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_bases_radicaux_communs.json",
+					"difficulty": 28
 				},
 				{
 					"id": "l_jp_ecriture_kanji_bases_traits_fondamentaux",
@@ -158,7 +171,8 @@
 					"prerequisites": [
 						"l_jp_ecriture_kanji_bases_radicaux_communs"
 					],
-					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_bases_traits_fondamentaux.json"
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_bases_traits_fondamentaux.json",
+					"difficulty": 31
 				},
 				{
 					"id": "l_jp_ecriture_kanji_niveaux_jlpt_n1",
@@ -168,7 +182,8 @@
 					"prerequisites": [
 						"l_jp_ecriture_kanji_bases_traits_fondamentaux"
 					],
-					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_niveaux_jlpt_n1.json"
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_niveaux_jlpt_n1.json",
+					"difficulty": 34
 				},
 				{
 					"id": "l_jp_ecriture_kanji_niveaux_jlpt_n2",
@@ -178,7 +193,8 @@
 					"prerequisites": [
 						"l_jp_ecriture_kanji_niveaux_jlpt_n1"
 					],
-					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_niveaux_jlpt_n2.json"
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_niveaux_jlpt_n2.json",
+					"difficulty": 36
 				},
 				{
 					"id": "l_jp_ecriture_kanji_niveaux_jlpt_n3",
@@ -188,7 +204,8 @@
 					"prerequisites": [
 						"l_jp_ecriture_kanji_niveaux_jlpt_n2"
 					],
-					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_niveaux_jlpt_n3.json"
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_niveaux_jlpt_n3.json",
+					"difficulty": 39
 				},
 				{
 					"id": "l_jp_ecriture_kanji_niveaux_jlpt_n4",
@@ -198,7 +215,8 @@
 					"prerequisites": [
 						"l_jp_ecriture_kanji_niveaux_jlpt_n3"
 					],
-					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_niveaux_jlpt_n4.json"
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_niveaux_jlpt_n4.json",
+					"difficulty": 42
 				},
 				{
 					"id": "l_jp_ecriture_kanji_niveaux_jlpt_n5",
@@ -208,7 +226,8 @@
 					"prerequisites": [
 						"l_jp_ecriture_kanji_niveaux_jlpt_n4"
 					],
-					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_niveaux_jlpt_n5.json"
+					"sheet": "lesson_fr_jp_l_jp_ecriture_kanji_niveaux_jlpt_n5.json",
+					"difficulty": 45
 				},
 				{
 					"id": "l_jp_ecriture_romaji_systeme_hepburn",
@@ -218,7 +237,8 @@
 					"prerequisites": [
 						"l_jp_ecriture_kanji_niveaux_jlpt_n5"
 					],
-					"sheet": "lesson_fr_jp_l_jp_ecriture_romaji_systeme_hepburn.json"
+					"sheet": "lesson_fr_jp_l_jp_ecriture_romaji_systeme_hepburn.json",
+					"difficulty": 47
 				}
 			]
 		},
@@ -235,7 +255,8 @@
 					"prerequisites": [
 						"l_jp_ecriture_romaji_systeme_hepburn"
 					],
-					"sheet": "lesson_fr_jp_l_jp_prononciation_particularites_accent_tonique.json"
+					"sheet": "lesson_fr_jp_l_jp_prononciation_particularites_accent_tonique.json",
+					"difficulty": 34
 				},
 				{
 					"id": "l_jp_prononciation_particularites_sons_combines",
@@ -245,7 +266,8 @@
 					"prerequisites": [
 						"l_jp_prononciation_particularites_accent_tonique"
 					],
-					"sheet": "lesson_fr_jp_l_jp_prononciation_particularites_sons_combines.json"
+					"sheet": "lesson_fr_jp_l_jp_prononciation_particularites_sons_combines.json",
+					"difficulty": 35
 				},
 				{
 					"id": "l_jp_prononciation_particularites_sons_longs",
@@ -255,7 +277,8 @@
 					"prerequisites": [
 						"l_jp_prononciation_particularites_sons_combines"
 					],
-					"sheet": "lesson_fr_jp_l_jp_prononciation_particularites_sons_longs.json"
+					"sheet": "lesson_fr_jp_l_jp_prononciation_particularites_sons_longs.json",
+					"difficulty": 36
 				},
 				{
 					"id": "l_jp_prononciation_sons_de_base_consonnes",
@@ -265,7 +288,8 @@
 					"prerequisites": [
 						"l_jp_prononciation_particularites_sons_longs"
 					],
-					"sheet": "lesson_fr_jp_l_jp_prononciation_sons_de_base_consonnes.json"
+					"sheet": "lesson_fr_jp_l_jp_prononciation_sons_de_base_consonnes.json",
+					"difficulty": 37
 				},
 				{
 					"id": "l_jp_prononciation_sons_de_base_voyelles",
@@ -275,7 +299,8 @@
 					"prerequisites": [
 						"l_jp_prononciation_sons_de_base_consonnes"
 					],
-					"sheet": "lesson_fr_jp_l_jp_prononciation_sons_de_base_voyelles.json"
+					"sheet": "lesson_fr_jp_l_jp_prononciation_sons_de_base_voyelles.json",
+					"difficulty": 39
 				}
 			]
 		},
@@ -292,7 +317,8 @@
 					"prerequisites": [
 						"l_jp_prononciation_sons_de_base_voyelles"
 					],
-					"sheet": "lesson_fr_jp_l_jp_grammaire_particules_particules_cas.json"
+					"sheet": "lesson_fr_jp_l_jp_grammaire_particules_particules_cas.json",
+					"difficulty": 40
 				},
 				{
 					"id": "l_jp_grammaire_particules_particules_direction_he_ni",
@@ -302,7 +328,8 @@
 					"prerequisites": [
 						"l_jp_grammaire_particules_particules_cas"
 					],
-					"sheet": "lesson_fr_jp_l_jp_grammaire_particules_particules_direction_he_ni.json"
+					"sheet": "lesson_fr_jp_l_jp_grammaire_particules_particules_direction_he_ni.json",
+					"difficulty": 41
 				},
 				{
 					"id": "l_jp_grammaire_particules_particules_temps_ni_te",
@@ -312,7 +339,8 @@
 					"prerequisites": [
 						"l_jp_grammaire_particules_particules_direction_he_ni"
 					],
-					"sheet": "lesson_fr_jp_l_jp_grammaire_particules_particules_temps_ni_te.json"
+					"sheet": "lesson_fr_jp_l_jp_grammaire_particules_particules_temps_ni_te.json",
+					"difficulty": 42
 				},
 				{
 					"id": "l_jp_grammaire_particules_particules_theme_ha_ka",
@@ -322,7 +350,8 @@
 					"prerequisites": [
 						"l_jp_grammaire_particules_particules_temps_ni_te"
 					],
-					"sheet": "lesson_fr_jp_l_jp_grammaire_particules_particules_theme_ha_ka.json"
+					"sheet": "lesson_fr_jp_l_jp_grammaire_particules_particules_theme_ha_ka.json",
+					"difficulty": 43
 				},
 				{
 					"id": "l_jp_grammaire_structure_de_base_ordre_des_mots",
@@ -332,7 +361,8 @@
 					"prerequisites": [
 						"l_jp_grammaire_particules_particules_theme_ha_ka"
 					],
-					"sheet": "lesson_fr_jp_l_jp_grammaire_structure_de_base_ordre_des_mots.json"
+					"sheet": "lesson_fr_jp_l_jp_grammaire_structure_de_base_ordre_des_mots.json",
+					"difficulty": 44
 				},
 				{
 					"id": "l_jp_grammaire_structure_de_base_phrases_simples",
@@ -342,7 +372,8 @@
 					"prerequisites": [
 						"l_jp_grammaire_structure_de_base_ordre_des_mots"
 					],
-					"sheet": "lesson_fr_jp_l_jp_grammaire_structure_de_base_phrases_simples.json"
+					"sheet": "lesson_fr_jp_l_jp_grammaire_structure_de_base_phrases_simples.json",
+					"difficulty": 45
 				},
 				{
 					"id": "l_jp_grammaire_structure_de_base_questions",
@@ -352,7 +383,8 @@
 					"prerequisites": [
 						"l_jp_grammaire_structure_de_base_phrases_simples"
 					],
-					"sheet": "lesson_fr_jp_l_jp_grammaire_structure_de_base_questions.json"
+					"sheet": "lesson_fr_jp_l_jp_grammaire_structure_de_base_questions.json",
+					"difficulty": 46
 				},
 				{
 					"id": "l_jp_grammaire_structures_avancees_comparaisons",
@@ -362,7 +394,8 @@
 					"prerequisites": [
 						"l_jp_grammaire_structure_de_base_questions"
 					],
-					"sheet": "lesson_fr_jp_l_jp_grammaire_structures_avancees_comparaisons.json"
+					"sheet": "lesson_fr_jp_l_jp_grammaire_structures_avancees_comparaisons.json",
+					"difficulty": 47
 				},
 				{
 					"id": "l_jp_grammaire_structures_avancees_forme_causative",
@@ -372,7 +405,8 @@
 					"prerequisites": [
 						"l_jp_grammaire_structures_avancees_comparaisons"
 					],
-					"sheet": "lesson_fr_jp_l_jp_grammaire_structures_avancees_forme_causative.json"
+					"sheet": "lesson_fr_jp_l_jp_grammaire_structures_avancees_forme_causative.json",
+					"difficulty": 48
 				},
 				{
 					"id": "l_jp_grammaire_structures_avancees_forme_passive",
@@ -382,7 +416,8 @@
 					"prerequisites": [
 						"l_jp_grammaire_structures_avancees_forme_causative"
 					],
-					"sheet": "lesson_fr_jp_l_jp_grammaire_structures_avancees_forme_passive.json"
+					"sheet": "lesson_fr_jp_l_jp_grammaire_structures_avancees_forme_passive.json",
+					"difficulty": 49
 				},
 				{
 					"id": "l_jp_grammaire_structures_avancees_forme_potentielle",
@@ -392,7 +427,8 @@
 					"prerequisites": [
 						"l_jp_grammaire_structures_avancees_forme_passive"
 					],
-					"sheet": "lesson_fr_jp_l_jp_grammaire_structures_avancees_forme_potentielle.json"
+					"sheet": "lesson_fr_jp_l_jp_grammaire_structures_avancees_forme_potentielle.json",
+					"difficulty": 50
 				},
 				{
 					"id": "l_jp_grammaire_structures_avancees_phrases_conditionnelles",
@@ -402,7 +438,8 @@
 					"prerequisites": [
 						"l_jp_grammaire_structures_avancees_forme_potentielle"
 					],
-					"sheet": "lesson_fr_jp_l_jp_grammaire_structures_avancees_phrases_conditionnelles.json"
+					"sheet": "lesson_fr_jp_l_jp_grammaire_structures_avancees_phrases_conditionnelles.json",
+					"difficulty": 52
 				},
 				{
 					"id": "l_jp_grammaire_temps_et_aspect_forme_neutre",
@@ -412,7 +449,8 @@
 					"prerequisites": [
 						"l_jp_grammaire_structures_avancees_phrases_conditionnelles"
 					],
-					"sheet": "lesson_fr_jp_l_jp_grammaire_temps_et_aspect_forme_neutre.json"
+					"sheet": "lesson_fr_jp_l_jp_grammaire_temps_et_aspect_forme_neutre.json",
+					"difficulty": 53
 				},
 				{
 					"id": "l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu",
@@ -422,7 +460,8 @@
 					"prerequisites": [
 						"l_jp_grammaire_temps_et_aspect_forme_neutre"
 					],
-					"sheet": "lesson_fr_jp_l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu.json"
+					"sheet": "lesson_fr_jp_l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu.json",
+					"difficulty": 54
 				},
 				{
 					"id": "l_jp_grammaire_temps_et_aspect_futur",
@@ -432,7 +471,8 @@
 					"prerequisites": [
 						"l_jp_grammaire_temps_et_aspect_forme_polie_tesu_masu"
 					],
-					"sheet": "lesson_fr_jp_l_jp_grammaire_temps_et_aspect_futur.json"
+					"sheet": "lesson_fr_jp_l_jp_grammaire_temps_et_aspect_futur.json",
+					"difficulty": 55
 				},
 				{
 					"id": "l_jp_grammaire_temps_et_aspect_passe",
@@ -442,7 +482,8 @@
 					"prerequisites": [
 						"l_jp_grammaire_temps_et_aspect_futur"
 					],
-					"sheet": "lesson_fr_jp_l_jp_grammaire_temps_et_aspect_passe.json"
+					"sheet": "lesson_fr_jp_l_jp_grammaire_temps_et_aspect_passe.json",
+					"difficulty": 56
 				},
 				{
 					"id": "l_jp_grammaire_temps_et_aspect_present",
@@ -452,7 +493,8 @@
 					"prerequisites": [
 						"l_jp_grammaire_temps_et_aspect_passe"
 					],
-					"sheet": "lesson_fr_jp_l_jp_grammaire_temps_et_aspect_present.json"
+					"sheet": "lesson_fr_jp_l_jp_grammaire_temps_et_aspect_present.json",
+					"difficulty": 57
 				}
 			]
 		},
@@ -469,7 +511,8 @@
 					"prerequisites": [
 						"l_jp_grammaire_temps_et_aspect_present"
 					],
-					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_adjectifs.json"
+					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_adjectifs.json",
+					"difficulty": 58
 				},
 				{
 					"id": "l_jp_parties_du_discours_adverbes",
@@ -479,7 +522,8 @@
 					"prerequisites": [
 						"l_jp_parties_du_discours_adjectifs"
 					],
-					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_adverbes.json"
+					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_adverbes.json",
+					"difficulty": 59
 				},
 				{
 					"id": "l_jp_parties_du_discours_compteurs",
@@ -489,7 +533,8 @@
 					"prerequisites": [
 						"l_jp_parties_du_discours_adverbes"
 					],
-					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_compteurs.json"
+					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_compteurs.json",
+					"difficulty": 60
 				},
 				{
 					"id": "l_jp_parties_du_discours_noms",
@@ -499,7 +544,8 @@
 					"prerequisites": [
 						"l_jp_parties_du_discours_compteurs"
 					],
-					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_noms.json"
+					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_noms.json",
+					"difficulty": 61
 				},
 				{
 					"id": "l_jp_parties_du_discours_pronoms",
@@ -509,7 +555,8 @@
 					"prerequisites": [
 						"l_jp_parties_du_discours_noms"
 					],
-					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_pronoms.json"
+					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_pronoms.json",
+					"difficulty": 62
 				},
 				{
 					"id": "l_jp_parties_du_discours_verbes",
@@ -519,7 +566,8 @@
 					"prerequisites": [
 						"l_jp_parties_du_discours_pronoms"
 					],
-					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_verbes.json"
+					"sheet": "lesson_fr_jp_l_jp_parties_du_discours_verbes.json",
+					"difficulty": 63
 				}
 			]
 		},
@@ -536,7 +584,8 @@
 					"prerequisites": [
 						"l_jp_parties_du_discours_verbes"
 					],
-					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_aspects_experientiel_takotokaaru.json"
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_aspects_experientiel_takotokaaru.json",
+					"difficulty": 64
 				},
 				{
 					"id": "l_jp_verbes_et_temps_aspects_habituel_teiru",
@@ -546,7 +595,8 @@
 					"prerequisites": [
 						"l_jp_verbes_et_temps_aspects_experientiel_takotokaaru"
 					],
-					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_aspects_habituel_teiru.json"
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_aspects_habituel_teiru.json",
+					"difficulty": 66
 				},
 				{
 					"id": "l_jp_verbes_et_temps_aspects_progressif_teiru",
@@ -556,7 +606,8 @@
 					"prerequisites": [
 						"l_jp_verbes_et_temps_aspects_habituel_teiru"
 					],
-					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_aspects_progressif_teiru.json"
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_aspects_progressif_teiru.json",
+					"difficulty": 67
 				},
 				{
 					"id": "l_jp_verbes_et_temps_aspects_resultatif_tearu",
@@ -566,7 +617,8 @@
 					"prerequisites": [
 						"l_jp_verbes_et_temps_aspects_progressif_teiru"
 					],
-					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_aspects_resultatif_tearu.json"
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_aspects_resultatif_tearu.json",
+					"difficulty": 68
 				},
 				{
 					"id": "l_jp_verbes_et_temps_conjugaisons_verbes_groupe_1",
@@ -576,7 +628,8 @@
 					"prerequisites": [
 						"l_jp_verbes_et_temps_aspects_resultatif_tearu"
 					],
-					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_conjugaisons_verbes_groupe_1.json"
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_conjugaisons_verbes_groupe_1.json",
+					"difficulty": 69
 				},
 				{
 					"id": "l_jp_verbes_et_temps_conjugaisons_verbes_groupe_2",
@@ -586,7 +639,8 @@
 					"prerequisites": [
 						"l_jp_verbes_et_temps_conjugaisons_verbes_groupe_1"
 					],
-					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_conjugaisons_verbes_groupe_2.json"
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_conjugaisons_verbes_groupe_2.json",
+					"difficulty": 70
 				},
 				{
 					"id": "l_jp_verbes_et_temps_conjugaisons_verbes_irreguliers",
@@ -596,7 +650,8 @@
 					"prerequisites": [
 						"l_jp_verbes_et_temps_conjugaisons_verbes_groupe_2"
 					],
-					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_conjugaisons_verbes_irreguliers.json"
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_conjugaisons_verbes_irreguliers.json",
+					"difficulty": 71
 				},
 				{
 					"id": "l_jp_verbes_et_temps_formes_verbales_forme_conditionnelle",
@@ -606,7 +661,8 @@
 					"prerequisites": [
 						"l_jp_verbes_et_temps_conjugaisons_verbes_irreguliers"
 					],
-					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_formes_verbales_forme_conditionnelle.json"
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_formes_verbales_forme_conditionnelle.json",
+					"difficulty": 72
 				},
 				{
 					"id": "l_jp_verbes_et_temps_formes_verbales_forme_en_te",
@@ -616,7 +672,8 @@
 					"prerequisites": [
 						"l_jp_verbes_et_temps_formes_verbales_forme_conditionnelle"
 					],
-					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_formes_verbales_forme_en_te.json"
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_formes_verbales_forme_en_te.json",
+					"difficulty": 73
 				},
 				{
 					"id": "l_jp_verbes_et_temps_formes_verbales_forme_imperative",
@@ -626,7 +683,8 @@
 					"prerequisites": [
 						"l_jp_verbes_et_temps_formes_verbales_forme_en_te"
 					],
-					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_formes_verbales_forme_imperative.json"
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_formes_verbales_forme_imperative.json",
+					"difficulty": 74
 				},
 				{
 					"id": "l_jp_verbes_et_temps_formes_verbales_forme_volitive",
@@ -636,7 +694,8 @@
 					"prerequisites": [
 						"l_jp_verbes_et_temps_formes_verbales_forme_imperative"
 					],
-					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_formes_verbales_forme_volitive.json"
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_formes_verbales_forme_volitive.json",
+					"difficulty": 75
 				},
 				{
 					"id": "l_jp_verbes_et_temps_modalites_capacite_tekiru",
@@ -646,7 +705,8 @@
 					"prerequisites": [
 						"l_jp_verbes_et_temps_formes_verbales_forme_volitive"
 					],
-					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_modalites_capacite_tekiru.json"
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_modalites_capacite_tekiru.json",
+					"difficulty": 76
 				},
 				{
 					"id": "l_jp_verbes_et_temps_modalites_interdiction_tehaikenai",
@@ -656,7 +716,8 @@
 					"prerequisites": [
 						"l_jp_verbes_et_temps_modalites_capacite_tekiru"
 					],
-					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_modalites_interdiction_tehaikenai.json"
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_modalites_interdiction_tehaikenai.json",
+					"difficulty": 77
 				},
 				{
 					"id": "l_jp_verbes_et_temps_modalites_necessite_nakerehanaranai",
@@ -666,7 +727,8 @@
 					"prerequisites": [
 						"l_jp_verbes_et_temps_modalites_interdiction_tehaikenai"
 					],
-					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_modalites_necessite_nakerehanaranai.json"
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_modalites_necessite_nakerehanaranai.json",
+					"difficulty": 79
 				},
 				{
 					"id": "l_jp_verbes_et_temps_modalites_permission_temoii",
@@ -676,7 +738,8 @@
 					"prerequisites": [
 						"l_jp_verbes_et_temps_modalites_necessite_nakerehanaranai"
 					],
-					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_modalites_permission_temoii.json"
+					"sheet": "lesson_fr_jp_l_jp_verbes_et_temps_modalites_permission_temoii.json",
+					"difficulty": 80
 				}
 			]
 		},
@@ -693,7 +756,8 @@
 					"prerequisites": [
 						"l_jp_verbes_et_temps_modalites_permission_temoii"
 					],
-					"sheet": "lesson_fr_jp_l_jp_culture_etiquette.json"
+					"sheet": "lesson_fr_jp_l_jp_culture_etiquette.json",
+					"difficulty": 81
 				},
 				{
 					"id": "l_jp_culture_fetes_traditionnelles",
@@ -703,7 +767,8 @@
 					"prerequisites": [
 						"l_jp_culture_etiquette"
 					],
-					"sheet": "lesson_fr_jp_l_jp_culture_fetes_traditionnelles.json"
+					"sheet": "lesson_fr_jp_l_jp_culture_fetes_traditionnelles.json",
+					"difficulty": 82
 				},
 				{
 					"id": "l_jp_culture_histoire_de_la_langue",
@@ -713,7 +778,8 @@
 					"prerequisites": [
 						"l_jp_culture_fetes_traditionnelles"
 					],
-					"sheet": "lesson_fr_jp_l_jp_culture_histoire_de_la_langue.json"
+					"sheet": "lesson_fr_jp_l_jp_culture_histoire_de_la_langue.json",
+					"difficulty": 83
 				}
 			]
 		},
@@ -730,7 +796,8 @@
 					"prerequisites": [
 						"l_jp_culture_histoire_de_la_langue"
 					],
-					"sheet": "lesson_fr_jp_l_jp_expressions_idiomatiques_expressions_courantes.json"
+					"sheet": "lesson_fr_jp_l_jp_expressions_idiomatiques_expressions_courantes.json",
+					"difficulty": 84
 				},
 				{
 					"id": "l_jp_expressions_idiomatiques_kotowaza_proverbes",
@@ -740,7 +807,8 @@
 					"prerequisites": [
 						"l_jp_expressions_idiomatiques_expressions_courantes"
 					],
-					"sheet": "lesson_fr_jp_l_jp_expressions_idiomatiques_kotowaza_proverbes.json"
+					"sheet": "lesson_fr_jp_l_jp_expressions_idiomatiques_kotowaza_proverbes.json",
+					"difficulty": 85
 				},
 				{
 					"id": "l_jp_expressions_idiomatiques_yojijukugo_expressions_4_caracteres",
@@ -750,7 +818,8 @@
 					"prerequisites": [
 						"l_jp_expressions_idiomatiques_kotowaza_proverbes"
 					],
-					"sheet": "lesson_fr_jp_l_jp_expressions_idiomatiques_yojijukugo_expressions_4_caracteres.json"
+					"sheet": "lesson_fr_jp_l_jp_expressions_idiomatiques_yojijukugo_expressions_4_caracteres.json",
+					"difficulty": 50
 				}
 			]
 		}

@@ -228,6 +228,29 @@ def test_all_courses_are_referenced_by_curriculum(pair: tuple[str, str]) -> None
 
 
 @pytest.mark.parametrize("path", CURRICULUM_FILES, ids=lambda p: p.name)
+def test_curriculum_lesson_difficulty(path: Path) -> None:
+    curriculum = _load(path)
+    lessons = [
+        lesson
+        for unit in curriculum["units"]
+        for lesson in unit["lessons"]
+    ]
+    assert lessons, f"{path.name}: no lessons"
+    values = []
+    for lesson in lessons:
+        difficulty = lesson.get("difficulty")
+        assert type(difficulty) is int, (
+            f"{path.name}/{lesson.get('id')}: lesson difficulty must be an integer"
+        )
+        assert 0 <= difficulty <= 100, (
+            f"{path.name}/{lesson.get('id')}: lesson difficulty out of range ({difficulty})"
+        )
+        values.append(difficulty)
+    assert min(values) <= 15, f"{path.name}: no A1 lesson difficulty"
+    assert max(values) >= 31, f"{path.name}: no B1+ lesson difficulty"
+
+
+@pytest.mark.parametrize("path", CURRICULUM_FILES, ids=lambda p: p.name)
 def test_curriculum_references_existing_files(path: Path) -> None:
     curriculum = _load(path)
     src = curriculum["src"]

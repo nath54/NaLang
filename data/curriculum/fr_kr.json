@@ -14,7 +14,8 @@
 					"course": "Debutant/Hangul_et_Prononciation.txt",
 					"exercises": "Debutant/Hangul_et_Prononciation.json",
 					"prerequisites": [],
-					"sheet": "lesson_fr_kr_l_kr_debutant_hangul.json"
+					"sheet": "lesson_fr_kr_l_kr_debutant_hangul.json",
+					"difficulty": 4
 				},
 				{
 					"id": "l_kr_debutant_salutations",
@@ -24,7 +25,8 @@
 					"prerequisites": [
 						"l_kr_debutant_hangul"
 					],
-					"sheet": "lesson_fr_kr_l_kr_debutant_salutations.json"
+					"sheet": "lesson_fr_kr_l_kr_debutant_salutations.json",
+					"difficulty": 8
 				},
 				{
 					"id": "l_kr_debutant_pronoms_verbes",
@@ -34,7 +36,8 @@
 					"prerequisites": [
 						"l_kr_debutant_salutations"
 					],
-					"sheet": "lesson_fr_kr_l_kr_debutant_pronoms_verbes.json"
+					"sheet": "lesson_fr_kr_l_kr_debutant_pronoms_verbes.json",
+					"difficulty": 12
 				},
 				{
 					"id": "l_kr_debutant_nombres",
@@ -44,7 +47,8 @@
 					"prerequisites": [
 						"l_kr_debutant_pronoms_verbes"
 					],
-					"sheet": "lesson_fr_kr_l_kr_debutant_nombres.json"
+					"sheet": "lesson_fr_kr_l_kr_debutant_nombres.json",
+					"difficulty": 17
 				},
 				{
 					"id": "l_kr_debutant_phrases_questions",
@@ -54,7 +58,8 @@
 					"prerequisites": [
 						"l_kr_debutant_nombres"
 					],
-					"sheet": "lesson_fr_kr_l_kr_debutant_phrases_questions.json"
+					"sheet": "lesson_fr_kr_l_kr_debutant_phrases_questions.json",
+					"difficulty": 21
 				},
 				{
 					"id": "l_kr_debutant_particules_politesse",
@@ -64,7 +69,8 @@
 					"prerequisites": [
 						"l_kr_debutant_phrases_questions"
 					],
-					"sheet": "lesson_fr_kr_l_kr_debutant_particules_politesse.json"
+					"sheet": "lesson_fr_kr_l_kr_debutant_particules_politesse.json",
+					"difficulty": 25
 				}
 			]
 		},
@@ -81,7 +87,8 @@
 					"prerequisites": [
 						"l_kr_debutant_particules_politesse"
 					],
-					"sheet": "lesson_fr_kr_l_kr_hangul_consonnes.json"
+					"sheet": "lesson_fr_kr_l_kr_hangul_consonnes.json",
+					"difficulty": 29
 				},
 				{
 					"id": "l_kr_hangul_voyelles",
@@ -91,7 +98,8 @@
 					"prerequisites": [
 						"l_kr_hangul_consonnes"
 					],
-					"sheet": "lesson_fr_kr_l_kr_hangul_voyelles.json"
+					"sheet": "lesson_fr_kr_l_kr_hangul_voyelles.json",
+					"difficulty": 33
 				},
 				{
 					"id": "l_kr_hangul_combinaisons",
@@ -101,7 +109,8 @@
 					"prerequisites": [
 						"l_kr_hangul_voyelles"
 					],
-					"sheet": "lesson_fr_kr_l_kr_hangul_combinaisons.json"
+					"sheet": "lesson_fr_kr_l_kr_hangul_combinaisons.json",
+					"difficulty": 37
 				},
 				{
 					"id": "l_kr_hangul_regles_ecriture",
@@ -111,7 +120,8 @@
 					"prerequisites": [
 						"l_kr_hangul_combinaisons"
 					],
-					"sheet": "lesson_fr_kr_l_kr_hangul_regles_ecriture.json"
+					"sheet": "lesson_fr_kr_l_kr_hangul_regles_ecriture.json",
+					"difficulty": 42
 				},
 				{
 					"id": "l_kr_topik_i",
@@ -121,7 +131,8 @@
 					"prerequisites": [
 						"l_kr_hangul_regles_ecriture"
 					],
-					"sheet": "lesson_fr_kr_l_kr_topik_i.json"
+					"sheet": "lesson_fr_kr_l_kr_topik_i.json",
+					"difficulty": 46
 				},
 				{
 					"id": "l_kr_topik_ii",
@@ -131,7 +142,8 @@
 					"prerequisites": [
 						"l_kr_topik_i"
 					],
-					"sheet": "lesson_fr_kr_l_kr_topik_ii.json"
+					"sheet": "lesson_fr_kr_l_kr_topik_ii.json",
+					"difficulty": 50
 				}
 			]
 		},
@@ -148,7 +160,8 @@
 					"prerequisites": [
 						"l_kr_topik_ii"
 					],
-					"sheet": "lesson_fr_kr_l_kr_prononciation_consonnes.json"
+					"sheet": "lesson_fr_kr_l_kr_prononciation_consonnes.json",
+					"difficulty": 31
 				},
 				{
 					"id": "l_kr_prononciation_voyelles",
@@ -158,7 +171,8 @@
 					"prerequisites": [
 						"l_kr_prononciation_consonnes"
 					],
-					"sheet": "lesson_fr_kr_l_kr_prononciation_voyelles.json"
+					"sheet": "lesson_fr_kr_l_kr_prononciation_voyelles.json",
+					"difficulty": 32
 				},
 				{
 					"id": "l_kr_assimilation",
@@ -168,7 +182,8 @@
 					"prerequisites": [
 						"l_kr_prononciation_voyelles"
 					],
-					"sheet": "lesson_fr_kr_l_kr_assimilation.json"
+					"sheet": "lesson_fr_kr_l_kr_assimilation.json",
+					"difficulty": 33
 				},
 				{
 					"id": "l_kr_palatalisation",
@@ -178,7 +193,8 @@
 					"prerequisites": [
 						"l_kr_assimilation"
 					],
-					"sheet": "lesson_fr_kr_l_kr_palatalisation.json"
+					"sheet": "lesson_fr_kr_l_kr_palatalisation.json",
+					"difficulty": 35
 				},
 				{
 					"id": "l_kr_sons_difficiles",
@@ -188,7 +204,8 @@
 					"prerequisites": [
 						"l_kr_palatalisation"
 					],
-					"sheet": "lesson_fr_kr_l_kr_sons_difficiles.json"
+					"sheet": "lesson_fr_kr_l_kr_sons_difficiles.json",
+					"difficulty": 36
 				}
 			]
 		},
@@ -205,7 +222,8 @@
 					"prerequisites": [
 						"l_kr_sons_difficiles"
 					],
-					"sheet": "lesson_fr_kr_l_kr_particule_sujet.json"
+					"sheet": "lesson_fr_kr_l_kr_particule_sujet.json",
+					"difficulty": 37
 				},
 				{
 					"id": "l_kr_particule_theme",
@@ -215,7 +233,8 @@
 					"prerequisites": [
 						"l_kr_particule_sujet"
 					],
-					"sheet": "lesson_fr_kr_l_kr_particule_theme.json"
+					"sheet": "lesson_fr_kr_l_kr_particule_theme.json",
+					"difficulty": 38
 				},
 				{
 					"id": "l_kr_particule_objet",
@@ -225,7 +244,8 @@
 					"prerequisites": [
 						"l_kr_particule_theme"
 					],
-					"sheet": "lesson_fr_kr_l_kr_particule_objet.json"
+					"sheet": "lesson_fr_kr_l_kr_particule_objet.json",
+					"difficulty": 39
 				},
 				{
 					"id": "l_kr_particule_lieu",
@@ -235,7 +255,8 @@
 					"prerequisites": [
 						"l_kr_particule_objet"
 					],
-					"sheet": "lesson_fr_kr_l_kr_particule_lieu.json"
+					"sheet": "lesson_fr_kr_l_kr_particule_lieu.json",
+					"difficulty": 40
 				},
 				{
 					"id": "l_kr_ordre_des_mots",
@@ -245,7 +266,8 @@
 					"prerequisites": [
 						"l_kr_particule_lieu"
 					],
-					"sheet": "lesson_fr_kr_l_kr_ordre_des_mots.json"
+					"sheet": "lesson_fr_kr_l_kr_ordre_des_mots.json",
+					"difficulty": 42
 				},
 				{
 					"id": "l_kr_phrases_simples",
@@ -255,7 +277,8 @@
 					"prerequisites": [
 						"l_kr_ordre_des_mots"
 					],
-					"sheet": "lesson_fr_kr_l_kr_phrases_simples.json"
+					"sheet": "lesson_fr_kr_l_kr_phrases_simples.json",
+					"difficulty": 43
 				},
 				{
 					"id": "l_kr_questions",
@@ -265,7 +288,8 @@
 					"prerequisites": [
 						"l_kr_phrases_simples"
 					],
-					"sheet": "lesson_fr_kr_l_kr_questions.json"
+					"sheet": "lesson_fr_kr_l_kr_questions.json",
+					"difficulty": 44
 				}
 			]
 		},
@@ -282,7 +306,8 @@
 					"prerequisites": [
 						"l_kr_questions"
 					],
-					"sheet": "lesson_fr_kr_l_kr_comparaisons.json"
+					"sheet": "lesson_fr_kr_l_kr_comparaisons.json",
+					"difficulty": 45
 				},
 				{
 					"id": "l_kr_causatives",
@@ -292,7 +317,8 @@
 					"prerequisites": [
 						"l_kr_comparaisons"
 					],
-					"sheet": "lesson_fr_kr_l_kr_causatives.json"
+					"sheet": "lesson_fr_kr_l_kr_causatives.json",
+					"difficulty": 46
 				},
 				{
 					"id": "l_kr_passives",
@@ -302,7 +328,8 @@
 					"prerequisites": [
 						"l_kr_causatives"
 					],
-					"sheet": "lesson_fr_kr_l_kr_passives.json"
+					"sheet": "lesson_fr_kr_l_kr_passives.json",
+					"difficulty": 47
 				},
 				{
 					"id": "l_kr_conditionnelles",
@@ -312,7 +339,8 @@
 					"prerequisites": [
 						"l_kr_passives"
 					],
-					"sheet": "lesson_fr_kr_l_kr_conditionnelles.json"
+					"sheet": "lesson_fr_kr_l_kr_conditionnelles.json",
+					"difficulty": 49
 				},
 				{
 					"id": "l_kr_aspect_progressif",
@@ -322,7 +350,8 @@
 					"prerequisites": [
 						"l_kr_conditionnelles"
 					],
-					"sheet": "lesson_fr_kr_l_kr_aspect_progressif.json"
+					"sheet": "lesson_fr_kr_l_kr_aspect_progressif.json",
+					"difficulty": 50
 				},
 				{
 					"id": "l_kr_present",
@@ -332,7 +361,8 @@
 					"prerequisites": [
 						"l_kr_aspect_progressif"
 					],
-					"sheet": "lesson_fr_kr_l_kr_present.json"
+					"sheet": "lesson_fr_kr_l_kr_present.json",
+					"difficulty": 51
 				},
 				{
 					"id": "l_kr_passe",
@@ -342,7 +372,8 @@
 					"prerequisites": [
 						"l_kr_present"
 					],
-					"sheet": "lesson_fr_kr_l_kr_passe.json"
+					"sheet": "lesson_fr_kr_l_kr_passe.json",
+					"difficulty": 52
 				},
 				{
 					"id": "l_kr_futur",
@@ -352,7 +383,8 @@
 					"prerequisites": [
 						"l_kr_passe"
 					],
-					"sheet": "lesson_fr_kr_l_kr_futur.json"
+					"sheet": "lesson_fr_kr_l_kr_futur.json",
+					"difficulty": 53
 				}
 			]
 		},
@@ -369,7 +401,8 @@
 					"prerequisites": [
 						"l_kr_futur"
 					],
-					"sheet": "lesson_fr_kr_l_kr_adjectifs.json"
+					"sheet": "lesson_fr_kr_l_kr_adjectifs.json",
+					"difficulty": 54
 				},
 				{
 					"id": "l_kr_adverbes",
@@ -379,7 +412,8 @@
 					"prerequisites": [
 						"l_kr_adjectifs"
 					],
-					"sheet": "lesson_fr_kr_l_kr_adverbes.json"
+					"sheet": "lesson_fr_kr_l_kr_adverbes.json",
+					"difficulty": 56
 				},
 				{
 					"id": "l_kr_noms",
@@ -389,7 +423,8 @@
 					"prerequisites": [
 						"l_kr_adverbes"
 					],
-					"sheet": "lesson_fr_kr_l_kr_noms.json"
+					"sheet": "lesson_fr_kr_l_kr_noms.json",
+					"difficulty": 57
 				},
 				{
 					"id": "l_kr_numeraux",
@@ -399,7 +434,8 @@
 					"prerequisites": [
 						"l_kr_noms"
 					],
-					"sheet": "lesson_fr_kr_l_kr_numeraux.json"
+					"sheet": "lesson_fr_kr_l_kr_numeraux.json",
+					"difficulty": 58
 				},
 				{
 					"id": "l_kr_pronoms",
@@ -409,7 +445,8 @@
 					"prerequisites": [
 						"l_kr_numeraux"
 					],
-					"sheet": "lesson_fr_kr_l_kr_pronoms.json"
+					"sheet": "lesson_fr_kr_l_kr_pronoms.json",
+					"difficulty": 59
 				},
 				{
 					"id": "l_kr_verbes",
@@ -419,7 +456,8 @@
 					"prerequisites": [
 						"l_kr_pronoms"
 					],
-					"sheet": "lesson_fr_kr_l_kr_verbes.json"
+					"sheet": "lesson_fr_kr_l_kr_verbes.json",
+					"difficulty": 60
 				}
 			]
 		},
@@ -436,7 +474,8 @@
 					"prerequisites": [
 						"l_kr_verbes"
 					],
-					"sheet": "lesson_fr_kr_l_kr_verbes_reguliers.json"
+					"sheet": "lesson_fr_kr_l_kr_verbes_reguliers.json",
+					"difficulty": 62
 				},
 				{
 					"id": "l_kr_verbes_irreguliers",
@@ -446,7 +485,8 @@
 					"prerequisites": [
 						"l_kr_verbes_reguliers"
 					],
-					"sheet": "lesson_fr_kr_l_kr_verbes_irreguliers.json"
+					"sheet": "lesson_fr_kr_l_kr_verbes_irreguliers.json",
+					"difficulty": 63
 				},
 				{
 					"id": "l_kr_adjectifs_verbaux",
@@ -456,7 +496,8 @@
 					"prerequisites": [
 						"l_kr_verbes_irreguliers"
 					],
-					"sheet": "lesson_fr_kr_l_kr_adjectifs_verbaux.json"
+					"sheet": "lesson_fr_kr_l_kr_adjectifs_verbaux.json",
+					"difficulty": 64
 				},
 				{
 					"id": "l_kr_capacite",
@@ -466,7 +507,8 @@
 					"prerequisites": [
 						"l_kr_adjectifs_verbaux"
 					],
-					"sheet": "lesson_fr_kr_l_kr_capacite.json"
+					"sheet": "lesson_fr_kr_l_kr_capacite.json",
+					"difficulty": 65
 				},
 				{
 					"id": "l_kr_necessite",
@@ -476,7 +518,8 @@
 					"prerequisites": [
 						"l_kr_capacite"
 					],
-					"sheet": "lesson_fr_kr_l_kr_necessite.json"
+					"sheet": "lesson_fr_kr_l_kr_necessite.json",
+					"difficulty": 66
 				},
 				{
 					"id": "l_kr_permission",
@@ -486,7 +529,8 @@
 					"prerequisites": [
 						"l_kr_necessite"
 					],
-					"sheet": "lesson_fr_kr_l_kr_permission.json"
+					"sheet": "lesson_fr_kr_l_kr_permission.json",
+					"difficulty": 67
 				},
 				{
 					"id": "l_kr_possibilite",
@@ -496,7 +540,8 @@
 					"prerequisites": [
 						"l_kr_permission"
 					],
-					"sheet": "lesson_fr_kr_l_kr_possibilite.json"
+					"sheet": "lesson_fr_kr_l_kr_possibilite.json",
+					"difficulty": 69
 				},
 				{
 					"id": "l_kr_forme_familiere",
@@ -506,7 +551,8 @@
 					"prerequisites": [
 						"l_kr_possibilite"
 					],
-					"sheet": "lesson_fr_kr_l_kr_forme_familiere.json"
+					"sheet": "lesson_fr_kr_l_kr_forme_familiere.json",
+					"difficulty": 70
 				},
 				{
 					"id": "l_kr_forme_honorifique",
@@ -516,7 +562,8 @@
 					"prerequisites": [
 						"l_kr_forme_familiere"
 					],
-					"sheet": "lesson_fr_kr_l_kr_forme_honorifique.json"
+					"sheet": "lesson_fr_kr_l_kr_forme_honorifique.json",
+					"difficulty": 71
 				},
 				{
 					"id": "l_kr_forme_intime",
@@ -526,7 +573,8 @@
 					"prerequisites": [
 						"l_kr_forme_honorifique"
 					],
-					"sheet": "lesson_fr_kr_l_kr_forme_intime.json"
+					"sheet": "lesson_fr_kr_l_kr_forme_intime.json",
+					"difficulty": 72
 				},
 				{
 					"id": "l_kr_forme_polie",
@@ -536,7 +584,8 @@
 					"prerequisites": [
 						"l_kr_forme_intime"
 					],
-					"sheet": "lesson_fr_kr_l_kr_forme_polie.json"
+					"sheet": "lesson_fr_kr_l_kr_forme_polie.json",
+					"difficulty": 73
 				},
 				{
 					"id": "l_kr_constructions_go",
@@ -546,7 +595,8 @@
 					"prerequisites": [
 						"l_kr_forme_polie"
 					],
-					"sheet": "lesson_fr_kr_l_kr_constructions_go.json"
+					"sheet": "lesson_fr_kr_l_kr_constructions_go.json",
+					"difficulty": 74
 				},
 				{
 					"id": "l_kr_constructions_seo",
@@ -556,7 +606,8 @@
 					"prerequisites": [
 						"l_kr_constructions_go"
 					],
-					"sheet": "lesson_fr_kr_l_kr_constructions_seo.json"
+					"sheet": "lesson_fr_kr_l_kr_constructions_seo.json",
+					"difficulty": 76
 				},
 				{
 					"id": "l_kr_verbes_composes",
@@ -566,7 +617,8 @@
 					"prerequisites": [
 						"l_kr_constructions_seo"
 					],
-					"sheet": "lesson_fr_kr_l_kr_verbes_composes.json"
+					"sheet": "lesson_fr_kr_l_kr_verbes_composes.json",
+					"difficulty": 77
 				}
 			]
 		},
@@ -583,7 +635,8 @@
 					"prerequisites": [
 						"l_kr_verbes_composes"
 					],
-					"sheet": "lesson_fr_kr_l_kr_culture_etiquette.json"
+					"sheet": "lesson_fr_kr_l_kr_culture_etiquette.json",
+					"difficulty": 78
 				},
 				{
 					"id": "l_kr_culture_fetes",
@@ -593,7 +646,8 @@
 					"prerequisites": [
 						"l_kr_culture_etiquette"
 					],
-					"sheet": "lesson_fr_kr_l_kr_culture_fetes.json"
+					"sheet": "lesson_fr_kr_l_kr_culture_fetes.json",
+					"difficulty": 79
 				},
 				{
 					"id": "l_kr_culture_histoire",
@@ -603,7 +657,8 @@
 					"prerequisites": [
 						"l_kr_culture_fetes"
 					],
-					"sheet": "lesson_fr_kr_l_kr_culture_histoire.json"
+					"sheet": "lesson_fr_kr_l_kr_culture_histoire.json",
+					"difficulty": 80
 				},
 				{
 					"id": "l_kr_culture_kpop",
@@ -613,7 +668,8 @@
 					"prerequisites": [
 						"l_kr_culture_histoire"
 					],
-					"sheet": "lesson_fr_kr_l_kr_culture_kpop.json"
+					"sheet": "lesson_fr_kr_l_kr_culture_kpop.json",
+					"difficulty": 81
 				},
 				{
 					"id": "l_kr_expressions_courantes",
@@ -623,7 +679,8 @@
 					"prerequisites": [
 						"l_kr_culture_kpop"
 					],
-					"sheet": "lesson_fr_kr_l_kr_expressions_courantes.json"
+					"sheet": "lesson_fr_kr_l_kr_expressions_courantes.json",
+					"difficulty": 83
 				},
 				{
 					"id": "l_kr_onomatopees",
@@ -633,7 +690,8 @@
 					"prerequisites": [
 						"l_kr_expressions_courantes"
 					],
-					"sheet": "lesson_fr_kr_l_kr_onomatopees.json"
+					"sheet": "lesson_fr_kr_l_kr_onomatopees.json",
+					"difficulty": 84
 				},
 				{
 					"id": "l_kr_proverbes",
@@ -643,7 +701,8 @@
 					"prerequisites": [
 						"l_kr_onomatopees"
 					],
-					"sheet": "lesson_fr_kr_l_kr_proverbes.json"
+					"sheet": "lesson_fr_kr_l_kr_proverbes.json",
+					"difficulty": 85
 				}
 			]
 		}

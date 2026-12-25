@@ -288,10 +288,18 @@ layout_mode = 2
 theme_override_constants/separation = 25
 
 [node name="Label" type="Label" parent="PopUpNoFicheSelected/MarginContainer/Control/CenterContainer/VBoxContainer" unique_id=1117165721]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 text = "Warning: no sheets or discussions selected to start a quiz!"
 autowrap_mode = 2
+
+[node name="Bt_go_cap_lesson" type="Button" parent="PopUpNoFicheSelected/MarginContainer/Control/CenterContainer/VBoxContainer" unique_id=2100000601]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(180, 45)
+layout_mode = 2
+text = "Go to lesson"
 
 [node name="CenterContainer" type="CenterContainer" parent="PopUpNoFicheSelected/MarginContainer/Control/CenterContainer/VBoxContainer" unique_id=1030958888]
 layout_mode = 2

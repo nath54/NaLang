@@ -1,11 +1,15 @@
 extends Control
 
+const LessonPlanLibScript = preload("res://global/modules/LessonPlanLib.gd");
+
 #
 const OPTS_QUIZ_NB_QTS: Dictionary = {
 	0: 5,
 	1: 10,
 	2: 20
 };
+
+var _cap_lesson_course_path: String = "";
 
 #
 func _ready() -> void:
@@ -39,6 +43,7 @@ func _ready() -> void:
 		Global.quiz_tot_questions = OPTS_QUIZ_NB_QTS[idx_opt_nb_qts];
 	#
 	%OptNbQts.select(idx_opt_nb_qts);
+	%Bt_go_cap_lesson.pressed.connect(_on_bt_go_cap_lesson_pressed);
 	%BtStartQuiz.grab_focus();
 
 #
@@ -124,6 +129,23 @@ func _on_attempted_lessons_selected(fiche_paths: Array[String]) -> void:
 
 #
 func _on_bt_start_quiz_pressed() -> void:
+	var progress: Dictionary = LessonPlanLibScript.evaluate_progression(
+		Global.current_lang_src,
+		Global.current_lang_dst
+	);
+	if bool(progress.get("capped", false)):
+		var cap_label: Label = %Label;
+		cap_label.text = tr(
+			"Progression capped by lesson: %s (difficulty %d). Master it before continuing quizzes."
+		) % [
+			str(progress.get("cap_lesson_title", "")),
+			int(progress.get("cap_difficulty", 0)),
+		];
+		_cap_lesson_course_path = str(progress.get("cap_course_path", ""));
+		%Bt_go_cap_lesson.visible = not _cap_lesson_course_path.is_empty();
+		%PopUpNoFicheSelected.visible = true;
+		%Bt_ok.grab_focus();
+		return;
 	# On ne garde que les fiches qui contiennent les deux langues actuelles.
 	Global.quiz_selected_fiches = _sanitized_selection();
 	Global.save_settings();
@@ -143,6 +165,15 @@ func _on_bt_start_quiz_pressed() -> void:
 func _on_bt_ok_pressed() -> void:
 	%PopUpNoFicheSelected.visible = false;
 	%BtStartQuiz.grab_focus();
+
+
+func _on_bt_go_cap_lesson_pressed() -> void:
+	if _cap_lesson_course_path.is_empty():
+		return;
+	Global.course_return_path = _cap_lesson_course_path;
+	get_tree().change_scene_to_file(
+		"res://pages/menu_principal/NotionsImportantes/Cours.tscn"
+	);
 
 #
 func _on_opt_nb_qts_item_selected(index: int) -> void:

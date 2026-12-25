@@ -654,3 +654,53 @@ long terme.
   verrouillage de parcours, la validation automatique détaillée des fiches
   sous forme de grants séparés, ainsi que l'affichage d'un historique complet
   des évaluations.
+
+
+## 12. Difficulté des leçons, plafonds et suggestions
+
+### 12.1 Score de difficulté des leçons
+
+Chaque leçon des curriculums (`data/curriculum/*.json`) possède maintenant un
+champ entier `difficulty` de 0 à 100. Les scores sont progressifs à l'intérieur
+de deux branches :
+
+- **Branche vocabulaire / communication / débutant** : les leçons sont
+  ordonnées de 4 à 50 (A1 → B1), afin que le parcours de vocabulaire reste
+  accessible et progresse régulièrement.
+- **Branche optionnelle / avancée** : grammaire, conjugaison, prononciation
+  avancée, culture, expressions idiomatiques, proverbes, registres, faux amis
+  et vocabulaire spécialisé sont notés de 31 à 85 (B1 → C1). L'objectif est
+  qu'un apprenant centré sur le vocabulaire ne soit pas bloqué par la
+  conjugaison ou la grammaire avancée aux premiers niveaux.
+
+Les scores peuvent être égaux ; ils restent des entiers 0–100.
+
+### 12.2 Plafond dur de progression
+
+- Le score brut de l'utilisateur reste le score continu calculé par les quiz
+  et les évaluations.
+- Chaque leçon non maîtrisée (maîtrise verte non atteinte, y compris les
+  grants d'évaluation) impose un plafond égal à sa difficulté.
+- Le score effectif de progression vaut :
+  `effective_score = min(score_utilisateur, difficulté de la leçon non maîtrisée la plus basse)`.
+- La leçon bloquante est la leçon non maîtrisée de plus faible difficulté
+  (à égalité, la première dans l'ordre du curriculum).
+- Quand le score brut atteint ou dépasse ce plafond, la progression est
+  signalée comme plafonnée :
+  - sur le menu principal, un message indique la leçon bloquante et sa
+    difficulté ;
+  - dans la roadmap, la leçon bloquante porte la mention « Progression cap » ;
+  - à la fin d'un quiz, l'écran de résultats affiche la leçon bloquante ;
+  - le lancement d'un quiz normal est bloqué tant que la leçon plafonnante
+    n'est pas maîtrisée, avec un bouton direct vers cette leçon.
+- Une évaluation de niveau peut toujours être lancée ; elle peut accorder la
+  maîtrise de leçons via ses grants et ainsi lever un plafond.
+
+### 12.3 Suggestion de leçon à la fin d'un quiz
+
+À la fin d'un quiz, si la progression n'est pas plafonnée, on cherche parmi les
+leçons non maîtrisées celle dont la difficulté est la plus proche du score
+effectif, avec une distance maximale de 8 points. Si elle existe, l'écran de
+résultats affiche son titre, sa difficulté et un bouton « Go to lesson » qui
+ouvre directement la leçon dans la page Cours. Un quiz normal peut donc
+suggérer naturellement la prochaine leçon proche du niveau courant.

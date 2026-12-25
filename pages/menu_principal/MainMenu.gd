@@ -1,6 +1,7 @@
 extends Control
 
 const AssessmentLibScript = preload("res://global/modules/AssessmentLib.gd");
+const LessonPlanLibScript = preload("res://global/modules/LessonPlanLib.gd");
 
 
 func _ready() -> void:
@@ -17,11 +18,22 @@ func _ready() -> void:
 
 
 func _refresh_level_row() -> void:
-	var score: float = AssessmentLibScript.get_user_score(
+	var progress: Dictionary = LessonPlanLibScript.evaluate_progression(
 		Global.current_lang_src,
 		Global.current_lang_dst
 	);
+	var score: float = float(progress.get("effective_score", -1.0));
 	%LevelLabel.text = tr("Current level: %s") % AssessmentLibScript.format_score(score);
+	if bool(progress.get("capped", false)):
+		%CapLabel.text = tr(
+			"Progression capped by lesson: %s (difficulty %d). Master it before continuing quizzes."
+		) % [
+			str(progress.get("cap_lesson_title", "")),
+			int(progress.get("cap_difficulty", 0)),
+		];
+		%CapLabel.visible = true;
+	else:
+		%CapLabel.visible = false;
 
 
 func _on_bt_level_assessment_pressed() -> void:

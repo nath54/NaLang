@@ -1,12 +1,16 @@
 extends Control
 
 const AssessmentLibScript = preload("res://global/modules/AssessmentLib.gd");
+const LessonPlanLibScript = preload("res://global/modules/LessonPlanLib.gd");
 
 @onready var _title_label: Label = %Titre;
 @onready var _review_button: Button = %Bt_review_sheet;
 @onready var _level_change_label: Label = %LevelChangeLabel;
+@onready var _lesson_suggestion_label: Label = %LessonSuggestionLabel;
+@onready var _lesson_suggestion_button: Button = %Bt_lesson_suggestion;
 
 var _assessment_result: Dictionary = {};
+var _suggested_course_path: String = "";
 
 
 # Called when the node enters the scene tree for the first time.
@@ -62,8 +66,12 @@ func _ready() -> void:
 			Global.quiz_prior_knowledge
 		);
 	_log_level_progress(score_before);
+	_refresh_lesson_suggestion();
 	_configure_review_button();
-	%Bt_redo_Quiz.grab_focus();
+	if %Bt_redo_Quiz.disabled and _lesson_suggestion_button.visible:
+		_lesson_suggestion_button.grab_focus();
+	else:
+		%Bt_redo_Quiz.grab_focus();
 
 
 func _log_level_progress(previous_score: float) -> void:
@@ -97,6 +105,63 @@ func _log_level_progress(previous_score: float) -> void:
 		current_text,
 		delta_text,
 	];
+
+
+func _refresh_lesson_suggestion() -> void:
+	var src: String = Global.current_lang_src;
+	var dst: String = Global.current_lang_dst;
+	var progress: Dictionary = LessonPlanLibScript.evaluate_progression(src, dst);
+	var suggestion: Dictionary = {};
+	var capped: bool = bool(progress.get("capped", false));
+	if capped:
+		_lesson_suggestion_label.text = tr(
+			"Progression capped by lesson: %s (difficulty %d). Master it before continuing quizzes."
+		) % [
+			str(progress.get("cap_lesson_title", "")),
+			int(progress.get("cap_difficulty", 0)),
+		];
+		suggestion = LessonPlanLibScript.get_lesson_suggestion(
+			src,
+			dst,
+			LessonPlanLibScript.SUGGESTION_MAX_DISTANCE,
+			progress
+		);
+		%Bt_redo_Quiz.disabled = true;
+	else:
+		%Bt_redo_Quiz.disabled = false;
+		suggestion = LessonPlanLibScript.get_lesson_suggestion(
+			src,
+			dst,
+			LessonPlanLibScript.SUGGESTION_MAX_DISTANCE,
+			progress
+		);
+		if suggestion.is_empty():
+			_lesson_suggestion_label.visible = false;
+			_lesson_suggestion_button.visible = false;
+			_suggested_course_path = "";
+			return;
+		_lesson_suggestion_label.text = tr(
+			"Suggested next lesson: %s (difficulty %d)"
+		) % [
+			str(suggestion.get("title", "")),
+			int(suggestion.get("difficulty", 0)),
+		];
+	_lesson_suggestion_label.visible = true;
+	_suggested_course_path = str(suggestion.get("course_path", ""));
+	_lesson_suggestion_button.visible = not _suggested_course_path.is_empty();
+
+
+func _on_bt_lesson_suggestion_pressed() -> void:
+	if _suggested_course_path.is_empty():
+		return;
+	if Global.quiz_is_level_assessment:
+		AssessmentLibScript.finish_assessment_session();
+	elif Global.lesson_validation_active:
+		Lib.finish_lesson_sheet_validation();
+	Global.course_return_path = _suggested_course_path;
+	get_tree().change_scene_to_file(
+		"res://pages/menu_principal/NotionsImportantes/Cours.tscn"
+	);
 
 
 func _configure_review_button() -> void:

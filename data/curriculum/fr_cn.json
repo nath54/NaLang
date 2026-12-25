@@ -14,7 +14,8 @@
 					"course": "Debutant/Pinyin_et_Tons.txt",
 					"exercises": "Debutant/Pinyin_et_Tons.json",
 					"prerequisites": [],
-					"sheet": "lesson_fr_cn_l_cn_debutant_pinyin.json"
+					"sheet": "lesson_fr_cn_l_cn_debutant_pinyin.json",
+					"difficulty": 4
 				},
 				{
 					"id": "l_cn_debutant_salutations",
@@ -24,7 +25,8 @@
 					"prerequisites": [
 						"l_cn_debutant_pinyin"
 					],
-					"sheet": "lesson_fr_cn_l_cn_debutant_salutations.json"
+					"sheet": "lesson_fr_cn_l_cn_debutant_salutations.json",
+					"difficulty": 7
 				},
 				{
 					"id": "l_cn_debutant_pronoms_verbes",
@@ -34,7 +36,8 @@
 					"prerequisites": [
 						"l_cn_debutant_salutations"
 					],
-					"sheet": "lesson_fr_cn_l_cn_debutant_pronoms_verbes.json"
+					"sheet": "lesson_fr_cn_l_cn_debutant_pronoms_verbes.json",
+					"difficulty": 9
 				},
 				{
 					"id": "l_cn_debutant_nombres",
@@ -44,7 +47,8 @@
 					"prerequisites": [
 						"l_cn_debutant_pronoms_verbes"
 					],
-					"sheet": "lesson_fr_cn_l_cn_debutant_nombres.json"
+					"sheet": "lesson_fr_cn_l_cn_debutant_nombres.json",
+					"difficulty": 12
 				},
 				{
 					"id": "l_cn_debutant_phrases_questions",
@@ -54,7 +58,8 @@
 					"prerequisites": [
 						"l_cn_debutant_nombres"
 					],
-					"sheet": "lesson_fr_cn_l_cn_debutant_phrases_questions.json"
+					"sheet": "lesson_fr_cn_l_cn_debutant_phrases_questions.json",
+					"difficulty": 15
 				},
 				{
 					"id": "l_cn_debutant_particules_classificateurs",
@@ -64,7 +69,8 @@
 					"prerequisites": [
 						"l_cn_debutant_phrases_questions"
 					],
-					"sheet": "lesson_fr_cn_l_cn_debutant_particules_classificateurs.json"
+					"sheet": "lesson_fr_cn_l_cn_debutant_particules_classificateurs.json",
+					"difficulty": 18
 				}
 			]
 		},
@@ -81,7 +87,8 @@
 					"prerequisites": [
 						"l_cn_debutant_particules_classificateurs"
 					],
-					"sheet": "lesson_fr_cn_l_cn_caracteres_bases_ordre_des_traits.json"
+					"sheet": "lesson_fr_cn_l_cn_caracteres_bases_ordre_des_traits.json",
+					"difficulty": 20
 				},
 				{
 					"id": "l_cn_caracteres_bases_radicaux_communs",
@@ -91,7 +98,8 @@
 					"prerequisites": [
 						"l_cn_caracteres_bases_ordre_des_traits"
 					],
-					"sheet": "lesson_fr_cn_l_cn_caracteres_bases_radicaux_communs.json"
+					"sheet": "lesson_fr_cn_l_cn_caracteres_bases_radicaux_communs.json",
+					"difficulty": 23
 				},
 				{
 					"id": "l_cn_caracteres_bases_traits_fondamentaux",
@@ -101,7 +109,8 @@
 					"prerequisites": [
 						"l_cn_caracteres_bases_radicaux_communs"
 					],
-					"sheet": "lesson_fr_cn_l_cn_caracteres_bases_traits_fondamentaux.json"
+					"sheet": "lesson_fr_cn_l_cn_caracteres_bases_traits_fondamentaux.json",
+					"difficulty": 26
 				},
 				{
 					"id": "l_cn_caracteres_niveaux_hsk1",
@@ -111,7 +120,8 @@
 					"prerequisites": [
 						"l_cn_caracteres_bases_traits_fondamentaux"
 					],
-					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk1.json"
+					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk1.json",
+					"difficulty": 28
 				},
 				{
 					"id": "l_cn_caracteres_niveaux_hsk2",
@@ -121,7 +131,8 @@
 					"prerequisites": [
 						"l_cn_caracteres_niveaux_hsk1"
 					],
-					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk2.json"
+					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk2.json",
+					"difficulty": 31
 				},
 				{
 					"id": "l_cn_caracteres_niveaux_hsk3",
@@ -131,7 +142,8 @@
 					"prerequisites": [
 						"l_cn_caracteres_niveaux_hsk2"
 					],
-					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk3.json"
+					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk3.json",
+					"difficulty": 34
 				},
 				{
 					"id": "l_cn_caracteres_niveaux_hsk4",
@@ -141,7 +153,8 @@
 					"prerequisites": [
 						"l_cn_caracteres_niveaux_hsk3"
 					],
-					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk4.json"
+					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk4.json",
+					"difficulty": 36
 				},
 				{
 					"id": "l_cn_caracteres_niveaux_hsk5",
@@ -151,7 +164,8 @@
 					"prerequisites": [
 						"l_cn_caracteres_niveaux_hsk4"
 					],
-					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk5.json"
+					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk5.json",
+					"difficulty": 39
 				},
 				{
 					"id": "l_cn_caracteres_niveaux_hsk6",
@@ -161,7 +175,8 @@
 					"prerequisites": [
 						"l_cn_caracteres_niveaux_hsk5"
 					],
-					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk6.json"
+					"sheet": "lesson_fr_cn_l_cn_caracteres_niveaux_hsk6.json",
+					"difficulty": 42
 				}
 			]
 		},
@@ -178,7 +193,8 @@
 					"prerequisites": [
 						"l_cn_caracteres_niveaux_hsk6"
 					],
-					"sheet": "lesson_fr_cn_l_cn_prononciation_pinyin_finales.json"
+					"sheet": "lesson_fr_cn_l_cn_prononciation_pinyin_finales.json",
+					"difficulty": 45
 				},
 				{
 					"id": "l_cn_prononciation_pinyin_initiales",
@@ -188,7 +204,8 @@
 					"prerequisites": [
 						"l_cn_prononciation_pinyin_finales"
 					],
-					"sheet": "lesson_fr_cn_l_cn_prononciation_pinyin_initiales.json"
+					"sheet": "lesson_fr_cn_l_cn_prononciation_pinyin_initiales.json",
+					"difficulty": 47
 				},
 				{
 					"id": "l_cn_prononciation_pinyin_tons",
@@ -198,7 +215,8 @@
 					"prerequisites": [
 						"l_cn_prononciation_pinyin_initiales"
 					],
-					"sheet": "lesson_fr_cn_l_cn_prononciation_pinyin_tons.json"
+					"sheet": "lesson_fr_cn_l_cn_prononciation_pinyin_tons.json",
+					"difficulty": 50
 				},
 				{
 					"id": "l_cn_prononciation_sons_specifiques_consonnes_aspirees",
@@ -208,7 +226,8 @@
 					"prerequisites": [
 						"l_cn_prononciation_pinyin_tons"
 					],
-					"sheet": "lesson_fr_cn_l_cn_prononciation_sons_specifiques_consonnes_aspirees.json"
+					"sheet": "lesson_fr_cn_l_cn_prononciation_sons_specifiques_consonnes_aspirees.json",
+					"difficulty": 31
 				},
 				{
 					"id": "l_cn_prononciation_sons_specifiques_sons_difficiles",
@@ -218,7 +237,8 @@
 					"prerequisites": [
 						"l_cn_prononciation_sons_specifiques_consonnes_aspirees"
 					],
-					"sheet": "lesson_fr_cn_l_cn_prononciation_sons_specifiques_sons_difficiles.json"
+					"sheet": "lesson_fr_cn_l_cn_prononciation_sons_specifiques_sons_difficiles.json",
+					"difficulty": 32
 				}
 			]
 		},
@@ -235,7 +255,8 @@
 					"prerequisites": [
 						"l_cn_prononciation_sons_specifiques_sons_difficiles"
 					],
-					"sheet": "lesson_fr_cn_l_cn_grammaire_particules_ba_ba.json"
+					"sheet": "lesson_fr_cn_l_cn_grammaire_particules_ba_ba.json",
+					"difficulty": 33
 				},
 				{
 					"id": "l_cn_grammaire_particules_de_de",
@@ -245,7 +266,8 @@
 					"prerequisites": [
 						"l_cn_grammaire_particules_ba_ba"
 					],
-					"sheet": "lesson_fr_cn_l_cn_grammaire_particules_de_de.json"
+					"sheet": "lesson_fr_cn_l_cn_grammaire_particules_de_de.json",
+					"difficulty": 34
 				},
 				{
 					"id": "l_cn_grammaire_particules_le_le",
@@ -255,7 +277,8 @@
 					"prerequisites": [
 						"l_cn_grammaire_particules_de_de"
 					],
-					"sheet": "lesson_fr_cn_l_cn_grammaire_particules_le_le.json"
+					"sheet": "lesson_fr_cn_l_cn_grammaire_particules_le_le.json",
+					"difficulty": 36
 				},
 				{
 					"id": "l_cn_grammaire_particules_ma_ma",
@@ -265,7 +288,8 @@
 					"prerequisites": [
 						"l_cn_grammaire_particules_le_le"
 					],
-					"sheet": "lesson_fr_cn_l_cn_grammaire_particules_ma_ma.json"
+					"sheet": "lesson_fr_cn_l_cn_grammaire_particules_ma_ma.json",
+					"difficulty": 37
 				},
 				{
 					"id": "l_cn_grammaire_structure_de_base_ordre_des_mots",
@@ -275,7 +299,8 @@
 					"prerequisites": [
 						"l_cn_grammaire_particules_ma_ma"
 					],
-					"sheet": "lesson_fr_cn_l_cn_grammaire_structure_de_base_ordre_des_mots.json"
+					"sheet": "lesson_fr_cn_l_cn_grammaire_structure_de_base_ordre_des_mots.json",
+					"difficulty": 38
 				},
 				{
 					"id": "l_cn_grammaire_structure_de_base_phrases_simples",
@@ -285,7 +310,8 @@
 					"prerequisites": [
 						"l_cn_grammaire_structure_de_base_ordre_des_mots"
 					],
-					"sheet": "lesson_fr_cn_l_cn_grammaire_structure_de_base_phrases_simples.json"
+					"sheet": "lesson_fr_cn_l_cn_grammaire_structure_de_base_phrases_simples.json",
+					"difficulty": 39
 				},
 				{
 					"id": "l_cn_grammaire_structure_de_base_questions",
@@ -295,7 +321,8 @@
 					"prerequisites": [
 						"l_cn_grammaire_structure_de_base_phrases_simples"
 					],
-					"sheet": "lesson_fr_cn_l_cn_grammaire_structure_de_base_questions.json"
+					"sheet": "lesson_fr_cn_l_cn_grammaire_structure_de_base_questions.json",
+					"difficulty": 40
 				},
 				{
 					"id": "l_cn_grammaire_structures_avancees_comparaisons",
@@ -305,7 +332,8 @@
 					"prerequisites": [
 						"l_cn_grammaire_structure_de_base_questions"
 					],
-					"sheet": "lesson_fr_cn_l_cn_grammaire_structures_avancees_comparaisons.json"
+					"sheet": "lesson_fr_cn_l_cn_grammaire_structures_avancees_comparaisons.json",
+					"difficulty": 41
 				},
 				{
 					"id": "l_cn_grammaire_structures_avancees_complement_de_direction",
@@ -315,7 +343,8 @@
 					"prerequisites": [
 						"l_cn_grammaire_structures_avancees_comparaisons"
 					],
-					"sheet": "lesson_fr_cn_l_cn_grammaire_structures_avancees_complement_de_direction.json"
+					"sheet": "lesson_fr_cn_l_cn_grammaire_structures_avancees_complement_de_direction.json",
+					"difficulty": 42
 				},
 				{
 					"id": "l_cn_grammaire_structures_avancees_complement_de_resultat",
@@ -325,7 +354,8 @@
 					"prerequisites": [
 						"l_cn_grammaire_structures_avancees_complement_de_direction"
 					],
-					"sheet": "lesson_fr_cn_l_cn_grammaire_structures_avancees_complement_de_resultat.json"
+					"sheet": "lesson_fr_cn_l_cn_grammaire_structures_avancees_complement_de_resultat.json",
+					"difficulty": 43
 				},
 				{
 					"id": "l_cn_grammaire_structures_avancees_phrases_conditionnelles",
@@ -335,7 +365,8 @@
 					"prerequisites": [
 						"l_cn_grammaire_structures_avancees_complement_de_resultat"
 					],
-					"sheet": "lesson_fr_cn_l_cn_grammaire_structures_avancees_phrases_conditionnelles.json"
+					"sheet": "lesson_fr_cn_l_cn_grammaire_structures_avancees_phrases_conditionnelles.json",
+					"difficulty": 44
 				},
 				{
 					"id": "l_cn_grammaire_temps_et_aspect_aspect_perfectif",
@@ -345,7 +376,8 @@
 					"prerequisites": [
 						"l_cn_grammaire_structures_avancees_phrases_conditionnelles"
 					],
-					"sheet": "lesson_fr_cn_l_cn_grammaire_temps_et_aspect_aspect_perfectif.json"
+					"sheet": "lesson_fr_cn_l_cn_grammaire_temps_et_aspect_aspect_perfectif.json",
+					"difficulty": 46
 				},
 				{
 					"id": "l_cn_grammaire_temps_et_aspect_aspect_progressif",
@@ -355,7 +387,8 @@
 					"prerequisites": [
 						"l_cn_grammaire_temps_et_aspect_aspect_perfectif"
 					],
-					"sheet": "lesson_fr_cn_l_cn_grammaire_temps_et_aspect_aspect_progressif.json"
+					"sheet": "lesson_fr_cn_l_cn_grammaire_temps_et_aspect_aspect_progressif.json",
+					"difficulty": 47
 				},
 				{
 					"id": "l_cn_grammaire_temps_et_aspect_futur",
@@ -365,7 +398,8 @@
 					"prerequisites": [
 						"l_cn_grammaire_temps_et_aspect_aspect_progressif"
 					],
-					"sheet": "lesson_fr_cn_l_cn_grammaire_temps_et_aspect_futur.json"
+					"sheet": "lesson_fr_cn_l_cn_grammaire_temps_et_aspect_futur.json",
+					"difficulty": 48
 				},
 				{
 					"id": "l_cn_grammaire_temps_et_aspect_passe",
@@ -375,7 +409,8 @@
 					"prerequisites": [
 						"l_cn_grammaire_temps_et_aspect_futur"
 					],
-					"sheet": "lesson_fr_cn_l_cn_grammaire_temps_et_aspect_passe.json"
+					"sheet": "lesson_fr_cn_l_cn_grammaire_temps_et_aspect_passe.json",
+					"difficulty": 49
 				},
 				{
 					"id": "l_cn_grammaire_temps_et_aspect_present",
@@ -385,7 +420,8 @@
 					"prerequisites": [
 						"l_cn_grammaire_temps_et_aspect_passe"
 					],
-					"sheet": "lesson_fr_cn_l_cn_grammaire_temps_et_aspect_present.json"
+					"sheet": "lesson_fr_cn_l_cn_grammaire_temps_et_aspect_present.json",
+					"difficulty": 50
 				}
 			]
 		},
@@ -402,7 +438,8 @@
 					"prerequisites": [
 						"l_cn_grammaire_temps_et_aspect_present"
 					],
-					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_adjectifs.json"
+					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_adjectifs.json",
+					"difficulty": 51
 				},
 				{
 					"id": "l_cn_parties_du_discours_adverbes",
@@ -412,7 +449,8 @@
 					"prerequisites": [
 						"l_cn_parties_du_discours_adjectifs"
 					],
-					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_adverbes.json"
+					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_adverbes.json",
+					"difficulty": 52
 				},
 				{
 					"id": "l_cn_parties_du_discours_classificateurs",
@@ -422,7 +460,8 @@
 					"prerequisites": [
 						"l_cn_parties_du_discours_adverbes"
 					],
-					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_classificateurs.json"
+					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_classificateurs.json",
+					"difficulty": 54
 				},
 				{
 					"id": "l_cn_parties_du_discours_noms",
@@ -432,7 +471,8 @@
 					"prerequisites": [
 						"l_cn_parties_du_discours_classificateurs"
 					],
-					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_noms.json"
+					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_noms.json",
+					"difficulty": 55
 				},
 				{
 					"id": "l_cn_parties_du_discours_pronoms",
@@ -442,7 +482,8 @@
 					"prerequisites": [
 						"l_cn_parties_du_discours_noms"
 					],
-					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_pronoms.json"
+					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_pronoms.json",
+					"difficulty": 56
 				},
 				{
 					"id": "l_cn_parties_du_discours_verbes",
@@ -452,7 +493,8 @@
 					"prerequisites": [
 						"l_cn_parties_du_discours_pronoms"
 					],
-					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_verbes.json"
+					"sheet": "lesson_fr_cn_l_cn_parties_du_discours_verbes.json",
+					"difficulty": 57
 				}
 			]
 		},
@@ -469,7 +511,8 @@
 					"prerequisites": [
 						"l_cn_parties_du_discours_verbes"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_aspects_continuatif_zhe.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_aspects_continuatif_zhe.json",
+					"difficulty": 58
 				},
 				{
 					"id": "l_cn_verbes_et_temps_aspects_experientiel_guo",
@@ -479,7 +522,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_aspects_continuatif_zhe"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_aspects_experientiel_guo.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_aspects_experientiel_guo.json",
+					"difficulty": 59
 				},
 				{
 					"id": "l_cn_verbes_et_temps_aspects_perfectif_le",
@@ -489,7 +533,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_aspects_experientiel_guo"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_aspects_perfectif_le.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_aspects_perfectif_le.json",
+					"difficulty": 60
 				},
 				{
 					"id": "l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai",
@@ -499,7 +544,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_aspects_perfectif_le"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai.json",
+					"difficulty": 61
 				},
 				{
 					"id": "l_cn_verbes_et_temps_expressions_temporelles_futur",
@@ -509,7 +555,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_expressions_temporelles_futur.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_expressions_temporelles_futur.json",
+					"difficulty": 62
 				},
 				{
 					"id": "l_cn_verbes_et_temps_expressions_temporelles_habitude",
@@ -519,7 +566,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_expressions_temporelles_futur"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_expressions_temporelles_habitude.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_expressions_temporelles_habitude.json",
+					"difficulty": 64
 				},
 				{
 					"id": "l_cn_verbes_et_temps_expressions_temporelles_passe",
@@ -529,7 +577,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_expressions_temporelles_habitude"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_expressions_temporelles_passe.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_expressions_temporelles_passe.json",
+					"difficulty": 65
 				},
 				{
 					"id": "l_cn_verbes_et_temps_expressions_temporelles_present",
@@ -539,7 +588,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_expressions_temporelles_passe"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_expressions_temporelles_present.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_expressions_temporelles_present.json",
+					"difficulty": 66
 				},
 				{
 					"id": "l_cn_verbes_et_temps_modalites_capacite_neng_ke_yi",
@@ -549,7 +599,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_expressions_temporelles_present"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_modalites_capacite_neng_ke_yi.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_modalites_capacite_neng_ke_yi.json",
+					"difficulty": 67
 				},
 				{
 					"id": "l_cn_verbes_et_temps_modalites_necessite_yao_de",
@@ -559,7 +610,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_modalites_capacite_neng_ke_yi"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_modalites_necessite_yao_de.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_modalites_necessite_yao_de.json",
+					"difficulty": 68
 				},
 				{
 					"id": "l_cn_verbes_et_temps_modalites_permission_ke_yi",
@@ -569,7 +621,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_modalites_necessite_yao_de"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_modalites_permission_ke_yi.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_modalites_permission_ke_yi.json",
+					"difficulty": 69
 				},
 				{
 					"id": "l_cn_verbes_et_temps_modalites_possibilite_hui",
@@ -579,7 +632,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_modalites_permission_ke_yi"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_modalites_possibilite_hui.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_modalites_possibilite_hui.json",
+					"difficulty": 70
 				},
 				{
 					"id": "l_cn_verbes_et_temps_structure_de_base_marqueurs_de_temps",
@@ -589,7 +643,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_modalites_possibilite_hui"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structure_de_base_marqueurs_de_temps.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structure_de_base_marqueurs_de_temps.json",
+					"difficulty": 72
 				},
 				{
 					"id": "l_cn_verbes_et_temps_structure_de_base_verbes_invariables",
@@ -599,7 +654,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_structure_de_base_marqueurs_de_temps"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structure_de_base_verbes_invariables.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structure_de_base_verbes_invariables.json",
+					"difficulty": 73
 				},
 				{
 					"id": "l_cn_verbes_et_temps_structures_speciales_complement_de_potentialite",
@@ -609,7 +665,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_structure_de_base_verbes_invariables"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structures_speciales_complement_de_potentialite.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structures_speciales_complement_de_potentialite.json",
+					"difficulty": 74
 				},
 				{
 					"id": "l_cn_verbes_et_temps_structures_speciales_verbes_directionnels",
@@ -619,7 +676,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_structures_speciales_complement_de_potentialite"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structures_speciales_verbes_directionnels.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structures_speciales_verbes_directionnels.json",
+					"difficulty": 75
 				},
 				{
 					"id": "l_cn_verbes_et_temps_structures_speciales_verbes_en_serie",
@@ -629,7 +687,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_structures_speciales_verbes_directionnels"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structures_speciales_verbes_en_serie.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structures_speciales_verbes_en_serie.json",
+					"difficulty": 76
 				},
 				{
 					"id": "l_cn_verbes_et_temps_structures_speciales_verbes_resultatifs",
@@ -639,7 +698,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_structures_speciales_verbes_en_serie"
 					],
-					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structures_speciales_verbes_resultatifs.json"
+					"sheet": "lesson_fr_cn_l_cn_verbes_et_temps_structures_speciales_verbes_resultatifs.json",
+					"difficulty": 77
 				}
 			]
 		},
@@ -656,7 +716,8 @@
 					"prerequisites": [
 						"l_cn_verbes_et_temps_structures_speciales_verbes_resultatifs"
 					],
-					"sheet": "lesson_fr_cn_l_cn_culture_calendrier_chinois.json"
+					"sheet": "lesson_fr_cn_l_cn_culture_calendrier_chinois.json",
+					"difficulty": 78
 				},
 				{
 					"id": "l_cn_culture_etiquette",
@@ -666,7 +727,8 @@
 					"prerequisites": [
 						"l_cn_culture_calendrier_chinois"
 					],
-					"sheet": "lesson_fr_cn_l_cn_culture_etiquette.json"
+					"sheet": "lesson_fr_cn_l_cn_culture_etiquette.json",
+					"difficulty": 79
 				},
 				{
 					"id": "l_cn_culture_fetes_traditionnelles",
@@ -676,7 +738,8 @@
 					"prerequisites": [
 						"l_cn_culture_etiquette"
 					],
-					"sheet": "lesson_fr_cn_l_cn_culture_fetes_traditionnelles.json"
+					"sheet": "lesson_fr_cn_l_cn_culture_fetes_traditionnelles.json",
+					"difficulty": 80
 				},
 				{
 					"id": "l_cn_culture_histoire_de_la_langue",
@@ -686,7 +749,8 @@
 					"prerequisites": [
 						"l_cn_culture_fetes_traditionnelles"
 					],
-					"sheet": "lesson_fr_cn_l_cn_culture_histoire_de_la_langue.json"
+					"sheet": "lesson_fr_cn_l_cn_culture_histoire_de_la_langue.json",
+					"difficulty": 82
 				}
 			]
 		},
@@ -703,7 +767,8 @@
 					"prerequisites": [
 						"l_cn_culture_histoire_de_la_langue"
 					],
-					"sheet": "lesson_fr_cn_l_cn_expressions_idiomatiques_chengyu.json"
+					"sheet": "lesson_fr_cn_l_cn_expressions_idiomatiques_chengyu.json",
+					"difficulty": 83
 				},
 				{
 					"id": "l_cn_expressions_idiomatiques_expressions_courantes",
@@ -713,7 +778,8 @@
 					"prerequisites": [
 						"l_cn_expressions_idiomatiques_chengyu"
 					],
-					"sheet": "lesson_fr_cn_l_cn_expressions_idiomatiques_expressions_courantes.json"
+					"sheet": "lesson_fr_cn_l_cn_expressions_idiomatiques_expressions_courantes.json",
+					"difficulty": 84
 				},
 				{
 					"id": "l_cn_expressions_idiomatiques_proverbes",
@@ -723,7 +789,8 @@
 					"prerequisites": [
 						"l_cn_expressions_idiomatiques_expressions_courantes"
 					],
-					"sheet": "lesson_fr_cn_l_cn_expressions_idiomatiques_proverbes.json"
+					"sheet": "lesson_fr_cn_l_cn_expressions_idiomatiques_proverbes.json",
+					"difficulty": 85
 				}
 			]
 		}

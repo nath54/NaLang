@@ -14,7 +14,8 @@
 					"course": "Debutant/Alphabet_et_Prononciation.txt",
 					"exercises": "Debutant/Alphabet_et_Prononciation.json",
 					"prerequisites": [],
-					"sheet": "lesson_fr_it_l_it_debutant_alphabet.json"
+					"sheet": "lesson_fr_it_l_it_debutant_alphabet.json",
+					"difficulty": 4
 				},
 				{
 					"id": "l_it_debutant_salutations",
@@ -24,7 +25,8 @@
 					"prerequisites": [
 						"l_it_debutant_alphabet"
 					],
-					"sheet": "lesson_fr_it_l_it_debutant_salutations.json"
+					"sheet": "lesson_fr_it_l_it_debutant_salutations.json",
+					"difficulty": 6
 				},
 				{
 					"id": "l_it_debutant_pronoms_verbes",
@@ -34,7 +36,8 @@
 					"prerequisites": [
 						"l_it_debutant_salutations"
 					],
-					"sheet": "lesson_fr_it_l_it_debutant_pronoms_verbes.json"
+					"sheet": "lesson_fr_it_l_it_debutant_pronoms_verbes.json",
+					"difficulty": 8
 				},
 				{
 					"id": "l_it_debutant_nombres",
@@ -44,7 +47,8 @@
 					"prerequisites": [
 						"l_it_debutant_pronoms_verbes"
 					],
-					"sheet": "lesson_fr_it_l_it_debutant_nombres.json"
+					"sheet": "lesson_fr_it_l_it_debutant_nombres.json",
+					"difficulty": 10
 				},
 				{
 					"id": "l_it_debutant_phrases_questions",
@@ -54,7 +58,8 @@
 					"prerequisites": [
 						"l_it_debutant_nombres"
 					],
-					"sheet": "lesson_fr_it_l_it_debutant_phrases_questions.json"
+					"sheet": "lesson_fr_it_l_it_debutant_phrases_questions.json",
+					"difficulty": 12
 				},
 				{
 					"id": "l_it_debutant_articles_pluriels",
@@ -64,7 +69,8 @@
 					"prerequisites": [
 						"l_it_debutant_phrases_questions"
 					],
-					"sheet": "lesson_fr_it_l_it_debutant_articles_pluriels.json"
+					"sheet": "lesson_fr_it_l_it_debutant_articles_pluriels.json",
+					"difficulty": 14
 				}
 			]
 		},
@@ -81,7 +87,8 @@
 					"prerequisites": [
 						"l_it_debutant_articles_pluriels"
 					],
-					"sheet": "lesson_fr_it_l_it_present_reguliers.json"
+					"sheet": "lesson_fr_it_l_it_present_reguliers.json",
+					"difficulty": 31
 				},
 				{
 					"id": "l_it_verbes_irreguliers",
@@ -91,7 +98,8 @@
 					"prerequisites": [
 						"l_it_present_reguliers"
 					],
-					"sheet": "lesson_fr_it_l_it_verbes_irreguliers.json"
+					"sheet": "lesson_fr_it_l_it_verbes_irreguliers.json",
+					"difficulty": 32
 				},
 				{
 					"id": "l_it_adjectifs",
@@ -101,7 +109,8 @@
 					"prerequisites": [
 						"l_it_verbes_irreguliers"
 					],
-					"sheet": "lesson_fr_it_l_it_adjectifs.json"
+					"sheet": "lesson_fr_it_l_it_adjectifs.json",
+					"difficulty": 33
 				},
 				{
 					"id": "l_it_possessifs_demonstratifs",
@@ -111,7 +120,8 @@
 					"prerequisites": [
 						"l_it_adjectifs"
 					],
-					"sheet": "lesson_fr_it_l_it_possessifs_demonstratifs.json"
+					"sheet": "lesson_fr_it_l_it_possessifs_demonstratifs.json",
+					"difficulty": 34
 				},
 				{
 					"id": "l_it_prepositions",
@@ -121,7 +131,8 @@
 					"prerequisites": [
 						"l_it_possessifs_demonstratifs"
 					],
-					"sheet": "lesson_fr_it_l_it_prepositions.json"
+					"sheet": "lesson_fr_it_l_it_prepositions.json",
+					"difficulty": 35
 				},
 				{
 					"id": "l_it_passe_compose",
@@ -131,7 +142,8 @@
 					"prerequisites": [
 						"l_it_prepositions"
 					],
-					"sheet": "lesson_fr_it_l_it_passe_compose.json"
+					"sheet": "lesson_fr_it_l_it_passe_compose.json",
+					"difficulty": 36
 				}
 			]
 		},
@@ -148,7 +160,8 @@
 					"prerequisites": [
 						"l_it_passe_compose"
 					],
-					"sheet": "lesson_fr_it_l_it_pronoms_directs.json"
+					"sheet": "lesson_fr_it_l_it_pronoms_directs.json",
+					"difficulty": 36
 				},
 				{
 					"id": "l_it_pronoms_indirects",
@@ -158,7 +171,8 @@
 					"prerequisites": [
 						"l_it_pronoms_directs"
 					],
-					"sheet": "lesson_fr_it_l_it_pronoms_indirects.json"
+					"sheet": "lesson_fr_it_l_it_pronoms_indirects.json",
+					"difficulty": 37
 				},
 				{
 					"id": "l_it_pronoms_combines",
@@ -168,7 +182,8 @@
 					"prerequisites": [
 						"l_it_pronoms_indirects"
 					],
-					"sheet": "lesson_fr_it_l_it_pronoms_combines.json"
+					"sheet": "lesson_fr_it_l_it_pronoms_combines.json",
+					"difficulty": 38
 				},
 				{
 					"id": "l_it_verbes_reflechis",
@@ -178,7 +193,8 @@
 					"prerequisites": [
 						"l_it_pronoms_combines"
 					],
-					"sheet": "lesson_fr_it_l_it_verbes_reflechis.json"
+					"sheet": "lesson_fr_it_l_it_verbes_reflechis.json",
+					"difficulty": 39
 				},
 				{
 					"id": "l_it_ci_ne",
@@ -188,7 +204,8 @@
 					"prerequisites": [
 						"l_it_verbes_reflechis"
 					],
-					"sheet": "lesson_fr_it_l_it_ci_ne.json"
+					"sheet": "lesson_fr_it_l_it_ci_ne.json",
+					"difficulty": 40
 				},
 				{
 					"id": "l_it_pronoms_relatifs",
@@ -198,7 +215,8 @@
 					"prerequisites": [
 						"l_it_ci_ne"
 					],
-					"sheet": "lesson_fr_it_l_it_pronoms_relatifs.json"
+					"sheet": "lesson_fr_it_l_it_pronoms_relatifs.json",
+					"difficulty": 41
 				}
 			]
 		},
@@ -215,7 +233,8 @@
 					"prerequisites": [
 						"l_it_pronoms_relatifs"
 					],
-					"sheet": "lesson_fr_it_l_it_imparfait.json"
+					"sheet": "lesson_fr_it_l_it_imparfait.json",
+					"difficulty": 42
 				},
 				{
 					"id": "l_it_plus_que_parfait",
@@ -225,7 +244,8 @@
 					"prerequisites": [
 						"l_it_imparfait"
 					],
-					"sheet": "lesson_fr_it_l_it_plus_que_parfait.json"
+					"sheet": "lesson_fr_it_l_it_plus_que_parfait.json",
+					"difficulty": 43
 				},
 				{
 					"id": "l_it_futur_simple",
@@ -235,7 +255,8 @@
 					"prerequisites": [
 						"l_it_plus_que_parfait"
 					],
-					"sheet": "lesson_fr_it_l_it_futur_simple.json"
+					"sheet": "lesson_fr_it_l_it_futur_simple.json",
+					"difficulty": 44
 				},
 				{
 					"id": "l_it_futur_anterieur",
@@ -245,7 +266,8 @@
 					"prerequisites": [
 						"l_it_futur_simple"
 					],
-					"sheet": "lesson_fr_it_l_it_futur_anterieur.json"
+					"sheet": "lesson_fr_it_l_it_futur_anterieur.json",
+					"difficulty": 44
 				},
 				{
 					"id": "l_it_conditionnel_present",
@@ -255,7 +277,8 @@
 					"prerequisites": [
 						"l_it_futur_anterieur"
 					],
-					"sheet": "lesson_fr_it_l_it_conditionnel_present.json"
+					"sheet": "lesson_fr_it_l_it_conditionnel_present.json",
+					"difficulty": 45
 				},
 				{
 					"id": "l_it_conditionnel_passe",
@@ -265,7 +288,8 @@
 					"prerequisites": [
 						"l_it_conditionnel_present"
 					],
-					"sheet": "lesson_fr_it_l_it_conditionnel_passe.json"
+					"sheet": "lesson_fr_it_l_it_conditionnel_passe.json",
+					"difficulty": 46
 				}
 			]
 		},
@@ -282,7 +306,8 @@
 					"prerequisites": [
 						"l_it_conditionnel_passe"
 					],
-					"sheet": "lesson_fr_it_l_it_subjonctif_present.json"
+					"sheet": "lesson_fr_it_l_it_subjonctif_present.json",
+					"difficulty": 47
 				},
 				{
 					"id": "l_it_subjonctif_passe",
@@ -292,7 +317,8 @@
 					"prerequisites": [
 						"l_it_subjonctif_present"
 					],
-					"sheet": "lesson_fr_it_l_it_subjonctif_passe.json"
+					"sheet": "lesson_fr_it_l_it_subjonctif_passe.json",
+					"difficulty": 48
 				},
 				{
 					"id": "l_it_subjonctif_imparfait",
@@ -302,7 +328,8 @@
 					"prerequisites": [
 						"l_it_subjonctif_passe"
 					],
-					"sheet": "lesson_fr_it_l_it_subjonctif_imparfait.json"
+					"sheet": "lesson_fr_it_l_it_subjonctif_imparfait.json",
+					"difficulty": 49
 				},
 				{
 					"id": "l_it_imperatif",
@@ -312,7 +339,8 @@
 					"prerequisites": [
 						"l_it_subjonctif_imparfait"
 					],
-					"sheet": "lesson_fr_it_l_it_imperatif.json"
+					"sheet": "lesson_fr_it_l_it_imperatif.json",
+					"difficulty": 50
 				},
 				{
 					"id": "l_it_gerondif",
@@ -322,7 +350,8 @@
 					"prerequisites": [
 						"l_it_imperatif"
 					],
-					"sheet": "lesson_fr_it_l_it_gerondif.json"
+					"sheet": "lesson_fr_it_l_it_gerondif.json",
+					"difficulty": 51
 				},
 				{
 					"id": "l_it_voix_passive",
@@ -332,7 +361,8 @@
 					"prerequisites": [
 						"l_it_gerondif"
 					],
-					"sheet": "lesson_fr_it_l_it_voix_passive.json"
+					"sheet": "lesson_fr_it_l_it_voix_passive.json",
+					"difficulty": 52
 				}
 			]
 		},
@@ -349,7 +379,8 @@
 					"prerequisites": [
 						"l_it_voix_passive"
 					],
-					"sheet": "lesson_fr_it_l_it_comparatifs_superlatifs.json"
+					"sheet": "lesson_fr_it_l_it_comparatifs_superlatifs.json",
+					"difficulty": 53
 				},
 				{
 					"id": "l_it_adverbes",
@@ -359,7 +390,8 @@
 					"prerequisites": [
 						"l_it_comparatifs_superlatifs"
 					],
-					"sheet": "lesson_fr_it_l_it_adverbes.json"
+					"sheet": "lesson_fr_it_l_it_adverbes.json",
+					"difficulty": 54
 				},
 				{
 					"id": "l_it_negation",
@@ -369,7 +401,8 @@
 					"prerequisites": [
 						"l_it_adverbes"
 					],
-					"sheet": "lesson_fr_it_l_it_negation.json"
+					"sheet": "lesson_fr_it_l_it_negation.json",
+					"difficulty": 54
 				},
 				{
 					"id": "l_it_discours_indirect",
@@ -379,7 +412,8 @@
 					"prerequisites": [
 						"l_it_negation"
 					],
-					"sheet": "lesson_fr_it_l_it_discours_indirect.json"
+					"sheet": "lesson_fr_it_l_it_discours_indirect.json",
+					"difficulty": 55
 				},
 				{
 					"id": "l_it_periode_hypothetique",
@@ -389,7 +423,8 @@
 					"prerequisites": [
 						"l_it_discours_indirect"
 					],
-					"sheet": "lesson_fr_it_l_it_periode_hypothetique.json"
+					"sheet": "lesson_fr_it_l_it_periode_hypothetique.json",
+					"difficulty": 56
 				},
 				{
 					"id": "l_it_verbes_prepositions",
@@ -399,7 +434,8 @@
 					"prerequisites": [
 						"l_it_periode_hypothetique"
 					],
-					"sheet": "lesson_fr_it_l_it_verbes_prepositions.json"
+					"sheet": "lesson_fr_it_l_it_verbes_prepositions.json",
+					"difficulty": 57
 				}
 			]
 		},
@@ -416,7 +452,8 @@
 					"prerequisites": [
 						"l_it_verbes_prepositions"
 					],
-					"sheet": "lesson_fr_it_l_it_heure_date.json"
+					"sheet": "lesson_fr_it_l_it_heure_date.json",
+					"difficulty": 16
 				},
 				{
 					"id": "l_it_meteo",
@@ -426,7 +463,8 @@
 					"prerequisites": [
 						"l_it_heure_date"
 					],
-					"sheet": "lesson_fr_it_l_it_meteo.json"
+					"sheet": "lesson_fr_it_l_it_meteo.json",
+					"difficulty": 18
 				},
 				{
 					"id": "l_it_achats",
@@ -436,7 +474,8 @@
 					"prerequisites": [
 						"l_it_meteo"
 					],
-					"sheet": "lesson_fr_it_l_it_achats.json"
+					"sheet": "lesson_fr_it_l_it_achats.json",
+					"difficulty": 20
 				},
 				{
 					"id": "l_it_restaurant",
@@ -446,7 +485,8 @@
 					"prerequisites": [
 						"l_it_achats"
 					],
-					"sheet": "lesson_fr_it_l_it_restaurant.json"
+					"sheet": "lesson_fr_it_l_it_restaurant.json",
+					"difficulty": 22
 				},
 				{
 					"id": "l_it_transports",
@@ -456,7 +496,8 @@
 					"prerequisites": [
 						"l_it_restaurant"
 					],
-					"sheet": "lesson_fr_it_l_it_transports.json"
+					"sheet": "lesson_fr_it_l_it_transports.json",
+					"difficulty": 24
 				},
 				{
 					"id": "l_it_loisirs",
@@ -466,7 +507,8 @@
 					"prerequisites": [
 						"l_it_transports"
 					],
-					"sheet": "lesson_fr_it_l_it_loisirs.json"
+					"sheet": "lesson_fr_it_l_it_loisirs.json",
+					"difficulty": 26
 				}
 			]
 		},
@@ -483,7 +525,8 @@
 					"prerequisites": [
 						"l_it_loisirs"
 					],
-					"sheet": "lesson_fr_it_l_it_accent_tonique.json"
+					"sheet": "lesson_fr_it_l_it_accent_tonique.json",
+					"difficulty": 58
 				},
 				{
 					"id": "l_it_consonnes_sons",
@@ -493,7 +536,8 @@
 					"prerequisites": [
 						"l_it_accent_tonique"
 					],
-					"sheet": "lesson_fr_it_l_it_consonnes_sons.json"
+					"sheet": "lesson_fr_it_l_it_consonnes_sons.json",
+					"difficulty": 59
 				},
 				{
 					"id": "l_it_prononciation_avancee",
@@ -503,7 +547,8 @@
 					"prerequisites": [
 						"l_it_consonnes_sons"
 					],
-					"sheet": "lesson_fr_it_l_it_prononciation_avancee.json"
+					"sheet": "lesson_fr_it_l_it_prononciation_avancee.json",
+					"difficulty": 60
 				},
 				{
 					"id": "l_it_faux_amis",
@@ -513,7 +558,8 @@
 					"prerequisites": [
 						"l_it_prononciation_avancee"
 					],
-					"sheet": "lesson_fr_it_l_it_faux_amis.json"
+					"sheet": "lesson_fr_it_l_it_faux_amis.json",
+					"difficulty": 61
 				},
 				{
 					"id": "l_it_expressions_idiomatiques",
@@ -523,7 +569,8 @@
 					"prerequisites": [
 						"l_it_faux_amis"
 					],
-					"sheet": "lesson_fr_it_l_it_expressions_idiomatiques.json"
+					"sheet": "lesson_fr_it_l_it_expressions_idiomatiques.json",
+					"difficulty": 62
 				},
 				{
 					"id": "l_it_registres",
@@ -533,7 +580,8 @@
 					"prerequisites": [
 						"l_it_expressions_idiomatiques"
 					],
-					"sheet": "lesson_fr_it_l_it_registres.json"
+					"sheet": "lesson_fr_it_l_it_registres.json",
+					"difficulty": 62
 				},
 				{
 					"id": "l_it_culture_geographie",
@@ -543,7 +591,8 @@
 					"prerequisites": [
 						"l_it_registres"
 					],
-					"sheet": "lesson_fr_it_l_it_culture_geographie.json"
+					"sheet": "lesson_fr_it_l_it_culture_geographie.json",
+					"difficulty": 63
 				}
 			]
 		},
@@ -560,7 +609,8 @@
 					"prerequisites": [
 						"l_it_culture_geographie"
 					],
-					"sheet": "lesson_fr_it_l_it_pronoms_possessifs.json"
+					"sheet": "lesson_fr_it_l_it_pronoms_possessifs.json",
+					"difficulty": 64
 				},
 				{
 					"id": "l_it_pronoms_demonstratifs",
@@ -570,7 +620,8 @@
 					"prerequisites": [
 						"l_it_pronoms_possessifs"
 					],
-					"sheet": "lesson_fr_it_l_it_pronoms_demonstratifs.json"
+					"sheet": "lesson_fr_it_l_it_pronoms_demonstratifs.json",
+					"difficulty": 65
 				},
 				{
 					"id": "l_it_indefinis",
@@ -580,7 +631,8 @@
 					"prerequisites": [
 						"l_it_pronoms_demonstratifs"
 					],
-					"sheet": "lesson_fr_it_l_it_indefinis.json"
+					"sheet": "lesson_fr_it_l_it_indefinis.json",
+					"difficulty": 66
 				},
 				{
 					"id": "l_it_ordinaux_quantites",
@@ -590,7 +642,8 @@
 					"prerequisites": [
 						"l_it_indefinis"
 					],
-					"sheet": "lesson_fr_it_l_it_ordinaux_quantites.json"
+					"sheet": "lesson_fr_it_l_it_ordinaux_quantites.json",
+					"difficulty": 67
 				},
 				{
 					"id": "l_it_prepositions_avancees",
@@ -600,7 +653,8 @@
 					"prerequisites": [
 						"l_it_ordinaux_quantites"
 					],
-					"sheet": "lesson_fr_it_l_it_prepositions_avancees.json"
+					"sheet": "lesson_fr_it_l_it_prepositions_avancees.json",
+					"difficulty": 68
 				},
 				{
 					"id": "l_it_impersonnels_si",
@@ -610,7 +664,8 @@
 					"prerequisites": [
 						"l_it_prepositions_avancees"
 					],
-					"sheet": "lesson_fr_it_l_it_impersonnels_si.json"
+					"sheet": "lesson_fr_it_l_it_impersonnels_si.json",
+					"difficulty": 69
 				}
 			]
 		},
@@ -627,7 +682,8 @@
 					"prerequisites": [
 						"l_it_impersonnels_si"
 					],
-					"sheet": "lesson_fr_it_l_it_connecteurs.json"
+					"sheet": "lesson_fr_it_l_it_connecteurs.json",
+					"difficulty": 28
 				},
 				{
 					"id": "l_it_recit_passe",
@@ -637,7 +693,8 @@
 					"prerequisites": [
 						"l_it_connecteurs"
 					],
-					"sheet": "lesson_fr_it_l_it_recit_passe.json"
+					"sheet": "lesson_fr_it_l_it_recit_passe.json",
+					"difficulty": 30
 				},
 				{
 					"id": "l_it_sante_corps",
@@ -647,7 +704,8 @@
 					"prerequisites": [
 						"l_it_recit_passe"
 					],
-					"sheet": "lesson_fr_it_l_it_sante_corps.json"
+					"sheet": "lesson_fr_it_l_it_sante_corps.json",
+					"difficulty": 32
 				},
 				{
 					"id": "l_it_maison_logement",
@@ -657,7 +715,8 @@
 					"prerequisites": [
 						"l_it_sante_corps"
 					],
-					"sheet": "lesson_fr_it_l_it_maison_logement.json"
+					"sheet": "lesson_fr_it_l_it_maison_logement.json",
+					"difficulty": 34
 				},
 				{
 					"id": "l_it_travail_etudes",
@@ -667,7 +726,8 @@
 					"prerequisites": [
 						"l_it_maison_logement"
 					],
-					"sheet": "lesson_fr_it_l_it_travail_etudes.json"
+					"sheet": "lesson_fr_it_l_it_travail_etudes.json",
+					"difficulty": 36
 				},
 				{
 					"id": "l_it_cuisine_recettes",
@@ -677,7 +737,8 @@
 					"prerequisites": [
 						"l_it_travail_etudes"
 					],
-					"sheet": "lesson_fr_it_l_it_cuisine_recettes.json"
+					"sheet": "lesson_fr_it_l_it_cuisine_recettes.json",
+					"difficulty": 38
 				}
 			]
 		},
@@ -694,7 +755,8 @@
 					"prerequisites": [
 						"l_it_impersonnels_si"
 					],
-					"sheet": "lesson_fr_it_l_it_pronoms_toniques.json"
+					"sheet": "lesson_fr_it_l_it_pronoms_toniques.json",
+					"difficulty": 70
 				},
 				{
 					"id": "l_it_passe_remoto",
@@ -704,7 +766,8 @@
 					"prerequisites": [
 						"l_it_pronoms_toniques"
 					],
-					"sheet": "lesson_fr_it_l_it_passe_remoto.json"
+					"sheet": "lesson_fr_it_l_it_passe_remoto.json",
+					"difficulty": 71
 				},
 				{
 					"id": "l_it_infinitif_gerondif_composes",
@@ -714,7 +777,8 @@
 					"prerequisites": [
 						"l_it_passe_remoto"
 					],
-					"sheet": "lesson_fr_it_l_it_infinitif_gerondif_composes.json"
+					"sheet": "lesson_fr_it_l_it_infinitif_gerondif_composes.json",
+					"difficulty": 72
 				},
 				{
 					"id": "l_it_superlatifs_irreguliers",
@@ -724,7 +788,8 @@
 					"prerequisites": [
 						"l_it_infinitif_gerondif_composes"
 					],
-					"sheet": "lesson_fr_it_l_it_superlatifs_irreguliers.json"
+					"sheet": "lesson_fr_it_l_it_superlatifs_irreguliers.json",
+					"difficulty": 72
 				},
 				{
 					"id": "l_it_verbes_indirects",
@@ -734,7 +799,8 @@
 					"prerequisites": [
 						"l_it_superlatifs_irreguliers"
 					],
-					"sheet": "lesson_fr_it_l_it_verbes_indirects.json"
+					"sheet": "lesson_fr_it_l_it_verbes_indirects.json",
+					"difficulty": 73
 				},
 				{
 					"id": "l_it_pronoms_imperatif_infinitif",
@@ -744,7 +810,8 @@
 					"prerequisites": [
 						"l_it_verbes_indirects"
 					],
-					"sheet": "lesson_fr_it_l_it_pronoms_imperatif_infinitif.json"
+					"sheet": "lesson_fr_it_l_it_pronoms_imperatif_infinitif.json",
+					"difficulty": 74
 				}
 			]
 		},
@@ -761,7 +828,8 @@
 					"prerequisites": [
 						"l_it_pronoms_imperatif_infinitif"
 					],
-					"sheet": "lesson_fr_it_l_it_vetements_couleurs.json"
+					"sheet": "lesson_fr_it_l_it_vetements_couleurs.json",
+					"difficulty": 40
 				},
 				{
 					"id": "l_it_animaux",
@@ -771,7 +839,8 @@
 					"prerequisites": [
 						"l_it_vetements_couleurs"
 					],
-					"sheet": "lesson_fr_it_l_it_animaux.json"
+					"sheet": "lesson_fr_it_l_it_animaux.json",
+					"difficulty": 42
 				},
 				{
 					"id": "l_it_ville_tourisme",
@@ -781,7 +850,8 @@
 					"prerequisites": [
 						"l_it_animaux"
 					],
-					"sheet": "lesson_fr_it_l_it_ville_tourisme.json"
+					"sheet": "lesson_fr_it_l_it_ville_tourisme.json",
+					"difficulty": 44
 				},
 				{
 					"id": "l_it_hotel_voyage",
@@ -791,7 +861,8 @@
 					"prerequisites": [
 						"l_it_ville_tourisme"
 					],
-					"sheet": "lesson_fr_it_l_it_hotel_voyage.json"
+					"sheet": "lesson_fr_it_l_it_hotel_voyage.json",
+					"difficulty": 46
 				},
 				{
 					"id": "l_it_emotions_caractere",
@@ -801,7 +872,8 @@
 					"prerequisites": [
 						"l_it_hotel_voyage"
 					],
-					"sheet": "lesson_fr_it_l_it_emotions_caractere.json"
+					"sheet": "lesson_fr_it_l_it_emotions_caractere.json",
+					"difficulty": 48
 				},
 				{
 					"id": "l_it_medias_environnement",
@@ -811,7 +883,8 @@
 					"prerequisites": [
 						"l_it_emotions_caractere"
 					],
-					"sheet": "lesson_fr_it_l_it_medias_environnement.json"
+					"sheet": "lesson_fr_it_l_it_medias_environnement.json",
+					"difficulty": 50
 				}
 			]
 		},
@@ -828,7 +901,8 @@
 					"prerequisites": [
 						"l_it_medias_environnement"
 					],
-					"sheet": "lesson_fr_it_l_it_etudes_formalites.json"
+					"sheet": "lesson_fr_it_l_it_etudes_formalites.json",
+					"difficulty": 75
 				},
 				{
 					"id": "l_it_regions_italiennes",
@@ -838,7 +912,8 @@
 					"prerequisites": [
 						"l_it_etudes_formalites"
 					],
-					"sheet": "lesson_fr_it_l_it_regions_italiennes.json"
+					"sheet": "lesson_fr_it_l_it_regions_italiennes.json",
+					"difficulty": 76
 				},
 				{
 					"id": "l_it_cuisine_traditions",
@@ -848,7 +923,8 @@
 					"prerequisites": [
 						"l_it_regions_italiennes"
 					],
-					"sheet": "lesson_fr_it_l_it_cuisine_traditions.json"
+					"sheet": "lesson_fr_it_l_it_cuisine_traditions.json",
+					"difficulty": 77
 				},
 				{
 					"id": "l_it_art_musique_cinema",
@@ -858,7 +934,8 @@
 					"prerequisites": [
 						"l_it_cuisine_traditions"
 					],
-					"sheet": "lesson_fr_it_l_it_art_musique_cinema.json"
+					"sheet": "lesson_fr_it_l_it_art_musique_cinema.json",
+					"difficulty": 78
 				},
 				{
 					"id": "l_it_fetes_calendrier",
@@ -868,7 +945,8 @@
 					"prerequisites": [
 						"l_it_art_musique_cinema"
 					],
-					"sheet": "lesson_fr_it_l_it_fetes_calendrier.json"
+					"sheet": "lesson_fr_it_l_it_fetes_calendrier.json",
+					"difficulty": 79
 				},
 				{
 					"id": "l_it_italie_contemporaine",
@@ -878,7 +956,8 @@
 					"prerequisites": [
 						"l_it_fetes_calendrier"
 					],
-					"sheet": "lesson_fr_it_l_it_italie_contemporaine.json"
+					"sheet": "lesson_fr_it_l_it_italie_contemporaine.json",
+					"difficulty": 80
 				}
 			]
 		},
@@ -895,7 +974,8 @@
 					"prerequisites": [
 						"l_it_italie_contemporaine"
 					],
-					"sheet": "lesson_fr_it_l_it_revision_bases.json"
+					"sheet": "lesson_fr_it_l_it_revision_bases.json",
+					"difficulty": 80
 				},
 				{
 					"id": "l_it_revision_temps_modes",
@@ -905,7 +985,8 @@
 					"prerequisites": [
 						"l_it_revision_bases"
 					],
-					"sheet": "lesson_fr_it_l_it_revision_temps_modes.json"
+					"sheet": "lesson_fr_it_l_it_revision_temps_modes.json",
+					"difficulty": 81
 				},
 				{
 					"id": "l_it_revision_grammaire",
@@ -915,7 +996,8 @@
 					"prerequisites": [
 						"l_it_revision_temps_modes"
 					],
-					"sheet": "lesson_fr_it_l_it_revision_grammaire.json"
+					"sheet": "lesson_fr_it_l_it_revision_grammaire.json",
+					"difficulty": 82
 				},
 				{
 					"id": "l_it_revision_quotidien_culture",
@@ -925,7 +1007,8 @@
 					"prerequisites": [
 						"l_it_revision_grammaire"
 					],
-					"sheet": "lesson_fr_it_l_it_revision_quotidien_culture.json"
+					"sheet": "lesson_fr_it_l_it_revision_quotidien_culture.json",
+					"difficulty": 83
 				},
 				{
 					"id": "l_it_revision_vie_pratique",
@@ -935,7 +1018,8 @@
 					"prerequisites": [
 						"l_it_revision_quotidien_culture"
 					],
-					"sheet": "lesson_fr_it_l_it_revision_vie_pratique.json"
+					"sheet": "lesson_fr_it_l_it_revision_vie_pratique.json",
+					"difficulty": 84
 				},
 				{
 					"id": "l_it_revision_avance",
@@ -945,7 +1029,8 @@
 					"prerequisites": [
 						"l_it_revision_vie_pratique"
 					],
-					"sheet": "lesson_fr_it_l_it_revision_avance.json"
+					"sheet": "lesson_fr_it_l_it_revision_avance.json",
+					"difficulty": 85
 				}
 			]
 		}
