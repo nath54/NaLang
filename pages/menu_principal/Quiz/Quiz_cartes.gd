@@ -34,16 +34,20 @@ func init_quiz_turn() -> bool:
 func next_stage_quiz() -> void:
 	#
 	if current_quiz_state == 0:
-		if init_quiz_turn():
-			init_quiz_display();
+		if not init_quiz_turn():
+			return;
+		init_quiz_display();
 	elif current_quiz_state == 1:
 		current_quiz_state = 2;
 	elif current_quiz_state == 2:
 		current_quiz_state = 3;
 	elif current_quiz_state == 3:
-		if init_quiz_turn():
-			init_quiz_display();
+		if not init_quiz_turn():
+			return;
+		init_quiz_display();
 	#
+	if not is_inside_tree():
+		return;
 	update_display();
 
 #
@@ -105,6 +109,8 @@ func _update_difficulty_label() -> void:
 
 
 func _focus_active_control() -> void:
+	if not is_inside_tree():
+		return;
 	if current_quiz_state == 0:
 		%Bt_start_quiz.grab_focus();
 	elif current_quiz_state == 1:
