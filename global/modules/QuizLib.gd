@@ -265,6 +265,25 @@ static func record_current_quiz_answer(score_value: float, quiz_type: String) ->
 	var elapsed_ms: int = 0;
 	if Global.current_quiz_question_start_ms > 0:
 		elapsed_ms = Time.get_ticks_msec() - Global.current_quiz_question_start_ms;
+	if not Global.quiz_prior_knowledge.has(Global.current_quiz_element):
+		Global.quiz_prior_knowledge[Global.current_quiz_element] = {
+			"sheet": str(ref.get("sheet", "")),
+			"element": str(ref.get("element", "")),
+			"src": pair[0],
+			"dst": pair[1],
+			"score": Tracking.get_score(
+				str(ref.get("sheet", "")),
+				str(ref.get("element", "")),
+				pair[0],
+				pair[1]
+			),
+			"tries": Tracking.get_tries(
+				str(ref.get("sheet", "")),
+				str(ref.get("element", "")),
+				pair[0],
+				pair[1]
+			),
+		};
 	Tracking.record_answer(
 		ref["sheet"],
 		ref["element"],
@@ -418,3 +437,4 @@ static func init_quiz_variables() -> void:
 	Global.quiz_nb_answers = 0;
 	Global.quiz_score = 0;
 	Global.current_quiz_done_elements = {};
+	Global.quiz_prior_knowledge = {};

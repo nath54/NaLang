@@ -483,8 +483,9 @@ func _test_level_assessment() -> void:
 		"de",
 		"quiz"
 	)
-	_approx(nudged, 66.8, "normal quiz nudges continuous score")
+	_check(nudged < 71.0 and nudged > 70.0, "normal quiz nudges continuous score gently")
 	_check(not is_equal_approx(nudged, roundf(nudged)), "user score is not only integer")
+	_check(absf(nudged - 71.0) <= 1.5, "normal quiz score delta is capped")
 	# Word grants: only unknown score words at or below level, never unknown difficulty.
 	var sheet_id: String = "__test_assessment_grants"
 	var path: String = _tmp_sheet(sheet_id, {

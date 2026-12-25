@@ -54,6 +54,7 @@ var quiz_is_level_assessment: bool = false;
 var quiz_assessment_questions: Array[Dictionary] = [];
 var quiz_assessment_directions: Dictionary = {};
 var quiz_level_assessment_seed: int = 0;
+var quiz_prior_knowledge: Dictionary = {}; # element_key -> prior directional score/tries
 
 # Exercice de cours en cours (écran ExerciceSession)
 var exercise_lesson_id: String = "";

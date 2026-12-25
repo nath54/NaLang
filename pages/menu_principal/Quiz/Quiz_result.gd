@@ -58,7 +58,8 @@ func _ready() -> void:
 			Global.quiz_all_elements,
 			Global.current_lang_src,
 			Global.current_lang_dst,
-			source_name
+			source_name,
+			Global.quiz_prior_knowledge
 		);
 	_log_level_progress(score_before);
 	_configure_review_button();

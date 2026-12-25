@@ -17,11 +17,15 @@ const ASSESSMENT_QUESTION_COUNT: int = 200
 const ASSESSMENT_MIN_QUESTIONS: int = 20
 const LOGISTIC_WIDTH: float = 10.0
 const QUIZ_LEVEL_SIGMA: float = 12.0
-const QUIZ_SCORE_UPDATE_ALPHA: float = 0.2
+const QUIZ_SCORE_BASE_QUESTION_WEIGHT: float = 0.5
+const QUIZ_SCORE_PRIOR_STRENGTH_MIN: float = 30.0
+const QUIZ_SCORE_PRIOR_STRENGTH_MAX: float = 120.0
+const QUIZ_SCORE_MAX_DELTA: float = 1.5
 const UNKNOWN_LEVEL: int = -1
 
 static var last_result: Dictionary = {};
 static var _session_backup: Dictionary = {};
+static var _vocab_size_cache: Dictionary = {};
 
 # ---------------------------------------------------------------------------
 # User level profile
@@ -294,6 +298,7 @@ static func finish_assessment_session() -> void:
 	Global.quiz_nb_answers = 0;
 	Global.quiz_score = 0.0;
 	Global.current_quiz_done_elements = {};
+	Global.quiz_prior_knowledge = {};
 	Global.current_quiz_availables_elements.clear();
 	Global.current_quiz_question_sens = Global.QUIZ_SENS_SRC_DST;
 	Global.current_quiz_question_start_ms = 0;
@@ -629,6 +634,37 @@ static func log_level_snapshot(
 	return record;
 
 
+static func _annotated_vocabulary_size(src: String, dst: String) -> int:
+	var cache_key: String = _pair_key(src, dst);
+	if _vocab_size_cache.has(cache_key):
+		return int(_vocab_size_cache[cache_key]);
+	var count: int = 0;
+	var available: Array[String] = FicheLib.get_fiches_availables_for_theses_langs();
+	for raw_path in available:
+		var path: String = str(raw_path);
+		if DiscussionLib.is_discussion_path(path):
+			continue;
+		if not FicheLib.charge_fiche(path):
+			continue;
+		var elements: Dictionary = FicheLib.get_fiche_elements(path);
+		for raw_id in elements.keys():
+			var raw_element: Variant = elements[raw_id];
+			if typeof(raw_element) != TYPE_DICTIONARY:
+				continue;
+			var element: Dictionary = raw_element;
+			if get_element_difficulty(element) < 0:
+				continue;
+			var src_words: Variant = element.get(src, []);
+			var dst_words: Variant = element.get(dst, []);
+			if typeof(src_words) != TYPE_ARRAY or typeof(dst_words) != TYPE_ARRAY:
+				continue;
+			if (src_words as Array).is_empty() or (dst_words as Array).is_empty():
+				continue;
+			count += 1;
+	_vocab_size_cache[cache_key] = count;
+	return count;
+
+
 static func _estimate_quiz_theta(
 	answer_scores: Dictionary,
 	elements_by_key: Dictionary
@@ -658,19 +694,61 @@ static func update_user_score_from_quiz(
 	elements_by_key: Dictionary,
 	src: String,
 	dst: String,
-	_source: String = "quiz"
+	_source: String = "quiz",
+	prior_knowledge: Dictionary = {}
 ) -> float:
-	var estimate: float = _estimate_quiz_theta(answer_scores, elements_by_key);
-	if estimate < 0.0:
+	var entries: Array[Dictionary] = [];
+	var effective_questions: float = 0.0;
+	var prior_map: Dictionary = (
+		prior_knowledge if not prior_knowledge.is_empty()
+		else Global.quiz_prior_knowledge
+	);
+	for raw_key in answer_scores.keys():
+		var key: String = str(raw_key);
+		if not elements_by_key.has(key):
+			continue;
+		var raw_element: Variant = elements_by_key[key];
+		if typeof(raw_element) != TYPE_DICTIONARY:
+			continue;
+		var difficulty: int = get_element_difficulty(raw_element as Dictionary);
+		if difficulty < 0:
+			continue;
+		var score: float = clampf(float(answer_scores[raw_key]), 0.0, 1.0);
+		entries.append({"difficulty": difficulty, "score": score});
+		var question_weight: float = QUIZ_SCORE_BASE_QUESTION_WEIGHT;
+		if prior_map.has(key) and typeof(prior_map[key]) == TYPE_DICTIONARY:
+			var prior: Dictionary = prior_map[key];
+			var sheet_id: String = str(prior.get("sheet", ""));
+			var element_id: String = str(prior.get("element", ""));
+			var pair_src: String = str(prior.get("src", src));
+			var pair_dst: String = str(prior.get("dst", dst));
+			if not sheet_id.is_empty() and not element_id.is_empty():
+				var prior_score: float = float(prior.get("score", 0.0));
+				var current_score: float = Tracking.get_score(
+					sheet_id,
+					element_id,
+					pair_src,
+					pair_dst
+				);
+				question_weight += absf(current_score - prior_score);
+		effective_questions += question_weight;
+	if entries.is_empty():
 		return get_user_score(src, dst);
+	var estimate: float = estimate_theta(entries);
 	var previous: float = get_user_score(src, dst);
-	var next_score: float = estimate;
-	if previous >= 0.0:
-		next_score = clampf(
-			previous + QUIZ_SCORE_UPDATE_ALPHA * (estimate - previous),
-			0.0,
-			100.0
-		);
+	if previous < 0.0:
+		set_user_score(src, dst, estimate);
+		return estimate;
+	var vocab_size: int = _annotated_vocabulary_size(src, dst);
+	var prior_strength: float = clampf(
+		sqrt(float(maxi(vocab_size, 1))) * 2.0,
+		QUIZ_SCORE_PRIOR_STRENGTH_MIN,
+		QUIZ_SCORE_PRIOR_STRENGTH_MAX
+	);
+	var alpha: float = effective_questions / (effective_questions + prior_strength);
+	var delta: float = alpha * (estimate - previous);
+	delta = clampf(delta, -QUIZ_SCORE_MAX_DELTA, QUIZ_SCORE_MAX_DELTA);
+	var next_score: float = clampf(previous + delta, 0.0, 100.0);
 	set_user_score(src, dst, next_score);
 	return next_score;
 

@@ -564,11 +564,17 @@ long terme.
   `user://assessment/level_history.jsonl` (champs `score` continu, `level`
   arrondi, `previous_score`, `delta`).
 - À la fin d'un quiz normal ou d'une validation de leçon, le score est estimé
-  à partir des réponses de ce quiz (modèle logistique), puis le score courant
-  est rapproché de cette estimation avec un pas `alpha = 0,2`
-  (`score += 0,2 * (estimation - score)`). Si le score était inconnu, il est
-  initialisé à l'estimation. Une évaluation de niveau remplace directement le
-  score par son estimation complète (`alpha = 1`).
+  à partir des réponses de ce quiz (modèle logistique), puis rapproché du score
+  courant avec un pas réduit qui tient compte :
+  - du nombre approximatif de mots annotés disponibles pour la paire (servant
+    de force de prior, bornée entre 30 et 120) ;
+  - de la variation de connaissance des mots vus pendant le quiz : le poids
+    d'une question augmente avec `abs(score_après - score_avant)` pour ce mot,
+    de sorte que réviser des mots déjà maîtrisés déplace moins le score que
+    découvrir/perdre des mots.
+  Le delta d'un quiz normal est plafonné à ±1,5 point. Si le score était
+  inconnu, il est initialisé à l'estimation. Une évaluation de niveau
+  remplace directement le score par son estimation complète (`alpha = 1`).
 
 ### 11.2 Session d'évaluation
 
