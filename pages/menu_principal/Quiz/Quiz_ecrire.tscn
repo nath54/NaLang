@@ -55,17 +55,18 @@ layout_mode = 2
 [node name="Bt_Stop_Quiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=1911013117]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 40)
-focus_mode = 2
 layout_mode = 2
 text = "Stop"
 
 [node name="Titre" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1765775492]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(10, 10)
 layout_mode = 2
 theme_override_font_sizes/font_size = 25
 text = "Quiz"
 horizontal_alignment = 1
 vertical_alignment = 1
+autowrap_mode = 3
 
 [node name="HSeparator" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=10119824]
 custom_minimum_size = Vector2(500, 0)
@@ -80,7 +81,7 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 16
 horizontal_alignment = 1
 vertical_alignment = 1
-autowrap_mode = 2
+autowrap_mode = 3
 
 [node name="DifficultyLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=2100000201]
 unique_name_in_owner = true
@@ -88,10 +89,9 @@ visible = false
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 14
-text = ""
 horizontal_alignment = 1
 vertical_alignment = 1
-autowrap_mode = 2
+autowrap_mode = 3
 
 [node name="Quiz_State_0" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=462176238]
 unique_name_in_owner = true
@@ -103,7 +103,7 @@ custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 text = "Press to start the quiz"
 horizontal_alignment = 1
-autowrap_mode = 2
+autowrap_mode = 3
 
 [node name="CenterContainer" type="CenterContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_0" unique_id=609014624]
 layout_mode = 2
@@ -111,7 +111,6 @@ layout_mode = 2
 [node name="Bt_Start_quiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_0/CenterContainer" unique_id=1505144862]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(200, 40)
-focus_mode = 2
 layout_mode = 2
 text = "Start"
 
@@ -126,11 +125,10 @@ unique_name_in_owner = true
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 text = "Translate into __: _____"
-autowrap_mode = 2
+autowrap_mode = 3
 
 [node name="LineEdit" type="LineEdit" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_1" unique_id=961399977]
 unique_name_in_owner = true
-focus_mode = 2
 layout_mode = 2
 placeholder_text = "Your answer here"
 
@@ -140,7 +138,6 @@ layout_mode = 2
 [node name="Bt_Validate" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_1/CenterContainer" unique_id=1347609315]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 40)
-focus_mode = 2
 layout_mode = 2
 text = "validate"
 
@@ -155,14 +152,14 @@ unique_name_in_owner = true
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 text = "The translation of __ (__) into (__) is: __"
-autowrap_mode = 2
+autowrap_mode = 3
 
 [node name="Label_Votre_Reponse" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2" unique_id=384414365]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 text = "Your answer was:"
-autowrap_mode = 2
+autowrap_mode = 3
 
 [node name="Label_Score" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2" unique_id=1138340323]
 unique_name_in_owner = true
@@ -171,7 +168,7 @@ layout_mode = 2
 text = "Score: 0"
 horizontal_alignment = 1
 vertical_alignment = 1
-autowrap_mode = 2
+autowrap_mode = 3
 
 [node name="Label_Confusion" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2" unique_id=1830000202]
 unique_name_in_owner = true
@@ -181,7 +178,7 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 16
 horizontal_alignment = 1
 vertical_alignment = 1
-autowrap_mode = 2
+autowrap_mode = 3
 
 [node name="CenterContainer" type="CenterContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2" unique_id=948402876]
 layout_mode = 2
@@ -189,7 +186,6 @@ layout_mode = 2
 [node name="Bt_Next_Question" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2/CenterContainer" unique_id=1792179949]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(200, 40)
-focus_mode = 2
 layout_mode = 2
 text = "next question"
 

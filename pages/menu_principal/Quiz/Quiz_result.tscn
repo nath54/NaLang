@@ -60,55 +60,60 @@ layout_mode = 2
 
 [node name="Label_Score" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1443663748]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(10, 10)
 layout_mode = 2
 text = "Score: 0 / 0"
 horizontal_alignment = 1
+autowrap_mode = 3
 
 [node name="Label_Commentaire" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=443028965]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(10, 10)
 layout_mode = 2
 text = "Good, but could be better"
 horizontal_alignment = 1
+autowrap_mode = 3
 
 [node name="LevelChangeLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=2100000102]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(10, 10)
 layout_mode = 2
 theme_override_font_sizes/font_size = 16
-text = ""
 horizontal_alignment = 1
 vertical_alignment = 1
-autowrap_mode = 2
+autowrap_mode = 3
 
 [node name="LessonSuggestionLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=2100000701]
 unique_name_in_owner = true
 visible = false
+custom_minimum_size = Vector2(10, 10)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.95, 0.64, 0.16, 1)
 theme_override_font_sizes/font_size = 15
-text = ""
 horizontal_alignment = 1
 vertical_alignment = 1
-autowrap_mode = 2
+autowrap_mode = 3
 
 [node name="AssessmentResultLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=2100000101]
 unique_name_in_owner = true
 visible = false
+custom_minimum_size = Vector2(10, 10)
 layout_mode = 2
 theme_override_font_sizes/font_size = 18
-text = ""
 horizontal_alignment = 1
 vertical_alignment = 1
-autowrap_mode = 2
+autowrap_mode = 3
 
 [node name="HintLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1237827129]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(10, 10)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
 theme_override_font_sizes/font_size = 14
 text = "Practice again to improve your mastery; perfect answers earn a bonus in course exercises."
 horizontal_alignment = 1
 vertical_alignment = 1
-autowrap_mode = 2
+autowrap_mode = 3
 
 [node name="HSeparator4" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1508456337]
 custom_minimum_size = Vector2(500, 0)
@@ -124,7 +129,6 @@ alignment = 1
 unique_name_in_owner = true
 visible = false
 custom_minimum_size = Vector2(160, 40)
-focus_mode = 2
 layout_mode = 2
 text = "Review sheet"
 
@@ -132,21 +136,18 @@ text = "Review sheet"
 unique_name_in_owner = true
 visible = false
 custom_minimum_size = Vector2(180, 40)
-focus_mode = 2
 layout_mode = 2
 text = "Go to lesson"
 
 [node name="Bt_redo_Quiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=1652668720]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(150, 40)
-focus_mode = 2
 layout_mode = 2
 text = "Restart"
 
 [node name="Bt_quit_Quiz" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer" unique_id=1916494435]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(150, 40)
-focus_mode = 2
 layout_mode = 2
 text = "Stop"
 
@@ -154,7 +155,7 @@ text = "Stop"
 custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
-[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_quit_Quiz" to="." method="_on_bt_quit_quiz_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_review_sheet" to="." method="_on_bt_review_sheet_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_lesson_suggestion" to="." method="_on_bt_lesson_suggestion_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_redo_Quiz" to="." method="_on_bt_redo_quiz_pressed"]
-[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_review_sheet" to="." method="_on_bt_review_sheet_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_quit_Quiz" to="." method="_on_bt_quit_quiz_pressed"]

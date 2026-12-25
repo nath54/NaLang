@@ -1,17 +1,17 @@
-[gd_scene load_steps=4 format=3 uid="uid://b715gmc66yneh"]
+[gd_scene format=3 uid="uid://b715gmc66yneh"]
 
-[ext_resource type="Script" path="res://pages/menu_principal/NotionsImportantes/ButtonFile.gd" id="1_eamq6"]
+[ext_resource type="Script" uid="uid://ceo7r2n45yf2v" path="res://pages/menu_principal/NotionsImportantes/ButtonFile.gd" id="1_eamq6"]
 [ext_resource type="Texture2D" uid="uid://dx48tqjur6wfy" path="res://res/icons/file.svg" id="1_xgvpn"]
 [ext_resource type="PackedScene" path="res://res/KnowledgeDot.tscn" id="2_dot"]
 
-[node name="ButtonFile" type="Button"]
+[node name="ButtonFile" type="Button" unique_id=1559409040]
 self_modulate = Color(0.541176, 0.670588, 1, 1)
-custom_minimum_size = Vector2(300, 60)
+custom_minimum_size = Vector2(300, 70)
 size_flags_horizontal = 3
 mouse_filter = 1
 script = ExtResource("1_eamq6")
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1376478137]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -23,12 +23,19 @@ theme_override_constants/margin_top = 5
 theme_override_constants/margin_right = 5
 theme_override_constants/margin_bottom = 5
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1972926409]
 custom_minimum_size = Vector2(150, 40)
 layout_mode = 2
 theme_override_constants/separation = 5
 
-[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=263566030]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer/MarginContainer" unique_id=860085210]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(40, 40)
 layout_mode = 2
@@ -36,21 +43,21 @@ texture = ExtResource("1_xgvpn")
 expand_mode = 3
 stretch_mode = 5
 
-[node name="KnowledgeDot" parent="MarginContainer/HBoxContainer" instance=ExtResource("2_dot")]
+[node name="KnowledgeDot" parent="MarginContainer/HBoxContainer" unique_id=698119863 instance=ExtResource("2_dot")]
 unique_name_in_owner = true
 
-[node name="TextVBox" type="VBoxContainer" parent="MarginContainer/HBoxContainer"]
+[node name="TextVBox" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=1938906923]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 0
 
-[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/TextVBox"]
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/TextVBox" unique_id=535555185]
 unique_name_in_owner = true
 layout_mode = 2
 text = "File"
 vertical_alignment = 1
 
-[node name="DifficultyLabel" type="Label" parent="MarginContainer/HBoxContainer/TextVBox"]
+[node name="DifficultyLabel" type="Label" parent="MarginContainer/HBoxContainer/TextVBox" unique_id=278128080]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
@@ -58,7 +65,7 @@ theme_override_colors/font_color = Color(0.95, 0.64, 0.16, 1)
 theme_override_font_sizes/font_size = 12
 autowrap_mode = 2
 
-[node name="StatusLabel" type="Label" parent="MarginContainer/HBoxContainer/TextVBox"]
+[node name="StatusLabel" type="Label" parent="MarginContainer/HBoxContainer/TextVBox" unique_id=1801499510]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
