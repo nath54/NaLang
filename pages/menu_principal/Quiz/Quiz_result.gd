@@ -47,10 +47,8 @@ func _ready() -> void:
 		%Bt_redo_Quiz.text = tr("Retake assessment");
 	elif Global.lesson_validation_active:
 		_title_label.text = tr("Lesson sheet validation");
-		%HintLabel.text = tr(
-			"Validated words now count in your mastered vocabulary statistics."
-		);
-		%Bt_quit_Quiz.text = tr("Back to course");
+		_update_lesson_validation_hint();
+		%Bt_quit_Quiz.text = tr("Back to lesson");
 		%Bt_redo_Quiz.text = tr("Restart validation");
 	else:
 		%HintLabel.text = tr(
@@ -68,10 +66,77 @@ func _ready() -> void:
 	_log_level_progress(score_before);
 	_refresh_lesson_suggestion();
 	_configure_review_button();
-	if %Bt_redo_Quiz.disabled and _lesson_suggestion_button.visible:
+	if Global.lesson_validation_active:
+		%Bt_quit_Quiz.grab_focus();
+	elif %Bt_redo_Quiz.visible:
+		%Bt_redo_Quiz.grab_focus();
+	elif _lesson_suggestion_button.visible:
 		_lesson_suggestion_button.grab_focus();
 	else:
-		%Bt_redo_Quiz.grab_focus();
+		%Bt_quit_Quiz.grab_focus();
+
+
+func _update_lesson_validation_hint() -> void:
+	var src: String = Global.current_lang_src;
+	var dst: String = Global.current_lang_dst;
+	var curriculum: Dictionary = Lib.load_curriculum(src, dst);
+	var lesson: Dictionary = Lib.find_lesson(curriculum, Global.lesson_validation_lesson_id);
+	if lesson.is_empty():
+		%HintLabel.text = tr(
+			"Validated words now count in your mastered vocabulary statistics."
+		);
+		return;
+	var mastery: Dictionary = Lib.get_curriculum_lesson_mastery(lesson, src, dst);
+	if (
+		bool(mastery.get("assessment_granted", false))
+		or Lib.is_mastered(
+			float(mastery.get("score", 0.0)),
+			bool(mastery.get("has_data", false))
+		)
+	):
+		%HintLabel.text = tr(
+			"Validated words now count in your mastered vocabulary statistics."
+		);
+		return;
+	var exercise_mastery: Variant = mastery.get("exercise_mastery", {});
+	if typeof(exercise_mastery) != TYPE_DICTIONARY:
+		exercise_mastery = Lib.get_lesson_exercise_mastery(lesson, src, dst);
+	var sheet_mastery: Variant = mastery.get("sheet_mastery", {});
+	if typeof(sheet_mastery) != TYPE_DICTIONARY:
+		sheet_mastery = {};
+	var need_exercises: bool = (
+		bool(mastery.get("has_exercises", false))
+		and not Lib.is_mastered(
+			float((exercise_mastery as Dictionary).get("score", 0.0)),
+			bool((exercise_mastery as Dictionary).get("has_data", false))
+		)
+	);
+	var need_quiz: bool = (
+		bool(mastery.get("has_sheet", false))
+		and not Lib.is_mastered(
+			float((sheet_mastery as Dictionary).get("score", 0.0)),
+			bool((sheet_mastery as Dictionary).get("has_data", false))
+		)
+	);
+	if need_exercises and not need_quiz:
+		%HintLabel.text = tr(
+			"Validated words now count in your mastered vocabulary statistics. "
+			+ "Complete the lesson exercises to master this lesson."
+		);
+	elif need_quiz and not need_exercises:
+		%HintLabel.text = tr(
+			"Validated words now count in your mastered vocabulary statistics. "
+			+ "Improve the lesson quiz score to master this lesson."
+		);
+	elif need_exercises and need_quiz:
+		%HintLabel.text = tr(
+			"Validated words now count in your mastered vocabulary statistics. "
+			+ "Complete the exercises and improve the lesson quiz to master this lesson."
+		);
+	else:
+		%HintLabel.text = tr(
+			"Validated words now count in your mastered vocabulary statistics."
+		);
 
 
 func _log_level_progress(previous_score: float) -> void:
@@ -113,6 +178,30 @@ func _refresh_lesson_suggestion() -> void:
 	var progress: Dictionary = LessonPlanLibScript.evaluate_progression(src, dst);
 	var suggestion: Dictionary = {};
 	var capped: bool = bool(progress.get("capped", false));
+	_lesson_suggestion_label.visible = false;
+	_lesson_suggestion_button.visible = false;
+	_lesson_suggestion_button.text = tr("Go to lesson");
+	_suggested_course_path = "";
+	%Bt_redo_Quiz.disabled = false;
+	if Global.lesson_validation_active:
+		%Bt_redo_Quiz.visible = false;
+		if capped:
+			_lesson_suggestion_label.text = tr(
+				"Progression capped by lesson: %s (difficulty %d). Master it before continuing quizzes."
+			) % [
+				str(progress.get("cap_lesson_title", "")),
+				int(progress.get("cap_difficulty", 0)),
+			];
+			_lesson_suggestion_label.visible = true;
+			var cap_path: String = str(progress.get("cap_course_path", ""));
+			if (
+				not cap_path.is_empty()
+				and cap_path != Global.lesson_validation_course_path
+			):
+				_suggested_course_path = cap_path;
+				_lesson_suggestion_button.text = tr("Go to blocking lesson");
+				_lesson_suggestion_button.visible = true;
+		return;
 	if capped:
 		_lesson_suggestion_label.text = tr(
 			"Progression capped by lesson: %s (difficulty %d). Master it before continuing quizzes."
@@ -126,9 +215,9 @@ func _refresh_lesson_suggestion() -> void:
 			LessonPlanLibScript.SUGGESTION_MAX_DISTANCE,
 			progress
 		);
-		%Bt_redo_Quiz.disabled = true;
+		%Bt_redo_Quiz.visible = Global.quiz_is_level_assessment;
 	else:
-		%Bt_redo_Quiz.disabled = false;
+		%Bt_redo_Quiz.visible = true;
 		suggestion = LessonPlanLibScript.get_lesson_suggestion(
 			src,
 			dst,
@@ -136,9 +225,6 @@ func _refresh_lesson_suggestion() -> void:
 			progress
 		);
 		if suggestion.is_empty():
-			_lesson_suggestion_label.visible = false;
-			_lesson_suggestion_button.visible = false;
-			_suggested_course_path = "";
 			return;
 		_lesson_suggestion_label.text = tr(
 			"Suggested next lesson: %s (difficulty %d)"
@@ -149,7 +235,6 @@ func _refresh_lesson_suggestion() -> void:
 	_lesson_suggestion_label.visible = true;
 	_suggested_course_path = str(suggestion.get("course_path", ""));
 	_lesson_suggestion_button.visible = not _suggested_course_path.is_empty();
-
 
 func _on_bt_lesson_suggestion_pressed() -> void:
 	if _suggested_course_path.is_empty():

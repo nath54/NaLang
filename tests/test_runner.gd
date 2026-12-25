@@ -89,6 +89,7 @@ func _ready() -> void:
 	_run("lesson sheet validation", _test_lesson_sheet_validation)
 	_run("discussions", _test_discussions)
 	_run("quiz result display", _test_quiz_result)
+	_run("lesson validation result screen", _test_lesson_validation_result_screen)
 	_run("settings lib", _test_settings_lib)
 	_run("theme variations", _test_theme_variations)
 	_run("font fallbacks", _test_font_fallbacks)
@@ -1454,6 +1455,113 @@ func _test_quiz_result() -> void:
 	Global.quiz_nb_answers = old_answers
 	Global.ui_locale = old_locale
 	TranslationServer.set_locale(old_locale)
+
+
+func _test_lesson_validation_result_screen() -> void:
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	var old_active: bool = Global.lesson_validation_active;
+	var old_lesson: String = Global.lesson_validation_lesson_id;
+	var old_course: String = Global.lesson_validation_course_path;
+	var old_sheet: String = Global.lesson_validation_sheet_path;
+	var old_title: String = Global.lesson_validation_title;
+	var old_score: float = Global.quiz_score;
+	var old_answers: int = Global.quiz_nb_answers;
+	var old_done: Dictionary = Global.current_quiz_done_elements;
+	var old_elements: Dictionary = Global.quiz_all_elements;
+	var old_prior: Dictionary = Global.quiz_prior_knowledge;
+	var old_assessment: bool = Global.quiz_is_level_assessment;
+	var profile_exists: bool = FileAccess.file_exists(AssessmentLibScript.PROFILE_PATH);
+	var profile_backup: String = (
+		FileAccess.get_file_as_string(AssessmentLibScript.PROFILE_PATH)
+		if profile_exists else ""
+	);
+	var history_exists: bool = FileAccess.file_exists(AssessmentLibScript.LEVEL_HISTORY_PATH);
+	var history_backup: String = (
+		FileAccess.get_file_as_string(AssessmentLibScript.LEVEL_HISTORY_PATH)
+		if history_exists else ""
+	);
+	if profile_exists:
+		DirAccess.remove_absolute(AssessmentLibScript.PROFILE_PATH);
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	Global.quiz_is_level_assessment = false;
+	Global.quiz_score = 10.0;
+	Global.quiz_nb_answers = 10;
+	Global.current_quiz_done_elements = {};
+	Global.quiz_all_elements = {};
+	Global.quiz_prior_knowledge = {};
+	var curriculum: Dictionary = Lib.load_curriculum("fr", "de");
+	var lessons: Array[Dictionary] = Lib.get_curriculum_lessons(curriculum);
+	if not lessons.is_empty():
+		var lesson: Dictionary = lessons[0];
+		Global.lesson_validation_active = true;
+		Global.lesson_validation_lesson_id = str(lesson.get("id", ""));
+		Global.lesson_validation_course_path = LessonPlanLibScript.get_lesson_course_path(
+			lesson,
+			"fr",
+			"de"
+		);
+		Global.lesson_validation_sheet_path = CurriculumLib.get_lesson_sheet_path(lesson);
+		Global.lesson_validation_title = str(lesson.get("title", ""));
+		var result: Control = QUIZ_RESULT_SCENE.instantiate();
+		add_child(result);
+		var redo: Button = result.get_node("%Bt_redo_Quiz") as Button;
+		_check(not redo.visible, "lesson validation hides restart validation button");
+		_check(not redo.disabled, "lesson validation keeps action buttons enabled");
+		_eq(
+			(result.get_node("%Bt_quit_Quiz") as Button).text,
+			TranslationServer.translate("Back to lesson"),
+			"lesson validation back button returns to lesson"
+		);
+		var suggestion_button: Button = result.get_node("%Bt_lesson_suggestion") as Button;
+		_check(
+			not suggestion_button.visible,
+			"lesson validation hides duplicate lesson navigation button"
+		);
+		_check(
+			not (result.get_node("%LessonSuggestionLabel") as Label).visible,
+			"lesson validation hides unrelated lesson suggestion"
+		);
+		_check(
+			(result.get_node("%Bt_review_sheet") as Button).visible,
+			"lesson validation result offers review sheet"
+		);
+		_check(
+			not (result.get_node("%HintLabel") as Label).text.is_empty(),
+			"lesson validation result explains next step"
+		);
+		remove_child(result);
+		result.free();
+	Global.lesson_validation_active = old_active;
+	Global.lesson_validation_lesson_id = old_lesson;
+	Global.lesson_validation_course_path = old_course;
+	Global.lesson_validation_sheet_path = old_sheet;
+	Global.lesson_validation_title = old_title;
+	Global.quiz_score = old_score;
+	Global.quiz_nb_answers = old_answers;
+	Global.current_quiz_done_elements = old_done;
+	Global.quiz_all_elements = old_elements;
+	Global.quiz_prior_knowledge = old_prior;
+	Global.quiz_is_level_assessment = old_assessment;
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
+	AssessmentLibScript._ensure_dir();
+	if profile_exists:
+		var pf: FileAccess = FileAccess.open(AssessmentLibScript.PROFILE_PATH, FileAccess.WRITE);
+		pf.store_string(profile_backup);
+		pf.close();
+	elif FileAccess.file_exists(AssessmentLibScript.PROFILE_PATH):
+		DirAccess.remove_absolute(AssessmentLibScript.PROFILE_PATH);
+	if history_exists:
+		var lhf: FileAccess = FileAccess.open(
+			AssessmentLibScript.LEVEL_HISTORY_PATH,
+			FileAccess.WRITE
+		);
+		lhf.store_string(history_backup);
+		lhf.close();
+	elif FileAccess.file_exists(AssessmentLibScript.LEVEL_HISTORY_PATH):
+		DirAccess.remove_absolute(AssessmentLibScript.LEVEL_HISTORY_PATH);
 
 
 # ---------------------------------------------------------------------------
