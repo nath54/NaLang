@@ -157,6 +157,7 @@ func _new_state(lesson_id: String, src: String, dst: String) -> Dictionary:
 		"src": src,
 		"dst": dst,
 		"subtopics": {},
+		"assessment_mastered": false,
 	}
 
 
@@ -247,6 +248,33 @@ func get_subtopic_mastery(
 		"total": total,
 		"has_data": attempted > 0,
 	}
+
+
+func is_lesson_mastered_by_assessment(
+	lesson_id: String,
+	src: String,
+	dst: String
+) -> bool:
+	if lesson_id.is_empty():
+		return false;
+	var state: Dictionary = _load_state(lesson_id, src, dst);
+	return bool(state.get("assessment_mastered", false));
+
+
+func mark_lesson_mastered(
+	lesson_id: String,
+	src: String,
+	dst: String
+) -> bool:
+	if lesson_id.is_empty():
+		return false;
+	var state: Dictionary = _load_state(lesson_id, src, dst);
+	if bool(state.get("assessment_mastered", false)):
+		return false;
+	state["assessment_mastered"] = true;
+	_states[_state_key(lesson_id, src, dst)] = state;
+	_dirty[_state_key(lesson_id, src, dst)] = true;
+	return true;
 
 
 func get_lesson_mastery(

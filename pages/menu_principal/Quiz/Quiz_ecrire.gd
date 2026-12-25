@@ -16,8 +16,10 @@ func _ready() -> void:
 	%LineEdit.placeholder_text = tr("Your answer here");
 	if Global.lesson_validation_active:
 		_title_label.text = tr("Sheet validation: %s") % Global.lesson_validation_title;
+	elif Global.quiz_is_level_assessment:
+		_title_label.text = tr("Level assessment");
 	update_display();
-	if Global.lesson_validation_active:
+	if Global.lesson_validation_active or Global.quiz_is_level_assessment:
 		_on_bt_start_quiz_pressed.call_deferred();
 
 #
@@ -59,23 +61,29 @@ func next_stage_quiz() -> void:
 		];
 		# Affichage du score
 		%Label_Score.text = tr("Score: %.1f") % [score];
-		Lib.submit_quiz_answer(score, "input");
-		#
-		var confusion: Dictionary = Lib.find_confused_element(
-			user_input,
-			Global.current_quiz_element,
-			ask_src,
-			score
+		var quiz_type: String = (
+			"assessment" if Global.quiz_is_level_assessment else "input"
 		);
-		var has_confusion: bool = not confusion.is_empty();
-		if has_confusion:
-			Lib.record_confusion_penalty(confusion, "input");
-			%Label_Confusion.text = tr(
-				"You wrote the translation of another word: %s"
-			) % str(confusion.get("word", ""));
-		else:
+		Lib.submit_quiz_answer(score, quiz_type);
+		if Global.quiz_is_level_assessment:
 			%Label_Confusion.text = "";
-		%Label_Confusion.visible = has_confusion;
+			%Label_Confusion.visible = false;
+		else:
+			var confusion: Dictionary = Lib.find_confused_element(
+				user_input,
+				Global.current_quiz_element,
+				ask_src,
+				score
+			);
+			var has_confusion: bool = not confusion.is_empty();
+			if has_confusion:
+				Lib.record_confusion_penalty(confusion, "input");
+				%Label_Confusion.text = tr(
+					"You wrote the translation of another word: %s"
+				) % str(confusion.get("word", ""));
+			else:
+				%Label_Confusion.text = "";
+			%Label_Confusion.visible = has_confusion;
 	#
 	elif current_quiz_state == 2:
 		if init_quiz_turn():
@@ -144,9 +152,8 @@ func _on_bt_stop_quiz_pressed() -> void:
 
 #
 func _on_bt_start_quiz_pressed() -> void:
-	#
-	Lib.init_quiz_variables();
-	#
+	if not Global.quiz_is_level_assessment:
+		Lib.init_quiz_variables();
 	next_stage_quiz();
 
 

@@ -219,6 +219,7 @@ static func reset_user_data_and_quit() -> void:
 	SettingsLib._delete_file(SettingsLib.SETTINGS_PATH);
 	SettingsLib._delete_dir_recursive(Global.dir_custom_fiches);
 	SettingsLib._delete_dir_recursive("user://tracking");
+	SettingsLib._delete_dir_recursive("user://assessment");
 	#
 	Global.current_lang_src = SettingsLib.DEFAULT_SRC_LANG;
 	Global.current_lang_dst = SettingsLib.DEFAULT_DST_LANG;

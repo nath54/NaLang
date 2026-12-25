@@ -265,6 +265,33 @@ func get_tries(sheet_id: String, element_id: String, src: String, dst: String) -
 	return 0
 
 
+func mark_mastered(
+	sheet_id: String,
+	element_id: String,
+	src: String,
+	dst: String,
+	score: float = 1.0
+) -> bool:
+	# Grant mastery without adding a synthetic quiz answer to the history.
+	var state: Dictionary = _load_state(sheet_id, src, dst);
+	var items: Dictionary = state["items"];
+	if items.has(element_id) and int(items[element_id].get("tries", 0)) > 0:
+		return false;
+	var item: Dictionary = {}
+	if items.has(element_id) and typeof(items[element_id]) == TYPE_DICTIONARY:
+		item = (items[element_id] as Dictionary).duplicate(true);
+	if item.is_empty():
+		item = {"score": 0.0, "tries": 0, "last": []};
+	item["score"] = clampf(score, 0.0, 1.0);
+	item["tries"] = maxi(int(item.get("tries", 0)), 1);
+	item["assessment_grant"] = true;
+	items[element_id] = item;
+	state["items"] = items;
+	_states[_state_key(sheet_id, src, dst)] = state;
+	_dirty[_state_key(sheet_id, src, dst)] = true;
+	return true;
+
+
 func get_item_state(sheet_id: String, element_id: String, src: String, dst: String) -> Dictionary:
 	var state: Dictionary = _load_state(sheet_id, src, dst)
 	var items: Dictionary = state["items"]

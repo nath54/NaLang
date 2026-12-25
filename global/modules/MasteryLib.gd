@@ -40,6 +40,20 @@ static func get_curriculum_lesson_mastery(
 	src: String,
 	dst: String
 ) -> Dictionary:
+	var lesson_id: String = str(lesson.get("id", ""));
+	if (
+		not lesson_id.is_empty()
+		and CourseProgress.is_lesson_mastered_by_assessment(lesson_id, src, dst)
+	):
+		return {
+			"score": 1.0,
+			"coverage": 1.0,
+			"average": 1.0,
+			"attempted": 1,
+			"total": 1,
+			"has_data": true,
+			"assessment_granted": true,
+		};
 	var exercise_mastery: Dictionary = MasteryLib._get_lesson_exercise_mastery(
 		lesson,
 		src,

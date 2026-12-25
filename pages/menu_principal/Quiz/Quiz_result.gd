@@ -1,5 +1,7 @@
 extends Control
 
+const AssessmentLibScript = preload("res://global/modules/AssessmentLib.gd");
+
 @onready var _title_label: Label = %Titre;
 @onready var _review_button: Button = %Bt_review_sheet;
 
@@ -9,7 +11,24 @@ func _ready() -> void:
 	Tracking.flush();
 	%Label_Score.text = tr("Score: %1.1f / %d") % [Global.quiz_score, Global.quiz_nb_answers];
 	%Label_Commentaire.text = tr(Lib.get_quiz_result_comment_key());
-	if Global.lesson_validation_active:
+	if Global.quiz_is_level_assessment:
+		_title_label.text = tr("Level assessment results");
+		%AssessmentResultLabel.visible = true;
+		var result: Dictionary = AssessmentLibScript.analyze_score_level();
+		if bool(result.get("ok", false)):
+			var level_text: String = AssessmentLibScript.format_level(int(result.get("level", 0)));
+			%AssessmentResultLabel.text = tr("Estimated level: %s") % level_text;
+			%HintLabel.text = tr(
+				"Your estimated level is %s. Words and lessons below this level are now marked as mastered."
+			) % level_text;
+		else:
+			%AssessmentResultLabel.text = tr("Assessment incomplete");
+			%HintLabel.text = tr(
+				"Level assessment: answer the questions to estimate your level."
+			);
+		%Bt_quit_Quiz.text = tr("Back to menu");
+		%Bt_redo_Quiz.text = tr("Retake assessment");
+	elif Global.lesson_validation_active:
 		_title_label.text = tr("Lesson sheet validation");
 		%HintLabel.text = tr(
 			"Validated words now count in your mastered vocabulary statistics."
@@ -69,6 +88,10 @@ func _on_bt_review_sheet_pressed() -> void:
 
 
 func _on_bt_quit_quiz_pressed() -> void:
+	if Global.quiz_is_level_assessment:
+		AssessmentLibScript.finish_assessment_session();
+		get_tree().change_scene_to_file("res://pages/menu_principal/MainMenu.tscn");
+		return;
 	if Global.lesson_validation_active:
 		var course_path: String = Lib.finish_lesson_sheet_validation();
 		Global.course_return_path = course_path;
@@ -80,6 +103,15 @@ func _on_bt_quit_quiz_pressed() -> void:
 
 
 func _on_bt_redo_quiz_pressed() -> void:
+	if Global.quiz_is_level_assessment:
+		if AssessmentLibScript.prepare_assessment(
+			Global.current_lang_src,
+			Global.current_lang_dst
+		):
+			get_tree().change_scene_to_file(
+				"res://pages/menu_principal/Quiz/Quiz_ecrire.tscn"
+			);
+		return;
 	if Global.lesson_validation_active:
 		get_tree().change_scene_to_file("res://pages/menu_principal/Quiz/Quiz_ecrire.tscn");
 	elif Global.quiz_type == Global.QUIZ_TYPE_CARTES:

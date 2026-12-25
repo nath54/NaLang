@@ -49,6 +49,11 @@ var current_quiz_done_elements: Dictionary = {}; # element key -> score
 var current_quiz_availables_elements: Array[String] = [];
 var quiz_all_element_refs: Dictionary = {}; # element key -> {"sheet": ..., "element": ...}
 var current_quiz_question_start_ms: int = 0;
+# Évaluation de niveau : le quiz d'évaluation réutilise le quiz de saisie.
+var quiz_is_level_assessment: bool = false;
+var quiz_assessment_questions: Array[Dictionary] = [];
+var quiz_assessment_directions: Dictionary = {};
+var quiz_level_assessment_seed: int = 0;
 
 # Exercice de cours en cours (écran ExerciceSession)
 var exercise_lesson_id: String = "";

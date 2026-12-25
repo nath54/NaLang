@@ -1,0 +1,612 @@
+class_name AssessmentLib
+extends RefCounted
+
+# Level assessment preparation, scoring and automatic mastery grants.
+#
+# A pair's user level is stored as an integer 0..100. When absent, the level is
+# "unknown" (-1) and every existing behaviour stays unchanged. The assessment
+# itself reuses the regular input quiz page through Global.quiz_is_level_assessment.
+
+const ASSESSMENT_DIR: String = "user://assessment/"
+const PROFILE_PATH: String = "user://assessment/profile.json"
+const HISTORY_PATH: String = "user://assessment/history.jsonl"
+
+const ASSESSMENT_QUESTION_COUNT: int = 200
+const ASSESSMENT_MIN_QUESTIONS: int = 20
+const LOGISTIC_WIDTH: float = 10.0
+const QUIZ_LEVEL_SIGMA: float = 12.0
+const UNKNOWN_LEVEL: int = -1
+
+static var last_result: Dictionary = {};
+static var _session_backup: Dictionary = {};
+
+# ---------------------------------------------------------------------------
+# User level profile
+# ---------------------------------------------------------------------------
+
+static func _ensure_dir() -> void:
+	if DirAccess.dir_exists_absolute(ASSESSMENT_DIR):
+		return;
+	var err: int = DirAccess.make_dir_recursive_absolute(ASSESSMENT_DIR);
+	if err != OK:
+		push_error("AssessmentLib: impossible de créer " + ASSESSMENT_DIR);
+
+static func _pair_key(src: String, dst: String) -> String:
+	return "%s>%s" % [src, dst];
+
+static func _read_profile() -> Dictionary:
+	if not FileAccess.file_exists(PROFILE_PATH):
+		return {"schema": 1, "pairs": {}};
+	var txt: String = FileAccess.get_file_as_string(PROFILE_PATH);
+	if txt.strip_edges().is_empty():
+		return {"schema": 1, "pairs": {}};
+	var parsed: Variant = JSON.parse_string(txt);
+	if typeof(parsed) != TYPE_DICTIONARY:
+		return {"schema": 1, "pairs": {}};
+	var profile: Dictionary = parsed;
+	if typeof(profile.get("pairs")) != TYPE_DICTIONARY:
+		profile["pairs"] = {};
+	return profile;
+
+static func _write_profile(profile: Dictionary) -> void:
+	_ensure_dir();
+	var handle: FileAccess = FileAccess.open(PROFILE_PATH, FileAccess.WRITE);
+	if handle == null:
+		push_error("AssessmentLib: impossible d'écrire " + PROFILE_PATH);
+		return;
+	handle.store_string(JSON.stringify(profile, "\t"));
+	handle.close();
+
+static func get_user_level(src: String, dst: String) -> int:
+	var profile: Dictionary = _read_profile();
+	var pairs: Dictionary = profile.get("pairs", {});
+	var entry: Variant = pairs.get(_pair_key(src, dst), {});
+	if typeof(entry) != TYPE_DICTIONARY:
+		return UNKNOWN_LEVEL;
+	var raw: Variant = (entry as Dictionary).get("level", null);
+	if typeof(raw) == TYPE_INT:
+		var value: int = int(raw);
+		if value >= 0 and value <= 100:
+			return value;
+	elif typeof(raw) == TYPE_FLOAT:
+		var rounded: float = round(float(raw));
+		if is_equal_approx(float(raw), rounded):
+			var value: int = int(rounded);
+			if value >= 0 and value <= 100:
+				return value;
+	return UNKNOWN_LEVEL;
+
+static func has_user_level(src: String, dst: String) -> bool:
+	return get_user_level(src, dst) >= 0;
+
+static func set_user_level(src: String, dst: String, level: int, theta: float = -1.0) -> void:
+	var profile: Dictionary = _read_profile();
+	var pairs: Dictionary = profile.get("pairs", {});
+	var key: String = _pair_key(src, dst);
+	var entry: Dictionary = {};
+	if typeof(pairs.get(key)) == TYPE_DICTIONARY:
+		entry = (pairs[key] as Dictionary).duplicate(true);
+	entry["level"] = clampi(level, 0, 100);
+	if theta >= 0.0:
+		entry["theta"] = theta;
+	entry["updated_ts"] = int(Time.get_unix_time_from_system());
+	pairs[key] = entry;
+	profile["pairs"] = pairs;
+	_write_profile(profile);
+
+static func level_to_cefr(level: int) -> String:
+	var value: int = clampi(level, 0, 100);
+	if value <= 3:
+		return "Pre-A1";
+	if value <= 15:
+		return "A1";
+	if value <= 30:
+		return "A2";
+	if value <= 50:
+		return "B1";
+	if value <= 69:
+		return "B2";
+	if value <= 84:
+		return "C1";
+	return "C2";
+
+static func format_level(level: int) -> String:
+	if level < 0:
+		return TranslationServer.translate("unknown");
+	return "%d (%s)" % [level, level_to_cefr(level)];
+
+static func reset_assessment_data() -> void:
+	if FileAccess.file_exists(PROFILE_PATH):
+		DirAccess.remove_absolute(PROFILE_PATH);
+	if FileAccess.file_exists(HISTORY_PATH):
+		DirAccess.remove_absolute(HISTORY_PATH);
+	last_result = {};
+	_session_backup = {};
+
+# ---------------------------------------------------------------------------
+# Difficulty helpers
+# ---------------------------------------------------------------------------
+
+static func _normalise_difficulty(value: Variant) -> int:
+	if typeof(value) == TYPE_INT:
+		var int_value: int = int(value);
+		if int_value >= 0 and int_value <= 100:
+			return int_value;
+	elif typeof(value) == TYPE_FLOAT:
+		var rounded: float = round(float(value));
+		if is_equal_approx(float(value), rounded):
+			var float_value: int = int(rounded);
+			if float_value >= 0 and float_value <= 100:
+				return float_value;
+	return -1;
+
+static func get_element_difficulty(element: Dictionary) -> int:
+	return _normalise_difficulty(element.get("difficulty", null));
+
+# ---------------------------------------------------------------------------
+# Question pool and session preparation
+# ---------------------------------------------------------------------------
+
+static func _words_key(words: Array) -> String:
+	var parts: PackedStringArray = PackedStringArray();
+	for raw_word in words:
+		parts.append(TextLib.traite_txt(str(raw_word)));
+	parts.sort();
+	return "|".join(parts);
+
+static func _dedup_key(src: String, src_words: Array, dst: String, dst_words: Array) -> String:
+	return "%s|%s|%s|%s" % [
+		src,
+		_words_key(src_words),
+		dst,
+		_words_key(dst_words),
+	];
+
+static func _is_dictionary_fiche(path: String) -> bool:
+	var flat_path: String = FicheLib.to_flat_fiche_path(path);
+	var data: Variant = Global.loaded_fiches.get(flat_path, {});
+	if typeof(data) != TYPE_DICTIONARY:
+		return false;
+	return bool((data as Dictionary).get("is_dictionary", false));
+
+static func build_question_pool(src: String, dst: String) -> Array[Dictionary]:
+	var pool: Array[Dictionary] = [];
+	var seen: Dictionary = {};
+	var available: Array[String] = FicheLib.get_fiches_availables_for_theses_langs();
+	available.sort();
+	for raw_path in available:
+		var path: String = str(raw_path);
+		if DiscussionLib.is_discussion_path(path):
+			continue;
+		if not FicheLib.charge_fiche(path):
+			continue;
+		if _is_dictionary_fiche(path):
+			continue;
+		var flat_path: String = FicheLib.to_flat_fiche_path(path);
+		var fiche_data: Variant = Global.loaded_fiches.get(flat_path, {});
+		if typeof(fiche_data) == TYPE_DICTIONARY:
+			if bool((fiche_data as Dictionary).get("is_discussion", false)):
+				continue;
+		var sheet_id: String = FicheLib.get_fiche_id(path);
+		var elements: Dictionary = FicheLib.get_fiche_elements(path);
+		for raw_id in elements.keys():
+			var raw_element: Variant = elements[raw_id];
+			if typeof(raw_element) != TYPE_DICTIONARY:
+				continue;
+			var element: Dictionary = raw_element;
+			var src_words: Variant = element.get(src, []);
+			var dst_words: Variant = element.get(dst, []);
+			if typeof(src_words) != TYPE_ARRAY or typeof(dst_words) != TYPE_ARRAY:
+				continue;
+			if (src_words as Array).is_empty() or (dst_words as Array).is_empty():
+				continue;
+			var difficulty: int = get_element_difficulty(element);
+			if difficulty < 0:
+				continue;
+			var key: String = _dedup_key(
+				src,
+				src_words as Array,
+				dst,
+				dst_words as Array
+			);
+			if seen.has(key):
+				# Duplicate correspondence: keep the first one and ignore conflicts.
+				continue;
+			seen[key] = true;
+			var element_key: String = FicheLib.get_element_key(sheet_id, str(raw_id));
+			pool.append({
+				"key": element_key,
+				"sheet_id": sheet_id,
+				"element_id": str(raw_id),
+				"element": element,
+				"difficulty": difficulty,
+				"dedup_key": key,
+			});
+	return pool;
+
+static func can_prepare_assessment(src: String, dst: String) -> bool:
+	return build_question_pool(src, dst).size() >= ASSESSMENT_MIN_QUESTIONS;
+
+static func _shuffle_with_rng(items: Array, rng: RandomNumberGenerator) -> void:
+	for i in range(items.size() - 1, 0, -1):
+		var j: int = rng.randi_range(0, i);
+		var tmp: Variant = items[i];
+		items[i] = items[j];
+		items[j] = tmp;
+
+static func _backup_quiz_state() -> void:
+	_session_backup = {
+		"selected_fiches": Global.quiz_selected_fiches.duplicate(),
+		"sens": Global.quiz_sens,
+		"quiz_type": Global.quiz_type,
+		"tot_questions": Global.quiz_tot_questions,
+		"allow_repetitions": Global.current_quiz_allow_repetitions,
+	};
+
+static func finish_assessment_session() -> void:
+	if not _session_backup.is_empty():
+		var backup: Dictionary = _session_backup;
+		Global.quiz_selected_fiches.clear();
+		var raw_selected: Variant = backup.get("selected_fiches", []);
+		if typeof(raw_selected) == TYPE_ARRAY:
+			Global.quiz_selected_fiches.assign(raw_selected);
+		Global.quiz_sens = int(backup.get("sens", Global.quiz_sens));
+		Global.quiz_type = int(backup.get("quiz_type", Global.quiz_type));
+		Global.quiz_tot_questions = int(
+			backup.get("tot_questions", Global.quiz_tot_questions)
+		);
+		Global.current_quiz_allow_repetitions = bool(
+			backup.get("allow_repetitions", Global.current_quiz_allow_repetitions)
+		);
+	_session_backup = {};
+	Global.quiz_is_level_assessment = false;
+	Global.quiz_assessment_questions.clear();
+	Global.quiz_assessment_directions.clear();
+	Global.quiz_level_assessment_seed = 0;
+	Global.quiz_all_elements = {};
+	Global.quiz_all_element_refs = {};
+	Global.current_quiz_element = "";
+	Global.quiz_nb_current_questions = 0;
+	Global.quiz_nb_answers = 0;
+	Global.quiz_score = 0.0;
+	Global.current_quiz_done_elements = {};
+	Global.current_quiz_availables_elements.clear();
+
+static func prepare_assessment(src: String, dst: String) -> bool:
+	if src == dst or not (src in Global.LANGUAGES_NAMES) or not (dst in Global.LANGUAGES_NAMES):
+		return false;
+	var pool: Array[Dictionary] = build_question_pool(src, dst);
+	if pool.size() < ASSESSMENT_MIN_QUESTIONS:
+		return false;
+	if not Global.quiz_is_level_assessment:
+		_backup_quiz_state();
+	var rng: RandomNumberGenerator = RandomNumberGenerator.new();
+	rng.randomize();
+	var seed_value: int = int(rng.seed);
+	var bands: Array = [];
+	for _i in range(10):
+		bands.append([]);
+	for entry in pool:
+		var difficulty: int = int(entry.get("difficulty", 0));
+		var band_index: int = clampi(difficulty / 10, 0, 9);
+		(bands[band_index] as Array).append(entry);
+	for band in bands:
+		_shuffle_with_rng(band as Array, rng);
+	var target: int = mini(ASSESSMENT_QUESTION_COUNT, pool.size());
+	var selected: Array[Dictionary] = [];
+	# Draw one question per band per round: the first 20 rounds give 20 per band
+	# when available, then remaining places are spread over the non-empty bands.
+	while selected.size() < target:
+		var added: bool = false;
+		for band_index in range(10):
+			if selected.size() >= target:
+				break;
+			var band: Array = bands[band_index];
+			if not band.is_empty():
+				selected.append(band.pop_back());
+				added = true;
+		if not added:
+			break;
+	for i in range(selected.size()):
+		selected[i]["sens"] = (
+			Global.QUIZ_SENS_SRC_DST if i % 2 == 0 else Global.QUIZ_SENS_DST_SRC
+		);
+	_shuffle_with_rng(selected, rng);
+	Global.quiz_all_elements = {};
+	Global.quiz_all_element_refs = {};
+	Global.quiz_assessment_questions.clear();
+	Global.quiz_assessment_directions.clear();
+	for entry in selected:
+		var key: String = str(entry.get("key", ""));
+		if key.is_empty():
+			continue;
+		Global.quiz_all_elements[key] = entry.get("element", {});
+		Global.quiz_all_element_refs[key] = {
+			"sheet": str(entry.get("sheet_id", "")),
+			"element": str(entry.get("element_id", "")),
+		};
+		var sens: int = int(entry.get("sens", Global.QUIZ_SENS_SRC_DST));
+		Global.quiz_assessment_questions.append({"key": key, "sens": sens});
+		Global.quiz_assessment_directions[key] = sens;
+	Global.quiz_level_assessment_seed = seed_value;
+	Global.quiz_is_level_assessment = true;
+	Global.quiz_selected_fiches = [];
+	Global.quiz_sens = Global.QUIZ_SENS_BOTH;
+	Global.quiz_type = Global.QUIZ_TYPE_INPUT;
+	Global.quiz_tot_questions = Global.quiz_assessment_questions.size();
+	Global.current_quiz_allow_repetitions = false;
+	Global.current_quiz_element = "";
+	Global.quiz_nb_current_questions = 0;
+	Global.quiz_nb_answers = 0;
+	Global.quiz_score = 0.0;
+	Global.current_quiz_done_elements = {};
+	return Global.quiz_tot_questions >= ASSESSMENT_MIN_QUESTIONS;
+
+# ---------------------------------------------------------------------------
+# Scoring
+# ---------------------------------------------------------------------------
+
+static func _log_likelihood(theta: float, entries: Array[Dictionary]) -> float:
+	var total: float = 0.0;
+	for entry in entries:
+		var difficulty: float = float(entry.get("difficulty", 0));
+		var score: float = float(entry.get("score", 0.0));
+		var z: float = clampf((theta - difficulty) / LOGISTIC_WIDTH, -40.0, 40.0);
+		var probability: float = 1.0 / (1.0 + exp(-z));
+		probability = clampf(probability, 0.000000001, 0.999999999);
+		total += score * log(probability) + (1.0 - score) * log(1.0 - probability);
+	return total;
+
+static func estimate_theta(entries: Array[Dictionary]) -> float:
+	if entries.is_empty():
+		return 50.0;
+	var best_theta: float = 50.0;
+	var best_likelihood: float = -INF;
+	var best_distance: float = INF;
+	for i in range(401):
+		var theta: float = float(i) * 0.25;
+		if theta > 100.0:
+			break;
+		var likelihood: float = _log_likelihood(theta, entries);
+		var distance: float = absf(theta - 50.0);
+		if (
+			likelihood > best_likelihood + 0.000000001
+			or (
+				absf(likelihood - best_likelihood) <= 0.000000001
+				and distance < best_distance
+			)
+		):
+			best_likelihood = likelihood;
+			best_theta = theta;
+			best_distance = distance;
+	return clampf(best_theta, 0.0, 100.0);
+
+# ---------------------------------------------------------------------------
+# Automatic mastery grants
+# ---------------------------------------------------------------------------
+
+static func mark_words_mastered_for_level(
+	src: String,
+	dst: String,
+	level: int,
+	restrict_paths: Array = []
+) -> int:
+	var count: int = 0;
+	var paths: Array = [];
+	if not restrict_paths.is_empty():
+		for raw_path in restrict_paths:
+			paths.append(str(raw_path));
+	else:
+		paths = FicheLib.get_fiches_availables_for_theses_langs();
+	paths.sort();
+	for raw_path in paths:
+		var path: String = str(raw_path);
+		if DiscussionLib.is_discussion_path(path):
+			continue;
+		if not FicheLib.charge_fiche(path):
+			continue;
+		var flat_path: String = FicheLib.to_flat_fiche_path(path);
+		var fiche_data: Variant = Global.loaded_fiches.get(flat_path, {});
+		if typeof(fiche_data) == TYPE_DICTIONARY:
+			if bool((fiche_data as Dictionary).get("is_discussion", false)):
+				continue;
+		var sheet_id: String = FicheLib.get_fiche_id(path);
+		var elements: Dictionary = FicheLib.get_fiche_elements(path);
+		for raw_id in elements.keys():
+			var raw_element: Variant = elements[raw_id];
+			if typeof(raw_element) != TYPE_DICTIONARY:
+				continue;
+			var element: Dictionary = raw_element;
+			var difficulty: int = get_element_difficulty(element);
+			if difficulty < 0 or difficulty > level:
+				continue;
+			var src_words: Variant = element.get(src, []);
+			var dst_words: Variant = element.get(dst, []);
+			if typeof(src_words) != TYPE_ARRAY or typeof(dst_words) != TYPE_ARRAY:
+				continue;
+			if (src_words as Array).is_empty() or (dst_words as Array).is_empty():
+				continue;
+			var element_id: String = str(raw_id);
+			if Tracking.get_tries(sheet_id, element_id, src, dst) > 0:
+				continue;
+			if Tracking.mark_mastered(sheet_id, element_id, src, dst, 1.0):
+				count += 1;
+	return count;
+
+static func lesson_difficulty(lesson: Dictionary, src: String, dst: String) -> int:
+	var sheet_path: String = CurriculumLib.get_lesson_sheet_path(lesson);
+	if sheet_path.is_empty():
+		return -1;
+	if not FileAccess.file_exists(FicheLib.resolve_fiche_path(sheet_path)):
+		return -1;
+	if not FicheLib.charge_fiche(sheet_path):
+		return -1;
+	var elements: Dictionary = FicheLib.get_fiche_elements(sheet_path);
+	var maximum: int = -1;
+	var has_any: bool = false;
+	for raw_id in elements.keys():
+		var raw_element: Variant = elements[raw_id];
+		if typeof(raw_element) != TYPE_DICTIONARY:
+			continue;
+		var element: Dictionary = raw_element;
+		var src_words: Variant = element.get(src, []);
+		var dst_words: Variant = element.get(dst, []);
+		if typeof(src_words) != TYPE_ARRAY or typeof(dst_words) != TYPE_ARRAY:
+			continue;
+		if (src_words as Array).is_empty() or (dst_words as Array).is_empty():
+			continue;
+		has_any = true;
+		var difficulty: int = get_element_difficulty(element);
+		if difficulty < 0:
+			# An unknown difficulty element keeps the lesson difficulty unknown.
+			return -1;
+		maximum = maxi(maximum, difficulty);
+	if not has_any:
+		return -1;
+	return maximum;
+
+static func mark_lessons_mastered_for_level(
+	src: String,
+	dst: String,
+	level: int,
+	restrict_curriculums: Array = []
+) -> int:
+	var count: int = 0;
+	var curriculums: Array = [];
+	if not restrict_curriculums.is_empty():
+		curriculums = restrict_curriculums;
+	else:
+		var curriculum: Dictionary = CurriculumLib.load_curriculum(src, dst);
+		if not curriculum.is_empty():
+			curriculums.append(curriculum);
+	for raw_curriculum in curriculums:
+		if typeof(raw_curriculum) != TYPE_DICTIONARY:
+			continue;
+		var curriculum: Dictionary = raw_curriculum;
+		for lesson in CurriculumLib.get_curriculum_lessons(curriculum):
+			var lesson_id: String = str(lesson.get("id", ""));
+			if lesson_id.is_empty():
+				continue;
+			if CourseProgress.is_lesson_mastered_by_assessment(lesson_id, src, dst):
+				continue;
+			var difficulty: int = lesson_difficulty(lesson, src, dst);
+			if difficulty < 0 or difficulty > level:
+				continue;
+			var mastery: Dictionary = MasteryLib.get_curriculum_lesson_mastery(
+				lesson,
+				src,
+				dst
+			);
+			if bool(mastery.get("has_data", false)):
+				continue;
+			if CourseProgress.mark_lesson_mastered(lesson_id, src, dst):
+				count += 1;
+	return count;
+
+# ---------------------------------------------------------------------------
+# Assessment result analysis
+# ---------------------------------------------------------------------------
+
+static func _append_history(result: Dictionary) -> void:
+	_ensure_dir();
+	var handle: FileAccess = FileAccess.open(HISTORY_PATH, FileAccess.READ_WRITE);
+	if handle == null:
+		handle = FileAccess.open(HISTORY_PATH, FileAccess.WRITE);
+	if handle == null:
+		push_error("AssessmentLib: impossible d'écrire " + HISTORY_PATH);
+		return;
+	handle.seek_end();
+	handle.store_line(JSON.stringify(result, "", false, true));
+	handle.close();
+
+static func analyze_answers(
+	answer_scores: Dictionary,
+	elements_by_key: Dictionary,
+	src: String,
+	dst: String,
+	apply_mastery: bool = true
+) -> Dictionary:
+	var entries: Array[Dictionary] = [];
+	var recall_sum: float = 0.0;
+	var recall_count: int = 0;
+	var recognition_sum: float = 0.0;
+	var recognition_count: int = 0;
+	var score_sum: float = 0.0;
+	for raw_key in answer_scores.keys():
+		var key: String = str(raw_key);
+		if not elements_by_key.has(key):
+			continue;
+		var raw_element: Variant = elements_by_key[key];
+		if typeof(raw_element) != TYPE_DICTIONARY:
+			continue;
+		var difficulty: int = get_element_difficulty(raw_element as Dictionary);
+		if difficulty < 0:
+			continue;
+		var score: float = clampf(float(answer_scores[raw_key]), 0.0, 1.0);
+		var sens: int = int(
+			Global.quiz_assessment_directions.get(key, Global.QUIZ_SENS_SRC_DST)
+		);
+		entries.append({
+			"key": key,
+			"difficulty": difficulty,
+			"score": score,
+			"sens": sens,
+		});
+		score_sum += score;
+		if sens == Global.QUIZ_SENS_SRC_DST:
+			recall_sum += score;
+			recall_count += 1;
+		else:
+			recognition_sum += score;
+			recognition_count += 1;
+	if entries.is_empty():
+		return {"ok": false, "reason": "no_answers"};
+	var theta: float = estimate_theta(entries);
+	var level: int = clampi(roundi(theta), 0, 100);
+	var words_mastered: int = 0;
+	var lessons_mastered: int = 0;
+	if apply_mastery:
+		# Mark lessons first: granting their sheet words would otherwise make the
+		# lesson look as if the user had already worked on it.
+		lessons_mastered = mark_lessons_mastered_for_level(src, dst, level);
+		words_mastered = mark_words_mastered_for_level(src, dst, level);
+		set_user_level(src, dst, level, theta);
+		Tracking.flush();
+		CourseProgress.flush();
+	var success_rate: float = score_sum / float(entries.size());
+	var recall_score: float = (
+		recall_sum / float(recall_count) if recall_count > 0 else 0.0
+	);
+	var recognition_score: float = (
+		recognition_sum / float(recognition_count) if recognition_count > 0 else 0.0
+	);
+	var result: Dictionary = {
+		"ok": true,
+		"pair": _pair_key(src, dst),
+		"score": theta,
+		"level": level,
+		"cefr": level_to_cefr(level),
+		"questions": int(Global.quiz_tot_questions),
+		"answers": entries.size(),
+		"success_rate": success_rate,
+		"recall_score": recall_score,
+		"recognition_score": recognition_score,
+		"mastery_threshold": level,
+		"mastered_words": words_mastered,
+		"mastered_lessons": lessons_mastered,
+		"seed": Global.quiz_level_assessment_seed,
+		"ts": int(Time.get_unix_time_from_system()),
+	};
+	if apply_mastery:
+		_append_history(result);
+	last_result = result.duplicate(true);
+	return result;
+
+static func analyze_score_level() -> Dictionary:
+	return analyze_answers(
+		Global.current_quiz_done_elements,
+		Global.quiz_all_elements,
+		Global.current_lang_src,
+		Global.current_lang_dst,
+		true
+	);

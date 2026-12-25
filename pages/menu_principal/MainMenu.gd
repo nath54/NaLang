@@ -1,5 +1,7 @@
 extends Control
 
+const AssessmentLibScript = preload("res://global/modules/AssessmentLib.gd");
+
 
 func _ready() -> void:
 	# Premier lancement : aucune sauvegarde utilisateur -> page de bienvenue.
@@ -11,9 +13,27 @@ func _ready() -> void:
 	var text_path_dst: String = "res://res/Flags/" + Global.current_lang_dst + ".svg";
 	%Lang1.texture = load(text_path_src);
 	%Lang2.texture = load(text_path_dst);
-	%HintLabel.text = tr(
-		"Tip: practice a sheet in Quiz, then explore the Roadmap at your own pace."
+	_refresh_level_row();
+
+
+func _refresh_level_row() -> void:
+	var level: int = AssessmentLibScript.get_user_level(
+		Global.current_lang_src,
+		Global.current_lang_dst
 	);
+	%LevelLabel.text = tr("Current level: %s") % AssessmentLibScript.format_level(level);
+
+
+func _on_bt_level_assessment_pressed() -> void:
+	if AssessmentLibScript.prepare_assessment(
+		Global.current_lang_src,
+		Global.current_lang_dst
+	):
+		get_tree().change_scene_to_file(
+			"res://pages/menu_principal/Quiz/Quiz_ecrire.tscn"
+		);
+	else:
+		%LevelLabel.text = tr("Assessment unavailable for this language pair.");
 
 
 func _on_bt_quitter_pressed() -> void:

@@ -1,6 +1,6 @@
 # Évaluation du niveau et score de difficulté lexicale
 
-> Statut : spécification de conception — annotation manuelle en cours, moteur d'évaluation pas encore implémenté.
+> Statut : spécification de conception — annotation terminée, première version du moteur d'évaluation et de l'intégration UI implémentée.
 > Les mots sans score (`difficulty` absent) sont considérés comme `unknown` et exclus du pool d'évaluation.
 
 ## 1. Objectif
@@ -537,3 +537,89 @@ Ces valeurs sont centralisées pour être ajustables facilement :
 - frontières CEFR proposées : `0–3 / 4–15 / 16–30 / 31–50 / 51–69 / 70–84 / 85–100` ;
 - évaluation uniquement sur les fiches annotées, hors dictionnaires et
   discussions dans la première version.
+
+
+## 11. Décisions d'implémentation (première version)
+
+Cette section fixe les choix effectivement retenus pour la première mise en
+œuvre. Elle complète les sections précédentes, qui gardent les pistes à plus
+long terme.
+
+### 11.1 Niveau utilisateur par paire
+
+- Le niveau utilisateur est stocké par paire directionnelle `src>dst` dans
+  `user://assessment/profile.json`.
+- Une paire sans évaluation a le niveau spécial `unknown` (`-1` en interne).
+  Tant que ce niveau est inconnu, tous les comportements existants restent
+  inchangés : pas de pondération par difficulté, pas de maîtrise automatique.
+- Le niveau affiché et utilisé pour les grants est l'entier arrondi
+  `level = clamp(round(theta), 0, 100)`, avec la correspondance CEFR de la
+  section 2.2 (`Pre-A1`, `A1`, `A2`, `B1`, `B2`, `C1`, `C2`).
+- Chaque évaluation terminée est ajoutée à `user://assessment/history.jsonl`.
+
+### 11.2 Session d'évaluation
+
+- Le bouton principal « Level assessment » prépare une session puis ouvre le
+  quiz de saisie existant (`Quiz_ecrire.tscn`). Le quiz est marqué par le
+  drapeau global `Global.quiz_is_level_assessment`.
+- Le pool exclut les dictionnaires et les discussions ; il utilise les fiches
+  annotées disponibles pour la paire, dédupliquées par correspondance
+  normalisée. Les éléments sans difficulté entière sont ignorés.
+- La cible est de 200 questions, avec un minimum de 20 questions pour rendre
+  l'évaluation disponible. Si le pool est plus petit, toutes les questions
+  disponibles sont utilisées.
+- Les questions sont réparties par bandes de difficulté `0–9`, `10–19`, …,
+  `90–100`, en tournant sur les bandes non vides, puis mélangées avec une
+  graine conservée dans le résultat.
+- Les directions sont équilibrées en alternance production (`src→dst`) et
+  reconnaissance (`dst→src`), puis mélangées avec les questions.
+- Les réponses sont enregistrées dans l'historique de suivi avec le type
+  `assessment`. Les pénalités de confusion ne sont pas appliquées pendant
+  l'évaluation.
+- À la fin, `AssessmentLib.analyze_score_level()` est appelé uniquement si
+  `Global.quiz_is_level_assessment` est actif. Le score `theta` est estimé par
+  maximum de vraisemblance logistique sur une grille de 0 à 100 par pas de
+  0,25 (`W = 10`).
+
+### 11.3 Maîtrise automatique mots et leçons
+
+- Le seuil de maîtrise appliqué est directement le nouveau **niveau
+  utilisateur** (et non `theta - marge`) : un mot annoté est éligible si
+  `difficulty <= level`.
+- Seuls les mots dont le score utilisateur est inconnu (`tries == 0`) sont
+  modifiés. Un mot déjà travaillé n'est jamais écrasé ni rétrogradé.
+- Les mots reçoivent un score de connaissance de `1.0` (le maximum actuel de
+  l'échelle interne 0–1), `tries = 1` et le marqueur
+  `assessment_grant = true`. Aucune réponse synthétique n'est ajoutée à
+  l'historique des quiz.
+- Les éléments dont la difficulté est absente ou `unknown` ne sont jamais
+  touchés.
+- Une leçon est éligible si sa fiche a tous ses éléments annotés, si sa
+  difficulté (maximum des difficultés de sa fiche) est `<= level`, et si son
+  score utilisateur est inconnu (`has_data == false`). Elle est alors marquée
+  `assessment_mastered` dans `CourseProgress` et `MasteryLib` la considère
+  comme maîtrisée (`score = 1.0`, `coverage = 1.0`) sans créer de fausses
+  réponses d'exercice.
+- Une difficulté de fiche inconnue (au moins un élément non annoté) empêche la
+  validation automatique de la leçon.
+
+### 11.4 Sélection des quiz normaux
+
+- Quand le niveau utilisateur de la paire est connu, `QuizLib.get_quiz_weight`
+  multiplie le poids existant par une gaussienne centrée sur ce niveau :
+  `exp(-0.5 * ((difficulty - level) / sigma)^2)` avec `sigma = 12`.
+- Les éléments sans difficulté connue gardent leur poids normal.
+- Quand le niveau utilisateur est `unknown`, aucun facteur n'est appliqué : le
+  comportement actuel est strictement conservé.
+
+### 11.5 Interface et périmètre restant
+
+- L'écran principal affiche sous la sélection de langue une ligne avec le
+  niveau courant de la paire et un bouton « Level assessment ».
+- L'écran de résultats du quiz affiche le niveau estimé et le rappel des
+  mises à jour de maîtrise lorsqu'il s'agit d'une évaluation de niveau.
+- Sont encore reportés pour des itérations ultérieures : la pause/reprise de
+  session via `user://assessment/session.json`, les paliers CEFR et le
+  verrouillage de parcours, la validation automatique détaillée des fiches
+  sous forme de grants séparés, ainsi que l'affichage d'un historique complet
+  des évaluations.

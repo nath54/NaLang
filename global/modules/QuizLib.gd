@@ -1,6 +1,8 @@
 class_name QuizLib
 extends RefCounted
 
+const AssessmentLibScript = preload("res://global/modules/AssessmentLib.gd");
+
 # Quiz session setup, selection and answer recording.
 
 const QUIZ_WEIGHT_EPSILON: float = 0.0001;
@@ -221,6 +223,19 @@ static func roll_question_direction() -> int:
 static func start_quiz_turn() -> bool:
 	if Global.quiz_nb_current_questions >= Global.quiz_tot_questions:
 		return false;
+	if Global.quiz_is_level_assessment:
+		if Global.quiz_assessment_questions.is_empty():
+			return false;
+		var question: Dictionary = Global.quiz_assessment_questions.pop_front();
+		var element_key: String = str(question.get("key", ""));
+		if element_key.is_empty():
+			return false;
+		Global.current_quiz_element = element_key;
+		Global.current_quiz_question_sens = int(
+			question.get("sens", Global.QUIZ_SENS_SRC_DST)
+		);
+		Global.quiz_nb_current_questions += 1;
+		return true;
 	Global.current_quiz_question_sens = QuizLib.roll_question_direction();
 	var element_key: String = QuizLib.select_quiz_next_question();
 	if element_key.is_empty():
@@ -323,6 +338,16 @@ static func get_quiz_weight(element_key: String) -> float:
 	var weight: float = pow(maxf(importance, QUIZ_WEIGHT_EPSILON), alpha);
 	weight *= pow(maxf(1.0 - knowledge, QUIZ_WEIGHT_EPSILON), beta);
 	weight *= 1.0 + explore * Global.rng.randf();
+	var user_level: int = AssessmentLibScript.get_user_level(
+		Global.current_lang_src,
+		Global.current_lang_dst
+	);
+	var difficulty: int = AssessmentLibScript.get_element_difficulty(element);
+	if user_level >= 0 and difficulty >= 0:
+		var distance: float = float(difficulty - user_level);
+		var sigma: float = AssessmentLibScript.QUIZ_LEVEL_SIGMA;
+		var gaussian: float = exp(-0.5 * (distance * distance) / (sigma * sigma));
+		weight *= maxf(gaussian, QUIZ_WEIGHT_EPSILON);
 	return maxf(weight, QUIZ_WEIGHT_EPSILON);
 
 static func _weighted_pick(keys: Array) -> String:
@@ -357,6 +382,11 @@ static func select_quiz_next_question() -> String:
 		return element_key;
 
 static func init_quiz_variables() -> void:
+	# A normal quiz never reuses a prepared level-assessment session.
+	Global.quiz_is_level_assessment = false;
+	Global.quiz_assessment_questions.clear();
+	Global.quiz_assessment_directions.clear();
+	Global.quiz_level_assessment_seed = 0;
 	# On va charger tous les éléments de toutes les fiches sélectionnées
 	Global.quiz_all_elements = {};
 	Global.quiz_all_element_refs = {};

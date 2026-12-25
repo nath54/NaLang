@@ -41,6 +41,7 @@ const STATS_CURVE_SCENE: PackedScene = preload(
 const PROGRESSION_SCENE: PackedScene = preload(
 	"res://pages/menu_principal/Progression/Progression.tscn"
 )
+const AssessmentLibScript = preload("res://global/modules/AssessmentLib.gd")
 
 
 func _ready() -> void:
@@ -54,6 +55,7 @@ func _ready() -> void:
 	_run("sheet search", _test_sheet_search)
 	_run("sheet pagination", _test_sheet_pagination)
 	_run("sheet difficulty and sorting", _test_sheet_difficulty_and_sorting)
+	_run("level assessment module", _test_level_assessment)
 	_run("element importance", _test_importance)
 	_run("tracking: record_answer", _test_tracking_record)
 	_run("tracking: rebuild_state", _test_tracking_rebuild)
@@ -409,6 +411,125 @@ func _test_sheet_pagination() -> void:
 	Lib.forget_fiche(path)
 	Global.current_lang_src = old_src
 	Global.current_lang_dst = old_dst
+
+
+func _test_level_assessment() -> void:
+	var old_profile_exists: bool = FileAccess.file_exists(AssessmentLibScript.PROFILE_PATH)
+	var old_profile: String = (
+		FileAccess.get_file_as_string(AssessmentLibScript.PROFILE_PATH)
+		if old_profile_exists else ""
+	)
+	var old_history_exists: bool = FileAccess.file_exists(AssessmentLibScript.HISTORY_PATH)
+	var old_history: String = (
+		FileAccess.get_file_as_string(AssessmentLibScript.HISTORY_PATH)
+		if old_history_exists else ""
+	)
+	# User level defaults to unknown and is stored per language pair.
+	_eq(AssessmentLibScript.get_user_level("__xx", "__yy"), -1, "unknown user level by default")
+	AssessmentLibScript.set_user_level("__xx", "__yy", 72, 71.5)
+	_eq(AssessmentLibScript.get_user_level("__xx", "__yy"), 72, "user level persisted")
+	_eq(AssessmentLibScript.level_to_cefr(72), "C1", "level to CEFR mapping")
+	# Logistic estimate: symmetrical answers around difficulty 50 -> level 50.
+	var symmetric: Array[Dictionary] = [
+		{"difficulty": 20, "score": 1.0},
+		{"difficulty": 80, "score": 0.0},
+	]
+	_approx(AssessmentLibScript.estimate_theta(symmetric), 50.0, "logistic symmetric estimate")
+	var all_perfect: Array[Dictionary] = [
+		{"difficulty": 80, "score": 1.0},
+		{"difficulty": 70, "score": 1.0},
+	]
+	_approx(AssessmentLibScript.estimate_theta(all_perfect), 100.0, "logistic perfect estimate")
+	var all_wrong: Array[Dictionary] = [{"difficulty": 20, "score": 0.0}]
+	_approx(AssessmentLibScript.estimate_theta(all_wrong), 0.0, "logistic zero estimate")
+	# Analyze answers without applying global mastery (keeps test data isolated).
+	var old_tot: int = Global.quiz_tot_questions
+	var old_seed: int = Global.quiz_level_assessment_seed
+	Global.quiz_tot_questions = 2
+	Global.quiz_level_assessment_seed = 42
+	var answers: Dictionary = {"a": 1.0, "b": 0.0}
+	var elements: Dictionary = {
+		"a": {"fr": ["x"], "de": ["y"], "difficulty": 20},
+		"b": {"fr": ["z"], "de": ["w"], "difficulty": 80},
+	}
+	var result: Dictionary = AssessmentLibScript.analyze_answers(
+		answers, elements, "fr", "de", false
+	)
+	_check(bool(result.get("ok", false)), "assessment analysis succeeds")
+	_eq(int(result.get("level", -1)), 50, "assessment level from answers")
+	_eq(int(result.get("answers", 0)), 2, "assessment answers count")
+	_eq(int(result.get("seed", 0)), 42, "assessment seed kept")
+	Global.quiz_tot_questions = old_tot
+	Global.quiz_level_assessment_seed = old_seed
+	# Word grants: only unknown score words at or below level, never unknown difficulty.
+	var sheet_id: String = "__test_assessment_grants"
+	var path: String = _tmp_sheet(sheet_id, {
+		"e_low": {"importance": {"default": 0.5}, "fr": ["bonjour"], "de": ["hallo"], "difficulty": 20},
+		"e_mid": {"importance": {"default": 0.5}, "fr": ["maison"], "de": ["Haus"], "difficulty": 60},
+		"e_unknown": {"importance": {"default": 0.5}, "fr": ["test"], "de": ["Test"]},
+		"e_scored": {"importance": {"default": 0.5}, "fr": ["chat"], "de": ["Katze"], "difficulty": 10},
+	})
+	Tracking.delete_sheet(sheet_id)
+	Tracking.record_answer(sheet_id, "e_scored", "fr", "de", "input", 0.2, 100)
+	var marked: int = AssessmentLibScript.mark_words_mastered_for_level("fr", "de", 40, [path])
+	_eq(marked, 1, "one unknown word below level is granted")
+	_approx(Tracking.get_score(sheet_id, "e_low", "fr", "de"), 1.0, "granted word score is 1")
+	_eq(Tracking.get_tries(sheet_id, "e_low", "fr", "de"), 1, "granted word has data")
+	_eq(Tracking.get_tries(sheet_id, "e_mid", "fr", "de"), 0, "word above level is untouched")
+	_eq(Tracking.get_tries(sheet_id, "e_unknown", "fr", "de"), 0, "unknown difficulty word untouched")
+	_approx(Tracking.get_score(sheet_id, "e_scored", "fr", "de"), 0.2, "existing score is preserved")
+	Tracking.delete_sheet(sheet_id)
+	_remove_sheet(path)
+	# Lesson grant flag makes the lesson count as mastered without fake exercise answers.
+	var lesson_id: String = "__test_assessment_lesson"
+	CourseProgress.delete_lesson(lesson_id, "fr", "de")
+	var lesson: Dictionary = {
+		"id": lesson_id,
+		"title": "Assessment lesson",
+		"sheet": "",
+	}
+	_check(not bool(Lib.get_curriculum_lesson_mastery(lesson, "fr", "de").get("has_data", true)),
+		"lesson starts unknown")
+	_check(CourseProgress.mark_lesson_mastered(lesson_id, "fr", "de"), "lesson marked mastered")
+	var lesson_mastery: Dictionary = Lib.get_curriculum_lesson_mastery(lesson, "fr", "de")
+	_check(bool(lesson_mastery.get("has_data", false)), "mastered lesson has data")
+	_approx(float(lesson_mastery.get("score", 0.0)), 1.0, "mastered lesson score is 1")
+	CourseProgress.delete_lesson(lesson_id, "fr", "de")
+	# Level-assessment session preparation uses annotated non-dictionary sheets.
+	var prepared: bool = AssessmentLibScript.prepare_assessment("fr", "de")
+	_check(prepared, "assessment session can be prepared for fr>de")
+	if prepared:
+		_check(Global.quiz_is_level_assessment, "assessment quiz flag set")
+		_check(Global.quiz_tot_questions >= 20, "assessment has enough questions")
+		_check(Global.quiz_tot_questions <= 200, "assessment capped at 200 questions")
+		_eq(
+			Global.quiz_assessment_questions.size(),
+			Global.quiz_tot_questions,
+			"assessment question queue matches total"
+		)
+		var unique_keys: Dictionary = {}
+		for question in Global.quiz_assessment_questions:
+			unique_keys[str(question.get("key", ""))] = true
+		_eq(unique_keys.size(), Global.quiz_tot_questions, "assessment questions are unique")
+		_check(Lib.start_quiz_turn(), "assessment can start a quiz turn")
+		_check(not Global.current_quiz_element.is_empty(), "assessment selects a question")
+		AssessmentLibScript.finish_assessment_session()
+		_check(not Global.quiz_is_level_assessment, "assessment flag cleared after finish")
+	# Restore any pre-existing assessment profile/history.
+	if old_profile_exists:
+		AssessmentLibScript._ensure_dir()
+		var pf: FileAccess = FileAccess.open(AssessmentLibScript.PROFILE_PATH, FileAccess.WRITE)
+		pf.store_string(old_profile)
+		pf.close()
+	elif FileAccess.file_exists(AssessmentLibScript.PROFILE_PATH):
+		DirAccess.remove_absolute(AssessmentLibScript.PROFILE_PATH)
+	if old_history_exists:
+		AssessmentLibScript._ensure_dir()
+		var hf: FileAccess = FileAccess.open(AssessmentLibScript.HISTORY_PATH, FileAccess.WRITE)
+		hf.store_string(old_history)
+		hf.close()
+	elif FileAccess.file_exists(AssessmentLibScript.HISTORY_PATH):
+		DirAccess.remove_absolute(AssessmentLibScript.HISTORY_PATH)
 
 
 func _test_sheet_difficulty_and_sorting() -> void:

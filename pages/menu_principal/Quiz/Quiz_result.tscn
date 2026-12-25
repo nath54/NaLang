@@ -70,6 +70,16 @@ layout_mode = 2
 text = "Good, but could be better"
 horizontal_alignment = 1
 
+[node name="AssessmentResultLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=2100000101]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = ""
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
 [node name="HintLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=1237827129]
 unique_name_in_owner = true
 layout_mode = 2
