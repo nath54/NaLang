@@ -161,21 +161,26 @@ custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
 [node name="HBoxContainer3" type="HBoxContainer" parent="CenterContainer/Container" unique_id=1463788829]
+custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 theme_override_constants/separation = 10
 alignment = 1
 
 [node name="LabelSort" type="Label" parent="CenterContainer/Container/HBoxContainer3" unique_id=344992632]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 text = "Sort:"
+autowrap_mode = 3
 
 [node name="OptionSort" type="OptionButton" parent="CenterContainer/Container/HBoxContainer3" unique_id=1931662114]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 size_flags_horizontal = 3
 autowrap_mode = 3
 selected = 0
+fit_to_longest_item = false
 item_count = 5
 popup/item_0/text = "default sheet order"
 popup/item_0/id = 0
@@ -190,15 +195,19 @@ popup/item_4/id = 4
 
 [node name="LabelOrder" type="Label" parent="CenterContainer/Container/HBoxContainer3" unique_id=2097294593]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 text = "Order:"
+autowrap_mode = 3
 
 [node name="OptionOrder" type="OptionButton" parent="CenterContainer/Container/HBoxContainer3" unique_id=917030341]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 size_flags_horizontal = 3
 autowrap_mode = 3
 selected = 0
+fit_to_longest_item = false
 item_count = 2
 popup/item_0/text = "ascending"
 popup/item_0/id = 0
@@ -257,8 +266,8 @@ custom_minimum_size = Vector2(500, 0)
 layout_mode = 2
 
 [connection signal="pressed" from="CenterContainer/Container/HBoxContainer/Bt_Retour" to="." method="_on_bt_retour_pressed"]
+[connection signal="item_selected" from="CenterContainer/Container/HBoxContainer3/OptionSort" to="." method="_on_option_sort_item_selected"]
+[connection signal="item_selected" from="CenterContainer/Container/HBoxContainer3/OptionOrder" to="." method="_on_option_order_item_selected"]
 [connection signal="pressed" from="CenterContainer/Container/PageControls/Bt_prev" to="." method="_on_bt_prev_pressed"]
 [connection signal="value_changed" from="CenterContainer/Container/PageControls/PageSpinBox" to="." method="_on_page_spinbox_value_changed"]
 [connection signal="pressed" from="CenterContainer/Container/PageControls/Bt_next" to="." method="_on_bt_next_pressed"]
-[connection signal="item_selected" from="CenterContainer/Container/HBoxContainer3/OptionSort" to="." method="_on_option_sort_item_selected"]
-[connection signal="item_selected" from="CenterContainer/Container/HBoxContainer3/OptionOrder" to="." method="_on_option_order_item_selected"]
