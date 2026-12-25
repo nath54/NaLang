@@ -221,6 +221,16 @@ const traite_txt_chars_replacement: Dictionary = {
 
 const traite_txt_chars_to_remove: String = " ,?;.:/!§*µ%$£^<>&~\"'{}()[]-|`_\\^@°=+€";
 
+const LEADING_ARTICLES: Array[String] = [
+	"le", "la", "les", "un", "une", "des", "du", "au", "aux", "de",
+	"the", "a", "an",
+	"der", "die", "das", "den", "dem", "ein", "eine", "einen", "einem", "einer", "eines",
+	"el", "los", "las", "unos", "unas",
+	"il", "lo", "i", "gli",
+	"uno",
+];
+
+
 static func levenshtein_distance(str1: String, str2: String) -> int:
 	#
 	var len1: int = str1.length()
@@ -291,6 +301,51 @@ static func strip_parentheses(str: String) -> String:
 		elif depth == 0:
 			result += c;
 	return result;
+
+static func strip_leading_article(raw: String) -> String:
+	var cleaned: String = TextLib.strip_parentheses(raw).strip_edges();
+	if cleaned.is_empty():
+		return "";
+	var lower: String = cleaned.to_lower();
+	for elision in ["l'", "l’", "d'", "d’"]:
+		if lower.begins_with(elision):
+			var remainder: String = cleaned.substr(elision.length()).strip_edges();
+			if remainder.is_empty():
+				return "";
+			return TextLib.traite_txt(remainder);
+	var split_index: int = -1;
+	for i in range(cleaned.length()):
+		var c: String = cleaned[i];
+		if c == " " or c == "\t" or c == "\n" or c == "\r":
+			split_index = i;
+			break;
+	if split_index < 0:
+		return "";
+	var article: String = TextLib.traite_txt(cleaned.substr(0, split_index));
+	if not TextLib.LEADING_ARTICLES.has(article):
+		return "";
+	var remainder_text: String = cleaned.substr(split_index + 1).strip_edges();
+	if remainder_text.is_empty():
+		return "";
+	return TextLib.traite_txt(remainder_text);
+
+
+static func optional_article_score(user_input: String, solution: String) -> float:
+	# Only discount an article added by the learner when the expected answer
+	# itself does not start with an article.
+	if not TextLib.strip_leading_article(solution).is_empty():
+		return -1.0;
+	var stripped_input: String = TextLib.strip_leading_article(user_input);
+	if stripped_input.is_empty():
+		return -1.0;
+	var normalized_solution: String = TextLib.traite_txt(solution);
+	if normalized_solution.is_empty():
+		return -1.0;
+	return 1.0 - TextLib.normalized_levenshtein_distance(
+		stripped_input,
+		normalized_solution
+	);
+
 
 static func traite_txt(str: String) -> String:
 	str = TextLib.strip_parentheses(str);

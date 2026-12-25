@@ -338,6 +338,12 @@ static func score_input_answer(
 			user_input_traited,
 			TextLib.traite_txt(str(solution))
 		);
+		var article_score: float = TextLib.optional_article_score(
+			user_input,
+			str(solution)
+		);
+		if article_score > sol_score:
+			sol_score = article_score;
 		if sol_score > score:
 			score = sol_score;
 	return clampf(score, 0.0, 1.0);

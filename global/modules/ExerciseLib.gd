@@ -73,6 +73,12 @@ static func score_text(exercise: Dictionary, user_input: String) -> float:
 				normalized_input,
 				TextLib.traite_txt(str(solution))
 			);
+			var article_score: float = TextLib.optional_article_score(
+				user_input,
+				str(solution)
+			);
+			if article_score > candidate:
+				candidate = article_score;
 			if candidate > score:
 				score = candidate;
 	elif typeof(answers) == TYPE_STRING:
@@ -80,6 +86,12 @@ static func score_text(exercise: Dictionary, user_input: String) -> float:
 			normalized_input,
 			TextLib.traite_txt(str(answers))
 		);
+		var article_score: float = TextLib.optional_article_score(
+			user_input,
+			str(answers)
+		);
+		if article_score > score:
+			score = article_score;
 	return clampf(score, 0.0, 1.0);
 
 static func correct_answer_text(exercise: Dictionary) -> String:

@@ -1870,6 +1870,22 @@ func _test_exercise_module() -> void:
 	#
 	var typed: Dictionary = {"type": "typing", "answer": ["Hallo", "Guten Tag"]};
 	_approx(ExerciseLib.score_text(typed, "hallo"), 1.0, "typing score matches solution");
+	var article_typed: Dictionary = {"type": "typing", "answer": ["zeit"]};
+	_approx(
+		ExerciseLib.score_text(article_typed, "die Zeit"),
+		1.0,
+		"exercise typing accepts extra leading article"
+	);
+	_approx(
+		ExerciseLib.score_text(article_typed, "die zeut"),
+		0.75,
+		"exercise typing keeps edit distance on the word after article"
+	);
+	_approx(
+		ExerciseLib.score_text(article_typed, "zeut"),
+		0.75,
+		"exercise typing edit distance is unchanged without article"
+	);
 	_approx(
 		ExerciseLib.average_score([1.0, 0.5, 0.0]),
 		0.5,
@@ -1911,6 +1927,28 @@ func _test_quiz_module() -> void:
 		QuizLib.score_input_answer("bonjour", element, false),
 		1.0,
 		"quiz input score asks dst -> src"
+	);
+	var article_element: Dictionary = {"fr": ["Le temps"], "de": ["zeit"]};
+	_approx(
+		QuizLib.score_input_answer("die Zeit", article_element, true),
+		1.0,
+		"quiz input accepts extra leading article"
+	);
+	_approx(
+		QuizLib.score_input_answer("die zeut", article_element, true),
+		0.75,
+		"quiz input keeps edit distance on word after article"
+	);
+	_approx(
+		QuizLib.score_input_answer("zeut", article_element, true),
+		0.75,
+		"quiz input edit distance is unchanged without article"
+	);
+	var article_solution_element: Dictionary = {"fr": ["Le temps"], "de": ["die Zeit"]};
+	_approx(
+		QuizLib.score_input_answer("die Zeit", article_solution_element, true),
+		1.0,
+		"quiz input still matches solution that already has an article"
 	);
 	#
 	Global.quiz_nb_answers = 0;
