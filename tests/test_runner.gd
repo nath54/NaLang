@@ -495,6 +495,9 @@ func _test_lesson_plan_module() -> void:
 		var lesson: Dictionary = course_lessons[0];
 		var old_return_path: String = Global.course_return_path;
 		var old_view: Variant = Global.course_view;
+		var old_exercise_lesson: String = Global.exercise_lesson_id;
+		var old_exercise_course: String = Global.exercise_course_path;
+		var old_exercise_title: String = Global.exercise_title;
 		Global.course_return_path = LessonPlanLibScript.get_lesson_course_path(lesson, src, dst);
 		var course_page: Control = COURSE_SCENE.instantiate();
 		add_child(course_page);
@@ -510,9 +513,16 @@ func _test_lesson_plan_module() -> void:
 		course_page.free();
 		Global.course_return_path = old_return_path;
 		Global.course_view = old_view;
+		Global.exercise_lesson_id = old_exercise_lesson;
+		Global.exercise_course_path = old_exercise_course;
+		Global.exercise_title = old_exercise_title;
 
 
 func _test_level_assessment() -> void:
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
 	var old_profile_exists: bool = FileAccess.file_exists(AssessmentLibScript.PROFILE_PATH)
 	var old_profile: String = (
 		FileAccess.get_file_as_string(AssessmentLibScript.PROFILE_PATH)
@@ -691,6 +701,8 @@ func _test_level_assessment() -> void:
 		lhf.close()
 	elif FileAccess.file_exists(AssessmentLibScript.LEVEL_HISTORY_PATH):
 		DirAccess.remove_absolute(AssessmentLibScript.LEVEL_HISTORY_PATH)
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
 
 
 func _test_quiz_question_difficulty_label() -> void:

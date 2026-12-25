@@ -125,6 +125,7 @@ func _start_question() -> void:
 
 func _clear_choices() -> void:
 	for child in %Choices.get_children():
+		%Choices.remove_child(child);
 		child.queue_free();
 	displayed_choice_indices.clear();
 	%Choices.visible = false;
