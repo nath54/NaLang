@@ -22,7 +22,7 @@
 			"fr": [
 				"l'école"
 			],
-			"difficulty": 10
+			"difficulty": 9
 		},
 		"edu_lycee": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"l'université"
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"edu_etudiant": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"le professeur"
 			],
-			"difficulty": 16
+			"difficulty": 15
 		},
 		"edu_cours": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"le cours"
 			],
-			"difficulty": 14
+			"difficulty": 13
 		},
 		"edu_examen": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"l'examen"
 			],
-			"difficulty": 14
+			"difficulty": 13
 		},
 		"edu_diplome": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"Elle étudie à l'université."
 			],
-			"difficulty": 24
+			"difficulty": 25
 		},
 		"ex_examen": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"Il a passé l'examen."
 			],
-			"difficulty": 26
+			"difficulty": 27
 		},
 		"house_appartement": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"une maison"
 			],
-			"difficulty": 10
+			"difficulty": 9
 		},
 		"house_loyer": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"la banque"
 			],
-			"difficulty": 10
+			"difficulty": 9
 		},
 		"bank_compte": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"un compte bancaire"
 			],
-			"difficulty": 20
+			"difficulty": 21
 		},
 		"bank_argent": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"l'argent"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"bank_pret": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"un prêt"
 			],
-			"difficulty": 24
+			"difficulty": 23
 		},
 		"bank_interets": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"Je loue un appartement."
 			],
-			"difficulty": 28
+			"difficulty": 29
 		},
 		"ex_compte": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"J'ai ouvert un compte bancaire."
 			],
-			"difficulty": 30
+			"difficulty": 31
 		},
 		"ex_loyer": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Elle paie le loyer."
 			],
-			"difficulty": 24
+			"difficulty": 25
 		},
 		"env_environnement": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"l'environnement"
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"env_climat": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"le recyclage"
 			],
-			"difficulty": 22
+			"difficulty": 23
 		},
 		"env_energie": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"Il faut protéger l'environnement."
 			],
-			"difficulty": 36
+			"difficulty": 37
 		},
 		"ex_climat": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"Le changement climatique est un problème mondial."
 			],
-			"difficulty": 42
+			"difficulty": 43
 		},
 		"ex_recyclage": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"fr": [
 				"Le recyclage est important."
 			],
-			"difficulty": 34
+			"difficulty": 35
 		},
 		"pol_election": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"fr": [
 				"le vote"
 			],
-			"difficulty": 18
+			"difficulty": 17
 		},
 		"pol_gouvernement": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"fr": [
 				"le gouvernement"
 			],
-			"difficulty": 20
+			"difficulty": 21
 		},
 		"pol_president": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"fr": [
 				"le président"
 			],
-			"difficulty": 20
+			"difficulty": 21
 		},
 		"media_medias": {
 			"importance": {
@@ -526,7 +526,7 @@
 			"fr": [
 				"Internet"
 			],
-			"difficulty": 14
+			"difficulty": 15
 		},
 		"ex_election": {
 			"importance": {
@@ -538,7 +538,7 @@
 			"fr": [
 				"L'élection est la semaine prochaine."
 			],
-			"difficulty": 40
+			"difficulty": 41
 		},
 		"ex_medias": {
 			"importance": {
@@ -550,7 +550,7 @@
 			"fr": [
 				"Les médias sont importants."
 			],
-			"difficulty": 34
+			"difficulty": 35
 		},
 		"ex_journal": {
 			"importance": {
@@ -562,7 +562,7 @@
 			"fr": [
 				"Je lis le journal."
 			],
-			"difficulty": 22
+			"difficulty": 23
 		}
 	}
 }

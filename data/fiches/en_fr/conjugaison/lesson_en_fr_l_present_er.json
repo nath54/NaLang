@@ -22,7 +22,7 @@
 			"fr": [
 				"je parle"
 			],
-			"difficulty": 16
+			"difficulty": 15
 		},
 		"parler_tu": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"tu parles"
 			],
-			"difficulty": 16
+			"difficulty": 15
 		},
 		"parler_il": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"il / elle / on parle"
 			],
-			"difficulty": 16
+			"difficulty": 15
 		},
 		"parler_nous": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"nous parlons"
 			],
-			"difficulty": 16
+			"difficulty": 15
 		},
 		"parler_vous": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"vous parlez"
 			],
-			"difficulty": 16
+			"difficulty": 15
 		},
 		"parler_ils": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"ils / elles parlent"
 			],
-			"difficulty": 16
+			"difficulty": 15
 		},
 		"v_habiter": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"manger"
 			],
-			"difficulty": 14
+			"difficulty": 13
 		},
 		"v_commencer": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"J'habite à Paris."
 			],
-			"difficulty": 20
+			"difficulty": 21
 		},
 		"ex_aimes": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"Tu aimes la musique."
 			],
-			"difficulty": 20
+			"difficulty": 21
 		},
 		"ex_travaille": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"Nous étudions le français."
 			],
-			"difficulty": 22
+			"difficulty": 23
 		},
 		"nous_mangeons": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"nous mangeons"
 			],
-			"difficulty": 26
+			"difficulty": 25
 		},
 		"nous_commencons": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"Tu parles français ?"
 			],
-			"difficulty": 26
+			"difficulty": 27
 		},
 		"a_parle": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"Oui, je parle français."
 			],
-			"difficulty": 24
+			"difficulty": 25
 		},
 		"q_travaillez": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Est-ce que vous travaillez ici ?"
 			],
-			"difficulty": 26
+			"difficulty": 27
 		}
 	}
 }

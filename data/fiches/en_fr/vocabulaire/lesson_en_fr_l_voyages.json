@@ -34,7 +34,7 @@
 			"fr": [
 				"le bus"
 			],
-			"difficulty": 5
+			"difficulty": 4
 		},
 		"trans_avion": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"la voiture"
 			],
-			"difficulty": 4
+			"difficulty": 3
 		},
 		"trans_velo": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"le bateau"
 			],
-			"difficulty": 6
+			"difficulty": 5
 		},
 		"trans_metro": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"le taxi"
 			],
-			"difficulty": 8
+			"difficulty": 7
 		},
 		"ex_train": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"Je voyage en train."
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"ex_metro": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"Nous prenons le métro."
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"ex_avion": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"Il va à Paris en avion."
 			],
-			"difficulty": 20
+			"difficulty": 21
 		},
 		"ticket_billet": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"un billet aller-retour"
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"ticket_simple": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"un aller simple"
 			],
-			"difficulty": 16
+			"difficulty": 17
 		},
 		"station_quai": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"la gare"
 			],
-			"difficulty": 8
+			"difficulty": 9
 		},
 		"station_aeroport": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"le retard"
 			],
-			"difficulty": 24
+			"difficulty": 23
 		},
 		"ex_lyon": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"Un billet pour Lyon, s'il vous plaît."
 			],
-			"difficulty": 26
+			"difficulty": 27
 		},
 		"ex_quai": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"Le train part du quai numéro trois."
 			],
-			"difficulty": 30
+			"difficulty": 31
 		},
 		"ex_delai": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Le train a du retard."
 			],
-			"difficulty": 30
+			"difficulty": 31
 		},
 		"hotel_hotel": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"la chambre"
 			],
-			"difficulty": 10
+			"difficulty": 9
 		},
 		"hotel_cle": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"la clé"
 			],
-			"difficulty": 8
+			"difficulty": 7
 		},
 		"hotel_reservation": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"une chambre simple"
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"hotel_double": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"une chambre double"
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"hotel_petitdej": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"petit-déjeuner inclus"
 			],
-			"difficulty": 22
+			"difficulty": 23
 		},
 		"hotel_ascenseur": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"fr": [
 				"J'ai une réservation au nom de Martin."
 			],
-			"difficulty": 38
+			"difficulty": 39
 		},
 		"ex_etage": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"fr": [
 				"La chambre est au deuxième étage."
 			],
-			"difficulty": 34
+			"difficulty": 35
 		},
 		"ex_petitdej": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"fr": [
 				"À quelle heure est le petit-déjeuner ?"
 			],
-			"difficulty": 36
+			"difficulty": 37
 		},
 		"dir_gauche": {
 			"importance": {
@@ -478,7 +478,7 @@
 			"fr": [
 				"à gauche"
 			],
-			"difficulty": 14
+			"difficulty": 13
 		},
 		"dir_droite": {
 			"importance": {
@@ -490,7 +490,7 @@
 			"fr": [
 				"à droite"
 			],
-			"difficulty": 14
+			"difficulty": 13
 		},
 		"dir_droit": {
 			"importance": {
@@ -502,7 +502,7 @@
 			"fr": [
 				"tout droit"
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"dir_pres": {
 			"importance": {
@@ -514,7 +514,7 @@
 			"fr": [
 				"près"
 			],
-			"difficulty": 14
+			"difficulty": 13
 		},
 		"dir_loin": {
 			"importance": {
@@ -526,7 +526,7 @@
 			"fr": [
 				"loin"
 			],
-			"difficulty": 14
+			"difficulty": 13
 		},
 		"dir_rue": {
 			"importance": {
@@ -550,7 +550,7 @@
 			"fr": [
 				"la place"
 			],
-			"difficulty": 8
+			"difficulty": 7
 		},
 		"dir_pont": {
 			"importance": {
@@ -574,7 +574,7 @@
 			"fr": [
 				"la carte"
 			],
-			"difficulty": 8
+			"difficulty": 7
 		},
 		"ex_gare": {
 			"importance": {
@@ -586,7 +586,7 @@
 			"fr": [
 				"Où est la gare ?"
 			],
-			"difficulty": 30
+			"difficulty": 31
 		},
 		"ex_musee": {
 			"importance": {
@@ -598,7 +598,7 @@
 			"fr": [
 				"Comment aller au musée ?"
 			],
-			"difficulty": 32
+			"difficulty": 33
 		},
 		"ex_tournez": {
 			"importance": {
@@ -610,7 +610,7 @@
 			"fr": [
 				"Tournez à gauche, puis allez tout droit."
 			],
-			"difficulty": 38
+			"difficulty": 39
 		},
 		"ex_perdu": {
 			"importance": {
@@ -634,7 +634,7 @@
 			"fr": [
 				"Pouvez-vous m'aider ?"
 			],
-			"difficulty": 28
+			"difficulty": 29
 		}
 	}
 }

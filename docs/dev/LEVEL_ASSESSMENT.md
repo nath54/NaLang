@@ -11,11 +11,16 @@ de **0 à 100** pour la paire de langues en cours d'apprentissage, de suivre son
 
 Principes :
 
-- **100 % manuel** : chaque score de difficulté est attribué à la main, élément
-  par élément, fiche par fiche. Aucun script ne doit calculer ou proposer une
-  note automatique.
-- Les scripts éventuels servent uniquement à **vérifier** la complétude, les
-  bornes et les doublons, ou à générer des rapports de couverture.
+- **100 % manuel** : chaque score de difficulté de base est attribué à la main,
+  élément par élément, fiche par fiche. Aucun script ne doit calculer ni
+  proposer un score de base automatiquement.
+- Les scripts éventuels servent à **vérifier** la complétude, les bornes et les
+  doublons, ou à générer des rapports de couverture.
+- Une passe de lissage optionnelle, `tools/flatten_difficulty_levels.py`, peut
+  déplacer chaque entrée de `-1`, `0` ou `+1` autour de son score manuel selon
+  la complexité approximative de sa prononciation, afin d'éviter les pics sur
+  les valeurs paires. Elle ne crée pas de score manquant et ne remplace pas
+  l'annotation manuelle.
 - L'évaluation mesure une **compétence lexicale** (reconnaissance et production
   de mots/expressions). Ce n'est pas une certification CEFR officielle et cela
   ne mesure pas directement la grammaire, l'oral ou la rédaction.

@@ -34,7 +34,7 @@
 			"fr": [
 				"heureusement"
 			],
-			"difficulty": 14
+			"difficulty": 15
 		},
 		"poliment": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"récemment"
 			],
-			"difficulty": 24
+			"difficulty": 25
 		},
 		"couramment": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"couramment"
 			],
-			"difficulty": 24
+			"difficulty": 25
 		},
 		"violemment": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"violemment"
 			],
-			"difficulty": 24
+			"difficulty": 25
 		},
 		"bien": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"beaucoup"
 			],
-			"difficulty": 10
+			"difficulty": 9
 		},
 		"peu": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"très"
 			],
-			"difficulty": 6
+			"difficulty": 5
 		},
 		"time_aujourdhui": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"aujourd'hui"
 			],
-			"difficulty": 8
+			"difficulty": 7
 		},
 		"time_hier": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"maintenant"
 			],
-			"difficulty": 8
+			"difficulty": 7
 		},
 		"time_souvent": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"jamais"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"time_deja": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"bientôt"
 			],
-			"difficulty": 14
+			"difficulty": 13
 		},
 		"time_tard": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"tard"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"time_tot": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"tôt"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"place_ici": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"ici"
 			],
-			"difficulty": 8
+			"difficulty": 7
 		},
 		"place_la": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"là"
 			],
-			"difficulty": 8
+			"difficulty": 7
 		},
 		"place_partout": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"fr": [
 				"dessus"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"place_dessous": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"fr": [
 				"dessous"
 			],
-			"difficulty": 14
+			"difficulty": 13
 		},
 		"place_pres": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"fr": [
 				"près"
 			],
-			"difficulty": 14
+			"difficulty": 13
 		},
 		"place_loin": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"fr": [
 				"loin"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"manner_ensemble": {
 			"importance": {
@@ -490,7 +490,7 @@
 			"fr": [
 				"trop"
 			],
-			"difficulty": 10
+			"difficulty": 9
 		},
 		"qty_assez": {
 			"importance": {
@@ -502,7 +502,7 @@
 			"fr": [
 				"assez"
 			],
-			"difficulty": 16
+			"difficulty": 15
 		},
 		"qty_presque": {
 			"importance": {
@@ -526,7 +526,7 @@
 			"fr": [
 				"plus"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"qty_moins": {
 			"importance": {
@@ -538,7 +538,7 @@
 			"fr": [
 				"moins"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"place_travaille": {
 			"importance": {
@@ -550,7 +550,7 @@
 			"fr": [
 				"Je travaille souvent ici."
 			],
-			"difficulty": 30
+			"difficulty": 31
 		},
 		"place_retard": {
 			"importance": {
@@ -562,7 +562,7 @@
 			"fr": [
 				"Il arrive toujours en retard."
 			],
-			"difficulty": 32
+			"difficulty": 33
 		},
 		"place_bien": {
 			"importance": {
@@ -574,7 +574,7 @@
 			"fr": [
 				"Elle parle bien français."
 			],
-			"difficulty": 32
+			"difficulty": 33
 		},
 		"place_mange": {
 			"importance": {
@@ -586,7 +586,7 @@
 			"fr": [
 				"J'ai déjà mangé."
 			],
-			"difficulty": 28
+			"difficulty": 29
 		},
 		"place_musique": {
 			"importance": {
@@ -598,7 +598,7 @@
 			"fr": [
 				"Il a toujours aimé la musique."
 			],
-			"difficulty": 32
+			"difficulty": 33
 		},
 		"place_cinema": {
 			"importance": {
@@ -610,7 +610,7 @@
 			"fr": [
 				"Je vais souvent au cinéma."
 			],
-			"difficulty": 30
+			"difficulty": 31
 		},
 		"place_parler": {
 			"importance": {
@@ -622,7 +622,7 @@
 			"fr": [
 				"Elle essaie de bien parler français."
 			],
-			"difficulty": 40
+			"difficulty": 41
 		},
 		"place_heureusement": {
 			"importance": {
@@ -634,7 +634,7 @@
 			"fr": [
 				"Heureusement, il est arrivé."
 			],
-			"difficulty": 42
+			"difficulty": 43
 		},
 		"place_poliment": {
 			"importance": {
@@ -646,7 +646,7 @@
 			"fr": [
 				"Il a répondu poliment."
 			],
-			"difficulty": 42
+			"difficulty": 43
 		}
 	}
 }

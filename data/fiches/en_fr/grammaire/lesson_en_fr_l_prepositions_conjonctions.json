@@ -22,7 +22,7 @@
 			"fr": [
 				"à"
 			],
-			"difficulty": 3
+			"difficulty": 2
 		},
 		"prep_de": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"de"
 			],
-			"difficulty": 3
+			"difficulty": 2
 		},
 		"prep_en": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"en"
 			],
-			"difficulty": 8
+			"difficulty": 7
 		},
 		"prep_dans": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"dans"
 			],
-			"difficulty": 4
+			"difficulty": 3
 		},
 		"prep_sur": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"sur"
 			],
-			"difficulty": 4
+			"difficulty": 3
 		},
 		"prep_sous": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"avec"
 			],
-			"difficulty": 3
+			"difficulty": 2
 		},
 		"prep_sans": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"pour"
 			],
-			"difficulty": 3
+			"difficulty": 2
 		},
 		"prep_par": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"par"
 			],
-			"difficulty": 8
+			"difficulty": 7
 		},
 		"prep_chez": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"chez"
 			],
-			"difficulty": 8
+			"difficulty": 9
 		},
 		"prep_entre": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"depuis"
 			],
-			"difficulty": 14
+			"difficulty": 13
 		},
 		"prep_pendant": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"à Paris"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"place_france": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"en France"
 			],
-			"difficulty": 16
+			"difficulty": 15
 		},
 		"place_canada": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"au Canada"
 			],
-			"difficulty": 18
+			"difficulty": 17
 		},
 		"place_usa": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"aux États-Unis"
 			],
-			"difficulty": 22
+			"difficulty": 21
 		},
 		"from_paris": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"du Canada"
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"from_usa": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"des États-Unis"
 			],
-			"difficulty": 22
+			"difficulty": 23
 		},
 		"ex_paris": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Je vais à Paris."
 			],
-			"difficulty": 14
+			"difficulty": 15
 		},
 		"ex_france": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"Elle habite en France."
 			],
-			"difficulty": 16
+			"difficulty": 17
 		},
 		"ex_cinema": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"Nous allons au cinéma."
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"ex_canada": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"Il vient du Canada."
 			],
-			"difficulty": 20
+			"difficulty": 21
 		},
 		"coord_et": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"ou"
 			],
-			"difficulty": 2
+			"difficulty": 1
 		},
 		"coord_mais": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"mais"
 			],
-			"difficulty": 4
+			"difficulty": 3
 		},
 		"coord_donc": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"donc"
 			],
-			"difficulty": 16
+			"difficulty": 15
 		},
 		"coord_car": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"fr": [
 				"ni"
 			],
-			"difficulty": 26
+			"difficulty": 25
 		},
 		"ex_paresseuse": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"fr": [
 				"Elle est intelligente mais paresseuse."
 			],
-			"difficulty": 20
+			"difficulty": 21
 		},
 		"ex_pleut_car": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"fr": [
 				"Je pars car il pleut."
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"ex_the_cafe": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"fr": [
 				"Tu veux du thé ou du café ?"
 			],
-			"difficulty": 16
+			"difficulty": 17
 		},
 		"sub_parce_que": {
 			"importance": {
@@ -502,7 +502,7 @@
 			"fr": [
 				"quand"
 			],
-			"difficulty": 8
+			"difficulty": 7
 		},
 		"sub_lorsque": {
 			"importance": {
@@ -514,7 +514,7 @@
 			"fr": [
 				"lorsque"
 			],
-			"difficulty": 20
+			"difficulty": 19
 		},
 		"sub_si": {
 			"importance": {
@@ -526,7 +526,7 @@
 			"fr": [
 				"si"
 			],
-			"difficulty": 8
+			"difficulty": 7
 		},
 		"sub_comme": {
 			"importance": {
@@ -538,7 +538,7 @@
 			"fr": [
 				"comme"
 			],
-			"difficulty": 16
+			"difficulty": 15
 		},
 		"sub_pendant_que": {
 			"importance": {
@@ -550,7 +550,7 @@
 			"fr": [
 				"pendant que"
 			],
-			"difficulty": 18
+			"difficulty": 17
 		},
 		"sub_avant_que": {
 			"importance": {
@@ -562,7 +562,7 @@
 			"fr": [
 				"avant que"
 			],
-			"difficulty": 26
+			"difficulty": 25
 		},
 		"sub_apres_que": {
 			"importance": {
@@ -574,7 +574,7 @@
 			"fr": [
 				"après que"
 			],
-			"difficulty": 26
+			"difficulty": 25
 		},
 		"ex_parce_que_pleut": {
 			"importance": {
@@ -586,7 +586,7 @@
 			"fr": [
 				"Je pars parce qu'il pleut."
 			],
-			"difficulty": 20
+			"difficulty": 21
 		},
 		"ex_quand_arrive": {
 			"importance": {
@@ -598,7 +598,7 @@
 			"fr": [
 				"Quand j'arrive, je t'appelle."
 			],
-			"difficulty": 20
+			"difficulty": 21
 		},
 		"ex_si_tu_veux": {
 			"importance": {
@@ -610,7 +610,7 @@
 			"fr": [
 				"Si tu veux, nous pouvons partir."
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"ex_lit_cuisine": {
 			"importance": {
@@ -622,7 +622,7 @@
 			"fr": [
 				"Elle lit pendant que je cuisine."
 			],
-			"difficulty": 28
+			"difficulty": 29
 		},
 		"expr_pied": {
 			"importance": {
@@ -658,7 +658,7 @@
 			"fr": [
 				"en voiture"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"expr_chez_moi": {
 			"importance": {
@@ -694,7 +694,7 @@
 			"fr": [
 				"par exemple"
 			],
-			"difficulty": 10
+			"difficulty": 11
 		},
 		"expr_tout_de_suite": {
 			"importance": {

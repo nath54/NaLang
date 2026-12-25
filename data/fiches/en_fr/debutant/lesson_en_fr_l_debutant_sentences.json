@@ -22,7 +22,7 @@
 			"fr": [
 				"Je parle français."
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"aff_habites": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"Tu habites à Paris."
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"aff_aime": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"Elle aime la musique."
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"aff_travaillons": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"Ils étudient le français."
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"aff_voiture": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"Je ne parle pas anglais."
 			],
-			"difficulty": 22
+			"difficulty": 23
 		},
 		"neg_ici": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"Tu n'habites pas ici."
 			],
-			"difficulty": 24
+			"difficulty": 25
 		},
 		"neg_cafe": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"Elle n'aime pas le café."
 			],
-			"difficulty": 24
+			"difficulty": 25
 		},
 		"neg_travaillons": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"Nous ne travaillons pas."
 			],
-			"difficulty": 24
+			"difficulty": 25
 		},
 		"neg_aime_pas": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"Je n'aime pas."
 			],
-			"difficulty": 20
+			"difficulty": 21
 		},
 		"q_int": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"Tu parles français ?"
 			],
-			"difficulty": 20
+			"difficulty": 21
 		},
 		"q_est_ce_que": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"Est-ce que tu parles français ?"
 			],
-			"difficulty": 22
+			"difficulty": 23
 		},
 		"q_inversion": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"Parles-tu français ?"
 			],
-			"difficulty": 22
+			"difficulty": 23
 		},
 		"qw_qui": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"qui"
 			],
-			"difficulty": 26
+			"difficulty": 25
 		},
 		"qw_que": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"que / quoi"
 			],
-			"difficulty": 24
+			"difficulty": 23
 		},
 		"qw_ou": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"où"
 			],
-			"difficulty": 22
+			"difficulty": 21
 		},
 		"qw_quand": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"quand"
 			],
-			"difficulty": 22
+			"difficulty": 21
 		},
 		"qw_comment": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"comment"
 			],
-			"difficulty": 24
+			"difficulty": 23
 		},
 		"qw_pourquoi": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"pourquoi"
 			],
-			"difficulty": 22
+			"difficulty": 21
 		},
 		"qw_combien": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"Où habites-tu ?"
 			],
-			"difficulty": 24
+			"difficulty": 25
 		},
 		"q_quand_arrives": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"Quand arrives-tu ?"
 			],
-			"difficulty": 24
+			"difficulty": 25
 		},
 		"q_comment_ca_va": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"Pourquoi apprends-tu le français ?"
 			],
-			"difficulty": 28
+			"difficulty": 29
 		},
 		"q_combien_livre": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"Combien coûte le livre ?"
 			],
-			"difficulty": 30
+			"difficulty": 31
 		},
 		"ans_oui": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"Oui."
 			],
-			"difficulty": 14
+			"difficulty": 13
 		},
 		"ans_non": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"Non."
 			],
-			"difficulty": 14
+			"difficulty": 13
 		},
 		"ans_oui_parle": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"Oui, je parle français."
 			],
-			"difficulty": 22
+			"difficulty": 23
 		},
 		"ans_non_anglais": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"Non, je ne parle pas anglais."
 			],
-			"difficulty": 24
+			"difficulty": 25
 		}
 	}
 }

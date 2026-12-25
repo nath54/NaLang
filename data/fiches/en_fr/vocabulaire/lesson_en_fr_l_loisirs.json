@@ -58,7 +58,7 @@
 			"fr": [
 				"le basket-ball"
 			],
-			"difficulty": 8
+			"difficulty": 9
 		},
 		"sport_natation": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"la natation"
 			],
-			"difficulty": 8
+			"difficulty": 9
 		},
 		"sport_cyclisme": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"l'équipe"
 			],
-			"difficulty": 7
+			"difficulty": 6
 		},
 		"sport_match": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"le match"
 			],
-			"difficulty": 6
+			"difficulty": 5
 		},
 		"sport_salle": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"la salle de sport"
 			],
-			"difficulty": 8
+			"difficulty": 7
 		},
 		"act_foot": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"jouer au football"
 			],
-			"difficulty": 12
+			"difficulty": 13
 		},
 		"act_tennis": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"jouer au tennis"
 			],
-			"difficulty": 12
+			"difficulty": 13
 		},
 		"act_velo": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"faire du vélo"
 			],
-			"difficulty": 12
+			"difficulty": 13
 		},
 		"act_nager": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"Je joue au tennis le samedi."
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"ex_velo": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"Elle fait du vélo tous les jours."
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"art_lecture": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"le livre"
 			],
-			"difficulty": 4
+			"difficulty": 3
 		},
 		"art_musique": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"le cinéma"
 			],
-			"difficulty": 6
+			"difficulty": 7
 		},
 		"art_film": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"le théâtre"
 			],
-			"difficulty": 10
+			"difficulty": 9
 		},
 		"verb_lire": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"jouer de la guitare"
 			],
-			"difficulty": 14
+			"difficulty": 15
 		},
 		"verb_dessiner": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"fr": [
 				"J'aime lire des romans."
 			],
-			"difficulty": 16
+			"difficulty": 17
 		},
 		"ex_guitare": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"fr": [
 				"Il joue de la guitare."
 			],
-			"difficulty": 14
+			"difficulty": 15
 		},
 		"leis_jeu": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"fr": [
 				"le jeu"
 			],
-			"difficulty": 6
+			"difficulty": 5
 		},
 		"leis_video": {
 			"importance": {
@@ -526,7 +526,7 @@
 			"fr": [
 				"la plage"
 			],
-			"difficulty": 5
+			"difficulty": 4
 		},
 		"leis_parc": {
 			"importance": {
@@ -538,7 +538,7 @@
 			"fr": [
 				"le parc"
 			],
-			"difficulty": 5
+			"difficulty": 4
 		},
 		"leis_jardin": {
 			"importance": {
@@ -562,7 +562,7 @@
 			"fr": [
 				"la photographie"
 			],
-			"difficulty": 14
+			"difficulty": 15
 		},
 		"leis_collection": {
 			"importance": {
@@ -586,7 +586,7 @@
 			"fr": [
 				"collectionner"
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"verb_cuisiner": {
 			"importance": {
@@ -610,7 +610,7 @@
 			"fr": [
 				"se promener"
 			],
-			"difficulty": 12
+			"difficulty": 13
 		},
 		"talk_passe_temps": {
 			"importance": {
@@ -658,7 +658,7 @@
 			"fr": [
 				"Je n'aime pas..."
 			],
-			"difficulty": 10
+			"difficulty": 11
 		},
 		"talk_prefere": {
 			"importance": {
@@ -682,7 +682,7 @@
 			"fr": [
 				"Que fais-tu pendant ton temps libre ?"
 			],
-			"difficulty": 26
+			"difficulty": 27
 		},
 		"ex_libre": {
 			"importance": {
@@ -694,7 +694,7 @@
 			"fr": [
 				"Pendant mon temps libre, je lis et je fais du sport."
 			],
-			"difficulty": 28
+			"difficulty": 29
 		},
 		"ex_plage": {
 			"importance": {
@@ -706,7 +706,7 @@
 			"fr": [
 				"Nous allons à la plage en été."
 			],
-			"difficulty": 20
+			"difficulty": 21
 		},
 		"ex_timbres": {
 			"importance": {
@@ -718,7 +718,7 @@
 			"fr": [
 				"Elle collectionne les timbres."
 			],
-			"difficulty": 24
+			"difficulty": 25
 		}
 	}
 }

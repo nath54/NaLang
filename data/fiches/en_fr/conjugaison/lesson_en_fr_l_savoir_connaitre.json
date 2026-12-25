@@ -22,7 +22,7 @@
 			"fr": [
 				"Je sais nager."
 			],
-			"difficulty": 36
+			"difficulty": 37
 		},
 		"savoir_piano": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"Il sait jouer du piano."
 			],
-			"difficulty": 34
+			"difficulty": 35
 		},
 		"savoir_lire": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"Nous savons lire."
 			],
-			"difficulty": 34
+			"difficulty": 35
 		},
 		"savoir_reponse": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"Je sais la réponse."
 			],
-			"difficulty": 32
+			"difficulty": 33
 		},
 		"savoir_ou": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"Elle sait où il habite."
 			],
-			"difficulty": 34
+			"difficulty": 35
 		},
 		"savoir_que": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"Je sais qu'il est là."
 			],
-			"difficulty": 32
+			"difficulty": 33
 		},
 		"savoir_si": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"Je ne sais pas s'il viendra."
 			],
-			"difficulty": 36
+			"difficulty": 37
 		},
 		"pres_savoir_je": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"je sais"
 			],
-			"difficulty": 28
+			"difficulty": 27
 		},
 		"pres_savoir_tu": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"tu sais"
 			],
-			"difficulty": 28
+			"difficulty": 27
 		},
 		"pres_savoir_il": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"il / elle sait"
 			],
-			"difficulty": 28
+			"difficulty": 27
 		},
 		"pres_savoir_nous": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"nous savons"
 			],
-			"difficulty": 30
+			"difficulty": 29
 		},
 		"pres_savoir_vous": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"vous savez"
 			],
-			"difficulty": 30
+			"difficulty": 29
 		},
 		"pres_savoir_ils": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"Tu connais Paris ?"
 			],
-			"difficulty": 32
+			"difficulty": 33
 		},
 		"connaitre_resto": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"Nous connaissons ce restaurant."
 			],
-			"difficulty": 34
+			"difficulty": 35
 		},
 		"connaitre_livre": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"Je connais ce livre."
 			],
-			"difficulty": 32
+			"difficulty": 33
 		},
 		"pres_connaitre_je": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"je connais"
 			],
-			"difficulty": 28
+			"difficulty": 27
 		},
 		"pres_connaitre_tu": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"fr": [
 				"tu connais"
 			],
-			"difficulty": 28
+			"difficulty": 27
 		},
 		"pres_connaitre_il": {
 			"importance": {
@@ -250,7 +250,7 @@
 			"fr": [
 				"il / elle connaît"
 			],
-			"difficulty": 28
+			"difficulty": 27
 		},
 		"pres_connaitre_nous": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"nous connaissons"
 			],
-			"difficulty": 32
+			"difficulty": 31
 		},
 		"pres_connaitre_vous": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"fr": [
 				"vous connaissez"
 			],
-			"difficulty": 32
+			"difficulty": 31
 		},
 		"pres_connaitre_ils": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"Je connais ton frère."
 			],
-			"difficulty": 34
+			"difficulty": 35
 		},
 		"contrast_quartier": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"fr": [
 				"Elle connaît ce quartier."
 			],
-			"difficulty": 36
+			"difficulty": 37
 		},
 		"expr_faire": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"fr": [
 				"savoir faire quelque chose"
 			],
-			"difficulty": 36
+			"difficulty": 37
 		},
 		"expr_que": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"connaître quelqu'un"
 			],
-			"difficulty": 40
+			"difficulty": 41
 		},
 		"expr_endroit": {
 			"importance": {
@@ -382,7 +382,7 @@
 			"fr": [
 				"Je sais compter."
 			],
-			"difficulty": 34
+			"difficulty": 35
 		},
 		"ex_ville": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"fr": [
 				"Je connais bien la ville."
 			],
-			"difficulty": 42
+			"difficulty": 43
 		},
 		"ex_depuis": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"fr": [
 				"Je le connais depuis deux ans."
 			],
-			"difficulty": 44
+			"difficulty": 45
 		}
 	}
 }

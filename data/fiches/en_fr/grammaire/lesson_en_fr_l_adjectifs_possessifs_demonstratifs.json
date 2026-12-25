@@ -22,7 +22,7 @@
 			"fr": [
 				"mon"
 			],
-			"difficulty": 8
+			"difficulty": 7
 		},
 		"my_f": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"fr": [
 				"ma"
 			],
-			"difficulty": 8
+			"difficulty": 7
 		},
 		"your_m": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"fr": [
 				"ton"
 			],
-			"difficulty": 8
+			"difficulty": 9
 		},
 		"your_f": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"fr": [
 				"ta"
 			],
-			"difficulty": 8
+			"difficulty": 9
 		},
 		"his_m": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"fr": [
 				"son"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"his_f": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"fr": [
 				"sa"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"our_m": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"fr": [
 				"notre"
 			],
-			"difficulty": 10
+			"difficulty": 9
 		},
 		"our_f": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"fr": [
 				"notre"
 			],
-			"difficulty": 10
+			"difficulty": 9
 		},
 		"your_formal_m": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"fr": [
 				"votre"
 			],
-			"difficulty": 12
+			"difficulty": 13
 		},
 		"your_formal_f": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"fr": [
 				"votre"
 			],
-			"difficulty": 12
+			"difficulty": 13
 		},
 		"their_m": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"fr": [
 				"leur"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"their_f": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"fr": [
 				"leur"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"my_pl": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"fr": [
 				"mes"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"your_pl": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"fr": [
 				"tes"
 			],
-			"difficulty": 12
+			"difficulty": 13
 		},
 		"his_pl": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"fr": [
 				"ses"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"our_pl": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"fr": [
 				"nos"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"your_formal_pl": {
 			"importance": {
@@ -214,7 +214,7 @@
 			"fr": [
 				"vos"
 			],
-			"difficulty": 14
+			"difficulty": 15
 		},
 		"their_pl": {
 			"importance": {
@@ -226,7 +226,7 @@
 			"fr": [
 				"leurs"
 			],
-			"difficulty": 14
+			"difficulty": 13
 		},
 		"my_father": {
 			"importance": {
@@ -262,7 +262,7 @@
 			"fr": [
 				"mes parents"
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"their_house": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"fr": [
 				"leurs enfants"
 			],
-			"difficulty": 22
+			"difficulty": 23
 		},
 		"mon_amie": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"fr": [
 				"mon amie"
 			],
-			"difficulty": 22
+			"difficulty": 23
 		},
 		"mon_ecole": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"fr": [
 				"ce"
 			],
-			"difficulty": 18
+			"difficulty": 17
 		},
 		"dem_cet": {
 			"importance": {
@@ -346,7 +346,7 @@
 			"fr": [
 				"cet"
 			],
-			"difficulty": 20
+			"difficulty": 19
 		},
 		"dem_cette": {
 			"importance": {
@@ -358,7 +358,7 @@
 			"fr": [
 				"cette"
 			],
-			"difficulty": 18
+			"difficulty": 17
 		},
 		"dem_ces": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"fr": [
 				"ces"
 			],
-			"difficulty": 18
+			"difficulty": 17
 		},
 		"this_book": {
 			"importance": {
@@ -430,7 +430,7 @@
 			"fr": [
 				"Il aime sa sœur."
 			],
-			"difficulty": 34
+			"difficulty": 35
 		},
 		"ex_frere": {
 			"importance": {
@@ -442,7 +442,7 @@
 			"fr": [
 				"Elle aime son frère."
 			],
-			"difficulty": 34
+			"difficulty": 35
 		},
 		"ex_journal": {
 			"importance": {
@@ -454,7 +454,7 @@
 			"fr": [
 				"Ce journal est intéressant."
 			],
-			"difficulty": 30
+			"difficulty": 31
 		},
 		"ex_voisin": {
 			"importance": {
@@ -466,7 +466,7 @@
 			"fr": [
 				"Cet homme est mon voisin."
 			],
-			"difficulty": 32
+			"difficulty": 33
 		},
 		"ex_grande": {
 			"importance": {
@@ -478,7 +478,7 @@
 			"fr": [
 				"Cette maison est grande."
 			],
-			"difficulty": 28
+			"difficulty": 29
 		},
 		"ex_belles": {
 			"importance": {
@@ -490,7 +490,7 @@
 			"fr": [
 				"Ces chaussures sont belles."
 			],
-			"difficulty": 30
+			"difficulty": 31
 		}
 	}
 }

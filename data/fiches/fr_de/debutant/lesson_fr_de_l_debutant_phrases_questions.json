@@ -22,7 +22,7 @@
 			"de": [
 				"was"
 			],
-			"difficulty": 4
+			"difficulty": 3
 		},
 		"w_wer": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"wer"
 			],
-			"difficulty": 4
+			"difficulty": 3
 		},
 		"w_wo": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"wo"
 			],
-			"difficulty": 4
+			"difficulty": 3
 		},
 		"w_woher": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"woher"
 			],
-			"difficulty": 6
+			"difficulty": 5
 		},
 		"w_wohin": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"wohin"
 			],
-			"difficulty": 6
+			"difficulty": 5
 		},
 		"w_wann": {
 			"importance": {
@@ -82,7 +82,7 @@
 			"de": [
 				"wann"
 			],
-			"difficulty": 4
+			"difficulty": 3
 		},
 		"w_warum": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"Doch"
 			],
-			"difficulty": 4
+			"difficulty": 3
 		},
 		"nicht": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"kein"
 			],
-			"difficulty": 6
+			"difficulty": 5
 		},
 		"keine": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"keine"
 			],
-			"difficulty": 6
+			"difficulty": 5
 		},
 		"keinen": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"keinen"
 			],
-			"difficulty": 6
+			"difficulty": 5
 		},
 		"trinken": {
 			"importance": {
@@ -202,7 +202,7 @@
 			"de": [
 				"trinken"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"lernen": {
 			"importance": {
@@ -238,7 +238,7 @@
 			"de": [
 				"kommen"
 			],
-			"difficulty": 12
+			"difficulty": 11
 		},
 		"verstehen": {
 			"importance": {
@@ -274,7 +274,7 @@
 			"de": [
 				"Anna lernt Deutsch."
 			],
-			"difficulty": 20
+			"difficulty": 21
 		},
 		"phrase_berlin": {
 			"importance": {
@@ -286,7 +286,7 @@
 			"de": [
 				"Wir wohnen in Berlin."
 			],
-			"difficulty": 20
+			"difficulty": 21
 		},
 		"q_eau": {
 			"importance": {
@@ -298,7 +298,7 @@
 			"de": [
 				"Trinkst du Wasser?"
 			],
-			"difficulty": 22
+			"difficulty": 23
 		},
 		"q_deutsch": {
 			"importance": {
@@ -310,7 +310,7 @@
 			"de": [
 				"Lernst du Deutsch?"
 			],
-			"difficulty": 22
+			"difficulty": 23
 		},
 		"q_berlin": {
 			"importance": {
@@ -322,7 +322,7 @@
 			"de": [
 				"Wohnst du in Berlin?"
 			],
-			"difficulty": 22
+			"difficulty": 23
 		},
 		"q_wo": {
 			"importance": {
@@ -334,7 +334,7 @@
 			"de": [
 				"Wo wohnst du?"
 			],
-			"difficulty": 24
+			"difficulty": 25
 		},
 		"q_was": {
 			"importance": {
@@ -370,7 +370,7 @@
 			"de": [
 				"Warum lernst du Deutsch?"
 			],
-			"difficulty": 26
+			"difficulty": 27
 		},
 		"neg_boire": {
 			"importance": {
@@ -394,7 +394,7 @@
 			"de": [
 				"Ich habe kein Buch."
 			],
-			"difficulty": 22
+			"difficulty": 23
 		},
 		"neg_temps": {
 			"importance": {
@@ -406,7 +406,7 @@
 			"de": [
 				"Ich habe keine Zeit."
 			],
-			"difficulty": 22
+			"difficulty": 23
 		},
 		"neg_comprendre": {
 			"importance": {
@@ -418,7 +418,7 @@
 			"de": [
 				"Ich verstehe nicht."
 			],
-			"difficulty": 20
+			"difficulty": 21
 		}
 	}
 }

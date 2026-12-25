@@ -22,7 +22,7 @@
 			"de": [
 				"und"
 			],
-			"difficulty": 4
+			"difficulty": 3
 		},
 		"oder": {
 			"importance": {
@@ -34,7 +34,7 @@
 			"de": [
 				"oder"
 			],
-			"difficulty": 4
+			"difficulty": 3
 		},
 		"aber": {
 			"importance": {
@@ -46,7 +46,7 @@
 			"de": [
 				"aber"
 			],
-			"difficulty": 4
+			"difficulty": 3
 		},
 		"denn": {
 			"importance": {
@@ -58,7 +58,7 @@
 			"de": [
 				"denn"
 			],
-			"difficulty": 6
+			"difficulty": 5
 		},
 		"sondern": {
 			"importance": {
@@ -70,7 +70,7 @@
 			"de": [
 				"sondern"
 			],
-			"difficulty": 8
+			"difficulty": 7
 		},
 		"doch": {
 			"importance": {
@@ -94,7 +94,7 @@
 			"de": [
 				"Ich mag Tee und Kaffee."
 			],
-			"difficulty": 14
+			"difficulty": 15
 		},
 		"ex_piano_guitare": {
 			"importance": {
@@ -106,7 +106,7 @@
 			"de": [
 				"Sie spielt Klavier und Gitarre."
 			],
-			"difficulty": 14
+			"difficulty": 15
 		},
 		"ex_oder": {
 			"importance": {
@@ -118,7 +118,7 @@
 			"de": [
 				"Möchtest du Tee oder Kaffee?"
 			],
-			"difficulty": 16
+			"difficulty": 17
 		},
 		"ex_muede": {
 			"importance": {
@@ -130,7 +130,7 @@
 			"de": [
 				"Er ist müde, aber glücklich."
 			],
-			"difficulty": 18
+			"difficulty": 19
 		},
 		"ex_krank": {
 			"importance": {
@@ -142,7 +142,7 @@
 			"de": [
 				"Ich bleibe zu Hause, denn ich bin krank."
 			],
-			"difficulty": 22
+			"difficulty": 23
 		},
 		"ex_morgen": {
 			"importance": {
@@ -154,7 +154,7 @@
 			"de": [
 				"Er kommt nicht heute, sondern morgen."
 			],
-			"difficulty": 24
+			"difficulty": 25
 		},
 		"ex_regnet": {
 			"importance": {
@@ -166,7 +166,7 @@
 			"de": [
 				"Es regnet, doch wir gehen spazieren."
 			],
-			"difficulty": 26
+			"difficulty": 27
 		},
 		"ex_kuchen": {
 			"importance": {
@@ -178,7 +178,7 @@
 			"de": [
 				"Ich besuche meine Eltern und sie backen Kuchen."
 			],
-			"difficulty": 28
+			"difficulty": 29
 		},
 		"ex_hunger": {
 			"importance": {
@@ -190,7 +190,7 @@
 			"de": [
 				"Ich habe Hunger, aber ich esse nicht."
 			],
-			"difficulty": 24
+			"difficulty": 25
 		}
 	}
 }
