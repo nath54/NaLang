@@ -3,9 +3,10 @@ extends RefCounted
 
 # Level assessment preparation, scoring and automatic mastery grants.
 #
-# A pair's user level is stored as an integer 0..100. When absent, the level is
-# "unknown" (-1) and every existing behaviour stays unchanged. The assessment
-# itself reuses the regular input quiz page through Global.quiz_is_level_assessment.
+# A pair's user difficulty score is stored as a continuous value 0..100. When
+# absent, the score is "unknown" (-1) and every existing behaviour stays
+# unchanged. Every finished quiz can move it slightly; a level assessment
+# replaces it from its own answers and refreshes automatic mastery grants.
 
 const ASSESSMENT_DIR: String = "user://assessment/"
 const PROFILE_PATH: String = "user://assessment/profile.json"
@@ -16,6 +17,7 @@ const ASSESSMENT_QUESTION_COUNT: int = 200
 const ASSESSMENT_MIN_QUESTIONS: int = 20
 const LOGISTIC_WIDTH: float = 10.0
 const QUIZ_LEVEL_SIGMA: float = 12.0
+const QUIZ_SCORE_UPDATE_ALPHA: float = 0.2
 const UNKNOWN_LEVEL: int = -1
 
 static var last_result: Dictionary = {};
@@ -58,42 +60,56 @@ static func _write_profile(profile: Dictionary) -> void:
 	handle.store_string(JSON.stringify(profile, "\t"));
 	handle.close();
 
-static func get_user_level(src: String, dst: String) -> int:
+static func get_user_score(src: String, dst: String) -> float:
 	var profile: Dictionary = _read_profile();
 	var pairs: Dictionary = profile.get("pairs", {});
 	var entry: Variant = pairs.get(_pair_key(src, dst), {});
 	if typeof(entry) != TYPE_DICTIONARY:
-		return UNKNOWN_LEVEL;
-	var raw: Variant = (entry as Dictionary).get("level", null);
+		return -1.0;
+	var data: Dictionary = entry as Dictionary;
+	var raw: Variant = data.get("score", null);
+	if raw == null:
+		raw = data.get("theta", null);
+	if raw == null:
+		raw = data.get("level", null);
 	if typeof(raw) == TYPE_INT:
-		var value: int = int(raw);
-		if value >= 0 and value <= 100:
+		var value: float = float(raw);
+		if value >= 0.0 and value <= 100.0:
 			return value;
 	elif typeof(raw) == TYPE_FLOAT:
-		var rounded: float = round(float(raw));
-		if is_equal_approx(float(raw), rounded):
-			var value: int = int(rounded);
-			if value >= 0 and value <= 100:
-				return value;
-	return UNKNOWN_LEVEL;
+		var value: float = float(raw);
+		if value >= 0.0 and value <= 100.0:
+			return value;
+	return -1.0;
+
+static func get_user_level(src: String, dst: String) -> int:
+	var score: float = get_user_score(src, dst);
+	if score < 0.0:
+		return UNKNOWN_LEVEL;
+	return clampi(roundi(score), 0, 100);
 
 static func has_user_level(src: String, dst: String) -> bool:
-	return get_user_level(src, dst) >= 0;
+	return get_user_score(src, dst) >= 0.0;
 
-static func set_user_level(src: String, dst: String, level: int, theta: float = -1.0) -> void:
+static func set_user_score(src: String, dst: String, score: float) -> void:
 	var profile: Dictionary = _read_profile();
 	var pairs: Dictionary = profile.get("pairs", {});
 	var key: String = _pair_key(src, dst);
 	var entry: Dictionary = {};
 	if typeof(pairs.get(key)) == TYPE_DICTIONARY:
 		entry = (pairs[key] as Dictionary).duplicate(true);
-	entry["level"] = clampi(level, 0, 100);
-	if theta >= 0.0:
-		entry["theta"] = theta;
+	var clamped: float = clampf(score, 0.0, 100.0);
+	entry["score"] = clamped;
+	entry["level"] = clampi(roundi(clamped), 0, 100);
+	entry["theta"] = clamped;
 	entry["updated_ts"] = int(Time.get_unix_time_from_system());
 	pairs[key] = entry;
 	profile["pairs"] = pairs;
 	_write_profile(profile);
+
+static func set_user_level(src: String, dst: String, level: int, theta: float = -1.0) -> void:
+	var score: float = theta if theta >= 0.0 else float(level);
+	set_user_score(src, dst, score);
 
 static func level_to_cefr(level: int) -> String:
 	var value: int = clampi(level, 0, 100);
@@ -115,6 +131,11 @@ static func format_level(level: int) -> String:
 	if level < 0:
 		return TranslationServer.translate("unknown");
 	return "%d (%s)" % [level, level_to_cefr(level)];
+
+static func format_score(score: float) -> String:
+	if score < 0.0:
+		return TranslationServer.translate("unknown");
+	return "%.1f (%s)" % [score, level_to_cefr(roundi(score))];
 
 static func reset_assessment_data() -> void:
 	if FileAccess.file_exists(PROFILE_PATH):
@@ -274,6 +295,8 @@ static func finish_assessment_session() -> void:
 	Global.quiz_score = 0.0;
 	Global.current_quiz_done_elements = {};
 	Global.current_quiz_availables_elements.clear();
+	Global.current_quiz_question_sens = Global.QUIZ_SENS_SRC_DST;
+	Global.current_quiz_question_start_ms = 0;
 
 static func prepare_assessment(src: String, dst: String) -> bool:
 	if src == dst or not (src in Global.LANGUAGES_NAMES) or not (dst in Global.LANGUAGES_NAMES):
@@ -553,24 +576,20 @@ static func load_level_history() -> Array[Dictionary]:
 
 static func log_level_snapshot(
 	source: String,
-	previous_level: int = -2,
+	previous_score: float = -2.0,
 	details: Dictionary = {}
 ) -> Dictionary:
 	var src: String = Global.current_lang_src;
 	var dst: String = Global.current_lang_dst;
 	var pair: String = _pair_key(src, dst);
-	var current_level: int = get_user_level(src, dst);
-	var old_level: int = current_level if previous_level == -2 else previous_level;
-	var delta: int = 0;
-	if current_level >= 0 and old_level >= 0:
-		delta = current_level - old_level;
+	var current_score: float = get_user_score(src, dst);
+	var old_score: float = current_score if previous_score == -2.0 else previous_score;
+	var delta: float = 0.0;
+	if current_score >= 0.0 and old_score >= 0.0:
+		delta = current_score - old_score;
 	var theta: float = float(details.get("score", -1.0));
 	if theta < 0.0:
-		var profile: Dictionary = _read_profile();
-		var pairs: Dictionary = profile.get("pairs", {});
-		var entry: Variant = pairs.get(pair, {});
-		if typeof(entry) == TYPE_DICTIONARY:
-			theta = float((entry as Dictionary).get("theta", -1.0));
+		theta = current_score;
 	var success_rate: float = float(details.get("success_rate", 0.0));
 	if not details.has("success_rate") and int(Global.quiz_nb_answers) > 0:
 		success_rate = clampf(
@@ -582,9 +601,15 @@ static func log_level_snapshot(
 		"schema": 1,
 		"ts": int(Time.get_unix_time_from_system()),
 		"pair": pair,
-		"level": current_level,
+		"score": current_score,
+		"level": (
+			clampi(roundi(current_score), 0, 100) if current_score >= 0.0 else -1
+		),
 		"theta": theta,
-		"previous_level": old_level,
+		"previous_score": old_score,
+		"previous_level": (
+			clampi(roundi(old_score), 0, 100) if old_score >= 0.0 else -1
+		),
 		"delta": delta,
 		"source": source,
 		"questions": int(Global.quiz_tot_questions),
@@ -603,6 +628,51 @@ static func log_level_snapshot(
 	handle.close();
 	return record;
 
+
+static func _estimate_quiz_theta(
+	answer_scores: Dictionary,
+	elements_by_key: Dictionary
+) -> float:
+	var entries: Array[Dictionary] = [];
+	for raw_key in answer_scores.keys():
+		var key: String = str(raw_key);
+		if not elements_by_key.has(key):
+			continue;
+		var raw_element: Variant = elements_by_key[key];
+		if typeof(raw_element) != TYPE_DICTIONARY:
+			continue;
+		var difficulty: int = get_element_difficulty(raw_element as Dictionary);
+		if difficulty < 0:
+			continue;
+		entries.append({
+			"difficulty": difficulty,
+			"score": clampf(float(answer_scores[raw_key]), 0.0, 1.0),
+		});
+	if entries.is_empty():
+		return -1.0;
+	return estimate_theta(entries);
+
+
+static func update_user_score_from_quiz(
+	answer_scores: Dictionary,
+	elements_by_key: Dictionary,
+	src: String,
+	dst: String,
+	_source: String = "quiz"
+) -> float:
+	var estimate: float = _estimate_quiz_theta(answer_scores, elements_by_key);
+	if estimate < 0.0:
+		return get_user_score(src, dst);
+	var previous: float = get_user_score(src, dst);
+	var next_score: float = estimate;
+	if previous >= 0.0:
+		next_score = clampf(
+			previous + QUIZ_SCORE_UPDATE_ALPHA * (estimate - previous),
+			0.0,
+			100.0
+		);
+	set_user_score(src, dst, next_score);
+	return next_score;
 
 static func analyze_answers(
 	answer_scores: Dictionary,
@@ -648,15 +718,19 @@ static func analyze_answers(
 		return {"ok": false, "reason": "no_answers"};
 	var theta: float = estimate_theta(entries);
 	var level: int = clampi(roundi(theta), 0, 100);
+	var mastery_level: int = clampi(int(floor(theta)), 0, 100);
 	var words_mastered: int = 0;
 	var lessons_mastered: int = 0;
-	var previous_level: int = get_user_level(src, dst);
+	var previous_score: float = get_user_score(src, dst);
+	var previous_level: int = (
+		clampi(roundi(previous_score), 0, 100) if previous_score >= 0.0 else -1
+	);
 	if apply_mastery:
 		# Mark lessons first: granting their sheet words would otherwise make the
 		# lesson look as if the user had already worked on it.
-		lessons_mastered = mark_lessons_mastered_for_level(src, dst, level);
-		words_mastered = mark_words_mastered_for_level(src, dst, level);
-		set_user_level(src, dst, level, theta);
+		lessons_mastered = mark_lessons_mastered_for_level(src, dst, mastery_level);
+		words_mastered = mark_words_mastered_for_level(src, dst, mastery_level);
+		set_user_score(src, dst, theta);
 		Tracking.flush();
 		CourseProgress.flush();
 	var success_rate: float = score_sum / float(entries.size());
@@ -677,10 +751,14 @@ static func analyze_answers(
 		"success_rate": success_rate,
 		"recall_score": recall_score,
 		"recognition_score": recognition_score,
-		"mastery_threshold": level,
+		"mastery_threshold": mastery_level,
 		"previous_level": previous_level,
+		"previous_score": previous_score,
 		"level_change": (
 			level - previous_level if previous_level >= 0 else 0
+		),
+		"score_change": (
+			theta - previous_score if previous_score >= 0.0 else 0.0
 		),
 		"mastered_words": words_mastered,
 		"mastered_lessons": lessons_mastered,

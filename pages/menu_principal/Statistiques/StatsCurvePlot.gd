@@ -110,8 +110,9 @@ func _draw() -> void:
 				plot_rect.end.y - plot_rect.size.y * success_ratio
 			));
 		if show_level:
+			var point_score: Variant = point.get("score", point.get("level", 0));
 			var level_ratio: float = clampf(
-				float(point.get("level", 0)) / 100.0,
+				float(point_score) / 100.0,
 				0.0,
 				1.0
 			);

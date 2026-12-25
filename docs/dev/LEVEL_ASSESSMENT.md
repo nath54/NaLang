@@ -552,14 +552,23 @@ long terme.
 - Une paire sans évaluation a le niveau spécial `unknown` (`-1` en interne).
   Tant que ce niveau est inconnu, tous les comportements existants restent
   inchangés : pas de pondération par difficulté, pas de maîtrise automatique.
-- Le niveau affiché et utilisé pour les grants est l'entier arrondi
-  `level = clamp(round(theta), 0, 100)`, avec la correspondance CEFR de la
+- Le score utilisateur est une valeur continue `score` de 0 à 100 (stockée
+  avec une précision décimale, ainsi que `theta`). Le niveau CEFR affiché est
+  dérivé de l'entier arrondi `round(score)`, avec la correspondance de la
   section 2.2 (`Pre-A1`, `A1`, `A2`, `B1`, `B2`, `C1`, `C2`).
+- Les grants automatiques de mots et leçons utilisent le seuil conservateur
+  `floor(score)`.
 - Chaque évaluation terminée est ajoutée à `user://assessment/history.jsonl`.
 - Chaque fin de quiz (quiz normal, validation de fiche de leçon ou évaluation
-  de niveau) ajoute également un instantané du niveau courant dans
-  `user://assessment/level_history.jsonl`. Un quiz normal ne modifie pas le
-  niveau : il enregistre le niveau courant avec `delta = 0`.
+  de niveau) ajoute un instantané du score courant dans
+  `user://assessment/level_history.jsonl` (champs `score` continu, `level`
+  arrondi, `previous_score`, `delta`).
+- À la fin d'un quiz normal ou d'une validation de leçon, le score est estimé
+  à partir des réponses de ce quiz (modèle logistique), puis le score courant
+  est rapproché de cette estimation avec un pas `alpha = 0,2`
+  (`score += 0,2 * (estimation - score)`). Si le score était inconnu, il est
+  initialisé à l'estimation. Une évaluation de niveau remplace directement le
+  score par son estimation complète (`alpha = 1`).
 
 ### 11.2 Session d'évaluation
 
@@ -609,9 +618,9 @@ long terme.
 
 ### 11.4 Sélection des quiz normaux
 
-- Quand le niveau utilisateur de la paire est connu, `QuizLib.get_quiz_weight`
-  multiplie le poids existant par une gaussienne centrée sur ce niveau :
-  `exp(-0.5 * ((difficulty - level) / sigma)^2)` avec `sigma = 12`.
+- Quand le score utilisateur de la paire est connu, `QuizLib.get_quiz_weight`
+  multiplie le poids existant par une gaussienne centrée sur ce score continu :
+  `exp(-0.5 * ((difficulty - score) / sigma)^2)` avec `sigma = 12`.
 - Les éléments sans difficulté connue gardent leur poids normal.
 - Quand le niveau utilisateur est `unknown`, aucun facteur n'est appliqué : le
   comportement actuel est strictement conservé.
@@ -625,10 +634,11 @@ long terme.
 - Pendant un quiz (saisie ou cartes), le score de difficulté estimé de la
   question courante est affiché au-dessus de la question (`Question difficulty:
   N` ou `unknown` si la difficulté est absente).
-- À la fin de chaque quiz, l'écran de résultats affiche le niveau courant et,
-  lorsqu'il a changé pendant une évaluation, l'ancien niveau, le nouveau et le
-  delta (`niveau → niveau (+/-N)`). Les quiz normaux indiquent que le niveau
-  est inchangé.
+- À la fin de chaque quiz, l'écran de résultats affiche le score courant et,
+  lorsqu'il a changé, l'ancien score, le nouveau et le delta décimal
+  (`score → score (+/-N.N)`). Les quiz normaux peuvent donc faire légèrement
+  varier le score ; s'il n'y a pas eu de variation visible, l'écran indique
+  `unchanged`.
 - La page Statistiques contient un nouveau graphe « Difficulty level over
   time » alimenté par `level_history.jsonl` (échelle 0–100). Il respecte les
   filtres de paire et de période de la page ; les points sans niveau connu ne

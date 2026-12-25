@@ -14,17 +14,22 @@ func _ready() -> void:
 	Tracking.flush();
 	%Label_Score.text = tr("Score: %1.1f / %d") % [Global.quiz_score, Global.quiz_nb_answers];
 	%Label_Commentaire.text = tr(Lib.get_quiz_result_comment_key());
-	var level_before: int = AssessmentLibScript.get_user_level(
+	var score_before: float = AssessmentLibScript.get_user_score(
 		Global.current_lang_src,
 		Global.current_lang_dst
 	);
+	var source_name: String = "quiz";
+	if Global.quiz_is_level_assessment:
+		source_name = "assessment";
+	elif Global.lesson_validation_active:
+		source_name = "lesson_validation";
 	if Global.quiz_is_level_assessment:
 		_title_label.text = tr("Level assessment results");
 		%AssessmentResultLabel.visible = true;
 		var result: Dictionary = AssessmentLibScript.analyze_score_level();
 		_assessment_result = result;
 		if bool(result.get("ok", false)):
-			var level_text: String = AssessmentLibScript.format_level(int(result.get("level", 0)));
+			var level_text: String = AssessmentLibScript.format_score(float(result.get("score", 0.0)));
 			%AssessmentResultLabel.text = tr("Estimated level: %s") % level_text;
 			%HintLabel.text = tr(
 				"Your estimated level is %s. Words and lessons below this level are now marked as mastered."
@@ -47,12 +52,20 @@ func _ready() -> void:
 		%HintLabel.text = tr(
 			"Practice again to improve your mastery; perfect answers earn a bonus in course exercises."
 		);
-	_log_level_progress(level_before);
+	if not Global.quiz_is_level_assessment:
+		AssessmentLibScript.update_user_score_from_quiz(
+			Global.current_quiz_done_elements,
+			Global.quiz_all_elements,
+			Global.current_lang_src,
+			Global.current_lang_dst,
+			source_name
+		);
+	_log_level_progress(score_before);
 	_configure_review_button();
 	%Bt_redo_Quiz.grab_focus();
 
 
-func _log_level_progress(previous_level: int) -> void:
+func _log_level_progress(previous_score: float) -> void:
 	var source: String = "quiz";
 	var details: Dictionary = {};
 	if Global.quiz_is_level_assessment:
@@ -62,24 +75,24 @@ func _log_level_progress(previous_level: int) -> void:
 		source = "lesson_validation";
 	var entry: Dictionary = AssessmentLibScript.log_level_snapshot(
 		source,
-		previous_level,
+		previous_score,
 		details
 	);
-	var current_level: int = int(entry.get("level", -1));
-	if current_level < 0:
+	var current_score: float = float(entry.get("score", -1.0));
+	if current_score < 0.0:
 		_level_change_label.text = tr("Difficulty level: unknown");
 		return;
-	var current_text: String = AssessmentLibScript.format_level(current_level);
-	if previous_level < 0:
+	var current_text: String = AssessmentLibScript.format_score(current_score);
+	if previous_score < 0.0:
 		_level_change_label.text = tr("Difficulty level: %s (new assessment)") % current_text;
 		return;
-	if previous_level == current_level:
+	var delta: float = current_score - previous_score;
+	if absf(delta) < 0.05:
 		_level_change_label.text = tr("Difficulty level: %s (unchanged)") % current_text;
 		return;
-	var delta: int = current_level - previous_level;
-	var delta_text: String = ("+%d" % delta) if delta > 0 else str(delta);
+	var delta_text: String = ("+%.1f" % delta) if delta > 0.0 else ("%.1f" % delta);
 	_level_change_label.text = tr("Difficulty level: %s → %s (%s)") % [
-		AssessmentLibScript.format_level(previous_level),
+		AssessmentLibScript.format_score(previous_score),
 		current_text,
 		delta_text,
 	];

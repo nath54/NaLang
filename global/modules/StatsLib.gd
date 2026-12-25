@@ -287,8 +287,13 @@ static func build_level_curve(
 		var record_pair: String = str(record.get("pair", ""));
 		if pair_mode == StatsLib.PAIR_CURRENT and record_pair != pair_key:
 			continue;
-		var level: int = int(record.get("level", -1));
-		if level < 0 or level > 100:
+		var raw_score: Variant = record.get("score", null);
+		if raw_score == null:
+			raw_score = record.get("theta", null);
+		if raw_score == null:
+			raw_score = record.get("level", -1);
+		var score: float = float(raw_score);
+		if score < 0.0 or score > 100.0:
 			continue;
 		var ts: int = int(record.get("ts", 0));
 		if cutoff > 0 and ts < cutoff:
@@ -296,10 +301,12 @@ static func build_level_curve(
 		result.append({
 			"ts": ts,
 			"pair": record_pair,
-			"level": level,
-			"theta": float(record.get("theta", float(level))),
+			"score": score,
+			"level": clampi(roundi(score), 0, 100),
+			"theta": float(record.get("theta", score)),
+			"previous_score": float(record.get("previous_score", -1.0)),
 			"previous_level": int(record.get("previous_level", -1)),
-			"delta": int(record.get("delta", 0)),
+			"delta": float(record.get("delta", 0.0)),
 			"source": str(record.get("source", "")),
 			"answers": int(record.get("answers", 0)),
 			"success_rate": float(record.get("success_rate", 0.0)),

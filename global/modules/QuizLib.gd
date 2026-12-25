@@ -338,13 +338,13 @@ static func get_quiz_weight(element_key: String) -> float:
 	var weight: float = pow(maxf(importance, QUIZ_WEIGHT_EPSILON), alpha);
 	weight *= pow(maxf(1.0 - knowledge, QUIZ_WEIGHT_EPSILON), beta);
 	weight *= 1.0 + explore * Global.rng.randf();
-	var user_level: int = AssessmentLibScript.get_user_level(
+	var user_score: float = AssessmentLibScript.get_user_score(
 		Global.current_lang_src,
 		Global.current_lang_dst
 	);
 	var difficulty: int = AssessmentLibScript.get_element_difficulty(element);
-	if user_level >= 0 and difficulty >= 0:
-		var distance: float = float(difficulty - user_level);
+	if user_score >= 0.0 and difficulty >= 0:
+		var distance: float = float(difficulty) - user_score;
 		var sigma: float = AssessmentLibScript.QUIZ_LEVEL_SIGMA;
 		var gaussian: float = exp(-0.5 * (distance * distance) / (sigma * sigma));
 		weight *= maxf(gaussian, QUIZ_WEIGHT_EPSILON);

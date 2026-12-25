@@ -436,6 +436,11 @@ func _test_level_assessment() -> void:
 	_eq(AssessmentLibScript.get_user_level("__xx", "__yy"), -1, "unknown user level by default")
 	AssessmentLibScript.set_user_level("__xx", "__yy", 72, 71.5)
 	_eq(AssessmentLibScript.get_user_level("__xx", "__yy"), 72, "user level persisted")
+	_approx(
+		AssessmentLibScript.get_user_score("__xx", "__yy"),
+		71.5,
+		"continuous user score persisted"
+	)
 	_eq(AssessmentLibScript.level_to_cefr(72), "C1", "level to CEFR mapping")
 	# Logistic estimate: symmetrical answers around difficulty 50 -> level 50.
 	var symmetric: Array[Dictionary] = [
@@ -469,6 +474,17 @@ func _test_level_assessment() -> void:
 	_eq(int(result.get("seed", 0)), 42, "assessment seed kept")
 	Global.quiz_tot_questions = old_tot
 	Global.quiz_level_assessment_seed = old_seed
+	# A normal quiz nudges the continuous score instead of leaving it fixed.
+	AssessmentLibScript.set_user_score("fr", "de", 71.0)
+	var nudged: float = AssessmentLibScript.update_user_score_from_quiz(
+		answers,
+		elements,
+		"fr",
+		"de",
+		"quiz"
+	)
+	_approx(nudged, 66.8, "normal quiz nudges continuous score")
+	_check(not is_equal_approx(nudged, roundf(nudged)), "user score is not only integer")
 	# Word grants: only unknown score words at or below level, never unknown difficulty.
 	var sheet_id: String = "__test_assessment_grants"
 	var path: String = _tmp_sheet(sheet_id, {
@@ -524,8 +540,8 @@ func _test_level_assessment() -> void:
 		AssessmentLibScript.finish_assessment_session()
 		_check(not Global.quiz_is_level_assessment, "assessment flag cleared after finish")
 	# Each quiz end logs a level snapshot; the stats curve reads that history.
-	AssessmentLibScript.set_user_level("fr", "de", 72, 71.5)
-	var logged: Dictionary = AssessmentLibScript.log_level_snapshot("quiz", 70)
+	AssessmentLibScript.set_user_level("fr", "de", 72, 72.0)
+	var logged: Dictionary = AssessmentLibScript.log_level_snapshot("quiz", 70.0)
 	_eq(int(logged.get("level", -1)), 72, "level snapshot stores current level")
 	_eq(int(logged.get("delta", 0)), 2, "level snapshot stores delta")
 	var level_history: Array[Dictionary] = AssessmentLibScript.load_level_history()

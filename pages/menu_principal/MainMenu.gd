@@ -17,11 +17,11 @@ func _ready() -> void:
 
 
 func _refresh_level_row() -> void:
-	var level: int = AssessmentLibScript.get_user_level(
+	var score: float = AssessmentLibScript.get_user_score(
 		Global.current_lang_src,
 		Global.current_lang_dst
 	);
-	%LevelLabel.text = tr("Current level: %s") % AssessmentLibScript.format_level(level);
+	%LevelLabel.text = tr("Current level: %s") % AssessmentLibScript.format_score(score);
 
 
 func _on_bt_level_assessment_pressed() -> void:

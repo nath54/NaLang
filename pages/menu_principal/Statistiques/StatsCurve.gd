@@ -61,8 +61,8 @@ func _apply() -> void:
 	_legend_success_label.text = tr("Success rate: %d %%") % int(
 		round(float(last.get("success_rate", 0.0)) * 100.0)
 	);
-	_legend_level_label.text = tr("Level: %d") % int(
-		last.get("level", 0)
+	_legend_level_label.text = tr("Level: %.1f") % float(
+		last.get("score", last.get("level", 0))
 	);
 
 
