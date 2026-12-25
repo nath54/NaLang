@@ -1794,6 +1794,10 @@ func _test_static_translations() -> void:
 	_eq(change_label.text, "Change", "main menu change translation");
 	var tagline: RichTextLabel = node.get_node("CenterContainer/VBoxContainer/RichTextLabel");
 	_eq(tagline.text, "Learn new languages more easily!", "main menu tagline translation");
+	var cap_row: HBoxContainer = node.get_node("%CapRow") as HBoxContainer;
+	_check(cap_row.get_child_count() == 2, "main menu cap row has label and button");
+	_check(cap_row.get_child(0) == node.get_node("%CapLabel"), "cap label is first in cap row");
+	_check(cap_row.get_child(1) == node.get_node("%Bt_CapLesson"), "cap lesson button is second in cap row");
 	remove_child(node);
 	node.free();
 	TranslationServer.set_locale(original_locale);

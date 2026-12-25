@@ -175,16 +175,29 @@ custom_minimum_size = Vector2(220, 50)
 layout_mode = 2
 text = "Level assessment"
 
-[node name="CapLabel" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2" unique_id=2100000501]
+[node name="CapRow" type="HBoxContainer" parent="CenterContainer/VBoxContainer/VBoxContainer2" unique_id=2100000500]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="CapLabel" type="Label" parent="CenterContainer/VBoxContainer/VBoxContainer2/CapRow" unique_id=2100000501]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.95, 0.64, 0.16, 1)
 theme_override_font_sizes/font_size = 14
 text = ""
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
+
+[node name="Bt_CapLesson" type="Button" parent="CenterContainer/VBoxContainer/VBoxContainer2/CapRow" unique_id=2100000502]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 40)
+layout_mode = 2
+text = "Go to lesson"
 
 [node name="HSeparator4" type="HSeparator" parent="CenterContainer/VBoxContainer" unique_id=1788046234]
 layout_mode = 2
@@ -420,6 +433,7 @@ vertical_alignment = 1
 
 [connection signal="pressed" from="CenterContainer/VBoxContainer/VBoxContainer2/HBoxContainer2/CenterContainer/Bt_Change_Lang" to="." method="_on_bt_change_lang_pressed"]
 [connection signal="pressed" from="CenterContainer/VBoxContainer/VBoxContainer2/LevelRow/Bt_LevelAssessment" to="." method="_on_bt_level_assessment_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/VBoxContainer2/CapRow/Bt_CapLesson" to="." method="_on_bt_cap_lesson_pressed"]
 [connection signal="pressed" from="CenterContainer/VBoxContainer/GridContainer/Bt_NotionsImportantes" to="." method="_on_bt_notions_importantes_pressed"]
 [connection signal="pressed" from="CenterContainer/VBoxContainer/GridContainer/Bt_MoreDataAndTools" to="." method="_on_bt_more_data_and_tools_pressed"]
 [connection signal="pressed" from="CenterContainer/VBoxContainer/GridContainer/Bt_FichesCustoms" to="." method="_on_bt_fiches_customs_pressed"]

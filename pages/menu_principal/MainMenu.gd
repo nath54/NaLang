@@ -3,6 +3,8 @@ extends Control
 const AssessmentLibScript = preload("res://global/modules/AssessmentLib.gd");
 const LessonPlanLibScript = preload("res://global/modules/LessonPlanLib.gd");
 
+var _cap_lesson_course_path: String = "";
+
 
 func _ready() -> void:
 	# Premier lancement : aucune sauvegarde utilisateur -> page de bienvenue.
@@ -31,9 +33,21 @@ func _refresh_level_row() -> void:
 			str(progress.get("cap_lesson_title", "")),
 			int(progress.get("cap_difficulty", 0)),
 		];
-		%CapLabel.visible = true;
+		_cap_lesson_course_path = str(progress.get("cap_course_path", ""));
+		%Bt_CapLesson.visible = not _cap_lesson_course_path.is_empty();
+		%CapRow.visible = true;
 	else:
-		%CapLabel.visible = false;
+		_cap_lesson_course_path = "";
+		%CapRow.visible = false;
+
+
+func _on_bt_cap_lesson_pressed() -> void:
+	if _cap_lesson_course_path.is_empty():
+		return;
+	Global.course_return_path = _cap_lesson_course_path;
+	get_tree().change_scene_to_file(
+		"res://pages/menu_principal/NotionsImportantes/Cours.tscn"
+	);
 
 
 func _on_bt_level_assessment_pressed() -> void:
