@@ -17,10 +17,13 @@
 				"default": 0.5
 			},
 			"fr": [
-				"mon / ma / mes (je)"
+				"mon (je, possessif de base)",
+				"ma (je, possessif de base)",
+				"mes (je, possessif de base)"
 			],
 			"de": [
-				"mein"
+				"mein",
+				"Possessivpronomen, 1. Person Singular (Stamm)"
 			],
 			"difficulty": 15
 		},
@@ -29,10 +32,13 @@
 				"default": 0.5
 			},
 			"fr": [
-				"ton / ta / tes (tu)"
+				"ton (tu, possessif de base)",
+				"ta (tu, possessif de base)",
+				"tes (tu, possessif de base)"
 			],
 			"de": [
-				"dein"
+				"dein",
+				"Possessivpronomen, 2. Person Singular (Stamm)"
 			],
 			"difficulty": 15
 		},
@@ -41,10 +47,13 @@
 				"default": 0.5
 			},
 			"fr": [
-				"son / sa / ses (il)"
+				"son (il, possessif de base)",
+				"sa (il, possessif de base)",
+				"ses (il, possessif de base)"
 			],
 			"de": [
-				"sein"
+				"sein",
+				"Possessivpronomen, 3. Person Singular Maskulinum (Stamm)"
 			],
 			"difficulty": 15
 		},
@@ -53,10 +62,13 @@
 				"default": 0.5
 			},
 			"fr": [
-				"son / sa / ses (elle)"
+				"son (elle, possessif de base)",
+				"sa (elle, possessif de base)",
+				"ses (elle, possessif de base)"
 			],
 			"de": [
-				"ihr"
+				"ihr",
+				"Possessivpronomen, 3. Person Singular Femininum (Stamm)"
 			],
 			"difficulty": 15
 		},
@@ -65,10 +77,13 @@
 				"default": 0.5
 			},
 			"fr": [
-				"son / sa / ses (neutre)"
+				"son (neutre, possessif de base)",
+				"sa (neutre, possessif de base)",
+				"ses (neutre, possessif de base)"
 			],
 			"de": [
-				"sein"
+				"sein",
+				"Possessivpronomen, 3. Person Singular Neutrum (Stamm)"
 			],
 			"difficulty": 15
 		},
@@ -77,10 +92,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"notre / nos (nous)"
+				"notre (nous, possessif de base)",
+				"nos (nous, possessif de base)"
 			],
 			"de": [
-				"unser"
+				"unser",
+				"Possessivpronomen, 1. Person Plural (Stamm)"
 			],
 			"difficulty": 18
 		},
@@ -89,10 +106,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"votre / vos (vous, pluriel informel)"
+				"votre (vous, pluriel informel, possessif de base)",
+				"vos (vous, pluriel informel, possessif de base)"
 			],
 			"de": [
-				"euer"
+				"euer",
+				"Possessivpronomen, 2. Person Plural informell (Stamm)"
 			],
 			"difficulty": 18
 		},
@@ -101,10 +120,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"leur / leurs (ils / elles)"
+				"leur (ils / elles, possessif de base)",
+				"leurs (ils / elles, possessif de base)"
 			],
 			"de": [
-				"ihr"
+				"ihr",
+				"Possessivpronomen, 3. Person Plural (Stamm)"
 			],
 			"difficulty": 19
 		},
@@ -113,10 +134,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"votre / vos (vous, formel)"
+				"votre (vous, formel, possessif de base)",
+				"vos (vous, formel, possessif de base)"
 			],
 			"de": [
-				"Ihr"
+				"Ihr",
+				"Possessivpronomen, Höflichkeitsform (Stamm)"
 			],
 			"difficulty": 22
 		},
@@ -125,10 +148,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"mon père (masculin, nominatif)",
 				"mon père"
 			],
 			"de": [
-				"mein Vater"
+				"mein Vater",
+				"mein Vater (Maskulinum, Nominativ)"
 			],
 			"difficulty": 18
 		},
@@ -137,10 +162,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"ma mère (féminin, nominatif)",
 				"ma mère"
 			],
 			"de": [
-				"meine Mutter"
+				"meine Mutter",
+				"meine Mutter (Femininum, Nominativ)"
 			],
 			"difficulty": 18
 		},
@@ -149,10 +176,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"mon enfant (neutre, nominatif)",
 				"mon enfant"
 			],
 			"de": [
-				"mein Kind"
+				"mein Kind",
+				"mein Kind (Neutrum, Nominativ)"
 			],
 			"difficulty": 18
 		},
@@ -161,10 +190,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"mes enfants (pluriel, nominatif)",
 				"mes enfants"
 			],
 			"de": [
-				"meine Kinder"
+				"meine Kinder",
+				"meine Kinder (Plural, Nominativ)"
 			],
 			"difficulty": 20
 		},
@@ -173,10 +204,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"mon père (accusatif)"
+				"mon père (masculin, accusatif)",
+				"mon père"
 			],
 			"de": [
-				"meinen Vater"
+				"meinen Vater",
+				"meinen Vater (Maskulinum, Akkusativ)"
 			],
 			"difficulty": 20
 		},
@@ -185,10 +218,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"ma mère (accusatif)"
+				"ma mère (féminin, accusatif)",
+				"ma mère"
 			],
 			"de": [
-				"meine Mutter"
+				"meine Mutter",
+				"meine Mutter (Femininum, Akkusativ)"
 			],
 			"difficulty": 20
 		},
@@ -197,10 +232,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"mon enfant (accusatif)"
+				"mon enfant (neutre, accusatif)",
+				"mon enfant"
 			],
 			"de": [
-				"mein Kind"
+				"mein Kind",
+				"mein Kind (Neutrum, Akkusativ)"
 			],
 			"difficulty": 20
 		},
@@ -209,10 +246,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"mes enfants (accusatif)"
+				"mes enfants (pluriel, accusatif)",
+				"mes enfants"
 			],
 			"de": [
-				"meine Kinder"
+				"meine Kinder",
+				"meine Kinder (Plural, Akkusativ)"
 			],
 			"difficulty": 20
 		},
@@ -221,10 +260,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"à mon père (masculin, datif)",
 				"à mon père"
 			],
 			"de": [
-				"meinem Vater"
+				"meinem Vater",
+				"meinem Vater (Maskulinum, Dativ)"
 			],
 			"difficulty": 22
 		},
@@ -233,10 +274,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"à ma mère (féminin, datif)",
 				"à ma mère"
 			],
 			"de": [
-				"meiner Mutter"
+				"meiner Mutter",
+				"meiner Mutter (Femininum, Dativ)"
 			],
 			"difficulty": 22
 		},
@@ -245,10 +288,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"à mon enfant (neutre, datif)",
 				"à mon enfant"
 			],
 			"de": [
-				"meinem Kind"
+				"meinem Kind",
+				"meinem Kind (Neutrum, Dativ)"
 			],
 			"difficulty": 22
 		},
@@ -257,10 +302,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"à mes enfants (pluriel, datif)",
 				"à mes enfants"
 			],
 			"de": [
-				"meinen Kindern"
+				"meinen Kindern",
+				"meinen Kindern (Plural, Dativ)"
 			],
 			"difficulty": 22
 		},
@@ -269,10 +316,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"de mon père (masculin, génitif)",
 				"de mon père"
 			],
 			"de": [
-				"meines Vaters"
+				"meines Vaters",
+				"meines Vaters (Maskulinum, Genitiv)"
 			],
 			"difficulty": 24
 		},
@@ -281,10 +330,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"de ma mère (féminin, génitif)",
 				"de ma mère"
 			],
 			"de": [
-				"meiner Mutter"
+				"meiner Mutter",
+				"meiner Mutter (Femininum, Genitiv)"
 			],
 			"difficulty": 24
 		},
@@ -293,10 +344,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"de mon enfant (neutre, génitif)",
 				"de mon enfant"
 			],
 			"de": [
-				"meines Kindes"
+				"meines Kindes",
+				"meines Kindes (Neutrum, Genitiv)"
 			],
 			"difficulty": 24
 		},
@@ -305,10 +358,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"de mes enfants (pluriel, génitif)",
 				"de mes enfants"
 			],
 			"de": [
-				"meiner Kinder"
+				"meiner Kinder",
+				"meiner Kinder (Plural, Genitiv)"
 			],
 			"difficulty": 24
 		},
@@ -317,10 +372,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"ta mère (féminin)",
 				"ta mère"
 			],
 			"de": [
-				"deine Mutter"
+				"deine Mutter",
+				"deine Mutter (Femininum)"
 			],
 			"difficulty": 20
 		},
@@ -329,10 +386,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"tes enfants (pluriel)",
 				"tes enfants"
 			],
 			"de": [
-				"deine Kinder"
+				"deine Kinder",
+				"deine Kinder (Plural)"
 			],
 			"difficulty": 20
 		},
@@ -341,10 +400,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"sa mère (à lui)"
+				"sa mère (à lui, féminin)",
+				"sa mère"
 			],
 			"de": [
-				"seine Mutter"
+				"seine Mutter",
+				"seine Mutter (Maskulinum als Besitzer, Femininum)"
 			],
 			"difficulty": 20
 		},
@@ -353,10 +414,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"ses enfants (à lui)"
+				"ses enfants (à lui, pluriel)",
+				"ses enfants"
 			],
 			"de": [
-				"seine Kinder"
+				"seine Kinder",
+				"seine Kinder (Maskulinum als Besitzer, Plural)"
 			],
 			"difficulty": 20
 		},
@@ -365,10 +428,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"sa mère (à elle)"
+				"sa mère (à elle, féminin)",
+				"sa mère"
 			],
 			"de": [
-				"ihre Mutter"
+				"ihre Mutter",
+				"ihre Mutter (Femininum als Besitzerin, Femininum)"
 			],
 			"difficulty": 20
 		},
@@ -377,10 +442,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"ses enfants (à elle)"
+				"ses enfants (à elle, pluriel)",
+				"ses enfants"
 			],
 			"de": [
-				"ihre Kinder"
+				"ihre Kinder",
+				"ihre Kinder (Femininum als Besitzerin, Plural)"
 			],
 			"difficulty": 20
 		},
@@ -389,10 +456,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"sa mère (neutre)"
+				"sa mère (neutre, féminin)",
+				"sa mère"
 			],
 			"de": [
-				"seine Mutter"
+				"seine Mutter",
+				"seine Mutter (Neutrum als Besitzer, Femininum)"
 			],
 			"difficulty": 20
 		},
@@ -401,10 +470,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"ses enfants (neutre)"
+				"ses enfants (neutre, pluriel)",
+				"ses enfants"
 			],
 			"de": [
-				"seine Kinder"
+				"seine Kinder",
+				"seine Kinder (Neutrum als Besitzer, Plural)"
 			],
 			"difficulty": 20
 		},
@@ -413,10 +484,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"notre mère (féminin)",
 				"notre mère"
 			],
 			"de": [
-				"unsere Mutter"
+				"unsere Mutter",
+				"unsere Mutter (Femininum)"
 			],
 			"difficulty": 20
 		},
@@ -425,10 +498,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"nos enfants (pluriel)",
 				"nos enfants"
 			],
 			"de": [
-				"unsere Kinder"
+				"unsere Kinder",
+				"unsere Kinder (Plural)"
 			],
 			"difficulty": 22
 		},
@@ -437,10 +512,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"votre mère (pluriel informel)"
+				"votre mère (pluriel informel, féminin)",
+				"votre mère"
 			],
 			"de": [
-				"eure Mutter"
+				"eure Mutter",
+				"eure Mutter (2. Person Plural informell, Femininum)"
 			],
 			"difficulty": 22
 		},
@@ -449,10 +526,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"vos enfants (pluriel informel)"
+				"vos enfants (pluriel informel, pluriel)",
+				"vos enfants"
 			],
 			"de": [
-				"eure Kinder"
+				"eure Kinder",
+				"eure Kinder (2. Person Plural informell, Plural)"
 			],
 			"difficulty": 22
 		},
@@ -461,10 +540,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"leur mère (féminin)",
 				"leur mère"
 			],
 			"de": [
-				"ihre Mutter"
+				"ihre Mutter",
+				"ihre Mutter (3. Person Plural, Femininum)"
 			],
 			"difficulty": 22
 		},
@@ -473,10 +554,12 @@
 				"default": 0.5
 			},
 			"fr": [
+				"leurs enfants (pluriel)",
 				"leurs enfants"
 			],
 			"de": [
-				"ihre Kinder"
+				"ihre Kinder",
+				"ihre Kinder (3. Person Plural, Plural)"
 			],
 			"difficulty": 22
 		},
@@ -485,10 +568,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"votre mère (formel)"
+				"votre mère (formel, féminin)",
+				"votre mère"
 			],
 			"de": [
-				"Ihre Mutter"
+				"Ihre Mutter",
+				"Ihre Mutter (Höflichkeitsform, Femininum)"
 			],
 			"difficulty": 24
 		},
@@ -497,10 +582,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"vos enfants (formel)"
+				"vos enfants (formel, pluriel)",
+				"vos enfants"
 			],
 			"de": [
-				"Ihre Kinder"
+				"Ihre Kinder",
+				"Ihre Kinder (Höflichkeitsform, Plural)"
 			],
 			"difficulty": 24
 		},
@@ -512,7 +599,8 @@
 				"Ce n'est pas mon problème."
 			],
 			"de": [
-				"Das ist nicht mein Bier."
+				"Das ist nicht mein Bier.",
+				"Das ist nicht mein Bier. (Redewendung)"
 			],
 			"difficulty": 27
 		},
@@ -524,7 +612,8 @@
 				"J'ai fait de mon mieux."
 			],
 			"de": [
-				"Ich habe mein Bestes gegeben."
+				"Ich habe mein Bestes gegeben.",
+				"Ich habe mein Bestes gegeben. (Redewendung)"
 			],
 			"difficulty": 27
 		},
@@ -536,7 +625,8 @@
 				"C'est son sac (à elle)."
 			],
 			"de": [
-				"Das ist ihre Tasche."
+				"Das ist ihre Tasche.",
+				"Das ist ihre Tasche. (Redewendung)"
 			],
 			"difficulty": 27
 		}

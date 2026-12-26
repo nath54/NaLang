@@ -17,10 +17,11 @@
 				"default": 0.5
 			},
 			"fr": [
-				"je (accusatif)"
+				"me (pronom réfléchi, accusatif, 1re personne du singulier)"
 			],
 			"de": [
-				"mich"
+				"mich",
+				"Reflexivpronomen 1. Person Singular (Akkusativ)"
 			],
 			"difficulty": 15
 		},
@@ -29,10 +30,11 @@
 				"default": 0.5
 			},
 			"fr": [
-				"je (datif)"
+				"me (pronom réfléchi, datif, 1re personne du singulier)"
 			],
 			"de": [
-				"mir"
+				"mir",
+				"Reflexivpronomen 1. Person Singular (Dativ)"
 			],
 			"difficulty": 19
 		},
@@ -41,10 +43,11 @@
 				"default": 0.5
 			},
 			"fr": [
-				"tu (accusatif)"
+				"te (pronom réfléchi, accusatif, 2e personne du singulier)"
 			],
 			"de": [
-				"dich"
+				"dich",
+				"Reflexivpronomen 2. Person Singular (Akkusativ)"
 			],
 			"difficulty": 15
 		},
@@ -53,10 +56,11 @@
 				"default": 0.5
 			},
 			"fr": [
-				"tu (datif)"
+				"te (pronom réfléchi, datif, 2e personne du singulier)"
 			],
 			"de": [
-				"dir"
+				"dir",
+				"Reflexivpronomen 2. Person Singular (Dativ)"
 			],
 			"difficulty": 19
 		},
@@ -65,10 +69,11 @@
 				"default": 0.5
 			},
 			"fr": [
-				"il / elle / neutre (accusatif)"
+				"se (pronom réfléchi, accusatif, 3e personne du singulier)"
 			],
 			"de": [
-				"sich"
+				"sich",
+				"Reflexivpronomen 3. Person Singular (Akkusativ)"
 			],
 			"difficulty": 15
 		},
@@ -77,10 +82,11 @@
 				"default": 0.5
 			},
 			"fr": [
-				"il / elle / neutre (datif)"
+				"se (pronom réfléchi, datif, 3e personne du singulier)"
 			],
 			"de": [
-				"sich"
+				"sich",
+				"Reflexivpronomen 3. Person Singular (Dativ)"
 			],
 			"difficulty": 15
 		},
@@ -89,10 +95,11 @@
 				"default": 0.5
 			},
 			"fr": [
-				"nous (accusatif)"
+				"nous (pronom réfléchi, accusatif, 1re personne du pluriel)"
 			],
 			"de": [
-				"uns"
+				"uns",
+				"Reflexivpronomen 1. Person Plural (Akkusativ)"
 			],
 			"difficulty": 15
 		},
@@ -101,10 +108,11 @@
 				"default": 0.5
 			},
 			"fr": [
-				"nous (datif)"
+				"nous (pronom réfléchi, datif, 1re personne du pluriel)"
 			],
 			"de": [
-				"uns"
+				"uns",
+				"Reflexivpronomen 1. Person Plural (Dativ)"
 			],
 			"difficulty": 15
 		},
@@ -113,10 +121,11 @@
 				"default": 0.5
 			},
 			"fr": [
-				"vous (pluriel informel, accusatif)"
+				"vous (pronom réfléchi, accusatif, 2e personne du pluriel informel)"
 			],
 			"de": [
-				"euch"
+				"euch",
+				"Reflexivpronomen 2. Person Plural informell (Akkusativ)"
 			],
 			"difficulty": 15
 		},
@@ -125,10 +134,11 @@
 				"default": 0.5
 			},
 			"fr": [
-				"vous (pluriel informel, datif)"
+				"vous (pronom réfléchi, datif, 2e personne du pluriel informel)"
 			],
 			"de": [
-				"euch"
+				"euch",
+				"Reflexivpronomen 2. Person Plural informell (Dativ)"
 			],
 			"difficulty": 15
 		},
@@ -137,10 +147,11 @@
 				"default": 0.5
 			},
 			"fr": [
-				"ils / elles / vous formel (accusatif)"
+				"se (pronom réfléchi, accusatif, 3e personne du pluriel / vouvoiement)"
 			],
 			"de": [
-				"sich"
+				"sich",
+				"Reflexivpronomen 3. Person Plural / Höflichkeitsform (Akkusativ)"
 			],
 			"difficulty": 15
 		},
@@ -149,10 +160,11 @@
 				"default": 0.5
 			},
 			"fr": [
-				"ils / elles / vous formel (datif)"
+				"se (pronom réfléchi, datif, 3e personne du pluriel / vouvoiement)"
 			],
 			"de": [
-				"sich"
+				"sich",
+				"Reflexivpronomen 3. Person Plural / Höflichkeitsform (Dativ)"
 			],
 			"difficulty": 15
 		},
