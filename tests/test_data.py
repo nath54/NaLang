@@ -239,13 +239,16 @@ def test_curriculum_lesson_difficulty(path: Path) -> None:
     values = []
     for lesson in lessons:
         difficulty = lesson.get("difficulty")
+        if difficulty == "unknown":
+            continue
         assert type(difficulty) is int, (
-            f"{path.name}/{lesson.get('id')}: lesson difficulty must be an integer"
+            f"{path.name}/{lesson.get('id')}: lesson difficulty must be an integer or unknown"
         )
         assert 0 <= difficulty <= 100, (
             f"{path.name}/{lesson.get('id')}: lesson difficulty out of range ({difficulty})"
         )
         values.append(difficulty)
+    assert values, f"{path.name}: no scored lesson difficulty"
     assert min(values) <= 15, f"{path.name}: no A1 lesson difficulty"
     assert max(values) >= 31, f"{path.name}: no B1+ lesson difficulty"
 

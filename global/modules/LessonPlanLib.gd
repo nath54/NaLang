@@ -3,9 +3,10 @@ extends RefCounted
 
 # Lesson difficulty, hard caps and next-lesson suggestions.
 #
-# Each curriculum lesson carries a difficulty score 0..100. A lesson that has
-# never been mastered acts as a hard cap for progression: the effective user
-# score is min(user_score, lowest difficulty among never-mastered lessons).
+# Each curriculum lesson carries a difficulty score 0..100 or "unknown".
+# Unknown lessons are ignored for caps and suggestions. A scored lesson that
+# has never been mastered acts as a hard cap for progression: the effective
+# user score is min(user_score, lowest difficulty among never-mastered lessons).
 # Once a lesson has been mastered at least once, losing current mastery does
 # not re-apply the cap. Advanced or optional lessons are intentionally scored
 # high (B1+) so vocabulary learners are not forced through them early.

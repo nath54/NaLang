@@ -660,9 +660,11 @@ long terme.
 
 ### 12.1 Score de difficulté des leçons
 
-Chaque leçon des curriculums (`data/curriculum/*.json`) possède maintenant un
-champ entier `difficulty` de 0 à 100. Les scores sont progressifs à l'intérieur
-de deux branches :
+Chaque leçon des curriculums (`data/curriculum/*.json`) possède un champ
+`difficulty` : soit un entier de 0 à 100, soit `"unknown"` (ou absent) lorsque
+le contenu ne permet pas une estimation fiable. Les leçons `"unknown"` sont
+ignorées pour les plafonds, les suggestions et les listes de progression.
+Les scores sont progressifs à l'intérieur de deux branches :
 
 - **Branche vocabulaire / communication / débutant** : les leçons sont
   ordonnées de 4 à 50 (A1 → B1), afin que le parcours de vocabulaire reste

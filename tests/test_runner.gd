@@ -424,6 +424,28 @@ func _test_lesson_plan_module() -> void:
 		{"id": "c", "title": "Lesson C", "course": "C.txt", "difficulty": 50},
 	]
 	_eq(LessonPlanLibScript.get_lesson_difficulty(lessons[1]), 31, "lesson difficulty read")
+	var unknown_lessons: Array = lessons.duplicate();
+	unknown_lessons.append({
+		"id": "u", "title": "Lesson U", "course": "U.txt", "difficulty": "unknown"
+	});
+	_eq(
+		LessonPlanLibScript.get_lesson_difficulty(unknown_lessons[3]),
+		-1,
+		"unknown lesson difficulty is ignored"
+	);
+	var with_unknown: Dictionary = LessonPlanLibScript.evaluate_lessons(
+		"fr", "de", 10.0, unknown_lessons, {}
+	);
+	_eq(
+		with_unknown.get("unmastered", []).size(),
+		3,
+		"unknown difficulty lesson is excluded from progression entries"
+	);
+	_eq(
+		str(with_unknown.get("cap_lesson_id", "")),
+		"a",
+		"unknown difficulty lesson does not become the cap"
+	);
 	var capped: Dictionary = LessonPlanLibScript.evaluate_lessons(
 		"fr", "de", 10.0, lessons, {}
 	)
