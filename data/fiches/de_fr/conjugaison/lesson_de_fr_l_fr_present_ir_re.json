@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_present_ir_re",
+	"name": {
+		"de": "Präsens der Verben auf -ir und -re",
+		"fr": "Le présent des verbes en -ir et -re"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_present_ir_re",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_present_ir_re_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich beende"
+			],
+			"fr": [
+				"je finis"
+			],
+			"difficulty": 28
+		},
+		"l_fr_present_ir_re_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"du beendest"
+			],
+			"fr": [
+				"tu finis"
+			],
+			"difficulty": 28
+		},
+		"l_fr_present_ir_re_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er beendet"
+			],
+			"fr": [
+				"il finit"
+			],
+			"difficulty": 28
+		},
+		"l_fr_present_ir_re_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir beenden"
+			],
+			"fr": [
+				"nous finissons"
+			],
+			"difficulty": 28
+		},
+		"l_fr_present_ir_re_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ihr beendet"
+			],
+			"fr": [
+				"vous finissez"
+			],
+			"difficulty": 28
+		},
+		"l_fr_present_ir_re_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie beenden"
+			],
+			"fr": [
+				"ils finissent"
+			],
+			"difficulty": 28
+		},
+		"l_fr_present_ir_re_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich verkaufe"
+			],
+			"fr": [
+				"je vends"
+			],
+			"difficulty": 28
+		},
+		"l_fr_present_ir_re_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"du verkaufst"
+			],
+			"fr": [
+				"tu vends"
+			],
+			"difficulty": 28
+		},
+		"l_fr_present_ir_re_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er verkauft"
+			],
+			"fr": [
+				"il vend"
+			],
+			"difficulty": 28
+		},
+		"l_fr_present_ir_re_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir verkaufen"
+			],
+			"fr": [
+				"nous vendons"
+			],
+			"difficulty": 28
+		},
+		"l_fr_present_ir_re_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ihr verkauft"
+			],
+			"fr": [
+				"vous vendez"
+			],
+			"difficulty": 28
+		},
+		"l_fr_present_ir_re_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie verkaufen"
+			],
+			"fr": [
+				"ils vendent"
+			],
+			"difficulty": 28
+		}
+	}
+}

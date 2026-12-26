@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_subjonctif_plus_que_parfait",
+	"src": "de",
+	"dst": "fr",
+	"title": "Subjonctif plus-que-parfait – Übungen",
+	"subtopics": [
+		{
+			"id": "avoir",
+			"title": "Bildung mit avoir",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_plus_que_parfait_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „dass ich gesprochen hätte“?",
+					"choices": [
+						"que j'eusse parlé",
+						"que j'aie parlé",
+						"que je parlerais"
+					],
+					"answer": 0,
+					"explanation": "avoir im subjonctif imparfait + Partizip: que j'eusse parlé."
+				},
+				{
+					"id": "l_fr_subjonctif_plus_que_parfait_s01_ex02",
+					"type": "cloze",
+					"prompt": "dass du gesprochen hättest = que tu ___ parlé",
+					"translation": "dass du gesprochen hättest = que tu eusses parlé",
+					"answer": [
+						"eusses"
+					],
+					"explanation": "que tu eusses parlé = dass du gesprochen hättest."
+				},
+				{
+					"id": "l_fr_subjonctif_plus_que_parfait_s01_ex03",
+					"type": "cloze",
+					"prompt": "dass wir gesprochen hätten = que nous ___ parlé",
+					"translation": "dass wir gesprochen hätten = que nous eussions parlé",
+					"answer": [
+						"eussions"
+					],
+					"explanation": "que nous eussions parlé."
+				},
+				{
+					"id": "l_fr_subjonctif_plus_que_parfait_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: dass sie gesprochen hätten",
+					"answer": [
+						"qu'ils eussent parlé"
+					],
+					"explanation": "qu'ils eussent parlé = dass sie gesprochen hätten."
+				}
+			]
+		},
+		{
+			"id": "etre",
+			"title": "Bildung mit être",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_plus_que_parfait_s02_ex01",
+					"type": "mcq",
+					"prompt": "Welche Form ist feminin?",
+					"choices": [
+						"qu'elle fût partie",
+						"qu'elle fût parti",
+						"qu'elle fût parties"
+					],
+					"answer": 0,
+					"explanation": "Mit être wird das Partizip angeglichen: qu'elle fût partie."
+				},
+				{
+					"id": "l_fr_subjonctif_plus_que_parfait_s02_ex02",
+					"type": "cloze",
+					"prompt": "dass ich gegangen wäre = que je ___ allé",
+					"translation": "dass ich gegangen wäre = que je fusse allé",
+					"answer": [
+						"fusse"
+					],
+					"explanation": "que je fusse allé = dass ich gegangen wäre."
+				},
+				{
+					"id": "l_fr_subjonctif_plus_que_parfait_s02_ex03",
+					"type": "cloze",
+					"prompt": "dass wir angekommen wären = que nous ___ arrivés",
+					"translation": "dass wir angekommen wären = que nous fussions arrivés",
+					"answer": [
+						"fussions"
+					],
+					"explanation": "que nous fussions arrivés."
+				},
+				{
+					"id": "l_fr_subjonctif_plus_que_parfait_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: dass sie geblieben wären",
+					"answer": [
+						"qu'ils fussent restés"
+					],
+					"explanation": "qu'ils fussent restés = dass sie geblieben wären."
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Gebrauch",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_plus_que_parfait_s03_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Satz ist korrekt?",
+					"choices": [
+						"Il doutait que j'eusse parlé.",
+						"Il doute que j'eusse parlé.",
+						"Il doutait que j'ai parlé."
+					],
+					"answer": 0,
+					"explanation": "Il doutait que j'eusse parlé. = Er bezweifelte, dass ich gesprochen hätte."
+				},
+				{
+					"id": "l_fr_subjonctif_plus_que_parfait_s03_ex02",
+					"type": "cloze",
+					"prompt": "Obwohl sie abgereist war, wartete er auf sie. = Bien qu'elle ___ partie, il l'attendait.",
+					"translation": "Obwohl sie abgereist war, wartete er auf sie. = Bien qu'elle fût partie, il l'attendait.",
+					"answer": [
+						"fût"
+					],
+					"explanation": "fût partie = abgereist war."
+				},
+				{
+					"id": "l_fr_subjonctif_plus_que_parfait_s03_ex03",
+					"type": "cloze",
+					"prompt": "dass er gesprochen hätte = qu'il ___ parlé",
+					"translation": "dass er gesprochen hätte = qu'il eût parlé",
+					"answer": [
+						"eût"
+					],
+					"explanation": "qu'il eût parlé = dass er gesprochen hätte."
+				},
+				{
+					"id": "l_fr_subjonctif_plus_que_parfait_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: dass ich gegangen wäre",
+					"answer": [
+						"que je fusse allé"
+					],
+					"explanation": "que je fusse allé = dass ich gegangen wäre."
+				}
+			]
+		}
+	]
+}

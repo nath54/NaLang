@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_subjonctif_imparfait",
+	"name": {
+		"de": "Subjonctif imparfait",
+		"fr": "Le subjonctif imparfait"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_subjonctif_imparfait",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_subjonctif_imparfait_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"dass ich spräche"
+			],
+			"fr": [
+				"que je parlasse"
+			],
+			"difficulty": 78
+		},
+		"l_fr_subjonctif_imparfait_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"dass du sprächest"
+			],
+			"fr": [
+				"que tu parlasses"
+			],
+			"difficulty": 78
+		},
+		"l_fr_subjonctif_imparfait_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"dass er spräche"
+			],
+			"fr": [
+				"qu'il parlât"
+			],
+			"difficulty": 78
+		},
+		"l_fr_subjonctif_imparfait_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"dass wir sprächen"
+			],
+			"fr": [
+				"que nous parlassions"
+			],
+			"difficulty": 78
+		},
+		"l_fr_subjonctif_imparfait_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"dass ihr sprächet"
+			],
+			"fr": [
+				"que vous parlassiez"
+			],
+			"difficulty": 78
+		},
+		"l_fr_subjonctif_imparfait_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"dass sie sprächen"
+			],
+			"fr": [
+				"qu'ils parlassent"
+			],
+			"difficulty": 78
+		},
+		"l_fr_subjonctif_imparfait_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"dass ich beendete"
+			],
+			"fr": [
+				"que je finisse"
+			],
+			"difficulty": 78
+		},
+		"l_fr_subjonctif_imparfait_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"dass wir beendeten"
+			],
+			"fr": [
+				"que nous finissions"
+			],
+			"difficulty": 78
+		},
+		"l_fr_subjonctif_imparfait_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"dass ich wäre"
+			],
+			"fr": [
+				"que je fusse"
+			],
+			"difficulty": 78
+		},
+		"l_fr_subjonctif_imparfait_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"dass er wäre"
+			],
+			"fr": [
+				"qu'il fût"
+			],
+			"difficulty": 78
+		},
+		"l_fr_subjonctif_imparfait_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"dass ich hätte"
+			],
+			"fr": [
+				"que j'eusse"
+			],
+			"difficulty": 78
+		},
+		"l_fr_subjonctif_imparfait_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"dass er hätte"
+			],
+			"fr": [
+				"qu'il eût"
+			],
+			"difficulty": 78
+		}
+	}
+}

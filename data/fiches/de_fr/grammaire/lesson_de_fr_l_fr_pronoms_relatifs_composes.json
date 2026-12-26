@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_pronoms_relatifs_composes",
+	"name": {
+		"de": "Pronoms relatifs composés",
+		"fr": "Les pronoms relatifs composés"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_pronoms_relatifs_composes",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_pronoms_relatifs_composes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Stadt, in der ich wohne"
+			],
+			"fr": [
+				"la ville dans laquelle j'habite"
+			],
+			"difficulty": 54
+		},
+		"l_fr_pronoms_relatifs_composes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Haus, in dem ich lebe"
+			],
+			"fr": [
+				"la maison dans laquelle je vis"
+			],
+			"difficulty": 54
+		},
+		"l_fr_pronoms_relatifs_composes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Buch, in dem ich lese"
+			],
+			"fr": [
+				"le livre dans lequel je lis"
+			],
+			"difficulty": 54
+		},
+		"l_fr_pronoms_relatifs_composes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Fragen, auf die ich antworte"
+			],
+			"fr": [
+				"les questions auxquelles je réponds"
+			],
+			"difficulty": 54
+		},
+		"l_fr_pronoms_relatifs_composes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Freund, mit dem ich reise"
+			],
+			"fr": [
+				"l'ami avec lequel je voyage"
+			],
+			"difficulty": 54
+		},
+		"l_fr_pronoms_relatifs_composes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Freundin, mit der ich reise"
+			],
+			"fr": [
+				"l'amie avec laquelle je voyage"
+			],
+			"difficulty": 54
+		},
+		"l_fr_pronoms_relatifs_composes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Kinder, mit denen ich spiele"
+			],
+			"fr": [
+				"les enfants avec lesquels je joue"
+			],
+			"difficulty": 54
+		},
+		"l_fr_pronoms_relatifs_composes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Mädchen, mit denen ich spiele"
+			],
+			"fr": [
+				"les filles avec lesquelles je joue"
+			],
+			"difficulty": 54
+		},
+		"l_fr_pronoms_relatifs_composes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Personen, von denen ich spreche"
+			],
+			"fr": [
+				"les personnes desquelles je parle"
+			],
+			"difficulty": 54
+		},
+		"l_fr_pronoms_relatifs_composes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Firma, für die ich arbeite"
+			],
+			"fr": [
+				"l'entreprise pour laquelle je travaille"
+			],
+			"difficulty": 54
+		},
+		"l_fr_pronoms_relatifs_composes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Grund, aus dem ich komme"
+			],
+			"fr": [
+				"la raison pour laquelle je viens"
+			],
+			"difficulty": 54
+		},
+		"l_fr_pronoms_relatifs_composes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Regel, nach der wir arbeiten"
+			],
+			"fr": [
+				"la règle selon laquelle nous travaillons"
+			],
+			"difficulty": 54
+		}
+	}
+}

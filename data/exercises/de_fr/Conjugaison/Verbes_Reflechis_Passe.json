@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_verbes_reflechis_passe",
+	"src": "de",
+	"dst": "fr",
+	"title": "Reflexive Verben in zusammengesetzten Zeiten – Übungen",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Bildung mit être",
+			"exercises": [
+				{
+					"id": "l_fr_verbes_reflechis_passe_s01_ex01",
+					"type": "mcq",
+					"prompt": "Welches Hilfsverb verwenden reflexive Verben im passé composé?",
+					"choices": [
+						"être",
+						"avoir",
+						"faire"
+					],
+					"answer": 0,
+					"explanation": "Reflexive Verben verwenden être."
+				},
+				{
+					"id": "l_fr_verbes_reflechis_passe_s01_ex02",
+					"type": "cloze",
+					"prompt": "ich habe mich gewaschen = je ___ suis lavé",
+					"translation": "ich habe mich gewaschen = je me suis lavé",
+					"answer": [
+						"me"
+					],
+					"explanation": "je me suis lavé = ich habe mich gewaschen."
+				},
+				{
+					"id": "l_fr_verbes_reflechis_passe_s01_ex03",
+					"type": "cloze",
+					"prompt": "er hat sich rasiert = il ___ rasé",
+					"translation": "er hat sich rasiert = il s'est rasé",
+					"answer": [
+						"s'est"
+					],
+					"explanation": "il s'est rasé = er hat sich rasiert."
+				},
+				{
+					"id": "l_fr_verbes_reflechis_passe_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: wir haben uns getroffen",
+					"answer": [
+						"nous nous sommes rencontrés"
+					],
+					"explanation": "nous nous sommes rencontrés = wir haben uns getroffen."
+				}
+			]
+		},
+		{
+			"id": "accord",
+			"title": "Angleichung und Verneinung",
+			"exercises": [
+				{
+					"id": "l_fr_verbes_reflechis_passe_s02_ex01",
+					"type": "mcq",
+					"prompt": "Welche Form ist feminin?",
+					"choices": [
+						"elle s'est habillée",
+						"elle s'est habillé",
+						"elle s'est habillés"
+					],
+					"answer": 0,
+					"explanation": "elle s'est habillée = sie hat sich angezogen."
+				},
+				{
+					"id": "l_fr_verbes_reflechis_passe_s02_ex02",
+					"type": "cloze",
+					"prompt": "sie hat sich angezogen = elle ___ habillée",
+					"translation": "sie hat sich angezogen = elle s'est habillée",
+					"answer": [
+						"s'est"
+					],
+					"explanation": "elle s'est habillée."
+				},
+				{
+					"id": "l_fr_verbes_reflechis_passe_s02_ex03",
+					"type": "cloze",
+					"prompt": "wir haben uns nicht beeilt = nous ne ___ sommes pas dépêchés",
+					"translation": "wir haben uns nicht beeilt = nous ne nous sommes pas dépêchés",
+					"answer": [
+						"nous"
+					],
+					"explanation": "nous ne nous sommes pas dépêchés."
+				},
+				{
+					"id": "l_fr_verbes_reflechis_passe_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ich habe mich nicht gewaschen",
+					"answer": [
+						"je ne me suis pas lavé"
+					],
+					"explanation": "je ne me suis pas lavé = ich habe mich nicht gewaschen."
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Beispiele",
+			"exercises": [
+				{
+					"id": "l_fr_verbes_reflechis_passe_s03_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Satz ist richtig?",
+					"choices": [
+						"Je me suis levé tôt.",
+						"J'ai me levé tôt.",
+						"Je me ai levé tôt."
+					],
+					"answer": 0,
+					"explanation": "Je me suis levé tôt. = Ich bin früh aufgestanden."
+				},
+				{
+					"id": "l_fr_verbes_reflechis_passe_s03_ex02",
+					"type": "cloze",
+					"prompt": "ich habe mich gut amüsiert = je me suis bien ___",
+					"translation": "ich habe mich gut amüsiert = je me suis bien amusé",
+					"answer": [
+						"amusé"
+					],
+					"explanation": "je me suis bien amusé."
+				},
+				{
+					"id": "l_fr_verbes_reflechis_passe_s03_ex03",
+					"type": "cloze",
+					"prompt": "sie sind aufgestanden = elles se sont ___",
+					"translation": "sie sind aufgestanden = elles se sont levées",
+					"answer": [
+						"levées"
+					],
+					"explanation": "elles se sont levées = sie sind aufgestanden."
+				},
+				{
+					"id": "l_fr_verbes_reflechis_passe_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ich bin früh aufgestanden",
+					"answer": [
+						"je me suis levé tôt"
+					],
+					"explanation": "je me suis levé tôt = ich bin früh aufgestanden."
+				}
+			]
+		}
+	]
+}

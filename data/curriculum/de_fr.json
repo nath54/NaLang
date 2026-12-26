@@ -511,6 +511,79 @@
 					"difficulty": 85
 				}
 			]
+		},
+		{
+			"id": "u7_approfondissement",
+			"title": "Ergänzungen und Vertiefung",
+			"description": "Präsens der Verben auf -ir/-re, Teilungsartikel, reflexive Vergangenheitsformen, zusammengesetzte Relativpronomen sowie die literarischen Subjunktivzeiten.",
+			"lessons": [
+				{
+					"id": "l_fr_present_ir_re",
+					"title": "Präsens der Verben auf -ir und -re",
+					"course": "Conjugaison/Present_IR_RE.txt",
+					"exercises": "Conjugaison/Present_IR_RE.json",
+					"prerequisites": [
+						"l_fr_present_er"
+					],
+					"sheet": "lesson_de_fr_l_fr_present_ir_re.json",
+					"difficulty": 28
+				},
+				{
+					"id": "l_fr_partitif",
+					"title": "Teilungsartikel und Mengenangaben",
+					"course": "Grammaire/Partitif.txt",
+					"exercises": "Grammaire/Partitif.json",
+					"prerequisites": [
+						"l_de_debutant_articles_pluriels"
+					],
+					"sheet": "lesson_de_fr_l_fr_partitif.json",
+					"difficulty": 34
+				},
+				{
+					"id": "l_fr_verbes_reflechis_passe",
+					"title": "Reflexive Verben in zusammengesetzten Zeiten",
+					"course": "Conjugaison/Verbes_Reflechis_Passe.txt",
+					"exercises": "Conjugaison/Verbes_Reflechis_Passe.json",
+					"prerequisites": [
+						"l_fr_passe_compose"
+					],
+					"sheet": "lesson_de_fr_l_fr_verbes_reflechis_passe.json",
+					"difficulty": 48
+				},
+				{
+					"id": "l_fr_pronoms_relatifs_composes",
+					"title": "Pronoms relatifs composés",
+					"course": "Grammaire/Pronoms_Relatifs_Composes.txt",
+					"exercises": "Grammaire/Pronoms_Relatifs_Composes.json",
+					"prerequisites": [
+						"l_fr_relatifs"
+					],
+					"sheet": "lesson_de_fr_l_fr_pronoms_relatifs_composes.json",
+					"difficulty": 54
+				},
+				{
+					"id": "l_fr_subjonctif_imparfait",
+					"title": "Subjonctif imparfait",
+					"course": "Conjugaison/Subjonctif_Imparfait.txt",
+					"exercises": "Conjugaison/Subjonctif_Imparfait.json",
+					"prerequisites": [
+						"l_fr_subjonctif_present"
+					],
+					"sheet": "lesson_de_fr_l_fr_subjonctif_imparfait.json",
+					"difficulty": 78
+				},
+				{
+					"id": "l_fr_subjonctif_plus_que_parfait",
+					"title": "Subjonctif plus-que-parfait",
+					"course": "Conjugaison/Subjonctif_Plus_Que_Parfait.txt",
+					"exercises": "Conjugaison/Subjonctif_Plus_Que_Parfait.json",
+					"prerequisites": [
+						"l_fr_subjonctif_imparfait"
+					],
+					"sheet": "lesson_de_fr_l_fr_subjonctif_plus_que_parfait.json",
+					"difficulty": 84
+				}
+			]
 		}
 	]
 }

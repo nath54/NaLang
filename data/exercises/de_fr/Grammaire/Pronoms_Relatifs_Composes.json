@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_pronoms_relatifs_composes",
+	"src": "de",
+	"dst": "fr",
+	"title": "Pronoms relatifs composés – Übungen",
+	"subtopics": [
+		{
+			"id": "formes",
+			"title": "Grundformen",
+			"exercises": [
+				{
+					"id": "l_fr_pronoms_relatifs_composes_s01_ex01",
+					"type": "mcq",
+					"prompt": "Welche Form passt zu „la ville“?",
+					"choices": [
+						"dans laquelle",
+						"dans lequel",
+						"dans lesquels"
+					],
+					"answer": 0,
+					"explanation": "la ville ist feminin Singular: dans laquelle."
+				},
+				{
+					"id": "l_fr_pronoms_relatifs_composes_s01_ex02",
+					"type": "cloze",
+					"prompt": "der Freund, mit dem ich reise = l'ami avec ___ je voyage",
+					"translation": "der Freund, mit dem ich reise = l'ami avec lequel je voyage",
+					"answer": [
+						"lequel"
+					],
+					"explanation": "l'ami ist maskulin Singular: avec lequel."
+				},
+				{
+					"id": "l_fr_pronoms_relatifs_composes_s01_ex03",
+					"type": "cloze",
+					"prompt": "die Mädchen, mit denen ich spiele = les filles avec ___ je joue",
+					"translation": "die Mädchen, mit denen ich spiele = les filles avec lesquelles je joue",
+					"answer": [
+						"lesquelles"
+					],
+					"explanation": "les filles ist feminin Plural: avec lesquelles."
+				},
+				{
+					"id": "l_fr_pronoms_relatifs_composes_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: das Buch, in dem ich lese",
+					"answer": [
+						"le livre dans lequel je lis"
+					],
+					"explanation": "le livre dans lequel je lis = das Buch, in dem ich lese."
+				}
+			]
+		},
+		{
+			"id": "contractions",
+			"title": "Verschmelzung mit à und de",
+			"exercises": [
+				{
+					"id": "l_fr_pronoms_relatifs_composes_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „à + lesquelles“?",
+					"choices": [
+						"auxquelles",
+						"à lesquelles",
+						"desquelles"
+					],
+					"answer": 0,
+					"explanation": "à + lesquelles = auxquelles."
+				},
+				{
+					"id": "l_fr_pronoms_relatifs_composes_s02_ex02",
+					"type": "cloze",
+					"prompt": "die Fragen, auf die ich antworte = les questions ___ je réponds",
+					"translation": "die Fragen, auf die ich antworte = les questions auxquelles je réponds",
+					"answer": [
+						"auxquelles"
+					],
+					"explanation": "à + lesquelles = auxquelles."
+				},
+				{
+					"id": "l_fr_pronoms_relatifs_composes_s02_ex03",
+					"type": "cloze",
+					"prompt": "die Personen, von denen ich spreche = les personnes ___ je parle",
+					"translation": "die Personen, von denen ich spreche = les personnes desquelles je parle",
+					"answer": [
+						"desquelles"
+					],
+					"explanation": "de + lesquelles = desquelles."
+				},
+				{
+					"id": "l_fr_pronoms_relatifs_composes_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Firma, für die ich arbeite",
+					"answer": [
+						"l'entreprise pour laquelle je travaille"
+					],
+					"explanation": "l'entreprise pour laquelle je travaille."
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Beispiele und Regeln",
+			"exercises": [
+				{
+					"id": "l_fr_pronoms_relatifs_composes_s03_ex01",
+					"type": "mcq",
+					"prompt": "Welche Form ist korrekt?",
+					"choices": [
+						"la raison pour laquelle je viens",
+						"la raison pour lequel je viens",
+						"la raison pour lesquelles je viens"
+					],
+					"answer": 0,
+					"explanation": "la raison ist feminin Singular: pour laquelle."
+				},
+				{
+					"id": "l_fr_pronoms_relatifs_composes_s03_ex02",
+					"type": "cloze",
+					"prompt": "die Regel, nach der wir arbeiten = la règle ___ laquelle nous travaillons",
+					"translation": "die Regel, nach der wir arbeiten = la règle selon laquelle nous travaillons",
+					"answer": [
+						"selon"
+					],
+					"explanation": "selon laquelle = nach der."
+				},
+				{
+					"id": "l_fr_pronoms_relatifs_composes_s03_ex03",
+					"type": "cloze",
+					"prompt": "die Stadt, in der ich wohne = la ville dans ___ j'habite",
+					"translation": "die Stadt, in der ich wohne = la ville dans laquelle j'habite",
+					"answer": [
+						"laquelle"
+					],
+					"explanation": "dans laquelle = in der."
+				},
+				{
+					"id": "l_fr_pronoms_relatifs_composes_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Fragen, auf die ich antworte",
+					"answer": [
+						"les questions auxquelles je réponds"
+					],
+					"explanation": "les questions auxquelles je réponds."
+				}
+			]
+		}
+	]
+}

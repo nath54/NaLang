@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_partitif",
+	"name": {
+		"de": "Teilungsartikel und Mengenangaben",
+		"fr": "L'article partitif et les quantités"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_partitif",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_partitif_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Brot (etwas Brot)"
+			],
+			"fr": [
+				"du pain"
+			],
+			"difficulty": 34
+		},
+		"l_fr_partitif_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Wasser (etwas Wasser)"
+			],
+			"fr": [
+				"de l'eau"
+			],
+			"difficulty": 34
+		},
+		"l_fr_partitif_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Suppe (etwas Suppe)"
+			],
+			"fr": [
+				"de la soupe"
+			],
+			"difficulty": 34
+		},
+		"l_fr_partitif_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Äpfel (einige Äpfel)"
+			],
+			"fr": [
+				"des pommes"
+			],
+			"difficulty": 34
+		},
+		"l_fr_partitif_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"kein Brot"
+			],
+			"fr": [
+				"pas de pain"
+			],
+			"difficulty": 34
+		},
+		"l_fr_partitif_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"keine Äpfel"
+			],
+			"fr": [
+				"pas de pommes"
+			],
+			"difficulty": 34
+		},
+		"l_fr_partitif_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"viel Wasser"
+			],
+			"fr": [
+				"beaucoup d'eau"
+			],
+			"difficulty": 34
+		},
+		"l_fr_partitif_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ein wenig Geduld"
+			],
+			"fr": [
+				"un peu de patience"
+			],
+			"difficulty": 34
+		},
+		"l_fr_partitif_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"eine Flasche Wein"
+			],
+			"fr": [
+				"une bouteille de vin"
+			],
+			"difficulty": 34
+		},
+		"l_fr_partitif_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ein Glas Wasser"
+			],
+			"fr": [
+				"un verre d'eau"
+			],
+			"difficulty": 34
+		},
+		"l_fr_partitif_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich möchte Kaffee"
+			],
+			"fr": [
+				"je voudrais du café"
+			],
+			"difficulty": 34
+		},
+		"l_fr_partitif_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich esse Obst"
+			],
+			"fr": [
+				"je mange des fruits"
+			],
+			"difficulty": 34
+		}
+	}
+}

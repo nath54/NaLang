@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_verbes_reflechis_passe",
+	"name": {
+		"de": "Reflexive Verben in zusammengesetzten Zeiten",
+		"fr": "Les verbes pronominaux au passé composé"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_verbes_reflechis_passe",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_verbes_reflechis_passe_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich habe mich gewaschen"
+			],
+			"fr": [
+				"je me suis lavé"
+			],
+			"difficulty": 48
+		},
+		"l_fr_verbes_reflechis_passe_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"du hast dich angezogen"
+			],
+			"fr": [
+				"tu t'es habillé"
+			],
+			"difficulty": 48
+		},
+		"l_fr_verbes_reflechis_passe_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er hat sich rasiert"
+			],
+			"fr": [
+				"il s'est rasé"
+			],
+			"difficulty": 48
+		},
+		"l_fr_verbes_reflechis_passe_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie hat sich angezogen"
+			],
+			"fr": [
+				"elle s'est habillée"
+			],
+			"difficulty": 48
+		},
+		"l_fr_verbes_reflechis_passe_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir haben uns getroffen"
+			],
+			"fr": [
+				"nous nous sommes rencontrés"
+			],
+			"difficulty": 48
+		},
+		"l_fr_verbes_reflechis_passe_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ihr habt euch ausgeruht"
+			],
+			"fr": [
+				"vous vous êtes reposés"
+			],
+			"difficulty": 48
+		},
+		"l_fr_verbes_reflechis_passe_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie (Mehrzahl) haben sich ausgeruht"
+			],
+			"fr": [
+				"ils se sont reposés"
+			],
+			"difficulty": 48
+		},
+		"l_fr_verbes_reflechis_passe_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich bin früh aufgestanden"
+			],
+			"fr": [
+				"je me suis levé tôt"
+			],
+			"difficulty": 48
+		},
+		"l_fr_verbes_reflechis_passe_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie ist aufgestanden"
+			],
+			"fr": [
+				"elle s'est levée"
+			],
+			"difficulty": 48
+		},
+		"l_fr_verbes_reflechis_passe_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir haben uns nicht beeilt"
+			],
+			"fr": [
+				"nous ne nous sommes pas dépêchés"
+			],
+			"difficulty": 48
+		},
+		"l_fr_verbes_reflechis_passe_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich habe mich nicht gewaschen"
+			],
+			"fr": [
+				"je ne me suis pas lavé"
+			],
+			"difficulty": 48
+		},
+		"l_fr_verbes_reflechis_passe_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich habe mich gut amüsiert"
+			],
+			"fr": [
+				"je me suis bien amusé"
+			],
+			"difficulty": 48
+		}
+	}
+}

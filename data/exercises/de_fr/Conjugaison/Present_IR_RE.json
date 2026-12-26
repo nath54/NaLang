@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_present_ir_re",
+	"src": "de",
+	"dst": "fr",
+	"title": "Präsens der Verben auf -ir und -re – Übungen",
+	"subtopics": [
+		{
+			"id": "finir",
+			"title": "Verben auf -ir",
+			"exercises": [
+				{
+					"id": "l_fr_present_ir_re_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich beende“?",
+					"choices": [
+						"je finis",
+						"je finissons",
+						"tu finis"
+					],
+					"answer": 0,
+					"explanation": "finir: je finis."
+				},
+				{
+					"id": "l_fr_present_ir_re_s01_ex02",
+					"type": "cloze",
+					"prompt": "du beendest = tu ___",
+					"translation": "du beendest = tu finis",
+					"answer": [
+						"finis"
+					],
+					"explanation": "tu finis = du beendest."
+				},
+				{
+					"id": "l_fr_present_ir_re_s01_ex03",
+					"type": "cloze",
+					"prompt": "wir beenden = nous ___",
+					"translation": "wir beenden = nous finissons",
+					"answer": [
+						"finissons"
+					],
+					"explanation": "nous finissons = wir beenden."
+				},
+				{
+					"id": "l_fr_present_ir_re_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: sie beenden (Mehrzahl)",
+					"answer": [
+						"ils finissent"
+					],
+					"explanation": "ils finissent = sie beenden."
+				}
+			]
+		},
+		{
+			"id": "vendre",
+			"title": "Verben auf -re",
+			"exercises": [
+				{
+					"id": "l_fr_present_ir_re_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich verkaufe“?",
+					"choices": [
+						"je vends",
+						"je vend",
+						"nous vendons"
+					],
+					"answer": 0,
+					"explanation": "vendre: je vends."
+				},
+				{
+					"id": "l_fr_present_ir_re_s02_ex02",
+					"type": "cloze",
+					"prompt": "er verkauft = il ___",
+					"translation": "er verkauft = il vend",
+					"answer": [
+						"vend"
+					],
+					"explanation": "il vend = er verkauft."
+				},
+				{
+					"id": "l_fr_present_ir_re_s02_ex03",
+					"type": "cloze",
+					"prompt": "wir verkaufen = nous ___",
+					"translation": "wir verkaufen = nous vendons",
+					"answer": [
+						"vendons"
+					],
+					"explanation": "nous vendons = wir verkaufen."
+				},
+				{
+					"id": "l_fr_present_ir_re_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ihr verkauft",
+					"answer": [
+						"vous vendez"
+					],
+					"explanation": "vous vendez = ihr verkauft."
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Beispiele und Unterscheidung",
+			"exercises": [
+				{
+					"id": "l_fr_present_ir_re_s03_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Satz ist richtig?",
+					"choices": [
+						"Je finis mon travail.",
+						"Je finissons mon travail.",
+						"Je vend ma voiture."
+					],
+					"answer": 0,
+					"explanation": "Je finis mon travail. = Ich beende meine Arbeit."
+				},
+				{
+					"id": "l_fr_present_ir_re_s03_ex02",
+					"type": "cloze",
+					"prompt": "Wir beenden um zwölf. = Nous ___ à midi.",
+					"translation": "Wir beenden um zwölf. = Nous finissons à midi.",
+					"answer": [
+						"finissons"
+					],
+					"explanation": "nous finissons = wir beenden."
+				},
+				{
+					"id": "l_fr_present_ir_re_s03_ex03",
+					"type": "cloze",
+					"prompt": "Er verkauft sein Auto. = Il ___ sa voiture.",
+					"translation": "Er verkauft sein Auto. = Il vend sa voiture.",
+					"answer": [
+						"vend"
+					],
+					"explanation": "il vend = er verkauft."
+				},
+				{
+					"id": "l_fr_present_ir_re_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Wir verkaufen das Haus.",
+					"answer": [
+						"Nous vendons la maison."
+					],
+					"explanation": "Nous vendons la maison. = Wir verkaufen das Haus."
+				}
+			]
+		}
+	]
+}

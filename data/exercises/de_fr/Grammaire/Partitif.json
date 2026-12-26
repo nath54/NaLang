@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_partitif",
+	"src": "de",
+	"dst": "fr",
+	"title": "Teilungsartikel und Mengenangaben – Übungen",
+	"subtopics": [
+		{
+			"id": "articles",
+			"title": "du, de la, de l', des",
+			"exercises": [
+				{
+					"id": "l_fr_partitif_s01_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Teilungsartikel steht vor „pain“?",
+					"choices": [
+						"du",
+						"de la",
+						"des"
+					],
+					"answer": 0,
+					"explanation": "pain ist maskulin: du pain."
+				},
+				{
+					"id": "l_fr_partitif_s01_ex02",
+					"type": "cloze",
+					"prompt": "etwas Wasser = ___ eau",
+					"translation": "etwas Wasser = de l'eau",
+					"answer": [
+						"de l'"
+					],
+					"explanation": "Vor Vokal steht de l': de l'eau."
+				},
+				{
+					"id": "l_fr_partitif_s01_ex03",
+					"type": "cloze",
+					"prompt": "etwas Suppe = ___ soupe",
+					"translation": "etwas Suppe = de la soupe",
+					"answer": [
+						"de la"
+					],
+					"explanation": "soupe ist feminin: de la soupe."
+				},
+				{
+					"id": "l_fr_partitif_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: einige Äpfel",
+					"answer": [
+						"des pommes"
+					],
+					"explanation": "des pommes = einige Äpfel."
+				}
+			]
+		},
+		{
+			"id": "negation",
+			"title": "Verneinung und Mengen",
+			"exercises": [
+				{
+					"id": "l_fr_partitif_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie sagt man „Ich esse kein Brot“?",
+					"choices": [
+						"Je ne mange pas de pain.",
+						"Je ne mange pas du pain.",
+						"Je ne mange pas le pain."
+					],
+					"answer": 0,
+					"explanation": "Nach Verneinung: pas de pain."
+				},
+				{
+					"id": "l_fr_partitif_s02_ex02",
+					"type": "cloze",
+					"prompt": "Er trinkt kein Wasser. = Il ne boit pas ___ eau.",
+					"translation": "Er trinkt kein Wasser. = Il ne boit pas d'eau.",
+					"answer": [
+						"d'"
+					],
+					"explanation": "de + Vokal wird zu d': pas d'eau."
+				},
+				{
+					"id": "l_fr_partitif_s02_ex03",
+					"type": "cloze",
+					"prompt": "viel Wasser = beaucoup ___ eau",
+					"translation": "viel Wasser = beaucoup d'eau",
+					"answer": [
+						"d'"
+					],
+					"explanation": "beaucoup d'eau = viel Wasser."
+				},
+				{
+					"id": "l_fr_partitif_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ein wenig Geduld",
+					"answer": [
+						"un peu de patience"
+					],
+					"explanation": "un peu de patience = ein wenig Geduld."
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Vorlieben und Sätze",
+			"exercises": [
+				{
+					"id": "l_fr_partitif_s03_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Satz ist richtig?",
+					"choices": [
+						"J'aime le café.",
+						"J'aime du café.",
+						"J'aime de le café."
+					],
+					"answer": 0,
+					"explanation": "Nach aimer steht der bestimmte Artikel."
+				},
+				{
+					"id": "l_fr_partitif_s03_ex02",
+					"type": "cloze",
+					"prompt": "Ich möchte etwas Kaffee. = Je voudrais ___ café.",
+					"translation": "Ich möchte etwas Kaffee. = Je voudrais du café.",
+					"answer": [
+						"du"
+					],
+					"explanation": "du café = etwas Kaffee."
+				},
+				{
+					"id": "l_fr_partitif_s03_ex03",
+					"type": "cloze",
+					"prompt": "Sie kocht Suppe. = Elle prépare ___ soupe.",
+					"translation": "Sie kocht Suppe. = Elle prépare de la soupe.",
+					"answer": [
+						"de la"
+					],
+					"explanation": "de la soupe = Suppe."
+				},
+				{
+					"id": "l_fr_partitif_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich esse Obst.",
+					"answer": [
+						"Je mange des fruits."
+					],
+					"explanation": "Je mange des fruits. = Ich esse Obst."
+				}
+			]
+		}
+	]
+}

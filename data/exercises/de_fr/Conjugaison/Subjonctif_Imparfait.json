@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_subjonctif_imparfait",
+	"src": "de",
+	"dst": "fr",
+	"title": "Subjonctif imparfait – Übungen",
+	"subtopics": [
+		{
+			"id": "formation",
+			"title": "Bildung",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_imparfait_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „dass ich spräche“?",
+					"choices": [
+						"que je parlasse",
+						"que je parle",
+						"que je parlerais"
+					],
+					"answer": 0,
+					"explanation": "parler im subjonctif imparfait: que je parlasse."
+				},
+				{
+					"id": "l_fr_subjonctif_imparfait_s01_ex02",
+					"type": "cloze",
+					"prompt": "dass du sprächest = que tu ___",
+					"translation": "dass du sprächest = que tu parlasses",
+					"answer": [
+						"parlasses"
+					],
+					"explanation": "que tu parlasses = dass du sprächest."
+				},
+				{
+					"id": "l_fr_subjonctif_imparfait_s01_ex03",
+					"type": "cloze",
+					"prompt": "dass wir sprächen = que nous ___",
+					"translation": "dass wir sprächen = que nous parlassions",
+					"answer": [
+						"parlassions"
+					],
+					"explanation": "que nous parlassions = dass wir sprächen."
+				},
+				{
+					"id": "l_fr_subjonctif_imparfait_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: dass sie sprächen",
+					"answer": [
+						"qu'ils parlassent"
+					],
+					"explanation": "qu'ils parlassent = dass sie sprächen."
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "être, avoir, finir",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_imparfait_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „dass ich wäre“?",
+					"choices": [
+						"que je fusse",
+						"que je sois",
+						"que je serais"
+					],
+					"answer": 0,
+					"explanation": "être im subjonctif imparfait: que je fusse."
+				},
+				{
+					"id": "l_fr_subjonctif_imparfait_s02_ex02",
+					"type": "cloze",
+					"prompt": "dass er wäre = qu'il ___",
+					"translation": "dass er wäre = qu'il fût",
+					"answer": [
+						"fût"
+					],
+					"explanation": "qu'il fût = dass er wäre."
+				},
+				{
+					"id": "l_fr_subjonctif_imparfait_s02_ex03",
+					"type": "cloze",
+					"prompt": "dass ich hätte = que j'___",
+					"translation": "dass ich hätte = que j'eusse",
+					"answer": [
+						"eusse"
+					],
+					"explanation": "que j'eusse = dass ich hätte."
+				},
+				{
+					"id": "l_fr_subjonctif_imparfait_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: dass wir beendeten",
+					"answer": [
+						"que nous finissions"
+					],
+					"explanation": "que nous finissions = dass wir beendeten."
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Gebrauch in der Literatur",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_imparfait_s03_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Satz ist korrekt?",
+					"choices": [
+						"Il voulait que je partisse.",
+						"Il veut que je partisse.",
+						"Il voulait que je parte."
+					],
+					"answer": 0,
+					"explanation": "Nach passé simple/imparfait im Hauptsatz kann der subjonctif imparfait stehen."
+				},
+				{
+					"id": "l_fr_subjonctif_imparfait_s03_ex02",
+					"type": "cloze",
+					"prompt": "Obwohl es spät war, machte er weiter. = Bien qu'il ___ tard, il continua.",
+					"translation": "Obwohl es spät war, machte er weiter. = Bien qu'il fût tard, il continua.",
+					"answer": [
+						"fût"
+					],
+					"explanation": "fût = war (subjonctif imparfait)."
+				},
+				{
+					"id": "l_fr_subjonctif_imparfait_s03_ex03",
+					"type": "cloze",
+					"prompt": "dass er gesprochen hätte (litt.) = qu'il ___ parlé",
+					"translation": "dass er gesprochen hätte (litt.) = qu'il eût parlé",
+					"answer": [
+						"eût"
+					],
+					"explanation": "eût = hätte (subjonctif imparfait)."
+				},
+				{
+					"id": "l_fr_subjonctif_imparfait_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: dass ich spräche",
+					"answer": [
+						"que je parlasse"
+					],
+					"explanation": "que je parlasse = dass ich spräche."
+				}
+			]
+		}
+	]
+}
