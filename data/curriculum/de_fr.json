@@ -657,6 +657,79 @@
 					"difficulty": 52
 				}
 			]
+		},
+		{
+			"id": "u9_culture_et_vie_quotidienne",
+			"title": "Kultur und weitere Alltagsthemen",
+			"description": "Tiere und Natur, Kleidung und Farben, Feste und Kalender, Reisen und Hotel, Kunst/Musik/Kino sowie Gefühle und Charakter.",
+			"lessons": [
+				{
+					"id": "l_fr_animaux_nature",
+					"title": "Tiere und Natur",
+					"course": "Vocabulaire/Animaux_et_Nature.txt",
+					"exercises": "Vocabulaire/Animaux_et_Nature.json",
+					"prerequisites": [
+						"l_de_debutant_articles_pluriels"
+					],
+					"sheet": "lesson_de_fr_l_fr_animaux_nature.json",
+					"difficulty": 36
+				},
+				{
+					"id": "l_fr_vetements_couleurs",
+					"title": "Kleidung und Farben",
+					"course": "Vocabulaire/Vetements_et_Couleurs.txt",
+					"exercises": "Vocabulaire/Vetements_et_Couleurs.json",
+					"prerequisites": [
+						"l_fr_adjectifs"
+					],
+					"sheet": "lesson_de_fr_l_fr_vetements_couleurs.json",
+					"difficulty": 38
+				},
+				{
+					"id": "l_fr_fetes_calendrier",
+					"title": "Feste und Kalender",
+					"course": "Vocabulaire/Fetes_et_Calendrier.txt",
+					"exercises": "Vocabulaire/Fetes_et_Calendrier.json",
+					"prerequisites": [
+						"l_fr_heure_date"
+					],
+					"sheet": "lesson_de_fr_l_fr_fetes_calendrier.json",
+					"difficulty": 48
+				},
+				{
+					"id": "l_fr_voyage_hotel",
+					"title": "Reisen und Hotel",
+					"course": "Vocabulaire/Voyage_et_Hotel.txt",
+					"exercises": "Vocabulaire/Voyage_et_Hotel.json",
+					"prerequisites": [
+						"l_fr_transports"
+					],
+					"sheet": "lesson_de_fr_l_fr_voyage_hotel.json",
+					"difficulty": 50
+				},
+				{
+					"id": "l_fr_arts_musique_cinema",
+					"title": "Kunst, Musik und Kino",
+					"course": "Vocabulaire/Arts_Musique_Cinema.txt",
+					"exercises": "Vocabulaire/Arts_Musique_Cinema.json",
+					"prerequisites": [
+						"l_fr_loisirs"
+					],
+					"sheet": "lesson_de_fr_l_fr_arts_musique_cinema.json",
+					"difficulty": 54
+				},
+				{
+					"id": "l_fr_emotions_caractere",
+					"title": "Gefühle und Charakter",
+					"course": "Vocabulaire/Emotions_et_Caractere.txt",
+					"exercises": "Vocabulaire/Emotions_et_Caractere.json",
+					"prerequisites": [
+						"l_fr_adjectifs"
+					],
+					"sheet": "lesson_de_fr_l_fr_emotions_caractere.json",
+					"difficulty": 56
+				}
+			]
 		}
 	]
 }

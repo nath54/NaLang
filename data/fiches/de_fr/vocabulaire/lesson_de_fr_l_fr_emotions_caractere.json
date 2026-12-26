@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_emotions_caractere",
+	"name": {
+		"de": "Gefühle und Charakter",
+		"fr": "Émotions et caractère"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_emotions_caractere",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_emotions_caractere_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Freude"
+			],
+			"fr": [
+				"la joie"
+			],
+			"difficulty": 56
+		},
+		"l_fr_emotions_caractere_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Trauer"
+			],
+			"fr": [
+				"la tristesse"
+			],
+			"difficulty": 56
+		},
+		"l_fr_emotions_caractere_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Angst"
+			],
+			"fr": [
+				"la peur"
+			],
+			"difficulty": 56
+		},
+		"l_fr_emotions_caractere_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Wut"
+			],
+			"fr": [
+				"la colère"
+			],
+			"difficulty": 56
+		},
+		"l_fr_emotions_caractere_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Liebe"
+			],
+			"fr": [
+				"l'amour"
+			],
+			"difficulty": 56
+		},
+		"l_fr_emotions_caractere_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Hoffnung"
+			],
+			"fr": [
+				"l'espoir"
+			],
+			"difficulty": 56
+		},
+		"l_fr_emotions_caractere_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"glücklich"
+			],
+			"fr": [
+				"heureux"
+			],
+			"difficulty": 56
+		},
+		"l_fr_emotions_caractere_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"traurig"
+			],
+			"fr": [
+				"triste"
+			],
+			"difficulty": 56
+		},
+		"l_fr_emotions_caractere_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ruhig"
+			],
+			"fr": [
+				"calme"
+			],
+			"difficulty": 56
+		},
+		"l_fr_emotions_caractere_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"freundlich"
+			],
+			"fr": [
+				"gentil"
+			],
+			"difficulty": 56
+		},
+		"l_fr_emotions_caractere_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"geduldig"
+			],
+			"fr": [
+				"patient"
+			],
+			"difficulty": 56
+		},
+		"l_fr_emotions_caractere_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ehrlich"
+			],
+			"fr": [
+				"honnête"
+			],
+			"difficulty": 56
+		}
+	}
+}

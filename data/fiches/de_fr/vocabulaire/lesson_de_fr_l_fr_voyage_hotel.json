@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_voyage_hotel",
+	"name": {
+		"de": "Reisen und Hotel",
+		"fr": "Voyage et hôtel"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_voyage_hotel",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_voyage_hotel_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Reise"
+			],
+			"fr": [
+				"le voyage"
+			],
+			"difficulty": 50
+		},
+		"l_fr_voyage_hotel_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Hotel"
+			],
+			"fr": [
+				"l'hôtel"
+			],
+			"difficulty": 50
+		},
+		"l_fr_voyage_hotel_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Hotelzimmer"
+			],
+			"fr": [
+				"la chambre d'hôtel"
+			],
+			"difficulty": 50
+		},
+		"l_fr_voyage_hotel_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Rezeption"
+			],
+			"fr": [
+				"la réception"
+			],
+			"difficulty": 50
+		},
+		"l_fr_voyage_hotel_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Schlüssel"
+			],
+			"fr": [
+				"la clé"
+			],
+			"difficulty": 50
+		},
+		"l_fr_voyage_hotel_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Koffer"
+			],
+			"fr": [
+				"la valise"
+			],
+			"difficulty": 50
+		},
+		"l_fr_voyage_hotel_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Reisepass"
+			],
+			"fr": [
+				"le passeport"
+			],
+			"difficulty": 50
+		},
+		"l_fr_voyage_hotel_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Flugzeug"
+			],
+			"fr": [
+				"l'avion"
+			],
+			"difficulty": 50
+		},
+		"l_fr_voyage_hotel_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Zug"
+			],
+			"fr": [
+				"le train"
+			],
+			"difficulty": 50
+		},
+		"l_fr_voyage_hotel_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Fahrkarte"
+			],
+			"fr": [
+				"le billet"
+			],
+			"difficulty": 50
+		},
+		"l_fr_voyage_hotel_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Buchung"
+			],
+			"fr": [
+				"la réservation"
+			],
+			"difficulty": 50
+		},
+		"l_fr_voyage_hotel_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Frühstück"
+			],
+			"fr": [
+				"le petit-déjeuner"
+			],
+			"difficulty": 50
+		}
+	}
+}

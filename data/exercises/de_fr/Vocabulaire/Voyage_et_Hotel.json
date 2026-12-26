@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_voyage_hotel",
+	"src": "de",
+	"dst": "fr",
+	"title": "Reisen und Hotel – Übungen",
+	"subtopics": [
+		{
+			"id": "voyage",
+			"title": "Reise und Verkehr",
+			"exercises": [
+				{
+					"id": "l_fr_voyage_hotel_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „le voyage“?",
+					"choices": [
+						"die Reise",
+						"der Koffer",
+						"der Zug"
+					],
+					"answer": 0,
+					"explanation": "le voyage = die Reise."
+				},
+				{
+					"id": "l_fr_voyage_hotel_s01_ex02",
+					"type": "cloze",
+					"prompt": "der Koffer = la ___",
+					"translation": "der Koffer = la valise",
+					"answer": [
+						"valise"
+					],
+					"explanation": "la valise = der Koffer."
+				},
+				{
+					"id": "l_fr_voyage_hotel_s01_ex03",
+					"type": "cloze",
+					"prompt": "die Fahrkarte = le ___",
+					"translation": "die Fahrkarte = le billet",
+					"answer": [
+						"billet"
+					],
+					"explanation": "le billet = die Fahrkarte."
+				},
+				{
+					"id": "l_fr_voyage_hotel_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Reisepass",
+					"answer": [
+						"le passeport"
+					],
+					"explanation": "le passeport = der Reisepass."
+				}
+			]
+		},
+		{
+			"id": "hotel",
+			"title": "Hotel und Zimmer",
+			"exercises": [
+				{
+					"id": "l_fr_voyage_hotel_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „l'hôtel“?",
+					"choices": [
+						"das Hotel",
+						"das Zimmer",
+						"der Schlüssel"
+					],
+					"answer": 0,
+					"explanation": "l'hôtel = das Hotel."
+				},
+				{
+					"id": "l_fr_voyage_hotel_s02_ex02",
+					"type": "cloze",
+					"prompt": "die Rezeption = la ___",
+					"translation": "die Rezeption = la réception",
+					"answer": [
+						"réception"
+					],
+					"explanation": "la réception = die Rezeption."
+				},
+				{
+					"id": "l_fr_voyage_hotel_s02_ex03",
+					"type": "cloze",
+					"prompt": "der Schlüssel = la ___",
+					"translation": "der Schlüssel = la clé",
+					"answer": [
+						"clé"
+					],
+					"explanation": "la clé = der Schlüssel."
+				},
+				{
+					"id": "l_fr_voyage_hotel_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: das Frühstück",
+					"answer": [
+						"le petit-déjeuner"
+					],
+					"explanation": "le petit-déjeuner = das Frühstück."
+				}
+			]
+		},
+		{
+			"id": "reservation",
+			"title": "Buchung und Fragen",
+			"exercises": [
+				{
+					"id": "l_fr_voyage_hotel_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la réservation“?",
+					"choices": [
+						"die Buchung",
+						"die Reise",
+						"der Zug"
+					],
+					"answer": 0,
+					"explanation": "la réservation = die Buchung."
+				},
+				{
+					"id": "l_fr_voyage_hotel_s03_ex02",
+					"type": "cloze",
+					"prompt": "das Hotelzimmer = la chambre ___",
+					"translation": "das Hotelzimmer = la chambre d'hôtel",
+					"answer": [
+						"d'hôtel"
+					],
+					"explanation": "la chambre d'hôtel = das Hotelzimmer."
+				},
+				{
+					"id": "l_fr_voyage_hotel_s03_ex03",
+					"type": "cloze",
+					"prompt": "das Flugzeug = ___",
+					"translation": "das Flugzeug = l'avion",
+					"answer": [
+						"l'avion"
+					],
+					"explanation": "l'avion = das Flugzeug."
+				},
+				{
+					"id": "l_fr_voyage_hotel_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Zug",
+					"answer": [
+						"le train"
+					],
+					"explanation": "le train = der Zug."
+				}
+			]
+		}
+	]
+}

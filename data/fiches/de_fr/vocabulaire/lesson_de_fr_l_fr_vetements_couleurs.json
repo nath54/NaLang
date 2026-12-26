@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_vetements_couleurs",
+	"name": {
+		"de": "Kleidung und Farben",
+		"fr": "Vêtements et couleurs"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_vetements_couleurs",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_vetements_couleurs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Kleidung"
+			],
+			"fr": [
+				"les vêtements"
+			],
+			"difficulty": 38
+		},
+		"l_fr_vetements_couleurs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Hemd"
+			],
+			"fr": [
+				"la chemise"
+			],
+			"difficulty": 38
+		},
+		"l_fr_vetements_couleurs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Hose"
+			],
+			"fr": [
+				"le pantalon"
+			],
+			"difficulty": 38
+		},
+		"l_fr_vetements_couleurs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Rock"
+			],
+			"fr": [
+				"la jupe"
+			],
+			"difficulty": 38
+		},
+		"l_fr_vetements_couleurs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Kleid"
+			],
+			"fr": [
+				"la robe"
+			],
+			"difficulty": 38
+		},
+		"l_fr_vetements_couleurs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Schuhe"
+			],
+			"fr": [
+				"les chaussures"
+			],
+			"difficulty": 38
+		},
+		"l_fr_vetements_couleurs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Jacke"
+			],
+			"fr": [
+				"la veste"
+			],
+			"difficulty": 38
+		},
+		"l_fr_vetements_couleurs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"rot"
+			],
+			"fr": [
+				"rouge"
+			],
+			"difficulty": 38
+		},
+		"l_fr_vetements_couleurs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"blau"
+			],
+			"fr": [
+				"bleu"
+			],
+			"difficulty": 38
+		},
+		"l_fr_vetements_couleurs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"grün"
+			],
+			"fr": [
+				"vert"
+			],
+			"difficulty": 38
+		},
+		"l_fr_vetements_couleurs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"schwarz"
+			],
+			"fr": [
+				"noir"
+			],
+			"difficulty": 38
+		},
+		"l_fr_vetements_couleurs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"weiß"
+			],
+			"fr": [
+				"blanc"
+			],
+			"difficulty": 38
+		}
+	}
+}

@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_vetements_couleurs",
+	"src": "de",
+	"dst": "fr",
+	"title": "Kleidung und Farben – Übungen",
+	"subtopics": [
+		{
+			"id": "vetements",
+			"title": "Kleidungsstücke",
+			"exercises": [
+				{
+					"id": "l_fr_vetements_couleurs_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la chemise“?",
+					"choices": [
+						"das Hemd",
+						"die Hose",
+						"der Rock"
+					],
+					"answer": 0,
+					"explanation": "la chemise = das Hemd."
+				},
+				{
+					"id": "l_fr_vetements_couleurs_s01_ex02",
+					"type": "cloze",
+					"prompt": "die Hose = le ___",
+					"translation": "die Hose = le pantalon",
+					"answer": [
+						"pantalon"
+					],
+					"explanation": "le pantalon = die Hose."
+				},
+				{
+					"id": "l_fr_vetements_couleurs_s01_ex03",
+					"type": "cloze",
+					"prompt": "das Kleid = la ___",
+					"translation": "das Kleid = la robe",
+					"answer": [
+						"robe"
+					],
+					"explanation": "la robe = das Kleid."
+				},
+				{
+					"id": "l_fr_vetements_couleurs_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Schuhe",
+					"answer": [
+						"les chaussures"
+					],
+					"explanation": "les chaussures = die Schuhe."
+				}
+			]
+		},
+		{
+			"id": "couleurs",
+			"title": "Farben",
+			"exercises": [
+				{
+					"id": "l_fr_vetements_couleurs_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „rouge“?",
+					"choices": [
+						"rot",
+						"blau",
+						"grün"
+					],
+					"answer": 0,
+					"explanation": "rouge = rot."
+				},
+				{
+					"id": "l_fr_vetements_couleurs_s02_ex02",
+					"type": "cloze",
+					"prompt": "blau = ___",
+					"translation": "blau = bleu",
+					"answer": [
+						"bleu"
+					],
+					"explanation": "bleu = blau."
+				},
+				{
+					"id": "l_fr_vetements_couleurs_s02_ex03",
+					"type": "cloze",
+					"prompt": "grün = ___",
+					"translation": "grün = vert",
+					"answer": [
+						"vert"
+					],
+					"explanation": "vert = grün."
+				},
+				{
+					"id": "l_fr_vetements_couleurs_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: schwarz",
+					"answer": [
+						"noir"
+					],
+					"explanation": "noir = schwarz."
+				}
+			]
+		},
+		{
+			"id": "accord",
+			"title": "Angleichung und Sätze",
+			"exercises": [
+				{
+					"id": "l_fr_vetements_couleurs_s03_ex01",
+					"type": "mcq",
+					"prompt": "Welche Form ist richtig?",
+					"choices": [
+						"une chemise blanche",
+						"une chemise blanc",
+						"un chemise blanche"
+					],
+					"answer": 0,
+					"explanation": "chemise ist feminin: une chemise blanche."
+				},
+				{
+					"id": "l_fr_vetements_couleurs_s03_ex02",
+					"type": "cloze",
+					"prompt": "die Jacke = la ___",
+					"translation": "die Jacke = la veste",
+					"answer": [
+						"veste"
+					],
+					"explanation": "la veste = die Jacke."
+				},
+				{
+					"id": "l_fr_vetements_couleurs_s03_ex03",
+					"type": "cloze",
+					"prompt": "die Kleidung = les ___",
+					"translation": "die Kleidung = les vêtements",
+					"answer": [
+						"vêtements"
+					],
+					"explanation": "les vêtements = die Kleidung."
+				},
+				{
+					"id": "l_fr_vetements_couleurs_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: weiß",
+					"answer": [
+						"blanc"
+					],
+					"explanation": "blanc = weiß."
+				}
+			]
+		}
+	]
+}

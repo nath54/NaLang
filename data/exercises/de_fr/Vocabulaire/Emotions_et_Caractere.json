@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_emotions_caractere",
+	"src": "de",
+	"dst": "fr",
+	"title": "Gefühle und Charakter – Übungen",
+	"subtopics": [
+		{
+			"id": "emotions",
+			"title": "Gefühle",
+			"exercises": [
+				{
+					"id": "l_fr_emotions_caractere_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la joie“?",
+					"choices": [
+						"die Freude",
+						"die Trauer",
+						"die Angst"
+					],
+					"answer": 0,
+					"explanation": "la joie = die Freude."
+				},
+				{
+					"id": "l_fr_emotions_caractere_s01_ex02",
+					"type": "cloze",
+					"prompt": "die Trauer = la ___",
+					"translation": "die Trauer = la tristesse",
+					"answer": [
+						"tristesse"
+					],
+					"explanation": "la tristesse = die Trauer."
+				},
+				{
+					"id": "l_fr_emotions_caractere_s01_ex03",
+					"type": "cloze",
+					"prompt": "die Angst = la ___",
+					"translation": "die Angst = la peur",
+					"answer": [
+						"peur"
+					],
+					"explanation": "la peur = die Angst."
+				},
+				{
+					"id": "l_fr_emotions_caractere_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Liebe",
+					"answer": [
+						"l'amour"
+					],
+					"explanation": "l'amour = die Liebe."
+				}
+			]
+		},
+		{
+			"id": "caractere",
+			"title": "Charaktereigenschaften",
+			"exercises": [
+				{
+					"id": "l_fr_emotions_caractere_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „heureux“?",
+					"choices": [
+						"glücklich",
+						"traurig",
+						"ruhig"
+					],
+					"answer": 0,
+					"explanation": "heureux = glücklich."
+				},
+				{
+					"id": "l_fr_emotions_caractere_s02_ex02",
+					"type": "cloze",
+					"prompt": "traurig = ___",
+					"translation": "traurig = triste",
+					"answer": [
+						"triste"
+					],
+					"explanation": "triste = traurig."
+				},
+				{
+					"id": "l_fr_emotions_caractere_s02_ex03",
+					"type": "cloze",
+					"prompt": "ruhig = ___",
+					"translation": "ruhig = calme",
+					"answer": [
+						"calme"
+					],
+					"explanation": "calme = ruhig."
+				},
+				{
+					"id": "l_fr_emotions_caractere_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: freundlich",
+					"answer": [
+						"gentil"
+					],
+					"explanation": "gentil = freundlich."
+				}
+			]
+		},
+		{
+			"id": "nuances",
+			"title": "Weitere Gefühle und Eigenschaften",
+			"exercises": [
+				{
+					"id": "l_fr_emotions_caractere_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „patient“?",
+					"choices": [
+						"geduldig",
+						"ehrlich",
+						"freundlich"
+					],
+					"answer": 0,
+					"explanation": "patient = geduldig."
+				},
+				{
+					"id": "l_fr_emotions_caractere_s03_ex02",
+					"type": "cloze",
+					"prompt": "ehrlich = ___",
+					"translation": "ehrlich = honnête",
+					"answer": [
+						"honnête"
+					],
+					"explanation": "honnête = ehrlich."
+				},
+				{
+					"id": "l_fr_emotions_caractere_s03_ex03",
+					"type": "cloze",
+					"prompt": "die Wut = la ___",
+					"translation": "die Wut = la colère",
+					"answer": [
+						"colère"
+					],
+					"explanation": "la colère = die Wut."
+				},
+				{
+					"id": "l_fr_emotions_caractere_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Hoffnung",
+					"answer": [
+						"l'espoir"
+					],
+					"explanation": "l'espoir = die Hoffnung."
+				}
+			]
+		}
+	]
+}

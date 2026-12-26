@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_animaux_nature",
+	"name": {
+		"de": "Tiere und Natur",
+		"fr": "Animaux et nature"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_animaux_nature",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_animaux_nature_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Tier"
+			],
+			"fr": [
+				"l'animal"
+			],
+			"difficulty": 36
+		},
+		"l_fr_animaux_nature_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Hund"
+			],
+			"fr": [
+				"le chien"
+			],
+			"difficulty": 36
+		},
+		"l_fr_animaux_nature_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Katze"
+			],
+			"fr": [
+				"le chat"
+			],
+			"difficulty": 36
+		},
+		"l_fr_animaux_nature_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Pferd"
+			],
+			"fr": [
+				"le cheval"
+			],
+			"difficulty": 36
+		},
+		"l_fr_animaux_nature_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Vogel"
+			],
+			"fr": [
+				"l'oiseau"
+			],
+			"difficulty": 36
+		},
+		"l_fr_animaux_nature_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Baum"
+			],
+			"fr": [
+				"l'arbre"
+			],
+			"difficulty": 36
+		},
+		"l_fr_animaux_nature_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Blume"
+			],
+			"fr": [
+				"la fleur"
+			],
+			"difficulty": 36
+		},
+		"l_fr_animaux_nature_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Wald"
+			],
+			"fr": [
+				"la forêt"
+			],
+			"difficulty": 36
+		},
+		"l_fr_animaux_nature_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Fluss"
+			],
+			"fr": [
+				"la rivière"
+			],
+			"difficulty": 36
+		},
+		"l_fr_animaux_nature_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Meer"
+			],
+			"fr": [
+				"la mer"
+			],
+			"difficulty": 36
+		},
+		"l_fr_animaux_nature_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Berg"
+			],
+			"fr": [
+				"la montagne"
+			],
+			"difficulty": 36
+		},
+		"l_fr_animaux_nature_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Sonne"
+			],
+			"fr": [
+				"le soleil"
+			],
+			"difficulty": 36
+		}
+	}
+}

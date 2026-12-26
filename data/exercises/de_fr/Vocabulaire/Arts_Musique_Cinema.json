@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_arts_musique_cinema",
+	"src": "de",
+	"dst": "fr",
+	"title": "Kunst, Musik und Kino – Übungen",
+	"subtopics": [
+		{
+			"id": "art",
+			"title": "Kunst und Ausstellung",
+			"exercises": [
+				{
+					"id": "l_fr_arts_musique_cinema_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „l'art“?",
+					"choices": [
+						"die Kunst",
+						"das Gemälde",
+						"das Theater"
+					],
+					"answer": 0,
+					"explanation": "l'art = die Kunst."
+				},
+				{
+					"id": "l_fr_arts_musique_cinema_s01_ex02",
+					"type": "cloze",
+					"prompt": "das Gemälde = le ___",
+					"translation": "das Gemälde = le tableau",
+					"answer": [
+						"tableau"
+					],
+					"explanation": "le tableau = das Gemälde."
+				},
+				{
+					"id": "l_fr_arts_musique_cinema_s01_ex03",
+					"type": "cloze",
+					"prompt": "die Ausstellung = ___",
+					"translation": "die Ausstellung = l'exposition",
+					"answer": [
+						"l'exposition"
+					],
+					"explanation": "l'exposition = die Ausstellung."
+				},
+				{
+					"id": "l_fr_arts_musique_cinema_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: das Theater",
+					"answer": [
+						"le théâtre"
+					],
+					"explanation": "le théâtre = das Theater."
+				}
+			]
+		},
+		{
+			"id": "cinema",
+			"title": "Kino und Film",
+			"exercises": [
+				{
+					"id": "l_fr_arts_musique_cinema_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „le film“?",
+					"choices": [
+						"der Film",
+						"das Kino",
+						"der Schauspieler"
+					],
+					"answer": 0,
+					"explanation": "le film = der Film."
+				},
+				{
+					"id": "l_fr_arts_musique_cinema_s02_ex02",
+					"type": "cloze",
+					"prompt": "das Kino = le ___",
+					"translation": "das Kino = le cinéma",
+					"answer": [
+						"cinéma"
+					],
+					"explanation": "le cinéma = das Kino."
+				},
+				{
+					"id": "l_fr_arts_musique_cinema_s02_ex03",
+					"type": "cloze",
+					"prompt": "der Schauspieler = ___",
+					"translation": "der Schauspieler = l'acteur",
+					"answer": [
+						"l'acteur"
+					],
+					"explanation": "l'acteur = der Schauspieler."
+				},
+				{
+					"id": "l_fr_arts_musique_cinema_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Film",
+					"answer": [
+						"le film"
+					],
+					"explanation": "le film = der Film."
+				}
+			]
+		},
+		{
+			"id": "musique",
+			"title": "Musik und Literatur",
+			"exercises": [
+				{
+					"id": "l_fr_arts_musique_cinema_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la chanson“?",
+					"choices": [
+						"das Lied",
+						"die Musik",
+						"das Konzert"
+					],
+					"answer": 0,
+					"explanation": "la chanson = das Lied."
+				},
+				{
+					"id": "l_fr_arts_musique_cinema_s03_ex02",
+					"type": "cloze",
+					"prompt": "die Musik = la ___",
+					"translation": "die Musik = la musique",
+					"answer": [
+						"musique"
+					],
+					"explanation": "la musique = die Musik."
+				},
+				{
+					"id": "l_fr_arts_musique_cinema_s03_ex03",
+					"type": "cloze",
+					"prompt": "der Sänger = le ___",
+					"translation": "der Sänger = le chanteur",
+					"answer": [
+						"chanteur"
+					],
+					"explanation": "le chanteur = der Sänger."
+				},
+				{
+					"id": "l_fr_arts_musique_cinema_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Roman",
+					"answer": [
+						"le roman"
+					],
+					"explanation": "le roman = der Roman."
+				}
+			]
+		}
+	]
+}

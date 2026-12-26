@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_fetes_calendrier",
+	"name": {
+		"de": "Feste und Kalender",
+		"fr": "Fêtes et calendrier"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_fetes_calendrier",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_fetes_calendrier_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Fest"
+			],
+			"fr": [
+				"la fête"
+			],
+			"difficulty": 48
+		},
+		"l_fr_fetes_calendrier_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Weihnachten"
+			],
+			"fr": [
+				"Noël"
+			],
+			"difficulty": 48
+		},
+		"l_fr_fetes_calendrier_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Ostern"
+			],
+			"fr": [
+				"Pâques"
+			],
+			"difficulty": 48
+		},
+		"l_fr_fetes_calendrier_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Neujahr"
+			],
+			"fr": [
+				"le Nouvel An"
+			],
+			"difficulty": 48
+		},
+		"l_fr_fetes_calendrier_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Geburtstag"
+			],
+			"fr": [
+				"l'anniversaire"
+			],
+			"difficulty": 48
+		},
+		"l_fr_fetes_calendrier_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Hochzeit"
+			],
+			"fr": [
+				"le mariage"
+			],
+			"difficulty": 48
+		},
+		"l_fr_fetes_calendrier_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Feiertag"
+			],
+			"fr": [
+				"le jour férié"
+			],
+			"difficulty": 48
+		},
+		"l_fr_fetes_calendrier_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Montag"
+			],
+			"fr": [
+				"lundi"
+			],
+			"difficulty": 48
+		},
+		"l_fr_fetes_calendrier_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Samstag"
+			],
+			"fr": [
+				"samedi"
+			],
+			"difficulty": 48
+		},
+		"l_fr_fetes_calendrier_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Sonntag"
+			],
+			"fr": [
+				"dimanche"
+			],
+			"difficulty": 48
+		},
+		"l_fr_fetes_calendrier_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Monat"
+			],
+			"fr": [
+				"le mois"
+			],
+			"difficulty": 48
+		},
+		"l_fr_fetes_calendrier_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Jahr"
+			],
+			"fr": [
+				"l'année"
+			],
+			"difficulty": 48
+		}
+	}
+}

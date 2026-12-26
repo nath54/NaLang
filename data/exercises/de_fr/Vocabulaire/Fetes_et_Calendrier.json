@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_fetes_calendrier",
+	"src": "de",
+	"dst": "fr",
+	"title": "Feste und Kalender – Übungen",
+	"subtopics": [
+		{
+			"id": "fetes",
+			"title": "Feste und Feiern",
+			"exercises": [
+				{
+					"id": "l_fr_fetes_calendrier_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la fête“?",
+					"choices": [
+						"das Fest",
+						"die Hochzeit",
+						"der Geburtstag"
+					],
+					"answer": 0,
+					"explanation": "la fête = das Fest."
+				},
+				{
+					"id": "l_fr_fetes_calendrier_s01_ex02",
+					"type": "cloze",
+					"prompt": "Weihnachten = ___",
+					"translation": "Weihnachten = Noël",
+					"answer": [
+						"Noël"
+					],
+					"explanation": "Noël = Weihnachten."
+				},
+				{
+					"id": "l_fr_fetes_calendrier_s01_ex03",
+					"type": "cloze",
+					"prompt": "Ostern = ___",
+					"translation": "Ostern = Pâques",
+					"answer": [
+						"Pâques"
+					],
+					"explanation": "Pâques = Ostern."
+				},
+				{
+					"id": "l_fr_fetes_calendrier_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Geburtstag",
+					"answer": [
+						"l'anniversaire"
+					],
+					"explanation": "l'anniversaire = der Geburtstag."
+				}
+			]
+		},
+		{
+			"id": "calendrier",
+			"title": "Wochentage und Feiertag",
+			"exercises": [
+				{
+					"id": "l_fr_fetes_calendrier_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „lundi“?",
+					"choices": [
+						"Montag",
+						"Samstag",
+						"Sonntag"
+					],
+					"answer": 0,
+					"explanation": "lundi = Montag."
+				},
+				{
+					"id": "l_fr_fetes_calendrier_s02_ex02",
+					"type": "cloze",
+					"prompt": "Samstag = ___",
+					"translation": "Samstag = samedi",
+					"answer": [
+						"samedi"
+					],
+					"explanation": "samedi = Samstag."
+				},
+				{
+					"id": "l_fr_fetes_calendrier_s02_ex03",
+					"type": "cloze",
+					"prompt": "Sonntag = ___",
+					"translation": "Sonntag = dimanche",
+					"answer": [
+						"dimanche"
+					],
+					"explanation": "dimanche = Sonntag."
+				},
+				{
+					"id": "l_fr_fetes_calendrier_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Feiertag",
+					"answer": [
+						"le jour férié"
+					],
+					"explanation": "le jour férié = der Feiertag."
+				}
+			]
+		},
+		{
+			"id": "annee",
+			"title": "Monat, Jahr und Hochzeit",
+			"exercises": [
+				{
+					"id": "l_fr_fetes_calendrier_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „le mois“?",
+					"choices": [
+						"der Monat",
+						"das Jahr",
+						"die Hochzeit"
+					],
+					"answer": 0,
+					"explanation": "le mois = der Monat."
+				},
+				{
+					"id": "l_fr_fetes_calendrier_s03_ex02",
+					"type": "cloze",
+					"prompt": "das Jahr = ___",
+					"translation": "das Jahr = l'année",
+					"answer": [
+						"l'année"
+					],
+					"explanation": "l'année = das Jahr."
+				},
+				{
+					"id": "l_fr_fetes_calendrier_s03_ex03",
+					"type": "cloze",
+					"prompt": "die Hochzeit = le ___",
+					"translation": "die Hochzeit = le mariage",
+					"answer": [
+						"mariage"
+					],
+					"explanation": "le mariage = die Hochzeit."
+				},
+				{
+					"id": "l_fr_fetes_calendrier_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Neujahr",
+					"answer": [
+						"le Nouvel An"
+					],
+					"explanation": "le Nouvel An = Neujahr."
+				}
+			]
+		}
+	]
+}

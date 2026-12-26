@@ -1,6 +1,6 @@
 # NaLang — Rapport qualité des leçons
 
-Analyse automatique de **583 leçons** réparties sur **9 paires de langues**.
+Analyse automatique de **589 leçons** réparties sur **9 paires de langues**.
 
 ## Méthode
 
@@ -27,11 +27,11 @@ Des plafonds volontaires signalent les leçons sans véritable explication : **<
 ## Vue d'ensemble
 
 - Score moyen : **95.6/100**
-- Répartition des notes : **A**: 583 · **B**: 0 · **C**: 0 · **D**: 0 · **F**: 0
+- Répartition des notes : **A**: 589 · **B**: 0 · **C**: 0 · **D**: 0 · **F**: 0
 
 | Paire | Leçons | Score moyen | A | B | C | D | F | Mots cours moy. | Prose moy. | Fiche moy. | Align. fiche |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| de_fr | 54 | 93.0 | 54 | 0 | 0 | 0 | 0 | 651.7 | 524.9 | 14.8 | 1.00 |
+| de_fr | 60 | 93.0 | 60 | 0 | 0 | 0 | 0 | 645.3 | 520.2 | 14.5 | 1.00 |
 | en_fr | 80 | 93.0 | 80 | 0 | 0 | 0 | 0 | 385.4 | 296.8 | 35.8 | 1.00 |
 | fr_cn | 67 | 97.8 | 67 | 0 | 0 | 0 | 0 | 514.8 | 337.9 | 11.8 | 0.94 |
 | fr_de | 68 | 98.5 | 68 | 0 | 0 | 0 | 0 | 457.1 | 280.8 | 24.7 | 0.97 |

@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_arts_musique_cinema",
+	"name": {
+		"de": "Kunst, Musik und Kino",
+		"fr": "Art, musique et cinéma"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_arts_musique_cinema",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_arts_musique_cinema_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Kunst"
+			],
+			"fr": [
+				"l'art"
+			],
+			"difficulty": 54
+		},
+		"l_fr_arts_musique_cinema_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Gemälde"
+			],
+			"fr": [
+				"le tableau"
+			],
+			"difficulty": 54
+		},
+		"l_fr_arts_musique_cinema_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Ausstellung"
+			],
+			"fr": [
+				"l'exposition"
+			],
+			"difficulty": 54
+		},
+		"l_fr_arts_musique_cinema_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Theater"
+			],
+			"fr": [
+				"le théâtre"
+			],
+			"difficulty": 54
+		},
+		"l_fr_arts_musique_cinema_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Film"
+			],
+			"fr": [
+				"le film"
+			],
+			"difficulty": 54
+		},
+		"l_fr_arts_musique_cinema_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Kino"
+			],
+			"fr": [
+				"le cinéma"
+			],
+			"difficulty": 54
+		},
+		"l_fr_arts_musique_cinema_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Schauspieler"
+			],
+			"fr": [
+				"l'acteur"
+			],
+			"difficulty": 54
+		},
+		"l_fr_arts_musique_cinema_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Musik"
+			],
+			"fr": [
+				"la musique"
+			],
+			"difficulty": 54
+		},
+		"l_fr_arts_musique_cinema_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Lied"
+			],
+			"fr": [
+				"la chanson"
+			],
+			"difficulty": 54
+		},
+		"l_fr_arts_musique_cinema_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Sänger"
+			],
+			"fr": [
+				"le chanteur"
+			],
+			"difficulty": 54
+		},
+		"l_fr_arts_musique_cinema_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Konzert"
+			],
+			"fr": [
+				"le concert"
+			],
+			"difficulty": 54
+		},
+		"l_fr_arts_musique_cinema_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Roman"
+			],
+			"fr": [
+				"le roman"
+			],
+			"difficulty": 54
+		}
+	}
+}

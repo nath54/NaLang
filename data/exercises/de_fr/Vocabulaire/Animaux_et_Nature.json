@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_animaux_nature",
+	"src": "de",
+	"dst": "fr",
+	"title": "Tiere und Natur – Übungen",
+	"subtopics": [
+		{
+			"id": "animaux",
+			"title": "Tiere",
+			"exercises": [
+				{
+					"id": "l_fr_animaux_nature_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „le chien“?",
+					"choices": [
+						"der Hund",
+						"die Katze",
+						"das Pferd"
+					],
+					"answer": 0,
+					"explanation": "le chien = der Hund."
+				},
+				{
+					"id": "l_fr_animaux_nature_s01_ex02",
+					"type": "cloze",
+					"prompt": "die Katze = le ___",
+					"translation": "die Katze = le chat",
+					"answer": [
+						"chat"
+					],
+					"explanation": "le chat = die Katze."
+				},
+				{
+					"id": "l_fr_animaux_nature_s01_ex03",
+					"type": "cloze",
+					"prompt": "der Vogel = ___",
+					"translation": "der Vogel = l'oiseau",
+					"answer": [
+						"l'oiseau"
+					],
+					"explanation": "l'oiseau = der Vogel."
+				},
+				{
+					"id": "l_fr_animaux_nature_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: das Pferd",
+					"answer": [
+						"le cheval"
+					],
+					"explanation": "le cheval = das Pferd."
+				}
+			]
+		},
+		{
+			"id": "nature",
+			"title": "Pflanzen und Landschaft",
+			"exercises": [
+				{
+					"id": "l_fr_animaux_nature_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la forêt“?",
+					"choices": [
+						"der Wald",
+						"der Fluss",
+						"das Meer"
+					],
+					"answer": 0,
+					"explanation": "la forêt = der Wald."
+				},
+				{
+					"id": "l_fr_animaux_nature_s02_ex02",
+					"type": "cloze",
+					"prompt": "der Baum = ___",
+					"translation": "der Baum = l'arbre",
+					"answer": [
+						"l'arbre"
+					],
+					"explanation": "l'arbre = der Baum."
+				},
+				{
+					"id": "l_fr_animaux_nature_s02_ex03",
+					"type": "cloze",
+					"prompt": "die Blume = la ___",
+					"translation": "die Blume = la fleur",
+					"answer": [
+						"fleur"
+					],
+					"explanation": "la fleur = die Blume."
+				},
+				{
+					"id": "l_fr_animaux_nature_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Fluss",
+					"answer": [
+						"la rivière"
+					],
+					"explanation": "la rivière = der Fluss."
+				}
+			]
+		},
+		{
+			"id": "paysage",
+			"title": "Meer, Berg und Sonne",
+			"exercises": [
+				{
+					"id": "l_fr_animaux_nature_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la montagne“?",
+					"choices": [
+						"der Berg",
+						"das Meer",
+						"die Sonne"
+					],
+					"answer": 0,
+					"explanation": "la montagne = der Berg."
+				},
+				{
+					"id": "l_fr_animaux_nature_s03_ex02",
+					"type": "cloze",
+					"prompt": "das Meer = la ___",
+					"translation": "das Meer = la mer",
+					"answer": [
+						"mer"
+					],
+					"explanation": "la mer = das Meer."
+				},
+				{
+					"id": "l_fr_animaux_nature_s03_ex03",
+					"type": "cloze",
+					"prompt": "die Sonne = le ___",
+					"translation": "die Sonne = le soleil",
+					"answer": [
+						"soleil"
+					],
+					"explanation": "le soleil = die Sonne."
+				},
+				{
+					"id": "l_fr_animaux_nature_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: das Tier",
+					"answer": [
+						"l'animal"
+					],
+					"explanation": "l'animal = das Tier."
+				}
+			]
+		}
+	]
+}
