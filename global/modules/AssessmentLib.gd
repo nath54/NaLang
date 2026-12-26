@@ -20,7 +20,11 @@ const QUIZ_LEVEL_SIGMA: float = 12.0
 const QUIZ_SCORE_BASE_QUESTION_WEIGHT: float = 0.5
 const QUIZ_SCORE_PRIOR_STRENGTH_MIN: float = 30.0
 const QUIZ_SCORE_PRIOR_STRENGTH_MAX: float = 120.0
-const QUIZ_SCORE_MAX_DELTA: float = 1.5
+const QUIZ_SCORE_MAX_DELTA: float = 0.5
+const QUIZ_SCORE_MAX_DELTA_PER_QUESTION: float = 0.02
+const LOW_LEVEL_MAX_DIFFICULTY: int = 15
+const LOW_LEVEL_MASTERY_GATE: float = 0.75
+const LOW_LEVEL_SCORE_CAP: float = 15.0
 const UNKNOWN_LEVEL: int = -1
 
 static var last_result: Dictionary = {};
@@ -646,6 +650,82 @@ static func log_level_snapshot(
 	return record;
 
 
+static func _is_element_mastered_for_pair(
+	sheet_id: String,
+	element_id: String,
+	src: String,
+	dst: String,
+	green_threshold: float
+) -> bool:
+	var total_score: float = 0.0;
+	var directions: int = 0;
+	if Tracking.get_tries(sheet_id, element_id, src, dst) > 0:
+		total_score += Tracking.get_score(sheet_id, element_id, src, dst);
+		directions += 1;
+	if Tracking.get_tries(sheet_id, element_id, dst, src) > 0:
+		total_score += Tracking.get_score(sheet_id, element_id, dst, src);
+		directions += 1;
+	if directions == 0:
+		return false;
+	return total_score / float(directions) >= green_threshold;
+
+static func get_low_level_vocabulary_mastery(src: String, dst: String) -> Dictionary:
+	var green_threshold: float = MasteryLib.get_green_threshold();
+	var total: int = 0;
+	var mastered: int = 0;
+	for raw_path in FicheLib.get_fiches():
+		var path: String = str(raw_path);
+		if DiscussionLib.is_discussion_path(path):
+			continue;
+		var langs: Array[String] = FicheLib.get_fiche_langs(path);
+		if not src in langs or not dst in langs:
+			continue;
+		if not FicheLib.charge_fiche(path):
+			continue;
+		var sheet_id: String = FicheLib.get_fiche_id(path);
+		var elements: Dictionary = FicheLib.get_fiche_elements(path);
+		for raw_id in elements.keys():
+			var raw_element: Variant = elements[raw_id];
+			if typeof(raw_element) != TYPE_DICTIONARY:
+				continue;
+			var element: Dictionary = raw_element;
+			var difficulty: int = get_element_difficulty(element);
+			if difficulty < 0 or difficulty > LOW_LEVEL_MAX_DIFFICULTY:
+				continue;
+			var src_words: Variant = element.get(src, []);
+			var dst_words: Variant = element.get(dst, []);
+			if typeof(src_words) != TYPE_ARRAY or typeof(dst_words) != TYPE_ARRAY:
+				continue;
+			if (src_words as Array).is_empty() or (dst_words as Array).is_empty():
+				continue;
+			total += 1;
+			if _is_element_mastered_for_pair(
+				sheet_id,
+				str(raw_id),
+				src,
+				dst,
+				green_threshold
+			):
+				mastered += 1;
+	var ratio: float = 1.0;
+	if total > 0:
+		ratio = float(mastered) / float(total);
+	return {
+		"total": total,
+		"mastered": mastered,
+		"ratio": ratio,
+		"gate_passed": total == 0 or ratio >= LOW_LEVEL_MASTERY_GATE,
+	};
+
+static func apply_low_level_gate(src: String, dst: String, score: float) -> float:
+	var clamped: float = clampf(score, 0.0, 100.0);
+	if clamped <= LOW_LEVEL_SCORE_CAP:
+		return clamped;
+	var mastery: Dictionary = get_low_level_vocabulary_mastery(src, dst);
+	if bool(mastery.get("gate_passed", false)):
+		return clamped;
+	return LOW_LEVEL_SCORE_CAP;
+
 static func _annotated_vocabulary_size(src: String, dst: String) -> int:
 	var cache_key: String = _pair_key(src, dst);
 	if _vocab_size_cache.has(cache_key):
@@ -749,8 +829,9 @@ static func update_user_score_from_quiz(
 	var estimate: float = estimate_theta(entries);
 	var previous: float = get_user_score(src, dst);
 	if previous < 0.0:
-		set_user_score(src, dst, estimate);
-		return estimate;
+		var initial_score: float = apply_low_level_gate(src, dst, estimate);
+		set_user_score(src, dst, initial_score);
+		return initial_score;
 	var vocab_size: int = _annotated_vocabulary_size(src, dst);
 	var prior_strength: float = clampf(
 		sqrt(float(maxi(vocab_size, 1))) * 2.0,
@@ -759,8 +840,13 @@ static func update_user_score_from_quiz(
 	);
 	var alpha: float = effective_questions / (effective_questions + prior_strength);
 	var delta: float = alpha * (estimate - previous);
-	delta = clampf(delta, -QUIZ_SCORE_MAX_DELTA, QUIZ_SCORE_MAX_DELTA);
+	var max_delta: float = minf(
+		QUIZ_SCORE_MAX_DELTA,
+		QUIZ_SCORE_MAX_DELTA_PER_QUESTION * float(maxi(entries.size(), 1))
+	);
+	delta = clampf(delta, -max_delta, max_delta);
 	var next_score: float = clampf(previous + delta, 0.0, 100.0);
+	next_score = apply_low_level_gate(src, dst, next_score);
 	set_user_score(src, dst, next_score);
 	return next_score;
 
@@ -820,6 +906,8 @@ static func analyze_answers(
 		# lesson look as if the user had already worked on it.
 		lessons_mastered = mark_lessons_mastered_for_level(src, dst, mastery_level);
 		words_mastered = mark_words_mastered_for_level(src, dst, mastery_level);
+		theta = apply_low_level_gate(src, dst, theta);
+		level = clampi(roundi(theta), 0, 100);
 		set_user_score(src, dst, theta);
 		Tracking.flush();
 		CourseProgress.flush();

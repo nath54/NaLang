@@ -642,18 +642,122 @@ func _test_level_assessment() -> void:
 	_eq(int(result.get("seed", 0)), 42, "assessment seed kept")
 	Global.quiz_tot_questions = old_tot
 	Global.quiz_level_assessment_seed = old_seed
-	# A normal quiz nudges the continuous score instead of leaving it fixed.
-	AssessmentLibScript.set_user_score("fr", "de", 71.0)
+	# A normal quiz nudges the continuous score only very gently.
+	AssessmentLibScript.set_user_score("__na", "__nb", 71.0)
 	var nudged: float = AssessmentLibScript.update_user_score_from_quiz(
 		answers,
 		elements,
-		"fr",
-		"de",
+		"__na",
+		"__nb",
 		"quiz"
 	)
 	_check(nudged < 71.0 and nudged > 70.0, "normal quiz nudges continuous score gently")
 	_check(not is_equal_approx(nudged, roundf(nudged)), "user score is not only integer")
-	_check(absf(nudged - 71.0) <= 1.5, "normal quiz score delta is capped")
+	_approx(
+		absf(nudged - 71.0),
+		0.04,
+		"normal quiz delta is proportional to question count"
+	)
+	# Low-level gate: need 75% of A1-or-less vocabulary mastered to pass A1.
+	var gate_sheet_id: String = "__test_low_level_gate";
+	var gate_path: String = _tmp_sheet_with_langs(gate_sheet_id, ["__ga", "__gb"], {
+		"e1": {"importance": {"default": 0.5}, "__ga": ["un"], "__gb": ["one"], "difficulty": 5},
+		"e2": {"importance": {"default": 0.5}, "__ga": ["deux"], "__gb": ["two"], "difficulty": 10},
+		"e3": {"importance": {"default": 0.5}, "__ga": ["trois"], "__gb": ["three"], "difficulty": 15},
+		"e4": {"importance": {"default": 0.5}, "__ga": ["quatre"], "__gb": ["four"], "difficulty": 20},
+	})
+	Tracking.delete_sheet(gate_sheet_id);
+	var gate_before: Dictionary = AssessmentLibScript.get_low_level_vocabulary_mastery(
+		"__ga",
+		"__gb"
+	);
+	_eq(int(gate_before.get("total", -1)), 3, "A1 gate counts A1-or-less vocabulary");
+	_eq(int(gate_before.get("mastered", -1)), 0, "A1 gate starts with no mastered words");
+	_check(not bool(gate_before.get("gate_passed", true)), "A1 gate starts locked");
+	_approx(
+		AssessmentLibScript.apply_low_level_gate("__ga", "__gb", 42.0),
+		15.0,
+		"A1 gate caps score above A1"
+	);
+	Tracking.mark_mastered(gate_sheet_id, "e1", "__ga", "__gb", 1.0);
+	Tracking.mark_mastered(gate_sheet_id, "e2", "__ga", "__gb", 1.0);
+	var gate_two: Dictionary = AssessmentLibScript.get_low_level_vocabulary_mastery(
+		"__ga",
+		"__gb"
+	);
+	_eq(int(gate_two.get("mastered", -1)), 2, "two low-level words mastered");
+	_approx(float(gate_two.get("ratio", -1.0)), 2.0 / 3.0, "low-level mastery ratio");
+	_check(not bool(gate_two.get("gate_passed", true)), "two thirds does not pass the A1 gate");
+	Tracking.mark_mastered(gate_sheet_id, "e3", "__ga", "__gb", 1.0);
+	var gate_three: Dictionary = AssessmentLibScript.get_low_level_vocabulary_mastery(
+		"__ga",
+		"__gb"
+	);
+	_eq(int(gate_three.get("mastered", -1)), 3, "three low-level words mastered");
+	_check(bool(gate_three.get("gate_passed", false)), "75 percent passes the A1 gate");
+	_approx(
+		AssessmentLibScript.apply_low_level_gate("__ga", "__gb", 42.0),
+		42.0,
+		"A1 gate lets high score through once mastered"
+	);
+	AssessmentLibScript.set_user_score("__ga", "__gb", 42.0);
+	var gated_update: float = AssessmentLibScript.update_user_score_from_quiz(
+		{
+			"a": 1.0, "b": 1.0, "c": 1.0, "d": 1.0, "e": 1.0,
+		},
+		{
+			"a": {"__ga": ["un"], "__gb": ["one"], "difficulty": 5},
+			"b": {"__ga": ["deux"], "__gb": ["two"], "difficulty": 10},
+			"c": {"__ga": ["trois"], "__gb": ["three"], "difficulty": 15},
+			"d": {"__ga": ["quatre"], "__gb": ["four"], "difficulty": 20},
+			"e": {"__ga": ["cinq"], "__gb": ["five"], "difficulty": 20},
+		},
+		"__ga",
+		"__gb",
+		"quiz"
+	)
+	_approx(
+		absf(gated_update - 42.0),
+		0.1,
+		"5-question quiz delta is capped at 0.1"
+	)
+	AssessmentLibScript.set_user_score("__ga", "__gb", 42.0);
+	var twenty_answers: Dictionary = {};
+	var twenty_elements: Dictionary = {};
+	for i in range(20):
+		var key: String = "q%d" % i;
+		twenty_answers[key] = 1.0;
+		twenty_elements[key] = {"__ga": ["x"], "__gb": ["y"], "difficulty": 5};
+	var gated_update_twenty: float = AssessmentLibScript.update_user_score_from_quiz(
+		twenty_answers,
+		twenty_elements,
+		"__ga",
+		"__gb",
+		"quiz"
+	)
+	_approx(
+		absf(gated_update_twenty - 42.0),
+		0.4,
+		"20-question quiz delta is capped at 0.4"
+	)
+	AssessmentLibScript.set_user_score("__ga", "__gb", 99.0)
+	_approx(
+		AssessmentLibScript.get_user_score("__ga", "__gb"),
+		99.0,
+		"direct set_user_score keeps raw test value"
+	)
+	AssessmentLibScript.set_user_score("__ga", "__gb", 42.0)
+	Tracking.delete_sheet(gate_sheet_id);
+	var gate_locked: float = AssessmentLibScript.update_user_score_from_quiz(
+		twenty_answers,
+		twenty_elements,
+		"__ga",
+		"__gb",
+		"quiz"
+	)
+	_approx(gate_locked, 15.0, "A1 gate caps updated score when mastery is lost")
+	Tracking.delete_sheet(gate_sheet_id);
+	_remove_sheet(gate_path);
 	# Word grants: only unknown score words at or below level, never unknown difficulty.
 	var sheet_id: String = "__test_assessment_grants"
 	var path: String = _tmp_sheet(sheet_id, {
@@ -3893,14 +3997,17 @@ func _test_quiz_keyboard_flow() -> void:
 		"input quiz focuses line edit on new question"
 	);
 	var line_edit: LineEdit = ecrire.get_node("%LineEdit") as LineEdit;
-	line_edit.text = "hallo";
-	ecrire._on_line_edit_text_submitted("hallo");
+	var expected_answer: String = (
+		"hallo" if Global.current_quiz_element.ends_with(":e1") else "Katze"
+	);
+	line_edit.text = expected_answer;
+	ecrire._on_line_edit_text_submitted(expected_answer);
 	_eq(int(ecrire.current_quiz_state), 2, "text_submitted validates one step");
 	_check(
 		_focus_is(ecrire.get_node("%Bt_Next_Question")),
 		"input quiz focuses next button after answer"
 	);
-	ecrire._on_line_edit_text_submitted("hallo");
+	ecrire._on_line_edit_text_submitted(expected_answer);
 	_eq(
 		int(ecrire.current_quiz_state),
 		2,

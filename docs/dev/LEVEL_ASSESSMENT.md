@@ -572,9 +572,20 @@ long terme.
     d'une question augmente avec `abs(score_après - score_avant)` pour ce mot,
     de sorte que réviser des mots déjà maîtrisés déplace moins le score que
     découvrir/perdre des mots.
-  Le delta d'un quiz normal est plafonné à ±1,5 point. Si le score était
-  inconnu, il est initialisé à l'estimation. Une évaluation de niveau
-  remplace directement le score par son estimation complète (`alpha = 1`).
+  Le delta d'un quiz normal est désormais plafonné à ±0,5 point et devient
+  proportionnel au nombre de questions (`±0,02` par question, donc ±0,1 pour
+  5 questions, ±0,2 pour 10 questions et ±0,4 pour 20 questions). Si le score
+  était inconnu, il est initialisé à l'estimation (elle aussi soumise au
+  plafond A1 ci-dessous).
+- **Plafond A1** : le score ne peut dépasser 15 (haut de la bande A1) que si
+  au moins **75 % du vocabulaire annoté de difficulté A1 ou inférieure**
+  (`difficulty <= 15`) est maîtrisé pour la paire. La maîtrise d'un élément
+  utilise la moyenne de ses directions pratiquées, comparée au seuil vert de
+  maîtrise. Ce plafond s'applique aux mises à jour de quiz et aux évaluations
+  de niveau ; les leçons/mots accordés par une évaluation de niveau comptent
+  dans la maîtrise du vocabulaire. Une évaluation de niveau remplace
+  directement le score par son estimation complète (`alpha = 1`) avant
+  application de ce plafond.
 
 ### 11.2 Session d'évaluation
 
