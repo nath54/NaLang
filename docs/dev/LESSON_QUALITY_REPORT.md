@@ -26,18 +26,18 @@ Des plafonds volontaires signalent les leçons sans véritable explication : **<
 
 ## Vue d'ensemble
 
-- Score moyen : **86.6/100**
-- Répartition des notes : **A**: 436 · **B**: 32 · **C**: 12 · **D**: 60 · **F**: 31
+- Score moyen : **87.0/100**
+- Répartition des notes : **A**: 441 · **B**: 32 · **C**: 12 · **D**: 58 · **F**: 28
 
 | Paire | Leçons | Score moyen | A | B | C | D | F | Mots cours moy. | Prose moy. | Fiche moy. | Align. fiche |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| de_fr | 42 | 63.2 | 8 | 9 | 3 | 19 | 3 | 307.7 | 137.5 | 15.5 | 0.96 |
+| de_fr | 42 | 66.6 | 11 | 9 | 3 | 17 | 2 | 338.3 | 175.2 | 15.5 | 0.97 |
 | en_fr | 80 | 93.0 | 80 | 0 | 0 | 0 | 0 | 376.6 | 289.6 | 35.8 | 1.00 |
 | fr_cn | 67 | 93.4 | 61 | 0 | 0 | 3 | 3 | 486.7 | 307.3 | 11.8 | 0.94 |
 | fr_de | 68 | 98.4 | 68 | 0 | 0 | 0 | 0 | 449.6 | 272.5 | 24.7 | 0.97 |
 | fr_en | 55 | 92.5 | 49 | 0 | 1 | 4 | 1 | 448.4 | 283.4 | 12.0 | 0.90 |
 | fr_es | 46 | 85.0 | 24 | 15 | 3 | 4 | 0 | 362.9 | 254.2 | 15.7 | 0.61 |
-| fr_it | 85 | 65.3 | 30 | 8 | 5 | 22 | 20 | 359.4 | 204.6 | 20.8 | 0.99 |
+| fr_it | 85 | 66.6 | 32 | 8 | 5 | 22 | 18 | 369.6 | 216.0 | 20.8 | 0.99 |
 | fr_jp | 69 | 93.2 | 63 | 0 | 0 | 4 | 2 | 389.9 | 253.7 | 12.0 | 0.90 |
 | fr_kr | 59 | 91.8 | 53 | 0 | 0 | 4 | 2 | 375.4 | 242.0 | 12.0 | 0.72 |
 
@@ -47,56 +47,56 @@ Trié par `priorite` (gravité × volume). Les leçons déjà correctes sont vol
 
 | Rang | Paire | Leçon | Mots cours | Fiche | Prose | Score | Note | Priorité | Problèmes |
 |---:|---|---|---:|---:|---:|---:|---|---:|---|
-| 1 | de_fr | Im Restaurant (`l_fr_restaurant`) | 191 | 17 | 18 | 38.0 | F | 22.4 | aucune explication réelle |
-| 2 | fr_it | L'heure et la date (`l_it_heure_date`) | 172 | 19 | 0 | 38.0 | F | 22.4 | aucune explication réelle, pas d'introduction, cours très court |
-| 3 | de_fr | Subjonctif passé – die vollendete subjektive Vergangenheit (`l_fr_subjonctif_passe`) | 288 | 14 | 32 | 48.0 | D | 22.3 | explication très maigre |
-| 4 | de_fr | Futur antérieur – die vollendete Zukunft (`l_fr_futur_anterieur`) | 277 | 14 | 47 | 48.0 | D | 21.7 | explication très maigre |
-| 5 | fr_it | Au restaurant (`l_it_restaurant`) | 166 | 18 | 0 | 38.0 | F | 21.5 | aucune explication réelle, pas d'introduction, cours très court |
-| 6 | de_fr | Einkaufen und Preise (`l_fr_achats`) | 185 | 16 | 18 | 38.0 | F | 21.4 | aucune explication réelle |
-| 7 | fr_it | Les connecteurs logiques (`l_it_connecteurs`) | 165 | 18 | 10 | 38.0 | F | 21.4 | aucune explication réelle, cours très court |
-| 8 | fr_it | Le discours indirect (discorso indiretto) (`l_it_discours_indirect`) | 279 | 13 | 21 | 48.0 | D | 21.3 | explication très maigre |
-| 9 | fr_it | Infinitif passé et gérondif composé (`l_it_infinitif_gerondif_composes`) | 182 | 16 | 14 | 38.0 | F | 21.2 | aucune explication réelle, pas d'introduction |
-| 10 | fr_it | Ordre des pronoms avec impératif et infinitif (`l_it_pronoms_imperatif_infinitif`) | 160 | 18 | 19 | 38.0 | F | 21.1 | aucune explication réelle, pas d'introduction, cours très court |
-| 11 | de_fr | Unterwegs und Verkehr (`l_fr_transports`) | 226 | 18 | 20 | 48.0 | D | 21.1 | explication très maigre |
-| 12 | fr_es | Pronoms et verbes essentiels (`l_es_debutant_pronoms_verbes`) | 235 | 17 | 29 | 48.0 | D | 21.1 | explication très maigre |
-| 13 | de_fr | Conditionnel passé – die vollendete Möglichkeitsform (`l_fr_conditionnel_passe`) | 263 | 14 | 30 | 48.0 | D | 21.0 | explication très maigre |
-| 14 | fr_it | Les verbes pronominaux (`l_it_verbes_reflechis`) | 244 | 16 | 41 | 48.0 | D | 21.0 | explication très maigre |
-| 15 | fr_it | Les achats (`l_it_achats`) | 155 | 18 | 0 | 38.0 | F | 20.8 | aucune explication réelle, pas d'introduction, cours très court |
-| 16 | fr_it | L'imparfait (imperfetto) (`l_it_imparfait`) | 210 | 19 | 24 | 48.0 | D | 20.8 | explication très maigre |
-| 17 | de_fr | Komparativ – Vergleiche (`l_fr_comparatif`) | 222 | 11 | 9 | 38.0 | F | 20.6 | aucune explication réelle |
-| 18 | fr_it | Adjectifs et pronoms indéfinis (`l_it_indefinis`) | 143 | 19 | 12 | 38.0 | F | 20.6 | aucune explication réelle, pas d'introduction, cours très court |
-| 19 | fr_it | La période hypothétique (periodo ipotetico) (`l_it_periode_hypothetique`) | 212 | 12 | 9 | 38.0 | F | 20.6 | aucune explication réelle |
-| 20 | de_fr | Alphabet und Aussprache (`l_de_debutant_alphabet`) | 227 | 17 | 46 | 48.0 | D | 20.6 | explication très maigre |
-| 21 | fr_it | Révision — grammaire avancée (`l_it_revision_grammaire`) | 160 | 17 | 0 | 38.0 | F | 20.5 | aucune explication réelle, pas d'introduction, cours très court |
-| 22 | fr_it | Révision — temps et modes (`l_it_revision_temps_modes`) | 150 | 18 | 0 | 38.0 | F | 20.5 | aucune explication réelle, pas d'introduction, cours très court |
-| 23 | fr_it | Les transports et se déplacer (`l_it_transports`) | 161 | 17 | 0 | 38.0 | F | 20.5 | aucune explication réelle, pas d'introduction, cours très court |
-| 24 | fr_it | Le conditionnel présent (condizionale presente) (`l_it_conditionnel_present`) | 194 | 20 | 32 | 48.0 | D | 20.5 | explication très maigre |
-| 25 | fr_it | Les adverbes (`l_it_adverbes`) | 142 | 25 | 22 | 48.0 | D | 20.4 | explication très maigre, cours très court |
-| 26 | fr_en | Salutations et se présenter (`l_en_debutant_salutations`) | 146 | 18 | 13 | 38.0 | F | 20.2 | aucune explication réelle, cours très court |
-| 27 | de_fr | Possessivbegleiter (`l_fr_possessifs`) | 217 | 17 | 36 | 48.0 | D | 20.1 | explication très maigre |
-| 28 | fr_it | Les pronoms possessifs (`l_it_pronoms_possessifs`) | 227 | 16 | 27 | 48.0 | D | 20.1 | explication très maigre |
-| 29 | fr_it | La météo (`l_it_meteo`) | 143 | 18 | 0 | 38.0 | F | 20.0 | aucune explication réelle, pas d'introduction, cours très court |
-| 30 | de_fr | Futur simple – die einfache Zukunft (`l_fr_futur_simple`) | 214 | 17 | 42 | 48.0 | D | 20.0 | explication très maigre |
-| 31 | fr_it | Le gérondif (gerundio) (`l_it_gerondif`) | 202 | 18 | 42 | 48.0 | D | 19.9 | explication très maigre |
-| 32 | fr_it | Verbes impersonnels et constructions avec si (`l_it_impersonnels_si`) | 169 | 15 | 16 | 38.0 | F | 19.8 | aucune explication réelle, pas d'introduction, cours très court |
-| 33 | fr_it | Révision — vie quotidienne et culture (`l_it_revision_quotidien_culture`) | 140 | 18 | 0 | 38.0 | F | 19.8 | aucune explication réelle, pas d'introduction, cours très court |
-| 34 | fr_it | Le passé simple et le plus-que-parfait littéraires (`l_it_passe_remoto`) | 180 | 20 | 43 | 48.0 | D | 19.8 | explication très maigre |
-| 35 | fr_it | Raconter au passé (`l_it_recit_passe`) | 191 | 19 | 20 | 48.0 | D | 19.8 | explication très maigre |
-| 36 | de_fr | Einfache Sätze und Fragen (`l_de_debutant_phrases_questions`) | 198 | 18 | 38 | 48.0 | D | 19.7 | explication très maigre |
-| 37 | fr_en | Pronoms et verbes essentiels (`l_en_debutant_pronoms_verbes`) | 189 | 19 | 38 | 48.0 | D | 19.7 | explication très maigre |
-| 38 | fr_it | L'impératif (imperativo) (`l_it_imperatif`) | 216 | 16 | 41 | 48.0 | D | 19.6 | explication très maigre |
-| 39 | de_fr | Präpositionen und Artikelverschmelzungen (`l_fr_prepositions_lieu`) | 205 | 17 | 45 | 48.0 | D | 19.5 | explication très maigre |
-| 40 | fr_it | Les pronoms compléments directs (`l_it_pronoms_directs`) | 205 | 17 | 47 | 48.0 | D | 19.5 | explication très maigre |
-| 41 | fr_it | La voix passive (voce passiva) (`l_it_voix_passive`) | 234 | 14 | 41 | 48.0 | D | 19.4 | explication très maigre |
-| 42 | fr_it | Révision — débutant et bases (`l_it_revision_bases`) | 129 | 18 | 0 | 38.0 | F | 19.2 | aucune explication réelle, pas d'introduction, cours très court |
-| 43 | fr_it | Superlatifs irréguliers et nuances (`l_it_superlatifs_irreguliers`) | 139 | 17 | 0 | 38.0 | F | 19.2 | aucune explication réelle, pas d'introduction, cours très court |
-| 44 | fr_es | Nombres et âge (`l_es_debutant_nombres`) | 200 | 17 | 25 | 48.0 | D | 19.2 | explication très maigre |
-| 45 | fr_it | Salutations et se présenter (`l_it_debutant_salutations`) | 168 | 20 | 35 | 48.0 | D | 19.1 | explication très maigre, cours très court |
-| 46 | fr_it | Le subjonctif passé (congiuntivo passato) (`l_it_subjonctif_passe`) | 212 | 15 | 28 | 48.0 | D | 18.8 | explication très maigre |
-| 47 | fr_it | Révision — vie pratique (`l_it_revision_vie_pratique`) | 117 | 18 | 0 | 38.0 | F | 18.4 | aucune explication réelle, pas d'introduction, cours très court |
-| 48 | de_fr | Conditionnel présent – Wünsche und Höflichkeit (`l_fr_conditionnel_present`) | 183 | 17 | 31 | 48.0 | D | 18.4 | explication très maigre |
-| 49 | fr_it | Verbes à construction indirecte (`l_it_verbes_indirects`) | 194 | 16 | 29 | 48.0 | D | 18.4 | explication très maigre |
-| 50 | de_fr | Objektpronomen (`l_fr_pronoms_objets`) | 231 | 12 | 37 | 48.0 | D | 18.3 | explication très maigre |
+| 1 | de_fr | Einkaufen und Preise (`l_fr_achats`) | 185 | 16 | 18 | 38.0 | F | 21.4 | aucune explication réelle |
+| 2 | fr_it | Les connecteurs logiques (`l_it_connecteurs`) | 165 | 18 | 10 | 38.0 | F | 21.4 | aucune explication réelle, cours très court |
+| 3 | fr_it | Le discours indirect (discorso indiretto) (`l_it_discours_indirect`) | 279 | 13 | 21 | 48.0 | D | 21.3 | explication très maigre |
+| 4 | fr_it | Infinitif passé et gérondif composé (`l_it_infinitif_gerondif_composes`) | 182 | 16 | 14 | 38.0 | F | 21.2 | aucune explication réelle, pas d'introduction |
+| 5 | fr_it | Ordre des pronoms avec impératif et infinitif (`l_it_pronoms_imperatif_infinitif`) | 160 | 18 | 19 | 38.0 | F | 21.1 | aucune explication réelle, pas d'introduction, cours très court |
+| 6 | de_fr | Unterwegs und Verkehr (`l_fr_transports`) | 226 | 18 | 20 | 48.0 | D | 21.1 | explication très maigre |
+| 7 | fr_es | Pronoms et verbes essentiels (`l_es_debutant_pronoms_verbes`) | 235 | 17 | 29 | 48.0 | D | 21.1 | explication très maigre |
+| 8 | de_fr | Conditionnel passé – die vollendete Möglichkeitsform (`l_fr_conditionnel_passe`) | 263 | 14 | 30 | 48.0 | D | 21.0 | explication très maigre |
+| 9 | fr_it | Les verbes pronominaux (`l_it_verbes_reflechis`) | 244 | 16 | 41 | 48.0 | D | 21.0 | explication très maigre |
+| 10 | fr_it | Les achats (`l_it_achats`) | 155 | 18 | 0 | 38.0 | F | 20.8 | aucune explication réelle, pas d'introduction, cours très court |
+| 11 | fr_it | L'imparfait (imperfetto) (`l_it_imparfait`) | 210 | 19 | 24 | 48.0 | D | 20.8 | explication très maigre |
+| 12 | de_fr | Komparativ – Vergleiche (`l_fr_comparatif`) | 222 | 11 | 9 | 38.0 | F | 20.6 | aucune explication réelle |
+| 13 | fr_it | Adjectifs et pronoms indéfinis (`l_it_indefinis`) | 143 | 19 | 12 | 38.0 | F | 20.6 | aucune explication réelle, pas d'introduction, cours très court |
+| 14 | fr_it | La période hypothétique (periodo ipotetico) (`l_it_periode_hypothetique`) | 212 | 12 | 9 | 38.0 | F | 20.6 | aucune explication réelle |
+| 15 | de_fr | Alphabet und Aussprache (`l_de_debutant_alphabet`) | 227 | 17 | 46 | 48.0 | D | 20.6 | explication très maigre |
+| 16 | fr_it | Révision — grammaire avancée (`l_it_revision_grammaire`) | 160 | 17 | 0 | 38.0 | F | 20.5 | aucune explication réelle, pas d'introduction, cours très court |
+| 17 | fr_it | Révision — temps et modes (`l_it_revision_temps_modes`) | 150 | 18 | 0 | 38.0 | F | 20.5 | aucune explication réelle, pas d'introduction, cours très court |
+| 18 | fr_it | Les transports et se déplacer (`l_it_transports`) | 161 | 17 | 0 | 38.0 | F | 20.5 | aucune explication réelle, pas d'introduction, cours très court |
+| 19 | fr_it | Le conditionnel présent (condizionale presente) (`l_it_conditionnel_present`) | 194 | 20 | 32 | 48.0 | D | 20.5 | explication très maigre |
+| 20 | fr_it | Les adverbes (`l_it_adverbes`) | 142 | 25 | 22 | 48.0 | D | 20.4 | explication très maigre, cours très court |
+| 21 | fr_en | Salutations et se présenter (`l_en_debutant_salutations`) | 146 | 18 | 13 | 38.0 | F | 20.2 | aucune explication réelle, cours très court |
+| 22 | de_fr | Possessivbegleiter (`l_fr_possessifs`) | 217 | 17 | 36 | 48.0 | D | 20.1 | explication très maigre |
+| 23 | fr_it | Les pronoms possessifs (`l_it_pronoms_possessifs`) | 227 | 16 | 27 | 48.0 | D | 20.1 | explication très maigre |
+| 24 | fr_it | La météo (`l_it_meteo`) | 143 | 18 | 0 | 38.0 | F | 20.0 | aucune explication réelle, pas d'introduction, cours très court |
+| 25 | de_fr | Futur simple – die einfache Zukunft (`l_fr_futur_simple`) | 214 | 17 | 42 | 48.0 | D | 20.0 | explication très maigre |
+| 26 | fr_it | Le gérondif (gerundio) (`l_it_gerondif`) | 202 | 18 | 42 | 48.0 | D | 19.9 | explication très maigre |
+| 27 | fr_it | Verbes impersonnels et constructions avec si (`l_it_impersonnels_si`) | 169 | 15 | 16 | 38.0 | F | 19.8 | aucune explication réelle, pas d'introduction, cours très court |
+| 28 | fr_it | Révision — vie quotidienne et culture (`l_it_revision_quotidien_culture`) | 140 | 18 | 0 | 38.0 | F | 19.8 | aucune explication réelle, pas d'introduction, cours très court |
+| 29 | fr_it | Le passé simple et le plus-que-parfait littéraires (`l_it_passe_remoto`) | 180 | 20 | 43 | 48.0 | D | 19.8 | explication très maigre |
+| 30 | fr_it | Raconter au passé (`l_it_recit_passe`) | 191 | 19 | 20 | 48.0 | D | 19.8 | explication très maigre |
+| 31 | de_fr | Einfache Sätze und Fragen (`l_de_debutant_phrases_questions`) | 198 | 18 | 38 | 48.0 | D | 19.7 | explication très maigre |
+| 32 | fr_en | Pronoms et verbes essentiels (`l_en_debutant_pronoms_verbes`) | 189 | 19 | 38 | 48.0 | D | 19.7 | explication très maigre |
+| 33 | fr_it | L'impératif (imperativo) (`l_it_imperatif`) | 216 | 16 | 41 | 48.0 | D | 19.6 | explication très maigre |
+| 34 | de_fr | Präpositionen und Artikelverschmelzungen (`l_fr_prepositions_lieu`) | 205 | 17 | 45 | 48.0 | D | 19.5 | explication très maigre |
+| 35 | fr_it | Les pronoms compléments directs (`l_it_pronoms_directs`) | 205 | 17 | 47 | 48.0 | D | 19.5 | explication très maigre |
+| 36 | fr_it | La voix passive (voce passiva) (`l_it_voix_passive`) | 234 | 14 | 41 | 48.0 | D | 19.4 | explication très maigre |
+| 37 | fr_it | Révision — débutant et bases (`l_it_revision_bases`) | 129 | 18 | 0 | 38.0 | F | 19.2 | aucune explication réelle, pas d'introduction, cours très court |
+| 38 | fr_it | Superlatifs irréguliers et nuances (`l_it_superlatifs_irreguliers`) | 139 | 17 | 0 | 38.0 | F | 19.2 | aucune explication réelle, pas d'introduction, cours très court |
+| 39 | fr_es | Nombres et âge (`l_es_debutant_nombres`) | 200 | 17 | 25 | 48.0 | D | 19.2 | explication très maigre |
+| 40 | fr_it | Salutations et se présenter (`l_it_debutant_salutations`) | 168 | 20 | 35 | 48.0 | D | 19.1 | explication très maigre, cours très court |
+| 41 | fr_it | Le subjonctif passé (congiuntivo passato) (`l_it_subjonctif_passe`) | 212 | 15 | 28 | 48.0 | D | 18.8 | explication très maigre |
+| 42 | fr_it | Révision — vie pratique (`l_it_revision_vie_pratique`) | 117 | 18 | 0 | 38.0 | F | 18.4 | aucune explication réelle, pas d'introduction, cours très court |
+| 43 | de_fr | Conditionnel présent – Wünsche und Höflichkeit (`l_fr_conditionnel_present`) | 183 | 17 | 31 | 48.0 | D | 18.4 | explication très maigre |
+| 44 | fr_it | Verbes à construction indirecte (`l_it_verbes_indirects`) | 194 | 16 | 29 | 48.0 | D | 18.4 | explication très maigre |
+| 45 | de_fr | Objektpronomen (`l_fr_pronoms_objets`) | 231 | 12 | 37 | 48.0 | D | 18.3 | explication très maigre |
+| 46 | fr_it | Pronoms toniques et disjoints (`l_it_pronoms_toniques`) | 182 | 17 | 25 | 48.0 | D | 18.3 | explication très maigre |
+| 47 | fr_it | Les expressions idiomatiques (`l_it_expressions_idiomatiques`) | 154 | 14 | 0 | 38.0 | F | 18.2 | aucune explication réelle, pas d'introduction, cours très court |
+| 48 | fr_kr | Particules et politesse (`l_kr_debutant_particules_politesse`) | 124 | 17 | 17 | 38.0 | F | 18.2 | aucune explication réelle, cours très court |
+| 49 | de_fr | Verneinung und Einschränkung (`l_fr_negation`) | 230 | 12 | 48 | 48.0 | D | 18.2 | explication très maigre |
+| 50 | fr_en | Nombres et âge (`l_en_debutant_nombres`) | 180 | 17 | 23 | 48.0 | D | 18.2 | explication très maigre |
 
 ## Top 30 des leçons les plus longues (tri par nombre de mots du cours)
 
@@ -113,25 +113,25 @@ Trié par `priorite` (gravité × volume). Les leçons déjà correctes sont vol
 | 9 | fr_it | La santé et le corps (`l_it_sante_corps`) | 746 | 604 | 26 | 93.0 | A |
 | 10 | fr_it | Études supérieures et formalités administratives (`l_it_etudes_formalites`) | 743 | 603 | 25 | 93.0 | A |
 | 11 | fr_it | Médias, technologie et environnement (`l_it_medias_environnement`) | 736 | 627 | 39 | 93.0 | A |
-| 12 | fr_it | Le travail et les études (`l_it_travail_etudes`) | 733 | 589 | 28 | 93.0 | A |
-| 13 | fr_it | Fêtes et calendrier culturel (`l_it_fetes_calendrier`) | 732 | 599 | 29 | 93.0 | A |
-| 14 | fr_it | Révision — grammaire avancée 2 et vocabulaire (`l_it_revision_avance`) | 731 | 586 | 21 | 93.0 | A |
-| 15 | fr_cn | Histoire de la Langue (`l_cn_culture_histoire_de_la_langue`) | 729 | 598 | 12 | 99.0 | A |
-| 16 | fr_it | Nombres ordinaux et expressions de quantité (`l_it_ordinaux_quantites`) | 728 | 609 | 23 | 93.0 | A |
-| 17 | fr_it | Les régions italiennes (`l_it_regions_italiennes`) | 728 | 599 | 26 | 93.0 | A |
-| 18 | fr_cn | HSK6 (`l_cn_caracteres_niveaux_hsk6`) | 716 | 452 | 12 | 99.0 | A |
-| 19 | fr_it | Prépositions de temps et de lieu (`l_it_prepositions_avancees`) | 713 | 566 | 18 | 93.0 | A |
-| 20 | fr_en | Les sons consonantiques (`l_en_sons_consonantiques`) | 712 | 525 | 10 | 99.0 | A |
-| 21 | fr_it | Ville, itinéraires et tourisme (`l_it_ville_tourisme`) | 711 | 555 | 34 | 93.0 | A |
-| 22 | fr_it | L'Italie contemporaine (`l_it_italie_contemporaine`) | 710 | 584 | 34 | 93.0 | A |
-| 23 | fr_it | La maison et le logement (`l_it_maison_logement`) | 707 | 553 | 32 | 93.0 | A |
-| 24 | fr_cn | Proverbes (`l_cn_expressions_idiomatiques_proverbes`) | 703 | 476 | 9 | 99.0 | A |
-| 25 | fr_cn | Radicaux Communs (`l_cn_caracteres_bases_radicaux_communs`) | 701 | 394 | 13 | 99.0 | A |
-| 26 | fr_it | Les verbes et leurs prépositions (`l_it_verbes_prepositions`) | 699 | 555 | 16 | 93.0 | A |
-| 27 | fr_it | Le subjonctif présent (congiuntivo presente) (`l_it_subjonctif_present`) | 698 | 550 | 18 | 93.0 | A |
-| 28 | fr_it | La cuisine et les recettes (`l_it_cuisine_recettes`) | 695 | 558 | 36 | 93.0 | A |
-| 29 | fr_it | Vêtements et couleurs (`l_it_vetements_couleurs`) | 690 | 571 | 32 | 93.0 | A |
-| 30 | fr_it | Hôtel et voyage (`l_it_hotel_voyage`) | 682 | 565 | 34 | 93.0 | A |
+| 12 | de_fr | Subjonctif passé – die vollendete subjektive Vergangenheit (`l_fr_subjonctif_passe`) | 733 | 612 | 14 | 93.0 | A |
+| 13 | fr_it | Le travail et les études (`l_it_travail_etudes`) | 733 | 589 | 28 | 93.0 | A |
+| 14 | fr_it | Fêtes et calendrier culturel (`l_it_fetes_calendrier`) | 732 | 599 | 29 | 93.0 | A |
+| 15 | fr_it | Révision — grammaire avancée 2 et vocabulaire (`l_it_revision_avance`) | 731 | 586 | 21 | 93.0 | A |
+| 16 | de_fr | Futur antérieur – die vollendete Zukunft (`l_fr_futur_anterieur`) | 729 | 600 | 14 | 93.0 | A |
+| 17 | fr_cn | Histoire de la Langue (`l_cn_culture_histoire_de_la_langue`) | 729 | 598 | 12 | 99.0 | A |
+| 18 | fr_it | Nombres ordinaux et expressions de quantité (`l_it_ordinaux_quantites`) | 728 | 609 | 23 | 93.0 | A |
+| 19 | fr_it | Les régions italiennes (`l_it_regions_italiennes`) | 728 | 599 | 26 | 93.0 | A |
+| 20 | fr_cn | HSK6 (`l_cn_caracteres_niveaux_hsk6`) | 716 | 452 | 12 | 99.0 | A |
+| 21 | fr_it | Prépositions de temps et de lieu (`l_it_prepositions_avancees`) | 713 | 566 | 18 | 93.0 | A |
+| 22 | fr_en | Les sons consonantiques (`l_en_sons_consonantiques`) | 712 | 525 | 10 | 99.0 | A |
+| 23 | fr_it | Ville, itinéraires et tourisme (`l_it_ville_tourisme`) | 711 | 555 | 34 | 93.0 | A |
+| 24 | fr_it | L'Italie contemporaine (`l_it_italie_contemporaine`) | 710 | 584 | 34 | 93.0 | A |
+| 25 | fr_it | La maison et le logement (`l_it_maison_logement`) | 707 | 553 | 32 | 93.0 | A |
+| 26 | fr_cn | Proverbes (`l_cn_expressions_idiomatiques_proverbes`) | 703 | 476 | 9 | 99.0 | A |
+| 27 | fr_cn | Radicaux Communs (`l_cn_caracteres_bases_radicaux_communs`) | 701 | 394 | 13 | 99.0 | A |
+| 28 | fr_it | Les verbes et leurs prépositions (`l_it_verbes_prepositions`) | 699 | 555 | 16 | 93.0 | A |
+| 29 | fr_it | Le subjonctif présent (congiuntivo presente) (`l_it_subjonctif_present`) | 698 | 550 | 18 | 93.0 | A |
+| 30 | fr_it | La cuisine et les recettes (`l_it_cuisine_recettes`) | 695 | 558 | 36 | 93.0 | A |
 
 ## Top 30 des fiches les plus grosses (nombre d'entrées de fiche)
 
@@ -172,8 +172,6 @@ Trié par `priorite` (gravité × volume). Les leçons déjà correctes sont vol
 
 | Leçon | Mots cours | Prose | Fiche | Score | Note | Priorité | Problèmes |
 |---|---:|---:|---:|---:|---|---:|---|
-| L'heure et la date (`l_it_heure_date`) | 172 | 0 | 19 | 38.0 | F | 22.4 | aucune explication réelle, pas d'introduction, cours très court |
-| Au restaurant (`l_it_restaurant`) | 166 | 0 | 18 | 38.0 | F | 21.5 | aucune explication réelle, pas d'introduction, cours très court |
 | Les connecteurs logiques (`l_it_connecteurs`) | 165 | 10 | 18 | 38.0 | F | 21.4 | aucune explication réelle, cours très court |
 | Infinitif passé et gérondif composé (`l_it_infinitif_gerondif_composes`) | 182 | 14 | 16 | 38.0 | F | 21.2 | aucune explication réelle, pas d'introduction |
 | Ordre des pronoms avec impératif et infinitif (`l_it_pronoms_imperatif_infinitif`) | 160 | 19 | 18 | 38.0 | F | 21.1 | aucune explication réelle, pas d'introduction, cours très court |
@@ -248,6 +246,7 @@ Trié par `priorite` (gravité × volume). Les leçons déjà correctes sont vol
 | Révision — grammaire avancée 2 et vocabulaire (`l_it_revision_avance`) | 731 | 586 | 21 | 93.0 | A | 6.6 | — |
 | Culture et géographie de l'Italie (`l_it_culture_geographie`) | 660 | 523 | 27 | 93.0 | A | 6.5 | — |
 | Prépositions de temps et de lieu (`l_it_prepositions_avancees`) | 713 | 566 | 18 | 93.0 | A | 6.3 | — |
+| L'heure et la date (`l_it_heure_date`) | 675 | 541 | 19 | 93.0 | A | 6.1 | — |
 | Le subjonctif imparfait (congiuntivo imperfetto) (`l_it_subjonctif_imparfait`) | 680 | 544 | 19 | 93.0 | A | 6.1 | — |
 | Le subjonctif présent (congiuntivo presente) (`l_it_subjonctif_present`) | 698 | 550 | 18 | 93.0 | A | 6.1 | — |
 | Prépositions et articles contractés (`l_it_prepositions`) | 664 | 544 | 19 | 93.0 | A | 6.0 | — |
@@ -255,6 +254,7 @@ Trié par `priorite` (gravité × volume). Les leçons déjà correctes sont vol
 | Les animaux (`l_it_animaux`) | 573 | 445 | 25 | 93.0 | A | 5.8 | — |
 | Les verbes irréguliers fréquents (`l_it_verbes_irreguliers`) | 634 | 504 | 20 | 93.0 | A | 5.8 | — |
 | Le futur simple (futuro semplice) (`l_it_futur_simple`) | 537 | 429 | 22 | 93.0 | A | 5.3 | — |
+| Au restaurant (`l_it_restaurant`) | 533 | 423 | 18 | 93.0 | A | 5.0 | — |
 | Prononciation — voyelles, rythme et variations (`l_it_prononciation_avancee`) | 367 | 146 | 40 | 97.2 | A | 2.2 | — |
 | Alphabet et prononciation (`l_it_debutant_alphabet`) | 353 | 165 | 21 | 100.0 | A | 0.0 | — |
 
