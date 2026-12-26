@@ -479,6 +479,19 @@ static func mark_words_mastered_for_level(
 	return count;
 
 static func lesson_difficulty(lesson: Dictionary, src: String, dst: String) -> int:
+	var raw_difficulty: Variant = lesson.get("difficulty", null);
+	if typeof(raw_difficulty) == TYPE_INT:
+		var int_difficulty: int = int(raw_difficulty);
+		if int_difficulty >= 0 and int_difficulty <= 100:
+			return int_difficulty;
+	elif typeof(raw_difficulty) == TYPE_FLOAT:
+		var rounded: float = round(float(raw_difficulty));
+		if (
+			is_equal_approx(float(raw_difficulty), rounded)
+			and rounded >= 0.0
+			and rounded <= 100.0
+		):
+			return int(rounded);
 	var sheet_path: String = CurriculumLib.get_lesson_sheet_path(lesson);
 	if sheet_path.is_empty():
 		return -1;

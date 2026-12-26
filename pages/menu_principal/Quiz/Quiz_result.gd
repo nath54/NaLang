@@ -188,7 +188,8 @@ func _refresh_lesson_suggestion() -> void:
 		if capped:
 			_lesson_suggestion_label.text = tr(
 				"Progression score capped by lesson: %s (difficulty %d). "
-				+ "Your difficulty score will not increase further, but you can keep practicing."
+				+ "Your displayed progression score will not increase further, "
+				+ "but you can keep practicing."
 			) % [
 				str(progress.get("cap_lesson_title", "")),
 				int(progress.get("cap_difficulty", 0)),
@@ -206,7 +207,8 @@ func _refresh_lesson_suggestion() -> void:
 	if capped:
 		_lesson_suggestion_label.text = tr(
 			"Progression score capped by lesson: %s (difficulty %d). "
-			+ "Your difficulty score will not increase further, but you can keep practicing."
+			+ "Your displayed progression score will not increase further, "
+			+ "but you can keep practicing."
 		) % [
 			str(progress.get("cap_lesson_title", "")),
 			int(progress.get("cap_difficulty", 0)),

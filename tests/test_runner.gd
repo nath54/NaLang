@@ -775,6 +775,16 @@ func _test_level_assessment() -> void:
 	_check(soft_drop > 15.0, "mastery loss does not hard-cap score to A1")
 	Tracking.delete_sheet(gate_sheet_id);
 	_remove_sheet(gate_path);
+	# Assessment lesson grants use curriculum lesson difficulty when available.
+	var fr_de_lessons: Array[Dictionary] = Lib.get_curriculum_lessons(
+		Lib.load_curriculum("fr", "de")
+	);
+	if not fr_de_lessons.is_empty():
+		_eq(
+			AssessmentLibScript.lesson_difficulty(fr_de_lessons[0], "fr", "de"),
+			LessonPlanLibScript.get_lesson_difficulty(fr_de_lessons[0]),
+			"assessment lesson difficulty matches curriculum difficulty"
+		)
 	# Word grants: only unknown score words at or below level, never unknown difficulty.
 	var sheet_id: String = "__test_assessment_grants"
 	var path: String = _tmp_sheet(sheet_id, {
