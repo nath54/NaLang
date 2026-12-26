@@ -26,18 +26,18 @@ Des plafonds volontaires signalent les leçons sans véritable explication : **<
 
 ## Vue d'ensemble
 
-- Score moyen : **91.3/100**
-- Répartition des notes : **A**: 491 · **B**: 32 · **C**: 12 · **D**: 28 · **F**: 8
+- Score moyen : **91.8/100**
+- Répartition des notes : **A**: 496 · **B**: 32 · **C**: 12 · **D**: 25 · **F**: 6
 
 | Paire | Leçons | Score moyen | A | B | C | D | F | Mots cours moy. | Prose moy. | Fiche moy. | Align. fiche |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| de_fr | 42 | 79.9 | 23 | 9 | 3 | 7 | 0 | 455.1 | 309.3 | 15.5 | 0.97 |
+| de_fr | 42 | 81.0 | 24 | 9 | 3 | 6 | 0 | 464.9 | 319.9 | 15.5 | 0.98 |
 | en_fr | 80 | 93.0 | 80 | 0 | 0 | 0 | 0 | 376.6 | 289.6 | 35.8 | 1.00 |
-| fr_cn | 67 | 93.4 | 61 | 0 | 0 | 3 | 3 | 486.7 | 307.3 | 11.8 | 0.94 |
+| fr_cn | 67 | 94.2 | 62 | 0 | 0 | 3 | 2 | 490.8 | 312.0 | 11.8 | 0.94 |
 | fr_de | 68 | 98.4 | 68 | 0 | 0 | 0 | 0 | 449.6 | 272.5 | 24.7 | 0.97 |
 | fr_en | 55 | 95.2 | 52 | 0 | 1 | 2 | 0 | 470.3 | 306.7 | 12.0 | 0.90 |
-| fr_es | 46 | 87.0 | 26 | 15 | 3 | 2 | 0 | 382.2 | 276.1 | 15.7 | 0.61 |
-| fr_it | 85 | 85.4 | 64 | 8 | 5 | 6 | 2 | 520.1 | 382.8 | 20.8 | 0.99 |
+| fr_es | 46 | 88.0 | 27 | 15 | 3 | 1 | 0 | 390.1 | 284.5 | 15.7 | 0.61 |
+| fr_it | 85 | 86.6 | 66 | 8 | 5 | 5 | 1 | 530.7 | 393.5 | 20.8 | 0.99 |
 | fr_jp | 69 | 93.2 | 63 | 0 | 0 | 4 | 2 | 389.9 | 253.7 | 12.0 | 0.90 |
 | fr_kr | 59 | 92.7 | 54 | 0 | 0 | 4 | 1 | 381.5 | 248.3 | 12.0 | 0.73 |
 
@@ -47,56 +47,56 @@ Trié par `priorite` (gravité × volume). Les leçons déjà correctes sont vol
 
 | Rang | Paire | Leçon | Mots cours | Fiche | Prose | Score | Note | Priorité | Problèmes |
 |---:|---|---|---:|---:|---:|---:|---|---:|---|
-| 1 | fr_es | Salutations et se présenter (`l_es_debutant_salutations`) | 179 | 17 | 49 | 48.0 | D | 18.1 | explication très maigre, cours très court |
-| 2 | fr_cn | Nombres et âge (`l_cn_debutant_nombres`) | 111 | 18 | 16 | 38.0 | F | 18.0 | aucune explication réelle, cours très court |
-| 3 | fr_it | Les loisirs et les activités (`l_it_loisirs`) | 120 | 17 | 0 | 38.0 | F | 18.0 | aucune explication réelle, pas d'introduction, cours très court |
-| 4 | fr_it | Registres de langue et politesse (`l_it_registres`) | 164 | 18 | 47 | 48.0 | D | 17.9 | explication très maigre, cours très court |
-| 5 | de_fr | Plus-que-parfait – die Vorvergangenheit (`l_fr_plus_que_parfait`) | 203 | 14 | 44 | 48.0 | D | 17.8 | explication très maigre |
-| 6 | de_fr | Superlativ – der höchste Grad (`l_fr_superlatif`) | 211 | 13 | 42 | 48.0 | D | 17.7 | explication très maigre |
-| 7 | fr_it | Les pronoms démonstratifs (`l_it_pronoms_demonstratifs`) | 181 | 16 | 34 | 48.0 | D | 17.7 | explication très maigre |
-| 8 | fr_jp | Nombres et âge (`l_jp_debutant_nombres`) | 113 | 17 | 15 | 38.0 | F | 17.5 | aucune explication réelle, cours très court |
-| 9 | de_fr | Imperativ – Befehle, Ratschläge, Bitten (`l_fr_imperatif`) | 175 | 16 | 44 | 48.0 | D | 17.4 | explication très maigre, cours très court |
-| 10 | fr_it | La négation (`l_it_negation`) | 194 | 14 | 28 | 48.0 | D | 17.4 | explication très maigre |
-| 11 | fr_kr | Pronoms et verbes essentiels (`l_kr_debutant_pronoms_verbes`) | 120 | 21 | 21 | 48.0 | D | 17.2 | explication très maigre, cours très court |
-| 12 | de_fr | Passiv (`l_fr_voix_passive`) | 208 | 12 | 28 | 48.0 | D | 17.1 | explication très maigre |
-| 13 | fr_it | Le conditionnel passé (condizionale passato) (`l_it_conditionnel_passe`) | 176 | 15 | 36 | 48.0 | D | 17.0 | explication très maigre, cours très court |
-| 14 | fr_it | Les faux amis (`l_it_faux_amis`) | 109 | 16 | 17 | 38.0 | F | 16.7 | aucune explication réelle, cours très court |
-| 15 | fr_jp | Particules et politesse (`l_jp_debutant_particules_politesse`) | 160 | 16 | 20 | 48.0 | D | 16.6 | explication très maigre, cours très court |
-| 16 | fr_cn | Pronoms et verbes essentiels (`l_cn_debutant_pronoms_verbes`) | 127 | 19 | 25 | 48.0 | D | 16.5 | explication très maigre, cours très court |
-| 17 | fr_jp | Pronoms et verbes essentiels (`l_jp_debutant_pronoms_verbes`) | 132 | 18 | 22 | 48.0 | D | 16.2 | explication très maigre, cours très court |
-| 18 | fr_it | Le futur antérieur (futuro anteriore) (`l_it_futur_anterieur`) | 167 | 14 | 34 | 48.0 | D | 16.0 | explication très maigre, cours très court |
-| 19 | fr_kr | Salutations et se présenter (`l_kr_debutant_salutations`) | 95 | 16 | 12 | 38.0 | F | 15.8 | aucune explication réelle, cours très court |
-| 20 | de_fr | Begrüßung und Vorstellung (`l_de_debutant_salutations`) | 133 | 17 | 20 | 48.0 | D | 15.8 | explication très maigre, cours très court |
-| 21 | fr_it | Le plus-que-parfait (trapassato prossimo) (`l_it_plus_que_parfait`) | 174 | 13 | 41 | 48.0 | D | 15.8 | explication très maigre, cours très court |
-| 22 | de_fr | Kausativ: faire + Infinitiv (`l_fr_causatif_faire`) | 198 | 10 | 34 | 48.0 | D | 15.5 | explication très maigre |
-| 23 | fr_cn | Pinyin et tons (`l_cn_debutant_pinyin`) | 108 | 14 | 19 | 38.0 | F | 15.4 | aucune explication réelle, cours très court |
-| 24 | fr_it | Nombres et âge (`l_it_debutant_nombres`) | 327 | 33 | 70 | 76.7 | B | 15.3 | — |
-| 25 | fr_en | Phrases simples et questions (`l_en_debutant_phrases_questions`) | 172 | 12 | 44 | 48.0 | D | 15.2 | explication très maigre, cours très court |
-| 26 | fr_jp | Salutations et se présenter (`l_jp_debutant_salutations`) | 114 | 13 | 15 | 38.0 | F | 15.1 | aucune explication réelle, cours très court |
-| 27 | fr_en | Articles et pluriels (`l_en_debutant_articles_pluriels`) | 144 | 14 | 39 | 48.0 | D | 14.8 | explication très maigre, cours très court |
-| 28 | fr_kr | Nombres et âge (`l_kr_debutant_nombres`) | 122 | 16 | 22 | 48.0 | D | 14.7 | explication très maigre, cours très court |
-| 29 | fr_cn | Particules et classificateurs (`l_cn_debutant_particules_classificateurs`) | 133 | 14 | 25 | 48.0 | D | 14.2 | explication très maigre, cours très court, questions répétées |
-| 30 | fr_it | Le passé composé (`l_it_passe_compose`) | 237 | 19 | 55 | 67.4 | C | 13.9 | — |
-| 31 | fr_cn | Salutations et se présenter (`l_cn_debutant_salutations`) | 103 | 12 | 12 | 38.0 | F | 13.8 | aucune explication réelle, cours très court |
-| 32 | fr_cn | Phrases simples et questions (`l_cn_debutant_phrases_questions`) | 145 | 12 | 29 | 48.0 | D | 13.8 | explication très maigre, cours très court |
-| 33 | fr_jp | Phrases simples et questions (`l_jp_debutant_phrases_questions`) | 146 | 12 | 25 | 48.0 | D | 13.8 | explication très maigre, cours très court |
-| 34 | fr_kr | Hangul et prononciation (`l_kr_debutant_hangul`) | 126 | 14 | 42 | 48.0 | D | 13.8 | explication très maigre, cours très court, fiche mal couverte par le cours, questions répétées |
-| 35 | de_fr | Demonstrativbegleiter (`l_fr_demonstratifs`) | 137 | 12 | 28 | 48.0 | D | 13.4 | explication très maigre, cours très court |
-| 36 | fr_it | Le présent des verbes réguliers (`l_it_present_reguliers`) | 204 | 18 | 51 | 65.3 | C | 13.3 | — |
-| 37 | fr_it | Articles et pluriels (`l_it_debutant_articles_pluriels`) | 226 | 19 | 58 | 69.8 | C | 12.6 | — |
-| 38 | fr_jp | Hiragana et sons de base (`l_jp_debutant_hiragana`) | 101 | 14 | 26 | 48.0 | D | 12.5 | explication très maigre, cours très court |
-| 39 | fr_kr | Phrases simples et questions (`l_kr_debutant_phrases_questions`) | 119 | 12 | 32 | 48.0 | D | 12.4 | explication très maigre, cours très court |
-| 40 | de_fr | Adverbien (`l_fr_adverbes`) | 196 | 20 | 57 | 68.8 | C | 12.4 | — |
-| 41 | fr_it | Les pronoms compléments indirects (`l_it_pronoms_indirects`) | 217 | 16 | 50 | 67.9 | C | 12.1 | — |
-| 42 | fr_it | Les pronoms combinés (`l_it_pronoms_combines`) | 210 | 14 | 51 | 66.3 | C | 11.8 | — |
-| 43 | fr_it | Consonnes doubles et sons difficiles (`l_it_consonnes_sons`) | 265 | 26 | 83 | 77.9 | B | 11.6 | pas d'introduction |
-| 44 | fr_it | Phrases simples et questions (`l_it_debutant_phrases_questions`) | 219 | 20 | 61 | 72.7 | B | 11.4 | — |
-| 45 | fr_it | Possessifs et démonstratifs (`l_it_possessifs_demonstratifs`) | 297 | 19 | 71 | 76.8 | B | 11.3 | — |
-| 46 | de_fr | Adjektive und Angleichung (`l_fr_adjectifs`) | 231 | 16 | 53 | 71.4 | B | 11.2 | — |
-| 47 | de_fr | Passé composé – die Vergangenheit (`l_fr_passe_compose`) | 249 | 16 | 58 | 72.5 | B | 11.2 | — |
-| 48 | de_fr | Imparfait – die Beschreibung der Vergangenheit (`l_fr_imparfait`) | 230 | 16 | 54 | 71.6 | B | 11.1 | — |
-| 49 | de_fr | Präsens der Verben auf -er (`l_fr_present_er`) | 282 | 16 | 56 | 75.9 | B | 10.7 | — |
-| 50 | fr_it | Comparatifs et superlatifs (`l_it_comparatifs_superlatifs`) | 272 | 14 | 62 | 74.3 | B | 10.6 | — |
+| 1 | de_fr | Superlativ – der höchste Grad (`l_fr_superlatif`) | 211 | 13 | 42 | 48.0 | D | 17.7 | explication très maigre |
+| 2 | fr_it | Les pronoms démonstratifs (`l_it_pronoms_demonstratifs`) | 181 | 16 | 34 | 48.0 | D | 17.7 | explication très maigre |
+| 3 | fr_jp | Nombres et âge (`l_jp_debutant_nombres`) | 113 | 17 | 15 | 38.0 | F | 17.5 | aucune explication réelle, cours très court |
+| 4 | de_fr | Imperativ – Befehle, Ratschläge, Bitten (`l_fr_imperatif`) | 175 | 16 | 44 | 48.0 | D | 17.4 | explication très maigre, cours très court |
+| 5 | fr_it | La négation (`l_it_negation`) | 194 | 14 | 28 | 48.0 | D | 17.4 | explication très maigre |
+| 6 | fr_kr | Pronoms et verbes essentiels (`l_kr_debutant_pronoms_verbes`) | 120 | 21 | 21 | 48.0 | D | 17.2 | explication très maigre, cours très court |
+| 7 | de_fr | Passiv (`l_fr_voix_passive`) | 208 | 12 | 28 | 48.0 | D | 17.1 | explication très maigre |
+| 8 | fr_it | Le conditionnel passé (condizionale passato) (`l_it_conditionnel_passe`) | 176 | 15 | 36 | 48.0 | D | 17.0 | explication très maigre, cours très court |
+| 9 | fr_it | Les faux amis (`l_it_faux_amis`) | 109 | 16 | 17 | 38.0 | F | 16.7 | aucune explication réelle, cours très court |
+| 10 | fr_jp | Particules et politesse (`l_jp_debutant_particules_politesse`) | 160 | 16 | 20 | 48.0 | D | 16.6 | explication très maigre, cours très court |
+| 11 | fr_cn | Pronoms et verbes essentiels (`l_cn_debutant_pronoms_verbes`) | 127 | 19 | 25 | 48.0 | D | 16.5 | explication très maigre, cours très court |
+| 12 | fr_jp | Pronoms et verbes essentiels (`l_jp_debutant_pronoms_verbes`) | 132 | 18 | 22 | 48.0 | D | 16.2 | explication très maigre, cours très court |
+| 13 | fr_it | Le futur antérieur (futuro anteriore) (`l_it_futur_anterieur`) | 167 | 14 | 34 | 48.0 | D | 16.0 | explication très maigre, cours très court |
+| 14 | fr_kr | Salutations et se présenter (`l_kr_debutant_salutations`) | 95 | 16 | 12 | 38.0 | F | 15.8 | aucune explication réelle, cours très court |
+| 15 | de_fr | Begrüßung und Vorstellung (`l_de_debutant_salutations`) | 133 | 17 | 20 | 48.0 | D | 15.8 | explication très maigre, cours très court |
+| 16 | fr_it | Le plus-que-parfait (trapassato prossimo) (`l_it_plus_que_parfait`) | 174 | 13 | 41 | 48.0 | D | 15.8 | explication très maigre, cours très court |
+| 17 | de_fr | Kausativ: faire + Infinitiv (`l_fr_causatif_faire`) | 198 | 10 | 34 | 48.0 | D | 15.5 | explication très maigre |
+| 18 | fr_cn | Pinyin et tons (`l_cn_debutant_pinyin`) | 108 | 14 | 19 | 38.0 | F | 15.4 | aucune explication réelle, cours très court |
+| 19 | fr_it | Nombres et âge (`l_it_debutant_nombres`) | 327 | 33 | 70 | 76.7 | B | 15.3 | — |
+| 20 | fr_en | Phrases simples et questions (`l_en_debutant_phrases_questions`) | 172 | 12 | 44 | 48.0 | D | 15.2 | explication très maigre, cours très court |
+| 21 | fr_jp | Salutations et se présenter (`l_jp_debutant_salutations`) | 114 | 13 | 15 | 38.0 | F | 15.1 | aucune explication réelle, cours très court |
+| 22 | fr_en | Articles et pluriels (`l_en_debutant_articles_pluriels`) | 144 | 14 | 39 | 48.0 | D | 14.8 | explication très maigre, cours très court |
+| 23 | fr_kr | Nombres et âge (`l_kr_debutant_nombres`) | 122 | 16 | 22 | 48.0 | D | 14.7 | explication très maigre, cours très court |
+| 24 | fr_cn | Particules et classificateurs (`l_cn_debutant_particules_classificateurs`) | 133 | 14 | 25 | 48.0 | D | 14.2 | explication très maigre, cours très court, questions répétées |
+| 25 | fr_it | Le passé composé (`l_it_passe_compose`) | 237 | 19 | 55 | 67.4 | C | 13.9 | — |
+| 26 | fr_cn | Salutations et se présenter (`l_cn_debutant_salutations`) | 103 | 12 | 12 | 38.0 | F | 13.8 | aucune explication réelle, cours très court |
+| 27 | fr_cn | Phrases simples et questions (`l_cn_debutant_phrases_questions`) | 145 | 12 | 29 | 48.0 | D | 13.8 | explication très maigre, cours très court |
+| 28 | fr_jp | Phrases simples et questions (`l_jp_debutant_phrases_questions`) | 146 | 12 | 25 | 48.0 | D | 13.8 | explication très maigre, cours très court |
+| 29 | fr_kr | Hangul et prononciation (`l_kr_debutant_hangul`) | 126 | 14 | 42 | 48.0 | D | 13.8 | explication très maigre, cours très court, fiche mal couverte par le cours, questions répétées |
+| 30 | de_fr | Demonstrativbegleiter (`l_fr_demonstratifs`) | 137 | 12 | 28 | 48.0 | D | 13.4 | explication très maigre, cours très court |
+| 31 | fr_it | Le présent des verbes réguliers (`l_it_present_reguliers`) | 204 | 18 | 51 | 65.3 | C | 13.3 | — |
+| 32 | fr_it | Articles et pluriels (`l_it_debutant_articles_pluriels`) | 226 | 19 | 58 | 69.8 | C | 12.6 | — |
+| 33 | fr_jp | Hiragana et sons de base (`l_jp_debutant_hiragana`) | 101 | 14 | 26 | 48.0 | D | 12.5 | explication très maigre, cours très court |
+| 34 | fr_kr | Phrases simples et questions (`l_kr_debutant_phrases_questions`) | 119 | 12 | 32 | 48.0 | D | 12.4 | explication très maigre, cours très court |
+| 35 | de_fr | Adverbien (`l_fr_adverbes`) | 196 | 20 | 57 | 68.8 | C | 12.4 | — |
+| 36 | fr_it | Les pronoms compléments indirects (`l_it_pronoms_indirects`) | 217 | 16 | 50 | 67.9 | C | 12.1 | — |
+| 37 | fr_it | Les pronoms combinés (`l_it_pronoms_combines`) | 210 | 14 | 51 | 66.3 | C | 11.8 | — |
+| 38 | fr_it | Consonnes doubles et sons difficiles (`l_it_consonnes_sons`) | 265 | 26 | 83 | 77.9 | B | 11.6 | pas d'introduction |
+| 39 | fr_it | Phrases simples et questions (`l_it_debutant_phrases_questions`) | 219 | 20 | 61 | 72.7 | B | 11.4 | — |
+| 40 | fr_it | Possessifs et démonstratifs (`l_it_possessifs_demonstratifs`) | 297 | 19 | 71 | 76.8 | B | 11.3 | — |
+| 41 | de_fr | Adjektive und Angleichung (`l_fr_adjectifs`) | 231 | 16 | 53 | 71.4 | B | 11.2 | — |
+| 42 | de_fr | Passé composé – die Vergangenheit (`l_fr_passe_compose`) | 249 | 16 | 58 | 72.5 | B | 11.2 | — |
+| 43 | de_fr | Imparfait – die Beschreibung der Vergangenheit (`l_fr_imparfait`) | 230 | 16 | 54 | 71.6 | B | 11.1 | — |
+| 44 | de_fr | Präsens der Verben auf -er (`l_fr_present_er`) | 282 | 16 | 56 | 75.9 | B | 10.7 | — |
+| 45 | fr_it | Comparatifs et superlatifs (`l_it_comparatifs_superlatifs`) | 272 | 14 | 62 | 74.3 | B | 10.6 | — |
+| 46 | fr_es | Phrases simples et questions (`l_es_debutant_phrases_questions`) | 193 | 14 | 55 | 68.3 | C | 10.5 | — |
+| 47 | fr_en | Alphabet et prononciation (`l_en_debutant_alphabet`) | 175 | 15 | 53 | 68.5 | C | 10.2 | cours très court |
+| 48 | de_fr | Die Pronomen y und en (`l_fr_pronoms_y_en`) | 226 | 10 | 52 | 68.6 | C | 10.2 | — |
+| 49 | de_fr | Gérondif und Participe présent (`l_fr_gerondif_participe_present`) | 229 | 12 | 61 | 70.9 | B | 10.2 | — |
+| 50 | fr_it | Les pronoms relatifs (`l_it_pronoms_relatifs`) | 249 | 17 | 71 | 75.6 | B | 10.2 | — |
 
 ## Top 30 des leçons les plus longues (tri par nombre de mots du cours)
 
@@ -172,9 +172,7 @@ Trié par `priorite` (gravité × volume). Les leçons déjà correctes sont vol
 
 | Leçon | Mots cours | Prose | Fiche | Score | Note | Priorité | Problèmes |
 |---|---:|---:|---:|---:|---|---:|---|
-| Les loisirs et les activités (`l_it_loisirs`) | 120 | 0 | 17 | 38.0 | F | 18.0 | aucune explication réelle, pas d'introduction, cours très court |
 | Les faux amis (`l_it_faux_amis`) | 109 | 17 | 16 | 38.0 | F | 16.7 | aucune explication réelle, cours très court |
-| Registres de langue et politesse (`l_it_registres`) | 164 | 47 | 18 | 48.0 | D | 17.9 | explication très maigre, cours très court |
 | Les pronoms démonstratifs (`l_it_pronoms_demonstratifs`) | 181 | 34 | 16 | 48.0 | D | 17.7 | explication très maigre |
 | La négation (`l_it_negation`) | 194 | 28 | 14 | 48.0 | D | 17.4 | explication très maigre |
 | Le conditionnel passé (condizionale passato) (`l_it_conditionnel_passe`) | 176 | 36 | 15 | 48.0 | D | 17.0 | explication très maigre, cours très court |
@@ -222,6 +220,7 @@ Trié par `priorite` (gravité × volume). Les leçons déjà correctes sont vol
 | Prépositions et articles contractés (`l_it_prepositions`) | 664 | 544 | 19 | 93.0 | A | 6.0 | — |
 | Les verbes et leurs prépositions (`l_it_verbes_prepositions`) | 699 | 555 | 16 | 93.0 | A | 6.0 | — |
 | La voix passive (voce passiva) (`l_it_voix_passive`) | 713 | 588 | 14 | 93.0 | A | 6.0 | — |
+| Les loisirs et les activités (`l_it_loisirs`) | 672 | 562 | 17 | 93.0 | A | 5.9 | — |
 | Le subjonctif passé (congiuntivo passato) (`l_it_subjonctif_passe`) | 686 | 541 | 15 | 93.0 | A | 5.9 | — |
 | Les animaux (`l_it_animaux`) | 573 | 445 | 25 | 93.0 | A | 5.8 | — |
 | Les verbes irréguliers fréquents (`l_it_verbes_irreguliers`) | 634 | 504 | 20 | 93.0 | A | 5.8 | — |
@@ -249,6 +248,7 @@ Trié par `priorite` (gravité × volume). Les leçons déjà correctes sont vol
 | Au restaurant (`l_it_restaurant`) | 533 | 423 | 18 | 93.0 | A | 5.0 | — |
 | L'impératif (imperativo) (`l_it_imperatif`) | 532 | 427 | 16 | 93.0 | A | 4.8 | — |
 | Le passé simple et le plus-que-parfait littéraires (`l_it_passe_remoto`) | 481 | 369 | 20 | 93.0 | A | 4.8 | — |
+| Registres de langue et politesse (`l_it_registres`) | 511 | 401 | 18 | 93.0 | A | 4.8 | — |
 | Révision — vie quotidienne et culture (`l_it_revision_quotidien_culture`) | 512 | 400 | 18 | 93.0 | A | 4.8 | — |
 | Révision — temps et modes (`l_it_revision_temps_modes`) | 507 | 400 | 18 | 93.0 | A | 4.8 | — |
 | Superlatifs irréguliers et nuances (`l_it_superlatifs_irreguliers`) | 510 | 407 | 17 | 93.0 | A | 4.8 | — |
