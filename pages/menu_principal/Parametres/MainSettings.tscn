@@ -185,6 +185,13 @@ layout_mode = 2
 size_flags_horizontal = 4
 text = "Reset data"
 
+[node name="Bt_ForgetLevel" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm" unique_id=2100000401]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(350, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Forget difficulty level"
+
 [node name="Bt_Privacy" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm" unique_id=415286372]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(350, 40)
@@ -255,6 +262,15 @@ min_size = Vector2i(360, 160)
 ok_button_text = "Confirm"
 dialog_text = "Reset all user data? This cannot be undone."
 
+[node name="ConfirmForgetLevel" type="ConfirmationDialog" parent="." unique_id=2100000402]
+unique_name_in_owner = true
+title = "Forget difficulty level"
+initial_position = 2
+size = Vector2i(440, 200)
+min_size = Vector2i(360, 160)
+ok_button_text = "Confirm"
+dialog_text = "Forget your current difficulty level for this language pair? Your vocabulary progress is kept."
+
 [node name="ConfirmImport" type="ConfirmationDialog" parent="." unique_id=501256675]
 unique_name_in_owner = true
 title = "Importer les données"
@@ -284,6 +300,7 @@ filters = PackedStringArray("*.zip ; Fichier ZIP")
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/DataButtons/Bt_Export" to="." method="_on_bt_export_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/DataButtons/Bt_Import" to="." method="_on_bt_import_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/Bt_Reset" to="." method="_on_bt_reset_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/Bt_ForgetLevel" to="." method="_on_bt_forget_level_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/Bt_Privacy" to="." method="_on_bt_privacy_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/Bt_Licenses" to="." method="_on_bt_licenses_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/CenterContainer/Bt_Save" to="." method="_on_bt_save_pressed"]

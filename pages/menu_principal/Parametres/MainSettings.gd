@@ -16,6 +16,7 @@ func _ready() -> void:
 	%OptUiLocale.item_selected.connect(_on_ui_locale_selected);
 	%OptTheme.item_selected.connect(_on_theme_selected);
 	%ConfirmReset.confirmed.connect(_on_confirm_reset_confirmed);
+	%ConfirmForgetLevel.confirmed.connect(_on_confirm_forget_level_confirmed);
 	%ConfirmImport.confirmed.connect(_on_confirm_import_confirmed);
 	%ExportDialog.file_selected.connect(_on_export_file_selected);
 	%ImportDialog.file_selected.connect(_on_import_file_selected);
@@ -53,6 +54,7 @@ func _refresh_texts() -> void:
 	%Bt_Export.text = tr("Export data");
 	%Bt_Import.text = tr("Import data");
 	%Bt_Reset.text = tr("Reset data");
+	%Bt_ForgetLevel.text = tr("Forget difficulty level");
 	%Bt_Privacy.text = tr("Privacy policy");
 	%Bt_Licenses.text = tr("Licenses");
 	#
@@ -60,6 +62,12 @@ func _refresh_texts() -> void:
 	%ConfirmReset.dialog_text = tr("Reset all user data? This cannot be undone.");
 	%ConfirmReset.ok_button_text = tr("Confirm");
 	%ConfirmReset.cancel_button_text = tr("Cancel");
+	%ConfirmForgetLevel.title = tr("Forget difficulty level");
+	%ConfirmForgetLevel.dialog_text = tr(
+		"Forget your current difficulty level for this language pair? Your vocabulary progress is kept."
+	);
+	%ConfirmForgetLevel.ok_button_text = tr("Confirm");
+	%ConfirmForgetLevel.cancel_button_text = tr("Cancel");
 	%ConfirmImport.title = tr("Import data");
 	%ConfirmImport.dialog_text = tr("Import this file? Current user data will be replaced.");
 	%ConfirmImport.ok_button_text = tr("Confirm");
@@ -120,6 +128,20 @@ func _on_bt_save_pressed() -> void:
 
 func _on_bt_reset_pressed() -> void:
 	%ConfirmReset.popup_centered();
+
+
+func _on_bt_forget_level_pressed() -> void:
+	%ConfirmForgetLevel.popup_centered();
+
+
+func _on_confirm_forget_level_confirmed() -> void:
+	if AssessmentLib.forget_user_score(
+		Global.current_lang_src,
+		Global.current_lang_dst
+	):
+		_update_status(tr("Difficulty level forgotten for the current language pair."));
+	else:
+		_update_status(tr("No difficulty level to forget for the current language pair."));
 
 
 func _on_bt_privacy_pressed() -> void:

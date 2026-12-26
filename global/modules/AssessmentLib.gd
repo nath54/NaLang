@@ -141,6 +141,18 @@ static func format_score(score: float) -> String:
 		return TranslationServer.translate("unknown");
 	return "%.1f (%s)" % [score, level_to_cefr(roundi(score))];
 
+static func forget_user_score(src: String, dst: String) -> bool:
+	var profile: Dictionary = _read_profile();
+	var pairs: Dictionary = profile.get("pairs", {});
+	var key: String = _pair_key(src, dst);
+	if not pairs.has(key):
+		return false;
+	pairs.erase(key);
+	profile["pairs"] = pairs;
+	_write_profile(profile);
+	last_result = {};
+	return true;
+
 static func reset_assessment_data() -> void:
 	if FileAccess.file_exists(PROFILE_PATH):
 		DirAccess.remove_absolute(PROFILE_PATH);

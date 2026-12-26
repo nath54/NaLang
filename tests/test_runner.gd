@@ -597,6 +597,19 @@ func _test_level_assessment() -> void:
 		"continuous user score persisted"
 	)
 	_eq(AssessmentLibScript.level_to_cefr(72), "C1", "level to CEFR mapping")
+	_check(
+		AssessmentLibScript.forget_user_score("__xx", "__yy"),
+		"forget user score removes the current pair score"
+	)
+	_eq(
+		AssessmentLibScript.get_user_level("__xx", "__yy"),
+		-1,
+		"forgotten user level becomes unknown"
+	)
+	_check(
+		not AssessmentLibScript.forget_user_score("__xx", "__yy"),
+		"forgetting an unknown pair returns false"
+	)
 	# Logistic estimate: symmetrical answers around difficulty 50 -> level 50.
 	var symmetric: Array[Dictionary] = [
 		{"difficulty": 20, "score": 1.0},
@@ -1962,10 +1975,15 @@ func _test_settings_page() -> void:
 	_eq(locale_selector.item_count, 7, "settings page locale count");
 	_eq(theme_selector.item_count, 2, "settings page theme count");
 	_check(node.get_node("%Bt_Reset") is Button, "settings page reset button");
+	_check(node.get_node("%Bt_ForgetLevel") is Button, "settings page forget level button");
 	_check(node.get_node("%Bt_Export") is Button, "settings page export button");
 	_check(node.get_node("%Bt_Import") is Button, "settings page import button");
 	_check(node.get_node("%Bt_Privacy") is Button, "settings page privacy button");
 	_check(node.get_node("%ConfirmReset") is ConfirmationDialog, "settings page reset confirmation");
+	_check(
+		node.get_node("%ConfirmForgetLevel") is ConfirmationDialog,
+		"settings page forget level confirmation"
+	);
 	_check(node.get_node("%ConfirmImport") is ConfirmationDialog, "settings page import confirmation");
 
 	var zip_path: String = "user://__settings_export_test.zip";
@@ -1981,6 +1999,38 @@ func _test_settings_page() -> void:
 	_eq(node._pending_import_path, zip_path, "settings page import path selected");
 	if FileAccess.file_exists(zip_path):
 		DirAccess.remove_absolute(zip_path);
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	Global.current_lang_src = "__sf";
+	Global.current_lang_dst = "__sd";
+	AssessmentLibScript.set_user_score("__sf", "__sd", 42.0);
+	_check(
+		AssessmentLibScript.get_user_score("__sf", "__sd") >= 0.0,
+		"settings forget test starts with a score"
+	);
+	node.call("_on_confirm_forget_level_confirmed");
+	_eq(
+		AssessmentLibScript.get_user_score("__sf", "__sd"),
+		-1.0,
+		"settings forget button clears the current score"
+	);
+	_eq(
+		(node.get_node("%StatusLabel") as Label).text,
+		TranslationServer.translate(
+			"Difficulty level forgotten for the current language pair."
+		),
+		"settings forget level success status"
+	);
+	node.call("_on_confirm_forget_level_confirmed");
+	_eq(
+		(node.get_node("%StatusLabel") as Label).text,
+		TranslationServer.translate(
+			"No difficulty level to forget for the current language pair."
+		),
+		"settings forget level unknown status"
+	);
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
 
 	remove_child(node);
 	node.free();
