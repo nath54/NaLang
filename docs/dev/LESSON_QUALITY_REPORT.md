@@ -1,6 +1,6 @@
 # NaLang — Rapport qualité des leçons
 
-Analyse automatique de **589 leçons** réparties sur **9 paires de langues**.
+Analyse automatique de **595 leçons** réparties sur **9 paires de langues**.
 
 ## Méthode
 
@@ -26,12 +26,12 @@ Des plafonds volontaires signalent les leçons sans véritable explication : **<
 
 ## Vue d'ensemble
 
-- Score moyen : **95.6/100**
-- Répartition des notes : **A**: 589 · **B**: 0 · **C**: 0 · **D**: 0 · **F**: 0
+- Score moyen : **95.5/100**
+- Répartition des notes : **A**: 595 · **B**: 0 · **C**: 0 · **D**: 0 · **F**: 0
 
 | Paire | Leçons | Score moyen | A | B | C | D | F | Mots cours moy. | Prose moy. | Fiche moy. | Align. fiche |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| de_fr | 60 | 93.0 | 60 | 0 | 0 | 0 | 0 | 645.3 | 520.2 | 14.5 | 1.00 |
+| de_fr | 66 | 93.0 | 66 | 0 | 0 | 0 | 0 | 654.2 | 528.6 | 14.3 | 1.00 |
 | en_fr | 80 | 93.0 | 80 | 0 | 0 | 0 | 0 | 385.4 | 296.8 | 35.8 | 1.00 |
 | fr_cn | 67 | 97.8 | 67 | 0 | 0 | 0 | 0 | 514.8 | 337.9 | 11.8 | 0.94 |
 | fr_de | 68 | 98.5 | 68 | 0 | 0 | 0 | 0 | 457.1 | 280.8 | 24.7 | 0.97 |
@@ -70,33 +70,33 @@ Trié par `priorite` (gravité × volume). Les leçons déjà correctes sont vol
 | 21 | fr_it | Le travail et les études (`l_it_travail_etudes`) | 733 | 28 | 589 | 93.0 | A | 7.1 | — |
 | 22 | fr_it | Vêtements et couleurs (`l_it_vetements_couleurs`) | 690 | 32 | 571 | 93.0 | A | 7.1 | — |
 | 23 | fr_es | Le passé du subjonctif (`l_es_subjonctif_passe`) | 641 | 11 | 507 | 90.7 | A | 7.0 | — |
-| 24 | en_fr | Shopping and Clothes (`l_achats`) | 365 | 63 | 279 | 93.0 | A | 7.0 | — |
-| 25 | en_fr | The French Alphabet and Pronunciation (`l_debutant_alphabet`) | 500 | 50 | 418 | 93.0 | A | 7.0 | — |
-| 26 | en_fr | Food and Meals (`l_nourriture`) | 403 | 59 | 303 | 93.0 | A | 7.0 | — |
-| 27 | fr_it | Pronoms et verbes essentiels (`l_it_debutant_pronoms_verbes`) | 769 | 23 | 637 | 93.0 | A | 7.0 | — |
-| 28 | fr_it | Études supérieures et formalités administratives (`l_it_etudes_formalites`) | 743 | 25 | 603 | 93.0 | A | 7.0 | — |
-| 29 | fr_it | La santé et le corps (`l_it_sante_corps`) | 746 | 26 | 604 | 93.0 | A | 7.0 | — |
-| 30 | fr_es | Le passé composé de l'indicatif (`l_es_passe_compose`) | 663 | 12 | 532 | 91.1 | A | 6.9 | — |
-| 31 | en_fr | Hobbies and Leisure (`l_loisirs`) | 393 | 59 | 299 | 93.0 | A | 6.9 | — |
-| 32 | fr_it | Les régions italiennes (`l_it_regions_italiennes`) | 728 | 26 | 599 | 93.0 | A | 6.9 | — |
-| 33 | fr_es | Le futur antérieur de l'indicatif (`l_es_futur_anterieur`) | 608 | 12 | 484 | 90.7 | A | 6.8 | — |
-| 34 | en_fr | Prepositions and Conjunctions (`l_prepositions_conjonctions`) | 385 | 58 | 301 | 93.0 | A | 6.8 | — |
-| 35 | en_fr | Possessive Adjectives and Pronouns (`l_pronoms_possessifs`) | 406 | 57 | 317 | 93.0 | A | 6.8 | — |
-| 36 | en_fr | The Subjonctif Présent (`l_subjonctif`) | 449 | 51 | 366 | 93.0 | A | 6.7 | — |
-| 37 | fr_it | Consonnes doubles et sons difficiles (`l_it_consonnes_sons`) | 691 | 26 | 552 | 93.0 | A | 6.7 | — |
-| 38 | fr_it | Nombres ordinaux et expressions de quantité (`l_it_ordinaux_quantites`) | 728 | 23 | 609 | 93.0 | A | 6.7 | — |
-| 39 | fr_es | Le présent du subjonctif (`l_es_subjonctif_present`) | 354 | 13 | 350 | 86.4 | A | 6.6 | fiche mal couverte par le cours |
-| 40 | de_fr | Subjonctif présent – Wünsche, Gefühle, Zweifel (`l_fr_subjonctif_present`) | 753 | 19 | 627 | 93.0 | A | 6.6 | — |
-| 41 | fr_it | Émotions et caractère (`l_it_emotions_caractere`) | 618 | 32 | 489 | 93.0 | A | 6.6 | — |
-| 42 | fr_it | Révision — grammaire avancée 2 et vocabulaire (`l_it_revision_avance`) | 731 | 21 | 586 | 93.0 | A | 6.6 | — |
-| 43 | fr_es | Le passé simple de l'indicatif (`l_es_passe_simple`) | 556 | 14 | 431 | 90.7 | A | 6.5 | — |
-| 44 | de_fr | Passé composé – die Vergangenheit (`l_fr_passe_compose`) | 765 | 16 | 634 | 93.0 | A | 6.5 | — |
-| 45 | de_fr | Bedingungssätze mit si (`l_fr_si_conditions`) | 824 | 11 | 645 | 93.0 | A | 6.5 | — |
-| 46 | de_fr | Zeitangaben: depuis, pendant, il y a, dans (`l_fr_temps_prepositions`) | 755 | 18 | 601 | 93.0 | A | 6.5 | — |
-| 47 | de_fr | Wichtige unregelmäßige Verben im Präsens (`l_fr_verbes_irreguliers`) | 746 | 18 | 621 | 93.0 | A | 6.5 | — |
-| 48 | en_fr | The Passé Composé (`l_passe_compose`) | 431 | 50 | 354 | 93.0 | A | 6.5 | — |
-| 49 | en_fr | Technology and the Internet (`l_technologie`) | 353 | 58 | 266 | 93.0 | A | 6.5 | — |
-| 50 | fr_it | Culture et géographie de l'Italie (`l_it_culture_geographie`) | 660 | 27 | 523 | 93.0 | A | 6.5 | — |
+| 24 | de_fr | Subjonctif nach Konjunktionen (`l_fr_subjonctif_conjonctions`) | 873 | 12 | 716 | 93.0 | A | 7.0 | — |
+| 25 | en_fr | Shopping and Clothes (`l_achats`) | 365 | 63 | 279 | 93.0 | A | 7.0 | — |
+| 26 | en_fr | The French Alphabet and Pronunciation (`l_debutant_alphabet`) | 500 | 50 | 418 | 93.0 | A | 7.0 | — |
+| 27 | en_fr | Food and Meals (`l_nourriture`) | 403 | 59 | 303 | 93.0 | A | 7.0 | — |
+| 28 | fr_it | Pronoms et verbes essentiels (`l_it_debutant_pronoms_verbes`) | 769 | 23 | 637 | 93.0 | A | 7.0 | — |
+| 29 | fr_it | Études supérieures et formalités administratives (`l_it_etudes_formalites`) | 743 | 25 | 603 | 93.0 | A | 7.0 | — |
+| 30 | fr_it | La santé et le corps (`l_it_sante_corps`) | 746 | 26 | 604 | 93.0 | A | 7.0 | — |
+| 31 | fr_es | Le passé composé de l'indicatif (`l_es_passe_compose`) | 663 | 12 | 532 | 91.1 | A | 6.9 | — |
+| 32 | en_fr | Hobbies and Leisure (`l_loisirs`) | 393 | 59 | 299 | 93.0 | A | 6.9 | — |
+| 33 | fr_it | Les régions italiennes (`l_it_regions_italiennes`) | 728 | 26 | 599 | 93.0 | A | 6.9 | — |
+| 34 | fr_es | Le futur antérieur de l'indicatif (`l_es_futur_anterieur`) | 608 | 12 | 484 | 90.7 | A | 6.8 | — |
+| 35 | en_fr | Prepositions and Conjunctions (`l_prepositions_conjonctions`) | 385 | 58 | 301 | 93.0 | A | 6.8 | — |
+| 36 | en_fr | Possessive Adjectives and Pronouns (`l_pronoms_possessifs`) | 406 | 57 | 317 | 93.0 | A | 6.8 | — |
+| 37 | de_fr | Accord du participe passé (`l_fr_accord_participe_passe`) | 844 | 12 | 699 | 93.0 | A | 6.7 | — |
+| 38 | en_fr | The Subjonctif Présent (`l_subjonctif`) | 449 | 51 | 366 | 93.0 | A | 6.7 | — |
+| 39 | fr_it | Consonnes doubles et sons difficiles (`l_it_consonnes_sons`) | 691 | 26 | 552 | 93.0 | A | 6.7 | — |
+| 40 | fr_it | Nombres ordinaux et expressions de quantité (`l_it_ordinaux_quantites`) | 728 | 23 | 609 | 93.0 | A | 6.7 | — |
+| 41 | fr_es | Le présent du subjonctif (`l_es_subjonctif_present`) | 354 | 13 | 350 | 86.4 | A | 6.6 | fiche mal couverte par le cours |
+| 42 | de_fr | Subjonctif présent – Wünsche, Gefühle, Zweifel (`l_fr_subjonctif_present`) | 753 | 19 | 627 | 93.0 | A | 6.6 | — |
+| 43 | fr_it | Émotions et caractère (`l_it_emotions_caractere`) | 618 | 32 | 489 | 93.0 | A | 6.6 | — |
+| 44 | fr_it | Révision — grammaire avancée 2 et vocabulaire (`l_it_revision_avance`) | 731 | 21 | 586 | 93.0 | A | 6.6 | — |
+| 45 | fr_es | Le passé simple de l'indicatif (`l_es_passe_simple`) | 556 | 14 | 431 | 90.7 | A | 6.5 | — |
+| 46 | de_fr | Passé composé – die Vergangenheit (`l_fr_passe_compose`) | 765 | 16 | 634 | 93.0 | A | 6.5 | — |
+| 47 | de_fr | Bedingungssätze mit si (`l_fr_si_conditions`) | 824 | 11 | 645 | 93.0 | A | 6.5 | — |
+| 48 | de_fr | Zeitangaben: depuis, pendant, il y a, dans (`l_fr_temps_prepositions`) | 755 | 18 | 601 | 93.0 | A | 6.5 | — |
+| 49 | de_fr | Wichtige unregelmäßige Verben im Präsens (`l_fr_verbes_irreguliers`) | 746 | 18 | 621 | 93.0 | A | 6.5 | — |
+| 50 | en_fr | The Passé Composé (`l_passe_compose`) | 431 | 50 | 354 | 93.0 | A | 6.5 | — |
 
 ## Top 30 des leçons les plus longues (tri par nombre de mots du cours)
 
@@ -104,34 +104,34 @@ Trié par `priorite` (gravité × volume). Les leçons déjà correctes sont vol
 |---:|---|---|---:|---:|---:|---:|---|
 | 1 | en_fr | Common Irregular Verbs in the Present Tense (`l_present_irreguliers`) | 1215 | 997 | 75 | 93.0 | A |
 | 2 | fr_cn | Calendrier Chinois (`l_cn_culture_calendrier_chinois`) | 1088 | 868 | 12 | 99.0 | A |
-| 3 | fr_de | Nombres et âge (`l_debutant_nombres`) | 830 | 692 | 44 | 93.0 | A |
-| 4 | de_fr | Bedingungssätze mit si (`l_fr_si_conditions`) | 824 | 645 | 11 | 93.0 | A |
-| 5 | fr_it | Cuisine et traditions régionales (`l_it_cuisine_traditions`) | 817 | 684 | 29 | 93.0 | A |
-| 6 | fr_it | Accent tonique et orthographe (`l_it_accent_tonique`) | 807 | 671 | 30 | 93.0 | A |
-| 7 | fr_it | Nombres et âge (`l_it_debutant_nombres`) | 802 | 660 | 33 | 93.0 | A |
-| 8 | fr_es | Les adjectifs espagnols (`l_es_adjectifs`) | 790 | 541 | 19 | 99.0 | A |
-| 9 | fr_it | Art, musique et cinéma (`l_it_art_musique_cinema`) | 783 | 653 | 35 | 93.0 | A |
-| 10 | de_fr | Indirekte Rede (`l_fr_discours_indirect`) | 779 | 626 | 10 | 93.0 | A |
-| 11 | fr_it | Pronoms et verbes essentiels (`l_it_debutant_pronoms_verbes`) | 769 | 637 | 23 | 93.0 | A |
-| 12 | de_fr | Passé composé – die Vergangenheit (`l_fr_passe_compose`) | 765 | 634 | 16 | 93.0 | A |
-| 13 | fr_cn | Fetes Traditionnelles (`l_cn_culture_fetes_traditionnelles`) | 763 | 503 | 9 | 96.9 | A |
-| 14 | de_fr | Subjonctif plus-que-parfait (`l_fr_subjonctif_plus_que_parfait`) | 761 | 595 | 12 | 93.0 | A |
-| 15 | de_fr | Zeitangaben: depuis, pendant, il y a, dans (`l_fr_temps_prepositions`) | 755 | 601 | 18 | 93.0 | A |
-| 16 | de_fr | Subjonctif présent – Wünsche, Gefühle, Zweifel (`l_fr_subjonctif_present`) | 753 | 627 | 19 | 93.0 | A |
-| 17 | de_fr | Wichtige unregelmäßige Verben im Präsens (`l_fr_verbes_irreguliers`) | 746 | 621 | 18 | 93.0 | A |
-| 18 | fr_it | La santé et le corps (`l_it_sante_corps`) | 746 | 604 | 26 | 93.0 | A |
-| 19 | fr_es | L'imparfait du subjonctif (`l_es_subjonctif_imparfait`) | 743 | 584 | 12 | 90.2 | A |
-| 20 | fr_it | Études supérieures et formalités administratives (`l_it_etudes_formalites`) | 743 | 603 | 25 | 93.0 | A |
-| 21 | fr_it | Les pronoms combinés (`l_it_pronoms_combines`) | 742 | 619 | 14 | 93.0 | A |
-| 22 | fr_it | Médias, technologie et environnement (`l_it_medias_environnement`) | 736 | 627 | 39 | 93.0 | A |
-| 23 | de_fr | Subjonctif passé – die vollendete subjektive Vergangenheit (`l_fr_subjonctif_passe`) | 733 | 612 | 14 | 93.0 | A |
-| 24 | fr_it | Le travail et les études (`l_it_travail_etudes`) | 733 | 589 | 28 | 93.0 | A |
-| 25 | fr_it | Le discours indirect (discorso indiretto) (`l_it_discours_indirect`) | 732 | 610 | 13 | 93.0 | A |
-| 26 | fr_it | Fêtes et calendrier culturel (`l_it_fetes_calendrier`) | 732 | 599 | 29 | 93.0 | A |
-| 27 | fr_it | Révision — grammaire avancée 2 et vocabulaire (`l_it_revision_avance`) | 731 | 586 | 21 | 93.0 | A |
-| 28 | de_fr | Futur antérieur – die vollendete Zukunft (`l_fr_futur_anterieur`) | 729 | 600 | 14 | 93.0 | A |
-| 29 | fr_cn | Histoire de la Langue (`l_cn_culture_histoire_de_la_langue`) | 729 | 598 | 12 | 99.0 | A |
-| 30 | fr_it | Nombres ordinaux et expressions de quantité (`l_it_ordinaux_quantites`) | 728 | 609 | 23 | 93.0 | A |
+| 3 | de_fr | Subjonctif nach Konjunktionen (`l_fr_subjonctif_conjonctions`) | 873 | 716 | 12 | 93.0 | A |
+| 4 | de_fr | Accord du participe passé (`l_fr_accord_participe_passe`) | 844 | 699 | 12 | 93.0 | A |
+| 5 | fr_de | Nombres et âge (`l_debutant_nombres`) | 830 | 692 | 44 | 93.0 | A |
+| 6 | de_fr | Bedingungssätze mit si (`l_fr_si_conditions`) | 824 | 645 | 11 | 93.0 | A |
+| 7 | fr_it | Cuisine et traditions régionales (`l_it_cuisine_traditions`) | 817 | 684 | 29 | 93.0 | A |
+| 8 | fr_it | Accent tonique et orthographe (`l_it_accent_tonique`) | 807 | 671 | 30 | 93.0 | A |
+| 9 | fr_it | Nombres et âge (`l_it_debutant_nombres`) | 802 | 660 | 33 | 93.0 | A |
+| 10 | fr_es | Les adjectifs espagnols (`l_es_adjectifs`) | 790 | 541 | 19 | 99.0 | A |
+| 11 | fr_it | Art, musique et cinéma (`l_it_art_musique_cinema`) | 783 | 653 | 35 | 93.0 | A |
+| 12 | de_fr | Indirekte Rede (`l_fr_discours_indirect`) | 779 | 626 | 10 | 93.0 | A |
+| 13 | fr_it | Pronoms et verbes essentiels (`l_it_debutant_pronoms_verbes`) | 769 | 637 | 23 | 93.0 | A |
+| 14 | de_fr | Passé composé – die Vergangenheit (`l_fr_passe_compose`) | 765 | 634 | 16 | 93.0 | A |
+| 15 | fr_cn | Fetes Traditionnelles (`l_cn_culture_fetes_traditionnelles`) | 763 | 503 | 9 | 96.9 | A |
+| 16 | de_fr | Verben mit Präpositionen (`l_fr_verbes_prepositions`) | 762 | 647 | 12 | 93.0 | A |
+| 17 | de_fr | Subjonctif plus-que-parfait (`l_fr_subjonctif_plus_que_parfait`) | 761 | 595 | 12 | 93.0 | A |
+| 18 | de_fr | Zeitangaben: depuis, pendant, il y a, dans (`l_fr_temps_prepositions`) | 755 | 601 | 18 | 93.0 | A |
+| 19 | de_fr | Subjonctif présent – Wünsche, Gefühle, Zweifel (`l_fr_subjonctif_present`) | 753 | 627 | 19 | 93.0 | A |
+| 20 | de_fr | Wichtige unregelmäßige Verben im Präsens (`l_fr_verbes_irreguliers`) | 746 | 621 | 18 | 93.0 | A |
+| 21 | fr_it | La santé et le corps (`l_it_sante_corps`) | 746 | 604 | 26 | 93.0 | A |
+| 22 | fr_es | L'imparfait du subjonctif (`l_es_subjonctif_imparfait`) | 743 | 584 | 12 | 90.2 | A |
+| 23 | fr_it | Études supérieures et formalités administratives (`l_it_etudes_formalites`) | 743 | 603 | 25 | 93.0 | A |
+| 24 | fr_it | Les pronoms combinés (`l_it_pronoms_combines`) | 742 | 619 | 14 | 93.0 | A |
+| 25 | fr_it | Médias, technologie et environnement (`l_it_medias_environnement`) | 736 | 627 | 39 | 93.0 | A |
+| 26 | de_fr | Subjonctif passé – die vollendete subjektive Vergangenheit (`l_fr_subjonctif_passe`) | 733 | 612 | 14 | 93.0 | A |
+| 27 | fr_it | Le travail et les études (`l_it_travail_etudes`) | 733 | 589 | 28 | 93.0 | A |
+| 28 | fr_it | Le discours indirect (discorso indiretto) (`l_it_discours_indirect`) | 732 | 610 | 13 | 93.0 | A |
+| 29 | fr_it | Fêtes et calendrier culturel (`l_it_fetes_calendrier`) | 732 | 599 | 29 | 93.0 | A |
+| 30 | fr_it | Révision — grammaire avancée 2 et vocabulaire (`l_it_revision_avance`) | 731 | 586 | 21 | 93.0 | A |
 
 ## Top 30 des fiches les plus grosses (nombre d'entrées de fiche)
 

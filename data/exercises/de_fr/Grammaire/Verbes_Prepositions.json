@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_verbes_prepositions",
+	"src": "de",
+	"dst": "fr",
+	"title": "Verben mit Präpositionen – Übungen",
+	"subtopics": [
+		{
+			"id": "a",
+			"title": "Verben mit à",
+			"exercises": [
+				{
+					"id": "l_fr_verbes_prepositions_s01_ex01",
+					"type": "mcq",
+					"prompt": "Welche Präposition gehört zu „penser“?",
+					"choices": [
+						"à",
+						"de",
+						"par"
+					],
+					"answer": 0,
+					"explanation": "penser à = denken an."
+				},
+				{
+					"id": "l_fr_verbes_prepositions_s01_ex02",
+					"type": "cloze",
+					"prompt": "teilnehmen an = participer ___",
+					"translation": "teilnehmen an = participer à",
+					"answer": [
+						"à"
+					],
+					"explanation": "participer à = teilnehmen an."
+				},
+				{
+					"id": "l_fr_verbes_prepositions_s01_ex03",
+					"type": "cloze",
+					"prompt": "gelingen bei = réussir ___",
+					"translation": "gelingen bei = réussir à",
+					"answer": [
+						"à"
+					],
+					"explanation": "réussir à = gelingen bei."
+				},
+				{
+					"id": "l_fr_verbes_prepositions_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: einladen zu",
+					"answer": [
+						"inviter à"
+					],
+					"explanation": "inviter à = einladen zu."
+				}
+			]
+		},
+		{
+			"id": "de",
+			"title": "Verben mit de",
+			"exercises": [
+				{
+					"id": "l_fr_verbes_prepositions_s02_ex01",
+					"type": "mcq",
+					"prompt": "Welche Präposition gehört zu „parler“?",
+					"choices": [
+						"de",
+						"à",
+						"par"
+					],
+					"answer": 0,
+					"explanation": "parler de = sprechen von."
+				},
+				{
+					"id": "l_fr_verbes_prepositions_s02_ex02",
+					"type": "cloze",
+					"prompt": "abhängen von = dépendre ___",
+					"translation": "abhängen von = dépendre de",
+					"answer": [
+						"de"
+					],
+					"explanation": "dépendre de = abhängen von."
+				},
+				{
+					"id": "l_fr_verbes_prepositions_s02_ex03",
+					"type": "cloze",
+					"prompt": "aufhören mit = arrêter ___",
+					"translation": "aufhören mit = arrêter de",
+					"answer": [
+						"de"
+					],
+					"explanation": "arrêter de = aufhören mit."
+				},
+				{
+					"id": "l_fr_verbes_prepositions_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: versuchen zu",
+					"answer": [
+						"essayer de"
+					],
+					"explanation": "essayer de = versuchen zu."
+				}
+			]
+		},
+		{
+			"id": "contrastes",
+			"title": "Kontraste und Beispiele",
+			"exercises": [
+				{
+					"id": "l_fr_verbes_prepositions_s03_ex01",
+					"type": "mcq",
+					"prompt": "Welche Form ist richtig?",
+					"choices": [
+						"commencer à travailler",
+						"commencer de travailler",
+						"commencer par travailler"
+					],
+					"answer": 0,
+					"explanation": "commencer à + Infinitiv: commencer à travailler."
+				},
+				{
+					"id": "l_fr_verbes_prepositions_s03_ex02",
+					"type": "cloze",
+					"prompt": "beginnen mit dem Frühstück = commencer ___ le petit-déjeuner",
+					"translation": "beginnen mit dem Frühstück = commencer par le petit-déjeuner",
+					"answer": [
+						"par"
+					],
+					"explanation": "commencer par + Nomen."
+				},
+				{
+					"id": "l_fr_verbes_prepositions_s03_ex03",
+					"type": "cloze",
+					"prompt": "sich erinnern an = se souvenir ___",
+					"translation": "sich erinnern an = se souvenir de",
+					"answer": [
+						"de"
+					],
+					"explanation": "se souvenir de = sich erinnern an."
+				},
+				{
+					"id": "l_fr_verbes_prepositions_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: schützen vor",
+					"answer": [
+						"protéger de"
+					],
+					"explanation": "protéger de = schützen vor."
+				}
+			]
+		}
+	]
+}

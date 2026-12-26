@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_passe_simple",
+	"src": "de",
+	"dst": "fr",
+	"title": "Passé simple und passé antérieur – Übungen",
+	"subtopics": [
+		{
+			"id": "regular",
+			"title": "Regelmäßige Formen",
+			"exercises": [
+				{
+					"id": "l_fr_passe_simple_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich sprach“ (passé simple)?",
+					"choices": [
+						"je parlai",
+						"je parle",
+						"je parlerai"
+					],
+					"answer": 0,
+					"explanation": "parler im passé simple: je parlai."
+				},
+				{
+					"id": "l_fr_passe_simple_s01_ex02",
+					"type": "cloze",
+					"prompt": "du sprachst (passé simple) = tu ___",
+					"translation": "du sprachst (passé simple) = tu parlas",
+					"answer": [
+						"parlas"
+					],
+					"explanation": "tu parlas = du sprachst."
+				},
+				{
+					"id": "l_fr_passe_simple_s01_ex03",
+					"type": "cloze",
+					"prompt": "wir sprachen (passé simple) = nous ___",
+					"translation": "wir sprachen (passé simple) = nous parlâmes",
+					"answer": [
+						"parlâmes"
+					],
+					"explanation": "nous parlâmes = wir sprachen."
+				},
+				{
+					"id": "l_fr_passe_simple_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: sie sprachen (passé simple)",
+					"answer": [
+						"ils parlèrent"
+					],
+					"explanation": "ils parlèrent = sie sprachen."
+				}
+			]
+		},
+		{
+			"id": "irreguliers",
+			"title": "Unregelmäßige Formen",
+			"exercises": [
+				{
+					"id": "l_fr_passe_simple_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „ich war“ (passé simple)?",
+					"choices": [
+						"je fus",
+						"je suis",
+						"j'étais"
+					],
+					"answer": 0,
+					"explanation": "être im passé simple: je fus."
+				},
+				{
+					"id": "l_fr_passe_simple_s02_ex02",
+					"type": "cloze",
+					"prompt": "er war (passé simple) = il ___",
+					"translation": "er war (passé simple) = il fut",
+					"answer": [
+						"fut"
+					],
+					"explanation": "il fut = er war."
+				},
+				{
+					"id": "l_fr_passe_simple_s02_ex03",
+					"type": "cloze",
+					"prompt": "ich hatte (passé simple) = j'___",
+					"translation": "ich hatte (passé simple) = j'eus",
+					"answer": [
+						"eus"
+					],
+					"explanation": "j'eus = ich hatte."
+				},
+				{
+					"id": "l_fr_passe_simple_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ich beendete (passé simple)",
+					"answer": [
+						"je finis"
+					],
+					"explanation": "je finis = ich beendete."
+				}
+			]
+		},
+		{
+			"id": "anterieur",
+			"title": "Passé antérieur",
+			"exercises": [
+				{
+					"id": "l_fr_passe_simple_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „als er fertig war, ging er“?",
+					"choices": [
+						"quand il eut fini, il sortit",
+						"quand il a fini, il sort",
+						"quand il avait fini, il sortit"
+					],
+					"answer": 0,
+					"explanation": "quand il eut fini, il sortit = passé antérieur."
+				},
+				{
+					"id": "l_fr_passe_simple_s03_ex02",
+					"type": "cloze",
+					"prompt": "sobald sie angekommen waren, gingen wir = dès qu'ils ___ arrivés, nous partîmes",
+					"translation": "sobald sie angekommen waren, gingen wir = dès qu'ils furent arrivés, nous partîmes",
+					"answer": [
+						"furent"
+					],
+					"explanation": "furent arrivés = waren angekommen."
+				},
+				{
+					"id": "l_fr_passe_simple_s03_ex03",
+					"type": "cloze",
+					"prompt": "wie lautete „er war“ im passé simple? = il ___",
+					"translation": "er war (passé simple) = il fut",
+					"answer": [
+						"fut"
+					],
+					"explanation": "il fut = er war."
+				},
+				{
+					"id": "l_fr_passe_simple_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ich sprach (passé simple)",
+					"answer": [
+						"je parlai"
+					],
+					"explanation": "je parlai = ich sprach."
+				}
+			]
+		}
+	]
+}

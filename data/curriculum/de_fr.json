@@ -730,6 +730,79 @@
 					"difficulty": 56
 				}
 			]
+		},
+		{
+			"id": "u10_grammaire_vertiefung_stil",
+			"title": "Grammatik – Vertiefung und Stil",
+			"description": "Possessiv- und Demonstrativpronomen, Indefinita, Subjonctif nach Konjunktionen, Accord du participe passé, Verben mit Präpositionen sowie passé simple und passé antérieur.",
+			"lessons": [
+				{
+					"id": "l_fr_pronoms_possessifs_demonstratifs",
+					"title": "Pronoms possessifs et démonstratifs",
+					"course": "Grammaire/Pronoms_Possessifs_Demonstratifs.txt",
+					"exercises": "Grammaire/Pronoms_Possessifs_Demonstratifs.json",
+					"prerequisites": [
+						"l_fr_possessifs"
+					],
+					"sheet": "lesson_de_fr_l_fr_pronoms_possessifs_demonstratifs.json",
+					"difficulty": 52
+				},
+				{
+					"id": "l_fr_indefinis",
+					"title": "Indefinitpronomen und -begleiter",
+					"course": "Grammaire/Indefinis.txt",
+					"exercises": "Grammaire/Indefinis.json",
+					"prerequisites": [
+						"l_fr_negation"
+					],
+					"sheet": "lesson_de_fr_l_fr_indefinis.json",
+					"difficulty": 56
+				},
+				{
+					"id": "l_fr_subjonctif_conjonctions",
+					"title": "Subjonctif nach Konjunktionen",
+					"course": "Grammaire/Subjonctif_Conjonctions.txt",
+					"exercises": "Grammaire/Subjonctif_Conjonctions.json",
+					"prerequisites": [
+						"l_fr_subjonctif_present"
+					],
+					"sheet": "lesson_de_fr_l_fr_subjonctif_conjonctions.json",
+					"difficulty": 58
+				},
+				{
+					"id": "l_fr_accord_participe_passe",
+					"title": "Accord du participe passé",
+					"course": "Grammaire/Accord_Participe_Passe.txt",
+					"exercises": "Grammaire/Accord_Participe_Passe.json",
+					"prerequisites": [
+						"l_fr_passe_compose"
+					],
+					"sheet": "lesson_de_fr_l_fr_accord_participe_passe.json",
+					"difficulty": 60
+				},
+				{
+					"id": "l_fr_verbes_prepositions",
+					"title": "Verben mit Präpositionen",
+					"course": "Grammaire/Verbes_Prepositions.txt",
+					"exercises": "Grammaire/Verbes_Prepositions.json",
+					"prerequisites": [
+						"l_fr_pronoms_objets"
+					],
+					"sheet": "lesson_de_fr_l_fr_verbes_prepositions.json",
+					"difficulty": 62
+				},
+				{
+					"id": "l_fr_passe_simple",
+					"title": "Passé simple und passé antérieur",
+					"course": "Conjugaison/Passe_Simple_et_Anterieur.txt",
+					"exercises": "Conjugaison/Passe_Simple_et_Anterieur.json",
+					"prerequisites": [
+						"l_fr_passe_compose"
+					],
+					"sheet": "lesson_de_fr_l_fr_passe_simple.json",
+					"difficulty": 66
+				}
+			]
 		}
 	]
 }

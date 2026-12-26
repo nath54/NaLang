@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_pronoms_possessifs_demonstratifs",
+	"name": {
+		"de": "Pronoms possessifs et démonstratifs",
+		"fr": "Les pronoms possessifs et démonstratifs"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_pronoms_possessifs_demonstratifs",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_pronoms_possessifs_demonstratifs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der meine (mein Buch)"
+			],
+			"fr": [
+				"le mien"
+			],
+			"difficulty": 52
+		},
+		"l_fr_pronoms_possessifs_demonstratifs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die meine (mein Buch)"
+			],
+			"fr": [
+				"la mienne"
+			],
+			"difficulty": 52
+		},
+		"l_fr_pronoms_possessifs_demonstratifs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der deine (dein Buch)"
+			],
+			"fr": [
+				"le tien"
+			],
+			"difficulty": 52
+		},
+		"l_fr_pronoms_possessifs_demonstratifs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die deine (dein Buch)"
+			],
+			"fr": [
+				"la tienne"
+			],
+			"difficulty": 52
+		},
+		"l_fr_pronoms_possessifs_demonstratifs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der seine (sein Buch)"
+			],
+			"fr": [
+				"le sien"
+			],
+			"difficulty": 52
+		},
+		"l_fr_pronoms_possessifs_demonstratifs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die seine (sein Buch)"
+			],
+			"fr": [
+				"la sienne"
+			],
+			"difficulty": 52
+		},
+		"l_fr_pronoms_possessifs_demonstratifs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"dieser hier (maskulin)"
+			],
+			"fr": [
+				"celui-ci"
+			],
+			"difficulty": 52
+		},
+		"l_fr_pronoms_possessifs_demonstratifs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"jener dort (maskulin)"
+			],
+			"fr": [
+				"celui-là"
+			],
+			"difficulty": 52
+		},
+		"l_fr_pronoms_possessifs_demonstratifs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"diese hier (feminin)"
+			],
+			"fr": [
+				"celle-ci"
+			],
+			"difficulty": 52
+		},
+		"l_fr_pronoms_possessifs_demonstratifs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"jene dort (feminin)"
+			],
+			"fr": [
+				"celle-là"
+			],
+			"difficulty": 52
+		},
+		"l_fr_pronoms_possessifs_demonstratifs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"diese hier (maskulin Plural)"
+			],
+			"fr": [
+				"ceux-ci"
+			],
+			"difficulty": 52
+		},
+		"l_fr_pronoms_possessifs_demonstratifs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"jene dort (maskulin Plural)"
+			],
+			"fr": [
+				"ceux-là"
+			],
+			"difficulty": 52
+		}
+	}
+}

@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_pronoms_possessifs_demonstratifs",
+	"src": "de",
+	"dst": "fr",
+	"title": "Pronoms possessifs et démonstratifs – Übungen",
+	"subtopics": [
+		{
+			"id": "possessifs",
+			"title": "Possessivpronomen",
+			"exercises": [
+				{
+					"id": "l_fr_pronoms_possessifs_demonstratifs_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „der meine“ (mein Buch)?",
+					"choices": [
+						"le mien",
+						"la mienne",
+						"le tien"
+					],
+					"answer": 0,
+					"explanation": "Maskulin Singular: le mien."
+				},
+				{
+					"id": "l_fr_pronoms_possessifs_demonstratifs_s01_ex02",
+					"type": "cloze",
+					"prompt": "die meine (mein Buch) = la ___",
+					"translation": "die meine (mein Buch) = la mienne",
+					"answer": [
+						"mienne"
+					],
+					"explanation": "Feminin Singular: la mienne."
+				},
+				{
+					"id": "l_fr_pronoms_possessifs_demonstratifs_s01_ex03",
+					"type": "cloze",
+					"prompt": "der deine (dein Buch) = le ___",
+					"translation": "der deine (dein Buch) = le tien",
+					"answer": [
+						"tien"
+					],
+					"explanation": "le tien = der deine."
+				},
+				{
+					"id": "l_fr_pronoms_possessifs_demonstratifs_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die seine (sein Buch)",
+					"answer": [
+						"la sienne"
+					],
+					"explanation": "la sienne = die seine."
+				}
+			]
+		},
+		{
+			"id": "demonstratifs",
+			"title": "Demonstrativpronomen",
+			"exercises": [
+				{
+					"id": "l_fr_pronoms_possessifs_demonstratifs_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „dieser hier“ (maskulin)?",
+					"choices": [
+						"celui-ci",
+						"celui-là",
+						"celle-ci"
+					],
+					"answer": 0,
+					"explanation": "celui-ci = dieser hier."
+				},
+				{
+					"id": "l_fr_pronoms_possessifs_demonstratifs_s02_ex02",
+					"type": "cloze",
+					"prompt": "jener dort (maskulin) = celui-___",
+					"translation": "jener dort (maskulin) = celui-là",
+					"answer": [
+						"là"
+					],
+					"explanation": "celui-là = jener dort."
+				},
+				{
+					"id": "l_fr_pronoms_possessifs_demonstratifs_s02_ex03",
+					"type": "cloze",
+					"prompt": "diese hier (feminin) = ___",
+					"translation": "diese hier (feminin) = celle-ci",
+					"answer": [
+						"celle-ci"
+					],
+					"explanation": "celle-ci = diese hier."
+				},
+				{
+					"id": "l_fr_pronoms_possessifs_demonstratifs_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: jene dort (feminin)",
+					"answer": [
+						"celle-là"
+					],
+					"explanation": "celle-là = jene dort."
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Gebrauch und Beispiele",
+			"exercises": [
+				{
+					"id": "l_fr_pronoms_possessifs_demonstratifs_s03_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Satz ist richtig?",
+					"choices": [
+						"Ce livre est le mien.",
+						"Ce livre est la mien.",
+						"Ce livre est le mienne."
+					],
+					"answer": 0,
+					"explanation": "livre ist maskulin: le mien."
+				},
+				{
+					"id": "l_fr_pronoms_possessifs_demonstratifs_s03_ex02",
+					"type": "cloze",
+					"prompt": "Dieses Haus ist ihres. = Cette maison est la ___.",
+					"translation": "Dieses Haus ist ihres. = Cette maison est la leur.",
+					"answer": [
+						"leur"
+					],
+					"explanation": "la leur = ihres."
+				},
+				{
+					"id": "l_fr_pronoms_possessifs_demonstratifs_s03_ex03",
+					"type": "cloze",
+					"prompt": "jene dort (maskulin Plural) = ceux-___",
+					"translation": "jene dort (maskulin Plural) = ceux-là",
+					"answer": [
+						"là"
+					],
+					"explanation": "ceux-là = jene dort."
+				},
+				{
+					"id": "l_fr_pronoms_possessifs_demonstratifs_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Ich bevorzuge diesen hier.",
+					"answer": [
+						"Je préfère celui-ci."
+					],
+					"explanation": "Je préfère celui-ci. = Ich bevorzuge diesen hier."
+				}
+			]
+		}
+	]
+}

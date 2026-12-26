@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_passe_simple",
+	"name": {
+		"de": "Passé simple und passé antérieur",
+		"fr": "Le passé simple et le passé antérieur"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_passe_simple",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_passe_simple_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich sprach (passé simple)"
+			],
+			"fr": [
+				"je parlai"
+			],
+			"difficulty": 66
+		},
+		"l_fr_passe_simple_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"du sprachst (passé simple)"
+			],
+			"fr": [
+				"tu parlas"
+			],
+			"difficulty": 66
+		},
+		"l_fr_passe_simple_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er sprach (passé simple)"
+			],
+			"fr": [
+				"il parla"
+			],
+			"difficulty": 66
+		},
+		"l_fr_passe_simple_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir sprachen (passé simple)"
+			],
+			"fr": [
+				"nous parlâmes"
+			],
+			"difficulty": 66
+		},
+		"l_fr_passe_simple_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie sprachen (passé simple)"
+			],
+			"fr": [
+				"ils parlèrent"
+			],
+			"difficulty": 66
+		},
+		"l_fr_passe_simple_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich beendete (passé simple)"
+			],
+			"fr": [
+				"je finis"
+			],
+			"difficulty": 66
+		},
+		"l_fr_passe_simple_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er beendete (passé simple)"
+			],
+			"fr": [
+				"il finit"
+			],
+			"difficulty": 66
+		},
+		"l_fr_passe_simple_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich war (passé simple)"
+			],
+			"fr": [
+				"je fus"
+			],
+			"difficulty": 66
+		},
+		"l_fr_passe_simple_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er war (passé simple)"
+			],
+			"fr": [
+				"il fut"
+			],
+			"difficulty": 66
+		},
+		"l_fr_passe_simple_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich hatte (passé simple)"
+			],
+			"fr": [
+				"j'eus"
+			],
+			"difficulty": 66
+		},
+		"l_fr_passe_simple_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"als er fertig war, ging er"
+			],
+			"fr": [
+				"quand il eut fini, il sortit"
+			],
+			"difficulty": 66
+		},
+		"l_fr_passe_simple_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sobald sie angekommen waren, gingen wir"
+			],
+			"fr": [
+				"dès qu'ils furent arrivés, nous partîmes"
+			],
+			"difficulty": 66
+		}
+	}
+}

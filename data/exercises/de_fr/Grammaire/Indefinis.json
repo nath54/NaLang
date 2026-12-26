@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_indefinis",
+	"src": "de",
+	"dst": "fr",
+	"title": "Indefinitpronomen und -begleiter – Übungen",
+	"subtopics": [
+		{
+			"id": "personnes",
+			"title": "Personen und Dinge",
+			"exercises": [
+				{
+					"id": "l_fr_indefinis_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „quelqu'un“?",
+					"choices": [
+						"jemand",
+						"niemand",
+						"etwas"
+					],
+					"answer": 0,
+					"explanation": "quelqu'un = jemand."
+				},
+				{
+					"id": "l_fr_indefinis_s01_ex02",
+					"type": "cloze",
+					"prompt": "niemand = ___",
+					"translation": "niemand = personne",
+					"answer": [
+						"personne"
+					],
+					"explanation": "personne = niemand."
+				},
+				{
+					"id": "l_fr_indefinis_s01_ex03",
+					"type": "cloze",
+					"prompt": "etwas = quelque ___",
+					"translation": "etwas = quelque chose",
+					"answer": [
+						"chose"
+					],
+					"explanation": "quelque chose = etwas."
+				},
+				{
+					"id": "l_fr_indefinis_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: nichts",
+					"answer": [
+						"rien"
+					],
+					"explanation": "rien = nichts."
+				}
+			]
+		},
+		{
+			"id": "quantites",
+			"title": "Mengen und Auswahl",
+			"exercises": [
+				{
+					"id": "l_fr_indefinis_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „chacun“?",
+					"choices": [
+						"jeder (Person)",
+						"jede/r/s (Adjektiv)",
+						"einige"
+					],
+					"answer": 0,
+					"explanation": "chacun = jeder (Person)."
+				},
+				{
+					"id": "l_fr_indefinis_s02_ex02",
+					"type": "cloze",
+					"prompt": "jede/r/s (Adjektiv) = ___",
+					"translation": "jede/r/s (Adjektiv) = chaque",
+					"answer": [
+						"chaque"
+					],
+					"explanation": "chaque = jede/r/s."
+				},
+				{
+					"id": "l_fr_indefinis_s02_ex03",
+					"type": "cloze",
+					"prompt": "mehrere = ___",
+					"translation": "mehrere = plusieurs",
+					"answer": [
+						"plusieurs"
+					],
+					"explanation": "plusieurs = mehrere."
+				},
+				{
+					"id": "l_fr_indefinis_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: einige",
+					"answer": [
+						"quelques"
+					],
+					"explanation": "quelques = einige."
+				}
+			]
+		},
+		{
+			"id": "lieux",
+			"title": "Orte und weitere Formen",
+			"exercises": [
+				{
+					"id": "l_fr_indefinis_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „quelque part“?",
+					"choices": [
+						"irgendwo",
+						"nirgendwo",
+						"überall"
+					],
+					"answer": 0,
+					"explanation": "quelque part = irgendwo."
+				},
+				{
+					"id": "l_fr_indefinis_s03_ex02",
+					"type": "cloze",
+					"prompt": "nirgendwo = ___ part",
+					"translation": "nirgendwo = nulle part",
+					"answer": [
+						"nulle"
+					],
+					"explanation": "nulle part = nirgendwo."
+				},
+				{
+					"id": "l_fr_indefinis_s03_ex03",
+					"type": "cloze",
+					"prompt": "alles = ___",
+					"translation": "alles = tout",
+					"answer": [
+						"tout"
+					],
+					"explanation": "tout = alles."
+				},
+				{
+					"id": "l_fr_indefinis_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: kein/e",
+					"answer": [
+						"aucun"
+					],
+					"explanation": "aucun = kein/e."
+				}
+			]
+		}
+	]
+}

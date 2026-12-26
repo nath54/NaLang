@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_indefinis",
+	"name": {
+		"de": "Indefinitpronomen und -begleiter",
+		"fr": "Les indéfinis"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_indefinis",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_indefinis_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"jemand"
+			],
+			"fr": [
+				"quelqu'un"
+			],
+			"difficulty": 56
+		},
+		"l_fr_indefinis_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"niemand"
+			],
+			"fr": [
+				"personne"
+			],
+			"difficulty": 56
+		},
+		"l_fr_indefinis_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"etwas"
+			],
+			"fr": [
+				"quelque chose"
+			],
+			"difficulty": 56
+		},
+		"l_fr_indefinis_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"nichts"
+			],
+			"fr": [
+				"rien"
+			],
+			"difficulty": 56
+		},
+		"l_fr_indefinis_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"jeder (Person)"
+			],
+			"fr": [
+				"chacun"
+			],
+			"difficulty": 56
+		},
+		"l_fr_indefinis_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"jede/r/s (Adjektiv)"
+			],
+			"fr": [
+				"chaque"
+			],
+			"difficulty": 56
+		},
+		"l_fr_indefinis_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"einige"
+			],
+			"fr": [
+				"quelques"
+			],
+			"difficulty": 56
+		},
+		"l_fr_indefinis_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"mehrere"
+			],
+			"fr": [
+				"plusieurs"
+			],
+			"difficulty": 56
+		},
+		"l_fr_indefinis_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"alles"
+			],
+			"fr": [
+				"tout"
+			],
+			"difficulty": 56
+		},
+		"l_fr_indefinis_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"kein/e"
+			],
+			"fr": [
+				"aucun"
+			],
+			"difficulty": 56
+		},
+		"l_fr_indefinis_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"irgendwo"
+			],
+			"fr": [
+				"quelque part"
+			],
+			"difficulty": 56
+		},
+		"l_fr_indefinis_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"nirgendwo"
+			],
+			"fr": [
+				"nulle part"
+			],
+			"difficulty": 56
+		}
+	}
+}

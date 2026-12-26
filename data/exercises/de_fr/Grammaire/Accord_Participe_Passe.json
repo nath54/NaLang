@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_accord_participe_passe",
+	"src": "de",
+	"dst": "fr",
+	"title": "Accord du participe passé – Übungen",
+	"subtopics": [
+		{
+			"id": "avoir",
+			"title": "Mit avoir",
+			"exercises": [
+				{
+					"id": "l_fr_accord_participe_passe_s01_ex01",
+					"type": "mcq",
+					"prompt": "Welche Form ist mit avoir nach vorstehendem COD richtig?",
+					"choices": [
+						"les lettres que j'ai écrites",
+						"les lettres que j'ai écrit",
+						"les lettres que j'ai écrite"
+					],
+					"answer": 0,
+					"explanation": "lettres ist feminin Plural: écrites."
+				},
+				{
+					"id": "l_fr_accord_participe_passe_s01_ex02",
+					"type": "cloze",
+					"prompt": "die Frau, die ich gesehen habe = la femme que j'ai ___",
+					"translation": "die Frau, die ich gesehen habe = la femme que j'ai vue",
+					"answer": [
+						"vue"
+					],
+					"explanation": "la femme que j'ai vue."
+				},
+				{
+					"id": "l_fr_accord_participe_passe_s01_ex03",
+					"type": "cloze",
+					"prompt": "die Männer, die ich getroffen habe = les hommes que j'ai ___",
+					"translation": "die Männer, die ich getroffen habe = les hommes que j'ai rencontrés",
+					"answer": [
+						"rencontrés"
+					],
+					"explanation": "les hommes que j'ai rencontrés."
+				},
+				{
+					"id": "l_fr_accord_participe_passe_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: das Buch, das ich gelesen habe",
+					"answer": [
+						"le livre que j'ai lu"
+					],
+					"explanation": "le livre que j'ai lu."
+				}
+			]
+		},
+		{
+			"id": "etre",
+			"title": "Mit être und reflexiven Verben",
+			"exercises": [
+				{
+					"id": "l_fr_accord_participe_passe_s02_ex01",
+					"type": "mcq",
+					"prompt": "Welche Form ist mit être richtig?",
+					"choices": [
+						"elle est arrivée",
+						"elle est arrivé",
+						"elle est arrivés"
+					],
+					"answer": 0,
+					"explanation": "être + Subjekt feminin: elle est arrivée."
+				},
+				{
+					"id": "l_fr_accord_participe_passe_s02_ex02",
+					"type": "cloze",
+					"prompt": "sie (Mehrzahl feminin) sind gegangen = elles sont ___",
+					"translation": "sie (Mehrzahl feminin) sind gegangen = elles sont parties",
+					"answer": [
+						"parties"
+					],
+					"explanation": "elles sont parties."
+				},
+				{
+					"id": "l_fr_accord_participe_passe_s02_ex03",
+					"type": "cloze",
+					"prompt": "wir haben uns gewaschen = nous nous sommes ___",
+					"translation": "wir haben uns gewaschen = nous nous sommes lavés",
+					"answer": [
+						"lavés"
+					],
+					"explanation": "nous nous sommes lavés."
+				},
+				{
+					"id": "l_fr_accord_participe_passe_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: sie hat sich angezogen",
+					"answer": [
+						"elle s'est habillée"
+					],
+					"explanation": "elle s'est habillée."
+				}
+			]
+		},
+		{
+			"id": "autres",
+			"title": "Weitere Beispiele",
+			"exercises": [
+				{
+					"id": "l_fr_accord_participe_passe_s03_ex01",
+					"type": "mcq",
+					"prompt": "Welche Form ist bei „les fleurs“ richtig?",
+					"choices": [
+						"les fleurs que j'ai achetées",
+						"les fleurs que j'ai acheté",
+						"les fleurs que j'ai achetée"
+					],
+					"answer": 0,
+					"explanation": "fleurs ist feminin Plural: achetées."
+				},
+				{
+					"id": "l_fr_accord_participe_passe_s03_ex02",
+					"type": "cloze",
+					"prompt": "das Auto, das ich repariert habe = la voiture que j'ai ___",
+					"translation": "das Auto, das ich repariert habe = la voiture que j'ai réparée",
+					"answer": [
+						"réparée"
+					],
+					"explanation": "la voiture que j'ai réparée."
+				},
+				{
+					"id": "l_fr_accord_participe_passe_s03_ex03",
+					"type": "cloze",
+					"prompt": "die Kinder, die sie gesehen hat = les enfants qu'elle a ___",
+					"translation": "die Kinder, die sie gesehen hat = les enfants qu'elle a vus",
+					"answer": [
+						"vus"
+					],
+					"explanation": "les enfants qu'elle a vus."
+				},
+				{
+					"id": "l_fr_accord_participe_passe_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Häuser, die wir besucht haben",
+					"answer": [
+						"les maisons que nous avons visitées"
+					],
+					"explanation": "les maisons que nous avons visitées."
+				}
+			]
+		}
+	]
+}

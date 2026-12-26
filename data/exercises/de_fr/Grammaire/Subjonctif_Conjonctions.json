@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_subjonctif_conjonctions",
+	"src": "de",
+	"dst": "fr",
+	"title": "Subjonctif nach Konjunktionen – Übungen",
+	"subtopics": [
+		{
+			"id": "concession",
+			"title": "Konzession",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_conjonctions_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „obwohl er müde ist“?",
+					"choices": [
+						"bien qu'il soit fatigué",
+						"parce qu'il est fatigué",
+						"pendant qu'il est fatigué"
+					],
+					"answer": 0,
+					"explanation": "bien qu'il soit fatigué = obwohl er müde ist."
+				},
+				{
+					"id": "l_fr_subjonctif_conjonctions_s01_ex02",
+					"type": "cloze",
+					"prompt": "obwohl sie krank ist = bien qu'elle ___ malade",
+					"translation": "obwohl sie krank ist = bien qu'elle soit malade",
+					"answer": [
+						"soit"
+					],
+					"explanation": "bien qu'elle soit malade."
+				},
+				{
+					"id": "l_fr_subjonctif_conjonctions_s01_ex03",
+					"type": "cloze",
+					"prompt": "obwohl es regnet = bien qu'il ___",
+					"translation": "obwohl es regnet = bien qu'il pleuve",
+					"answer": [
+						"pleuve"
+					],
+					"explanation": "bien qu'il pleuve = obwohl es regnet."
+				},
+				{
+					"id": "l_fr_subjonctif_conjonctions_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: obwohl wir wenig Zeit haben",
+					"answer": [
+						"bien que nous ayons peu de temps"
+					],
+					"explanation": "bien que nous ayons peu de temps."
+				}
+			]
+		},
+		{
+			"id": "but",
+			"title": "Zweck und Ausnahme",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_conjonctions_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „damit du kommst“?",
+					"choices": [
+						"pour que tu viennes",
+						"pour que tu viens",
+						"pour tu viennes"
+					],
+					"answer": 0,
+					"explanation": "pour que + Subjunktiv: pour que tu viennes."
+				},
+				{
+					"id": "l_fr_subjonctif_conjonctions_s02_ex02",
+					"type": "cloze",
+					"prompt": "damit wir nicht zu spät kommen = pour que nous ne ___ pas en retard",
+					"translation": "damit wir nicht zu spät kommen = pour que nous ne soyons pas en retard",
+					"answer": [
+						"soyons"
+					],
+					"explanation": "pour que nous ne soyons pas en retard."
+				},
+				{
+					"id": "l_fr_subjonctif_conjonctions_s02_ex03",
+					"type": "cloze",
+					"prompt": "damit sie versteht = pour qu'elle ___",
+					"translation": "damit sie versteht = pour qu'elle comprenne",
+					"answer": [
+						"comprenne"
+					],
+					"explanation": "pour qu'elle comprenne."
+				},
+				{
+					"id": "l_fr_subjonctif_conjonctions_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ohne dass er es weiß",
+					"answer": [
+						"sans qu'il le sache"
+					],
+					"explanation": "sans qu'il le sache = ohne dass er es weiß."
+				}
+			]
+		},
+		{
+			"id": "temps",
+			"title": "Zeit: avant que, jusqu’à ce que",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_conjonctions_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „bevor du gehst“?",
+					"choices": [
+						"avant que tu partes",
+						"avant que tu pars",
+						"avant de tu partes"
+					],
+					"answer": 0,
+					"explanation": "avant que + Subjunktiv: avant que tu partes."
+				},
+				{
+					"id": "l_fr_subjonctif_conjonctions_s03_ex02",
+					"type": "cloze",
+					"prompt": "bevor er ankommt = avant qu'il ___",
+					"translation": "bevor er ankommt = avant qu'il arrive",
+					"answer": [
+						"arrive"
+					],
+					"explanation": "avant qu'il arrive."
+				},
+				{
+					"id": "l_fr_subjonctif_conjonctions_s03_ex03",
+					"type": "cloze",
+					"prompt": "bis er fertig ist = jusqu'à ce qu'il ___ fini",
+					"translation": "bis er fertig ist = jusqu'à ce qu'il ait fini",
+					"answer": [
+						"ait"
+					],
+					"explanation": "jusqu'à ce qu'il ait fini."
+				},
+				{
+					"id": "l_fr_subjonctif_conjonctions_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: bevor wir essen",
+					"answer": [
+						"avant que nous mangions"
+					],
+					"explanation": "avant que nous mangions = bevor wir essen."
+				}
+			]
+		}
+	]
+}

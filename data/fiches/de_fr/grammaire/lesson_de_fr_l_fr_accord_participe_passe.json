@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_accord_participe_passe",
+	"name": {
+		"de": "Accord du participe passé",
+		"fr": "L'accord du participe passé"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_accord_participe_passe",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_accord_participe_passe_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Briefe, die ich geschrieben habe"
+			],
+			"fr": [
+				"les lettres que j'ai écrites"
+			],
+			"difficulty": 60
+		},
+		"l_fr_accord_participe_passe_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Buch, das ich gelesen habe"
+			],
+			"fr": [
+				"le livre que j'ai lu"
+			],
+			"difficulty": 60
+		},
+		"l_fr_accord_participe_passe_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Frau, die ich gesehen habe"
+			],
+			"fr": [
+				"la femme que j'ai vue"
+			],
+			"difficulty": 60
+		},
+		"l_fr_accord_participe_passe_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Männer, die ich getroffen habe"
+			],
+			"fr": [
+				"les hommes que j'ai rencontrés"
+			],
+			"difficulty": 60
+		},
+		"l_fr_accord_participe_passe_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie ist angekommen"
+			],
+			"fr": [
+				"elle est arrivée"
+			],
+			"difficulty": 60
+		},
+		"l_fr_accord_participe_passe_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie (Mehrzahl) sind gegangen"
+			],
+			"fr": [
+				"elles sont parties"
+			],
+			"difficulty": 60
+		},
+		"l_fr_accord_participe_passe_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wir haben uns gewaschen"
+			],
+			"fr": [
+				"nous nous sommes lavés"
+			],
+			"difficulty": 60
+		},
+		"l_fr_accord_participe_passe_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"sie hat sich angezogen"
+			],
+			"fr": [
+				"elle s'est habillée"
+			],
+			"difficulty": 60
+		},
+		"l_fr_accord_participe_passe_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Blumen, die ich gekauft habe"
+			],
+			"fr": [
+				"les fleurs que j'ai achetées"
+			],
+			"difficulty": 60
+		},
+		"l_fr_accord_participe_passe_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Auto, das ich repariert habe"
+			],
+			"fr": [
+				"la voiture que j'ai réparée"
+			],
+			"difficulty": 60
+		},
+		"l_fr_accord_participe_passe_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Kinder, die sie gesehen hat"
+			],
+			"fr": [
+				"les enfants qu'elle a vus"
+			],
+			"difficulty": 60
+		},
+		"l_fr_accord_participe_passe_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Häuser, die wir besucht haben"
+			],
+			"fr": [
+				"les maisons que nous avons visitées"
+			],
+			"difficulty": 60
+		}
+	}
+}
