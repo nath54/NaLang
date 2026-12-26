@@ -11,6 +11,7 @@ Quiz states:
 	3: started, result buttons displayed
 """
 var current_quiz_state: int = 0;
+var _current_element_is_new: bool = false;
 
 
 @onready var _difficulty_label: Label = %DifficultyLabel;
@@ -67,6 +68,9 @@ func init_quiz_display() -> void:
 	else:
 		%Card2.set_text_content(txt_src, Global.current_lang_src);
 		%Card1.set_text_content(txt_dst, Global.current_lang_dst);
+	_current_element_is_new = QuizLib.is_element_first_time(
+		Global.current_quiz_element
+	);
 
 #
 func update_display() -> void:
@@ -85,9 +89,19 @@ func update_display() -> void:
 	elif current_quiz_state == 3:
 		%Result.visible = true;
 	#
+	_update_first_time_notice();
 	_update_quiz_status();
 	_update_difficulty_label();
 	_focus_active_control();
+
+
+func _update_first_time_notice() -> void:
+	if %FirstTimeLabel == null:
+		return;
+	%FirstTimeLabel.text = tr(
+		"New word: it is normal not to know it yet. Take your time and focus on the answer to learn it."
+	);
+	%FirstTimeLabel.visible = current_quiz_state == 1 and _current_element_is_new;
 
 
 func _update_difficulty_label() -> void:

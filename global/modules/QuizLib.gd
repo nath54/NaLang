@@ -213,6 +213,21 @@ static func _join_words(element: Dictionary, lang: String) -> String:
 			words.append(word);
 	return "; ".join(words);
 
+static func is_element_first_time(element_key: String) -> bool:
+	var ref: Dictionary = Global.quiz_all_element_refs.get(element_key, {});
+	if ref.is_empty():
+		return false;
+	var sheet_id: String = str(ref.get("sheet", ""));
+	var element_id: String = str(ref.get("element", ""));
+	if sheet_id.is_empty() or element_id.is_empty():
+		return false;
+	var src: String = Global.current_lang_src;
+	var dst: String = Global.current_lang_dst;
+	return (
+		Tracking.get_tries(sheet_id, element_id, src, dst) == 0
+		and Tracking.get_tries(sheet_id, element_id, dst, src) == 0
+	);
+
 static func roll_question_direction() -> int:
 	if Global.quiz_sens == Global.QUIZ_SENS_DST_SRC:
 		return Global.QUIZ_SENS_DST_SRC;

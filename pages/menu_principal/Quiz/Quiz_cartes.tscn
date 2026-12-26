@@ -121,6 +121,15 @@ layout_mode = 2
 text = "Try to guess the translation of this card."
 horizontal_alignment = 1
 
+[node name="FirstTimeLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_1" unique_id=2100000351]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "New word: it is normal not to know it yet. Take your time and focus on the answer to learn it."
+horizontal_alignment = 1
+autowrap_mode = 3
+
 [node name="Card1" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_1" unique_id=555845971 instance=ExtResource("2_4mndf")]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(100, 300)

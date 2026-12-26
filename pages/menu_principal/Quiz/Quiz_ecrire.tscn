@@ -95,6 +95,7 @@ autowrap_mode = 3
 
 [node name="Quiz_State_0" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=462176238]
 unique_name_in_owner = true
+visible = false
 layout_mode = 2
 theme_override_constants/separation = 50
 
@@ -127,6 +128,16 @@ layout_mode = 2
 text = "Translate into __: _____"
 autowrap_mode = 3
 
+[node name="FirstTimeLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_1" unique_id=2100000301]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "New word: it is normal not to know it yet. Take your time and focus on the answer to learn it."
+horizontal_alignment = 1
+autowrap_mode = 3
+
 [node name="LineEdit" type="LineEdit" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_1" unique_id=961399977]
 unique_name_in_owner = true
 layout_mode = 2
@@ -143,9 +154,8 @@ text = "validate"
 
 [node name="Quiz_State_2" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=403401070]
 unique_name_in_owner = true
-visible = false
 layout_mode = 2
-theme_override_constants/separation = 15
+theme_override_constants/separation = 40
 
 [node name="Label_Reponse" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2" unique_id=542738117]
 unique_name_in_owner = true
@@ -180,12 +190,178 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
 
+[node name="Label_RepeatPrompt" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2" unique_id=2100000302]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Do you want to repeat this word to learn it?"
+horizontal_alignment = 1
+autowrap_mode = 3
+
 [node name="CenterContainer" type="CenterContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2" unique_id=948402876]
 layout_mode = 2
 
-[node name="Bt_Next_Question" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2/CenterContainer" unique_id=1792179949]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2/CenterContainer" unique_id=1856432315]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="BtRepeat" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2/CenterContainer/VBoxContainer" unique_id=445411125]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(400, 40)
+layout_mode = 2
+text = "Repeat this question"
+
+[node name="Bt_Next_Question" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2/CenterContainer/VBoxContainer" unique_id=1792179949]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(200, 40)
+layout_mode = 2
+text = "next question"
+
+[node name="Quiz_State_3" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=2100000310]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 25
+
+[node name="Label_Repeat_Phase" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_3" unique_id=2100000311]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Memorize the word and its translation"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Label_Repeat_Word" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_3" unique_id=2100000312]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = ""
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Label_Repeat_Time" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_3" unique_id=2100000313]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "5.0 s"
+horizontal_alignment = 1
+
+[node name="ProgressBar_Repeat_Learn" type="ProgressBar" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_3" unique_id=2100000314]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 24)
+layout_mode = 2
+max_value = 100.0
+value = 0.0
+
+[node name="ProgressBar_Repeat_Wait" type="ProgressBar" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_3" unique_id=2100000315]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 24)
+layout_mode = 2
+max_value = 100.0
+value = 0.0
+
+[node name="Quiz_State_4" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=2100000320]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 50
+
+[node name="Label_Repeat_Question" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_4" unique_id=2100000321]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+text = "Translate into __: _____"
+autowrap_mode = 3
+
+[node name="LineEdit_Repeat" type="LineEdit" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_4" unique_id=2100000322]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Your answer here"
+
+[node name="CenterContainer" type="CenterContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_4" unique_id=2100000323]
+layout_mode = 2
+
+[node name="Bt_Validate_Repeat" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_4/CenterContainer" unique_id=2100000324]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+text = "validate"
+
+[node name="Quiz_State_5" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=2100000330]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 25
+
+[node name="Label_Repeat_Result" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_5" unique_id=2100000331]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = ""
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Label_Repeat_Your_Answer" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_5" unique_id=2100000332]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+text = "Your answer was:"
+autowrap_mode = 3
+
+[node name="Label_Repeat_Correct_Answer" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_5" unique_id=2100000333]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+text = "The translation of __ (__) into (__) is: __"
+autowrap_mode = 3
+
+[node name="Label_Repeat_Score" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_5" unique_id=2100000334]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+text = "Score: 0"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Label_Repeat_NoPoints" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_5" unique_id=2100000335]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "This repetition does not add points."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="CenterContainer" type="CenterContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_5" unique_id=2100000336]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_5/CenterContainer" unique_id=2100000337]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Bt_Abandon_Repeat" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_5/CenterContainer/VBoxContainer" unique_id=2100000338]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 40)
+layout_mode = 2
+text = "Abandon"
+
+[node name="Bt_Continue_Repeat" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_5/CenterContainer/VBoxContainer" unique_id=2100000339]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 40)
+layout_mode = 2
+text = "Continue repeating"
+
+[node name="Bt_Repeat_Next_Question" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_5/CenterContainer/VBoxContainer" unique_id=2100000340]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 40)
 layout_mode = 2
 text = "next question"
 
@@ -198,4 +374,10 @@ theme_override_constants/separation = 50
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_0/CenterContainer/Bt_Start_quiz" to="." method="_on_bt_start_quiz_pressed"]
 [connection signal="text_submitted" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_1/LineEdit" to="." method="_on_line_edit_text_submitted"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_1/CenterContainer/Bt_Validate" to="." method="_on_bt_validate_pressed"]
-[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2/CenterContainer/Bt_Next_Question" to="." method="_on_bt_next_question_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2/CenterContainer/VBoxContainer/BtRepeat" to="." method="_on_bt_repeat_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_2/CenterContainer/VBoxContainer/Bt_Next_Question" to="." method="_on_bt_next_question_pressed"]
+[connection signal="text_submitted" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_4/LineEdit_Repeat" to="." method="_on_line_edit_text_submitted"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_4/CenterContainer/Bt_Validate_Repeat" to="." method="_on_bt_validate_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_5/CenterContainer/VBoxContainer/Bt_Abandon_Repeat" to="." method="_on_bt_abandon_repeat_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_5/CenterContainer/VBoxContainer/Bt_Continue_Repeat" to="." method="_on_bt_continue_repeat_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Quiz_State_5/CenterContainer/VBoxContainer/Bt_Repeat_Next_Question" to="." method="_on_bt_repeat_next_question_pressed"]

@@ -76,6 +76,7 @@ func _ready() -> void:
 	_run("quiz: confusion message", _test_quiz_confusion_message)
 	_run("quiz: settings persistence", _test_quiz_settings_persistence)
 	_run("quiz: keyboard flow", _test_quiz_keyboard_flow)
+	_run("quiz: repeat training and first-time notice", _test_quiz_repeat_training)
 	_run("sheet builder module", _test_sheet_builder)
 	_run("course progress", _test_course_progress)
 	_run("mcq choice order", _test_mcq_choice_order)
@@ -2333,6 +2334,254 @@ func _test_quiz_status_hud() -> void:
 	Global.quiz_nb_current_questions = old_current;
 	Global.quiz_nb_answers = old_answers;
 	Global.quiz_score = old_score;
+	Global.ui_locale = old_locale;
+	TranslationServer.set_locale(old_translation_locale);
+
+
+func _test_quiz_repeat_training() -> void:
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	var old_element: String = Global.current_quiz_element;
+	var old_sens: int = Global.current_quiz_question_sens;
+	var old_quiz_sens: int = Global.quiz_sens;
+	var old_elements: Dictionary = Global.quiz_all_elements;
+	var old_refs: Dictionary = Global.quiz_all_element_refs;
+	var old_answers: int = Global.quiz_nb_answers;
+	var old_score: float = Global.quiz_score;
+	var old_tot: int = Global.quiz_tot_questions;
+	var old_current: int = Global.quiz_nb_current_questions;
+	var old_start_ms: int = Global.current_quiz_question_start_ms;
+	var old_done: Dictionary = Global.current_quiz_done_elements;
+	var old_availables: Array[String] = Global.current_quiz_availables_elements;
+	var old_allow_repetitions: bool = Global.current_quiz_allow_repetitions;
+	var old_locale: String = Global.ui_locale;
+	var old_translation_locale: String = TranslationServer.get_locale();
+	#
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	Global.ui_locale = "fr";
+	TranslationServer.set_locale("fr");
+	Tracking.delete_sheet("__test_repeat");
+	Global.quiz_all_elements = {
+		"__test_repeat:a": {"fr": ["bonjour"], "de": ["hallo"]},
+		"__test_repeat:b": {"fr": ["chat"], "de": ["Katze"]},
+	};
+	Global.quiz_all_element_refs = {
+		"__test_repeat:a": {"sheet": "__test_repeat", "element": "a"},
+		"__test_repeat:b": {"sheet": "__test_repeat", "element": "b"},
+	};
+	Global.current_quiz_element = "__test_repeat:a";
+	Global.current_quiz_question_sens = Global.QUIZ_SENS_SRC_DST;
+	Global.quiz_sens = Global.QUIZ_SENS_SRC_DST;
+	Global.quiz_tot_questions = 2;
+	Global.quiz_nb_current_questions = 1;
+	Global.current_quiz_question_start_ms = Time.get_ticks_msec();
+	Global.quiz_nb_answers = 0;
+	Global.quiz_score = 0.0;
+	Global.current_quiz_done_elements = {};
+	Global.current_quiz_availables_elements = ["__test_repeat:b"];
+	Global.current_quiz_allow_repetitions = false;
+	#
+	var node: Control = QUIZ_ECRIRE_SCENE.instantiate();
+	node.set_process(false);
+	add_child(node);
+	node.current_quiz_state = 1;
+	node.call("init_quiz_display");
+	node.call("update_display");
+	var first_time: Label = node.get_node("%FirstTimeLabel") as Label;
+	_check(first_time.visible, "first-time notice is visible for a new word");
+	_eq(
+		first_time.text,
+		TranslationServer.translate(
+			"New word: it is normal not to know it yet. Take your time and focus on the answer to learn it."
+		),
+		"first-time notice is translated"
+	);
+	var line_edit: LineEdit = node.get_node("%LineEdit") as LineEdit;
+	line_edit.text = "faux";
+	node.call("next_stage_quiz");
+	_eq(int(node.current_quiz_state), 2, "wrong answer opens feedback state");
+	_check(
+		(node.get_node("%Label_RepeatPrompt") as Label).visible,
+		"wrong answer asks whether to repeat"
+	);
+	var repeat_button: Button = node.get_node("%BtRepeat") as Button;
+	var next_button: Button = node.get_node("%Bt_Next_Question") as Button;
+	_check(repeat_button.visible, "repeat button is visible after a wrong answer");
+	_eq(
+		repeat_button.text,
+		TranslationServer.translate("Repeat this question"),
+		"repeat button text is localized"
+	);
+	_eq(
+		next_button.text,
+		TranslationServer.translate("Oh, never mind... Next question"),
+		"skip button text is localized"
+	);
+	_eq(Global.quiz_nb_answers, 1, "original wrong answer is counted once");
+	var original_wrong_score: float = Global.quiz_score;
+	_check(
+		original_wrong_score < 0.8,
+		"original wrong answer gives a low score"
+	);
+	_eq(
+		Tracking.get_tries("__test_repeat", "a", "fr", "de"),
+		1,
+		"original wrong answer records one tracking try"
+	);
+	#
+	repeat_button.emit_signal("pressed");
+	_eq(int(node.current_quiz_state), 3, "repeat button opens wait state");
+	_check(
+		(node.get_node("%Quiz_State_3") as Control).visible,
+		"wait state is visible"
+	);
+	var repeat_word: Label = node.get_node("%Label_Repeat_Word") as Label;
+	_check(repeat_word.text.contains("bonjour"), "wait state shows source word");
+	_check(repeat_word.text.contains("hallo"), "wait state shows translation while learning");
+	node.call("advance_repeat_timer", 2.5);
+	var learn_bar: ProgressBar = node.get_node("%ProgressBar_Repeat_Learn") as ProgressBar;
+	_approx(learn_bar.value, 50.0, "learning progress bar advances");
+	_eq(
+		(node.get_node("%Label_Repeat_Phase") as Label).text,
+		TranslationServer.translate("Memorize the word and its translation"),
+		"learning phase label is localized"
+	);
+	node.call("advance_repeat_timer", 2.5);
+	_eq(
+		(node.get_node("%Label_Repeat_Phase") as Label).text,
+		TranslationServer.translate("Wait before answering"),
+		"wait phase label is localized"
+	);
+	_check(
+		not repeat_word.text.contains("hallo"),
+		"wait phase hides the translation"
+	);
+	var wait_bar: ProgressBar = node.get_node("%ProgressBar_Repeat_Wait") as ProgressBar;
+	_approx(learn_bar.value, 100.0, "learning bar is complete before wait");
+	_approx(wait_bar.value, 0.0, "wait bar starts empty");
+	node.call("advance_repeat_timer", 2.5);
+	_approx(wait_bar.value, 50.0, "wait progress bar advances");
+	node.call("advance_repeat_timer", 2.5);
+	_eq(int(node.current_quiz_state), 4, "wait timer opens repeat answer state");
+	_check(
+		(node.get_node("%Quiz_State_4") as Control).visible,
+		"repeat answer state is visible"
+	);
+	var repeat_edit: LineEdit = node.get_node("%LineEdit_Repeat") as LineEdit;
+	_check(
+		_focus_is(repeat_edit),
+		"repeat answer field receives focus"
+	);
+	repeat_edit.text = "faux2";
+	node.call("next_stage_quiz");
+	_eq(int(node.current_quiz_state), 5, "wrong repeat answer opens repeat score state");
+	_eq(
+		(node.get_node("%Label_Repeat_Result") as Label).text,
+		TranslationServer.translate("Not yet. Look at the word and try again."),
+		"repeat score explains the answer is still wrong"
+	);
+	_eq(Global.quiz_nb_answers, 1, "repeat answer does not add quiz answers");
+	_approx(
+		Global.quiz_score,
+		original_wrong_score,
+		"repeat answer does not add quiz points"
+	);
+	_eq(
+		Tracking.get_tries("__test_repeat", "a", "fr", "de"),
+		1,
+		"repeat answer does not add tracking tries"
+	);
+	_check(
+		(node.get_node("%Bt_Abandon_Repeat") as Button).visible,
+		"abandon button is visible after wrong repeat"
+	);
+	_check(
+		(node.get_node("%Bt_Continue_Repeat") as Button).visible,
+		"continue repeating button is visible after wrong repeat"
+	);
+	_check(
+		not (node.get_node("%Bt_Repeat_Next_Question") as Button).visible,
+		"next button is hidden after wrong repeat"
+	);
+	#
+	node.call("_on_bt_continue_repeat_pressed");
+	_eq(int(node.current_quiz_state), 3, "continue repeats wait state");
+	node.call("advance_repeat_timer", 5.0);
+	node.call("advance_repeat_timer", 5.0);
+	_eq(int(node.current_quiz_state), 4, "continued repetition returns to answer state");
+	repeat_edit.text = "hallo";
+	node.call("next_stage_quiz");
+	_eq(int(node.current_quiz_state), 5, "correct repeat answer opens repeat score state");
+	_eq(
+		(node.get_node("%Label_Repeat_Result") as Label).text,
+		TranslationServer.translate("Correct! You found the translation."),
+		"repeat score confirms the correct answer"
+	);
+	_check(
+		not (node.get_node("%Bt_Abandon_Repeat") as Button).visible,
+		"abandon button is hidden after correct repeat"
+	);
+	_check(
+		not (node.get_node("%Bt_Continue_Repeat") as Button).visible,
+		"continue button is hidden after correct repeat"
+	);
+	_check(
+		(node.get_node("%Bt_Repeat_Next_Question") as Button).visible,
+		"next button is visible after correct repeat"
+	);
+	_eq(Global.quiz_nb_answers, 1, "correct repeat still adds no quiz answer");
+	_approx(
+		Global.quiz_score,
+		original_wrong_score,
+		"correct repeat still adds no point"
+	);
+	_eq(
+		Tracking.get_tries("__test_repeat", "a", "fr", "de"),
+		1,
+		"correct repeat does not add tracking tries"
+	);
+	node.call("_on_bt_repeat_next_question_pressed");
+	_eq(int(node.current_quiz_state), 1, "next after repetition advances question");
+	_eq(
+		Global.current_quiz_element,
+		"__test_repeat:b",
+		"next after repetition selects next element"
+	);
+	_check(first_time.visible, "first-time notice reappears for a new question");
+	remove_child(node);
+	node.free();
+	#
+	Global.current_quiz_element = "__test_repeat:b";
+	var cards: Control = QUIZ_CARTES_SCENE.instantiate();
+	add_child(cards);
+	cards.current_quiz_state = 1;
+	cards.call("init_quiz_display");
+	cards.call("update_display");
+	var cards_notice: Label = cards.get_node("%FirstTimeLabel") as Label;
+	_check(cards_notice.visible, "cards quiz shows first-time notice");
+	cards.current_quiz_state = 2;
+	cards.call("update_display");
+	_check(not cards_notice.visible, "cards quiz hides first-time notice on translation");
+	remove_child(cards);
+	cards.free();
+	#
+	Tracking.delete_sheet("__test_repeat");
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
+	Global.current_quiz_element = old_element;
+	Global.current_quiz_question_sens = old_sens;
+	Global.quiz_sens = old_quiz_sens;
+	Global.quiz_all_elements = old_elements;
+	Global.quiz_all_element_refs = old_refs;
+	Global.quiz_nb_answers = old_answers;
+	Global.quiz_score = old_score;
+	Global.quiz_tot_questions = old_tot;
+	Global.quiz_nb_current_questions = old_current;
+	Global.current_quiz_question_start_ms = old_start_ms;
+	Global.current_quiz_done_elements = old_done;
+	Global.current_quiz_availables_elements = old_availables;
+	Global.current_quiz_allow_repetitions = old_allow_repetitions;
 	Global.ui_locale = old_locale;
 	TranslationServer.set_locale(old_translation_locale);
 
