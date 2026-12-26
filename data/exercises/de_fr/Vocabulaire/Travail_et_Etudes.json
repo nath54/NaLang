@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_travail_etudes",
+	"src": "de",
+	"dst": "fr",
+	"title": "Arbeit und Studium – Übungen",
+	"subtopics": [
+		{
+			"id": "travail",
+			"title": "Arbeit und Beruf",
+			"exercises": [
+				{
+					"id": "l_fr_travail_etudes_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „le travail“?",
+					"choices": [
+						"die Arbeit",
+						"der Beruf",
+						"das Büro"
+					],
+					"answer": 0,
+					"explanation": "le travail = die Arbeit."
+				},
+				{
+					"id": "l_fr_travail_etudes_s01_ex02",
+					"type": "cloze",
+					"prompt": "der Beruf = le ___",
+					"translation": "der Beruf = le métier",
+					"answer": [
+						"métier"
+					],
+					"explanation": "le métier = der Beruf."
+				},
+				{
+					"id": "l_fr_travail_etudes_s01_ex03",
+					"type": "cloze",
+					"prompt": "das Büro = le ___",
+					"translation": "das Büro = le bureau",
+					"answer": [
+						"bureau"
+					],
+					"explanation": "le bureau = das Büro."
+				},
+				{
+					"id": "l_fr_travail_etudes_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Besprechung",
+					"answer": [
+						"la réunion"
+					],
+					"explanation": "la réunion = die Besprechung."
+				}
+			]
+		},
+		{
+			"id": "bureau",
+			"title": "Büro und Bewerbung",
+			"exercises": [
+				{
+					"id": "l_fr_travail_etudes_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „le chef“?",
+					"choices": [
+						"der Chef",
+						"die Kollegin",
+						"das Gehalt"
+					],
+					"answer": 0,
+					"explanation": "le chef = der Chef."
+				},
+				{
+					"id": "l_fr_travail_etudes_s02_ex02",
+					"type": "cloze",
+					"prompt": "die Kollegin = la ___",
+					"translation": "die Kollegin = la collègue",
+					"answer": [
+						"collègue"
+					],
+					"explanation": "la collègue = die Kollegin."
+				},
+				{
+					"id": "l_fr_travail_etudes_s02_ex03",
+					"type": "cloze",
+					"prompt": "das Gehalt = le ___",
+					"translation": "das Gehalt = le salaire",
+					"answer": [
+						"salaire"
+					],
+					"explanation": "le salaire = das Gehalt."
+				},
+				{
+					"id": "l_fr_travail_etudes_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Bewerbung",
+					"answer": [
+						"la candidature"
+					],
+					"explanation": "la candidature = die Bewerbung."
+				}
+			]
+		},
+		{
+			"id": "etudes",
+			"title": "Universität und Studium",
+			"exercises": [
+				{
+					"id": "l_fr_travail_etudes_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „les études“?",
+					"choices": [
+						"das Studium",
+						"die Prüfung",
+						"die Hausaufgaben"
+					],
+					"answer": 0,
+					"explanation": "les études = das Studium."
+				},
+				{
+					"id": "l_fr_travail_etudes_s03_ex02",
+					"type": "cloze",
+					"prompt": "die Universität = ___",
+					"translation": "die Universität = l'université",
+					"answer": [
+						"l'université"
+					],
+					"explanation": "l'université = die Universität."
+				},
+				{
+					"id": "l_fr_travail_etudes_s03_ex03",
+					"type": "cloze",
+					"prompt": "die Prüfung = ___",
+					"translation": "die Prüfung = l'examen",
+					"answer": [
+						"l'examen"
+					],
+					"explanation": "l'examen = die Prüfung."
+				},
+				{
+					"id": "l_fr_travail_etudes_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Hausaufgaben",
+					"answer": [
+						"les devoirs"
+					],
+					"explanation": "les devoirs = die Hausaufgaben."
+				}
+			]
+		}
+	]
+}

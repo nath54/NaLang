@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_medias_technologie",
+	"name": {
+		"de": "Medien, Technik und Umwelt",
+		"fr": "Médias, technologie et environnement"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_medias_technologie",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_medias_technologie_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Internet"
+			],
+			"fr": [
+				"Internet"
+			],
+			"difficulty": 52
+		},
+		"l_fr_medias_technologie_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Computer"
+			],
+			"fr": [
+				"l'ordinateur"
+			],
+			"difficulty": 52
+		},
+		"l_fr_medias_technologie_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Handy"
+			],
+			"fr": [
+				"le téléphone portable"
+			],
+			"difficulty": 52
+		},
+		"l_fr_medias_technologie_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die E-Mail"
+			],
+			"fr": [
+				"l'e-mail"
+			],
+			"difficulty": 52
+		},
+		"l_fr_medias_technologie_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Nachricht"
+			],
+			"fr": [
+				"le message"
+			],
+			"difficulty": 52
+		},
+		"l_fr_medias_technologie_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Passwort"
+			],
+			"fr": [
+				"le mot de passe"
+			],
+			"difficulty": 52
+		},
+		"l_fr_medias_technologie_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Zeitung"
+			],
+			"fr": [
+				"le journal"
+			],
+			"difficulty": 52
+		},
+		"l_fr_medias_technologie_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Nachrichten"
+			],
+			"fr": [
+				"les informations"
+			],
+			"difficulty": 52
+		},
+		"l_fr_medias_technologie_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Umwelt"
+			],
+			"fr": [
+				"l'environnement"
+			],
+			"difficulty": 52
+		},
+		"l_fr_medias_technologie_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Klimawandel"
+			],
+			"fr": [
+				"le changement climatique"
+			],
+			"difficulty": 52
+		},
+		"l_fr_medias_technologie_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Müll"
+			],
+			"fr": [
+				"les déchets"
+			],
+			"difficulty": 52
+		},
+		"l_fr_medias_technologie_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"recyceln"
+			],
+			"fr": [
+				"recycler"
+			],
+			"difficulty": 52
+		}
+	}
+}

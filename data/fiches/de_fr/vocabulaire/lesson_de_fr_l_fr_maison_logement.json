@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_maison_logement",
+	"name": {
+		"de": "Haus und Wohnen",
+		"fr": "Maison et logement"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_maison_logement",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_maison_logement_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Wohnung"
+			],
+			"fr": [
+				"l'appartement"
+			],
+			"difficulty": 42
+		},
+		"l_fr_maison_logement_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Haus"
+			],
+			"fr": [
+				"la maison"
+			],
+			"difficulty": 42
+		},
+		"l_fr_maison_logement_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Schlafzimmer"
+			],
+			"fr": [
+				"la chambre"
+			],
+			"difficulty": 42
+		},
+		"l_fr_maison_logement_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Wohnzimmer"
+			],
+			"fr": [
+				"le salon"
+			],
+			"difficulty": 42
+		},
+		"l_fr_maison_logement_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Küche"
+			],
+			"fr": [
+				"la cuisine"
+			],
+			"difficulty": 42
+		},
+		"l_fr_maison_logement_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Badezimmer"
+			],
+			"fr": [
+				"la salle de bain"
+			],
+			"difficulty": 42
+		},
+		"l_fr_maison_logement_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Garten"
+			],
+			"fr": [
+				"le jardin"
+			],
+			"difficulty": 42
+		},
+		"l_fr_maison_logement_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Balkon"
+			],
+			"fr": [
+				"le balcon"
+			],
+			"difficulty": 42
+		},
+		"l_fr_maison_logement_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Tisch"
+			],
+			"fr": [
+				"la table"
+			],
+			"difficulty": 42
+		},
+		"l_fr_maison_logement_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Stuhl"
+			],
+			"fr": [
+				"la chaise"
+			],
+			"difficulty": 42
+		},
+		"l_fr_maison_logement_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Miete"
+			],
+			"fr": [
+				"le loyer"
+			],
+			"difficulty": 42
+		},
+		"l_fr_maison_logement_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Nebenkosten"
+			],
+			"fr": [
+				"les charges"
+			],
+			"difficulty": 42
+		}
+	}
+}

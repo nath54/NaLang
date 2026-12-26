@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_ville_tourisme",
+	"src": "de",
+	"dst": "fr",
+	"title": "Stadt, Wege und Tourismus – Übungen",
+	"subtopics": [
+		{
+			"id": "lieux",
+			"title": "Orte in der Stadt",
+			"exercises": [
+				{
+					"id": "l_fr_ville_tourisme_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la ville“?",
+					"choices": [
+						"die Stadt",
+						"die Straße",
+						"der Platz"
+					],
+					"answer": 0,
+					"explanation": "la ville = die Stadt."
+				},
+				{
+					"id": "l_fr_ville_tourisme_s01_ex02",
+					"type": "cloze",
+					"prompt": "die Straße = la ___",
+					"translation": "die Straße = la rue",
+					"answer": [
+						"rue"
+					],
+					"explanation": "la rue = die Straße."
+				},
+				{
+					"id": "l_fr_ville_tourisme_s01_ex03",
+					"type": "cloze",
+					"prompt": "der Platz = la ___",
+					"translation": "der Platz = la place",
+					"answer": [
+						"place"
+					],
+					"explanation": "la place = der Platz."
+				},
+				{
+					"id": "l_fr_ville_tourisme_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Brücke",
+					"answer": [
+						"le pont"
+					],
+					"explanation": "le pont = die Brücke."
+				}
+			]
+		},
+		{
+			"id": "visites",
+			"title": "Museen und Bahnhof",
+			"exercises": [
+				{
+					"id": "l_fr_ville_tourisme_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „le musée“?",
+					"choices": [
+						"das Museum",
+						"die Kirche",
+						"der Bahnhof"
+					],
+					"answer": 0,
+					"explanation": "le musée = das Museum."
+				},
+				{
+					"id": "l_fr_ville_tourisme_s02_ex02",
+					"type": "cloze",
+					"prompt": "die Kirche = ___",
+					"translation": "die Kirche = l'église",
+					"answer": [
+						"l'église"
+					],
+					"explanation": "l'église = die Kirche."
+				},
+				{
+					"id": "l_fr_ville_tourisme_s02_ex03",
+					"type": "cloze",
+					"prompt": "der Bahnhof = la ___",
+					"translation": "der Bahnhof = la gare",
+					"answer": [
+						"gare"
+					],
+					"explanation": "la gare = der Bahnhof."
+				},
+				{
+					"id": "l_fr_ville_tourisme_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Sehenswürdigkeit",
+					"answer": [
+						"le monument"
+					],
+					"explanation": "le monument = die Sehenswürdigkeit."
+				}
+			]
+		},
+		{
+			"id": "directions",
+			"title": "Wegbeschreibung",
+			"exercises": [
+				{
+					"id": "l_fr_ville_tourisme_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „à gauche“?",
+					"choices": [
+						"links",
+						"rechts",
+						"geradeaus"
+					],
+					"answer": 0,
+					"explanation": "à gauche = links."
+				},
+				{
+					"id": "l_fr_ville_tourisme_s03_ex02",
+					"type": "cloze",
+					"prompt": "rechts = ___ droite",
+					"translation": "rechts = à droite",
+					"answer": [
+						"à"
+					],
+					"explanation": "à droite = rechts."
+				},
+				{
+					"id": "l_fr_ville_tourisme_s03_ex03",
+					"type": "cloze",
+					"prompt": "geradeaus = ___ droit",
+					"translation": "geradeaus = tout droit",
+					"answer": [
+						"tout"
+					],
+					"explanation": "tout droit = geradeaus."
+				},
+				{
+					"id": "l_fr_ville_tourisme_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Stadtplan",
+					"answer": [
+						"le plan"
+					],
+					"explanation": "le plan = der Stadtplan."
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_medias_technologie",
+	"src": "de",
+	"dst": "fr",
+	"title": "Medien, Technik und Umwelt – Übungen",
+	"subtopics": [
+		{
+			"id": "technique",
+			"title": "Computer und Handy",
+			"exercises": [
+				{
+					"id": "l_fr_medias_technologie_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „l'ordinateur“?",
+					"choices": [
+						"der Computer",
+						"das Handy",
+						"die E-Mail"
+					],
+					"answer": 0,
+					"explanation": "l'ordinateur = der Computer."
+				},
+				{
+					"id": "l_fr_medias_technologie_s01_ex02",
+					"type": "cloze",
+					"prompt": "das Handy = le ___ portable",
+					"translation": "das Handy = le téléphone portable",
+					"answer": [
+						"téléphone"
+					],
+					"explanation": "le téléphone portable = das Handy."
+				},
+				{
+					"id": "l_fr_medias_technologie_s01_ex03",
+					"type": "cloze",
+					"prompt": "die E-Mail = ___",
+					"translation": "die E-Mail = l'e-mail",
+					"answer": [
+						"l'e-mail"
+					],
+					"explanation": "l'e-mail = die E-Mail."
+				},
+				{
+					"id": "l_fr_medias_technologie_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: das Internet",
+					"answer": [
+						"Internet"
+					],
+					"explanation": "Internet = das Internet."
+				}
+			]
+		},
+		{
+			"id": "medias",
+			"title": "Nachrichten und Passwort",
+			"exercises": [
+				{
+					"id": "l_fr_medias_technologie_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „le message“?",
+					"choices": [
+						"die Nachricht",
+						"das Passwort",
+						"die Zeitung"
+					],
+					"answer": 0,
+					"explanation": "le message = die Nachricht."
+				},
+				{
+					"id": "l_fr_medias_technologie_s02_ex02",
+					"type": "cloze",
+					"prompt": "das Passwort = le mot de ___",
+					"translation": "das Passwort = le mot de passe",
+					"answer": [
+						"passe"
+					],
+					"explanation": "le mot de passe = das Passwort."
+				},
+				{
+					"id": "l_fr_medias_technologie_s02_ex03",
+					"type": "cloze",
+					"prompt": "die Zeitung = le ___",
+					"translation": "die Zeitung = le journal",
+					"answer": [
+						"journal"
+					],
+					"explanation": "le journal = die Zeitung."
+				},
+				{
+					"id": "l_fr_medias_technologie_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Nachrichten",
+					"answer": [
+						"les informations"
+					],
+					"explanation": "les informations = die Nachrichten."
+				}
+			]
+		},
+		{
+			"id": "environnement",
+			"title": "Umwelt und Klima",
+			"exercises": [
+				{
+					"id": "l_fr_medias_technologie_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „l'environnement“?",
+					"choices": [
+						"die Umwelt",
+						"der Klimawandel",
+						"der Müll"
+					],
+					"answer": 0,
+					"explanation": "l'environnement = die Umwelt."
+				},
+				{
+					"id": "l_fr_medias_technologie_s03_ex02",
+					"type": "cloze",
+					"prompt": "der Klimawandel = le changement ___",
+					"translation": "der Klimawandel = le changement climatique",
+					"answer": [
+						"climatique"
+					],
+					"explanation": "le changement climatique = der Klimawandel."
+				},
+				{
+					"id": "l_fr_medias_technologie_s03_ex03",
+					"type": "cloze",
+					"prompt": "der Müll = les ___",
+					"translation": "der Müll = les déchets",
+					"answer": [
+						"déchets"
+					],
+					"explanation": "les déchets = der Müll."
+				},
+				{
+					"id": "l_fr_medias_technologie_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: recyceln",
+					"answer": [
+						"recycler"
+					],
+					"explanation": "recycler = recyceln."
+				}
+			]
+		}
+	]
+}

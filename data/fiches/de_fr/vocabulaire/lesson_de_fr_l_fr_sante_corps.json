@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_sante_corps",
+	"name": {
+		"de": "Gesundheit und Körper",
+		"fr": "Santé et corps"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_sante_corps",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_sante_corps_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Kopf"
+			],
+			"fr": [
+				"la tête"
+			],
+			"difficulty": 44
+		},
+		"l_fr_sante_corps_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Hals"
+			],
+			"fr": [
+				"la gorge"
+			],
+			"difficulty": 44
+		},
+		"l_fr_sante_corps_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Bauch"
+			],
+			"fr": [
+				"le ventre"
+			],
+			"difficulty": 44
+		},
+		"l_fr_sante_corps_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Arm"
+			],
+			"fr": [
+				"le bras"
+			],
+			"difficulty": 44
+		},
+		"l_fr_sante_corps_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Bein"
+			],
+			"fr": [
+				"la jambe"
+			],
+			"difficulty": 44
+		},
+		"l_fr_sante_corps_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Hand"
+			],
+			"fr": [
+				"la main"
+			],
+			"difficulty": 44
+		},
+		"l_fr_sante_corps_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Fieber"
+			],
+			"fr": [
+				"la fièvre"
+			],
+			"difficulty": 44
+		},
+		"l_fr_sante_corps_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Erkältung"
+			],
+			"fr": [
+				"le rhume"
+			],
+			"difficulty": 44
+		},
+		"l_fr_sante_corps_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Schmerz"
+			],
+			"fr": [
+				"la douleur"
+			],
+			"difficulty": 44
+		},
+		"l_fr_sante_corps_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Apotheke"
+			],
+			"fr": [
+				"la pharmacie"
+			],
+			"difficulty": 44
+		},
+		"l_fr_sante_corps_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Arzt"
+			],
+			"fr": [
+				"le médecin"
+			],
+			"difficulty": 44
+		},
+		"l_fr_sante_corps_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Medikament"
+			],
+			"fr": [
+				"le médicament"
+			],
+			"difficulty": 44
+		}
+	}
+}

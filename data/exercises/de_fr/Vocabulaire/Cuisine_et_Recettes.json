@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_cuisine_et_recettes",
+	"src": "de",
+	"dst": "fr",
+	"title": "Küche und Rezepte – Übungen",
+	"subtopics": [
+		{
+			"id": "recettes",
+			"title": "Rezept und Zutaten",
+			"exercises": [
+				{
+					"id": "l_fr_cuisine_et_recettes_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la recette“?",
+					"choices": [
+						"das Rezept",
+						"die Zutat",
+						"das Gericht"
+					],
+					"answer": 0,
+					"explanation": "la recette = das Rezept."
+				},
+				{
+					"id": "l_fr_cuisine_et_recettes_s01_ex02",
+					"type": "cloze",
+					"prompt": "die Zutat = ___",
+					"translation": "die Zutat = l'ingrédient",
+					"answer": [
+						"l'ingrédient"
+					],
+					"explanation": "l'ingrédient = die Zutat."
+				},
+				{
+					"id": "l_fr_cuisine_et_recettes_s01_ex03",
+					"type": "cloze",
+					"prompt": "das Gemüse = les ___",
+					"translation": "das Gemüse = les légumes",
+					"answer": [
+						"légumes"
+					],
+					"explanation": "les légumes = das Gemüse."
+				},
+				{
+					"id": "l_fr_cuisine_et_recettes_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: das Obst",
+					"answer": [
+						"les fruits"
+					],
+					"explanation": "les fruits = das Obst."
+				}
+			]
+		},
+		{
+			"id": "aliments",
+			"title": "Lebensmittel",
+			"exercises": [
+				{
+					"id": "l_fr_cuisine_et_recettes_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „le poisson“?",
+					"choices": [
+						"der Fisch",
+						"das Fleisch",
+						"das Salz"
+					],
+					"answer": 0,
+					"explanation": "le poisson = der Fisch."
+				},
+				{
+					"id": "l_fr_cuisine_et_recettes_s02_ex02",
+					"type": "cloze",
+					"prompt": "das Fleisch = la ___",
+					"translation": "das Fleisch = la viande",
+					"answer": [
+						"viande"
+					],
+					"explanation": "la viande = das Fleisch."
+				},
+				{
+					"id": "l_fr_cuisine_et_recettes_s02_ex03",
+					"type": "cloze",
+					"prompt": "das Salz = le ___",
+					"translation": "das Salz = le sel",
+					"answer": [
+						"sel"
+					],
+					"explanation": "le sel = das Salz."
+				},
+				{
+					"id": "l_fr_cuisine_et_recettes_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Zucker",
+					"answer": [
+						"le sucre"
+					],
+					"explanation": "le sucre = der Zucker."
+				}
+			]
+		},
+		{
+			"id": "cuisson",
+			"title": "Kochverben",
+			"exercises": [
+				{
+					"id": "l_fr_cuisine_et_recettes_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „couper“?",
+					"choices": [
+						"schneiden",
+						"hinzufügen",
+						"kochen"
+					],
+					"answer": 0,
+					"explanation": "couper = schneiden."
+				},
+				{
+					"id": "l_fr_cuisine_et_recettes_s03_ex02",
+					"type": "cloze",
+					"prompt": "hinzufügen = ___",
+					"translation": "hinzufügen = ajouter",
+					"answer": [
+						"ajouter"
+					],
+					"explanation": "ajouter = hinzufügen."
+				},
+				{
+					"id": "l_fr_cuisine_et_recettes_s03_ex03",
+					"type": "cloze",
+					"prompt": "kochen = ___",
+					"translation": "kochen = cuisiner",
+					"answer": [
+						"cuisiner"
+					],
+					"explanation": "cuisiner = kochen."
+				},
+				{
+					"id": "l_fr_cuisine_et_recettes_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: das Öl",
+					"answer": [
+						"l'huile"
+					],
+					"explanation": "l'huile = das Öl."
+				}
+			]
+		}
+	]
+}

@@ -584,6 +584,79 @@
 					"difficulty": 84
 				}
 			]
+		},
+		{
+			"id": "u8_vie_quotidienne_elargie",
+			"title": "Alltag – erweiterter Wortschatz",
+			"description": "Wohnen, Gesundheit, Arbeit und Studium, Küche, Stadt und Tourismus sowie Medien, Technik und Umwelt.",
+			"lessons": [
+				{
+					"id": "l_fr_maison_logement",
+					"title": "Haus und Wohnen",
+					"course": "Vocabulaire/Maison_et_Logement.txt",
+					"exercises": "Vocabulaire/Maison_et_Logement.json",
+					"prerequisites": [
+						"l_fr_loisirs"
+					],
+					"sheet": "lesson_de_fr_l_fr_maison_logement.json",
+					"difficulty": 42
+				},
+				{
+					"id": "l_fr_sante_corps",
+					"title": "Gesundheit und Körper",
+					"course": "Vocabulaire/Sante_et_Corps.txt",
+					"exercises": "Vocabulaire/Sante_et_Corps.json",
+					"prerequisites": [
+						"l_fr_maison_logement"
+					],
+					"sheet": "lesson_de_fr_l_fr_sante_corps.json",
+					"difficulty": 44
+				},
+				{
+					"id": "l_fr_travail_etudes",
+					"title": "Arbeit und Studium",
+					"course": "Vocabulaire/Travail_et_Etudes.txt",
+					"exercises": "Vocabulaire/Travail_et_Etudes.json",
+					"prerequisites": [
+						"l_fr_sante_corps"
+					],
+					"sheet": "lesson_de_fr_l_fr_travail_etudes.json",
+					"difficulty": 46
+				},
+				{
+					"id": "l_fr_cuisine_et_recettes",
+					"title": "Küche und Rezepte",
+					"course": "Vocabulaire/Cuisine_et_Recettes.txt",
+					"exercises": "Vocabulaire/Cuisine_et_Recettes.json",
+					"prerequisites": [
+						"l_fr_travail_etudes"
+					],
+					"sheet": "lesson_de_fr_l_fr_cuisine_et_recettes.json",
+					"difficulty": 48
+				},
+				{
+					"id": "l_fr_ville_tourisme",
+					"title": "Stadt, Wege und Tourismus",
+					"course": "Vocabulaire/Ville_et_Tourisme.txt",
+					"exercises": "Vocabulaire/Ville_et_Tourisme.json",
+					"prerequisites": [
+						"l_fr_cuisine_et_recettes"
+					],
+					"sheet": "lesson_de_fr_l_fr_ville_tourisme.json",
+					"difficulty": 50
+				},
+				{
+					"id": "l_fr_medias_technologie",
+					"title": "Medien, Technik und Umwelt",
+					"course": "Vocabulaire/Medias_Technologie_Environnement.txt",
+					"exercises": "Vocabulaire/Medias_Technologie_Environnement.json",
+					"prerequisites": [
+						"l_fr_ville_tourisme"
+					],
+					"sheet": "lesson_de_fr_l_fr_medias_technologie.json",
+					"difficulty": 52
+				}
+			]
 		}
 	]
 }

@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_ville_tourisme",
+	"name": {
+		"de": "Stadt, Wege und Tourismus",
+		"fr": "Ville, itinéraires et tourisme"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_ville_tourisme",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_ville_tourisme_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Stadt"
+			],
+			"fr": [
+				"la ville"
+			],
+			"difficulty": 50
+		},
+		"l_fr_ville_tourisme_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Straße"
+			],
+			"fr": [
+				"la rue"
+			],
+			"difficulty": 50
+		},
+		"l_fr_ville_tourisme_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Platz"
+			],
+			"fr": [
+				"la place"
+			],
+			"difficulty": 50
+		},
+		"l_fr_ville_tourisme_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Brücke"
+			],
+			"fr": [
+				"le pont"
+			],
+			"difficulty": 50
+		},
+		"l_fr_ville_tourisme_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Museum"
+			],
+			"fr": [
+				"le musée"
+			],
+			"difficulty": 50
+		},
+		"l_fr_ville_tourisme_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Kirche"
+			],
+			"fr": [
+				"l'église"
+			],
+			"difficulty": 50
+		},
+		"l_fr_ville_tourisme_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Bahnhof"
+			],
+			"fr": [
+				"la gare"
+			],
+			"difficulty": 50
+		},
+		"l_fr_ville_tourisme_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Sehenswürdigkeit"
+			],
+			"fr": [
+				"le monument"
+			],
+			"difficulty": 50
+		},
+		"l_fr_ville_tourisme_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Karte (Stadtplan)"
+			],
+			"fr": [
+				"le plan"
+			],
+			"difficulty": 50
+		},
+		"l_fr_ville_tourisme_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"links"
+			],
+			"fr": [
+				"à gauche"
+			],
+			"difficulty": 50
+		},
+		"l_fr_ville_tourisme_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"rechts"
+			],
+			"fr": [
+				"à droite"
+			],
+			"difficulty": 50
+		},
+		"l_fr_ville_tourisme_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"geradeaus"
+			],
+			"fr": [
+				"tout droit"
+			],
+			"difficulty": 50
+		}
+	}
+}

@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_sante_corps",
+	"src": "de",
+	"dst": "fr",
+	"title": "Gesundheit und Körper – Übungen",
+	"subtopics": [
+		{
+			"id": "corps",
+			"title": "Körperteile",
+			"exercises": [
+				{
+					"id": "l_fr_sante_corps_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la tête“?",
+					"choices": [
+						"der Kopf",
+						"der Hals",
+						"der Bauch"
+					],
+					"answer": 0,
+					"explanation": "la tête = der Kopf."
+				},
+				{
+					"id": "l_fr_sante_corps_s01_ex02",
+					"type": "cloze",
+					"prompt": "der Hals = la ___",
+					"translation": "der Hals = la gorge",
+					"answer": [
+						"gorge"
+					],
+					"explanation": "la gorge = der Hals."
+				},
+				{
+					"id": "l_fr_sante_corps_s01_ex03",
+					"type": "cloze",
+					"prompt": "der Arm = le ___",
+					"translation": "der Arm = le bras",
+					"answer": [
+						"bras"
+					],
+					"explanation": "le bras = der Arm."
+				},
+				{
+					"id": "l_fr_sante_corps_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Hand",
+					"answer": [
+						"la main"
+					],
+					"explanation": "la main = die Hand."
+				}
+			]
+		},
+		{
+			"id": "symptomes",
+			"title": "Symptome",
+			"exercises": [
+				{
+					"id": "l_fr_sante_corps_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la fièvre“?",
+					"choices": [
+						"das Fieber",
+						"die Erkältung",
+						"der Schmerz"
+					],
+					"answer": 0,
+					"explanation": "la fièvre = das Fieber."
+				},
+				{
+					"id": "l_fr_sante_corps_s02_ex02",
+					"type": "cloze",
+					"prompt": "die Erkältung = le ___",
+					"translation": "die Erkältung = le rhume",
+					"answer": [
+						"rhume"
+					],
+					"explanation": "le rhume = die Erkältung."
+				},
+				{
+					"id": "l_fr_sante_corps_s02_ex03",
+					"type": "cloze",
+					"prompt": "der Schmerz = la ___",
+					"translation": "der Schmerz = la douleur",
+					"answer": [
+						"douleur"
+					],
+					"explanation": "la douleur = der Schmerz."
+				},
+				{
+					"id": "l_fr_sante_corps_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Bauch",
+					"answer": [
+						"le ventre"
+					],
+					"explanation": "le ventre = der Bauch."
+				}
+			]
+		},
+		{
+			"id": "soins",
+			"title": "Arzt und Apotheke",
+			"exercises": [
+				{
+					"id": "l_fr_sante_corps_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „le médecin“?",
+					"choices": [
+						"der Arzt",
+						"die Apotheke",
+						"das Medikament"
+					],
+					"answer": 0,
+					"explanation": "le médecin = der Arzt."
+				},
+				{
+					"id": "l_fr_sante_corps_s03_ex02",
+					"type": "cloze",
+					"prompt": "die Apotheke = la ___",
+					"translation": "die Apotheke = la pharmacie",
+					"answer": [
+						"pharmacie"
+					],
+					"explanation": "la pharmacie = die Apotheke."
+				},
+				{
+					"id": "l_fr_sante_corps_s03_ex03",
+					"type": "cloze",
+					"prompt": "das Medikament = le ___",
+					"translation": "das Medikament = le médicament",
+					"answer": [
+						"médicament"
+					],
+					"explanation": "le médicament = das Medikament."
+				},
+				{
+					"id": "l_fr_sante_corps_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: das Bein",
+					"answer": [
+						"la jambe"
+					],
+					"explanation": "la jambe = das Bein."
+				}
+			]
+		}
+	]
+}

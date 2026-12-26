@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_maison_logement",
+	"src": "de",
+	"dst": "fr",
+	"title": "Haus und Wohnen – Übungen",
+	"subtopics": [
+		{
+			"id": "logement",
+			"title": "Wohnung und Haus",
+			"exercises": [
+				{
+					"id": "l_fr_maison_logement_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie heißt „die Wohnung“ auf Französisch?",
+					"choices": [
+						"l'appartement",
+						"la maison",
+						"le jardin"
+					],
+					"answer": 0,
+					"explanation": "l'appartement = die Wohnung."
+				},
+				{
+					"id": "l_fr_maison_logement_s01_ex02",
+					"type": "cloze",
+					"prompt": "das Haus = la ___",
+					"translation": "das Haus = la maison",
+					"answer": [
+						"maison"
+					],
+					"explanation": "la maison = das Haus."
+				},
+				{
+					"id": "l_fr_maison_logement_s01_ex03",
+					"type": "cloze",
+					"prompt": "die Küche = la ___",
+					"translation": "die Küche = la cuisine",
+					"answer": [
+						"cuisine"
+					],
+					"explanation": "la cuisine = die Küche."
+				},
+				{
+					"id": "l_fr_maison_logement_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: das Badezimmer",
+					"answer": [
+						"la salle de bain"
+					],
+					"explanation": "la salle de bain = das Badezimmer."
+				}
+			]
+		},
+		{
+			"id": "pieces",
+			"title": "Zimmer und Außenbereich",
+			"exercises": [
+				{
+					"id": "l_fr_maison_logement_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la chambre“?",
+					"choices": [
+						"das Schlafzimmer",
+						"das Wohnzimmer",
+						"die Küche"
+					],
+					"answer": 0,
+					"explanation": "la chambre = das Schlafzimmer."
+				},
+				{
+					"id": "l_fr_maison_logement_s02_ex02",
+					"type": "cloze",
+					"prompt": "das Wohnzimmer = le ___",
+					"translation": "das Wohnzimmer = le salon",
+					"answer": [
+						"salon"
+					],
+					"explanation": "le salon = das Wohnzimmer."
+				},
+				{
+					"id": "l_fr_maison_logement_s02_ex03",
+					"type": "cloze",
+					"prompt": "der Garten = le ___",
+					"translation": "der Garten = le jardin",
+					"answer": [
+						"jardin"
+					],
+					"explanation": "le jardin = der Garten."
+				},
+				{
+					"id": "l_fr_maison_logement_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Balkon",
+					"answer": [
+						"le balcon"
+					],
+					"explanation": "le balcon = der Balkon."
+				}
+			]
+		},
+		{
+			"id": "mobilier",
+			"title": "Möbel und Miete",
+			"exercises": [
+				{
+					"id": "l_fr_maison_logement_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la table“?",
+					"choices": [
+						"der Tisch",
+						"der Stuhl",
+						"das Bett"
+					],
+					"answer": 0,
+					"explanation": "la table = der Tisch."
+				},
+				{
+					"id": "l_fr_maison_logement_s03_ex02",
+					"type": "cloze",
+					"prompt": "der Stuhl = la ___",
+					"translation": "der Stuhl = la chaise",
+					"answer": [
+						"chaise"
+					],
+					"explanation": "la chaise = der Stuhl."
+				},
+				{
+					"id": "l_fr_maison_logement_s03_ex03",
+					"type": "cloze",
+					"prompt": "die Miete = le ___",
+					"translation": "die Miete = le loyer",
+					"answer": [
+						"loyer"
+					],
+					"explanation": "le loyer = die Miete."
+				},
+				{
+					"id": "l_fr_maison_logement_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Nebenkosten",
+					"answer": [
+						"les charges"
+					],
+					"explanation": "les charges = die Nebenkosten."
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_cuisine_et_recettes",
+	"name": {
+		"de": "Küche und Rezepte",
+		"fr": "Cuisine et recettes"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_cuisine_et_recettes",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_cuisine_et_recettes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Rezept"
+			],
+			"fr": [
+				"la recette"
+			],
+			"difficulty": 48
+		},
+		"l_fr_cuisine_et_recettes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Zutat"
+			],
+			"fr": [
+				"l'ingrédient"
+			],
+			"difficulty": 48
+		},
+		"l_fr_cuisine_et_recettes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Gemüse"
+			],
+			"fr": [
+				"les légumes"
+			],
+			"difficulty": 48
+		},
+		"l_fr_cuisine_et_recettes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Obst"
+			],
+			"fr": [
+				"les fruits"
+			],
+			"difficulty": 48
+		},
+		"l_fr_cuisine_et_recettes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Fleisch"
+			],
+			"fr": [
+				"la viande"
+			],
+			"difficulty": 48
+		},
+		"l_fr_cuisine_et_recettes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Fisch"
+			],
+			"fr": [
+				"le poisson"
+			],
+			"difficulty": 48
+		},
+		"l_fr_cuisine_et_recettes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Salz"
+			],
+			"fr": [
+				"le sel"
+			],
+			"difficulty": 48
+		},
+		"l_fr_cuisine_et_recettes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Zucker"
+			],
+			"fr": [
+				"le sucre"
+			],
+			"difficulty": 48
+		},
+		"l_fr_cuisine_et_recettes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Öl"
+			],
+			"fr": [
+				"l'huile"
+			],
+			"difficulty": 48
+		},
+		"l_fr_cuisine_et_recettes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"schneiden"
+			],
+			"fr": [
+				"couper"
+			],
+			"difficulty": 48
+		},
+		"l_fr_cuisine_et_recettes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"hinzufügen"
+			],
+			"fr": [
+				"ajouter"
+			],
+			"difficulty": 48
+		},
+		"l_fr_cuisine_et_recettes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"kochen"
+			],
+			"fr": [
+				"cuisiner"
+			],
+			"difficulty": 48
+		}
+	}
+}

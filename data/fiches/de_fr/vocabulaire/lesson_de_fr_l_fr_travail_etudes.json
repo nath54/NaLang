@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_travail_etudes",
+	"name": {
+		"de": "Arbeit und Studium",
+		"fr": "Travail et études"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_travail_etudes",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_travail_etudes_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Arbeit"
+			],
+			"fr": [
+				"le travail"
+			],
+			"difficulty": 46
+		},
+		"l_fr_travail_etudes_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Beruf"
+			],
+			"fr": [
+				"le métier"
+			],
+			"difficulty": 46
+		},
+		"l_fr_travail_etudes_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Büro"
+			],
+			"fr": [
+				"le bureau"
+			],
+			"difficulty": 46
+		},
+		"l_fr_travail_etudes_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Besprechung"
+			],
+			"fr": [
+				"la réunion"
+			],
+			"difficulty": 46
+		},
+		"l_fr_travail_etudes_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Chef"
+			],
+			"fr": [
+				"le chef"
+			],
+			"difficulty": 46
+		},
+		"l_fr_travail_etudes_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Kollegin"
+			],
+			"fr": [
+				"la collègue"
+			],
+			"difficulty": 46
+		},
+		"l_fr_travail_etudes_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Gehalt"
+			],
+			"fr": [
+				"le salaire"
+			],
+			"difficulty": 46
+		},
+		"l_fr_travail_etudes_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Bewerbung"
+			],
+			"fr": [
+				"la candidature"
+			],
+			"difficulty": 46
+		},
+		"l_fr_travail_etudes_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Universität"
+			],
+			"fr": [
+				"l'université"
+			],
+			"difficulty": 46
+		},
+		"l_fr_travail_etudes_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Studium"
+			],
+			"fr": [
+				"les études"
+			],
+			"difficulty": 46
+		},
+		"l_fr_travail_etudes_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Prüfung"
+			],
+			"fr": [
+				"l'examen"
+			],
+			"difficulty": 46
+		},
+		"l_fr_travail_etudes_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Hausaufgaben"
+			],
+			"fr": [
+				"les devoirs"
+			],
+			"difficulty": 46
+		}
+	}
+}
