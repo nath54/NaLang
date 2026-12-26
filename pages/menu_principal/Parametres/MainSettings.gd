@@ -1,10 +1,13 @@
 extends Control
 
 const PRIVACY_URL: String = "https://nath54.github.io/NaLang/privacy.html";
+const DEV_TAP_COUNT: int = 5;
+const DEV_TAP_WINDOW_MS: int = 3000;
 
 var _pending_import_path: String = "";
 var _ui_locale_item_keys: Array[String] = [];
 var _theme_item_keys: Array[String] = [];
+var _version_tap_times: Array[int] = [];
 
 
 func _ready() -> void:
@@ -20,6 +23,7 @@ func _ready() -> void:
 	%ConfirmImport.confirmed.connect(_on_confirm_import_confirmed);
 	%ExportDialog.file_selected.connect(_on_export_file_selected);
 	%ImportDialog.file_selected.connect(_on_import_file_selected);
+	_refresh_dev_visibility();
 	_update_status("");
 
 
@@ -55,8 +59,10 @@ func _refresh_texts() -> void:
 	%Bt_Import.text = tr("Import data");
 	%Bt_Reset.text = tr("Reset data");
 	%Bt_ForgetLevel.text = tr("Forget difficulty level");
+	%Bt_DevSettings.text = tr("Developer settings");
 	%Bt_Privacy.text = tr("Privacy policy");
 	%Bt_Licenses.text = tr("Licenses");
+	%VersionLabel.text = tr("Version %s") % _app_version();
 	#
 	%ConfirmReset.title = tr("Reset data");
 	%ConfirmReset.dialog_text = tr("Reset all user data? This cannot be undone.");
@@ -142,6 +148,45 @@ func _on_confirm_forget_level_confirmed() -> void:
 		_update_status(tr("Difficulty level forgotten for the current language pair."));
 	else:
 		_update_status(tr("No difficulty level to forget for the current language pair."));
+
+
+func _app_version() -> String:
+	var version: String = str(
+		ProjectSettings.get_setting("application/config/version", "?")
+	);
+	return version if not version.is_empty() else "?";
+
+
+func _refresh_dev_visibility() -> void:
+	%Bt_DevSettings.visible = Global.dev_mode;
+
+
+func _on_version_pressed() -> void:
+	var now: int = Time.get_ticks_msec();
+	var cutoff: int = now - DEV_TAP_WINDOW_MS;
+	while (
+		not _version_tap_times.is_empty()
+		and _version_tap_times[0] < cutoff
+	):
+		_version_tap_times.pop_front();
+	_version_tap_times.append(now);
+	if _version_tap_times.size() < DEV_TAP_COUNT:
+		return;
+	_version_tap_times.clear();
+	if Global.dev_mode:
+		return;
+	Global.dev_mode = true;
+	SettingsLib.save_settings();
+	_refresh_dev_visibility();
+	_update_status(tr("Developer mode enabled."));
+
+
+func _on_bt_dev_settings_pressed() -> void:
+	if not Global.dev_mode:
+		return;
+	get_tree().change_scene_to_file(
+		"res://pages/menu_principal/Parametres/DeveloperSettings.tscn"
+	);
 
 
 func _on_bt_privacy_pressed() -> void:

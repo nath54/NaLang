@@ -192,6 +192,14 @@ layout_mode = 2
 size_flags_horizontal = 4
 text = "Forget difficulty level"
 
+[node name="Bt_DevSettings" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm" unique_id=2100000801]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(350, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Developer settings"
+
 [node name="Bt_Privacy" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm" unique_id=415286372]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(350, 40)
@@ -253,6 +261,14 @@ text = "Save"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="VersionLabel" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer" unique_id=2100000802]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.45, 0.45, 0.45, 1)
+flat = true
+text = "Version 0.0.0"
+
 [node name="ConfirmReset" type="ConfirmationDialog" parent="." unique_id=644355402]
 unique_name_in_owner = true
 title = "Réinitialiser les données"
@@ -304,3 +320,5 @@ filters = PackedStringArray("*.zip ; Fichier ZIP")
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/Bt_Privacy" to="." method="_on_bt_privacy_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/Bt_Licenses" to="." method="_on_bt_licenses_pressed"]
 [connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/CenterContainer/Bt_Save" to="." method="_on_bt_save_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/SettingsForm/Bt_DevSettings" to="." method="_on_bt_dev_settings_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/VersionLabel" to="." method="_on_version_pressed"]

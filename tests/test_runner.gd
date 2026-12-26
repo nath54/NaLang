@@ -21,6 +21,9 @@ const PREPARE_QUIZ_SCENE: PackedScene = preload(
 	"res://pages/menu_principal/Quiz/PrepareQuiz.tscn"
 )
 const SETTINGS_SCENE: PackedScene = preload("res://pages/menu_principal/Parametres/MainSettings.tscn")
+const DEV_SETTINGS_SCENE: PackedScene = preload(
+	"res://pages/menu_principal/Parametres/DeveloperSettings.tscn"
+)
 const MAIN_MENU_SCENE: PackedScene = preload("res://pages/menu_principal/MainMenu.tscn")
 const EXERCISE_SESSION_SCENE: PackedScene = preload("res://pages/menu_principal/Exercices/ExerciceSession.tscn")
 const COURSE_SCENE: PackedScene = preload("res://pages/menu_principal/NotionsImportantes/Cours.tscn")
@@ -97,6 +100,7 @@ func _ready() -> void:
 	_run("font fallbacks", _test_font_fallbacks)
 	_run("backup export/import", _test_backup_lib)
 	_run("settings page", _test_settings_page)
+	_run("settings: developer mode and page", _test_developer_settings)
 	_run("license page", _test_license_page)
 	_run("static translations", _test_static_translations)
 	_run("stats: history and states", _test_stats_history_and_states)
@@ -2180,6 +2184,156 @@ func _test_license_page() -> void:
 	_check(text.text.contains("CC BY 4.0"), "license page shows Leipzig license")
 	remove_child(node)
 	node.free()
+
+
+func _test_developer_settings() -> void:
+	var old_dev_mode: bool = Global.dev_mode;
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	var settings_exists: bool = FileAccess.file_exists(SettingsLib.SETTINGS_PATH);
+	var settings_text: String = (
+		FileAccess.get_file_as_string(SettingsLib.SETTINGS_PATH)
+		if settings_exists else ""
+	);
+	var profile_exists: bool = FileAccess.file_exists(AssessmentLibScript.PROFILE_PATH);
+	var profile_text: String = (
+		FileAccess.get_file_as_string(AssessmentLibScript.PROFILE_PATH)
+		if profile_exists else ""
+	);
+	# Version label and 5 taps in 3 seconds unlock developer settings.
+	Global.dev_mode = false;
+	SettingsLib.save_settings();
+	var settings_page: Control = SETTINGS_SCENE.instantiate();
+	add_child(settings_page);
+	var version_button: Button = settings_page.get_node("%VersionLabel") as Button;
+	_check(version_button is Button, "settings page has clickable version label");
+	_eq(
+		version_button.text,
+		TranslationServer.translate("Version %s") % str(
+			ProjectSettings.get_setting("application/config/version", "?")
+		),
+		"settings page displays app version"
+	);
+	_check(
+		not (settings_page.get_node("%Bt_DevSettings") as Button).visible,
+		"developer settings hidden without developer mode"
+	);
+	for _i in range(4):
+		settings_page.call("_on_version_pressed");
+	_check(not Global.dev_mode, "four version taps do not enable developer mode");
+	settings_page.call("_on_version_pressed");
+	_check(Global.dev_mode, "five version taps enable developer mode");
+	_check(
+		(settings_page.get_node("%Bt_DevSettings") as Button).visible,
+		"developer settings button appears in developer mode"
+	);
+	_eq(
+		(settings_page.get_node("%StatusLabel") as Label).text,
+		TranslationServer.translate("Developer mode enabled."),
+		"developer mode activation status displayed"
+	);
+	remove_child(settings_page);
+	settings_page.free();
+	SettingsLib.load_settings();
+	_check(Global.dev_mode, "developer mode is persisted in settings");
+	# Developer page applies a level, forces words below it and unlocks lessons.
+	var sheet_id: String = "__test_dev_level";
+	var path: String = _tmp_sheet_with_langs(sheet_id, ["__da", "__db"], {
+		"e1": {"importance": {"default": 0.5}, "__da": ["un"], "__db": ["one"], "difficulty": 10},
+		"e2": {"importance": {"default": 0.5}, "__da": ["deux"], "__db": ["two"], "difficulty": 25},
+		"e3": {"importance": {"default": 0.5}, "__da": ["trois"], "__db": ["three"], "difficulty": 40},
+	})
+	Tracking.delete_sheet(sheet_id);
+	Tracking.record_answer(sheet_id, "e1", "__da", "__db", "input", 0.0, 100);
+	_eq(
+		Tracking.get_score(sheet_id, "e1", "__da", "__db"),
+		0.0,
+		"developer test starts with a low existing score"
+	);
+	Global.current_lang_src = "__da";
+	Global.current_lang_dst = "__db";
+	var dev_page: Control = DEV_SETTINGS_SCENE.instantiate();
+	add_child(dev_page);
+	_eq(
+		(dev_page.get_node("%Titre") as Label).text,
+		TranslationServer.translate("Developer settings"),
+		"developer page title"
+	);
+	_eq(
+		(dev_page.get_node("%Bt_Retour") as Button).text,
+		TranslationServer.translate("Back"),
+		"developer page back button"
+	);
+	var score_input: LineEdit = dev_page.get_node("%ScoreInput") as LineEdit;
+	score_input.text = "20";
+	dev_page.call("_on_bt_apply_score_pressed");
+	_approx(
+		AssessmentLibScript.get_user_score("__da", "__db"),
+		20.0,
+		"developer page applies user difficulty score"
+	);
+	_approx(
+		Tracking.get_score(sheet_id, "e1", "__da", "__db"),
+		1.0,
+		"developer page forces words below level to mastery"
+	);
+	_eq(
+		Tracking.get_tries(sheet_id, "e1", "__da", "__db"),
+		1,
+		"forced word still has one try"
+	);
+	_eq(
+		Tracking.get_tries(sheet_id, "e2", "__da", "__db"),
+		0,
+		"word above developer level is untouched"
+	);
+	_eq(
+		(dev_page.get_node("%CurrentScoreValue") as Label).text,
+		AssessmentLibScript.format_score(20.0),
+		"developer page refreshes current score"
+	);
+	_check(
+		(dev_page.get_node("%StatusLabel") as Label).text.contains("20"),
+		"developer page displays apply status"
+	);
+	score_input.text = "not-a-number";
+	dev_page.call("_on_bt_apply_score_pressed");
+	_eq(
+		(dev_page.get_node("%StatusLabel") as Label).text,
+		TranslationServer.translate("Enter a valid difficulty score between 0 and 100."),
+		"developer page rejects invalid score"
+	);
+	_approx(
+		AssessmentLibScript.get_user_score("__da", "__db"),
+		20.0,
+		"invalid developer input keeps score"
+	);
+	remove_child(dev_page);
+	dev_page.free();
+	Tracking.delete_sheet(sheet_id);
+	_remove_sheet(path);
+	Global.dev_mode = old_dev_mode;
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
+	AssessmentLibScript._ensure_dir();
+	if profile_exists:
+		var pf: FileAccess = FileAccess.open(
+			AssessmentLibScript.PROFILE_PATH,
+			FileAccess.WRITE
+		);
+		pf.store_string(profile_text);
+		pf.close();
+	elif FileAccess.file_exists(AssessmentLibScript.PROFILE_PATH):
+		DirAccess.remove_absolute(AssessmentLibScript.PROFILE_PATH);
+	if settings_exists:
+		var sf: FileAccess = FileAccess.open(
+			SettingsLib.SETTINGS_PATH,
+			FileAccess.WRITE
+		);
+		sf.store_string(settings_text);
+		sf.close();
+	elif FileAccess.file_exists(SettingsLib.SETTINGS_PATH):
+		DirAccess.remove_absolute(SettingsLib.SETTINGS_PATH);
 
 
 func _test_static_translations() -> void:

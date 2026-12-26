@@ -96,6 +96,9 @@ var ui_locale: String = "fr";
 # Thème de l'interface ("light" / "dark")
 var ui_theme: String = "light";
 
+# Mode développeur (débloqué en touchant la version 5 fois en 3 secondes)
+var dev_mode: bool = false;
+
 
 
 #

@@ -58,6 +58,10 @@ static func load_settings() -> void:
 	var theme_name: String = str(parsed.get("ui_theme", Global.ui_theme));
 	if theme_name in SettingsLib.SUPPORTED_UI_THEMES:
 		Global.ui_theme = theme_name;
+	var raw_dev_mode: Variant = parsed.get("dev_mode", false);
+	Global.dev_mode = (
+		bool(raw_dev_mode) if typeof(raw_dev_mode) == TYPE_BOOL else false
+	);
 	SettingsLib.apply_ui_theme();
 	#
 	var course_view: Variant = parsed.get("course_view", {});
@@ -107,6 +111,7 @@ static func save_settings() -> void:
 		"lang_dst": Global.current_lang_dst,
 		"ui_locale": Global.ui_locale,
 		"ui_theme": Global.ui_theme,
+		"dev_mode": Global.dev_mode,
 		"quiz_sens": Global.quiz_sens,
 		"quiz_type": Global.quiz_type,
 		"quiz_tot_questions": Global.quiz_tot_questions,
@@ -225,6 +230,7 @@ static func reset_user_data_and_quit() -> void:
 	Global.current_lang_dst = SettingsLib.DEFAULT_DST_LANG;
 	Global.ui_locale = SettingsLib.DEFAULT_UI_LOCALE;
 	Global.ui_theme = SettingsLib.DEFAULT_UI_THEME;
+	Global.dev_mode = false;
 	Global.course_view = Global.DEFAULT_COURSE_VIEW.duplicate(true);
 	TranslationServer.set_locale(Global.ui_locale);
 	SettingsLib.apply_ui_theme();

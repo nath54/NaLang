@@ -1,0 +1,136 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://pages/menu_principal/Parametres/DeveloperSettings.gd" id="1_dev"]
+
+[node name="DeveloperSettings" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_dev")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer"]
+layout_mode = 2
+follow_focus = true
+
+[node name="CenterContainer" type="CenterContainer" parent="MarginContainer/ScrollContainer"]
+custom_minimum_size = Vector2(0, 300)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer"]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Bt_Retour" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(140, 40)
+layout_mode = 2
+text = "Back"
+
+[node name="Titre" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "Developer settings"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+
+[node name="Form" type="VBoxContainer" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="LabelPair" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Form"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Current language pair:"
+
+[node name="PairValue" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Form"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "fr → de"
+horizontal_alignment = 1
+
+[node name="LabelCurrentScore" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Form"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Current difficulty score:"
+
+[node name="CurrentScoreValue" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Form"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "unknown"
+horizontal_alignment = 1
+
+[node name="LabelScore" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Form"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "New difficulty score (0-100):"
+
+[node name="ScoreInput" type="LineEdit" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Form"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+placeholder_text = "e.g. 45"
+
+[node name="BtApplyScore" type="Button" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Form"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(350, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Apply difficulty score"
+
+[node name="LabelInfo" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Form"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4, 0.4, 0.4, 1)
+theme_override_font_sizes/font_size = 14
+text = "Applying a score sets it for the current pair and marks all lessons and vocabulary at or below this level as mastered."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="StatusLabel" type="Label" parent="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Form"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/HBoxContainer/Bt_Retour" to="." method="_on_bt_retour_pressed"]
+[connection signal="text_submitted" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Form/ScoreInput" to="." method="_on_score_input_text_submitted"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/CenterContainer/VBoxContainer/Form/BtApplyScore" to="." method="_on_bt_apply_score_pressed"]

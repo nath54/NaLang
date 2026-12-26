@@ -434,7 +434,8 @@ static func mark_words_mastered_for_level(
 	src: String,
 	dst: String,
 	level: int,
-	restrict_paths: Array = []
+	restrict_paths: Array = [],
+	force: bool = false
 ) -> int:
 	var count: int = 0;
 	var paths: Array = [];
@@ -472,11 +473,31 @@ static func mark_words_mastered_for_level(
 			if (src_words as Array).is_empty() or (dst_words as Array).is_empty():
 				continue;
 			var element_id: String = str(raw_id);
+			if force:
+				Tracking.force_mastered(sheet_id, element_id, src, dst, 1.0);
+				count += 1;
+				continue;
 			if Tracking.get_tries(sheet_id, element_id, src, dst) > 0:
 				continue;
 			if Tracking.mark_mastered(sheet_id, element_id, src, dst, 1.0):
 				count += 1;
 	return count;
+
+static func apply_developer_level(src: String, dst: String, score: float) -> Dictionary:
+	var clamped: float = clampf(score, 0.0, 100.0);
+	set_user_score(src, dst, clamped);
+	var level: int = clampi(int(floor(clamped)), 0, 100);
+	var lessons: int = mark_lessons_mastered_for_level(src, dst, level);
+	var words: int = mark_words_mastered_for_level(src, dst, level, [], true);
+	Tracking.flush();
+	CourseProgress.flush();
+	last_result = {};
+	return {
+		"score": clamped,
+		"level": level,
+		"lessons": lessons,
+		"words": words,
+	};
 
 static func lesson_difficulty(lesson: Dictionary, src: String, dst: String) -> int:
 	var raw_difficulty: Variant = lesson.get("difficulty", null);
