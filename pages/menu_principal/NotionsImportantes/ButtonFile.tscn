@@ -60,17 +60,20 @@ vertical_alignment = 1
 [node name="DifficultyLabel" type="Label" parent="MarginContainer/HBoxContainer/TextVBox" unique_id=278128080]
 unique_name_in_owner = true
 visible = false
+custom_minimum_size = Vector2(10, 10)
 layout_mode = 2
-theme_override_colors/font_color = Color(0.95, 0.64, 0.16, 1)
 theme_override_font_sizes/font_size = 12
-autowrap_mode = 2
+text = "sqdzzd"
+autowrap_mode = 3
 
 [node name="StatusLabel" type="Label" parent="MarginContainer/HBoxContainer/TextVBox" unique_id=1801499510]
 unique_name_in_owner = true
 visible = false
+custom_minimum_size = Vector2(10, 10)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.55, 0.55, 0.55, 1)
 theme_override_font_sizes/font_size = 12
-autowrap_mode = 2
+text = "fzeefezfez"
+autowrap_mode = 3
 
 [connection signal="pressed" from="." to="." method="_on_pressed"]

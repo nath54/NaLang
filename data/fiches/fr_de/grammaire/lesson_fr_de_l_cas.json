@@ -17,10 +17,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article défini masculin (nominatif)"
+				"article défini masculin (nominatif)",
+				"le (article défini masculin, nominatif)"
 			],
 			"de": [
-				"der"
+				"der",
+				"bestimmter Artikel Maskulinum (Nominativ)"
 			],
 			"difficulty": 25
 		},
@@ -29,10 +31,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article défini masculin (accusatif)"
+				"article défini masculin (accusatif)",
+				"le (article défini masculin, accusatif)"
 			],
 			"de": [
-				"den"
+				"den",
+				"bestimmter Artikel Maskulinum (Akkusativ)"
 			],
 			"difficulty": 25
 		},
@@ -41,10 +45,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article défini masculin (datif)"
+				"article défini masculin (datif)",
+				"au (à + le, article défini masculin, datif)"
 			],
 			"de": [
-				"dem"
+				"dem",
+				"bestimmter Artikel Maskulinum (Dativ)"
 			],
 			"difficulty": 25
 		},
@@ -53,10 +59,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article défini masculin (génitif)"
+				"article défini masculin (génitif)",
+				"du (de + le, article défini masculin, génitif)"
 			],
 			"de": [
-				"des"
+				"des",
+				"bestimmter Artikel Maskulinum (Genitiv)"
 			],
 			"difficulty": 25
 		},
@@ -65,10 +73,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article défini féminin (nominatif)"
+				"article défini féminin (nominatif)",
+				"la (article défini féminin, nominatif)"
 			],
 			"de": [
-				"die"
+				"die",
+				"bestimmter Artikel Femininum (Nominativ)"
 			],
 			"difficulty": 25
 		},
@@ -77,10 +87,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article défini féminin (accusatif)"
+				"article défini féminin (accusatif)",
+				"la (article défini féminin, accusatif)"
 			],
 			"de": [
-				"die"
+				"die",
+				"bestimmter Artikel Femininum (Akkusativ)"
 			],
 			"difficulty": 25
 		},
@@ -89,10 +101,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article défini féminin (datif)"
+				"article défini féminin (datif)",
+				"à la (article défini féminin, datif)"
 			],
 			"de": [
-				"der"
+				"der",
+				"bestimmter Artikel Femininum (Dativ)"
 			],
 			"difficulty": 25
 		},
@@ -101,10 +115,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article défini féminin (génitif)"
+				"article défini féminin (génitif)",
+				"de la (article défini féminin, génitif)"
 			],
 			"de": [
-				"der"
+				"der",
+				"bestimmter Artikel Femininum (Genitiv)"
 			],
 			"difficulty": 25
 		},
@@ -113,10 +129,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article défini neutre (nominatif)"
+				"article défini neutre (nominatif)",
+				"le (article défini neutre, nominatif ; équivalent français)"
 			],
 			"de": [
-				"das"
+				"das",
+				"bestimmter Artikel Neutrum (Nominativ)"
 			],
 			"difficulty": 21
 		},
@@ -125,10 +143,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article défini neutre (accusatif)"
+				"article défini neutre (accusatif)",
+				"le (article défini neutre, accusatif ; équivalent français)"
 			],
 			"de": [
-				"das"
+				"das",
+				"bestimmter Artikel Neutrum (Akkusativ)"
 			],
 			"difficulty": 21
 		},
@@ -137,10 +157,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article défini neutre (datif)"
+				"article défini neutre (datif)",
+				"au (à + le, article défini neutre, datif ; équivalent français)"
 			],
 			"de": [
-				"dem"
+				"dem",
+				"bestimmter Artikel Neutrum (Dativ)"
 			],
 			"difficulty": 21
 		},
@@ -149,10 +171,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article défini neutre (génitif)"
+				"article défini neutre (génitif)",
+				"du (de + le, article défini neutre, génitif ; équivalent français)"
 			],
 			"de": [
-				"des"
+				"des",
+				"bestimmter Artikel Neutrum (Genitiv)"
 			],
 			"difficulty": 21
 		},
@@ -161,10 +185,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article défini pluriel (nominatif)"
+				"article défini pluriel (nominatif)",
+				"les (article défini pluriel, nominatif)"
 			],
 			"de": [
-				"die"
+				"die",
+				"bestimmter Artikel Plural (Nominativ)"
 			],
 			"difficulty": 25
 		},
@@ -173,10 +199,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article défini pluriel (accusatif)"
+				"article défini pluriel (accusatif)",
+				"les (article défini pluriel, accusatif)"
 			],
 			"de": [
-				"die"
+				"die",
+				"bestimmter Artikel Plural (Akkusativ)"
 			],
 			"difficulty": 25
 		},
@@ -185,10 +213,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article défini pluriel (datif)"
+				"article défini pluriel (datif)",
+				"aux (à + les, article défini pluriel, datif)"
 			],
 			"de": [
-				"den"
+				"den",
+				"bestimmter Artikel Plural (Dativ)"
 			],
 			"difficulty": 25
 		},
@@ -197,10 +227,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article défini pluriel (génitif)"
+				"article défini pluriel (génitif)",
+				"des (de + les, article défini pluriel, génitif)"
 			],
 			"de": [
-				"der"
+				"der",
+				"bestimmter Artikel Plural (Genitiv)"
 			],
 			"difficulty": 25
 		},
@@ -209,10 +241,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini masculin (nominatif)"
+				"article indéfini masculin (nominatif)",
+				"un (article indéfini masculin, nominatif)"
 			],
 			"de": [
-				"ein"
+				"ein",
+				"unbestimmter Artikel Maskulinum (Nominativ)"
 			],
 			"difficulty": 21
 		},
@@ -221,10 +255,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini masculin (accusatif)"
+				"article indéfini masculin (accusatif)",
+				"un (article indéfini masculin, accusatif)"
 			],
 			"de": [
-				"einen"
+				"einen",
+				"unbestimmter Artikel Maskulinum (Akkusativ)"
 			],
 			"difficulty": 23
 		},
@@ -233,10 +269,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini masculin (datif)"
+				"article indéfini masculin (datif)",
+				"à un (article indéfini masculin, datif)"
 			],
 			"de": [
-				"einem"
+				"einem",
+				"unbestimmter Artikel Maskulinum (Dativ)"
 			],
 			"difficulty": 23
 		},
@@ -245,10 +283,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini masculin (génitif)"
+				"article indéfini masculin (génitif)",
+				"d'un (article indéfini masculin, génitif)"
 			],
 			"de": [
-				"eines"
+				"eines",
+				"unbestimmter Artikel Maskulinum (Genitiv)"
 			],
 			"difficulty": 23
 		},
@@ -257,10 +297,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini féminin (nominatif)"
+				"article indéfini féminin (nominatif)",
+				"une (article indéfini féminin, nominatif)"
 			],
 			"de": [
-				"eine"
+				"eine",
+				"unbestimmter Artikel Femininum (Nominativ)"
 			],
 			"difficulty": 21
 		},
@@ -269,10 +311,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini féminin (accusatif)"
+				"article indéfini féminin (accusatif)",
+				"une (article indéfini féminin, accusatif)"
 			],
 			"de": [
-				"eine"
+				"eine",
+				"unbestimmter Artikel Femininum (Akkusativ)"
 			],
 			"difficulty": 21
 		},
@@ -281,10 +325,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini féminin (datif)"
+				"article indéfini féminin (datif)",
+				"à une (article indéfini féminin, datif)"
 			],
 			"de": [
-				"einer"
+				"einer",
+				"unbestimmter Artikel Femininum (Dativ)"
 			],
 			"difficulty": 21
 		},
@@ -293,10 +339,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini féminin (génitif)"
+				"article indéfini féminin (génitif)",
+				"d'une (article indéfini féminin, génitif)"
 			],
 			"de": [
-				"einer"
+				"einer",
+				"unbestimmter Artikel Femininum (Genitiv)"
 			],
 			"difficulty": 21
 		},
@@ -305,10 +353,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini neutre (nominatif)"
+				"article indéfini neutre (nominatif)",
+				"un (article indéfini neutre, nominatif)"
 			],
 			"de": [
-				"ein"
+				"ein",
+				"unbestimmter Artikel Neutrum (Nominativ)"
 			],
 			"difficulty": 17
 		},
@@ -317,10 +367,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini neutre (accusatif)"
+				"article indéfini neutre (accusatif)",
+				"un (article indéfini neutre, accusatif)"
 			],
 			"de": [
-				"ein"
+				"ein",
+				"unbestimmter Artikel Neutrum (Akkusativ)"
 			],
 			"difficulty": 17
 		},
@@ -329,10 +381,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini neutre (datif)"
+				"article indéfini neutre (datif)",
+				"à un (article indéfini neutre, datif)"
 			],
 			"de": [
-				"einem"
+				"einem",
+				"unbestimmter Artikel Neutrum (Dativ)"
 			],
 			"difficulty": 17
 		},
@@ -341,10 +395,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini neutre (génitif)"
+				"article indéfini neutre (génitif)",
+				"d'un (article indéfini neutre, génitif)"
 			],
 			"de": [
-				"eines"
+				"eines",
+				"unbestimmter Artikel Neutrum (Genitiv)"
 			],
 			"difficulty": 17
 		}

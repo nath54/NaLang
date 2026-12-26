@@ -17,10 +17,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini masculin (nominatif)"
+				"article indéfini masculin (nominatif)",
+				"un (article indéfini masculin, nominatif)"
 			],
 			"de": [
-				"ein"
+				"ein",
+				"unbestimmter Artikel Maskulinum (Nominativ)"
 			],
 			"difficulty": 21
 		},
@@ -29,10 +31,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini masculin (accusatif)"
+				"article indéfini masculin (accusatif)",
+				"un (article indéfini masculin, accusatif)"
 			],
 			"de": [
-				"einen"
+				"einen",
+				"unbestimmter Artikel Maskulinum (Akkusativ)"
 			],
 			"difficulty": 23
 		},
@@ -41,10 +45,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini masculin (datif)"
+				"article indéfini masculin (datif)",
+				"un (à un, article indéfini masculin, datif)"
 			],
 			"de": [
-				"einem"
+				"einem",
+				"unbestimmter Artikel Maskulinum (Dativ)"
 			],
 			"difficulty": 23
 		},
@@ -53,10 +59,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini masculin (génitif)"
+				"article indéfini masculin (génitif)",
+				"d'un (article indéfini masculin, génitif)"
 			],
 			"de": [
-				"eines"
+				"eines",
+				"unbestimmter Artikel Maskulinum (Genitiv)"
 			],
 			"difficulty": 23
 		},
@@ -65,10 +73,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini féminin (nominatif)"
+				"article indéfini féminin (nominatif)",
+				"une (article indéfini féminin, nominatif)"
 			],
 			"de": [
-				"eine"
+				"eine",
+				"unbestimmter Artikel Femininum (Nominativ)"
 			],
 			"difficulty": 21
 		},
@@ -77,10 +87,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini féminin (accusatif)"
+				"article indéfini féminin (accusatif)",
+				"une (article indéfini féminin, accusatif)"
 			],
 			"de": [
-				"eine"
+				"eine",
+				"unbestimmter Artikel Femininum (Akkusativ)"
 			],
 			"difficulty": 21
 		},
@@ -89,10 +101,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini féminin (datif)"
+				"article indéfini féminin (datif)",
+				"une (à une, article indéfini féminin, datif)"
 			],
 			"de": [
-				"einer"
+				"einer",
+				"unbestimmter Artikel Femininum (Dativ)"
 			],
 			"difficulty": 21
 		},
@@ -101,10 +115,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini féminin (génitif)"
+				"article indéfini féminin (génitif)",
+				"d'une (article indéfini féminin, génitif)"
 			],
 			"de": [
-				"einer"
+				"einer",
+				"unbestimmter Artikel Femininum (Genitiv)"
 			],
 			"difficulty": 21
 		},
@@ -113,10 +129,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini neutre (nominatif)"
+				"article indéfini neutre (nominatif)",
+				"un (article indéfini neutre, nominatif)"
 			],
 			"de": [
-				"ein"
+				"ein",
+				"unbestimmter Artikel Neutrum (Nominativ)"
 			],
 			"difficulty": 17
 		},
@@ -125,10 +143,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini neutre (accusatif)"
+				"article indéfini neutre (accusatif)",
+				"un (article indéfini neutre, accusatif)"
 			],
 			"de": [
-				"ein"
+				"ein",
+				"unbestimmter Artikel Neutrum (Akkusativ)"
 			],
 			"difficulty": 17
 		},
@@ -137,10 +157,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini neutre (datif)"
+				"article indéfini neutre (datif)",
+				"un (à un, article indéfini neutre, datif)"
 			],
 			"de": [
-				"einem"
+				"einem",
+				"unbestimmter Artikel Neutrum (Dativ)"
 			],
 			"difficulty": 17
 		},
@@ -149,10 +171,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini neutre (génitif)"
+				"article indéfini neutre (génitif)",
+				"d'un (article indéfini neutre, génitif)"
 			],
 			"de": [
-				"eines"
+				"eines",
+				"unbestimmter Artikel Neutrum (Genitiv)"
 			],
 			"difficulty": 17
 		},
@@ -164,7 +188,7 @@
 				"un homme bon (nominatif)"
 			],
 			"de": [
-				"ein guter Mann"
+				"ein guter Mann (Nominativ)"
 			],
 			"difficulty": 32
 		},
@@ -176,7 +200,7 @@
 				"un homme bon (accusatif)"
 			],
 			"de": [
-				"einen guten Mann"
+				"einen guten Mann (Akkusativ)"
 			],
 			"difficulty": 34
 		},
@@ -188,7 +212,7 @@
 				"un homme bon (datif)"
 			],
 			"de": [
-				"einem guten Mann"
+				"einem guten Mann (Dativ)"
 			],
 			"difficulty": 34
 		},
@@ -200,7 +224,7 @@
 				"d'un homme bon (génitif)"
 			],
 			"de": [
-				"eines guten Mannes"
+				"eines guten Mannes (Genitiv)"
 			],
 			"difficulty": 34
 		},
@@ -212,7 +236,7 @@
 				"une femme bonne (nominatif)"
 			],
 			"de": [
-				"eine gute Frau"
+				"eine gute Frau (Nominativ)"
 			],
 			"difficulty": 32
 		},
@@ -224,7 +248,7 @@
 				"une femme bonne (accusatif)"
 			],
 			"de": [
-				"eine gute Frau"
+				"eine gute Frau (Akkusativ)"
 			],
 			"difficulty": 32
 		},
@@ -236,7 +260,7 @@
 				"une femme bonne (datif)"
 			],
 			"de": [
-				"einer guten Frau"
+				"einer guten Frau (Dativ)"
 			],
 			"difficulty": 34
 		},
@@ -248,7 +272,7 @@
 				"d'une femme bonne (génitif)"
 			],
 			"de": [
-				"einer guten Frau"
+				"einer guten Frau (Genitiv)"
 			],
 			"difficulty": 35
 		},
@@ -260,7 +284,7 @@
 				"un enfant bon (nominatif)"
 			],
 			"de": [
-				"ein gutes Kind"
+				"ein gutes Kind (Nominativ)"
 			],
 			"difficulty": 32
 		},
@@ -272,7 +296,7 @@
 				"un enfant bon (accusatif)"
 			],
 			"de": [
-				"ein gutes Kind"
+				"ein gutes Kind (Akkusativ)"
 			],
 			"difficulty": 32
 		},
@@ -284,7 +308,7 @@
 				"un enfant bon (datif)"
 			],
 			"de": [
-				"einem guten Kind"
+				"einem guten Kind (Dativ)"
 			],
 			"difficulty": 34
 		},
@@ -296,7 +320,7 @@
 				"d'un enfant bon (génitif)"
 			],
 			"de": [
-				"eines guten Kindes"
+				"eines guten Kindes (Genitiv)"
 			],
 			"difficulty": 34
 		}

@@ -20,7 +20,7 @@
 				"l'homme (nominatif)"
 			],
 			"de": [
-				"der Mann"
+				"der Mann (Nominativ)"
 			],
 			"difficulty": 27
 		},
@@ -32,7 +32,7 @@
 				"l'homme (accusatif)"
 			],
 			"de": [
-				"den Mann"
+				"den Mann (Akkusativ)"
 			],
 			"difficulty": 29
 		},
@@ -41,10 +41,10 @@
 				"default": 0.5
 			},
 			"fr": [
-				"l'homme (datif)"
+				"à l'homme (datif)"
 			],
 			"de": [
-				"dem Mann"
+				"dem Mann (Dativ)"
 			],
 			"difficulty": 29
 		},
@@ -53,10 +53,10 @@
 				"default": 0.5
 			},
 			"fr": [
-				"l'homme (génitif)"
+				"de l'homme (génitif)"
 			],
 			"de": [
-				"des Mannes"
+				"des Mannes (Genitiv)"
 			],
 			"difficulty": 31
 		},
@@ -68,7 +68,7 @@
 				"la femme (nominatif)"
 			],
 			"de": [
-				"die Frau"
+				"die Frau (Nominativ)"
 			],
 			"difficulty": 28
 		},
@@ -80,7 +80,7 @@
 				"la femme (accusatif)"
 			],
 			"de": [
-				"die Frau"
+				"die Frau (Akkusativ)"
 			],
 			"difficulty": 28
 		},
@@ -89,10 +89,10 @@
 				"default": 0.5
 			},
 			"fr": [
-				"la femme (datif)"
+				"à la femme (datif)"
 			],
 			"de": [
-				"der Frau"
+				"der Frau (Dativ)"
 			],
 			"difficulty": 28
 		},
@@ -101,10 +101,10 @@
 				"default": 0.5
 			},
 			"fr": [
-				"la femme (génitif)"
+				"de la femme (génitif)"
 			],
 			"de": [
-				"der Frau"
+				"der Frau (Genitiv)"
 			],
 			"difficulty": 28
 		},
@@ -116,7 +116,7 @@
 				"l'enfant (nominatif)"
 			],
 			"de": [
-				"das Kind"
+				"das Kind (Nominativ)"
 			],
 			"difficulty": 25
 		},
@@ -128,7 +128,7 @@
 				"l'enfant (accusatif)"
 			],
 			"de": [
-				"das Kind"
+				"das Kind (Akkusativ)"
 			],
 			"difficulty": 25
 		},
@@ -137,10 +137,10 @@
 				"default": 0.5
 			},
 			"fr": [
-				"l'enfant (datif)"
+				"à l'enfant (datif)"
 			],
 			"de": [
-				"dem Kind"
+				"dem Kind (Dativ)"
 			],
 			"difficulty": 25
 		},
@@ -149,10 +149,10 @@
 				"default": 0.5
 			},
 			"fr": [
-				"l'enfant (génitif)"
+				"de l'enfant (génitif)"
 			],
 			"de": [
-				"des Kindes"
+				"des Kindes (Genitiv)"
 			],
 			"difficulty": 27
 		},
@@ -164,7 +164,7 @@
 				"les hommes (nominatif)"
 			],
 			"de": [
-				"die Männer"
+				"die Männer (Nominativ)"
 			],
 			"difficulty": 31
 		},
@@ -176,7 +176,7 @@
 				"les hommes (accusatif)"
 			],
 			"de": [
-				"die Männer"
+				"die Männer (Akkusativ)"
 			],
 			"difficulty": 31
 		},
@@ -185,10 +185,10 @@
 				"default": 0.5
 			},
 			"fr": [
-				"les hommes (datif)"
+				"aux hommes (datif)"
 			],
 			"de": [
-				"den Männern"
+				"den Männern (Dativ)"
 			],
 			"difficulty": 33
 		},
@@ -197,10 +197,10 @@
 				"default": 0.5
 			},
 			"fr": [
-				"les hommes (génitif)"
+				"des hommes (génitif)"
 			],
 			"de": [
-				"der Männer"
+				"der Männer (Genitiv)"
 			],
 			"difficulty": 33
 		},
@@ -212,7 +212,7 @@
 				"les femmes (nominatif)"
 			],
 			"de": [
-				"die Frauen"
+				"die Frauen (Nominativ)"
 			],
 			"difficulty": 32
 		},
@@ -224,7 +224,7 @@
 				"les femmes (accusatif)"
 			],
 			"de": [
-				"die Frauen"
+				"die Frauen (Akkusativ)"
 			],
 			"difficulty": 32
 		},
@@ -233,10 +233,10 @@
 				"default": 0.5
 			},
 			"fr": [
-				"les femmes (datif)"
+				"aux femmes (datif)"
 			],
 			"de": [
-				"den Frauen"
+				"den Frauen (Dativ)"
 			],
 			"difficulty": 34
 		},
@@ -245,10 +245,10 @@
 				"default": 0.5
 			},
 			"fr": [
-				"les femmes (génitif)"
+				"des femmes (génitif)"
 			],
 			"de": [
-				"der Frauen"
+				"der Frauen (Genitiv)"
 			],
 			"difficulty": 34
 		},
@@ -260,7 +260,7 @@
 				"les enfants (nominatif)"
 			],
 			"de": [
-				"die Kinder"
+				"die Kinder (Nominativ)"
 			],
 			"difficulty": 32
 		},
@@ -272,7 +272,7 @@
 				"les enfants (accusatif)"
 			],
 			"de": [
-				"die Kinder"
+				"die Kinder (Akkusativ)"
 			],
 			"difficulty": 32
 		},
@@ -281,10 +281,10 @@
 				"default": 0.5
 			},
 			"fr": [
-				"les enfants (datif)"
+				"aux enfants (datif)"
 			],
 			"de": [
-				"den Kindern"
+				"den Kindern (Dativ)"
 			],
 			"difficulty": 34
 		},
@@ -293,10 +293,10 @@
 				"default": 0.5
 			},
 			"fr": [
-				"les enfants (génitif)"
+				"des enfants (génitif)"
 			],
 			"de": [
-				"der Kinder"
+				"der Kinder (Genitiv)"
 			],
 			"difficulty": 34
 		},
@@ -305,10 +305,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini masculin (nominatif)"
+				"article indéfini masculin (nominatif)",
+				"un (article indéfini masculin, nominatif)"
 			],
 			"de": [
-				"ein"
+				"ein",
+				"unbestimmter Artikel Maskulinum (Nominativ)"
 			],
 			"difficulty": 23
 		},
@@ -317,10 +319,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini masculin (accusatif)"
+				"article indéfini masculin (accusatif)",
+				"un (article indéfini masculin, accusatif)"
 			],
 			"de": [
-				"einen"
+				"einen",
+				"unbestimmter Artikel Maskulinum (Akkusativ)"
 			],
 			"difficulty": 25
 		},
@@ -329,10 +333,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini masculin (datif)"
+				"article indéfini masculin (datif)",
+				"à un (article indéfini masculin, datif)"
 			],
 			"de": [
-				"einem"
+				"einem",
+				"unbestimmter Artikel Maskulinum (Dativ)"
 			],
 			"difficulty": 25
 		},
@@ -341,10 +347,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini masculin (génitif)"
+				"article indéfini masculin (génitif)",
+				"d'un (article indéfini masculin, génitif)"
 			],
 			"de": [
-				"eines"
+				"eines",
+				"unbestimmter Artikel Maskulinum (Genitiv)"
 			],
 			"difficulty": 25
 		},
@@ -353,10 +361,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini féminin (nominatif)"
+				"article indéfini féminin (nominatif)",
+				"une (article indéfini féminin, nominatif)"
 			],
 			"de": [
-				"eine"
+				"eine",
+				"unbestimmter Artikel Femininum (Nominativ)"
 			],
 			"difficulty": 23
 		},
@@ -365,10 +375,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini féminin (accusatif)"
+				"article indéfini féminin (accusatif)",
+				"une (article indéfini féminin, accusatif)"
 			],
 			"de": [
-				"eine"
+				"eine",
+				"unbestimmter Artikel Femininum (Akkusativ)"
 			],
 			"difficulty": 23
 		},
@@ -377,10 +389,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini féminin (datif)"
+				"article indéfini féminin (datif)",
+				"à une (article indéfini féminin, datif)"
 			],
 			"de": [
-				"einer"
+				"einer",
+				"unbestimmter Artikel Femininum (Dativ)"
 			],
 			"difficulty": 23
 		},
@@ -389,10 +403,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini féminin (génitif)"
+				"article indéfini féminin (génitif)",
+				"d'une (article indéfini féminin, génitif)"
 			],
 			"de": [
-				"einer"
+				"einer",
+				"unbestimmter Artikel Femininum (Genitiv)"
 			],
 			"difficulty": 23
 		},
@@ -401,10 +417,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini neutre (nominatif)"
+				"article indéfini neutre (nominatif)",
+				"un (article indéfini neutre, nominatif)"
 			],
 			"de": [
-				"ein"
+				"ein",
+				"unbestimmter Artikel Neutrum (Nominativ)"
 			],
 			"difficulty": 19
 		},
@@ -413,10 +431,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini neutre (accusatif)"
+				"article indéfini neutre (accusatif)",
+				"un (article indéfini neutre, accusatif)"
 			],
 			"de": [
-				"ein"
+				"ein",
+				"unbestimmter Artikel Neutrum (Akkusativ)"
 			],
 			"difficulty": 19
 		},
@@ -425,10 +445,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini neutre (datif)"
+				"article indéfini neutre (datif)",
+				"à un (article indéfini neutre, datif)"
 			],
 			"de": [
-				"einem"
+				"einem",
+				"unbestimmter Artikel Neutrum (Dativ)"
 			],
 			"difficulty": 19
 		},
@@ -437,10 +459,12 @@
 				"default": 0.5
 			},
 			"fr": [
-				"article indéfini neutre (génitif)"
+				"article indéfini neutre (génitif)",
+				"d'un (article indéfini neutre, génitif)"
 			],
 			"de": [
-				"eines"
+				"eines",
+				"unbestimmter Artikel Neutrum (Genitiv)"
 			],
 			"difficulty": 19
 		}
