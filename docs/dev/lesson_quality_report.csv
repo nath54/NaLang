@@ -1,12 +1,17 @@
 paire,unite,lecon_id,titre,difficulte,mots_cours,mots_explication,phrases_explication,intro_mots,sections,lignes_code,exemples,entrees_fiche,alignement_fiche,exercices,sous_themes,types_exercices,exercices_expliques,exercices_invalides,score_qualite,note,priorite,problemes
 fr_cn,Culture chinoise,l_cn_culture_calendrier_chinois,Calendrier Chinois,78,1088,868,44,53,5,17,27,12,1.0,12,1,typing,12,0,99.0,A,1.2,
 fr_es,Grammaire — les bases,l_es_adjectifs,Les adjectifs espagnols,38,790,541,27,47,4,20,18,19,1.0,12,1,typing,12,0,99.0,A,1.0,
+fr_it,"Culture, études et société italiennes",l_it_art_musique_cinema,"Art, musique et cinéma",78,783,653,39,64,3,0,0,35,1.0,9,3,"cloze,mcq",9,0,93.0,A,7.9,
 fr_cn,Culture chinoise,l_cn_culture_fetes_traditionnelles,Fetes Traditionnelles,80,763,503,32,51,5,14,7,9,1.0,9,1,typing,9,0,96.9,A,2.6,
+fr_it,Vocabulaire thématique,l_it_medias_environnement,"Médias, technologie et environnement",50,736,627,31,77,3,0,0,39,1.0,9,3,"cloze,mcq",9,0,93.0,A,7.9,
 fr_cn,Culture chinoise,l_cn_culture_histoire_de_la_langue,Histoire de la Langue,82,729,598,35,31,5,0,10,12,1.0,12,1,typing,12,0,99.0,A,0.8,
 fr_cn,Caractères chinois,l_cn_caracteres_niveaux_hsk6,HSK6,42,716,452,20,60,5,22,24,12,1.0,12,1,typing,12,0,99.0,A,0.8,
 fr_en,Prononciation,l_en_sons_consonantiques,Les sons consonantiques,36,712,525,50,38,6,21,31,10,1.0,10,1,typing,10,0,99.0,A,0.8,
+fr_it,"Culture, études et société italiennes",l_it_italie_contemporaine,L'Italie contemporaine,80,710,584,29,79,3,0,0,34,1.0,9,3,"cloze,mcq",9,0,93.0,A,7.3,
 fr_cn,Expressions idiomatiques,l_cn_expressions_idiomatiques_proverbes,Proverbes,85,703,476,30,52,5,9,16,9,1.0,9,1,typing,9,0,99.0,A,0.8,
 fr_cn,Caractères chinois,l_cn_caracteres_bases_radicaux_communs,Radicaux Communs,23,701,394,22,48,5,18,29,13,1.0,12,1,typing,12,0,99.0,A,0.8,questions répétées
+fr_it,"Vie pratique — santé, logement, travail, cuisine",l_it_cuisine_recettes,La cuisine et les recettes,38,695,558,34,51,3,0,0,36,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,7.4,
+fr_it,Vocabulaire thématique,l_it_hotel_voyage,Hôtel et voyage,46,682,565,32,57,3,0,0,34,1.0,9,3,"cloze,mcq",9,0,93.0,A,7.2,
 fr_cn,Expressions idiomatiques,l_cn_expressions_idiomatiques_chengyu,Chengyu,83,663,570,28,55,6,6,13,12,1.0,12,1,typing,12,0,96.0,A,3.1,
 fr_de,Les verbes,l_verbes_modalite,Verbes de modalité,35,663,342,29,39,3,36,45,52,1.0,10,3,"cloze,mcq,typing",10,0,100.0,A,0.0,
 fr_en,Grammaire — les bases,l_en_questions,Les questions,44,652,319,18,46,4,24,24,15,1.0,12,1,typing,12,0,99.0,A,0.8,
@@ -454,23 +459,19 @@ fr_es,Conjugaison — indicatif,l_es_passe_compose,Le passé composé de l'indic
 fr_it,Grammaire avancée,l_it_verbes_prepositions,Les verbes et leurs prépositions,57,218,18,2,18,2,14,14,16,1.0,12,3,"cloze,mcq,typing",12,0,38.0,F,23.4,aucune explication réelle
 de_fr,Grammatik – die Grundlagen,l_fr_possessifs,Possessivbegleiter,17,217,36,3,19,3,23,23,17,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,20.1,explication très maigre
 fr_it,Pronoms — compléments et relatifs,l_it_pronoms_indirects,Les pronoms compléments indirects,37,217,50,4,21,4,20,20,16,0.938,12,3,"cloze,mcq,typing",12,0,67.9,C,12.1,
-fr_it,Vocabulaire thématique,l_it_hotel_voyage,Hôtel et voyage,46,216,0,0,0,3,34,34,34,1.0,9,3,"cloze,mcq",9,0,38.0,F,34.5,aucune explication réelle; pas d'introduction
 fr_it,Modes et formes verbales,l_it_imperatif,L'impératif (imperativo),50,216,41,4,23,3,24,24,16,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,19.6,explication très maigre
 de_fr,Verben und Zeiten,l_fr_futur_simple,Futur simple – die einfache Zukunft,29,214,42,3,14,3,22,16,17,0.941,12,3,"cloze,mcq,typing",12,0,48.0,D,20.0,explication très maigre
 fr_it,Pronoms — compléments et relatifs,l_it_ci_ne,Les pronoms ci et ne,40,213,70,6,22,2,14,14,15,1.0,12,3,"cloze,mcq,typing",12,0,75.2,B,9.0,
-fr_it,"Culture, études et société italiennes",l_it_italie_contemporaine,L'Italie contemporaine,80,213,0,0,0,3,35,35,34,1.0,9,3,"cloze,mcq",9,0,38.0,F,34.3,aucune explication réelle; pas d'introduction
 fr_it,Grammaire avancée,l_it_periode_hypothetique,La période hypothétique (periodo ipotetico),56,212,9,1,9,3,12,12,12,1.0,12,3,"cloze,mcq,typing",12,0,38.0,F,20.6,aucune explication réelle
 fr_it,Modes et formes verbales,l_it_subjonctif_passe,Le subjonctif passé (congiuntivo passato),48,212,28,2,28,3,15,15,15,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,18.8,explication très maigre
 de_fr,Pronomen und Vergleiche,l_fr_superlatif,Superlativ – der höchste Grad,35,211,42,3,13,3,14,11,13,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,17.7,explication très maigre
 fr_es,Débutant — les vraies bases,l_es_debutant_alphabet,Alphabet et prononciation,4,211,122,12,19,3,7,6,14,1.0,12,3,"cloze,mcq,typing",12,0,87.1,A,4.5,
-fr_it,"Culture, études et société italiennes",l_it_art_musique_cinema,"Art, musique et cinéma",78,211,0,0,0,4,38,36,35,1.0,9,3,"cloze,mcq",9,0,38.0,F,34.8,aucune explication réelle; pas d'introduction
 fr_it,"Temps — imparfait, futur et conditionnel",l_it_imparfait,L'imparfait (imperfetto),42,210,24,2,24,3,16,7,19,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,20.8,explication très maigre
 fr_it,Pronoms — compléments et relatifs,l_it_pronoms_combines,Les pronoms combinés,38,210,51,4,42,2,16,10,14,1.0,12,3,"cloze,mcq,typing",12,0,66.3,C,11.8,
 fr_it,"Vie pratique — santé, logement, travail, cuisine",l_it_sante_corps,La santé et le corps,32,209,0,0,0,3,30,30,26,1.0,12,3,"cloze,mcq,typing",12,0,38.0,F,29.1,aucune explication réelle; pas d'introduction
 de_fr,Grammatik – Vertiefung,l_fr_voix_passive,Passiv,67,208,28,3,17,3,13,13,12,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,17.1,explication très maigre
 fr_it,"Culture, études et société italiennes",l_it_cuisine_traditions,Cuisine et traditions régionales,77,208,0,0,0,3,32,32,29,1.0,9,3,"cloze,mcq",9,0,38.0,F,30.9,aucune explication réelle; pas d'introduction
 de_fr,Alltag und Kommunikation,l_fr_meteo,Wetter und Jahreszeiten,40,207,18,2,18,4,22,22,18,1.0,12,3,"cloze,mcq,typing",12,0,38.0,F,24.0,aucune explication réelle
-fr_it,"Vie pratique — santé, logement, travail, cuisine",l_it_cuisine_recettes,La cuisine et les recettes,38,207,0,0,0,3,39,39,36,1.0,12,3,"cloze,mcq,typing",12,0,38.0,F,35.2,aucune explication réelle; pas d'introduction
 de_fr,Anfänger – die echten Grundlagen,l_de_debutant_nombres,Zahlen und Alter,10,206,26,2,12,3,33,33,27,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,24.8,explication très maigre
 de_fr,Grammatik – die Grundlagen,l_fr_prepositions_lieu,Präpositionen und Artikelverschmelzungen,34,205,45,3,21,3,22,18,17,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,19.5,explication très maigre
 fr_it,Pronoms — compléments et relatifs,l_it_pronoms_directs,Les pronoms compléments directs,36,205,47,4,23,3,21,21,17,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,19.5,explication très maigre
@@ -482,7 +483,6 @@ fr_it,"Culture, études et société italiennes",l_it_etudes_formalites,Études 
 fr_it,Modes et formes verbales,l_it_gerondif,Le gérondif (gerundio),51,202,42,3,30,3,23,23,18,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,19.9,explication très maigre
 de_fr,Anfänger – die echten Grundlagen,l_de_debutant_pronoms_verbes,Pronomen und Grundverben,8,200,18,1,18,3,19,19,23,0.913,12,3,"cloze,mcq,typing",12,0,38.0,F,26.7,aucune explication réelle
 fr_es,Débutant — les vraies bases,l_es_debutant_nombres,Nombres et âge,24,200,25,2,14,3,32,32,17,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,19.2,explication très maigre
-fr_it,Vocabulaire thématique,l_it_medias_environnement,"Médias, technologie et environnement",50,200,0,0,0,3,40,40,39,1.0,9,3,"cloze,mcq",9,0,38.0,F,36.6,aucune explication réelle; pas d'introduction
 de_fr,Anfänger – die echten Grundlagen,l_de_debutant_phrases_questions,Einfache Sätze und Fragen,12,198,38,4,20,4,20,20,18,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,19.7,explication très maigre
 de_fr,Zeiten und Redewiedergabe,l_fr_causatif_faire,Kausativ: faire + Infinitiv,85,198,34,3,16,3,11,11,10,0.9,12,3,"cloze,mcq,typing",12,0,48.0,D,15.5,explication très maigre
 fr_es,Conjugaison — subjonctif,l_es_subjonctif_passe,Le passé du subjonctif,72,198,194,9,36,2,0,2,11,0.091,5,1,typing,5,0,79.4,B,6.4,fiche mal couverte par le cours

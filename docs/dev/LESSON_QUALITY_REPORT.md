@@ -26,8 +26,8 @@ Des plafonds volontaires signalent les leçons sans véritable explication : **<
 
 ## Vue d'ensemble
 
-- Score moyen : **83.3/100**
-- Répartition des notes : **A**: 401 · **B**: 32 · **C**: 12 · **D**: 67 · **F**: 59
+- Score moyen : **83.8/100**
+- Répartition des notes : **A**: 406 · **B**: 32 · **C**: 12 · **D**: 67 · **F**: 54
 
 | Paire | Leçons | Score moyen | A | B | C | D | F | Mots cours moy. | Prose moy. | Fiche moy. | Align. fiche |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -37,7 +37,7 @@ Des plafonds volontaires signalent les leçons sans véritable explication : **<
 | fr_de | 68 | 98.5 | 68 | 0 | 0 | 0 | 0 | 449.6 | 272.5 | 24.7 | 0.98 |
 | fr_en | 55 | 92.5 | 49 | 0 | 1 | 4 | 1 | 448.4 | 283.4 | 12.0 | 0.90 |
 | fr_es | 46 | 85.0 | 24 | 15 | 3 | 4 | 0 | 362.9 | 254.2 | 15.7 | 0.61 |
-| fr_it | 85 | 48.3 | 3 | 8 | 5 | 26 | 43 | 203.9 | 26.6 | 20.8 | 0.99 |
+| fr_it | 85 | 51.5 | 8 | 8 | 5 | 26 | 38 | 234.0 | 61.7 | 20.8 | 0.99 |
 | fr_jp | 69 | 93.2 | 63 | 0 | 0 | 4 | 2 | 389.9 | 253.7 | 12.0 | 0.90 |
 | fr_kr | 59 | 91.8 | 53 | 0 | 0 | 4 | 2 | 375.4 | 242.0 | 12.0 | 0.72 |
 
@@ -47,56 +47,56 @@ Trié par `priorite` (gravité × volume). Les leçons déjà correctes sont vol
 
 | Rang | Paire | Leçon | Mots cours | Fiche | Prose | Score | Note | Priorité | Problèmes |
 |---:|---|---|---:|---:|---:|---:|---|---:|---|
-| 1 | fr_it | Médias, technologie et environnement (`l_it_medias_environnement`) | 200 | 39 | 0 | 38.0 | F | 36.6 | aucune explication réelle, pas d'introduction |
-| 2 | fr_it | La cuisine et les recettes (`l_it_cuisine_recettes`) | 207 | 36 | 0 | 38.0 | F | 35.2 | aucune explication réelle, pas d'introduction |
-| 3 | fr_it | Art, musique et cinéma (`l_it_art_musique_cinema`) | 211 | 35 | 0 | 38.0 | F | 34.8 | aucune explication réelle, pas d'introduction |
-| 4 | fr_it | Hôtel et voyage (`l_it_hotel_voyage`) | 216 | 34 | 0 | 38.0 | F | 34.5 | aucune explication réelle, pas d'introduction |
-| 5 | fr_it | L'Italie contemporaine (`l_it_italie_contemporaine`) | 213 | 34 | 0 | 38.0 | F | 34.3 | aucune explication réelle, pas d'introduction |
-| 6 | fr_it | Ville, itinéraires et tourisme (`l_it_ville_tourisme`) | 194 | 34 | 0 | 38.0 | F | 33.1 | aucune explication réelle, pas d'introduction |
-| 7 | fr_it | Fêtes et calendrier culturel (`l_it_fetes_calendrier`) | 225 | 29 | 0 | 38.0 | F | 31.9 | aucune explication réelle, pas d'introduction |
-| 8 | fr_it | Le subjonctif présent (congiuntivo presente) (`l_it_subjonctif_present`) | 431 | 18 | 30 | 48.0 | D | 31.8 | explication très maigre |
-| 9 | fr_it | La maison et le logement (`l_it_maison_logement`) | 189 | 32 | 0 | 38.0 | F | 31.6 | aucune explication réelle, pas d'introduction |
-| 10 | fr_it | Vêtements et couleurs (`l_it_vetements_couleurs`) | 181 | 32 | 0 | 38.0 | F | 31.1 | aucune explication réelle, pas d'introduction |
-| 11 | fr_it | Cuisine et traditions régionales (`l_it_cuisine_traditions`) | 208 | 29 | 0 | 38.0 | F | 30.9 | aucune explication réelle, pas d'introduction |
-| 12 | fr_it | Le travail et les études (`l_it_travail_etudes`) | 204 | 28 | 0 | 38.0 | F | 30.0 | aucune explication réelle, pas d'introduction |
-| 13 | fr_it | Émotions et caractère (`l_it_emotions_caractere`) | 158 | 32 | 0 | 38.0 | F | 29.6 | aucune explication réelle, pas d'introduction, cours très court |
-| 14 | fr_it | La santé et le corps (`l_it_sante_corps`) | 209 | 26 | 0 | 38.0 | F | 29.1 | aucune explication réelle, pas d'introduction |
-| 15 | de_fr | Wichtige unregelmäßige Verben im Präsens (`l_fr_verbes_irreguliers`) | 276 | 18 | 14 | 38.0 | F | 28.3 | aucune explication réelle |
-| 16 | fr_it | Études supérieures et formalités administratives (`l_it_etudes_formalites`) | 202 | 25 | 0 | 38.0 | F | 28.0 | aucune explication réelle, pas d'introduction |
-| 17 | fr_it | Les régions italiennes (`l_it_regions_italiennes`) | 189 | 26 | 14 | 38.0 | F | 27.8 | aucune explication réelle |
-| 18 | de_fr | Subjonctif présent – Wünsche, Gefühle, Zweifel (`l_fr_subjonctif_present`) | 343 | 19 | 42 | 48.0 | D | 27.7 | explication très maigre |
-| 19 | fr_it | Le subjonctif imparfait (congiuntivo imperfetto) (`l_it_subjonctif_imparfait`) | 337 | 19 | 21 | 48.0 | D | 27.4 | explication très maigre |
-| 20 | de_fr | Pronomen und Grundverben (`l_de_debutant_pronoms_verbes`) | 200 | 23 | 18 | 38.0 | F | 26.7 | aucune explication réelle |
-| 21 | fr_it | Culture et géographie de l'Italie (`l_it_culture_geographie`) | 161 | 27 | 0 | 38.0 | F | 26.7 | aucune explication réelle, pas d'introduction, cours très court |
-| 22 | de_fr | Uhrzeit und Datum (`l_fr_heure_date`) | 239 | 19 | 15 | 38.0 | F | 26.6 | aucune explication réelle |
-| 23 | fr_it | Prépositions et articles contractés (`l_it_prepositions`) | 222 | 19 | 14 | 38.0 | F | 25.5 | aucune explication réelle |
-| 24 | fr_it | Les verbes irréguliers fréquents (`l_it_verbes_irreguliers`) | 203 | 20 | 16 | 38.0 | F | 25.0 | aucune explication réelle |
-| 25 | de_fr | Zahlen und Alter (`l_de_debutant_nombres`) | 206 | 27 | 26 | 48.0 | D | 24.8 | explication très maigre |
-| 26 | fr_it | Pronoms et verbes essentiels (`l_it_debutant_pronoms_verbes`) | 241 | 23 | 42 | 48.0 | D | 24.5 | explication très maigre |
-| 27 | fr_it | Les animaux (`l_it_animaux`) | 144 | 25 | 0 | 38.0 | F | 24.4 | aucune explication réelle, pas d'introduction, cours très court |
-| 28 | de_fr | Wetter und Jahreszeiten (`l_fr_meteo`) | 207 | 18 | 18 | 38.0 | F | 24.0 | aucune explication réelle |
-| 29 | fr_it | Le futur simple (futuro semplice) (`l_it_futur_simple`) | 238 | 22 | 37 | 48.0 | D | 23.8 | explication très maigre |
-| 30 | fr_it | Révision — grammaire avancée 2 et vocabulaire (`l_it_revision_avance`) | 172 | 21 | 0 | 38.0 | F | 23.7 | aucune explication réelle, pas d'introduction, cours très court |
-| 31 | fr_it | Les verbes et leurs prépositions (`l_it_verbes_prepositions`) | 218 | 16 | 18 | 38.0 | F | 23.4 | aucune explication réelle |
-| 32 | fr_it | Prépositions de temps et de lieu (`l_it_prepositions_avancees`) | 192 | 18 | 0 | 38.0 | F | 23.1 | aucune explication réelle, pas d'introduction |
-| 33 | fr_it | Nombres ordinaux et expressions de quantité (`l_it_ordinaux_quantites`) | 140 | 23 | 0 | 38.0 | F | 22.9 | aucune explication réelle, pas d'introduction, cours très court |
-| 34 | de_fr | Reflexive Verben (`l_fr_reflechis`) | 270 | 17 | 32 | 48.0 | D | 22.9 | explication très maigre |
-| 35 | de_fr | Freizeit und Hobbys (`l_fr_loisirs`) | 186 | 18 | 18 | 38.0 | F | 22.7 | aucune explication réelle |
-| 36 | de_fr | Im Restaurant (`l_fr_restaurant`) | 191 | 17 | 18 | 38.0 | F | 22.4 | aucune explication réelle |
-| 37 | fr_it | L'heure et la date (`l_it_heure_date`) | 172 | 19 | 0 | 38.0 | F | 22.4 | aucune explication réelle, pas d'introduction, cours très court |
-| 38 | de_fr | Subjonctif passé – die vollendete subjektive Vergangenheit (`l_fr_subjonctif_passe`) | 288 | 14 | 32 | 48.0 | D | 22.3 | explication très maigre |
-| 39 | de_fr | Futur antérieur – die vollendete Zukunft (`l_fr_futur_anterieur`) | 277 | 14 | 47 | 48.0 | D | 21.7 | explication très maigre |
-| 40 | fr_it | Au restaurant (`l_it_restaurant`) | 166 | 18 | 0 | 38.0 | F | 21.5 | aucune explication réelle, pas d'introduction, cours très court |
-| 41 | de_fr | Einkaufen und Preise (`l_fr_achats`) | 185 | 16 | 18 | 38.0 | F | 21.4 | aucune explication réelle |
-| 42 | fr_it | Les connecteurs logiques (`l_it_connecteurs`) | 165 | 18 | 10 | 38.0 | F | 21.4 | aucune explication réelle, cours très court |
-| 43 | fr_it | Le discours indirect (discorso indiretto) (`l_it_discours_indirect`) | 279 | 13 | 21 | 48.0 | D | 21.3 | explication très maigre |
-| 44 | fr_it | Infinitif passé et gérondif composé (`l_it_infinitif_gerondif_composes`) | 182 | 16 | 14 | 38.0 | F | 21.2 | aucune explication réelle, pas d'introduction |
-| 45 | fr_it | Ordre des pronoms avec impératif et infinitif (`l_it_pronoms_imperatif_infinitif`) | 160 | 18 | 19 | 38.0 | F | 21.1 | aucune explication réelle, pas d'introduction, cours très court |
-| 46 | de_fr | Unterwegs und Verkehr (`l_fr_transports`) | 226 | 18 | 20 | 48.0 | D | 21.1 | explication très maigre |
-| 47 | fr_es | Pronoms et verbes essentiels (`l_es_debutant_pronoms_verbes`) | 235 | 17 | 29 | 48.0 | D | 21.1 | explication très maigre |
-| 48 | de_fr | Conditionnel passé – die vollendete Möglichkeitsform (`l_fr_conditionnel_passe`) | 263 | 14 | 30 | 48.0 | D | 21.0 | explication très maigre |
-| 49 | fr_it | Les verbes pronominaux (`l_it_verbes_reflechis`) | 244 | 16 | 41 | 48.0 | D | 21.0 | explication très maigre |
-| 50 | fr_it | Les achats (`l_it_achats`) | 155 | 18 | 0 | 38.0 | F | 20.8 | aucune explication réelle, pas d'introduction, cours très court |
+| 1 | fr_it | Ville, itinéraires et tourisme (`l_it_ville_tourisme`) | 194 | 34 | 0 | 38.0 | F | 33.1 | aucune explication réelle, pas d'introduction |
+| 2 | fr_it | Fêtes et calendrier culturel (`l_it_fetes_calendrier`) | 225 | 29 | 0 | 38.0 | F | 31.9 | aucune explication réelle, pas d'introduction |
+| 3 | fr_it | Le subjonctif présent (congiuntivo presente) (`l_it_subjonctif_present`) | 431 | 18 | 30 | 48.0 | D | 31.8 | explication très maigre |
+| 4 | fr_it | La maison et le logement (`l_it_maison_logement`) | 189 | 32 | 0 | 38.0 | F | 31.6 | aucune explication réelle, pas d'introduction |
+| 5 | fr_it | Vêtements et couleurs (`l_it_vetements_couleurs`) | 181 | 32 | 0 | 38.0 | F | 31.1 | aucune explication réelle, pas d'introduction |
+| 6 | fr_it | Cuisine et traditions régionales (`l_it_cuisine_traditions`) | 208 | 29 | 0 | 38.0 | F | 30.9 | aucune explication réelle, pas d'introduction |
+| 7 | fr_it | Le travail et les études (`l_it_travail_etudes`) | 204 | 28 | 0 | 38.0 | F | 30.0 | aucune explication réelle, pas d'introduction |
+| 8 | fr_it | Émotions et caractère (`l_it_emotions_caractere`) | 158 | 32 | 0 | 38.0 | F | 29.6 | aucune explication réelle, pas d'introduction, cours très court |
+| 9 | fr_it | La santé et le corps (`l_it_sante_corps`) | 209 | 26 | 0 | 38.0 | F | 29.1 | aucune explication réelle, pas d'introduction |
+| 10 | de_fr | Wichtige unregelmäßige Verben im Präsens (`l_fr_verbes_irreguliers`) | 276 | 18 | 14 | 38.0 | F | 28.3 | aucune explication réelle |
+| 11 | fr_it | Études supérieures et formalités administratives (`l_it_etudes_formalites`) | 202 | 25 | 0 | 38.0 | F | 28.0 | aucune explication réelle, pas d'introduction |
+| 12 | fr_it | Les régions italiennes (`l_it_regions_italiennes`) | 189 | 26 | 14 | 38.0 | F | 27.8 | aucune explication réelle |
+| 13 | de_fr | Subjonctif présent – Wünsche, Gefühle, Zweifel (`l_fr_subjonctif_present`) | 343 | 19 | 42 | 48.0 | D | 27.7 | explication très maigre |
+| 14 | fr_it | Le subjonctif imparfait (congiuntivo imperfetto) (`l_it_subjonctif_imparfait`) | 337 | 19 | 21 | 48.0 | D | 27.4 | explication très maigre |
+| 15 | de_fr | Pronomen und Grundverben (`l_de_debutant_pronoms_verbes`) | 200 | 23 | 18 | 38.0 | F | 26.7 | aucune explication réelle |
+| 16 | fr_it | Culture et géographie de l'Italie (`l_it_culture_geographie`) | 161 | 27 | 0 | 38.0 | F | 26.7 | aucune explication réelle, pas d'introduction, cours très court |
+| 17 | de_fr | Uhrzeit und Datum (`l_fr_heure_date`) | 239 | 19 | 15 | 38.0 | F | 26.6 | aucune explication réelle |
+| 18 | fr_it | Prépositions et articles contractés (`l_it_prepositions`) | 222 | 19 | 14 | 38.0 | F | 25.5 | aucune explication réelle |
+| 19 | fr_it | Les verbes irréguliers fréquents (`l_it_verbes_irreguliers`) | 203 | 20 | 16 | 38.0 | F | 25.0 | aucune explication réelle |
+| 20 | de_fr | Zahlen und Alter (`l_de_debutant_nombres`) | 206 | 27 | 26 | 48.0 | D | 24.8 | explication très maigre |
+| 21 | fr_it | Pronoms et verbes essentiels (`l_it_debutant_pronoms_verbes`) | 241 | 23 | 42 | 48.0 | D | 24.5 | explication très maigre |
+| 22 | fr_it | Les animaux (`l_it_animaux`) | 144 | 25 | 0 | 38.0 | F | 24.4 | aucune explication réelle, pas d'introduction, cours très court |
+| 23 | de_fr | Wetter und Jahreszeiten (`l_fr_meteo`) | 207 | 18 | 18 | 38.0 | F | 24.0 | aucune explication réelle |
+| 24 | fr_it | Le futur simple (futuro semplice) (`l_it_futur_simple`) | 238 | 22 | 37 | 48.0 | D | 23.8 | explication très maigre |
+| 25 | fr_it | Révision — grammaire avancée 2 et vocabulaire (`l_it_revision_avance`) | 172 | 21 | 0 | 38.0 | F | 23.7 | aucune explication réelle, pas d'introduction, cours très court |
+| 26 | fr_it | Les verbes et leurs prépositions (`l_it_verbes_prepositions`) | 218 | 16 | 18 | 38.0 | F | 23.4 | aucune explication réelle |
+| 27 | fr_it | Prépositions de temps et de lieu (`l_it_prepositions_avancees`) | 192 | 18 | 0 | 38.0 | F | 23.1 | aucune explication réelle, pas d'introduction |
+| 28 | fr_it | Nombres ordinaux et expressions de quantité (`l_it_ordinaux_quantites`) | 140 | 23 | 0 | 38.0 | F | 22.9 | aucune explication réelle, pas d'introduction, cours très court |
+| 29 | de_fr | Reflexive Verben (`l_fr_reflechis`) | 270 | 17 | 32 | 48.0 | D | 22.9 | explication très maigre |
+| 30 | de_fr | Freizeit und Hobbys (`l_fr_loisirs`) | 186 | 18 | 18 | 38.0 | F | 22.7 | aucune explication réelle |
+| 31 | de_fr | Im Restaurant (`l_fr_restaurant`) | 191 | 17 | 18 | 38.0 | F | 22.4 | aucune explication réelle |
+| 32 | fr_it | L'heure et la date (`l_it_heure_date`) | 172 | 19 | 0 | 38.0 | F | 22.4 | aucune explication réelle, pas d'introduction, cours très court |
+| 33 | de_fr | Subjonctif passé – die vollendete subjektive Vergangenheit (`l_fr_subjonctif_passe`) | 288 | 14 | 32 | 48.0 | D | 22.3 | explication très maigre |
+| 34 | de_fr | Futur antérieur – die vollendete Zukunft (`l_fr_futur_anterieur`) | 277 | 14 | 47 | 48.0 | D | 21.7 | explication très maigre |
+| 35 | fr_it | Au restaurant (`l_it_restaurant`) | 166 | 18 | 0 | 38.0 | F | 21.5 | aucune explication réelle, pas d'introduction, cours très court |
+| 36 | de_fr | Einkaufen und Preise (`l_fr_achats`) | 185 | 16 | 18 | 38.0 | F | 21.4 | aucune explication réelle |
+| 37 | fr_it | Les connecteurs logiques (`l_it_connecteurs`) | 165 | 18 | 10 | 38.0 | F | 21.4 | aucune explication réelle, cours très court |
+| 38 | fr_it | Le discours indirect (discorso indiretto) (`l_it_discours_indirect`) | 279 | 13 | 21 | 48.0 | D | 21.3 | explication très maigre |
+| 39 | fr_it | Infinitif passé et gérondif composé (`l_it_infinitif_gerondif_composes`) | 182 | 16 | 14 | 38.0 | F | 21.2 | aucune explication réelle, pas d'introduction |
+| 40 | fr_it | Ordre des pronoms avec impératif et infinitif (`l_it_pronoms_imperatif_infinitif`) | 160 | 18 | 19 | 38.0 | F | 21.1 | aucune explication réelle, pas d'introduction, cours très court |
+| 41 | de_fr | Unterwegs und Verkehr (`l_fr_transports`) | 226 | 18 | 20 | 48.0 | D | 21.1 | explication très maigre |
+| 42 | fr_es | Pronoms et verbes essentiels (`l_es_debutant_pronoms_verbes`) | 235 | 17 | 29 | 48.0 | D | 21.1 | explication très maigre |
+| 43 | de_fr | Conditionnel passé – die vollendete Möglichkeitsform (`l_fr_conditionnel_passe`) | 263 | 14 | 30 | 48.0 | D | 21.0 | explication très maigre |
+| 44 | fr_it | Les verbes pronominaux (`l_it_verbes_reflechis`) | 244 | 16 | 41 | 48.0 | D | 21.0 | explication très maigre |
+| 45 | fr_it | Les achats (`l_it_achats`) | 155 | 18 | 0 | 38.0 | F | 20.8 | aucune explication réelle, pas d'introduction, cours très court |
+| 46 | fr_it | L'imparfait (imperfetto) (`l_it_imparfait`) | 210 | 19 | 24 | 48.0 | D | 20.8 | explication très maigre |
+| 47 | de_fr | Komparativ – Vergleiche (`l_fr_comparatif`) | 222 | 11 | 9 | 38.0 | F | 20.6 | aucune explication réelle |
+| 48 | fr_it | Adjectifs et pronoms indéfinis (`l_it_indefinis`) | 143 | 19 | 12 | 38.0 | F | 20.6 | aucune explication réelle, pas d'introduction, cours très court |
+| 49 | fr_it | La période hypothétique (periodo ipotetico) (`l_it_periode_hypothetique`) | 212 | 12 | 9 | 38.0 | F | 20.6 | aucune explication réelle |
+| 50 | de_fr | Alphabet und Aussprache (`l_de_debutant_alphabet`) | 227 | 17 | 46 | 48.0 | D | 20.6 | explication très maigre |
 
 ## Top 30 des leçons les plus longues (tri par nombre de mots du cours)
 
@@ -104,34 +104,34 @@ Trié par `priorite` (gravité × volume). Les leçons déjà correctes sont vol
 |---:|---|---|---:|---:|---:|---:|---|
 | 1 | fr_cn | Calendrier Chinois (`l_cn_culture_calendrier_chinois`) | 1088 | 868 | 12 | 99.0 | A |
 | 2 | fr_es | Les adjectifs espagnols (`l_es_adjectifs`) | 790 | 541 | 19 | 99.0 | A |
-| 3 | fr_cn | Fetes Traditionnelles (`l_cn_culture_fetes_traditionnelles`) | 763 | 503 | 9 | 96.9 | A |
-| 4 | fr_cn | Histoire de la Langue (`l_cn_culture_histoire_de_la_langue`) | 729 | 598 | 12 | 99.0 | A |
-| 5 | fr_cn | HSK6 (`l_cn_caracteres_niveaux_hsk6`) | 716 | 452 | 12 | 99.0 | A |
-| 6 | fr_en | Les sons consonantiques (`l_en_sons_consonantiques`) | 712 | 525 | 10 | 99.0 | A |
-| 7 | fr_cn | Proverbes (`l_cn_expressions_idiomatiques_proverbes`) | 703 | 476 | 9 | 99.0 | A |
-| 8 | fr_cn | Radicaux Communs (`l_cn_caracteres_bases_radicaux_communs`) | 701 | 394 | 13 | 99.0 | A |
-| 9 | fr_cn | Chengyu (`l_cn_expressions_idiomatiques_chengyu`) | 663 | 570 | 12 | 96.0 | A |
-| 10 | fr_de | Verbes de modalité (`l_verbes_modalite`) | 663 | 342 | 52 | 100.0 | A |
-| 11 | fr_en | Les questions (`l_en_questions`) | 652 | 319 | 15 | 99.0 | A |
-| 12 | fr_cn | etiquette (`l_cn_culture_etiquette`) | 648 | 465 | 12 | 99.0 | A |
-| 13 | fr_es | Por vs Para (`l_es_por_para`) | 643 | 384 | 25 | 99.0 | A |
-| 14 | fr_cn | Expressions Courantes (`l_cn_expressions_idiomatiques_expressions_courantes`) | 641 | 513 | 10 | 99.0 | A |
-| 15 | fr_es | Les sons spécifiques de l'espagnol (`l_es_sons_specifiques`) | 631 | 511 | 16 | 99.0 | A |
-| 16 | fr_es | La construction de la phrase (`l_es_construction_phrase`) | 620 | 492 | 8 | 93.9 | A |
-| 17 | fr_en | Le présent simple (`l_en_present_simple`) | 617 | 298 | 8 | 99.0 | A |
-| 18 | fr_cn | HSK5 (`l_cn_caracteres_niveaux_hsk5`) | 616 | 417 | 14 | 99.0 | A |
-| 19 | fr_es | L'accentuation espagnole (`l_es_accentuation`) | 616 | 415 | 16 | 99.0 | A |
-| 20 | fr_de | Déclinaisons des adjectifs (`l_adjectifs_declinaisons`) | 613 | 284 | 35 | 100.0 | A |
-| 21 | fr_de | Déclinaisons des noms (`l_declinaisons_noms`) | 607 | 347 | 36 | 97.0 | A |
-| 22 | fr_jp | Phrases Conditionnelles (`l_jp_grammaire_structures_avancees_phrases_conditionnelles`) | 605 | 458 | 12 | 99.0 | A |
-| 23 | fr_kr | Les fêtes traditionnelles (`l_kr_culture_fetes`) | 605 | 325 | 12 | 99.0 | A |
-| 24 | fr_cn | Comparaisons (`l_cn_grammaire_structures_avancees_comparaisons`) | 600 | 177 | 12 | 99.0 | A |
-| 25 | fr_cn | Passe (`l_cn_verbes_et_temps_expressions_temporelles_passe`) | 600 | 412 | 12 | 99.0 | A |
-| 26 | fr_en | La négation (`l_en_negation`) | 594 | 225 | 10 | 98.2 | A |
-| 27 | fr_es | Les verbes espagnols (`l_es_verbes`) | 594 | 235 | 16 | 99.0 | A |
-| 28 | fr_jp | Verbes (`l_jp_parties_du_discours_verbes`) | 591 | 484 | 12 | 99.0 | A |
-| 29 | fr_es | Les conjonctions (`l_es_conjonctions`) | 590 | 461 | 16 | 99.0 | A |
-| 30 | fr_cn | Permission Ke Yi (`l_cn_verbes_et_temps_modalites_permission_ke_yi`) | 589 | 312 | 12 | 99.0 | A |
+| 3 | fr_it | Art, musique et cinéma (`l_it_art_musique_cinema`) | 783 | 653 | 35 | 93.0 | A |
+| 4 | fr_cn | Fetes Traditionnelles (`l_cn_culture_fetes_traditionnelles`) | 763 | 503 | 9 | 96.9 | A |
+| 5 | fr_it | Médias, technologie et environnement (`l_it_medias_environnement`) | 736 | 627 | 39 | 93.0 | A |
+| 6 | fr_cn | Histoire de la Langue (`l_cn_culture_histoire_de_la_langue`) | 729 | 598 | 12 | 99.0 | A |
+| 7 | fr_cn | HSK6 (`l_cn_caracteres_niveaux_hsk6`) | 716 | 452 | 12 | 99.0 | A |
+| 8 | fr_en | Les sons consonantiques (`l_en_sons_consonantiques`) | 712 | 525 | 10 | 99.0 | A |
+| 9 | fr_it | L'Italie contemporaine (`l_it_italie_contemporaine`) | 710 | 584 | 34 | 93.0 | A |
+| 10 | fr_cn | Proverbes (`l_cn_expressions_idiomatiques_proverbes`) | 703 | 476 | 9 | 99.0 | A |
+| 11 | fr_cn | Radicaux Communs (`l_cn_caracteres_bases_radicaux_communs`) | 701 | 394 | 13 | 99.0 | A |
+| 12 | fr_it | La cuisine et les recettes (`l_it_cuisine_recettes`) | 695 | 558 | 36 | 93.0 | A |
+| 13 | fr_it | Hôtel et voyage (`l_it_hotel_voyage`) | 682 | 565 | 34 | 93.0 | A |
+| 14 | fr_cn | Chengyu (`l_cn_expressions_idiomatiques_chengyu`) | 663 | 570 | 12 | 96.0 | A |
+| 15 | fr_de | Verbes de modalité (`l_verbes_modalite`) | 663 | 342 | 52 | 100.0 | A |
+| 16 | fr_en | Les questions (`l_en_questions`) | 652 | 319 | 15 | 99.0 | A |
+| 17 | fr_cn | etiquette (`l_cn_culture_etiquette`) | 648 | 465 | 12 | 99.0 | A |
+| 18 | fr_es | Por vs Para (`l_es_por_para`) | 643 | 384 | 25 | 99.0 | A |
+| 19 | fr_cn | Expressions Courantes (`l_cn_expressions_idiomatiques_expressions_courantes`) | 641 | 513 | 10 | 99.0 | A |
+| 20 | fr_es | Les sons spécifiques de l'espagnol (`l_es_sons_specifiques`) | 631 | 511 | 16 | 99.0 | A |
+| 21 | fr_es | La construction de la phrase (`l_es_construction_phrase`) | 620 | 492 | 8 | 93.9 | A |
+| 22 | fr_en | Le présent simple (`l_en_present_simple`) | 617 | 298 | 8 | 99.0 | A |
+| 23 | fr_cn | HSK5 (`l_cn_caracteres_niveaux_hsk5`) | 616 | 417 | 14 | 99.0 | A |
+| 24 | fr_es | L'accentuation espagnole (`l_es_accentuation`) | 616 | 415 | 16 | 99.0 | A |
+| 25 | fr_de | Déclinaisons des adjectifs (`l_adjectifs_declinaisons`) | 613 | 284 | 35 | 100.0 | A |
+| 26 | fr_de | Déclinaisons des noms (`l_declinaisons_noms`) | 607 | 347 | 36 | 97.0 | A |
+| 27 | fr_jp | Phrases Conditionnelles (`l_jp_grammaire_structures_avancees_phrases_conditionnelles`) | 605 | 458 | 12 | 99.0 | A |
+| 28 | fr_kr | Les fêtes traditionnelles (`l_kr_culture_fetes`) | 605 | 325 | 12 | 99.0 | A |
+| 29 | fr_cn | Comparaisons (`l_cn_grammaire_structures_avancees_comparaisons`) | 600 | 177 | 12 | 99.0 | A |
+| 30 | fr_cn | Passe (`l_cn_verbes_et_temps_expressions_temporelles_passe`) | 600 | 412 | 12 | 99.0 | A |
 
 ## Top 30 des fiches les plus grosses (nombre d'entrées de fiche)
 
@@ -172,11 +172,6 @@ Trié par `priorite` (gravité × volume). Les leçons déjà correctes sont vol
 
 | Leçon | Mots cours | Prose | Fiche | Score | Note | Priorité | Problèmes |
 |---|---:|---:|---:|---:|---|---:|---|
-| Médias, technologie et environnement (`l_it_medias_environnement`) | 200 | 0 | 39 | 38.0 | F | 36.6 | aucune explication réelle, pas d'introduction |
-| La cuisine et les recettes (`l_it_cuisine_recettes`) | 207 | 0 | 36 | 38.0 | F | 35.2 | aucune explication réelle, pas d'introduction |
-| Art, musique et cinéma (`l_it_art_musique_cinema`) | 211 | 0 | 35 | 38.0 | F | 34.8 | aucune explication réelle, pas d'introduction |
-| Hôtel et voyage (`l_it_hotel_voyage`) | 216 | 0 | 34 | 38.0 | F | 34.5 | aucune explication réelle, pas d'introduction |
-| L'Italie contemporaine (`l_it_italie_contemporaine`) | 213 | 0 | 34 | 38.0 | F | 34.3 | aucune explication réelle, pas d'introduction |
 | Ville, itinéraires et tourisme (`l_it_ville_tourisme`) | 194 | 0 | 34 | 38.0 | F | 33.1 | aucune explication réelle, pas d'introduction |
 | Fêtes et calendrier culturel (`l_it_fetes_calendrier`) | 225 | 0 | 29 | 38.0 | F | 31.9 | aucune explication réelle, pas d'introduction |
 | La maison et le logement (`l_it_maison_logement`) | 189 | 0 | 32 | 38.0 | F | 31.6 | aucune explication réelle, pas d'introduction |
@@ -255,6 +250,11 @@ Trié par `priorite` (gravité × volume). Les leçons déjà correctes sont vol
 | Possessifs et démonstratifs (`l_it_possessifs_demonstratifs`) | 297 | 71 | 19 | 76.8 | B | 11.3 | — |
 | Consonnes doubles et sons difficiles (`l_it_consonnes_sons`) | 265 | 83 | 26 | 77.9 | B | 11.6 | pas d'introduction |
 | Accent tonique et orthographe (`l_it_accent_tonique`) | 359 | 99 | 30 | 85.1 | A | 9.8 | — |
+| Art, musique et cinéma (`l_it_art_musique_cinema`) | 783 | 653 | 35 | 93.0 | A | 7.9 | — |
+| Médias, technologie et environnement (`l_it_medias_environnement`) | 736 | 627 | 39 | 93.0 | A | 7.9 | — |
+| La cuisine et les recettes (`l_it_cuisine_recettes`) | 695 | 558 | 36 | 93.0 | A | 7.4 | — |
+| L'Italie contemporaine (`l_it_italie_contemporaine`) | 710 | 584 | 34 | 93.0 | A | 7.3 | — |
+| Hôtel et voyage (`l_it_hotel_voyage`) | 682 | 565 | 34 | 93.0 | A | 7.2 | — |
 | Prononciation — voyelles, rythme et variations (`l_it_prononciation_avancee`) | 367 | 146 | 40 | 97.2 | A | 2.2 | — |
 | Alphabet et prononciation (`l_it_debutant_alphabet`) | 353 | 165 | 21 | 100.0 | A | 0.0 | — |
 
