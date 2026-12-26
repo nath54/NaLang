@@ -2,80 +2,79 @@
 
 [center]__________[/center]
 
-Les nombres servent à donner un âge, un prix, une heure ou un numéro. En italien, l'âge se dit avec `avere` (avoir).
+Les nombres italiens servent à donner un âge, un prix, une heure ou un numéro. De 0 à 20, il faut mémoriser les formes : `0 zero`, `1 uno`, `2 due`, `3 tre`, `4 quattro`, `5 cinque`, `6 sei`, `7 sette`, `8 otto`, `9 nove`, `10 dieci`, `11 undici`, `12 dodici`, `13 tredici`, `14 quattordici`, `15 quindici`, `16 sedici`, `17 diciassette`, `18 diciotto`, `19 diciannove`, `20 venti`. Les dizaines se forment avec `-anta` : `30 trenta`, `40 quaranta`, `50 cinquanta`, `60 sessanta`, `70 settanta`, `80 ottanta`, `90 novanta`, et `100` se dit `cento`. Devant `uno` ou `otto`, la voyelle finale de la dizaine tombe souvent : `ventuno` (21), `ventotto` (28), `trentuno` (31). Les nombres composés qui finissent par `tre` prennent un accent aigu final : `23 ventitré`, `33 trentatré`, `43 quarantatré`, `103 centotré`, alors que `tre` seul s'écrit sans accent. Enfin, l'âge se dit avec `avere` (« avoir ») : `Quanti anni hai ?` (« Quel âge as-tu ? »), `Ho venti anni.` (« J'ai vingt ans »), `Mio fratello ha otto anni.` (« Mon frère a huit ans »). Cette leçon présente les nombres et l'âge dans des tableaux.
 
 [font_size=24][color=#4B0082]1. De 0 à 20[/color][/font_size]
 
-[code]
-0 zero [color=#008000](zéro)[/color]
-1 uno [color=#008000](un)[/color]
-2 due [color=#008000](deux)[/color]
-3 tre [color=#008000](trois)[/color]
-4 quattro [color=#008000](quatre)[/color]
-5 cinque [color=#008000](cinq)[/color]
-6 sei [color=#008000](six)[/color]
-7 sette [color=#008000](sept)[/color]
-8 otto [color=#008000](huit)[/color]
-9 nove [color=#008000](neuf)[/color]
-10 dieci [color=#008000](dix)[/color]
-11 undici [color=#008000](onze)[/color]
-12 dodici [color=#008000](douze)[/color]
-13 tredici [color=#008000](treize)[/color]
-14 quattordici [color=#008000](quatorze)[/color]
-15 quindici [color=#008000](quinze)[/color]
-16 sedici [color=#008000](seize)[/color]
-17 diciassette [color=#008000](dix-sept)[/color]
-18 diciotto [color=#008000](dix-huit)[/color]
-19 diciannove [color=#008000](dix-neuf)[/color]
-20 venti [color=#008000](vingt)[/color]
-[/code]
+Les nombres de 0 à 20 sont : `0 zero`, `1 uno`, `2 due`, `3 tre`, `4 quattro`, `5 cinque`, `6 sei`, `7 sette`, `8 otto`, `9 nove`, `10 dieci`, `11 undici`, `12 dodici`, `13 tredici`, `14 quattordici`, `15 quindici`, `16 sedici`, `17 diciassette`, `18 diciotto`, `19 diciannove`, `20 venti`. Remarque les formes irrégulières `tre`, `diciassette`, `diciotto`, `diciannove` et l'accent de `ventitré` au-delà de 20.
+
+[table=4]
+    [cell][b]Nombre[/b][/cell][cell][b]Italien[/b][/cell][cell][b]Français[/b][/cell][cell][b]Note[/b][/cell]
+    [cell]0[/cell][cell]zero[/cell][cell]zéro[/cell][cell]base[/cell]
+    [cell]1[/cell][cell]uno[/cell][cell]un[/cell][cell]base[/cell]
+    [cell]2[/cell][cell]due[/cell][cell]deux[/cell][cell]base[/cell]
+    [cell]3[/cell][cell]tre[/cell][cell]trois[/cell][cell]sans accent seul[/cell]
+    [cell]4[/cell][cell]quattro[/cell][cell]quatre[/cell][cell]base[/cell]
+    [cell]5[/cell][cell]cinque[/cell][cell]cinq[/cell][cell]base[/cell]
+    [cell]6[/cell][cell]sei[/cell][cell]six[/cell][cell]base[/cell]
+    [cell]7[/cell][cell]sette[/cell][cell]sept[/cell][cell]base[/cell]
+    [cell]8[/cell][cell]otto[/cell][cell]huit[/cell][cell]base[/cell]
+    [cell]9[/cell][cell]nove[/cell][cell]neuf[/cell][cell]base[/cell]
+    [cell]10[/cell][cell]dieci[/cell][cell]dix[/cell][cell]base[/cell]
+    [cell]11[/cell][cell]undici[/cell][cell]onze[/cell][cell]base[/cell]
+    [cell]12[/cell][cell]dodici[/cell][cell]douze[/cell][cell]base[/cell]
+    [cell]13[/cell][cell]tredici[/cell][cell]treize[/cell][cell]base[/cell]
+    [cell]14[/cell][cell]quattordici[/cell][cell]quatorze[/cell][cell]base[/cell]
+    [cell]15[/cell][cell]quindici[/cell][cell]quinze[/cell][cell]base[/cell]
+    [cell]16[/cell][cell]sedici[/cell][cell]seize[/cell][cell]base[/cell]
+    [cell]17[/cell][cell]diciassette[/cell][cell]dix-sept[/cell][cell]base[/cell]
+    [cell]18[/cell][cell]diciotto[/cell][cell]dix-huit[/cell][cell]base[/cell]
+    [cell]19[/cell][cell]diciannove[/cell][cell]dix-neuf[/cell][cell]base[/cell]
+    [cell]20[/cell][cell]venti[/cell][cell]vingt[/cell][cell]base[/cell]
+[/table]
 
 [font_size=24][color=#4B0082]2. Dizaines et nombres composés[/color][/font_size]
 
-[code]
-21 ventuno [color=#008000](vingt et un)[/color]
-22 ventidue [color=#008000](vingt-deux)[/color]
-23 ventitré [color=#008000](vingt-trois)[/color]
-28 ventotto [color=#008000](vingt-huit)[/color]
-30 trenta [color=#008000](trente)[/color]
-31 trentuno [color=#008000](trente et un)[/color]
-33 trentatré [color=#008000](trente-trois)[/color]
-40 quaranta [color=#008000](quarante)[/color]
-43 quarantatré [color=#008000](quarante-trois)[/color]
-50 cinquanta [color=#008000](cinquante)[/color]
-53 cinquantatré [color=#008000](cinquante-trois)[/color]
-60 sessanta [color=#008000](soixante)[/color]
-63 sessantatré [color=#008000](soixante-trois)[/color]
-70 settanta [color=#008000](soixante-dix)[/color]
-73 settantatré [color=#008000](soixante-treize)[/color]
-80 ottanta [color=#008000](quatre-vingts)[/color]
-83 ottantatré [color=#008000](quatre-vingt-trois)[/color]
-90 novanta [color=#008000](quatre-vingt-dix)[/color]
-93 novantatré [color=#008000](quatre-vingt-treize)[/color]
-100 cento [color=#008000](cent)[/color]
-103 centotré [color=#008000](cent trois)[/color]
-[/code]
+Les dizaines sont `trenta` (30), `quaranta` (40), `cinquanta` (50), `sessanta` (60), `settanta` (70), `ottanta` (80), `novanta` (90). On combine la dizaine et l'unité sans espace : `21 ventuno`, `30 trenta`, `33 trentatré`, `40 quaranta`, `43 quarantatré`, `50 cinquanta`, `60 sessanta`, `70 settanta`, `80 ottanta`, `90 novanta`, `100 cento`, `103 centotré`. Devant `uno` et `otto`, la voyelle finale de la dizaine tombe : `ventuno`, `ventotto`, `trentuno`. Les nombres en `-tré` prennent un accent aigu : `ventitré`, `trentatré`, `quarantatré`, `centotré`.
 
-Devant `uno` ou `otto`, la voyelle finale de la dizaine tombe souvent : `ventuno`, `ventotto`, `trentuno`.
+[table=4]
+    [cell][b]Nombre[/b][/cell][cell][b]Italien[/b][/cell][cell][b]Français[/b][/cell][cell][b]Règle[/b][/cell]
+    [cell]21[/cell][cell]ventuno[/cell][cell]vingt et un[/cell][cell]voyelle tombée[/cell]
+    [cell]23[/cell][cell]ventitré[/cell][cell]vingt-trois[/cell][cell]accent aigu[/cell]
+    [cell]30[/cell][cell]trenta[/cell][cell]trente[/cell][cell]dizaine[/cell]
+    [cell]33[/cell][cell]trentatré[/cell][cell]trente-trois[/cell][cell]accent aigu[/cell]
+    [cell]40[/cell][cell]quaranta[/cell][cell]quarante[/cell][cell]dizaine[/cell]
+    [cell]43[/cell][cell]quarantatré[/cell][cell]quarante-trois[/cell][cell]accent aigu[/cell]
+    [cell]50[/cell][cell]cinquanta[/cell][cell]cinquante[/cell][cell]dizaine[/cell]
+    [cell]60[/cell][cell]sessanta[/cell][cell]soixante[/cell][cell]dizaine[/cell]
+    [cell]70[/cell][cell]settanta[/cell][cell]soixante-dix[/cell][cell]dizaine[/cell]
+    [cell]80[/cell][cell]ottanta[/cell][cell]quatre-vingts[/cell][cell]dizaine[/cell]
+    [cell]90[/cell][cell]novanta[/cell][cell]quatre-vingt-dix[/cell][cell]dizaine[/cell]
+    [cell]100[/cell][cell]cento[/cell][cell]cent[/cell][cell]centaine[/cell]
+    [cell]103[/cell][cell]centotré[/cell][cell]cent trois[/cell][cell]accent aigu[/cell]
+[/table]
 
-[font_size=24][color=#4B0082]3. Accent des nombres en -tré[/color][/font_size]
+[font_size=24][color=#4B0082]3. L'âge avec avere[/color][/font_size]
 
-Le nombre `tre` s'écrit sans accent seul, mais les nombres composés qui finissent par `tre` prennent un accent aigu sur le `e` final : `ventitré`, `trentatré`, `quarantatré`, `centotré`. On n'écrit pas `ventitre` sans accent.
+En italien, l'âge se dit avec `avere` (« avoir ») : `Quanti anni hai ?` (« Quel âge as-tu ? »), `Ho venti anni.` (« J'ai vingt ans »), `Ho quindici anni.` (« J'ai quinze ans »), `Ho ventitré anni.` (« J'ai vingt-trois ans »). À la 3e personne, on dit `Mio fratello ha otto anni.` (« Mon frère a huit ans »). On peut écrire les nombres en chiffres ou en lettres : `Ho 20 anni.` / `Ho venti anni.`, `Mio fratello ha 8 anni.` / `Mio fratello ha otto anni.`, `Ho 15 anni.` / `Ho quindici anni.`, `Ho 23 anni.` / `Ho ventitré anni.`. L'expression `anni` reste toujours au pluriel.
 
-[font_size=24][color=#4B0082]4. L'âge[/color][/font_size]
-
-[code]
-Quanti anni hai ? [color=#008000](Quel âge as-tu ?)[/color]
-Ho venti anni. [color=#008000](J'ai vingt ans.)[/color]
-Ho ventitré anni. [color=#008000](J'ai vingt-trois ans.)[/color]
-Mio fratello ha otto anni. [color=#008000](Mon frère a huit ans.)[/color]
-Ho quindici anni. [color=#008000](J'ai quinze ans.)[/color]
-[/code]
+[table=3]
+    [cell][b]Italien[/b][/cell][cell][b]Français[/b][/cell][cell][b]Remarque[/b][/cell]
+    [cell]Quanti anni hai ?[/cell][cell]Quel âge as-tu ?[/cell][cell]avoir, 2e personne[/cell]
+    [cell]Ho 20 anni. / Ho venti anni.[/cell][cell]J’ai 20 ans. / J’ai vingt ans.[/cell][cell]chiffres / lettres[/cell]
+    [cell]Mio fratello ha 8 anni. / Mio fratello ha otto anni.[/cell][cell]Mon frère a 8 ans. / Mon frère a huit ans.[/cell][cell]avere, 3e personne[/cell]
+    [cell]Ho 15 anni. / Ho quindici anni.[/cell][cell]J’ai 15 ans. / J’ai quinze ans.[/cell][cell]chiffres / lettres[/cell]
+    [cell]Ho 23 anni. / Ho ventitré anni.[/cell][cell]J’ai 23 ans. / J’ai vingt-trois ans.[/cell][cell]accent de ventitré[/cell]
+[/table]
 
 [center][color=#808080]__________[/color][/center]
 
 [font_size=20][color=#4B0082]Points clés à retenir :[/color][/font_size]
 
-[indent][color=#FF0000]1.[/color] Les nombres de 0 à 20 ont des formes propres.
-[color=#FF0000]2.[/color] Les dizaines se forment avec `-anta` et se combinent avec les unités.
-[color=#FF0000]3.[/color] Devant `uno` et `otto`, la voyelle de la dizaine tombe souvent ; les nombres composés en `-tré` prennent un accent aigu final.[/indent]
+[indent][color=#FF0000]1.[/color] Nombres de 0 à 20 : `zero`, `uno`, `due`, `tre`, `quattro`, `cinque`, `sei`, `sette`, `otto`, `nove`, `dieci`, `undici`, `dodici`, `tredici`, `quattordici`, `quindici`, `sedici`, `diciassette`, `diciotto`, `diciannove`, `venti`.
+[color=#FF0000]2.[/color] Dizaines : `trenta`, `quaranta`, `cinquanta`, `sessanta`, `settanta`, `ottanta`, `novanta`, `cento`.
+[color=#FF0000]3.[/color] Voyelle tombée devant `uno`/`otto` : `ventuno`, `ventotto`, `trentuno` ; accent aigu des composés en `-tré` : `ventitré`, `trentatré`, `quarantatré`, `centotré`.
+[color=#FF0000]4.[/color] L'âge se dit avec `avere` : `Quanti anni hai ?`, `Ho venti anni.`, `Mio fratello ha otto anni.`.
+[color=#FF0000]5.[/color] On peut écrire en chiffres ou en lettres : `Ho 20 anni.` / `Ho venti anni.`, `Ho 23 anni.` / `Ho ventitré anni.`.[/indent]
+
+[center][font_size=18][color=#808080]Con i numeri e l'età puoi parlare di quantità, prezzi e persone. (Avec les nombres et l'âge, tu peux parler de quantités, de prix et de personnes.)[/color][/font_size][/center]

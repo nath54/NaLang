@@ -1,6 +1,7 @@
 paire,unite,lecon_id,titre,difficulte,mots_cours,mots_explication,phrases_explication,intro_mots,sections,lignes_code,exemples,entrees_fiche,alignement_fiche,exercices,sous_themes,types_exercices,exercices_expliques,exercices_invalides,score_qualite,note,priorite,problemes
 fr_cn,Culture chinoise,l_cn_culture_calendrier_chinois,Calendrier Chinois,78,1088,868,44,53,5,17,27,12,1.0,12,1,typing,12,0,99.0,A,1.2,
 fr_it,"Culture, études et société italiennes",l_it_cuisine_traditions,Cuisine et traditions régionales,77,817,684,27,91,3,0,0,29,1.0,9,3,"cloze,mcq",9,0,93.0,A,7.7,
+fr_it,Débutant — les vraies bases,l_it_debutant_nombres,Nombres et âge,10,802,660,42,176,3,0,0,33,1.0,16,4,"cloze,mcq,typing",16,0,93.0,A,7.9,
 fr_es,Grammaire — les bases,l_es_adjectifs,Les adjectifs espagnols,38,790,541,27,47,4,20,18,19,1.0,12,1,typing,12,0,99.0,A,1.0,
 fr_it,"Culture, études et société italiennes",l_it_art_musique_cinema,"Art, musique et cinéma",78,783,653,39,64,3,0,0,35,1.0,9,3,"cloze,mcq",9,0,93.0,A,7.9,
 fr_it,Débutant — les vraies bases,l_it_debutant_pronoms_verbes,Pronoms et verbes essentiels,8,769,637,27,79,4,0,0,23,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,7.0,
@@ -25,6 +26,7 @@ fr_it,Grammaire — précisions,l_it_prepositions_avancees,Prépositions de temp
 fr_it,Modes et formes verbales,l_it_voix_passive,La voix passive (voce passiva),52,713,588,46,125,3,0,0,14,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,6.0,
 fr_en,Prononciation,l_en_sons_consonantiques,Les sons consonantiques,36,712,525,50,38,6,21,31,10,1.0,10,1,typing,10,0,99.0,A,0.8,
 fr_it,Vocabulaire thématique,l_it_ville_tourisme,"Ville, itinéraires et tourisme",44,711,555,26,64,3,0,0,34,1.0,9,3,"cloze,mcq",9,0,93.0,A,7.4,
+de_fr,Zeiten und Redewiedergabe,l_fr_causatif_faire,Kausativ: faire + Infinitiv,85,710,571,66,202,3,0,0,10,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,5.7,
 fr_it,"Culture, études et société italiennes",l_it_italie_contemporaine,L'Italie contemporaine,80,710,584,29,79,3,0,0,34,1.0,9,3,"cloze,mcq",9,0,93.0,A,7.3,
 de_fr,Zeiten und Redewiedergabe,l_fr_conditionnel_passe,Conditionnel passé – die vollendete Möglichkeitsform,73,707,570,31,80,3,0,0,14,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,5.9,
 fr_it,"Vie pratique — santé, logement, travail, cuisine",l_it_maison_logement,La maison et le logement,34,707,553,34,68,3,0,0,32,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,7.2,
@@ -39,6 +41,7 @@ fr_it,Vocabulaire thématique,l_it_vetements_couleurs,Vêtements et couleurs,40,
 fr_it,Modes et formes verbales,l_it_subjonctif_passe,Le subjonctif passé (congiuntivo passato),48,686,541,26,121,3,0,0,15,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,5.9,
 de_fr,Grammatik – Vertiefung,l_fr_voix_passive,Passiv,67,682,543,42,113,3,0,0,12,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,5.6,
 fr_it,Vocabulaire thématique,l_it_hotel_voyage,Hôtel et voyage,46,682,565,32,57,3,0,0,34,1.0,9,3,"cloze,mcq",9,0,93.0,A,7.2,
+fr_en,Débutant — les vraies bases,l_en_debutant_phrases_questions,Phrases simples et questions,27,681,551,54,190,3,0,0,12,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,5.6,
 fr_it,Modes et formes verbales,l_it_subjonctif_imparfait,Le subjonctif imparfait (congiuntivo imperfetto),49,680,544,22,67,3,0,0,19,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,6.1,
 fr_it,Vie quotidienne,l_it_heure_date,L'heure et la date,16,675,541,40,80,3,0,0,19,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,6.1,
 fr_it,Grammaire avancée,l_it_periode_hypothetique,La période hypothétique (periodo ipotetico),56,673,511,35,84,3,0,0,12,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,5.6,
@@ -100,6 +103,7 @@ fr_it,"Temps — imparfait, futur et conditionnel",l_it_futur_anterieur,Le futur
 fr_cn,Verbes et temps,l_cn_verbes_et_temps_modalites_permission_ke_yi,Permission Ke Yi,69,589,312,20,48,4,14,18,12,1.0,12,1,typing,12,0,99.0,A,0.7,
 de_fr,Alltag und Kommunikation,l_fr_achats,Einkaufen und Preise,42,588,480,39,86,3,0,0,16,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,5.2,
 fr_it,"Temps — imparfait, futur et conditionnel",l_it_conditionnel_passe,Le conditionnel passé (condizionale passato),46,588,467,23,136,3,0,0,15,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,5.2,
+fr_it,"Temps — imparfait, futur et conditionnel",l_it_plus_que_parfait,Le plus-que-parfait (trapassato prossimo),43,587,468,25,133,3,0,0,13,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,5.0,
 fr_de,"Expressions, quantités et prononciation",l_proverbes,Proverbes,81,586,489,40,48,3,0,6,9,1.0,8,1,typing,8,0,96.2,A,2.6,
 fr_it,"Grammaire avancée — pronoms, récit et formes composées",l_it_pronoms_toniques,Pronoms toniques et disjoints,70,586,469,26,122,3,0,0,17,1.0,9,3,"cloze,mcq",9,0,93.0,A,5.3,
 fr_it,Pronoms — compléments et relatifs,l_it_pronoms_directs,Les pronoms compléments directs,36,584,461,31,136,3,0,0,17,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,5.3,
@@ -132,6 +136,7 @@ fr_de,Conjugaison avancée — modes et temps,l_futur_anterieur,Futur antérieur
 fr_es,Grammaire — les bases,l_es_articles,Les articles espagnols,37,556,410,31,45,5,12,13,16,1.0,12,1,typing,12,0,99.0,A,0.7,
 fr_es,Grammaire avancée,l_es_comparatifs_superlatifs,Comparatifs et superlatifs,50,551,317,24,38,4,21,28,16,1.0,12,1,typing,12,0,99.0,A,0.7,
 fr_en,Débutant — les vraies bases,l_en_debutant_salutations,Salutations et se présenter,10,550,439,34,83,3,0,0,18,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,5.1,
+fr_cn,Débutant — les vraies bases,l_cn_debutant_pinyin,Pinyin et tons,4,548,446,19,147,3,0,0,14,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,4.8,
 fr_cn,Verbes et temps,l_cn_verbes_et_temps_modalites_necessite_yao_de,Necessite Yao De,68,545,305,24,49,4,24,30,8,1.0,8,1,typing,8,0,99.0,A,0.6,
 fr_de,Conjugaison avancée — modes et temps,l_verbes_forts,Verbes forts,65,544,239,11,47,4,29,28,51,0.98,20,1,typing,20,0,99.0,A,1.1,
 fr_cn,Caractères chinois,l_cn_caracteres_bases_ordre_des_traits,Ordre des Traits,20,543,327,20,53,4,18,21,15,0.8,12,1,typing,12,0,99.0,A,0.7,
@@ -484,7 +489,6 @@ en_fr,Advanced Past Tenses,l_plus_que_parfait,The Plus-que-parfait,54,331,254,18
 fr_jp,Écriture,l_jp_ecriture_kanji_bases_traits_fondamentaux,Traits Fondamentaux,31,330,266,22,36,3,10,16,12,1.0,12,1,typing,12,0,96.0,A,1.8,
 en_fr,Conditional and Subjunctive,l_conditionnel,The Conditionnel Présent,56,329,245,19,21,5,0,0,28,1.0,15,3,"cloze,mcq,typing",15,0,93.0,A,4.3,
 fr_es,Conjugaison — subjonctif,l_es_subjonctif_futur,Le futur du subjonctif,76,327,323,16,47,2,0,4,12,0.333,4,1,typing,4,0,84.9,B,6.8,fiche mal couverte par le cours
-fr_it,Débutant — les vraies bases,l_it_debutant_nombres,Nombres et âge,10,327,70,5,22,4,47,47,33,1.0,16,4,"cloze,mcq,typing",16,0,76.7,B,15.3,
 fr_de,Débutant — les vraies bases,l_debutant_pronoms_verbes,Pronoms et verbes essentiels,10,326,151,13,22,5,28,4,31,1.0,12,3,"cloze,mcq,typing",12,0,94.0,A,3.8,
 en_fr,Determiners,l_adjectifs_possessifs_demonstratifs,Possessive and Demonstrative Adjectives,70,323,240,14,15,4,0,0,40,1.0,14,3,"cloze,mcq,typing",14,0,93.0,A,5.1,
 fr_kr,Grammaire — les bases,l_kr_phrases_simples,Les phrases simples,43,323,221,20,53,3,4,10,10,0.8,12,1,typing,12,0,99.0,A,0.4,
@@ -543,14 +547,11 @@ fr_it,Pronoms — compléments et relatifs,l_it_ci_ne,Les pronoms ci et ne,40,21
 fr_es,Débutant — les vraies bases,l_es_debutant_alphabet,Alphabet et prononciation,4,211,122,12,19,3,7,6,14,1.0,12,3,"cloze,mcq,typing",12,0,87.1,A,4.5,
 fr_it,Pronoms — compléments et relatifs,l_it_pronoms_combines,Les pronoms combinés,38,210,51,4,42,2,16,10,14,1.0,12,3,"cloze,mcq,typing",12,0,66.3,C,11.8,
 fr_it,Grammaire — les bases,l_it_present_reguliers,Le présent des verbes réguliers,31,204,51,3,23,4,17,11,18,1.0,12,3,"cloze,mcq,typing",12,0,65.3,C,13.3,
-de_fr,Zeiten und Redewiedergabe,l_fr_causatif_faire,Kausativ: faire + Infinitiv,85,198,34,3,16,3,11,11,10,0.9,12,3,"cloze,mcq,typing",12,0,48.0,D,15.5,explication très maigre
 fr_es,Conjugaison — subjonctif,l_es_subjonctif_passe,Le passé du subjonctif,72,198,194,9,36,2,0,2,11,0.091,5,1,typing,5,0,79.4,B,6.4,fiche mal couverte par le cours
 de_fr,Grammatik – Vertiefung,l_fr_adverbes,Adverbien,55,196,57,4,21,3,24,24,20,1.0,12,3,"cloze,mcq,typing",12,0,68.8,C,12.4,
 fr_es,Débutant — les vraies bases,l_es_debutant_phrases_questions,Phrases simples et questions,30,193,55,4,25,3,14,14,14,1.0,12,3,"cloze,mcq,typing",12,0,68.3,C,10.5,
 fr_es,Conjugaison — indicatif,l_es_futur_simple,Le futur simple de l'indicatif,65,182,177,11,36,2,0,3,14,0.214,6,1,typing,6,0,81.0,B,6.1,fiche mal couverte par le cours
 fr_en,Débutant — les vraies bases,l_en_debutant_alphabet,Alphabet et prononciation,4,175,53,5,15,3,8,8,15,0.933,12,3,"cloze,mcq,typing",12,0,68.5,C,10.2,cours très court
-fr_it,"Temps — imparfait, futur et conditionnel",l_it_plus_que_parfait,Le plus-que-parfait (trapassato prossimo),43,174,41,3,27,3,14,14,13,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,15.8,explication très maigre; cours très court
-fr_en,Débutant — les vraies bases,l_en_debutant_phrases_questions,Phrases simples et questions,27,172,44,3,23,3,12,12,12,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,15.2,explication très maigre; cours très court
 fr_es,Débutant — les vraies bases,l_es_debutant_genres_articles,Genres et articles,37,169,90,5,18,3,8,8,14,1.0,12,3,"cloze,mcq,typing",12,0,75.9,B,7.5,cours très court
 de_fr,Anfänger – die echten Grundlagen,l_de_debutant_articles_pluriels,Artikel und Plural,14,165,51,5,17,2,14,14,14,1.0,12,3,"cloze,mcq,typing",12,0,67.6,C,9.9,cours très court
 fr_es,Conjugaison — indicatif,l_es_plus_que_parfait,Le plus-que-parfait de l'indicatif,63,160,154,9,32,2,0,1,10,0.1,5,1,typing,5,0,76.5,B,6.1,cours très court; fiche mal couverte par le cours
@@ -565,7 +566,6 @@ fr_kr,Débutant — les vraies bases,l_kr_debutant_nombres,Nombres et âge,17,12
 fr_kr,Débutant — les vraies bases,l_kr_debutant_phrases_questions,Phrases simples et questions,21,119,32,3,21,3,12,12,12,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,12.4,explication très maigre; cours très court
 fr_es,Modes et formes verbales,l_es_infinitif,L'infinitif,81,116,115,8,84,1,0,0,12,0.0,7,1,typing,7,0,65.2,C,8.2,cours très court; fiche mal couverte par le cours
 fr_jp,Débutant — les vraies bases,l_jp_debutant_salutations,Salutations et se présenter,7,114,15,1,15,3,13,13,13,1.0,12,3,"cloze,mcq,typing",12,0,38.0,F,15.1,aucune explication réelle; cours très court
-fr_cn,Débutant — les vraies bases,l_cn_debutant_pinyin,Pinyin et tons,4,108,19,2,19,3,13,13,14,1.0,12,3,"cloze,mcq,typing",12,0,38.0,F,15.4,aucune explication réelle; cours très court
 fr_cn,Débutant — les vraies bases,l_cn_debutant_salutations,Salutations et se présenter,7,103,12,1,12,3,12,12,12,1.0,12,3,"cloze,mcq,typing",12,0,38.0,F,13.8,aucune explication réelle; cours très court
 fr_jp,Débutant — les vraies bases,l_jp_debutant_hiragana,Hiragana et sons de base,4,101,26,2,26,3,12,12,14,0.929,12,3,"cloze,mcq,typing",12,0,48.0,D,12.5,explication très maigre; cours très court
 fr_es,Modes et formes verbales,l_es_gerondif,Le gérondif,82,97,95,7,21,1,0,2,12,0.083,7,1,typing,7,0,62.6,C,8.1,cours très court; fiche mal couverte par le cours
