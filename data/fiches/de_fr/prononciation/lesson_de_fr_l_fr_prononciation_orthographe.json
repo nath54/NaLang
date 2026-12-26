@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_prononciation_orthographe",
+	"name": {
+		"de": "Aussprache und Rechtschreibung",
+		"fr": "Prononciation et orthographe"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_prononciation_orthographe",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_prononciation_orthographe_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Silbe"
+			],
+			"fr": [
+				"la syllabe"
+			],
+			"difficulty": 28
+		},
+		"l_fr_prononciation_orthographe_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Vokal"
+			],
+			"fr": [
+				"la voyelle"
+			],
+			"difficulty": 28
+		},
+		"l_fr_prononciation_orthographe_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das offene e"
+			],
+			"fr": [
+				"le e ouvert"
+			],
+			"difficulty": 28
+		},
+		"l_fr_prononciation_orthographe_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das geschlossene e"
+			],
+			"fr": [
+				"le e fermé"
+			],
+			"difficulty": 28
+		},
+		"l_fr_prononciation_orthographe_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Nasalvokal"
+			],
+			"fr": [
+				"la voyelle nasale"
+			],
+			"difficulty": 28
+		},
+		"l_fr_prononciation_orthographe_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Liaison"
+			],
+			"fr": [
+				"la liaison"
+			],
+			"difficulty": 28
+		},
+		"l_fr_prononciation_orthographe_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der stumme Buchstabe"
+			],
+			"fr": [
+				"la lettre muette"
+			],
+			"difficulty": 28
+		},
+		"l_fr_prononciation_orthographe_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der stumme Endkonsonant"
+			],
+			"fr": [
+				"la consonne finale muette"
+			],
+			"difficulty": 28
+		},
+		"l_fr_prononciation_orthographe_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Aussprache"
+			],
+			"fr": [
+				"la prononciation"
+			],
+			"difficulty": 28
+		},
+		"l_fr_prononciation_orthographe_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Akzent"
+			],
+			"fr": [
+				"l'accent"
+			],
+			"difficulty": 28
+		},
+		"l_fr_prononciation_orthographe_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Cedille"
+			],
+			"fr": [
+				"la cédille"
+			],
+			"difficulty": 28
+		},
+		"l_fr_prononciation_orthographe_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Trema"
+			],
+			"fr": [
+				"le tréma"
+			],
+			"difficulty": 28
+		}
+	}
+}

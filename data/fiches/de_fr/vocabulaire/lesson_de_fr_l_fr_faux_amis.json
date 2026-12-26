@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_faux_amis",
+	"name": {
+		"de": "Faux amis und Wortfallen",
+		"fr": "Les faux amis"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_faux_amis",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_faux_amis_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Buchhandlung"
+			],
+			"fr": [
+				"la librairie"
+			],
+			"difficulty": 48
+		},
+		"l_fr_faux_amis_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Bibliothek"
+			],
+			"fr": [
+				"la bibliothèque"
+			],
+			"difficulty": 48
+		},
+		"l_fr_faux_amis_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Gymnasium"
+			],
+			"fr": [
+				"le lycée"
+			],
+			"difficulty": 48
+		},
+		"l_fr_faux_amis_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Turnhalle"
+			],
+			"fr": [
+				"le gymnase"
+			],
+			"difficulty": 48
+		},
+		"l_fr_faux_amis_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Ausbildung"
+			],
+			"fr": [
+				"la formation"
+			],
+			"difficulty": 48
+		},
+		"l_fr_faux_amis_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Praktikum"
+			],
+			"fr": [
+				"le stage"
+			],
+			"difficulty": 48
+		},
+		"l_fr_faux_amis_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Gehalt"
+			],
+			"fr": [
+				"le salaire"
+			],
+			"difficulty": 48
+		},
+		"l_fr_faux_amis_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Fabrik"
+			],
+			"fr": [
+				"la fabrique"
+			],
+			"difficulty": 48
+		},
+		"l_fr_faux_amis_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Geschäft"
+			],
+			"fr": [
+				"le magasin"
+			],
+			"difficulty": 48
+		},
+		"l_fr_faux_amis_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Keller"
+			],
+			"fr": [
+				"la cave"
+			],
+			"difficulty": 48
+		},
+		"l_fr_faux_amis_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Ferien"
+			],
+			"fr": [
+				"les vacances"
+			],
+			"difficulty": 48
+		},
+		"l_fr_faux_amis_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Glück"
+			],
+			"fr": [
+				"la chance"
+			],
+			"difficulty": 48
+		}
+	}
+}

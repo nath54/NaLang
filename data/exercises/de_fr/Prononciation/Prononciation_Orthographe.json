@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_prononciation_orthographe",
+	"src": "de",
+	"dst": "fr",
+	"title": "Aussprache und Rechtschreibung – Übungen",
+	"subtopics": [
+		{
+			"id": "sons",
+			"title": "Silben und Vokale",
+			"exercises": [
+				{
+					"id": "l_fr_prononciation_orthographe_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la syllabe“?",
+					"choices": [
+						"die Silbe",
+						"der Vokal",
+						"die Liaison"
+					],
+					"answer": 0,
+					"explanation": "la syllabe = die Silbe."
+				},
+				{
+					"id": "l_fr_prononciation_orthographe_s01_ex02",
+					"type": "cloze",
+					"prompt": "der Vokal = la ___",
+					"translation": "der Vokal = la voyelle",
+					"answer": [
+						"voyelle"
+					],
+					"explanation": "la voyelle = der Vokal."
+				},
+				{
+					"id": "l_fr_prononciation_orthographe_s01_ex03",
+					"type": "cloze",
+					"prompt": "das offene e = le e ___",
+					"translation": "das offene e = le e ouvert",
+					"answer": [
+						"ouvert"
+					],
+					"explanation": "le e ouvert = das offene e."
+				},
+				{
+					"id": "l_fr_prononciation_orthographe_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Nasalvokal",
+					"answer": [
+						"la voyelle nasale"
+					],
+					"explanation": "la voyelle nasale = der Nasalvokal."
+				}
+			]
+		},
+		{
+			"id": "liaisons",
+			"title": "Liaisons und stumme Buchstaben",
+			"exercises": [
+				{
+					"id": "l_fr_prononciation_orthographe_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la liaison“?",
+					"choices": [
+						"die Liaison",
+						"der Akzent",
+						"die Silbe"
+					],
+					"answer": 0,
+					"explanation": "la liaison = die Liaison."
+				},
+				{
+					"id": "l_fr_prononciation_orthographe_s02_ex02",
+					"type": "cloze",
+					"prompt": "der stumme Buchstabe = la lettre ___",
+					"translation": "der stumme Buchstabe = la lettre muette",
+					"answer": [
+						"muette"
+					],
+					"explanation": "la lettre muette = der stumme Buchstabe."
+				},
+				{
+					"id": "l_fr_prononciation_orthographe_s02_ex03",
+					"type": "cloze",
+					"prompt": "der stumme Endkonsonant = la consonne finale ___",
+					"translation": "der stumme Endkonsonant = la consonne finale muette",
+					"answer": [
+						"muette"
+					],
+					"explanation": "la consonne finale muette = der stumme Endkonsonant."
+				},
+				{
+					"id": "l_fr_prononciation_orthographe_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Aussprache",
+					"answer": [
+						"la prononciation"
+					],
+					"explanation": "la prononciation = die Aussprache."
+				}
+			]
+		},
+		{
+			"id": "accents",
+			"title": "Akzente, Cedille und Trema",
+			"exercises": [
+				{
+					"id": "l_fr_prononciation_orthographe_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la cédille“?",
+					"choices": [
+						"die Cedille",
+						"das Trema",
+						"der Akzent"
+					],
+					"answer": 0,
+					"explanation": "la cédille = die Cedille."
+				},
+				{
+					"id": "l_fr_prononciation_orthographe_s03_ex02",
+					"type": "cloze",
+					"prompt": "der Akzent = l'___",
+					"translation": "der Akzent = l'accent",
+					"answer": [
+						"accent"
+					],
+					"explanation": "l'accent = der Akzent."
+				},
+				{
+					"id": "l_fr_prononciation_orthographe_s03_ex03",
+					"type": "cloze",
+					"prompt": "das Trema = le ___",
+					"translation": "das Trema = le tréma",
+					"answer": [
+						"tréma"
+					],
+					"explanation": "le tréma = das Trema."
+				},
+				{
+					"id": "l_fr_prononciation_orthographe_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: das geschlossene e",
+					"answer": [
+						"le e fermé"
+					],
+					"explanation": "le e fermé = das geschlossene e."
+				}
+			]
+		}
+	]
+}

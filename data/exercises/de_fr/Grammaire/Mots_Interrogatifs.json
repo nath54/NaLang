@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_mots_interrogatifs",
+	"src": "de",
+	"dst": "fr",
+	"title": "Fragewörter – Übungen",
+	"subtopics": [
+		{
+			"id": "personnes",
+			"title": "Personen, Sachen, Ort und Zeit",
+			"exercises": [
+				{
+					"id": "l_fr_mots_interrogatifs_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „qui“?",
+					"choices": [
+						"wer",
+						"wo",
+						"wann"
+					],
+					"answer": 0,
+					"explanation": "qui = wer."
+				},
+				{
+					"id": "l_fr_mots_interrogatifs_s01_ex02",
+					"type": "cloze",
+					"prompt": "wo = ___",
+					"translation": "wo = où",
+					"answer": [
+						"où"
+					],
+					"explanation": "où = wo."
+				},
+				{
+					"id": "l_fr_mots_interrogatifs_s01_ex03",
+					"type": "cloze",
+					"prompt": "wann = ___",
+					"translation": "wann = quand",
+					"answer": [
+						"quand"
+					],
+					"explanation": "quand = wann."
+				},
+				{
+					"id": "l_fr_mots_interrogatifs_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: was",
+					"answer": [
+						"quoi"
+					],
+					"explanation": "quoi = was."
+				}
+			]
+		},
+		{
+			"id": "maniere",
+			"title": "Art, Grund und Menge",
+			"exercises": [
+				{
+					"id": "l_fr_mots_interrogatifs_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „pourquoi“?",
+					"choices": [
+						"warum",
+						"wie",
+						"wie viel"
+					],
+					"answer": 0,
+					"explanation": "pourquoi = warum."
+				},
+				{
+					"id": "l_fr_mots_interrogatifs_s02_ex02",
+					"type": "cloze",
+					"prompt": "wie = ___",
+					"translation": "wie = comment",
+					"answer": [
+						"comment"
+					],
+					"explanation": "comment = wie."
+				},
+				{
+					"id": "l_fr_mots_interrogatifs_s02_ex03",
+					"type": "cloze",
+					"prompt": "wie viel = ___",
+					"translation": "wie viel = combien",
+					"answer": [
+						"combien"
+					],
+					"explanation": "combien = wie viel."
+				},
+				{
+					"id": "l_fr_mots_interrogatifs_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: warum",
+					"answer": [
+						"pourquoi"
+					],
+					"explanation": "pourquoi = warum."
+				}
+			]
+		},
+		{
+			"id": "formes",
+			"title": "Quel und est-ce que",
+			"exercises": [
+				{
+					"id": "l_fr_mots_interrogatifs_s03_ex01",
+					"type": "mcq",
+					"prompt": "Welche Form passt zu einem weiblichen Nomen im Singular?",
+					"choices": [
+						"quelle",
+						"quel",
+						"quels"
+					],
+					"answer": 0,
+					"explanation": "quelle ist weiblich Singular."
+				},
+				{
+					"id": "l_fr_mots_interrogatifs_s03_ex02",
+					"type": "cloze",
+					"prompt": "welcher (männlich) = ___",
+					"translation": "welcher (männlich) = quel",
+					"answer": [
+						"quel"
+					],
+					"explanation": "quel = welcher (männlich)."
+				},
+				{
+					"id": "l_fr_mots_interrogatifs_s03_ex03",
+					"type": "cloze",
+					"prompt": "welche (weiblich Plural) = ___",
+					"translation": "welche (weiblich Plural) = quelles",
+					"answer": [
+						"quelles"
+					],
+					"explanation": "quelles = welche (weiblich Plural)."
+				},
+				{
+					"id": "l_fr_mots_interrogatifs_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Fragepartikel",
+					"answer": [
+						"est-ce que"
+					],
+					"explanation": "est-ce que = die Fragepartikel."
+				}
+			]
+		}
+	]
+}

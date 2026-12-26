@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_mots_interrogatifs",
+	"name": {
+		"de": "Fragewörter",
+		"fr": "Les mots interrogatifs"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_mots_interrogatifs",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_mots_interrogatifs_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wer"
+			],
+			"fr": [
+				"qui"
+			],
+			"difficulty": 32
+		},
+		"l_fr_mots_interrogatifs_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"was"
+			],
+			"fr": [
+				"quoi"
+			],
+			"difficulty": 32
+		},
+		"l_fr_mots_interrogatifs_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wo"
+			],
+			"fr": [
+				"où"
+			],
+			"difficulty": 32
+		},
+		"l_fr_mots_interrogatifs_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wann"
+			],
+			"fr": [
+				"quand"
+			],
+			"difficulty": 32
+		},
+		"l_fr_mots_interrogatifs_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wie"
+			],
+			"fr": [
+				"comment"
+			],
+			"difficulty": 32
+		},
+		"l_fr_mots_interrogatifs_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"warum"
+			],
+			"fr": [
+				"pourquoi"
+			],
+			"difficulty": 32
+		},
+		"l_fr_mots_interrogatifs_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"wie viel"
+			],
+			"fr": [
+				"combien"
+			],
+			"difficulty": 32
+		},
+		"l_fr_mots_interrogatifs_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"welcher (männlich)"
+			],
+			"fr": [
+				"quel"
+			],
+			"difficulty": 32
+		},
+		"l_fr_mots_interrogatifs_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"welche (weiblich)"
+			],
+			"fr": [
+				"quelle"
+			],
+			"difficulty": 32
+		},
+		"l_fr_mots_interrogatifs_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"welche (männlich Plural)"
+			],
+			"fr": [
+				"quels"
+			],
+			"difficulty": 32
+		},
+		"l_fr_mots_interrogatifs_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"welche (weiblich Plural)"
+			],
+			"fr": [
+				"quelles"
+			],
+			"difficulty": 32
+		},
+		"l_fr_mots_interrogatifs_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Fragepartikel"
+			],
+			"fr": [
+				"est-ce que"
+			],
+			"difficulty": 32
+		}
+	}
+}

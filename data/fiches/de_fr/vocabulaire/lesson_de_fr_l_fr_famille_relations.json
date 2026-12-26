@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_famille_relations",
+	"name": {
+		"de": "Familie und Beziehungen",
+		"fr": "La famille et les relations"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_famille_relations",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_famille_relations_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Familie"
+			],
+			"fr": [
+				"la famille"
+			],
+			"difficulty": 34
+		},
+		"l_fr_famille_relations_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Eltern"
+			],
+			"fr": [
+				"les parents"
+			],
+			"difficulty": 34
+		},
+		"l_fr_famille_relations_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Vater"
+			],
+			"fr": [
+				"le père"
+			],
+			"difficulty": 34
+		},
+		"l_fr_famille_relations_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Mutter"
+			],
+			"fr": [
+				"la mère"
+			],
+			"difficulty": 34
+		},
+		"l_fr_famille_relations_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Bruder"
+			],
+			"fr": [
+				"le frère"
+			],
+			"difficulty": 34
+		},
+		"l_fr_famille_relations_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Schwester"
+			],
+			"fr": [
+				"la sœur"
+			],
+			"difficulty": 34
+		},
+		"l_fr_famille_relations_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Großeltern"
+			],
+			"fr": [
+				"les grands-parents"
+			],
+			"difficulty": 34
+		},
+		"l_fr_famille_relations_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Sohn"
+			],
+			"fr": [
+				"le fils"
+			],
+			"difficulty": 34
+		},
+		"l_fr_famille_relations_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Tochter"
+			],
+			"fr": [
+				"la fille"
+			],
+			"difficulty": 34
+		},
+		"l_fr_famille_relations_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Freund"
+			],
+			"fr": [
+				"l'ami"
+			],
+			"difficulty": 34
+		},
+		"l_fr_famille_relations_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Freundin"
+			],
+			"fr": [
+				"l'amie"
+			],
+			"difficulty": 34
+		},
+		"l_fr_famille_relations_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Beziehung"
+			],
+			"fr": [
+				"la relation"
+			],
+			"difficulty": 34
+		}
+	}
+}

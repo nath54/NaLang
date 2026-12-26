@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_france_francophonie",
+	"src": "de",
+	"dst": "fr",
+	"title": "Frankreich und die Frankophonie – Übungen",
+	"subtopics": [
+		{
+			"id": "geographie",
+			"title": "Geografie: Europa, Regionen, Meer und Gebirge",
+			"exercises": [
+				{
+					"id": "l_fr_france_francophonie_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was ist die Hauptstadt Frankreichs?",
+					"choices": [
+						"Paris",
+						"Lyon",
+						"Marseille"
+					],
+					"answer": 0,
+					"explanation": "Paris ist die Hauptstadt Frankreichs."
+				},
+				{
+					"id": "l_fr_france_francophonie_s01_ex02",
+					"type": "cloze",
+					"prompt": "Frankreich = la ___",
+					"translation": "Frankreich = la France",
+					"answer": [
+						"France"
+					],
+					"explanation": "la France = Frankreich."
+				},
+				{
+					"id": "l_fr_france_francophonie_s01_ex03",
+					"type": "cloze",
+					"prompt": "das Meer = la ___",
+					"translation": "das Meer = la mer",
+					"answer": [
+						"mer"
+					],
+					"explanation": "la mer = das Meer."
+				},
+				{
+					"id": "l_fr_france_francophonie_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Fluss",
+					"answer": [
+						"le fleuve"
+					],
+					"explanation": "le fleuve = der Fluss."
+				}
+			]
+		},
+		{
+			"id": "langue",
+			"title": "Sprache und Frankophonie",
+			"exercises": [
+				{
+					"id": "l_fr_france_francophonie_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la francophonie“?",
+					"choices": [
+						"die Frankophonie",
+						"die Sprache",
+						"die Region"
+					],
+					"answer": 0,
+					"explanation": "la francophonie = die Frankophonie."
+				},
+				{
+					"id": "l_fr_france_francophonie_s02_ex02",
+					"type": "cloze",
+					"prompt": "die Sprache = la ___",
+					"translation": "die Sprache = la langue",
+					"answer": [
+						"langue"
+					],
+					"explanation": "la langue = die Sprache."
+				},
+				{
+					"id": "l_fr_france_francophonie_s02_ex03",
+					"type": "cloze",
+					"prompt": "Europa = l'___",
+					"translation": "Europa = l'Europe",
+					"answer": [
+						"Europe"
+					],
+					"explanation": "l'Europe = Europa."
+				},
+				{
+					"id": "l_fr_france_francophonie_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Region",
+					"answer": [
+						"la région"
+					],
+					"explanation": "la région = die Region."
+				}
+			]
+		},
+		{
+			"id": "culture",
+			"title": "Kultur, Geschichte und Republik",
+			"exercises": [
+				{
+					"id": "l_fr_france_francophonie_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la République“?",
+					"choices": [
+						"die Republik",
+						"die Kultur",
+						"die Geschichte"
+					],
+					"answer": 0,
+					"explanation": "la République = die Republik."
+				},
+				{
+					"id": "l_fr_france_francophonie_s03_ex02",
+					"type": "cloze",
+					"prompt": "die Kultur = la ___",
+					"translation": "die Kultur = la culture",
+					"answer": [
+						"culture"
+					],
+					"explanation": "la culture = die Kultur."
+				},
+				{
+					"id": "l_fr_france_francophonie_s03_ex03",
+					"type": "cloze",
+					"prompt": "die Geschichte = l'___",
+					"translation": "die Geschichte = l'histoire",
+					"answer": [
+						"histoire"
+					],
+					"explanation": "l'histoire = die Geschichte."
+				},
+				{
+					"id": "l_fr_france_francophonie_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Berg",
+					"answer": [
+						"la montagne"
+					],
+					"explanation": "la montagne = der Berg."
+				}
+			]
+		}
+	]
+}

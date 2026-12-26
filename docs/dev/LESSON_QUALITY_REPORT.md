@@ -1,6 +1,6 @@
 # NaLang — Rapport qualité des leçons
 
-Analyse automatique de **601 leçons** réparties sur **9 paires de langues**.
+Analyse automatique de **607 leçons** réparties sur **9 paires de langues**.
 
 ## Méthode
 
@@ -27,11 +27,11 @@ Des plafonds volontaires signalent les leçons sans véritable explication : **<
 ## Vue d'ensemble
 
 - Score moyen : **95.5/100**
-- Répartition des notes : **A**: 601 · **B**: 0 · **C**: 0 · **D**: 0 · **F**: 0
+- Répartition des notes : **A**: 607 · **B**: 0 · **C**: 0 · **D**: 0 · **F**: 0
 
 | Paire | Leçons | Score moyen | A | B | C | D | F | Mots cours moy. | Prose moy. | Fiche moy. | Align. fiche |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| de_fr | 72 | 93.0 | 72 | 0 | 0 | 0 | 0 | 668.9 | 541.7 | 14.1 | 1.00 |
+| de_fr | 78 | 93.0 | 78 | 0 | 0 | 0 | 0 | 672.9 | 547.4 | 13.9 | 1.00 |
 | en_fr | 80 | 93.0 | 80 | 0 | 0 | 0 | 0 | 385.4 | 296.8 | 35.8 | 1.00 |
 | fr_cn | 67 | 97.8 | 67 | 0 | 0 | 0 | 0 | 514.8 | 337.9 | 11.8 | 0.94 |
 | fr_de | 68 | 98.5 | 68 | 0 | 0 | 0 | 0 | 457.1 | 280.8 | 24.7 | 0.97 |
@@ -96,7 +96,7 @@ Trié par `priorite` (gravité × volume). Les leçons déjà correctes sont vol
 | 47 | fr_it | Émotions et caractère (`l_it_emotions_caractere`) | 618 | 32 | 489 | 93.0 | A | 6.6 | — |
 | 48 | fr_it | Révision — grammaire avancée 2 et vocabulaire (`l_it_revision_avance`) | 731 | 21 | 586 | 93.0 | A | 6.6 | — |
 | 49 | fr_es | Le passé simple de l'indicatif (`l_es_passe_simple`) | 556 | 14 | 431 | 90.7 | A | 6.5 | — |
-| 50 | de_fr | Passé composé – die Vergangenheit (`l_fr_passe_compose`) | 765 | 16 | 634 | 93.0 | A | 6.5 | — |
+| 50 | de_fr | Familie und Beziehungen (`l_fr_famille_relations`) | 807 | 12 | 718 | 93.0 | A | 6.5 | — |
 
 ## Top 30 des leçons les plus longues (tri par nombre de mots du cours)
 
@@ -113,25 +113,25 @@ Trié par `priorite` (gravité × volume). Les leçons déjà correctes sont vol
 | 9 | fr_de | Nombres et âge (`l_debutant_nombres`) | 830 | 692 | 44 | 93.0 | A |
 | 10 | de_fr | Bedingungssätze mit si (`l_fr_si_conditions`) | 824 | 645 | 11 | 93.0 | A |
 | 11 | fr_it | Cuisine et traditions régionales (`l_it_cuisine_traditions`) | 817 | 684 | 29 | 93.0 | A |
-| 12 | fr_it | Accent tonique et orthographe (`l_it_accent_tonique`) | 807 | 671 | 30 | 93.0 | A |
-| 13 | fr_it | Nombres et âge (`l_it_debutant_nombres`) | 802 | 660 | 33 | 93.0 | A |
-| 14 | fr_es | Les adjectifs espagnols (`l_es_adjectifs`) | 790 | 541 | 19 | 99.0 | A |
-| 15 | fr_it | Art, musique et cinéma (`l_it_art_musique_cinema`) | 783 | 653 | 35 | 93.0 | A |
-| 16 | de_fr | Indirekte Rede (`l_fr_discours_indirect`) | 779 | 626 | 10 | 93.0 | A |
-| 17 | fr_it | Pronoms et verbes essentiels (`l_it_debutant_pronoms_verbes`) | 769 | 637 | 23 | 93.0 | A |
-| 18 | de_fr | Passé composé – die Vergangenheit (`l_fr_passe_compose`) | 765 | 634 | 16 | 93.0 | A |
-| 19 | fr_cn | Fetes Traditionnelles (`l_cn_culture_fetes_traditionnelles`) | 763 | 503 | 9 | 96.9 | A |
-| 20 | de_fr | Verben mit Präpositionen (`l_fr_verbes_prepositions`) | 762 | 647 | 12 | 93.0 | A |
-| 21 | de_fr | Subjonctif plus-que-parfait (`l_fr_subjonctif_plus_que_parfait`) | 761 | 595 | 12 | 93.0 | A |
-| 22 | de_fr | Zeitangaben: depuis, pendant, il y a, dans (`l_fr_temps_prepositions`) | 755 | 601 | 18 | 93.0 | A |
-| 23 | de_fr | Subjonctif présent – Wünsche, Gefühle, Zweifel (`l_fr_subjonctif_present`) | 753 | 627 | 19 | 93.0 | A |
-| 24 | de_fr | Wichtige unregelmäßige Verben im Präsens (`l_fr_verbes_irreguliers`) | 746 | 621 | 18 | 93.0 | A |
-| 25 | fr_it | La santé et le corps (`l_it_sante_corps`) | 746 | 604 | 26 | 93.0 | A |
-| 26 | fr_es | L'imparfait du subjonctif (`l_es_subjonctif_imparfait`) | 743 | 584 | 12 | 90.2 | A |
-| 27 | fr_it | Études supérieures et formalités administratives (`l_it_etudes_formalites`) | 743 | 603 | 25 | 93.0 | A |
-| 28 | fr_it | Les pronoms combinés (`l_it_pronoms_combines`) | 742 | 619 | 14 | 93.0 | A |
-| 29 | de_fr | Nominalisation und Stil (`l_fr_nominalisation`) | 740 | 619 | 12 | 93.0 | A |
-| 30 | fr_it | Médias, technologie et environnement (`l_it_medias_environnement`) | 736 | 627 | 39 | 93.0 | A |
+| 12 | de_fr | Familie und Beziehungen (`l_fr_famille_relations`) | 807 | 718 | 12 | 93.0 | A |
+| 13 | fr_it | Accent tonique et orthographe (`l_it_accent_tonique`) | 807 | 671 | 30 | 93.0 | A |
+| 14 | fr_it | Nombres et âge (`l_it_debutant_nombres`) | 802 | 660 | 33 | 93.0 | A |
+| 15 | fr_es | Les adjectifs espagnols (`l_es_adjectifs`) | 790 | 541 | 19 | 99.0 | A |
+| 16 | fr_it | Art, musique et cinéma (`l_it_art_musique_cinema`) | 783 | 653 | 35 | 93.0 | A |
+| 17 | de_fr | Indirekte Rede (`l_fr_discours_indirect`) | 779 | 626 | 10 | 93.0 | A |
+| 18 | fr_it | Pronoms et verbes essentiels (`l_it_debutant_pronoms_verbes`) | 769 | 637 | 23 | 93.0 | A |
+| 19 | de_fr | Passé composé – die Vergangenheit (`l_fr_passe_compose`) | 765 | 634 | 16 | 93.0 | A |
+| 20 | fr_cn | Fetes Traditionnelles (`l_cn_culture_fetes_traditionnelles`) | 763 | 503 | 9 | 96.9 | A |
+| 21 | de_fr | Verben mit Präpositionen (`l_fr_verbes_prepositions`) | 762 | 647 | 12 | 93.0 | A |
+| 22 | de_fr | Subjonctif plus-que-parfait (`l_fr_subjonctif_plus_que_parfait`) | 761 | 595 | 12 | 93.0 | A |
+| 23 | de_fr | Frankreich und die Frankophonie (`l_fr_france_francophonie`) | 757 | 646 | 12 | 93.0 | A |
+| 24 | de_fr | Zeitangaben: depuis, pendant, il y a, dans (`l_fr_temps_prepositions`) | 755 | 601 | 18 | 93.0 | A |
+| 25 | de_fr | Subjonctif présent – Wünsche, Gefühle, Zweifel (`l_fr_subjonctif_present`) | 753 | 627 | 19 | 93.0 | A |
+| 26 | de_fr | Faux amis und Wortfallen (`l_fr_faux_amis`) | 749 | 643 | 12 | 93.0 | A |
+| 27 | de_fr | Wichtige unregelmäßige Verben im Präsens (`l_fr_verbes_irreguliers`) | 746 | 621 | 18 | 93.0 | A |
+| 28 | fr_it | La santé et le corps (`l_it_sante_corps`) | 746 | 604 | 26 | 93.0 | A |
+| 29 | fr_es | L'imparfait du subjonctif (`l_es_subjonctif_imparfait`) | 743 | 584 | 12 | 90.2 | A |
+| 30 | fr_it | Études supérieures et formalités administratives (`l_it_etudes_formalites`) | 743 | 603 | 25 | 93.0 | A |
 
 ## Top 30 des fiches les plus grosses (nombre d'entrées de fiche)
 

@@ -876,6 +876,79 @@
 					"difficulty": 66
 				}
 			]
+		},
+		{
+			"id": "u12_prononciation_questions_culture",
+			"title": "Aussprache, Fragen, Familie und Kultur",
+			"description": "Aussprache und Rechtschreibung, Fragewörter, Familie, Frankophonie, faux amis und Sprachebenen mit Höflichkeit.",
+			"lessons": [
+				{
+					"id": "l_fr_prononciation_orthographe",
+					"title": "Aussprache und Rechtschreibung",
+					"course": "Prononciation/Prononciation_Orthographe.txt",
+					"exercises": "Prononciation/Prononciation_Orthographe.json",
+					"prerequisites": [
+						"l_de_debutant_alphabet"
+					],
+					"sheet": "lesson_de_fr_l_fr_prononciation_orthographe.json",
+					"difficulty": 28
+				},
+				{
+					"id": "l_fr_mots_interrogatifs",
+					"title": "Fragewörter",
+					"course": "Grammaire/Mots_Interrogatifs.txt",
+					"exercises": "Grammaire/Mots_Interrogatifs.json",
+					"prerequisites": [
+						"l_de_debutant_phrases_questions"
+					],
+					"sheet": "lesson_de_fr_l_fr_mots_interrogatifs.json",
+					"difficulty": 32
+				},
+				{
+					"id": "l_fr_famille_relations",
+					"title": "Familie und Beziehungen",
+					"course": "Vocabulaire/Famille_et_Relations.txt",
+					"exercises": "Vocabulaire/Famille_et_Relations.json",
+					"prerequisites": [
+						"l_de_debutant_salutations"
+					],
+					"sheet": "lesson_de_fr_l_fr_famille_relations.json",
+					"difficulty": 34
+				},
+				{
+					"id": "l_fr_france_francophonie",
+					"title": "Frankreich und die Frankophonie",
+					"course": "Culture/France_et_Francophonie.txt",
+					"exercises": "Culture/France_et_Francophonie.json",
+					"prerequisites": [
+						"l_fr_ville_tourisme"
+					],
+					"sheet": "lesson_de_fr_l_fr_france_francophonie.json",
+					"difficulty": 45
+				},
+				{
+					"id": "l_fr_faux_amis",
+					"title": "Faux amis und Wortfallen",
+					"course": "Vocabulaire/Faux_Amis.txt",
+					"exercises": "Vocabulaire/Faux_Amis.json",
+					"prerequisites": [
+						"l_fr_adjectifs"
+					],
+					"sheet": "lesson_de_fr_l_fr_faux_amis.json",
+					"difficulty": 48
+				},
+				{
+					"id": "l_fr_registres_politesse",
+					"title": "Sprachebenen und Höflichkeit",
+					"course": "Vocabulaire/Registres_et_Politesse.txt",
+					"exercises": "Vocabulaire/Registres_et_Politesse.json",
+					"prerequisites": [
+						"l_fr_imperatif"
+					],
+					"sheet": "lesson_de_fr_l_fr_registres_politesse.json",
+					"difficulty": 50
+				}
+			]
 		}
 	]
 }

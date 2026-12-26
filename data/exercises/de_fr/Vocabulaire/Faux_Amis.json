@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_faux_amis",
+	"src": "de",
+	"dst": "fr",
+	"title": "Faux amis und Wortfallen – Übungen",
+	"subtopics": [
+		{
+			"id": "lieux",
+			"title": "Orte und Einrichtungen",
+			"exercises": [
+				{
+					"id": "l_fr_faux_amis_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la librairie“?",
+					"choices": [
+						"die Buchhandlung",
+						"die Bibliothek",
+						"die Turnhalle"
+					],
+					"answer": 0,
+					"explanation": "la librairie = die Buchhandlung."
+				},
+				{
+					"id": "l_fr_faux_amis_s01_ex02",
+					"type": "cloze",
+					"prompt": "die Bibliothek = la ___",
+					"translation": "die Bibliothek = la bibliothèque",
+					"answer": [
+						"bibliothèque"
+					],
+					"explanation": "la bibliothèque = die Bibliothek."
+				},
+				{
+					"id": "l_fr_faux_amis_s01_ex03",
+					"type": "cloze",
+					"prompt": "das Gymnasium = le ___",
+					"translation": "das Gymnasium = le lycée",
+					"answer": [
+						"lycée"
+					],
+					"explanation": "le lycée = das Gymnasium."
+				},
+				{
+					"id": "l_fr_faux_amis_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Turnhalle",
+					"answer": [
+						"le gymnase"
+					],
+					"explanation": "le gymnase = die Turnhalle."
+				}
+			]
+		},
+		{
+			"id": "travail",
+			"title": "Arbeit, Ausbildung und Geld",
+			"exercises": [
+				{
+					"id": "l_fr_faux_amis_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „le stage“?",
+					"choices": [
+						"das Praktikum",
+						"die Ausbildung",
+						"das Gehalt"
+					],
+					"answer": 0,
+					"explanation": "le stage = das Praktikum."
+				},
+				{
+					"id": "l_fr_faux_amis_s02_ex02",
+					"type": "cloze",
+					"prompt": "die Ausbildung = la ___",
+					"translation": "die Ausbildung = la formation",
+					"answer": [
+						"formation"
+					],
+					"explanation": "la formation = die Ausbildung."
+				},
+				{
+					"id": "l_fr_faux_amis_s02_ex03",
+					"type": "cloze",
+					"prompt": "das Gehalt = le ___",
+					"translation": "das Gehalt = le salaire",
+					"answer": [
+						"salaire"
+					],
+					"explanation": "le salaire = das Gehalt."
+				},
+				{
+					"id": "l_fr_faux_amis_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: das Praktikum",
+					"answer": [
+						"le stage"
+					],
+					"explanation": "le stage = das Praktikum."
+				}
+			]
+		},
+		{
+			"id": "alltag",
+			"title": "Alltag und weitere Wortfallen",
+			"exercises": [
+				{
+					"id": "l_fr_faux_amis_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la chance“?",
+					"choices": [
+						"das Glück",
+						"die Ferien",
+						"die Fabrik"
+					],
+					"answer": 0,
+					"explanation": "la chance = das Glück."
+				},
+				{
+					"id": "l_fr_faux_amis_s03_ex02",
+					"type": "cloze",
+					"prompt": "die Ferien = les ___",
+					"translation": "die Ferien = les vacances",
+					"answer": [
+						"vacances"
+					],
+					"explanation": "les vacances = die Ferien."
+				},
+				{
+					"id": "l_fr_faux_amis_s03_ex03",
+					"type": "cloze",
+					"prompt": "das Geschäft = le ___",
+					"translation": "das Geschäft = le magasin",
+					"answer": [
+						"magasin"
+					],
+					"explanation": "le magasin = das Geschäft."
+				},
+				{
+					"id": "l_fr_faux_amis_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Keller",
+					"answer": [
+						"la cave"
+					],
+					"explanation": "la cave = der Keller."
+				}
+			]
+		}
+	]
+}

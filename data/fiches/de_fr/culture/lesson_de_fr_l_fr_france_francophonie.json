@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_france_francophonie",
+	"name": {
+		"de": "Frankreich und die Frankophonie",
+		"fr": "La France et la francophonie"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_france_francophonie",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_france_francophonie_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Frankreich"
+			],
+			"fr": [
+				"la France"
+			],
+			"difficulty": 45
+		},
+		"l_fr_france_francophonie_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Hauptstadt"
+			],
+			"fr": [
+				"la capitale"
+			],
+			"difficulty": 45
+		},
+		"l_fr_france_francophonie_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Region"
+			],
+			"fr": [
+				"la région"
+			],
+			"difficulty": 45
+		},
+		"l_fr_france_francophonie_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Sprache"
+			],
+			"fr": [
+				"la langue"
+			],
+			"difficulty": 45
+		},
+		"l_fr_france_francophonie_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Frankophonie"
+			],
+			"fr": [
+				"la francophonie"
+			],
+			"difficulty": 45
+		},
+		"l_fr_france_francophonie_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"Europa"
+			],
+			"fr": [
+				"l'Europe"
+			],
+			"difficulty": 45
+		},
+		"l_fr_france_francophonie_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Meer"
+			],
+			"fr": [
+				"la mer"
+			],
+			"difficulty": 45
+		},
+		"l_fr_france_francophonie_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Berg"
+			],
+			"fr": [
+				"la montagne"
+			],
+			"difficulty": 45
+		},
+		"l_fr_france_francophonie_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"der Fluss"
+			],
+			"fr": [
+				"le fleuve"
+			],
+			"difficulty": 45
+		},
+		"l_fr_france_francophonie_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Kultur"
+			],
+			"fr": [
+				"la culture"
+			],
+			"difficulty": 45
+		},
+		"l_fr_france_francophonie_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Geschichte"
+			],
+			"fr": [
+				"l'histoire"
+			],
+			"difficulty": 45
+		},
+		"l_fr_france_francophonie_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Republik"
+			],
+			"fr": [
+				"la République"
+			],
+			"difficulty": 45
+		}
+	}
+}

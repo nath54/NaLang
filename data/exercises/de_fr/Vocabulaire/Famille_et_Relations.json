@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_famille_relations",
+	"src": "de",
+	"dst": "fr",
+	"title": "Familie und Beziehungen – Übungen",
+	"subtopics": [
+		{
+			"id": "parents",
+			"title": "Eltern und Geschwister",
+			"exercises": [
+				{
+					"id": "l_fr_famille_relations_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la mère“?",
+					"choices": [
+						"die Mutter",
+						"der Vater",
+						"die Schwester"
+					],
+					"answer": 0,
+					"explanation": "la mère = die Mutter."
+				},
+				{
+					"id": "l_fr_famille_relations_s01_ex02",
+					"type": "cloze",
+					"prompt": "die Eltern = les ___",
+					"translation": "die Eltern = les parents",
+					"answer": [
+						"parents"
+					],
+					"explanation": "les parents = die Eltern."
+				},
+				{
+					"id": "l_fr_famille_relations_s01_ex03",
+					"type": "cloze",
+					"prompt": "der Bruder = le ___",
+					"translation": "der Bruder = le frère",
+					"answer": [
+						"frère"
+					],
+					"explanation": "le frère = der Bruder."
+				},
+				{
+					"id": "l_fr_famille_relations_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Schwester",
+					"answer": [
+						"la sœur"
+					],
+					"explanation": "la sœur = die Schwester."
+				}
+			]
+		},
+		{
+			"id": "famille",
+			"title": "Großeltern, Kinder und Freunde",
+			"exercises": [
+				{
+					"id": "l_fr_famille_relations_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „les grands-parents“?",
+					"choices": [
+						"die Großeltern",
+						"die Eltern",
+						"die Kinder"
+					],
+					"answer": 0,
+					"explanation": "les grands-parents = die Großeltern."
+				},
+				{
+					"id": "l_fr_famille_relations_s02_ex02",
+					"type": "cloze",
+					"prompt": "der Sohn = le ___",
+					"translation": "der Sohn = le fils",
+					"answer": [
+						"fils"
+					],
+					"explanation": "le fils = der Sohn."
+				},
+				{
+					"id": "l_fr_famille_relations_s02_ex03",
+					"type": "cloze",
+					"prompt": "die Tochter = la ___",
+					"translation": "die Tochter = la fille",
+					"answer": [
+						"fille"
+					],
+					"explanation": "la fille = die Tochter."
+				},
+				{
+					"id": "l_fr_famille_relations_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: der Freund",
+					"answer": [
+						"l'ami"
+					],
+					"explanation": "l'ami = der Freund."
+				}
+			]
+		},
+		{
+			"id": "relations",
+			"title": "Beziehungen beschreiben",
+			"exercises": [
+				{
+					"id": "l_fr_famille_relations_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la relation“?",
+					"choices": [
+						"die Beziehung",
+						"die Familie",
+						"die Freundin"
+					],
+					"answer": 0,
+					"explanation": "la relation = die Beziehung."
+				},
+				{
+					"id": "l_fr_famille_relations_s03_ex02",
+					"type": "cloze",
+					"prompt": "die Freundin = l'___",
+					"translation": "die Freundin = l'amie",
+					"answer": [
+						"amie"
+					],
+					"explanation": "l'amie = die Freundin."
+				},
+				{
+					"id": "l_fr_famille_relations_s03_ex03",
+					"type": "cloze",
+					"prompt": "die Familie = la ___",
+					"translation": "die Familie = la famille",
+					"answer": [
+						"famille"
+					],
+					"explanation": "la famille = die Familie."
+				},
+				{
+					"id": "l_fr_famille_relations_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Beziehung",
+					"answer": [
+						"la relation"
+					],
+					"explanation": "la relation = die Beziehung."
+				}
+			]
+		}
+	]
+}

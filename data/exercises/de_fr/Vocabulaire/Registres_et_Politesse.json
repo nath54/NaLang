@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_registres_politesse",
+	"src": "de",
+	"dst": "fr",
+	"title": "Sprachebenen und Höflichkeit – Übungen",
+	"subtopics": [
+		{
+			"id": "registres",
+			"title": "Duzen, Siezen und Sprachebenen",
+			"exercises": [
+				{
+					"id": "l_fr_registres_politesse_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „le tutoiement“?",
+					"choices": [
+						"das Duzen",
+						"das Siezen",
+						"die Höflichkeit"
+					],
+					"answer": 0,
+					"explanation": "le tutoiement = das Duzen."
+				},
+				{
+					"id": "l_fr_registres_politesse_s01_ex02",
+					"type": "cloze",
+					"prompt": "das Siezen = le ___",
+					"translation": "das Siezen = le vouvoiement",
+					"answer": [
+						"vouvoiement"
+					],
+					"explanation": "le vouvoiement = das Siezen."
+				},
+				{
+					"id": "l_fr_registres_politesse_s01_ex03",
+					"type": "cloze",
+					"prompt": "die Umgangssprache = le langage ___",
+					"translation": "die Umgangssprache = le langage familier",
+					"answer": [
+						"familier"
+					],
+					"explanation": "le langage familier = die Umgangssprache."
+				},
+				{
+					"id": "l_fr_registres_politesse_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Standardsprache",
+					"answer": [
+						"la langue courante"
+					],
+					"explanation": "la langue courante = die Standardsprache."
+				}
+			]
+		},
+		{
+			"id": "politesse",
+			"title": "Höfliche Formeln im Alltag",
+			"exercises": [
+				{
+					"id": "l_fr_registres_politesse_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „s'il vous plaît“?",
+					"choices": [
+						"bitte",
+						"danke",
+						"entschuldigen Sie"
+					],
+					"answer": 0,
+					"explanation": "s'il vous plaît = bitte."
+				},
+				{
+					"id": "l_fr_registres_politesse_s02_ex02",
+					"type": "cloze",
+					"prompt": "danke = ___",
+					"translation": "danke = merci",
+					"answer": [
+						"merci"
+					],
+					"explanation": "merci = danke."
+				},
+				{
+					"id": "l_fr_registres_politesse_s02_ex03",
+					"type": "cloze",
+					"prompt": "entschuldigen Sie = ___",
+					"translation": "entschuldigen Sie = excusez-moi",
+					"answer": [
+						"excusez-moi"
+					],
+					"explanation": "excusez-moi = entschuldigen Sie."
+				},
+				{
+					"id": "l_fr_registres_politesse_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: würden Sie bitte",
+					"answer": [
+						"voudriez-vous"
+					],
+					"explanation": "voudriez-vous = würden Sie bitte."
+				}
+			]
+		},
+		{
+			"id": "formules",
+			"title": "Anreden und Schlussformeln",
+			"exercises": [
+				{
+					"id": "l_fr_registres_politesse_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „cordialement“?",
+					"choices": [
+						"mit freundlichen Grüßen",
+						"bitte",
+						"danke"
+					],
+					"answer": 0,
+					"explanation": "cordialement = mit freundlichen Grüßen."
+				},
+				{
+					"id": "l_fr_registres_politesse_s03_ex02",
+					"type": "cloze",
+					"prompt": "die Höflichkeitsformel = la formule de ___",
+					"translation": "die Höflichkeitsformel = la formule de politesse",
+					"answer": [
+						"politesse"
+					],
+					"explanation": "la formule de politesse = die Höflichkeitsformel."
+				},
+				{
+					"id": "l_fr_registres_politesse_s03_ex03",
+					"type": "cloze",
+					"prompt": "die gehobene Sprache = la langue ___",
+					"translation": "die gehobene Sprache = la langue soutenue",
+					"answer": [
+						"soutenue"
+					],
+					"explanation": "la langue soutenue = die gehobene Sprache."
+				},
+				{
+					"id": "l_fr_registres_politesse_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Höflichkeit",
+					"answer": [
+						"la politesse"
+					],
+					"explanation": "la politesse = die Höflichkeit."
+				}
+			]
+		}
+	]
+}

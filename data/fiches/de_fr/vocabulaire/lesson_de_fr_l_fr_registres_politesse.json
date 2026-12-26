@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_registres_politesse",
+	"name": {
+		"de": "Sprachebenen und Höflichkeit",
+		"fr": "Registres de langue et politesse"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_registres_politesse",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_registres_politesse_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Duzen"
+			],
+			"fr": [
+				"le tutoiement"
+			],
+			"difficulty": 50
+		},
+		"l_fr_registres_politesse_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"das Siezen"
+			],
+			"fr": [
+				"le vouvoiement"
+			],
+			"difficulty": 50
+		},
+		"l_fr_registres_politesse_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Höflichkeit"
+			],
+			"fr": [
+				"la politesse"
+			],
+			"difficulty": 50
+		},
+		"l_fr_registres_politesse_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Umgangssprache"
+			],
+			"fr": [
+				"le langage familier"
+			],
+			"difficulty": 50
+		},
+		"l_fr_registres_politesse_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Standardsprache"
+			],
+			"fr": [
+				"la langue courante"
+			],
+			"difficulty": 50
+		},
+		"l_fr_registres_politesse_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die gehobene Sprache"
+			],
+			"fr": [
+				"la langue soutenue"
+			],
+			"difficulty": 50
+		},
+		"l_fr_registres_politesse_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"bitte"
+			],
+			"fr": [
+				"s'il vous plaît"
+			],
+			"difficulty": 50
+		},
+		"l_fr_registres_politesse_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"danke"
+			],
+			"fr": [
+				"merci"
+			],
+			"difficulty": 50
+		},
+		"l_fr_registres_politesse_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"entschuldigen Sie"
+			],
+			"fr": [
+				"excusez-moi"
+			],
+			"difficulty": 50
+		},
+		"l_fr_registres_politesse_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"würden Sie bitte"
+			],
+			"fr": [
+				"voudriez-vous"
+			],
+			"difficulty": 50
+		},
+		"l_fr_registres_politesse_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"mit freundlichen Grüßen"
+			],
+			"fr": [
+				"cordialement"
+			],
+			"difficulty": 50
+		},
+		"l_fr_registres_politesse_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Höflichkeitsformel"
+			],
+			"fr": [
+				"la formule de politesse"
+			],
+			"difficulty": 50
+		}
+	}
+}
