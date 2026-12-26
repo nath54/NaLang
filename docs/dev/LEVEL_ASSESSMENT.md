@@ -630,14 +630,16 @@ long terme.
   l'historique des quiz.
 - Les éléments dont la difficulté est absente ou `unknown` ne sont jamais
   touchés.
-- Une leçon est éligible si sa fiche a tous ses éléments annotés, si sa
-  difficulté (maximum des difficultés de sa fiche) est `<= level`, et si son
-  score utilisateur est inconnu (`has_data == false`). Elle est alors marquée
-  `assessment_mastered` dans `CourseProgress` et `MasteryLib` la considère
-  comme maîtrisée (`score = 1.0`, `coverage = 1.0`) sans créer de fausses
-  réponses d'exercice.
-- Une difficulté de fiche inconnue (au moins un élément non annoté) empêche la
-  validation automatique de la leçon.
+- Une leçon est éligible si sa difficulté de curriculum est connue et
+  `<= level`. Elle est alors marquée `assessment_mastered` dans
+  `CourseProgress` et `MasteryLib` la considère comme maîtrisée
+  (`score = 1.0`, `coverage = 1.0`) sans créer de fausses réponses
+  d'exercice, même si la leçon avait déjà des données partielles : une
+  évaluation de niveau doit pouvoir lever les plafonds des leçons inférieures
+  au niveau estimé.
+- Si la leçon n'a pas de difficulté de curriculum exploitable, la difficulté
+  maximale de sa fiche est utilisée en repli ; une fiche avec difficulté
+  inconnue empêche alors la validation automatique de la leçon.
 
 ### 11.4 Sélection des quiz normaux
 

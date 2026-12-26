@@ -550,13 +550,6 @@ static func mark_lessons_mastered_for_level(
 			var difficulty: int = lesson_difficulty(lesson, src, dst);
 			if difficulty < 0 or difficulty > level:
 				continue;
-			var mastery: Dictionary = MasteryLib.get_curriculum_lesson_mastery(
-				lesson,
-				src,
-				dst
-			);
-			if bool(mastery.get("has_data", false)):
-				continue;
 			if CourseProgress.mark_lesson_mastered(lesson_id, src, dst):
 				count += 1;
 	return count;
