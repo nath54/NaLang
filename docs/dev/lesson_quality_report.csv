@@ -174,6 +174,7 @@ fr_cn,Grammaire,l_cn_grammaire_structure_de_base_ordre_des_mots,Ordre des Mots,3
 fr_en,Conditionnels,l_en_first_conditional,Le first conditional,72,520,318,19,51,3,12,17,14,1.0,12,1,typing,12,0,99.0,A,0.7,
 fr_es,Nombres et quantités,l_es_nombres_cardinaux,Les nombres cardinaux,43,520,217,15,37,5,52,57,26,1.0,12,1,typing,12,0,99.0,A,0.8,
 fr_it,"Vie pratique — santé, logement, travail, cuisine",l_it_recit_passe,Raconter au passé,30,520,396,17,88,3,0,0,19,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,5.0,
+de_fr,Grammatik – die Grundlagen,l_fr_demonstratifs,Demonstrativbegleiter,19,519,419,32,152,3,0,0,12,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,4.5,
 fr_cn,Parties du discours,l_cn_parties_du_discours_noms,Noms,55,517,307,23,49,3,30,36,12,1.0,12,1,typing,12,0,99.0,A,0.6,
 fr_de,"Grammaire avancée — adverbes, articles et ordre des mots",l_construction_phrase,Construction de la phrase,72,517,402,36,37,5,0,12,16,1.0,12,1,typing,12,0,99.0,A,0.7,
 en_fr,Quantities and Idioms,l_idiomes_proverbes,Common Idioms and Proverbs,59,516,428,40,30,5,0,0,34,1.0,14,3,"cloze,mcq,typing",14,0,93.0,A,6.0,
@@ -224,6 +225,8 @@ fr_cn,Verbes et temps,l_cn_verbes_et_temps_aspects_progressif_zai_zhengzai,Progr
 fr_de,Conjugaison avancée — modes et temps,l_conditionnel_1,Conditionnel I,54,478,350,18,50,3,13,13,25,1.0,16,1,typing,16,0,99.0,A,0.7,
 fr_en,Conjugaison — indicatif,l_en_future_perfect,Le futur antérieur,68,478,373,22,46,4,0,5,10,0.2,10,1,typing,10,0,91.0,A,5.2,fiche mal couverte par le cours
 fr_jp,Verbes et temps,l_jp_verbes_et_temps_formes_verbales_forme_conditionnelle,Forme Conditionnelle,72,478,342,32,42,3,7,15,12,1.0,12,1,typing,12,0,99.0,A,0.6,
+fr_kr,Débutant — les vraies bases,l_kr_debutant_hangul,Hangul et prononciation,4,477,381,22,129,3,0,0,14,1.0,11,3,"cloze,mcq,typing",11,0,93.0,A,4.3,questions répétées
+fr_cn,Débutant — les vraies bases,l_cn_debutant_phrases_questions,Phrases simples et questions,15,474,402,27,161,3,0,0,12,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,4.2,
 fr_de,Les verbes,l_parfait,Parfait,29,473,295,23,49,3,12,20,33,1.0,10,3,"cloze,mcq,typing",10,0,100.0,A,0.0,
 fr_cn,Grammaire,l_cn_grammaire_particules_le_le,Le le,36,472,256,15,45,4,10,13,14,1.0,12,1,typing,12,0,99.0,A,0.6,
 fr_jp,Grammaire,l_jp_grammaire_particules_particules_theme_ha_ka,Particules Theme ha ka,43,472,337,26,44,4,6,12,12,1.0,12,1,typing,12,0,99.0,A,0.6,
@@ -301,6 +304,7 @@ fr_en,Modes et formes verbales,l_en_gerondif,Le gérondif,79,429,220,19,42,3,16,
 fr_cn,Verbes et temps,l_cn_verbes_et_temps_structures_speciales_verbes_en_serie,Verbes en Serie,76,428,273,25,38,3,9,15,12,1.0,12,1,typing,12,0,99.0,A,0.5,
 fr_jp,Grammaire,l_jp_grammaire_temps_et_aspect_futur,Futur,55,428,302,28,49,3,6,13,12,1.0,12,1,typing,12,0,99.0,A,0.5,questions répétées
 fr_en,Grammaire avancée,l_en_voix_passive,La voix passive,55,427,259,22,38,4,6,12,12,1.0,12,1,typing,12,0,99.0,A,0.5,
+fr_jp,Débutant — les vraies bases,l_jp_debutant_phrases_questions,Phrases simples et questions,15,427,362,27,136,3,0,0,12,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,3.8,
 fr_jp,Écriture,l_jp_ecriture_kanji_niveaux_jlpt_n1,JLPT N1,34,427,298,23,54,3,10,16,12,1.0,12,1,typing,12,0,99.0,A,0.5,
 fr_kr,Verbes et temps,l_kr_verbes_composes,Les verbes composés,77,427,279,18,39,3,9,15,13,0.615,12,1,typing,12,0,97.6,A,1.3,
 en_fr,The Past Conditional,l_conditionnel_passe,The Past Conditional,73,426,338,27,23,4,0,0,30,1.0,14,3,"cloze,mcq,typing",14,0,93.0,A,5.1,
@@ -381,6 +385,7 @@ fr_jp,Prononciation,l_jp_prononciation_particularites_accent_tonique,Accent Toni
 fr_de,Conjugaison avancée — modes et temps,l_plus_que_parfait,Plus-que-parfait,57,394,260,16,50,3,8,10,16,1.0,10,1,typing,10,0,99.0,A,0.6,
 fr_kr,Alphabet et écriture,l_kr_hangul_consonnes,Les consonnes du Hangul,29,394,252,19,58,3,23,27,17,0.176,12,1,typing,12,0,94.3,A,3.2,fiche mal couverte par le cours
 en_fr,Hobbies and Leisure,l_loisirs,Hobbies and Leisure,34,393,299,16,15,4,0,0,59,1.0,13,3,"cloze,mcq,typing",13,0,93.0,A,6.9,
+fr_cn,Débutant — les vraies bases,l_cn_debutant_salutations,Salutations et se présenter,7,393,323,27,107,3,0,0,12,1.0,12,3,"cloze,mcq,typing",12,0,93.0,A,3.6,
 fr_de,Nombres et expressions,l_nombres_cardinaux,Nombres cardinaux,41,393,187,11,40,4,33,39,38,1.0,10,3,"cloze,mcq,typing",10,0,100.0,A,0.0,
 fr_jp,Parties du discours,l_jp_parties_du_discours_compteurs,Compteurs,60,393,251,14,41,3,9,20,10,1.0,10,1,typing,10,0,99.0,A,0.5,
 fr_kr,Verbes et temps,l_kr_forme_honorifique,La forme honorifique,71,393,292,22,46,3,6,13,10,0.6,12,1,typing,12,0,97.5,A,1.2,
@@ -559,14 +564,9 @@ fr_en,Débutant — les vraies bases,l_en_debutant_alphabet,Alphabet et prononci
 fr_es,Débutant — les vraies bases,l_es_debutant_genres_articles,Genres et articles,37,169,90,5,18,3,8,8,14,1.0,12,3,"cloze,mcq,typing",12,0,75.9,B,7.5,cours très court
 de_fr,Anfänger – die echten Grundlagen,l_de_debutant_articles_pluriels,Artikel und Plural,14,165,51,5,17,2,14,14,14,1.0,12,3,"cloze,mcq,typing",12,0,67.6,C,9.9,cours très court
 fr_es,Conjugaison — indicatif,l_es_plus_que_parfait,Le plus-que-parfait de l'indicatif,63,160,154,9,32,2,0,1,10,0.1,5,1,typing,5,0,76.5,B,6.1,cours très court; fiche mal couverte par le cours
-fr_jp,Débutant — les vraies bases,l_jp_debutant_phrases_questions,Phrases simples et questions,15,146,25,3,20,3,12,12,12,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,13.8,explication très maigre; cours très court
-fr_cn,Débutant — les vraies bases,l_cn_debutant_phrases_questions,Phrases simples et questions,15,145,29,3,19,3,12,12,12,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,13.8,explication très maigre; cours très court
 fr_es,Modes et formes verbales,l_es_participe_passe,Le participe passé,84,139,136,8,29,1,0,1,12,0.167,7,1,typing,7,0,72.0,B,7.2,cours très court; fiche mal couverte par le cours
-de_fr,Grammatik – die Grundlagen,l_fr_demonstratifs,Demonstrativbegleiter,19,137,28,2,13,3,13,13,12,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,13.4,explication très maigre; cours très court
-fr_kr,Débutant — les vraies bases,l_kr_debutant_hangul,Hangul et prononciation,4,126,42,3,16,3,28,28,14,0.143,11,3,"cloze,mcq,typing",11,0,48.0,D,13.8,explication très maigre; cours très court; fiche mal couverte par le cours; questions répétées
 fr_kr,Débutant — les vraies bases,l_kr_debutant_phrases_questions,Phrases simples et questions,21,119,32,3,21,3,12,12,12,1.0,12,3,"cloze,mcq,typing",12,0,48.0,D,12.4,explication très maigre; cours très court
 fr_es,Modes et formes verbales,l_es_infinitif,L'infinitif,81,116,115,8,84,1,0,0,12,0.0,7,1,typing,7,0,65.2,C,8.2,cours très court; fiche mal couverte par le cours
-fr_cn,Débutant — les vraies bases,l_cn_debutant_salutations,Salutations et se présenter,7,103,12,1,12,3,12,12,12,1.0,12,3,"cloze,mcq,typing",12,0,38.0,F,13.8,aucune explication réelle; cours très court
 fr_jp,Débutant — les vraies bases,l_jp_debutant_hiragana,Hiragana et sons de base,4,101,26,2,26,3,12,12,14,0.929,12,3,"cloze,mcq,typing",12,0,48.0,D,12.5,explication très maigre; cours très court
 fr_es,Modes et formes verbales,l_es_gerondif,Le gérondif,82,97,95,7,21,1,0,2,12,0.083,7,1,typing,7,0,62.6,C,8.1,cours très court; fiche mal couverte par le cours
 fr_es,Modes et formes verbales,l_es_participe_present,Le participe présent,85,72,69,6,26,1,0,0,12,0.083,7,1,typing,7,0,50.0,D,9.6,cours très court; fiche mal couverte par le cours

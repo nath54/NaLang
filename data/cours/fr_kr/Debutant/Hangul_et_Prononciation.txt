@@ -2,60 +2,67 @@
 
 [center]__________[/center]
 
-Le Hangul (한글) est l'alphabet coréen. Il compte 14 consonnes de base et 10 voyelles de base.
+Le Hangul (`한글`, hangeul) est l'alphabet coréen, créé au XVe siècle sous le roi Sejong pour rendre l'écriture accessible. Il compte 14 consonnes de base et 10 voyelles de base. Les consonnes de base sont `ㄱ (g/k)`, `ㄴ (n)`, `ㄷ (d/t)`, `ㄹ (r/l)`, `ㅁ (m)`, `ㅂ (b/p)`, `ㅅ (s)`, `ㅇ (ng)`, `ㅈ (j)`, `ㅊ (ch)`, `ㅋ (k)`, `ㅌ (t)`, `ㅍ (p)` et `ㅎ (h)`. Les voyelles sont `ㅏ (a)`, `ㅑ (ya)`, `ㅓ (eo)`, `ㅕ (yeo)`, `ㅗ (o)`, `ㅛ (yo)`, `ㅜ (u)`, `ㅠ (yu)`, `ㅡ (eu)` et `ㅣ (i)`. Les lettres ne s'écrivent pas en ligne comme en français : elles se combinent en blocs syllabiques, chaque bloc contenant au moins une consonne initiale et une voyelle, parfois suivies d'une consonne finale (`받침`). Par exemple `ㄱ + ㅏ = 가 (ga)`, `ㄱ + ㅏ + ㅇ = 강 (gang)`, `ㅎ + ㅏ + ㄴ = 한 (han)`, et `학교` (`hak-gyo` — « école ») combine deux blocs. Cette leçon présente les consonnes, les voyelles, la formation des syllabes et des mots utiles (`한글`, `한국`, `물`, `불`, `책`, `집`) dans des tableaux.
 
 [font_size=24][color=#4B0082]1. Les consonnes de base[/color][/font_size]
 
-[code]
-ㄱ (g/k)
-ㄴ (n)
-ㄷ (d/t)
-ㄹ (r/l)
-ㅁ (m)
-ㅂ (b/p)
-ㅅ (s)
-ㅇ (ng)
-ㅈ (j)
-ㅊ (ch)
-ㅋ (k)
-ㅌ (t)
-ㅍ (p)
-ㅎ (h)
-[/code]
+Les 14 consonnes de base sont `ㄱ`, `ㄴ`, `ㄷ`, `ㄹ`, `ㅁ`, `ㅂ`, `ㅅ`, `ㅇ`, `ㅈ`, `ㅊ`, `ㅋ`, `ㅌ`, `ㅍ`, `ㅎ`. Leur prononciation varie selon la position : `ㄱ` se prononce `g` ou `k`, `ㄷ` `d` ou `t`, `ㅂ` `b` ou `p`, `ㄹ` `r` ou `l`. `ㅇ` est muet en position initiale (il marque l'absence de consonne) et se prononce `ng` en finale (`강` — `gang`). `ㅅ` se prononce `s` ; devant `i` ou `y`, il peut se rapprocher de `sh` (`시` — `shi`). Pour réviser : `la consonne g/k` (`ㄱ`), `la consonne n` (`ㄴ`), `la consonne s` (`ㅅ`).
+
+[table=3]
+    [cell][b]Consonne[/b][/cell][cell][b]Prononciation[/b][/cell][cell][b]Exemple[/b][/cell]
+    [cell]ㄱ[/cell][cell]g / k[/cell][cell]가 (ga)[/cell]
+    [cell]ㄴ[/cell][cell]n[/cell][cell]나 (na)[/cell]
+    [cell]ㄷ[/cell][cell]d / t[/cell][cell]다 (da)[/cell]
+    [cell]ㄹ[/cell][cell]r / l[/cell][cell]라 (ra)[/cell]
+    [cell]ㅁ[/cell][cell]m[/cell][cell]마 (ma)[/cell]
+    [cell]ㅂ[/cell][cell]b / p[/cell][cell]바 (ba)[/cell]
+    [cell]ㅅ[/cell][cell]s[/cell][cell]사 (sa)[/cell]
+    [cell]ㅇ[/cell][cell]muet / ng[/cell][cell]아 (a), 강 (gang)[/cell]
+    [cell]ㅈ[/cell][cell]j[/cell][cell]자 (ja)[/cell]
+    [cell]ㅎ[/cell][cell]h[/cell][cell]하 (ha)[/cell]
+[/table]
 
 [font_size=24][color=#4B0082]2. Les voyelles de base[/color][/font_size]
 
-[code]
-ㅏ (a)
-ㅑ (ya)
-ㅓ (eo)
-ㅕ (yeo)
-ㅗ (o)
-ㅛ (yo)
-ㅜ (u)
-ㅠ (yu)
-ㅡ (eu)
-ㅣ (i)
-[/code]
+Les 10 voyelles de base sont `ㅏ (a)`, `ㅑ (ya)`, `ㅓ (eo)`, `ㅕ (yeo)`, `ㅗ (o)`, `ㅛ (yo)`, `ㅜ (u)`, `ㅠ (yu)`, `ㅡ (eu)`, `ㅣ (i)`. Les voyelles `ㅑ`, `ㅕ`, `ㅛ`, `ㅠ` sont les formes « y » de `ㅏ`, `ㅓ`, `ㅗ`, `ㅜ` : elles ajoutent un son `y`. `ㅓ` (`eo`) se prononce comme un « o » ouvert, proche du français « e » de « peur » ; `ㅡ` (`eu`) est un son central proche du « eu » français. Les consonnes et voyelles se combinent en blocs : `ㄱ + ㅏ = 가`, `ㅎ + ㅏ = 하`. Pour réviser : `la voyelle a` (`ㅏ`), `la voyelle i` (`ㅣ`).
 
-[font_size=24][color=#4B0082]3. Former une syllabe[/color][/font_size]
+[table=3]
+    [cell][b]Voyelle[/b][/cell][cell][b]Prononciation[/b][/cell][cell][b]Exemple[/b][/cell]
+    [cell]ㅏ[/cell][cell]a[/cell][cell]가 (ga)[/cell]
+    [cell]ㅑ[/cell][cell]ya[/cell][cell]갸 (gya)[/cell]
+    [cell]ㅓ[/cell][cell]eo[/cell][cell]거 (geo)[/cell]
+    [cell]ㅕ[/cell][cell]yeo[/cell][cell]겨 (gyeo)[/cell]
+    [cell]ㅗ[/cell][cell]o[/cell][cell]고 (go)[/cell]
+    [cell]ㅜ[/cell][cell]u[/cell][cell]구 (gu)[/cell]
+    [cell]ㅡ[/cell][cell]eu[/cell][cell]그 (geu)[/cell]
+    [cell]ㅣ[/cell][cell]i[/cell][cell]기 (gi)[/cell]
+[/table]
 
-Une syllabe combine une consonne initiale et une voyelle, parfois suivies d'une consonne finale :
+[font_size=24][color=#4B0082]3. Former des syllabes et lire des mots[/color][/font_size]
 
-[code]
-ㄱ + ㅏ = 가 (ga)
-ㄱ + ㅏ + ㅇ = 강 (gang)
-ㅎ + ㅏ + ㄴ = 한 (han)
-ㅎ + ㅏ + ㄱ + ㄱ + ㅛ = 학교 (hak-gyo)
-[/code]
+Un bloc syllabique se lit dans l'ordre : consonne initiale + voyelle (+ consonne finale). `ㄱ + ㅏ = 가 (ga)`, `ㄱ + ㅏ + ㅇ = 강 (gang)`, `ㅎ + ㅏ + ㄴ = 한 (han)`, `학교 (hak-gyo)` (« école ») combine `학` (`ㅎ + ㅏ + ㄱ`) et `교` (`ㄱ + ㅛ`). Vocabulaire utile : `한글` (hangeul / alphabet coréen), `한국` (Corée), `물` (eau), `불` (feu), `책` (livre), `집` (maison). Entraîne-toi à lire chaque bloc lentement, puis à les enchaîner.
 
-[color=#0000FF]학교[/color] [color=#008000](école)[/color] est un mot utile pour s'entraîner à lire les blocs syllabiques.
+[table=3]
+    [cell][b]Coréen[/b][/cell][cell][b]Lecture[/b][/cell][cell][b]Français[/b][/cell]
+    [cell]가[/cell][cell]ga[/cell][cell]la syllabe ga[/cell]
+    [cell]강[/cell][cell]gang[/cell][cell]la syllabe gang[/cell]
+    [cell]학교[/cell][cell]hak-gyo[/cell][cell]école[/cell]
+    [cell]한글[/cell][cell]hangeul[/cell][cell]hangeul / alphabet coréen[/cell]
+    [cell]한국[/cell][cell]hanguk[/cell][cell]Corée[/cell]
+    [cell]물[/cell][cell]mul[/cell][cell]eau[/cell]
+    [cell]불[/cell][cell]bul[/cell][cell]feu[/cell]
+    [cell]책[/cell][cell]chaek[/cell][cell]livre[/cell]
+    [cell]집[/cell][cell]jip[/cell][cell]maison[/cell]
+[/table]
 
 [center][color=#808080]__________[/color][/center]
 
 [font_size=20][color=#4B0082]Points clés à retenir :[/color][/font_size]
 
-[indent][color=#FF0000]1.[/color] Le Hangul compte 14 consonnes et 10 voyelles de base.
-[color=#FF0000]2.[/color] Les lettres se combinent en blocs syllabiques.
-[color=#FF0000]3.[/color] Chaque bloc contient au moins une consonne et une voyelle.
-[/indent]
+[indent][color=#FF0000]1.[/color] Le Hangul compte 14 consonnes de base (`ㄱ`, `ㄴ`, `ㅅ`, etc.) et 10 voyelles de base (`ㅏ`, `ㅣ`, etc.).
+[color=#FF0000]2.[/color] Les lettres se combinent en blocs syllabiques : `ㄱ + ㅏ = 가 (ga)`, `ㄱ + ㅏ + ㅇ = 강 (gang)`.
+[color=#FF0000]3.[/color] `ㅇ` est muet en initiale et se prononce `ng` en finale ; `ㅅ` = `s`.
+[color=#FF0000]4.[/color] Mots utiles : `학교` (école), `한글` (hangeul / alphabet coréen), `한국` (Corée), `물` (eau), `불` (feu), `책` (livre), `집` (maison).
+[color=#FF0000]5.[/color] Chaque bloc contient au moins une consonne et une voyelle.[/indent]
+
+[center][font_size=18][color=#808080]한글을 읽을 수 있으면 한국어 공부가 훨씬 쉬워집니다. (Savoir lire le Hangul rend l'apprentissage du coréen beaucoup plus facile.)[/color][/font_size][/center]
