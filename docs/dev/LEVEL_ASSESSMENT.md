@@ -577,15 +577,21 @@ long terme.
   5 questions, ±0,2 pour 10 questions et ±0,4 pour 20 questions). Si le score
   était inconnu, il est initialisé à l'estimation (elle aussi soumise au
   plafond A1 ci-dessous).
-- **Plafond A1** : le score ne peut dépasser 15 (haut de la bande A1) que si
-  au moins **75 % du vocabulaire annoté de difficulté A1 ou inférieure**
-  (`difficulty <= 15`) est maîtrisé pour la paire. La maîtrise d'un élément
-  utilise la moyenne de ses directions pratiquées, comparée au seuil vert de
-  maîtrise. Ce plafond s'applique aux mises à jour de quiz et aux évaluations
-  de niveau ; les leçons/mots accordés par une évaluation de niveau comptent
-  dans la maîtrise du vocabulaire. Une évaluation de niveau remplace
-  directement le score par son estimation complète (`alpha = 1`) avant
-  application de ce plafond.
+- **Mise à jour selon la maîtrise par groupe de difficulté** : au lieu
+  d'un plafond dur, on calcule un `mastery_supported_score` continu à partir
+  des groupes de difficulté (`A1 ou moins` 0–15, `A2` 16–30, `B1` 31–50,
+  `B2` 51–69, `C1` 70–84, `C2` 85–100). Pour chaque groupe, la maîtrise d'un
+  élément utilise la moyenne de ses directions pratiquées, comparée au seuil
+  vert de maîtrise. Un groupe est franchi à **75 %** de vocabulaire maîtrisé ;
+  en dessous, le score supporté interpole linéairement à l'intérieur du groupe
+  (`ratio / 0.75`). La cible de mise à jour est
+  `min(estimation_du_quiz, mastery_supported_score)`, et le score glisse
+  doucement vers cette cible avec le delta réduit/proportionnel au nombre de
+  questions. Il n'y a donc pas de coupure brutale : le score peut approcher,
+  dépasser temporairement ou redescendre progressivement, et les quiz restent
+  toujours possibles. Les mots/leçons accordés par une évaluation de niveau
+  comptent dans la maîtrise. Une évaluation de niveau remplace directement le
+  score par `min(estimation_complète, mastery_supported_score)`.
 
 ### 11.2 Session d'évaluation
 
@@ -710,8 +716,12 @@ Les scores peuvent être égaux ; ils restent des entiers 0–100.
     difficulté ;
   - dans la roadmap, la leçon bloquante porte la mention « Progression cap » ;
   - à la fin d'un quiz, l'écran de résultats affiche la leçon bloquante ;
-  - le lancement d'un quiz normal est bloqué tant que la leçon plafonnante
-    n'est pas maîtrisée, avec un bouton direct vers cette leçon.
+  - sur la préparation de quiz, un avertissement non bloquant indique que le
+    score de difficulté n'augmentera plus au-delà de ce plafond.
+- Le plafond de leçon ne bloque jamais le lancement, la reprise ou la
+  répétition d'un quiz normal : l'utilisateur peut continuer à s'entraîner et
+  les réponses mettent bien à jour la connaissance des mots et des fiches. Le
+  score de difficulté reste simplement limité par la leçon non maîtrisée.
 - Une évaluation de niveau peut toujours être lancée ; elle peut accorder la
   maîtrise de leçons via ses grants et ainsi lever un plafond.
 - Les leçons maîtrisées via évaluation de niveau affichent un état dédié

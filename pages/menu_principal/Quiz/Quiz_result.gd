@@ -187,7 +187,8 @@ func _refresh_lesson_suggestion() -> void:
 		%Bt_redo_Quiz.visible = false;
 		if capped:
 			_lesson_suggestion_label.text = tr(
-				"Progression capped by lesson: %s (difficulty %d). Master it before continuing quizzes."
+				"Progression score capped by lesson: %s (difficulty %d). "
+				+ "Your difficulty score will not increase further, but you can keep practicing."
 			) % [
 				str(progress.get("cap_lesson_title", "")),
 				int(progress.get("cap_difficulty", 0)),
@@ -204,7 +205,8 @@ func _refresh_lesson_suggestion() -> void:
 		return;
 	if capped:
 		_lesson_suggestion_label.text = tr(
-			"Progression capped by lesson: %s (difficulty %d). Master it before continuing quizzes."
+			"Progression score capped by lesson: %s (difficulty %d). "
+			+ "Your difficulty score will not increase further, but you can keep practicing."
 		) % [
 			str(progress.get("cap_lesson_title", "")),
 			int(progress.get("cap_difficulty", 0)),
@@ -215,7 +217,7 @@ func _refresh_lesson_suggestion() -> void:
 			LessonPlanLibScript.SUGGESTION_MAX_DISTANCE,
 			progress
 		);
-		%Bt_redo_Quiz.visible = Global.quiz_is_level_assessment;
+		%Bt_redo_Quiz.visible = true;
 	else:
 		%Bt_redo_Quiz.visible = true;
 		suggestion = LessonPlanLibScript.get_lesson_suggestion(

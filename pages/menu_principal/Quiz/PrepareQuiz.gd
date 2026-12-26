@@ -44,6 +44,7 @@ func _ready() -> void:
 	#
 	%OptNbQts.select(idx_opt_nb_qts);
 	%Bt_go_cap_lesson.pressed.connect(_on_bt_go_cap_lesson_pressed);
+	_refresh_cap_warning();
 	%BtStartQuiz.grab_focus();
 
 #
@@ -74,6 +75,27 @@ func remove_fiche_selection(fiche_path: String) -> void:
 		Lib.forget_fiche(fiche_path);
 
 #
+func _refresh_cap_warning() -> void:
+	var progress: Dictionary = LessonPlanLibScript.evaluate_progression(
+		Global.current_lang_src,
+		Global.current_lang_dst
+	);
+	if bool(progress.get("capped", false)):
+		%CapWarningLabel.text = tr(
+			"Progression score capped by lesson: %s (difficulty %d). "
+			+ "Your difficulty score will not increase further, but you can keep practicing."
+		) % [
+			str(progress.get("cap_lesson_title", "")),
+			int(progress.get("cap_difficulty", 0)),
+		];
+		_cap_lesson_course_path = str(progress.get("cap_course_path", ""));
+		%CapWarningLabel.visible = true;
+	else:
+		_cap_lesson_course_path = "";
+		%CapWarningLabel.text = "";
+		%CapWarningLabel.visible = false;
+
+
 func _sanitized_selection() -> Array[String]:
 	return Lib.sanitize_selected_fiches(
 		Global.quiz_selected_fiches,
@@ -129,23 +151,7 @@ func _on_attempted_lessons_selected(fiche_paths: Array[String]) -> void:
 
 #
 func _on_bt_start_quiz_pressed() -> void:
-	var progress: Dictionary = LessonPlanLibScript.evaluate_progression(
-		Global.current_lang_src,
-		Global.current_lang_dst
-	);
-	if bool(progress.get("capped", false)):
-		var cap_label: Label = %Label;
-		cap_label.text = tr(
-			"Progression capped by lesson: %s (difficulty %d). Master it before continuing quizzes."
-		) % [
-			str(progress.get("cap_lesson_title", "")),
-			int(progress.get("cap_difficulty", 0)),
-		];
-		_cap_lesson_course_path = str(progress.get("cap_course_path", ""));
-		%Bt_go_cap_lesson.visible = not _cap_lesson_course_path.is_empty();
-		%PopUpNoFicheSelected.visible = true;
-		%Bt_ok.grab_focus();
-		return;
+	# Lesson caps only warn about the level score; they never block quizzes.
 	# On ne garde que les fiches qui contiennent les deux langues actuelles.
 	Global.quiz_selected_fiches = _sanitized_selection();
 	Global.save_settings();

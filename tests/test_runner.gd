@@ -76,6 +76,7 @@ func _ready() -> void:
 	_run("quiz: confusion message", _test_quiz_confusion_message)
 	_run("quiz: settings persistence", _test_quiz_settings_persistence)
 	_run("quiz: keyboard flow", _test_quiz_keyboard_flow)
+	_run("quiz: cap warning does not block", _test_quiz_cap_warning)
 	_run("quiz: repeat training and first-time notice", _test_quiz_repeat_training)
 	_run("sheet builder module", _test_sheet_builder)
 	_run("course progress", _test_course_progress)
@@ -658,50 +659,61 @@ func _test_level_assessment() -> void:
 		0.04,
 		"normal quiz delta is proportional to question count"
 	)
-	# Low-level gate: need 75% of A1-or-less vocabulary mastered to pass A1.
+	# Mastery-supported score is continuous across every difficulty group.
 	var gate_sheet_id: String = "__test_low_level_gate";
 	var gate_path: String = _tmp_sheet_with_langs(gate_sheet_id, ["__ga", "__gb"], {
 		"e1": {"importance": {"default": 0.5}, "__ga": ["un"], "__gb": ["one"], "difficulty": 5},
 		"e2": {"importance": {"default": 0.5}, "__ga": ["deux"], "__gb": ["two"], "difficulty": 10},
 		"e3": {"importance": {"default": 0.5}, "__ga": ["trois"], "__gb": ["three"], "difficulty": 15},
 		"e4": {"importance": {"default": 0.5}, "__ga": ["quatre"], "__gb": ["four"], "difficulty": 20},
+		"e5": {"importance": {"default": 0.5}, "__ga": ["cinq"], "__gb": ["five"], "difficulty": 25},
 	})
 	Tracking.delete_sheet(gate_sheet_id);
-	var gate_before: Dictionary = AssessmentLibScript.get_low_level_vocabulary_mastery(
+	var bands_before: Array[Dictionary] = AssessmentLibScript.get_difficulty_band_mastery(
 		"__ga",
 		"__gb"
 	);
-	_eq(int(gate_before.get("total", -1)), 3, "A1 gate counts A1-or-less vocabulary");
-	_eq(int(gate_before.get("mastered", -1)), 0, "A1 gate starts with no mastered words");
-	_check(not bool(gate_before.get("gate_passed", true)), "A1 gate starts locked");
+	_eq(int(bands_before[0].get("total", -1)), 3, "A1 band counts A1-or-less vocabulary");
+	_eq(int(bands_before[1].get("total", -1)), 2, "A2 band counts A2 vocabulary");
+	_eq(int(bands_before[0].get("mastered", -1)), 0, "bands start with no mastered words");
 	_approx(
-		AssessmentLibScript.apply_low_level_gate("__ga", "__gb", 42.0),
-		15.0,
-		"A1 gate caps score above A1"
+		AssessmentLibScript.get_mastery_supported_score("__ga", "__gb"),
+		0.0,
+		"no mastery supports score zero"
 	);
 	Tracking.mark_mastered(gate_sheet_id, "e1", "__ga", "__gb", 1.0);
 	Tracking.mark_mastered(gate_sheet_id, "e2", "__ga", "__gb", 1.0);
-	var gate_two: Dictionary = AssessmentLibScript.get_low_level_vocabulary_mastery(
+	var bands_two: Array[Dictionary] = AssessmentLibScript.get_difficulty_band_mastery(
 		"__ga",
 		"__gb"
 	);
-	_eq(int(gate_two.get("mastered", -1)), 2, "two low-level words mastered");
-	_approx(float(gate_two.get("ratio", -1.0)), 2.0 / 3.0, "low-level mastery ratio");
-	_check(not bool(gate_two.get("gate_passed", true)), "two thirds does not pass the A1 gate");
-	Tracking.mark_mastered(gate_sheet_id, "e3", "__ga", "__gb", 1.0);
-	var gate_three: Dictionary = AssessmentLibScript.get_low_level_vocabulary_mastery(
-		"__ga",
-		"__gb"
-	);
-	_eq(int(gate_three.get("mastered", -1)), 3, "three low-level words mastered");
-	_check(bool(gate_three.get("gate_passed", false)), "75 percent passes the A1 gate");
+	_eq(int(bands_two[0].get("mastered", -1)), 2, "two A1 words mastered");
+	_approx(float(bands_two[0].get("ratio", -1.0)), 2.0 / 3.0, "A1 mastery ratio");
 	_approx(
-		AssessmentLibScript.apply_low_level_gate("__ga", "__gb", 42.0),
-		42.0,
-		"A1 gate lets high score through once mastered"
+		AssessmentLibScript.get_mastery_supported_score("__ga", "__gb"),
+		15.0 * (2.0 / 3.0) / 0.75,
+		"partial A1 mastery scales supported score inside A1"
+	);
+	Tracking.mark_mastered(gate_sheet_id, "e3", "__ga", "__gb", 1.0);
+	_approx(
+		AssessmentLibScript.get_mastery_supported_score("__ga", "__gb"),
+		15.0,
+		"75 percent A1 mastery unlocks A1 band ceiling"
+	);
+	Tracking.mark_mastered(gate_sheet_id, "e4", "__ga", "__gb", 1.0);
+	_approx(
+		AssessmentLibScript.get_mastery_supported_score("__ga", "__gb"),
+		25.0,
+		"partial A2 mastery scales supported score inside A2"
+	);
+	Tracking.mark_mastered(gate_sheet_id, "e5", "__ga", "__gb", 1.0);
+	_approx(
+		AssessmentLibScript.get_mastery_supported_score("__ga", "__gb"),
+		100.0,
+		"empty higher bands are considered mastered"
 	);
 	AssessmentLibScript.set_user_score("__ga", "__gb", 42.0);
-	var gated_update: float = AssessmentLibScript.update_user_score_from_quiz(
+	var supported_update: float = AssessmentLibScript.update_user_score_from_quiz(
 		{
 			"a": 1.0, "b": 1.0, "c": 1.0, "d": 1.0, "e": 1.0,
 		},
@@ -710,14 +722,14 @@ func _test_level_assessment() -> void:
 			"b": {"__ga": ["deux"], "__gb": ["two"], "difficulty": 10},
 			"c": {"__ga": ["trois"], "__gb": ["three"], "difficulty": 15},
 			"d": {"__ga": ["quatre"], "__gb": ["four"], "difficulty": 20},
-			"e": {"__ga": ["cinq"], "__gb": ["five"], "difficulty": 20},
+			"e": {"__ga": ["cinq"], "__gb": ["five"], "difficulty": 25},
 		},
 		"__ga",
 		"__gb",
 		"quiz"
 	)
 	_approx(
-		absf(gated_update - 42.0),
+		absf(supported_update - 42.0),
 		0.1,
 		"5-question quiz delta is capped at 0.1"
 	)
@@ -728,7 +740,7 @@ func _test_level_assessment() -> void:
 		var key: String = "q%d" % i;
 		twenty_answers[key] = 1.0;
 		twenty_elements[key] = {"__ga": ["x"], "__gb": ["y"], "difficulty": 5};
-	var gated_update_twenty: float = AssessmentLibScript.update_user_score_from_quiz(
+	var update_twenty: float = AssessmentLibScript.update_user_score_from_quiz(
 		twenty_answers,
 		twenty_elements,
 		"__ga",
@@ -736,7 +748,7 @@ func _test_level_assessment() -> void:
 		"quiz"
 	)
 	_approx(
-		absf(gated_update_twenty - 42.0),
+		absf(update_twenty - 42.0),
 		0.4,
 		"20-question quiz delta is capped at 0.4"
 	)
@@ -748,14 +760,19 @@ func _test_level_assessment() -> void:
 	)
 	AssessmentLibScript.set_user_score("__ga", "__gb", 42.0)
 	Tracking.delete_sheet(gate_sheet_id);
-	var gate_locked: float = AssessmentLibScript.update_user_score_from_quiz(
+	var soft_drop: float = AssessmentLibScript.update_user_score_from_quiz(
 		twenty_answers,
 		twenty_elements,
 		"__ga",
 		"__gb",
 		"quiz"
 	)
-	_approx(gate_locked, 15.0, "A1 gate caps updated score when mastery is lost")
+	_approx(
+		soft_drop,
+		41.6,
+		"mastery loss lowers score softly without hard cap"
+	)
+	_check(soft_drop > 15.0, "mastery loss does not hard-cap score to A1")
 	Tracking.delete_sheet(gate_sheet_id);
 	_remove_sheet(gate_path);
 	# Word grants: only unknown score words at or below level, never unknown difficulty.
@@ -3950,6 +3967,61 @@ func _focus_is(node: Node) -> bool:
 	if control == null:
 		return false;
 	return get_viewport().gui_get_focus_owner() == control;
+
+
+func _test_quiz_cap_warning() -> void:
+	var old_src: String = Global.current_lang_src;
+	var old_dst: String = Global.current_lang_dst;
+	var old_selected: Array[String] = Global.quiz_selected_fiches;
+	var profile_exists: bool = FileAccess.file_exists(AssessmentLibScript.PROFILE_PATH);
+	var profile_text: String = (
+		FileAccess.get_file_as_string(AssessmentLibScript.PROFILE_PATH)
+		if profile_exists else ""
+	);
+	Global.current_lang_src = "fr";
+	Global.current_lang_dst = "de";
+	AssessmentLibScript.set_user_score("fr", "de", 100.0);
+	Global.quiz_selected_fiches = [];
+	var prepare: Control = PREPARE_QUIZ_SCENE.instantiate();
+	add_child(prepare);
+	var cap_warning: Label = prepare.get_node("%CapWarningLabel") as Label;
+	_check(cap_warning.visible, "PrepareQuiz displays non-blocking cap warning");
+	var cap_progress: Dictionary = LessonPlanLibScript.evaluate_progression("fr", "de");
+	_check(
+		cap_warning.text.contains(str(cap_progress.get("cap_lesson_title", ""))),
+		"PrepareQuiz cap warning explains score cap"
+	);
+	_check(
+		not (prepare.get_node("%PopUpNoFicheSelected") as Control).visible,
+		"PrepareQuiz opens without cap blocking popup"
+	);
+	prepare.call("_on_bt_start_quiz_pressed");
+	_check(
+		(prepare.get_node("%PopUpNoFicheSelected") as Control).visible,
+		"PrepareQuiz still warns when no sheet is selected"
+	);
+	_check(
+		not (prepare.get_node("%Label") as Label).text.contains(
+			str(cap_progress.get("cap_lesson_title", ""))
+		),
+		"PrepareQuiz cap no longer replaces the no-sheet warning"
+	);
+	remove_child(prepare);
+	prepare.free();
+	Global.quiz_selected_fiches = old_selected;
+	Global.current_lang_src = old_src;
+	Global.current_lang_dst = old_dst;
+	SettingsLib.save_settings();
+	AssessmentLibScript._ensure_dir();
+	if profile_exists:
+		var pf: FileAccess = FileAccess.open(
+			AssessmentLibScript.PROFILE_PATH,
+			FileAccess.WRITE
+		);
+		pf.store_string(profile_text);
+		pf.close();
+	elif FileAccess.file_exists(AssessmentLibScript.PROFILE_PATH):
+		DirAccess.remove_absolute(AssessmentLibScript.PROFILE_PATH);
 
 
 func _test_quiz_keyboard_flow() -> void:

@@ -28,7 +28,8 @@ func _refresh_level_row() -> void:
 	%LevelLabel.text = tr("Current level: %s") % AssessmentLibScript.format_score(score);
 	if bool(progress.get("capped", false)):
 		%CapLabel.text = tr(
-			"Progression capped by lesson: %s (difficulty %d). Master it before continuing quizzes."
+			"Progression score capped by lesson: %s (difficulty %d). "
+			+ "Your difficulty score will not increase further, but you can keep practicing."
 		) % [
 			str(progress.get("cap_lesson_title", "")),
 			int(progress.get("cap_difficulty", 0)),
