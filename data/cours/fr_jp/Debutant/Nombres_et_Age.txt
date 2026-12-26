@@ -2,47 +2,58 @@
 
 [center]__________[/center]
 
-Les nombres japonais se construisent de manière très régulière à partir de 一 à 十, puis de 百.
+Les nombres japonais se construisent de manière très régulière à partir des chiffres de base `一` à `十`, puis de `百` (cent) et `千` (mille). De 1 à 10, il faut mémoriser `一 (ichi)`, `二 (ni)`, `三 (san)`, `四 (yon / shi)`, `五 (go)`, `六 (roku)`, `七 (nana / shichi)`, `八 (hachi)`, `九 (kyuu)`, `十 (juu)`. Les nombres composés suivent la logique : `十一` (11), `二十` (20), `三十五` (35), `百` (100). Pour demander l'âge, on utilise `何歳ですか？` (« Quel âge as-tu ? ») ; la réponse emploie `歳 (sai)` (« ans ») : `私は二十歳です。` (« J'ai vingt ans »), `兄は八歳です。` (« Mon frère aîné a huit ans »). Cette leçon présente les nombres et l'âge dans des tableaux avec leur lecture.
 
-[font_size=24][color=#4B0082]1. De 0 à 10[/color][/font_size]
+[font_size=24][color=#4B0082]1. De 1 à 10[/color][/font_size]
 
-[code]
-零 (rei / zero) [color=#008000](zéro)[/color]
-一 (ichi) [color=#008000](un)[/color]
-二 (ni) [color=#008000](deux)[/color]
-三 (san) [color=#008000](trois)[/color]
-四 (yon / shi) [color=#008000](quatre)[/color]
-五 (go) [color=#008000](cinq)[/color]
-六 (roku) [color=#008000](six)[/color]
-七 (nana / shichi) [color=#008000](sept)[/color]
-八 (hachi) [color=#008000](huit)[/color]
-九 (kyuu) [color=#008000](neuf)[/color]
-十 (juu) [color=#008000](dix)[/color]
-[/code]
+Les chiffres de base sont : `1 一 (ichi)`, `2 二 (ni)`, `3 三 (san)`, `4 四 (yon / shi)`, `5 五 (go)`, `6 六 (roku)`, `7 七 (nana / shichi)`, `8 八 (hachi)`, `9 九 (kyuu)`, `10 十 (juu)`. Certains chiffres ont deux lectures : `四` se lit `yon` ou `shi`, `七` `nana` ou `shichi`. Selon le contexte (compter, dire un âge, acheter), l'une des lectures est préférée.
+
+[table=4]
+    [cell][b]Nombre[/b][/cell][cell][b]Japonais[/b][/cell][cell][b]Lecture[/b][/cell][cell][b]Français[/b][/cell]
+    [cell]1[/cell][cell]一[/cell][cell]ichi[/cell][cell]un[/cell]
+    [cell]2[/cell][cell]二[/cell][cell]ni[/cell][cell]deux[/cell]
+    [cell]3[/cell][cell]三[/cell][cell]san[/cell][cell]trois[/cell]
+    [cell]4[/cell][cell]四[/cell][cell]yon / shi[/cell][cell]quatre[/cell]
+    [cell]5[/cell][cell]五[/cell][cell]go[/cell][cell]cinq[/cell]
+    [cell]6[/cell][cell]六[/cell][cell]roku[/cell][cell]six[/cell]
+    [cell]7[/cell][cell]七[/cell][cell]nana / shichi[/cell][cell]sept[/cell]
+    [cell]8[/cell][cell]八[/cell][cell]hachi[/cell][cell]huit[/cell]
+    [cell]9[/cell][cell]九[/cell][cell]kyuu[/cell][cell]neuf[/cell]
+    [cell]10[/cell][cell]十[/cell][cell]juu[/cell][cell]dix[/cell]
+[/table]
 
 [font_size=24][color=#4B0082]2. De 11 à 100[/color][/font_size]
 
-[code]
-十一 (juuichi) [color=#008000](onze)[/color]
-十二 (juuni) [color=#008000](douze)[/color]
-二十 (nijuu) [color=#008000](vingt)[/color]
-三十五 (sanjuugo) [color=#008000](trente-cinq)[/color]
-百 (hyaku) [color=#008000](cent)[/color]
-[/code]
+Pour 11 à 19, on place `十` (dix) avant l'unité : `十一` (11, `juuichi`), `十二` (12, `juuni`). Pour les dizaines, on place le multiplicateur avant `十` : `二十` (20, `nijuu`), `三十` (30, `sanjuu`). Pour 35, on dit `三十五` (`sanjuugo`) : `三` (3) + `十` (10) + `五` (5). `100` se dit `百` (`hyaku`), `200` `二百`, `1000` `千`. L'ordre est donc multiplicateur + centaine/dizaine + unité.
+
+[table=4]
+    [cell][b]Nombre[/b][/cell][cell][b]Japonais[/b][/cell][cell][b]Lecture[/b][/cell][cell][b]Français[/b][/cell]
+    [cell]11[/cell][cell]十一[/cell][cell]juuichi[/cell][cell]onze[/cell]
+    [cell]12[/cell][cell]十二[/cell][cell]juuni[/cell][cell]douze[/cell]
+    [cell]20[/cell][cell]二十[/cell][cell]nijuu[/cell][cell]vingt[/cell]
+    [cell]35[/cell][cell]三十五[/cell][cell]sanjuugo[/cell][cell]trente-cinq[/cell]
+    [cell]100[/cell][cell]百[/cell][cell]hyaku[/cell][cell]cent[/cell]
+[/table]
 
 [font_size=24][color=#4B0082]3. L'âge[/color][/font_size]
 
-[code]
-何歳ですか？ (nansai desu ka?) [color=#008000](Quel âge as-tu ?)[/color]
-私は二十歳です。 (watashi wa nijuu sai desu) [color=#008000](J'ai vingt ans.)[/color]
-兄は八歳です。 (ani wa hassai desu) [color=#008000](Mon frère a huit ans.)[/color]
-[/code]
+Pour demander l'âge, on dit `何歳ですか？` (`nansai desu ka?` — « Quel âge as-tu ? »). On répond avec le nombre + `歳 (sai)` : `私は二十歳です。` (`watashi wa nijuu sai desu` — « J'ai vingt ans ») et `兄は八歳です。` (`ani wa hassai desu` — « Mon frère aîné a huit ans », soit `mon frère a huit ans`). Remarque la prononciation irrégulière `八歳` → `hassai` (et non *hachi sai*). `二十歳` se lit aussi traditionnellement `hatachi`, mais la forme régulière `nijuu sai` est transparente.
+
+[table=3]
+    [cell][b]Japonais[/b][/cell][cell][b]Lecture[/b][/cell][cell][b]Français[/b][/cell]
+    [cell]何歳ですか？[/cell][cell]nansai desu ka?[/cell][cell]Quel âge as-tu ?[/cell]
+    [cell]私は二十歳です。[/cell][cell]watashi wa nijuu sai desu.[/cell][cell]J'ai vingt ans.[/cell]
+    [cell]兄は八歳です。[/cell][cell]ani wa hassai desu.[/cell][cell]Mon frère a huit ans.[/cell]
+[/table]
 
 [center][color=#808080]__________[/color][/center]
 
 [font_size=20][color=#4B0082]Points clés à retenir :[/color][/font_size]
 
-[indent][color=#FF0000]1.[/color] Les nombres de 11 à 99 se forment avec 十.
-[color=#FF0000]2.[/color] 百 signifie cent.
-[color=#FF0000]3.[/color] L'âge se dit avec 歳 (sai).
-[/indent]
+[indent][color=#FF0000]1.[/color] Chiffres de base : `一`, `二`, `三`, `四`, `五`, `六`, `七`, `八`, `九`, `十`.
+[color=#FF0000]2.[/color] Nombres composés : `十一` (11), `二十` (20), `三十五` (35), `百` (100).
+[color=#FF0000]3.[/color] L'ordre est multiplicateur + `十` + unité (`三十五` = 3 × 10 + 5).
+[color=#FF0000]4.[/color] Pour l'âge : `何歳ですか？`, `私は二十歳です。`, `兄は八歳です。`.
+[color=#FF0000]5.[/color] `歳 (sai)` signifie « ans » ; `八歳` se prononce `hassai`.[/indent]
+
+[center][font_size=18][color=#808080]数字と年齢の表現で、自分や家族を紹介できます。 (Avec les nombres et l'âge, tu peux présenter ta famille et toi-même.)[/color][/font_size][/center]
