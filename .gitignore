@@ -32,3 +32,6 @@ __pycache__/
 
 # Godot regenerates the CSV import descriptor (it breaks clean imports when committed)
 res/i18n/ui.csv.import
+
+# Generated Godot import descriptor for the quality audit CSV
+docs/dev/lesson_quality_report.csv.import
