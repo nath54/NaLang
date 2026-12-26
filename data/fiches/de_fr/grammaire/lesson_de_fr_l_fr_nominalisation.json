@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_nominalisation",
+	"name": {
+		"de": "Nominalisation und Stil",
+		"fr": "La nominalisation et le style"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_nominalisation",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_nominalisation_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Entwicklung"
+			],
+			"fr": [
+				"le développement"
+			],
+			"difficulty": 60
+		},
+		"l_fr_nominalisation_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Entscheidung"
+			],
+			"fr": [
+				"la décision"
+			],
+			"difficulty": 60
+		},
+		"l_fr_nominalisation_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Erklärung"
+			],
+			"fr": [
+				"l'explication"
+			],
+			"difficulty": 60
+		},
+		"l_fr_nominalisation_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Möglichkeit"
+			],
+			"fr": [
+				"la possibilité"
+			],
+			"difficulty": 60
+		},
+		"l_fr_nominalisation_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Notwendigkeit"
+			],
+			"fr": [
+				"la nécessité"
+			],
+			"difficulty": 60
+		},
+		"l_fr_nominalisation_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Verbesserung"
+			],
+			"fr": [
+				"l'amélioration"
+			],
+			"difficulty": 60
+		},
+		"l_fr_nominalisation_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Zusammenarbeit"
+			],
+			"fr": [
+				"la collaboration"
+			],
+			"difficulty": 60
+		},
+		"l_fr_nominalisation_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Ausbildung"
+			],
+			"fr": [
+				"la formation"
+			],
+			"difficulty": 60
+		},
+		"l_fr_nominalisation_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Erhöhung"
+			],
+			"fr": [
+				"l'augmentation"
+			],
+			"difficulty": 60
+		},
+		"l_fr_nominalisation_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Verringerung"
+			],
+			"fr": [
+				"la réduction"
+			],
+			"difficulty": 60
+		},
+		"l_fr_nominalisation_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Anwendung"
+			],
+			"fr": [
+				"l'application"
+			],
+			"difficulty": 60
+		},
+		"l_fr_nominalisation_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"die Untersuchung"
+			],
+			"fr": [
+				"l'étude"
+			],
+			"difficulty": 60
+		}
+	}
+}

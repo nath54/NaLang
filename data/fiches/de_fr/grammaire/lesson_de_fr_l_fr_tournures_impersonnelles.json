@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_tournures_impersonnelles",
+	"name": {
+		"de": "Unpersönliche Ausdrücke",
+		"fr": "Les tournures impersonnelles"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_tournures_impersonnelles",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_tournures_impersonnelles_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"es ist wichtig, dass"
+			],
+			"fr": [
+				"il est important que"
+			],
+			"difficulty": 54
+		},
+		"l_fr_tournures_impersonnelles_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"es ist notwendig, dass"
+			],
+			"fr": [
+				"il est nécessaire que"
+			],
+			"difficulty": 54
+		},
+		"l_fr_tournures_impersonnelles_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"es ist möglich, dass"
+			],
+			"fr": [
+				"il est possible que"
+			],
+			"difficulty": 54
+		},
+		"l_fr_tournures_impersonnelles_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"es scheint, dass"
+			],
+			"fr": [
+				"il semble que"
+			],
+			"difficulty": 54
+		},
+		"l_fr_tournures_impersonnelles_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"man muss"
+			],
+			"fr": [
+				"il faut"
+			],
+			"difficulty": 54
+		},
+		"l_fr_tournures_impersonnelles_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"es wäre besser, dass"
+			],
+			"fr": [
+				"il vaudrait mieux que"
+			],
+			"difficulty": 54
+		},
+		"l_fr_tournures_impersonnelles_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"es ist verboten zu"
+			],
+			"fr": [
+				"il est interdit de"
+			],
+			"difficulty": 54
+		},
+		"l_fr_tournures_impersonnelles_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"es ist leicht zu"
+			],
+			"fr": [
+				"il est facile de"
+			],
+			"difficulty": 54
+		},
+		"l_fr_tournures_impersonnelles_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"es ist schwer zu"
+			],
+			"fr": [
+				"il est difficile de"
+			],
+			"difficulty": 54
+		},
+		"l_fr_tournures_impersonnelles_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"es ist wahr, dass"
+			],
+			"fr": [
+				"il est vrai que"
+			],
+			"difficulty": 54
+		},
+		"l_fr_tournures_impersonnelles_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"es ist schade, dass"
+			],
+			"fr": [
+				"il est dommage que"
+			],
+			"difficulty": 54
+		},
+		"l_fr_tournures_impersonnelles_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"es ist besser zu"
+			],
+			"fr": [
+				"il vaut mieux"
+			],
+			"difficulty": 54
+		}
+	}
+}

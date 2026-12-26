@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_expressions_idiomatiques",
+	"src": "de",
+	"dst": "fr",
+	"title": "Idiomatische Ausdrücke – Übungen",
+	"subtopics": [
+		{
+			"id": "sentiments",
+			"title": "Gefühle und Charakter",
+			"exercises": [
+				{
+					"id": "l_fr_expressions_idiomatiques_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „avoir le cafard“?",
+					"choices": [
+						"niedergeschlagen sein",
+						"mit anpacken",
+						"Beziehungen haben"
+					],
+					"answer": 0,
+					"explanation": "avoir le cafard = niedergeschlagen sein."
+				},
+				{
+					"id": "l_fr_expressions_idiomatiques_s01_ex02",
+					"type": "cloze",
+					"prompt": "jemandem auf die Nerven gehen = casser les pieds à ___",
+					"translation": "jemandem auf die Nerven gehen = casser les pieds à quelqu'un",
+					"answer": [
+						"quelqu'un"
+					],
+					"explanation": "casser les pieds à quelqu'un."
+				},
+				{
+					"id": "l_fr_expressions_idiomatiques_s01_ex03",
+					"type": "cloze",
+					"prompt": "sich auf den ersten Blick verlieben = avoir un coup de ___",
+					"translation": "sich auf den ersten Blick verlieben = avoir un coup de foudre",
+					"answer": [
+						"foudre"
+					],
+					"explanation": "avoir un coup de foudre."
+				},
+				{
+					"id": "l_fr_expressions_idiomatiques_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: Beziehungen haben",
+					"answer": [
+						"avoir le bras long"
+					],
+					"explanation": "avoir le bras long = Beziehungen haben."
+				}
+			]
+		},
+		{
+			"id": "actions",
+			"title": "Handeln und Reagieren",
+			"exercises": [
+				{
+					"id": "l_fr_expressions_idiomatiques_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „mettre la main à la pâte“?",
+					"choices": [
+						"mit anpacken",
+						"ausschlafen",
+						"die Antwort nicht wissen"
+					],
+					"answer": 0,
+					"explanation": "mettre la main à la pâte = mit anpacken."
+				},
+				{
+					"id": "l_fr_expressions_idiomatiques_s02_ex02",
+					"type": "cloze",
+					"prompt": "mir platzt der Kragen = la moutarde me monte au ___",
+					"translation": "mir platzt der Kragen = la moutarde me monte au nez",
+					"answer": [
+						"nez"
+					],
+					"explanation": "la moutarde me monte au nez."
+				},
+				{
+					"id": "l_fr_expressions_idiomatiques_s02_ex03",
+					"type": "cloze",
+					"prompt": "die Antwort nicht wissen = donner sa langue au ___",
+					"translation": "die Antwort nicht wissen = donner sa langue au chat",
+					"answer": [
+						"chat"
+					],
+					"explanation": "donner sa langue au chat."
+				},
+				{
+					"id": "l_fr_expressions_idiomatiques_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ausschlafen",
+					"answer": [
+						"faire la grasse matinée"
+					],
+					"explanation": "faire la grasse matinée = ausschlafen."
+				}
+			]
+		},
+		{
+			"id": "quotidien",
+			"title": "Alltag und Wetter",
+			"exercises": [
+				{
+					"id": "l_fr_expressions_idiomatiques_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „coûter les yeux de la tête“?",
+					"choices": [
+						"ein Vermögen kosten",
+						"in Strömen regnen",
+						"voller Energie sein"
+					],
+					"answer": 0,
+					"explanation": "coûter les yeux de la tête = ein Vermögen kosten."
+				},
+				{
+					"id": "l_fr_expressions_idiomatiques_s03_ex02",
+					"type": "cloze",
+					"prompt": "in Strömen regnen = pleuvoir des ___",
+					"translation": "in Strömen regnen = pleuvoir des cordes",
+					"answer": [
+						"cordes"
+					],
+					"explanation": "pleuvoir des cordes = in Strömen regnen."
+				},
+				{
+					"id": "l_fr_expressions_idiomatiques_s03_ex03",
+					"type": "cloze",
+					"prompt": "voller Energie sein = avoir la ___",
+					"translation": "voller Energie sein = avoir la pêche",
+					"answer": [
+						"pêche"
+					],
+					"explanation": "avoir la pêche = voller Energie sein."
+				},
+				{
+					"id": "l_fr_expressions_idiomatiques_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: den Stier bei den Hörnern packen",
+					"answer": [
+						"prendre le taureau par les cornes"
+					],
+					"explanation": "prendre le taureau par les cornes = den Stier bei den Hörnern packen."
+				}
+			]
+		}
+	]
+}

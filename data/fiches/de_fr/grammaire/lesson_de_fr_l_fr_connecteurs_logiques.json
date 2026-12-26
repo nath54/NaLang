@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_connecteurs_logiques",
+	"name": {
+		"de": "Logische Konnektoren",
+		"fr": "Les connecteurs logiques"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_connecteurs_logiques",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_connecteurs_logiques_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"außerdem"
+			],
+			"fr": [
+				"de plus"
+			],
+			"difficulty": 58
+		},
+		"l_fr_connecteurs_logiques_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"jedoch"
+			],
+			"fr": [
+				"cependant"
+			],
+			"difficulty": 58
+		},
+		"l_fr_connecteurs_logiques_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"deshalb"
+			],
+			"fr": [
+				"c'est pourquoi"
+			],
+			"difficulty": 58
+		},
+		"l_fr_connecteurs_logiques_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"tatsächlich"
+			],
+			"fr": [
+				"en effet"
+			],
+			"difficulty": 58
+		},
+		"l_fr_connecteurs_logiques_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"folglich"
+			],
+			"fr": [
+				"par conséquent"
+			],
+			"difficulty": 58
+		},
+		"l_fr_connecteurs_logiques_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"dennoch"
+			],
+			"fr": [
+				"néanmoins"
+			],
+			"difficulty": 58
+		},
+		"l_fr_connecteurs_logiques_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"übrigens"
+			],
+			"fr": [
+				"d'ailleurs"
+			],
+			"difficulty": 58
+		},
+		"l_fr_connecteurs_logiques_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"hingegen"
+			],
+			"fr": [
+				"en revanche"
+			],
+			"difficulty": 58
+		},
+		"l_fr_connecteurs_logiques_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"einerseits"
+			],
+			"fr": [
+				"d'une part"
+			],
+			"difficulty": 58
+		},
+		"l_fr_connecteurs_logiques_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"andererseits"
+			],
+			"fr": [
+				"d'autre part"
+			],
+			"difficulty": 58
+		},
+		"l_fr_connecteurs_logiques_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"obwohl"
+			],
+			"fr": [
+				"bien que"
+			],
+			"difficulty": 58
+		},
+		"l_fr_connecteurs_logiques_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"trotz"
+			],
+			"fr": [
+				"malgré"
+			],
+			"difficulty": 58
+		}
+	}
+}

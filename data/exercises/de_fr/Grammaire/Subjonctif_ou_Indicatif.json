@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_subjonctif_ou_indicatif",
+	"src": "de",
+	"dst": "fr",
+	"title": "Subjonctif ou indicatif ? – Übungen",
+	"subtopics": [
+		{
+			"id": "indicatif",
+			"title": "Indikativ",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_ou_indicatif_s01_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Satz steht im Indikativ?",
+					"choices": [
+						"Je crois qu'il vient.",
+						"Je ne crois pas qu'il vienne.",
+						"Je veux que tu viennes."
+					],
+					"answer": 0,
+					"explanation": "Nach positivem croire steht der Indikativ: Je crois qu'il vient."
+				},
+				{
+					"id": "l_fr_subjonctif_ou_indicatif_s01_ex02",
+					"type": "cloze",
+					"prompt": "ich bin sicher, dass sie kommt = je suis sûr qu'elle ___",
+					"translation": "ich bin sicher, dass sie kommt = je suis sûr qu'elle vient",
+					"answer": [
+						"vient"
+					],
+					"explanation": "être sûr que + Indikativ: elle vient."
+				},
+				{
+					"id": "l_fr_subjonctif_ou_indicatif_s01_ex03",
+					"type": "cloze",
+					"prompt": "ich denke, dass sie recht hat = je pense qu'elle ___ raison",
+					"translation": "ich denke, dass sie recht hat = je pense qu'elle a raison",
+					"answer": [
+						"a"
+					],
+					"explanation": "penser que + Indikativ: elle a raison."
+				},
+				{
+					"id": "l_fr_subjonctif_ou_indicatif_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: weil er müde ist",
+					"answer": [
+						"parce qu'il est fatigué"
+					],
+					"explanation": "parce qu'il est fatigué = weil er müde ist."
+				}
+			]
+		},
+		{
+			"id": "subjonctif",
+			"title": "Subjunktiv",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_ou_indicatif_s02_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Satz steht im Subjunktiv?",
+					"choices": [
+						"Je ne crois pas qu'il vienne.",
+						"Je crois qu'il vient.",
+						"Je sais qu'il vient."
+					],
+					"answer": 0,
+					"explanation": "Nach verneintem croire steht der Subjunktiv: qu'il vienne."
+				},
+				{
+					"id": "l_fr_subjonctif_ou_indicatif_s02_ex02",
+					"type": "cloze",
+					"prompt": "ich will, dass du kommst = je veux que tu ___",
+					"translation": "ich will, dass du kommst = je veux que tu viennes",
+					"answer": [
+						"viennes"
+					],
+					"explanation": "vouloir que + Subjunktiv: tu viennes."
+				},
+				{
+					"id": "l_fr_subjonctif_ou_indicatif_s02_ex03",
+					"type": "cloze",
+					"prompt": "ich bin froh, dass du da bist = je suis content que tu ___ là",
+					"translation": "ich bin froh, dass du da bist = je suis content que tu sois là",
+					"answer": [
+						"sois"
+					],
+					"explanation": "être content que + Subjunktiv: tu sois là."
+				},
+				{
+					"id": "l_fr_subjonctif_ou_indicatif_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: es ist wichtig, dass wir lernen",
+					"answer": [
+						"il est important que nous apprenions"
+					],
+					"explanation": "il est important que + Subjunktiv: nous apprenions."
+				}
+			]
+		},
+		{
+			"id": "contrastes",
+			"title": "Kontraste",
+			"exercises": [
+				{
+					"id": "l_fr_subjonctif_ou_indicatif_s03_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Satz ist korrekt?",
+					"choices": [
+						"Il est probable qu'elle viendra.",
+						"Il est probable qu'elle vienne.",
+						"Il est probable qu'elle vient."
+					],
+					"answer": 0,
+					"explanation": "il est probable que + Indikativ/Futur: elle viendra."
+				},
+				{
+					"id": "l_fr_subjonctif_ou_indicatif_s03_ex02",
+					"type": "cloze",
+					"prompt": "obwohl er müde ist = bien qu'il ___ fatigué",
+					"translation": "obwohl er müde ist = bien qu'il soit fatigué",
+					"answer": [
+						"soit"
+					],
+					"explanation": "bien que + Subjunktiv: qu'il soit."
+				},
+				{
+					"id": "l_fr_subjonctif_ou_indicatif_s03_ex03",
+					"type": "cloze",
+					"prompt": "damit du kommst = pour que tu ___",
+					"translation": "damit du kommst = pour que tu viennes",
+					"answer": [
+						"viennes"
+					],
+					"explanation": "pour que + Subjunktiv: tu viennes."
+				},
+				{
+					"id": "l_fr_subjonctif_ou_indicatif_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: nachdem er gegangen ist",
+					"answer": [
+						"après qu'il est parti"
+					],
+					"explanation": "après qu'il est parti = nachdem er gegangen ist."
+				}
+			]
+		}
+	]
+}

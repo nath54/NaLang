@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_concordance_temps",
+	"src": "de",
+	"dst": "fr",
+	"title": "Concordance des temps – Übungen",
+	"subtopics": [
+		{
+			"id": "present",
+			"title": "Hauptsatz im Präsens",
+			"exercises": [
+				{
+					"id": "l_fr_concordance_temps_s01_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Satz ist mit Präsens im Hauptsatz korrekt?",
+					"choices": [
+						"Il dit qu'il est malade.",
+						"Il dit qu'il était malade.",
+						"Il dit qu'il serait malade."
+					],
+					"answer": 0,
+					"explanation": "Präsens im Hauptsatz: Präsens im Nebensatz."
+				},
+				{
+					"id": "l_fr_concordance_temps_s01_ex02",
+					"type": "cloze",
+					"prompt": "er sagt, dass er kommen wird = il dit qu'il ___",
+					"translation": "er sagt, dass er kommen wird = il dit qu'il viendra",
+					"answer": [
+						"viendra"
+					],
+					"explanation": "il dit qu'il viendra."
+				},
+				{
+					"id": "l_fr_concordance_temps_s01_ex03",
+					"type": "cloze",
+					"prompt": "er glaubt, dass sie angekommen ist = il croit qu'elle ___ arrivée",
+					"translation": "er glaubt, dass sie angekommen ist = il croit qu'elle est arrivée",
+					"answer": [
+						"est"
+					],
+					"explanation": "il croit qu'elle est arrivée."
+				},
+				{
+					"id": "l_fr_concordance_temps_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: er sagt, dass er das Buch gelesen hat",
+					"answer": [
+						"il dit qu'il a lu le livre"
+					],
+					"explanation": "il dit qu'il a lu le livre."
+				}
+			]
+		},
+		{
+			"id": "passe",
+			"title": "Hauptsatz in der Vergangenheit",
+			"exercises": [
+				{
+					"id": "l_fr_concordance_temps_s02_ex01",
+					"type": "mcq",
+					"prompt": "Welcher Satz ist mit Vergangenheit im Hauptsatz korrekt?",
+					"choices": [
+						"Il a dit qu'il était malade.",
+						"Il a dit qu'il est malade.",
+						"Il a dit qu'il sera malade."
+					],
+					"answer": 0,
+					"explanation": "Nach Vergangenheit: imparfait."
+				},
+				{
+					"id": "l_fr_concordance_temps_s02_ex02",
+					"type": "cloze",
+					"prompt": "er hat gesagt, dass er kommen würde = il a dit qu'il ___",
+					"translation": "er hat gesagt, dass er kommen würde = il a dit qu'il viendrait",
+					"answer": [
+						"viendrait"
+					],
+					"explanation": "il a dit qu'il viendrait."
+				},
+				{
+					"id": "l_fr_concordance_temps_s02_ex03",
+					"type": "cloze",
+					"prompt": "er sagte, dass er das Buch gelesen hatte = il a dit qu'il ___ lu le livre",
+					"translation": "er sagte, dass er das Buch gelesen hatte = il a dit qu'il avait lu le livre",
+					"answer": [
+						"avait"
+					],
+					"explanation": "Plus-que-parfait: il avait lu."
+				},
+				{
+					"id": "l_fr_concordance_temps_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: ich dachte, dass er recht haben würde",
+					"answer": [
+						"je pensais qu'il aurait raison"
+					],
+					"explanation": "je pensais qu'il aurait raison."
+				}
+			]
+		},
+		{
+			"id": "subjonctif",
+			"title": "Subjunktiv und Zeitfolge",
+			"exercises": [
+				{
+					"id": "l_fr_concordance_temps_s03_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „er wollte, dass ich komme“?",
+					"choices": [
+						"il voulait que je vienne",
+						"il voulait que je viens",
+						"il voulait que je viendrais"
+					],
+					"answer": 0,
+					"explanation": "Subjunktiv présent: il voulait que je vienne."
+				},
+				{
+					"id": "l_fr_concordance_temps_s03_ex02",
+					"type": "cloze",
+					"prompt": "er will, dass ich komme = il veut que je ___",
+					"translation": "er will, dass ich komme = il veut que je vienne",
+					"answer": [
+						"vienne"
+					],
+					"explanation": "il veut que je vienne."
+				},
+				{
+					"id": "l_fr_concordance_temps_s03_ex03",
+					"type": "cloze",
+					"prompt": "er glaubte, dass sie angekommen war = il croyait qu'elle ___ arrivée",
+					"translation": "er glaubte, dass sie angekommen war = il croyait qu'elle était arrivée",
+					"answer": [
+						"était"
+					],
+					"explanation": "il croyait qu'elle était arrivée."
+				},
+				{
+					"id": "l_fr_concordance_temps_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: er hat gesagt, dass er krank war",
+					"answer": [
+						"il a dit qu'il était malade"
+					],
+					"explanation": "il a dit qu'il était malade."
+				}
+			]
+		}
+	]
+}

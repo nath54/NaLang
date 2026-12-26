@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_concordance_temps",
+	"name": {
+		"de": "Concordance des temps",
+		"fr": "La concordance des temps"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_concordance_temps",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_concordance_temps_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er sagt, dass er krank ist"
+			],
+			"fr": [
+				"il dit qu'il est malade"
+			],
+			"difficulty": 66
+		},
+		"l_fr_concordance_temps_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er hat gesagt, dass er krank war"
+			],
+			"fr": [
+				"il a dit qu'il était malade"
+			],
+			"difficulty": 66
+		},
+		"l_fr_concordance_temps_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er sagt, dass er kommen wird"
+			],
+			"fr": [
+				"il dit qu'il viendra"
+			],
+			"difficulty": 66
+		},
+		"l_fr_concordance_temps_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er hat gesagt, dass er kommen würde"
+			],
+			"fr": [
+				"il a dit qu'il viendrait"
+			],
+			"difficulty": 66
+		},
+		"l_fr_concordance_temps_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er will, dass ich komme"
+			],
+			"fr": [
+				"il veut que je vienne"
+			],
+			"difficulty": 66
+		},
+		"l_fr_concordance_temps_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er wollte, dass ich komme"
+			],
+			"fr": [
+				"il voulait que je vienne"
+			],
+			"difficulty": 66
+		},
+		"l_fr_concordance_temps_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er glaubt, dass sie angekommen ist"
+			],
+			"fr": [
+				"il croit qu'elle est arrivée"
+			],
+			"difficulty": 66
+		},
+		"l_fr_concordance_temps_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er glaubte, dass sie angekommen war"
+			],
+			"fr": [
+				"il croyait qu'elle était arrivée"
+			],
+			"difficulty": 66
+		},
+		"l_fr_concordance_temps_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich denke, dass er recht haben wird"
+			],
+			"fr": [
+				"je pense qu'il aura raison"
+			],
+			"difficulty": 66
+		},
+		"l_fr_concordance_temps_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich dachte, dass er recht haben würde"
+			],
+			"fr": [
+				"je pensais qu'il aurait raison"
+			],
+			"difficulty": 66
+		},
+		"l_fr_concordance_temps_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er sagt, dass er das Buch gelesen hat"
+			],
+			"fr": [
+				"il dit qu'il a lu le livre"
+			],
+			"difficulty": 66
+		},
+		"l_fr_concordance_temps_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"er sagte, dass er das Buch gelesen hatte"
+			],
+			"fr": [
+				"il a dit qu'il avait lu le livre"
+			],
+			"difficulty": 66
+		}
+	}
+}

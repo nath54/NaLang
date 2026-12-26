@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_connecteurs_logiques",
+	"src": "de",
+	"dst": "fr",
+	"title": "Logische Konnektoren – Übungen",
+	"subtopics": [
+		{
+			"id": "ajout",
+			"title": "Hinzufügen und Folgern",
+			"exercises": [
+				{
+					"id": "l_fr_connecteurs_logiques_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „de plus“?",
+					"choices": [
+						"außerdem",
+						"jedoch",
+						"folglich"
+					],
+					"answer": 0,
+					"explanation": "de plus = außerdem."
+				},
+				{
+					"id": "l_fr_connecteurs_logiques_s01_ex02",
+					"type": "cloze",
+					"prompt": "deshalb = ___",
+					"translation": "deshalb = c'est pourquoi",
+					"answer": [
+						"c'est pourquoi"
+					],
+					"explanation": "c'est pourquoi = deshalb."
+				},
+				{
+					"id": "l_fr_connecteurs_logiques_s01_ex03",
+					"type": "cloze",
+					"prompt": "folglich = par ___",
+					"translation": "folglich = par conséquent",
+					"answer": [
+						"conséquent"
+					],
+					"explanation": "par conséquent = folglich."
+				},
+				{
+					"id": "l_fr_connecteurs_logiques_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: tatsächlich",
+					"answer": [
+						"en effet"
+					],
+					"explanation": "en effet = tatsächlich."
+				}
+			]
+		},
+		{
+			"id": "opposition",
+			"title": "Gegensatz und Einschränkung",
+			"exercises": [
+				{
+					"id": "l_fr_connecteurs_logiques_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „cependant“?",
+					"choices": [
+						"jedoch",
+						"außerdem",
+						"übrigens"
+					],
+					"answer": 0,
+					"explanation": "cependant = jedoch."
+				},
+				{
+					"id": "l_fr_connecteurs_logiques_s02_ex02",
+					"type": "cloze",
+					"prompt": "dennoch = ___",
+					"translation": "dennoch = néanmoins",
+					"answer": [
+						"néanmoins"
+					],
+					"explanation": "néanmoins = dennoch."
+				},
+				{
+					"id": "l_fr_connecteurs_logiques_s02_ex03",
+					"type": "cloze",
+					"prompt": "hingegen = en ___",
+					"translation": "hingegen = en revanche",
+					"answer": [
+						"revanche"
+					],
+					"explanation": "en revanche = hingegen."
+				},
+				{
+					"id": "l_fr_connecteurs_logiques_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: obwohl",
+					"answer": [
+						"bien que"
+					],
+					"explanation": "bien que = obwohl."
+				}
+			]
+		},
+		{
+			"id": "structure",
+			"title": "Gliederung und weitere",
+			"exercises": [
+				{
+					"id": "l_fr_connecteurs_logiques_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „d'une part“?",
+					"choices": [
+						"einerseits",
+						"andererseits",
+						"trotz"
+					],
+					"answer": 0,
+					"explanation": "d'une part = einerseits."
+				},
+				{
+					"id": "l_fr_connecteurs_logiques_s03_ex02",
+					"type": "cloze",
+					"prompt": "andererseits = d'___ part",
+					"translation": "andererseits = d'autre part",
+					"answer": [
+						"autre"
+					],
+					"explanation": "d'autre part = andererseits."
+				},
+				{
+					"id": "l_fr_connecteurs_logiques_s03_ex03",
+					"type": "cloze",
+					"prompt": "trotz = ___",
+					"translation": "trotz = malgré",
+					"answer": [
+						"malgré"
+					],
+					"explanation": "malgré = trotz."
+				},
+				{
+					"id": "l_fr_connecteurs_logiques_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: übrigens",
+					"answer": [
+						"d'ailleurs"
+					],
+					"explanation": "d'ailleurs = übrigens."
+				}
+			]
+		}
+	]
+}

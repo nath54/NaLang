@@ -1,0 +1,160 @@
+{
+	"schema": 2,
+	"id": "l_fr_subjonctif_ou_indicatif",
+	"name": {
+		"de": "Subjonctif ou indicatif ?",
+		"fr": "Le subjonctif ou l'indicatif ?"
+	},
+	"langs": [
+		"de",
+		"fr"
+	],
+	"lesson": "l_fr_subjonctif_ou_indicatif",
+	"curriculum": "de_fr",
+	"elements": {
+		"l_fr_subjonctif_ou_indicatif_01": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich glaube, dass er kommt"
+			],
+			"fr": [
+				"je crois qu'il vient"
+			],
+			"difficulty": 64
+		},
+		"l_fr_subjonctif_ou_indicatif_02": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich glaube nicht, dass er kommt"
+			],
+			"fr": [
+				"je ne crois pas qu'il vienne"
+			],
+			"difficulty": 64
+		},
+		"l_fr_subjonctif_ou_indicatif_03": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich bin sicher, dass sie kommt"
+			],
+			"fr": [
+				"je suis sûr qu'elle vient"
+			],
+			"difficulty": 64
+		},
+		"l_fr_subjonctif_ou_indicatif_04": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich bin froh, dass du da bist"
+			],
+			"fr": [
+				"je suis content que tu sois là"
+			],
+			"difficulty": 64
+		},
+		"l_fr_subjonctif_ou_indicatif_05": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"es ist wichtig, dass wir lernen"
+			],
+			"fr": [
+				"il est important que nous apprenions"
+			],
+			"difficulty": 64
+		},
+		"l_fr_subjonctif_ou_indicatif_06": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"es ist wahrscheinlich, dass sie kommen wird"
+			],
+			"fr": [
+				"il est probable qu'elle viendra"
+			],
+			"difficulty": 64
+		},
+		"l_fr_subjonctif_ou_indicatif_07": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"obwohl er müde ist"
+			],
+			"fr": [
+				"bien qu'il soit fatigué"
+			],
+			"difficulty": 64
+		},
+		"l_fr_subjonctif_ou_indicatif_08": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"weil er müde ist"
+			],
+			"fr": [
+				"parce qu'il est fatigué"
+			],
+			"difficulty": 64
+		},
+		"l_fr_subjonctif_ou_indicatif_09": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"damit du kommst"
+			],
+			"fr": [
+				"pour que tu viennes"
+			],
+			"difficulty": 64
+		},
+		"l_fr_subjonctif_ou_indicatif_10": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"nachdem er gegangen ist"
+			],
+			"fr": [
+				"après qu'il est parti"
+			],
+			"difficulty": 64
+		},
+		"l_fr_subjonctif_ou_indicatif_11": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich will, dass du kommst"
+			],
+			"fr": [
+				"je veux que tu viennes"
+			],
+			"difficulty": 64
+		},
+		"l_fr_subjonctif_ou_indicatif_12": {
+			"importance": {
+				"default": 0.5
+			},
+			"de": [
+				"ich denke, dass sie recht hat"
+			],
+			"fr": [
+				"je pense qu'elle a raison"
+			],
+			"difficulty": 64
+		}
+	}
+}

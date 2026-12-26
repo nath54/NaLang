@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_nominalisation",
+	"src": "de",
+	"dst": "fr",
+	"title": "Nominalisation und Stil – Übungen",
+	"subtopics": [
+		{
+			"id": "noms",
+			"title": "Nominalisierungen",
+			"exercises": [
+				{
+					"id": "l_fr_nominalisation_s01_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „le développement“?",
+					"choices": [
+						"die Entwicklung",
+						"die Entscheidung",
+						"die Erklärung"
+					],
+					"answer": 0,
+					"explanation": "le développement = die Entwicklung."
+				},
+				{
+					"id": "l_fr_nominalisation_s01_ex02",
+					"type": "cloze",
+					"prompt": "die Entscheidung = la ___",
+					"translation": "die Entscheidung = la décision",
+					"answer": [
+						"décision"
+					],
+					"explanation": "la décision = die Entscheidung."
+				},
+				{
+					"id": "l_fr_nominalisation_s01_ex03",
+					"type": "cloze",
+					"prompt": "die Erklärung = ___",
+					"translation": "die Erklärung = l'explication",
+					"answer": [
+						"l'explication"
+					],
+					"explanation": "l'explication = die Erklärung."
+				},
+				{
+					"id": "l_fr_nominalisation_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Möglichkeit",
+					"answer": [
+						"la possibilité"
+					],
+					"explanation": "la possibilité = die Möglichkeit."
+				}
+			]
+		},
+		{
+			"id": "style",
+			"title": "Weitere Formen",
+			"exercises": [
+				{
+					"id": "l_fr_nominalisation_s02_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la nécessité“?",
+					"choices": [
+						"die Notwendigkeit",
+						"die Verbesserung",
+						"die Ausbildung"
+					],
+					"answer": 0,
+					"explanation": "la nécessité = die Notwendigkeit."
+				},
+				{
+					"id": "l_fr_nominalisation_s02_ex02",
+					"type": "cloze",
+					"prompt": "die Verbesserung = ___",
+					"translation": "die Verbesserung = l'amélioration",
+					"answer": [
+						"l'amélioration"
+					],
+					"explanation": "l'amélioration = die Verbesserung."
+				},
+				{
+					"id": "l_fr_nominalisation_s02_ex03",
+					"type": "cloze",
+					"prompt": "die Zusammenarbeit = la ___",
+					"translation": "die Zusammenarbeit = la collaboration",
+					"answer": [
+						"collaboration"
+					],
+					"explanation": "la collaboration = die Zusammenarbeit."
+				},
+				{
+					"id": "l_fr_nominalisation_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Ausbildung",
+					"answer": [
+						"la formation"
+					],
+					"explanation": "la formation = die Ausbildung."
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Anwendung im Satz",
+			"exercises": [
+				{
+					"id": "l_fr_nominalisation_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „la réduction“?",
+					"choices": [
+						"die Verringerung",
+						"die Erhöhung",
+						"die Untersuchung"
+					],
+					"answer": 0,
+					"explanation": "la réduction = die Verringerung."
+				},
+				{
+					"id": "l_fr_nominalisation_s03_ex02",
+					"type": "cloze",
+					"prompt": "die Erhöhung = ___",
+					"translation": "die Erhöhung = l'augmentation",
+					"answer": [
+						"l'augmentation"
+					],
+					"explanation": "l'augmentation = die Erhöhung."
+				},
+				{
+					"id": "l_fr_nominalisation_s03_ex03",
+					"type": "cloze",
+					"prompt": "die Anwendung = ___",
+					"translation": "die Anwendung = l'application",
+					"answer": [
+						"l'application"
+					],
+					"explanation": "l'application = die Anwendung."
+				},
+				{
+					"id": "l_fr_nominalisation_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: die Untersuchung",
+					"answer": [
+						"l'étude"
+					],
+					"explanation": "l'étude = die Untersuchung."
+				}
+			]
+		}
+	]
+}

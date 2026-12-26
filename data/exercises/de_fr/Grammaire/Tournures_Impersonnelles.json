@@ -1,0 +1,150 @@
+{
+	"schema": 1,
+	"lesson": "l_fr_tournures_impersonnelles",
+	"src": "de",
+	"dst": "fr",
+	"title": "Unpersönliche Ausdrücke – Übungen",
+	"subtopics": [
+		{
+			"id": "subjectif",
+			"title": "Bewertung mit Subjunktiv",
+			"exercises": [
+				{
+					"id": "l_fr_tournures_impersonnelles_s01_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „es ist wichtig, dass“?",
+					"choices": [
+						"il est important que",
+						"il est important de",
+						"il est important à"
+					],
+					"answer": 0,
+					"explanation": "il est important que + Subjunktiv."
+				},
+				{
+					"id": "l_fr_tournures_impersonnelles_s01_ex02",
+					"type": "cloze",
+					"prompt": "es ist notwendig, dass = il est ___ que",
+					"translation": "es ist notwendig, dass = il est nécessaire que",
+					"answer": [
+						"nécessaire"
+					],
+					"explanation": "il est nécessaire que = es ist notwendig, dass."
+				},
+				{
+					"id": "l_fr_tournures_impersonnelles_s01_ex03",
+					"type": "cloze",
+					"prompt": "es ist möglich, dass = il est ___ que",
+					"translation": "es ist möglich, dass = il est possible que",
+					"answer": [
+						"possible"
+					],
+					"explanation": "il est possible que = es ist möglich, dass."
+				},
+				{
+					"id": "l_fr_tournures_impersonnelles_s01_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: es ist schade, dass",
+					"answer": [
+						"il est dommage que"
+					],
+					"explanation": "il est dommage que = es ist schade, dass."
+				}
+			]
+		},
+		{
+			"id": "infinitif",
+			"title": "Ausdrücke mit Infinitiv",
+			"exercises": [
+				{
+					"id": "l_fr_tournures_impersonnelles_s02_ex01",
+					"type": "mcq",
+					"prompt": "Wie lautet „es ist verboten zu“?",
+					"choices": [
+						"il est interdit de",
+						"il est interdit que",
+						"il est interdit à"
+					],
+					"answer": 0,
+					"explanation": "il est interdit de + Infinitiv."
+				},
+				{
+					"id": "l_fr_tournures_impersonnelles_s02_ex02",
+					"type": "cloze",
+					"prompt": "es ist leicht zu = il est ___ de",
+					"translation": "es ist leicht zu = il est facile de",
+					"answer": [
+						"facile"
+					],
+					"explanation": "il est facile de = es ist leicht zu."
+				},
+				{
+					"id": "l_fr_tournures_impersonnelles_s02_ex03",
+					"type": "cloze",
+					"prompt": "es ist schwer zu = il est ___ de",
+					"translation": "es ist schwer zu = il est difficile de",
+					"answer": [
+						"difficile"
+					],
+					"explanation": "il est difficile de = es ist schwer zu."
+				},
+				{
+					"id": "l_fr_tournures_impersonnelles_s02_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: es ist besser zu",
+					"answer": [
+						"il vaut mieux"
+					],
+					"explanation": "il vaut mieux = es ist besser zu."
+				}
+			]
+		},
+		{
+			"id": "emploi",
+			"title": "Weitere Ausdrücke",
+			"exercises": [
+				{
+					"id": "l_fr_tournures_impersonnelles_s03_ex01",
+					"type": "mcq",
+					"prompt": "Was bedeutet „il faut“?",
+					"choices": [
+						"man muss",
+						"es ist verboten",
+						"es ist schade"
+					],
+					"answer": 0,
+					"explanation": "il faut = man muss."
+				},
+				{
+					"id": "l_fr_tournures_impersonnelles_s03_ex02",
+					"type": "cloze",
+					"prompt": "es scheint, dass = il ___ que",
+					"translation": "es scheint, dass = il semble que",
+					"answer": [
+						"semble"
+					],
+					"explanation": "il semble que = es scheint, dass."
+				},
+				{
+					"id": "l_fr_tournures_impersonnelles_s03_ex03",
+					"type": "cloze",
+					"prompt": "es wäre besser, dass = il ___ mieux que",
+					"translation": "es wäre besser, dass = il vaudrait mieux que",
+					"answer": [
+						"vaudrait"
+					],
+					"explanation": "il vaudrait mieux que = es wäre besser, dass."
+				},
+				{
+					"id": "l_fr_tournures_impersonnelles_s03_ex04",
+					"type": "typing",
+					"prompt": "Übersetze: es ist wahr, dass",
+					"answer": [
+						"il est vrai que"
+					],
+					"explanation": "il est vrai que = es ist wahr, dass."
+				}
+			]
+		}
+	]
+}

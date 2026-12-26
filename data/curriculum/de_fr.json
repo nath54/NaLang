@@ -803,6 +803,79 @@
 					"difficulty": 66
 				}
 			]
+		},
+		{
+			"id": "u11_communication_style_nuances",
+			"title": "Kommunikation, Stil und Nuancen",
+			"description": "Unpersönliche Ausdrücke, idiomatische Redewendungen, logische Konnektoren, Nominalisierung, Subjonctif/Indicatif und Concordance des temps.",
+			"lessons": [
+				{
+					"id": "l_fr_tournures_impersonnelles",
+					"title": "Unpersönliche Ausdrücke",
+					"course": "Grammaire/Tournures_Impersonnelles.txt",
+					"exercises": "Grammaire/Tournures_Impersonnelles.json",
+					"prerequisites": [
+						"l_fr_subjonctif_present"
+					],
+					"sheet": "lesson_de_fr_l_fr_tournures_impersonnelles.json",
+					"difficulty": 54
+				},
+				{
+					"id": "l_fr_expressions_idiomatiques",
+					"title": "Idiomatische Ausdrücke",
+					"course": "Vocabulaire/Expressions_Idiomatiques.txt",
+					"exercises": "Vocabulaire/Expressions_Idiomatiques.json",
+					"prerequisites": [
+						"l_fr_loisirs"
+					],
+					"sheet": "lesson_de_fr_l_fr_expressions_idiomatiques.json",
+					"difficulty": 56
+				},
+				{
+					"id": "l_fr_connecteurs_logiques",
+					"title": "Logische Konnektoren",
+					"course": "Grammaire/Connecteurs_Logiques.txt",
+					"exercises": "Grammaire/Connecteurs_Logiques.json",
+					"prerequisites": [
+						"l_fr_adverbes"
+					],
+					"sheet": "lesson_de_fr_l_fr_connecteurs_logiques.json",
+					"difficulty": 58
+				},
+				{
+					"id": "l_fr_nominalisation",
+					"title": "Nominalisation und Stil",
+					"course": "Grammaire/Nominalisation.txt",
+					"exercises": "Grammaire/Nominalisation.json",
+					"prerequisites": [
+						"l_fr_adjectifs"
+					],
+					"sheet": "lesson_de_fr_l_fr_nominalisation.json",
+					"difficulty": 60
+				},
+				{
+					"id": "l_fr_subjonctif_ou_indicatif",
+					"title": "Subjonctif ou indicatif ?",
+					"course": "Grammaire/Subjonctif_ou_Indicatif.txt",
+					"exercises": "Grammaire/Subjonctif_ou_Indicatif.json",
+					"prerequisites": [
+						"l_fr_subjonctif_conjonctions"
+					],
+					"sheet": "lesson_de_fr_l_fr_subjonctif_ou_indicatif.json",
+					"difficulty": 64
+				},
+				{
+					"id": "l_fr_concordance_temps",
+					"title": "Concordance des temps",
+					"course": "Grammaire/Concordance_Temps.txt",
+					"exercises": "Grammaire/Concordance_Temps.json",
+					"prerequisites": [
+						"l_fr_discours_indirect"
+					],
+					"sheet": "lesson_de_fr_l_fr_concordance_temps.json",
+					"difficulty": 66
+				}
+			]
 		}
 	]
 }
